@@ -1,0 +1,16 @@
+{
+  "name": "STALL24 Rabattfinder",
+  "short_name": "STALL24",
+  "description": "Amazon-Angebote gezielt nach Rabatt, Kategorie und Preis filtern.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0052cc",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
