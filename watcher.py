@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import re
@@ -13,11 +14,25 @@ RSS_URLS = [
 ]
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "stall24-deals-tonne-987")
 MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "50"))
+ONLY_AMAZON = os.environ.get("ONLY_AMAZON", "0") == "1"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
+
+
+def load_previous_deals() -> dict:
+    if not os.path.exists(DEALS_FILE):
+        return {"updated": None, "deals": []}
+    try:
+        with open(DEALS_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                return data
+    except Exception as e:
+        print(f"[WARN] Konnte {DEALS_FILE} nicht lesen: {e}")
+    return {"updated": None, "deals": []}
 
 
 def send_push(title: str, message: str, url: str) -> None:
@@ -38,18 +53,21 @@ def send_push(title: str, message: str, url: str) -> None:
         print(f"[ntfy] Fehler: {e}")
 
 
-def fetch_first_working_rss():
+def fetch_rss_feeds():
+    collected = []
     for url in RSS_URLS:
         try:
             req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=20) as resp:
                 data = resp.read()
-            ET.fromstring(data)
-            print(f"[RSS] OK: {url}")
-            return url, data
+            root = ET.fromstring(data)
+            items = root.findall(".//item")
+            print(f"[RSS] OK: {url} ({len(items)} Items)")
+            for item in items:
+                collected.append((url, item))
         except Exception as e:
             print(f"[RSS] Übersprungen ({url}): {e}")
-    return None, None
+    return collected
 
 
 def parse_price_and_discount(text: str):
@@ -67,33 +85,49 @@ def parse_price_and_discount(text: str):
     return price, discount
 
 
+def clean_text(value: str) -> str:
+    no_tags = re.sub(r"<[^>]+>", " ", value or "")
+    unescaped = html.unescape(no_tags)
+    return re.sub(r"\s+", " ", unescaped).strip()
+
+
 def main():
-    source_url, xml_data = fetch_first_working_rss()
+    previous = load_previous_deals()
+    previous_deals = previous.get("deals") or []
+    seen_urls = {d.get("url") for d in previous_deals if d.get("url")}
+
+    feed_items = fetch_rss_feeds()
     now = datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
 
-    if not xml_data:
+    if not feed_items:
         print("[WARN] Kein RSS-Feed erreichbar – behalte vorhandene deals.json.")
         if not os.path.exists(DEALS_FILE):
             with open(DEALS_FILE, "w", encoding="utf-8") as f:
                 json.dump({"updated": now, "deals": []}, f, ensure_ascii=False, indent=2)
         return
 
-    root = ET.fromstring(xml_data)
-    items = root.findall(".//item")
     found_deals = []
+    batch_urls = set()
 
-    for item in items:
-        title = (item.findtext("title") or "").strip()
-        desc = (item.findtext("description") or "").strip()
+    for source_url, item in feed_items:
+        title = clean_text(item.findtext("title") or "")
+        desc = clean_text(item.findtext("description") or "")
         link = (item.findtext("link") or "").strip()
-        combined = f"{title} {desc}"
+        if not title or not link or link in batch_urls:
+            continue
+        batch_urls.add(link)
 
+        combined = f"{title} {desc}"
         price, discount = parse_price_and_discount(combined)
         is_amazon = "amazon" in combined.lower() or "amazon" in link.lower()
 
-        if discount < MIN_DISCOUNT:
+        if ONLY_AMAZON and not is_amazon:
             continue
-        if not is_amazon and discount < 70:
+
+        # Deals ohne Prozentangabe nicht komplett verwerfen, wenn es Amazon- oder Preis-Treffer sind
+        if discount > 0 and discount < MIN_DISCOUNT:
+            continue
+        if discount == 0 and not is_amazon and price is None:
             continue
 
         found_deals.append({
@@ -106,20 +140,32 @@ def main():
         })
         print(f"[TREFFER] -{discount}% | {price} EUR | {title}")
 
+    # Sortierung: höchste bekannte Rabatte zuerst, danach Amazon-Deals
+    found_deals.sort(
+        key=lambda d: (
+            d["discount"],
+            1 if "amazon" in (d["url"] or "").lower() else 0,
+        ),
+        reverse=True,
+    )
     found_deals = found_deals[:15]
 
-    if found_deals:
-        top = found_deals[0]
+    new_deals = [d for d in found_deals if d["url"] not in seen_urls]
+    if new_deals:
+        top = new_deals[0]
+        label = f"-{top['discount']}%" if top["discount"] else "Deal"
         send_push(
-            title=f"STALL24: {len(found_deals)} Deals ab -{MIN_DISCOUNT}%",
-            message=f"Top: {top['name']} (-{top['discount']}%)",
+            title=f"STALL24: {len(new_deals)} neue Deals",
+            message=f"Top: {top['name']} ({label})",
             url=top["url"],
         )
+    else:
+        print("[ntfy] Keine neuen Deals im Vergleich zur vorherigen deals.json.")
 
     with open(DEALS_FILE, "w", encoding="utf-8") as f:
         json.dump({"updated": now, "deals": found_deals}, f, ensure_ascii=False, indent=2)
 
-    print(f"Fertig: {len(found_deals)} Deals in {DEALS_FILE} gespeichert.")
+    print(f"Fertig: {len(found_deals)} Deals in {DEALS_FILE} gespeichert ({len(new_deals)} neu).")
 
 
 if __name__ == "__main__":
