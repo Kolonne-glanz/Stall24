@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-26T23:52:22.410643+00:00",
+  "updated_at": "2026-12-26T23:54:22.424254+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310897,
+      "name": "PowerWerk 3mm Edelstahl Mähroboter Spikes für Modell Worx S/M Traktionsverbesserung für Roboter-Rasenmäher Edelstahlschrauben Zubehör Off-Wheel-Räder, Silber",
+      "category": "garten",
+      "price": 18.31,
+      "priceBefore": 24.9,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41F+BdaqwAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac20ab95feeb2ef3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:54:14+02:00"
+    },
+    {
+      "id": 298109,
+      "name": "Cecotec Lebensmittelprozessor Paprika 1300, 2000W Leistung, Edelstahl, Schüssel 3,5 L, 2 Geschwindigkeiten, 3 Schneidscheiben, 1 Messer zum Hacken und 1 zum Kne",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 89.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41UYoCLeAXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2df005638a93c96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:53:54+02:00"
+    },
     {
       "id": 310895,
       "name": "Novastellara Hoodie Damen Warm Fleece Gefüttert Kapuzenpullover | Warmer Pullover Damen Herbst Winter Elegant Baumwolle mit Sherpa-Futter Gefütterte Fleece Swea",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:41:24+02:00"
-    },
-    {
-      "id": 310777,
-      "name": "STONE REEF Innensechskantschlüssel Set 13 tlg 1,27-10 mm Kugelkopf schwarz | 13 Größen von 1,27 bis 10 mm, metrisch – Kugelkopf erreicht Schrauben auch aus schr",
-      "category": "werkzeug",
-      "price": 7.59,
-      "priceBefore": 14.99,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/510BGwd07nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfa7813a540b8822?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:41:14+02:00"
-    },
-    {
-      "id": 165895,
-      "name": "BABOR CLASSICS Argan Cream, Reichhaltige Gesichtscreme für trockene Haut | Mit Arganöl und Vitamin E, Vegane Formel, Ohne Alkohol, 50 ml",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 67.9,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31gIQOtG1LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2975004560b4a85d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:40:59+02:00"
     }
   ]
 }
