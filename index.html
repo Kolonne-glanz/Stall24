@@ -305,7 +305,7 @@
       border-color: var(--accent);
     }
 
-    /* Prime Toggle */
+    /* Toggles */
     .toggle-row {
       display: flex;
       align-items: center;
@@ -314,6 +314,10 @@
       border-radius: 12px;
       background: var(--input-bg);
       border: 1px solid var(--border);
+      margin-bottom: 10px;
+    }
+
+    .toggle-row:last-of-type {
       margin-bottom: 18px;
     }
 
@@ -391,6 +395,16 @@
 
     .btn-primary:active {
       transform: scale(0.98);
+    }
+
+    .btn-deals {
+      margin-top: 10px;
+      background: #ea580c;
+      box-shadow: 0 6px 16px rgba(234, 88, 12, 0.25);
+    }
+
+    .btn-deals:hover {
+      background: #c2410c;
     }
 
     .btn-secondary-row {
@@ -560,7 +574,21 @@
         </label>
       </div>
 
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <strong>Nur Angebote / Deals</strong>
+          <span>Nutzt Amazons Deal-Filter (ideal für .de)</span>
+        </div>
+        <label class="switch">
+          <input id="dealsOnly" type="checkbox" checked />
+          <span class="switch-slider"></span>
+        </label>
+      </div>
+
       <button type="submit" class="btn-primary">Bei Amazon suchen</button>
+      <button type="button" id="dealsBtn" class="btn-primary btn-deals">
+        Auf Angebote-Seite (/deals) filtern
+      </button>
       <div class="btn-secondary-row">
         <button type="button" id="copyBtn" class="btn-secondary">Link kopieren</button>
         <button type="button" id="resetBtn" class="btn-secondary">Zurücksetzen</button>
@@ -586,6 +614,8 @@
       maxPrice: document.getElementById("maxPrice"),
       sort: document.getElementById("sort"),
       prime: document.getElementById("prime"),
+      dealsOnly: document.getElementById("dealsOnly"),
+      dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
       resetBtn: document.getElementById("resetBtn"),
       themeToggle: document.getElementById("themeToggle"),
@@ -651,7 +681,7 @@
     });
 
     // Save / Load State
-    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime"];
+    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime", "dealsOnly"];
 
     function saveState() {
       fieldIds.forEach(id => {
@@ -686,7 +716,7 @@
       toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2000);
     }
 
-    // Build Amazon URL (with price range check)
+    // Build Amazon /s URL (with price range check & deals filter)
     function buildUrl() {
       const params = new URLSearchParams();
       const q = els.keyword.value.trim();
@@ -701,6 +731,7 @@
       }
 
       const rh = [];
+      if (els.dealsOnly.checked) rh.push("p_n_deal_type:26902994031");
       if (els.prime.checked) rh.push("p_85:2470955031");
 
       let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value) * 100) : "";
@@ -723,10 +754,34 @@
       return `${els.domain.value}?${params.toString()}`;
     }
 
+    // Build Amazon /deals URL with exact percentOff widget JSON
+    function buildDealsUrl() {
+      const base = els.domain.value.replace(/\/s$/, "/deals");
+      const minD = parseInt(els.minDiscount.value, 10);
+      const maxD = parseInt(els.maxDiscount.value, 10);
+
+      const widgetObj = {
+        state: {
+          rangeRefinementFilters: {
+            percentOff: { min: minD, max: maxD }
+          }
+        },
+        version: 1
+      };
+
+      const encoded = encodeURIComponent(JSON.stringify(JSON.stringify(widgetObj)));
+      return `${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`;
+    }
+
     els.form.addEventListener("submit", (e) => {
       e.preventDefault();
       saveState();
       window.open(buildUrl(), "_blank", "noopener,noreferrer");
+    });
+
+    els.dealsBtn.addEventListener("click", () => {
+      saveState();
+      window.open(buildDealsUrl(), "_blank", "noopener,noreferrer");
     });
 
     els.copyBtn.addEventListener("click", async () => {
@@ -748,6 +803,7 @@
       els.maxPrice.value = "";
       els.sort.value = "price-asc-rank";
       els.prime.checked = false;
+      els.dealsOnly.checked = true;
       updateSliderUI();
       saveState();
       showToast("Zurückgesetzt");
