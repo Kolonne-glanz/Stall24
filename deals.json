@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-26T23:50:37.924549+00:00",
+  "updated_at": "2026-12-26T23:52:22.410643+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310895,
+      "name": "Novastellara Hoodie Damen Warm Fleece Gefüttert Kapuzenpullover | Warmer Pullover Damen Herbst Winter Elegant Baumwolle mit Sherpa-Futter Gefütterte Fleece Swea",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41KV2NXPOKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88587c0fe2700459?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:51:59+02:00"
+    },
+    {
+      "id": 258675,
+      "name": "Lefant M280 Saugroboter mit Wischfunktion Roller Kantenreinigung, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp Hebbarer & Ausfahrbarer, Echtzeit-Selbstreinigun",
+      "category": "elektronik",
+      "price": 299.98,
+      "priceBefore": 699.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41kcZC37tFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a56b3ea5f241513e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:51:14+02:00"
+    },
+    {
+      "id": 213235,
+      "name": "25W Qi2 Wireless Charger, Kabelloses Ladegerät, Induktive Ladestation | Kompatibel mit Mag-Safe für iPhone 18 17 16 Duo 17e 16e 15 14 13 12 Pro Max, Pixel 10 11",
+      "category": "elektronik",
+      "price": 19.96,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31C2jJ91VPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fb5b7e7601b6df32?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:51:14+02:00"
+    },
+    {
+      "id": 310892,
+      "name": "Wera 950 PKL/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, 9-teilig, 05022087001",
+      "category": "werkzeug",
+      "price": 18.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31vzF2z6hWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16cc68219a3c28ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:50:54+02:00"
+    },
     {
       "id": 310891,
       "name": "GIGABYTE B840M D2H Mainboard – AMD Ryzen 9000 CPUs, 5+2+2 Phasen VRM, bis zu 7600 MHz DDR5, 1xPCIe 4.0 + 1xPCIe 3.0 M.2, 2.5GbE LAN, USB 3.2 Gen 1",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/2975004560b4a85d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:40:59+02:00"
-    },
-    {
-      "id": 310776,
-      "name": "FJALLRAVEN Hoja Bike Frame Fold Bag",
-      "category": "sonstiges",
-      "price": 28.29,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41mvTNGcehL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd97ecec9db96ef0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:40:59+02:00"
-    },
-    {
-      "id": 310774,
-      "name": "adidas Unisex Bathrobe Hooded Unisex Robe, Black, XL",
-      "category": "sonstiges",
-      "price": 49.99,
-      "priceBefore": 90.0,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31cRUB+5ZlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/495274f179aa65fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:40:34+02:00"
-    },
-    {
-      "id": 194994,
-      "name": "Ravensburger 24684 - Minecraft Labyrinth - Der Spieleklassiker für 2-4 Spieler ab 7 Jahren mit Charakteren und Gegenständen aus dem Computerspiel Minecraft",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 36.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/51jwXe4JKRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/08553a8e522ce6df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:40:19+02:00"
-    },
-    {
-      "id": 4575,
-      "name": "VERO MODA Female Jacke Bomber LLaurel Wreath | Coat",
-      "category": "mode",
-      "price": 22.72,
-      "priceBefore": 39.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21vsaYTCjOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/356814bf7d6d6fbf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:34:44+02:00"
     }
   ]
 }
