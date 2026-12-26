@@ -23,6 +23,8 @@ jobs:
       - name: Wächter starten
         env:
           NTFY_TOPIC: "stall24-deals-hier-anpassen"
+          RESOLVE_REDIRECTS: "0"
+          MIN_DISCOUNT: "0"
         run: python watcher.py
 
       - name: deals.json aktualisieren
