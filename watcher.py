@@ -43,6 +43,16 @@ def parse_price(raw_price) -> float:
         return 0.0
 
 
+def parse_timestamp(ts_str: str) -> float:
+    if not ts_str:
+        return 0.0
+    try:
+        normalized = ts_str.replace("Z", "+00:00")
+        return datetime.fromisoformat(normalized).timestamp()
+    except ValueError:
+        return 0.0
+
+
 def resolve_amazon_url(url: str) -> str:
     candidate = (url or "").strip()
     if not candidate:
@@ -112,7 +122,8 @@ def fetch_piratedeals_api(now: str):
             "updated": str(item.get("dateTime") or now),
         })
 
-    deals.sort(key=lambda d: (d["discount"], d["price"]), reverse=True)
+    # Neueste Deals nach Uhrzeit ganz oben (bei gleicher Sekunde nach Rabatt)
+    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
     return deals[:MAX_DEALS]
 
 
