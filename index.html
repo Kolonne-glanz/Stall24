@@ -648,6 +648,17 @@
         </label>
       </div>
 
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <strong>Keine Bücher</strong>
+          <span>Schließt Buch-/Kindle-Begriffe bei der Suche aus</span>
+        </div>
+        <label class="switch">
+          <input id="hideBooks" type="checkbox" checked />
+          <span class="switch-slider"></span>
+        </label>
+      </div>
+
       <button type="submit" class="btn-primary">Bei Amazon suchen</button>
       <button type="button" id="dealsBtn" class="btn-primary btn-deals">
         Auf Angebote-Seite (/deals) filtern
@@ -684,6 +695,7 @@
       sort: document.getElementById("sort"),
       prime: document.getElementById("prime"),
       dealsOnly: document.getElementById("dealsOnly"),
+      hideBooks: document.getElementById("hideBooks"),
       dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
       copyDealsBtn: document.getElementById("copyDealsBtn"),
@@ -700,6 +712,7 @@
     const DEALS_DEPARTMENT_IDS = {
       computers: "340844031"
     };
+    const BOOK_EXCLUDE_QUERY = "-buch -bücher -kindle -hörbuch -taschenbuch -ebook";
     let toastTimer = null;
 
     function applyTheme(theme) {
@@ -754,7 +767,7 @@
       });
     });
 
-    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime", "dealsOnly"];
+    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime", "dealsOnly", "hideBooks"];
 
     function saveState() {
       fieldIds.forEach(id => {
@@ -792,7 +805,10 @@
     function buildUrl() {
       const params = new URLSearchParams();
       const q = els.keyword.value.trim();
-      if (q) params.set("k", q);
+      const keywordParts = [];
+      if (q) keywordParts.push(q);
+      if (els.hideBooks.checked && q) keywordParts.push(BOOK_EXCLUDE_QUERY);
+      if (keywordParts.length) params.set("k", keywordParts.join(" "));
       if (els.category.value) params.set("i", els.category.value);
       if (els.sort.value) params.set("s", els.sort.value);
 
@@ -923,6 +939,7 @@
       els.sort.value = "price-asc-rank";
       els.prime.checked = false;
       els.dealsOnly.checked = true;
+      els.hideBooks.checked = true;
       updateSliderUI();
       saveState();
       showToast("Zurückgesetzt");
