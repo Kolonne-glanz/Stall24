@@ -97,4 +97,30 @@ def main():
             continue
 
         found_deals.append({
-            "
+            "name": title,
+            "price": price if price is not None else 0.0,
+            "discount": discount,
+            "url": link,
+            "source": source_url,
+            "updated": now,
+        })
+        print(f"[TREFFER] -{discount}% | {price} EUR | {title}")
+
+    found_deals = found_deals[:15]
+
+    if found_deals:
+        top = found_deals[0]
+        send_push(
+            title=f"STALL24: {len(found_deals)} Deals ab -{MIN_DISCOUNT}%",
+            message=f"Top: {top['name']} (-{top['discount']}%)",
+            url=top["url"],
+        )
+
+    with open(DEALS_FILE, "w", encoding="utf-8") as f:
+        json.dump({"updated": now, "deals": found_deals}, f, ensure_ascii=False, indent=2)
+
+    print(f"Fertig: {len(found_deals)} Deals in {DEALS_FILE} gespeichert.")
+
+
+if __name__ == "__main__":
+    main()
