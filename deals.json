@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-26T23:35:41.845039+00:00",
+  "updated_at": "2026-12-26T23:40:35.945407+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 227768,
+      "name": "TRUE NATURE Vitamin A – Retinol (10.000 I.E.) – 365 Tabletten (3.000 µg) | hochdosierte Vit A Kapseln Alternative- Direkt verwertbare Form – Vegan, ohne Zusätze",
+      "category": "drogerie",
+      "price": 12.99,
+      "priceBefore": 19.97,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41YOHHu6emL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b5857ac75f184fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:38:24+02:00"
+    },
+    {
+      "id": 268120,
+      "name": "UGREEN FineTrack Slim Duo 2S Tracker Karte kabellose Laden (iOS & Android) | Zurücklassen-Erinnerung in Echtzeit – kostenlos, ohne ABO, ohne Zusatz-App. Passt i",
+      "category": "elektronik",
+      "price": 17.99,
+      "priceBefore": 27.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31BFtOb0scL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d04738972b7fe475?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:37:44+02:00"
+    },
+    {
+      "id": 310870,
+      "name": "KIVY Thermobecher 350 ml - 6h Heiß | 24h Kalt - Spülmaschinenfest -BPA-Frei | Auslaufsicher - Für Kaffee, Tee & Iced Coffee - Coffee to go Becher - Thermotasse ",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/418SsmwhovL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4810b781ee21d9e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:36:55+02:00"
+    },
     {
       "id": 169741,
       "name": "Victorinox Frühstücksmesser Set, 6-teilig, 11cm Wellenschliff, Farbig Grün | Ideales Gemüsemesser Set für Obst und Gemüse, Brot, Tomaten, scharfe Edelstahlkling",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/c97a5d8b6d629f30?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:21:59+02:00"
-    },
-    {
-      "id": 27285,
-      "name": "Corsair Scimitar RGB Elite Kabelgebundene MOBA/MMO Gaming-Maus - Schwarz | 18.000 DPI, 17 programmierbare Tasten, Integrierter Profilspeicher, iCUE-Kompatibel",
-      "category": "elektronik",
-      "price": 59.9,
-      "priceBefore": 65.0,
-      "discount": 8,
-      "image": "https://m.media-amazon.com/images/I/31EeU2mftbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b5ebcdf5ba5cd38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:21:34+02:00"
-    },
-    {
-      "id": 87079,
-      "name": "Schiesser Herren 3 Pack Boxershorts Bio Baumwolle Multipack - 95/5 Organic Sortiert 16_180199 S",
-      "category": "mode",
-      "price": 23.97,
-      "priceBefore": 39.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41g+C2OXKEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8810d16fe1ea4aa5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:21:29+02:00"
-    },
-    {
-      "id": 310750,
-      "name": "Skechers Damen Bobs Squad Chaos In Color Trainer, Slate Mesh, 40 EU",
-      "category": "mode",
-      "price": 44.88,
-      "priceBefore": 79.95,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41r1a5C3tzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/761d64f4b6af7326?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:21:09+02:00"
     }
   ]
 }
