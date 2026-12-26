@@ -436,6 +436,7 @@
       opacity: 0;
       transition: all 0.25s ease;
       pointer-events: none;
+      z-index: 999;
     }
 
     .toast.show {
@@ -593,6 +594,7 @@
     };
 
     const STORAGE_PREFIX = "stall24_";
+    let toastTimer = null;
 
     // Dark / Light Mode
     function applyTheme(theme) {
@@ -670,10 +672,21 @@
     }
 
     fieldIds.forEach(id => {
-      els[id].addEventListener("change", saveState);
+      const el = els[id];
+      el.addEventListener("change", saveState);
+      if (el.type === "text" || el.type === "number") {
+        el.addEventListener("input", saveState);
+      }
     });
 
-    // Build Amazon URL
+    function showToast(msg) {
+      els.toast.textContent = msg;
+      els.toast.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2000);
+    }
+
+    // Build Amazon URL (with price range check)
     function buildUrl() {
       const params = new URLSearchParams();
       const q = els.keyword.value.trim();
@@ -690,20 +703,24 @@
       const rh = [];
       if (els.prime.checked) rh.push("p_85:2470955031");
 
-      const minP = els.minPrice.value ? Math.round(parseFloat(els.minPrice.value) * 100) : "";
-      const maxP = els.maxPrice.value ? Math.round(parseFloat(els.maxPrice.value) * 100) : "";
+      let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value) * 100) : "";
+      let maxP = els.maxPrice.value !== "" ? Math.round(parseFloat(els.maxPrice.value) * 100) : "";
+
+      if (minP !== "" && maxP !== "" && minP > maxP) {
+        const tmpVal = els.minPrice.value;
+        els.minPrice.value = els.maxPrice.value;
+        els.maxPrice.value = tmpVal;
+        [minP, maxP] = [maxP, minP];
+        saveState();
+        showToast("Min- und Max-Preis getauscht");
+      }
+
       if (minP !== "" || maxP !== "") {
         rh.push(`p_36:${minP}-${maxP}`);
       }
 
       if (rh.length) params.set("rh", rh.join(","));
       return `${els.domain.value}?${params.toString()}`;
-    }
-
-    function showToast(msg) {
-      els.toast.textContent = msg;
-      els.toast.classList.add("show");
-      setTimeout(() => els.toast.classList.remove("show"), 2000);
     }
 
     els.form.addEventListener("submit", (e) => {
