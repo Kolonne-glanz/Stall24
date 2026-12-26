@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-26T23:56:22.872950+00:00",
+  "updated_at": "2026-12-26T23:58:23.383396+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310899,
+      "name": "NAME IT Nmfarra Paw SWE Dress Bru Cplg",
+      "category": "mode",
+      "price": 22.32,
+      "priceBefore": 33.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31vpqC8nHGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a1d5148ec126685?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:57:54+02:00"
+    },
+    {
+      "id": 310898,
+      "name": "ONLY Damen Skinny Fit Jeans ONLCoral Superlow 2732Dark Blue Denim,27W / 32L | Skinny Fit, Casual, Bei max. 40 grad waschen",
+      "category": "mode",
+      "price": 26.91,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31iL3ecVbnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/470c8f8595d6af50?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:57:09+02:00"
+    },
     {
       "id": 310897,
       "name": "PowerWerk 3mm Edelstahl Mähroboter Spikes für Modell Worx S/M Traktionsverbesserung für Roboter-Rasenmäher Edelstahlschrauben Zubehör Off-Wheel-Räder, Silber",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/019b1a0751435991?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:41:39+02:00"
-    },
-    {
-      "id": 310779,
-      "name": "Exzenter Poliermaschine, Exzenterpolierer, SPTA 15mm-1100W Polierer mit 6 Variable Geschwindigkeit 2000-4800RPM, 125 mm Polierteller, Polierschwamm, zum Poliere",
-      "category": "auto",
-      "price": 79.53,
-      "priceBefore": 119.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41odGKI51hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b5d6f343057f8c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:41:29+02:00"
-    },
-    {
-      "id": 58020,
-      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
-      "category": "spielzeug",
-      "price": 4.0,
-      "priceBefore": 19.99,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:41:24+02:00"
     }
   ]
 }
