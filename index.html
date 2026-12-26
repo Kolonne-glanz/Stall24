@@ -1,132 +1,426 @@
-<!DOCTYPE html>
-<html lang="de">
+<!doctype html>
+<html lang="de" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>STALL24 Rabattfinder</title>
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-title" content="STALL24 Rabattfinder" />
+  <meta name="theme-color" content="#0052cc" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <link rel="manifest" href="manifest.json" />
   <style>
     :root {
-      --bg: #0b1120;
+      --bg: linear-gradient(180deg, #eff6ff 0%, #f8fafc 45%, #ffffff 100%);
+      --card: #ffffff;
+      --border: #dbeafe;
+      --text: #0f172a;
+      --muted: #475569;
+      --input-bg: #f8fafc;
+      --input-border: #cbd5e1;
+      --accent: #0052cc;
+      --accent-hover: #0d6efd;
+      --accent-soft: #e0edff;
+      --track: #dbeafe;
+      --shadow: 0 10px 30px rgba(0, 82, 204, 0.08);
+    }
+
+    [data-theme="dark"] {
+      --bg: linear-gradient(180deg, #0b1120 0%, #0f172a 100%);
       --card: #111827;
-      --input-bg: #1f2937;
-      --text: #f9fafb;
-      --muted: #9ca3af;
-      --border: #374151;
-      --accent: #f59e0b;
-      --accent-hover: #d97706;
+      --border: #1e3a8a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --input-bg: #0f172a;
+      --input-border: #334155;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent-soft: #1e293b;
+      --track: #1e3a8a;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      min-height: 100vh;
       background: var(--bg);
       color: var(--text);
-      min-height: 100vh;
+      padding: 16px;
       display: flex;
       justify-content: center;
-      padding: 20px 14px 40px;
+      align-items: flex-start;
+      transition: background 0.25s ease, color 0.25s ease;
     }
 
-    main {
+    .app {
       width: 100%;
-      max-width: 540px;
+      max-width: 480px;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 22px 18px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 20px;
+      margin-top: 8px;
+      transition: background 0.25s ease, border-color 0.25s ease;
     }
 
-    h1 {
-      font-size: 1.35rem;
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 82, 204, 0.15);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .title h1 {
+      font-size: 1.15rem;
       font-weight: 800;
-      letter-spacing: 0.02em;
-      margin-bottom: 4px;
+      color: var(--text);
+      line-height: 1.2;
     }
 
-    .subtitle {
-      font-size: 0.85rem;
+    .title span {
+      font-size: 0.78rem;
       color: var(--muted);
-      margin-bottom: 18px;
     }
 
-    .grid {
+    .theme-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--accent-soft);
+      color: var(--text);
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .theme-btn:active {
+      transform: scale(0.92);
+    }
+
+    /* Form */
+    .field {
+      margin-bottom: 16px;
+    }
+
+    label.field-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    select {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--input-border);
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="number"]:focus,
+    select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    }
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 10px;
     }
 
-    .field {
+    /* Dual Range Slider with STALL24 Logo Thumbs */
+    .discount-head {
       display: flex;
-      flex-direction: column;
-      gap: 5px;
-      margin-bottom: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
     }
 
-    .grid .field {
-      margin-bottom: 0;
+    .discount-badge {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
     }
 
-    label {
-      font-size: 0.8rem;
-      color: var(--muted);
-      font-weight: 600;
+    .range-slider {
+      position: relative;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
     }
 
-    input, select {
+    .slider-track {
+      position: absolute;
       width: 100%;
-      padding: 10px 12px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--track);
+      z-index: 1;
+    }
+
+    .slider-fill {
+      position: absolute;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      z-index: 1;
+    }
+
+    .range-slider input[type="range"] {
+      position: absolute;
+      width: 100%;
+      pointer-events: none;
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      margin: 0;
+      z-index: 2;
+    }
+
+    .range-slider input[type="range"]::-webkit-slider-thumb {
+      pointer-events: auto;
+      -webkit-appearance: none;
+      appearance: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      background-image: url("logo.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      border: 2px solid var(--accent);
+      box-shadow: 0 2px 8px rgba(0, 82, 204, 0.35);
+      cursor: grab;
+      transition: transform 0.15s ease;
+    }
+
+    .range-slider input[type="range"]::-webkit-slider-thumb:active {
+      cursor: grabbing;
+      transform: scale(1.12);
+    }
+
+    .range-slider input[type="range"]::-moz-range-thumb {
+      pointer-events: auto;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      background-image: url("logo.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      border: 2px solid var(--accent);
+      box-shadow: 0 2px 8px rgba(0, 82, 204, 0.35);
+      cursor: grab;
+    }
+
+    /* Quick Presets */
+    .presets {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .preset-btn {
+      padding: 8px 4px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 0.92rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
     }
 
-    input:focus, select:focus {
-      outline: none;
+    .preset-btn.active,
+    .preset-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
       border-color: var(--accent);
     }
 
+    /* Toggles */
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      margin-bottom: 10px;
+    }
+
+    .toggle-row:last-of-type {
+      margin-bottom: 18px;
+    }
+
+    .toggle-text strong {
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .toggle-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-slider {
+      position: absolute;
+      inset: 0;
+      cursor: pointer;
+      background-color: #94a3b8;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+
+    .switch-slider::before {
+      content: "";
+      position: absolute;
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+
+    .switch input:checked + .switch-slider {
+      background-color: var(--accent);
+    }
+
+    .switch input:checked + .switch-slider::before {
+      transform: translateX(22px);
+    }
+
+    /* Buttons */
     .btn-primary {
       width: 100%;
-      padding: 12px 14px;
+      padding: 14px;
       border: none;
-      border-radius: 12px;
+      border-radius: 14px;
       background: var(--accent);
-      color: #111827;
-      font-weight: 800;
-      font-size: 0.95rem;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
       cursor: pointer;
-      margin-top: 6px;
+      box-shadow: 0 6px 16px rgba(0, 82, 204, 0.25);
+      transition: background 0.15s ease, transform 0.1s ease;
     }
 
     .btn-primary:hover {
       background: var(--accent-hover);
     }
 
-    .footer-actions {
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-deals {
+      margin-top: 10px;
+      background: #ea580c;
+      box-shadow: 0 6px 16px rgba(234, 88, 12, 0.25);
+    }
+
+    .btn-deals:hover {
+      background: #c2410c;
+    }
+
+    .btn-secondary-row {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1fr 1fr 1fr;
       gap: 8px;
-      margin-top: 14px;
+      margin-top: 10px;
     }
 
     .btn-secondary {
-      padding: 9px 8px;
-      border-radius: 10px;
+      padding: 11px 6px;
+      border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -135,21 +429,7 @@
       border-color: var(--accent);
     }
 
-    .status {
-      min-height: 20px;
-      font-size: 0.78rem;
-      color: var(--accent);
-      margin-top: 8px;
-      text-align: center;
-    }
-
-    .footer-note {
-      margin-top: 10px;
-      font-size: 0.74rem;
-      color: var(--muted);
-      text-align: center;
-    }
-
+    /* Live Top-Deals (neu aus deals.json) */
     .live-deals {
       margin-top: 20px;
       padding-top: 16px;
@@ -211,153 +491,440 @@
       border-radius: 999px;
       white-space: nowrap;
     }
+
+    .footer-note {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0;
+      transition: all 0.25s ease;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>STALL24 Rabattfinder</h1>
-    <p class="subtitle">Such-Link mit Rabatt-Filter bauen &amp; Live Top-Deals prüfen</p>
+  <main class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-wrap">
+          <img src="logo.png" alt="STALL24 Logo" />
+        </div>
+        <div class="title">
+          <h1>STALL24 Rabattfinder</h1>
+          <span>Amazon Deep-Link Suche</span>
+        </div>
+      </div>
+      <button type="button" id="themeToggle" class="theme-btn" title="Dark / Light Mode">🌙</button>
+    </header>
 
-    <form id="dealForm">
+    <form id="finderForm">
       <div class="field">
-        <label for="query">Suchbegriff</label>
-        <input id="query" type="text" placeholder="z. B. Werkzeug, Akku, SSD" />
+        <label class="field-label" for="keyword">Stichwort (optional)</label>
+        <input id="keyword" type="text" placeholder="z. B. Werkzeug, Kopfhörer, Lego..." />
       </div>
 
-      <div class="grid">
+      <div class="grid-2">
         <div class="field">
-          <label for="minDiscount">Mindest-Rabatt (%)</label>
-          <select id="minDiscount">
-            <option value="10">ab 10 %</option>
-            <option value="20">ab 20 %</option>
-            <option value="30">ab 30 %</option>
-            <option value="50" selected>ab 50 %</option>
-            <option value="70">ab 70 %</option>
+          <label class="field-label" for="category">Kategorie</label>
+          <select id="category">
+            <option value="">Alle Kategorien</option>
+            <option value="aps">Angebote / Alle</option>
+            <option value="automotive">Auto &amp; Motorrad</option>
+            <option value="diy">Baumarkt</option>
+            <option value="electronics">Elektronik &amp; Foto</option>
+            <option value="computers">Computer &amp; Zubehör</option>
+            <option value="videogames">Games</option>
+            <option value="garden">Garten</option>
+            <option value="kitchen">Küche &amp; Haushalt</option>
+            <option value="sports">Sport &amp; Freizeit</option>
+            <option value="toys">Spielzeug</option>
+            <option value="fashion">Fashion</option>
+            <option value="grocery">Lebensmittel</option>
+            <option value="baby">Baby</option>
+            <option value="beauty">Beauty</option>
+            <option value="pets">Haustier</option>
+            <option value="office-products">Bürobedarf</option>
           </select>
         </div>
 
         <div class="field">
-          <label for="maxPrice">Max. Preis (€)</label>
-          <input id="maxPrice" type="number" step="0.01" placeholder="optional" />
+          <label class="field-label" for="domain">Amazon-Shop</label>
+          <select id="domain">
+            <option value="https://www.amazon.de/s">Deutschland (.de)</option>
+            <option value="https://www.amazon.fr/s">Frankreich (.fr)</option>
+            <option value="https://www.amazon.it/s">Italien (.it)</option>
+            <option value="https://www.amazon.es/s">Spanien (.es)</option>
+            <option value="https://www.amazon.nl/s">Niederlande (.nl)</option>
+            <option value="https://www.amazon.com.be/s">Belgien (.com.be)</option>
+            <option value="https://www.amazon.pl/s">Polen (.pl)</option>
+            <option value="https://www.amazon.se/s">Schweden (.se)</option>
+            <option value="https://www.amazon.co.uk/s">UK (.co.uk)</option>
+          </select>
         </div>
       </div>
 
-      <button type="submit" class="btn-primary">Deals öffnen</button>
+      <div class="field">
+        <div class="discount-head">
+          <label class="field-label" style="margin:0;">Rabatt-Bereich</label>
+          <span class="discount-badge" id="discountLabel">50% – 100%</span>
+        </div>
+        <div class="range-slider">
+          <div class="slider-track"></div>
+          <div class="slider-fill" id="sliderFill"></div>
+          <input id="minDiscount" type="range" min="0" max="95" step="5" value="50" />
+          <input id="maxDiscount" type="range" min="5" max="100" step="5" value="100" />
+        </div>
+        <div class="presets">
+          <button type="button" class="preset-btn active" data-min="50">50%+</button>
+          <button type="button" class="preset-btn" data-min="60">60%+</button>
+          <button type="button" class="preset-btn" data-min="70">70%+</button>
+          <button type="button" class="preset-btn" data-min="80">80%+</button>
+          <button type="button" class="preset-btn" data-min="90">90%+</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="field-label" for="minPrice">Min. Preis (€)</label>
+          <input id="minPrice" type="number" step="0.01" min="0" placeholder="z. B. 5" />
+        </div>
+        <div class="field">
+          <label class="field-label" for="maxPrice">Max. Preis (€)</label>
+          <input id="maxPrice" type="number" step="0.01" min="0" placeholder="z. B. 100" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="sort">Sortieren nach</label>
+        <select id="sort">
+          <option value="price-asc-rank">Preis: aufsteigend</option>
+          <option value="price-desc-rank">Preis: absteigend</option>
+          <option value="review-rank">Kundenbewertung</option>
+          <option value="date-desc-rank">Neuheiten</option>
+          <option value="exact-aware-popularity-rank">Bestseller</option>
+          <option value="relevanceblender">Empfohlen</option>
+        </select>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <strong>Nur Prime-Artikel</strong>
+          <span>Filtert auf schnelle Prime-Lieferung</span>
+        </div>
+        <label class="switch">
+          <input id="prime" type="checkbox" />
+          <span class="switch-slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <strong>Nur Angebote / Deals</strong>
+          <span>Nutzt Amazons Deal-Filter (ideal für .de)</span>
+        </div>
+        <label class="switch">
+          <input id="dealsOnly" type="checkbox" checked />
+          <span class="switch-slider"></span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn-primary">Bei Amazon suchen</button>
+      <button type="button" id="dealsBtn" class="btn-primary btn-deals">
+        Auf Angebote-Seite (/deals) filtern
+      </button>
+      <div class="btn-secondary-row">
+        <button type="button" id="copyBtn" class="btn-secondary">Link kopieren</button>
+        <button type="button" id="copyDealsBtn" class="btn-secondary">Deals kopieren</button>
+        <button type="button" id="resetBtn" class="btn-secondary">Zurücksetzen</button>
+      </div>
     </form>
-
-    <div class="footer-actions">
-      <button type="button" class="btn-secondary" id="copyLinkBtn">Link kopieren</button>
-      <button type="button" class="btn-secondary" id="copyDealsBtn">Deals kopieren</button>
-      <button type="button" class="btn-secondary" id="resetBtn">Zurücksetzen</button>
-    </div>
-
-    <div class="status" id="statusMsg"></div>
-    <p class="footer-note">Automatische Prüfung läuft über GitHub Actions (deals.json)</p>
 
     <section class="live-deals" id="liveDealsSection" hidden>
       <h2>Live Top-Deals <span id="dealsUpdated"></span></h2>
       <div id="liveDealsList"></div>
     </section>
+
+    <p class="footer-note">Alle Einstellungen werden nur lokal in deinem Browser gespeichert. Keine Werbung, kein Tracking.</p>
   </main>
 
+  <div id="toast" class="toast">Link kopiert!</div>
+
   <script>
-    const STORAGE_KEY = "stall24_rabattfinder_state";
+    const els = {
+      form: document.getElementById("finderForm"),
+      keyword: document.getElementById("keyword"),
+      category: document.getElementById("category"),
+      domain: document.getElementById("domain"),
+      minDiscount: document.getElementById("minDiscount"),
+      maxDiscount: document.getElementById("maxDiscount"),
+      discountLabel: document.getElementById("discountLabel"),
+      sliderFill: document.getElementById("sliderFill"),
+      minPrice: document.getElementById("minPrice"),
+      maxPrice: document.getElementById("maxPrice"),
+      sort: document.getElementById("sort"),
+      prime: document.getElementById("prime"),
+      dealsOnly: document.getElementById("dealsOnly"),
+      dealsBtn: document.getElementById("dealsBtn"),
+      copyBtn: document.getElementById("copyBtn"),
+      copyDealsBtn: document.getElementById("copyDealsBtn"),
+      resetBtn: document.getElementById("resetBtn"),
+      themeToggle: document.getElementById("themeToggle"),
+      toast: document.getElementById("toast"),
+      presets: document.querySelectorAll(".preset-btn"),
+      liveDealsSection: document.getElementById("liveDealsSection"),
+      liveDealsList: document.getElementById("liveDealsList"),
+      dealsUpdated: document.getElementById("dealsUpdated")
+    };
 
-    const queryEl = document.getElementById("query");
-    const minDiscountEl = document.getElementById("minDiscount");
-    const maxPriceEl = document.getElementById("maxPrice");
-    const statusEl = document.getElementById("statusMsg");
+    const STORAGE_PREFIX = "stall24_";
+    let toastTimer = null;
 
-    function getFormState() {
-      return {
-        query: queryEl.value.trim(),
-        minDiscount: Number(minDiscountEl.value || 50),
-        maxPrice: maxPriceEl.value ? Number(maxPriceEl.value) : null
-      };
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      els.themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
+      localStorage.setItem(STORAGE_PREFIX + "theme", theme);
     }
 
+    const savedTheme = localStorage.getItem(STORAGE_PREFIX + "theme") || "light";
+    applyTheme(savedTheme);
+
+    els.themeToggle.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+
+    function updateSliderUI() {
+      let minV = parseInt(els.minDiscount.value, 10);
+      let maxV = parseInt(els.maxDiscount.value, 10);
+      if (minV > maxV - 5) {
+        minV = maxV - 5;
+        els.minDiscount.value = minV;
+      }
+      if (maxV < minV + 5) {
+        maxV = minV + 5;
+        els.maxDiscount.value = maxV;
+      }
+      els.discountLabel.textContent = `${minV}% – ${maxV}%`;
+      els.sliderFill.style.left = `${minV}%`;
+      els.sliderFill.style.width = `${maxV - minV}%`;
+
+      els.presets.forEach(btn => {
+        btn.classList.toggle("active", parseInt(btn.dataset.min, 10) === minV && maxV === 100);
+      });
+    }
+
+    els.minDiscount.addEventListener("input", () => {
+      updateSliderUI();
+      saveState();
+    });
+    els.maxDiscount.addEventListener("input", () => {
+      updateSliderUI();
+      saveState();
+    });
+
+    els.presets.forEach(btn => {
+      btn.addEventListener("click", () => {
+        els.minDiscount.value = btn.dataset.min;
+        els.maxDiscount.value = 100;
+        updateSliderUI();
+        saveState();
+      });
+    });
+
+    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime", "dealsOnly"];
+
     function saveState() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(getFormState()));
+      fieldIds.forEach(id => {
+        const el = els[id];
+        localStorage.setItem(STORAGE_PREFIX + id, el.type === "checkbox" ? String(el.checked) : el.value);
+      });
     }
 
     function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return;
-        const s = JSON.parse(raw);
-        if (s.query) queryEl.value = s.query;
-        if (s.minDiscount) minDiscountEl.value = String(s.minDiscount);
-        if (s.maxPrice) maxPriceEl.value = String(s.maxPrice);
-      } catch {
-        // ignore invalid storage
+      fieldIds.forEach(id => {
+        const saved = localStorage.getItem(STORAGE_PREFIX + id);
+        if (saved === null) return;
+        const el = els[id];
+        if (el.type === "checkbox") el.checked = saved === "true";
+        else el.value = saved;
+      });
+      updateSliderUI();
+    }
+
+    fieldIds.forEach(id => {
+      const el = els[id];
+      el.addEventListener("change", saveState);
+      if (el.type === "text" || el.type === "number") {
+        el.addEventListener("input", saveState);
       }
+    });
+
+    function showToast(msg) {
+      els.toast.textContent = msg;
+      els.toast.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => els.toast.classList.remove("show"), 2000);
+    }
+
+    function buildUrl() {
+      const params = new URLSearchParams();
+      const q = els.keyword.value.trim();
+      if (q) params.set("k", q);
+      if (els.category.value) params.set("i", els.category.value);
+      if (els.sort.value) params.set("s", els.sort.value);
+
+      const minD = parseInt(els.minDiscount.value, 10);
+      const maxD = parseInt(els.maxDiscount.value, 10);
+      if (minD > 0 || maxD < 100) {
+        params.set("pct-off", `${minD}-${maxD}`);
+      }
+
+      const rh = [];
+      if (els.dealsOnly.checked) rh.push("p_n_deal_type:26902994031");
+      if (els.prime.checked) rh.push("p_85:2470955031");
+
+      let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value) * 100) : "";
+      let maxP = els.maxPrice.value !== "" ? Math.round(parseFloat(els.maxPrice.value) * 100) : "";
+
+      if (minP !== "" && maxP !== "" && minP > maxP) {
+        const tmpVal = els.minPrice.value;
+        els.minPrice.value = els.maxPrice.value;
+        els.maxPrice.value = tmpVal;
+        [minP, maxP] = [maxP, minP];
+        saveState();
+        showToast("Min- und Max-Preis getauscht");
+      }
+
+      if (minP !== "" || maxP !== "") {
+        rh.push(`p_36:${minP}-${maxP}`);
+      }
+
+      if (rh.length) params.set("rh", rh.join(","));
+      return `${els.domain.value}?${params.toString()}`;
     }
 
     function buildDealsUrl() {
-      const state = getFormState();
-      const widgetPayload = {
-        minDiscount: state.minDiscount,
-        maxPrice: state.maxPrice
+      const base = els.domain.value.replace(/\/s$/, "/deals");
+      const minD = parseInt(els.minDiscount.value, 10);
+      const maxD = parseInt(els.maxDiscount.value, 10);
+
+      const rangeFilters = {
+        percentOff: { min: minD, max: maxD }
       };
-      const params = new URLSearchParams();
-      if (state.query) params.set("k", state.query);
-      params.set("discounts-widget", JSON.stringify(widgetPayload));
-      return `https://www.amazon.de/s?${params.toString()}`;
+
+      let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value)) : null;
+      let maxP = els.maxPrice.value !== "" ? Math.round(parseFloat(els.maxPrice.value)) : null;
+
+      if (minP !== null && maxP !== null && minP > maxP) {
+        const tmpVal = els.minPrice.value;
+        els.minPrice.value = els.maxPrice.value;
+        els.maxPrice.value = tmpVal;
+        [minP, maxP] = [maxP, minP];
+        saveState();
+        showToast("Min- und Max-Preis getauscht");
+      }
+
+      if (minP !== null || maxP !== null) {
+        rangeFilters.price = {};
+        if (minP !== null) rangeFilters.price.min = minP;
+        if (maxP !== null) rangeFilters.price.max = maxP;
+      }
+
+      const widgetObj = {
+        state: {
+          rangeRefinementFilters: rangeFilters
+        },
+        version: 1
+      };
+
+      const encoded = encodeURIComponent(JSON.stringify(JSON.stringify(widgetObj)));
+      return `${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`;
     }
 
-    function setStatus(text) {
-      statusEl.textContent = text;
-      clearTimeout(setStatus._t);
-      setStatus._t = setTimeout(() => { statusEl.textContent = ""; }, 2600);
-    }
-
-    document.getElementById("dealForm").addEventListener("submit", (e) => {
+    els.form.addEventListener("submit", (e) => {
       e.preventDefault();
+      saveState();
+      window.open(buildUrl(), "_blank", "noopener,noreferrer");
+    });
+
+    els.dealsBtn.addEventListener("click", () => {
       saveState();
       window.open(buildDealsUrl(), "_blank", "noopener,noreferrer");
     });
 
-    document.getElementById("copyLinkBtn").addEventListener("click", async () => {
-      saveState();
-      await navigator.clipboard.writeText(buildDealsUrl());
-      setStatus("Such-Link kopiert");
-    });
-
-    document.getElementById("copyDealsBtn").addEventListener("click", async () => {
+    els.copyBtn.addEventListener("click", async () => {
       try {
-        const res = await fetch("deals.json?t=" + Date.now());
-        const data = await res.json();
-        const text = (data.deals || [])
-          .map(d => `${d.name} (-${d.discount}%) -> ${d.url}`)
-          .join("\n") || "Keine Live-Deals vorhanden.";
-        await navigator.clipboard.writeText(text);
-        setStatus("Live-Deals kopiert");
+        await navigator.clipboard.writeText(buildUrl());
+        showToast("Link kopiert!");
       } catch {
-        setStatus("deals.json noch nicht verfügbar");
+        showToast("Kopieren fehlgeschlagen");
       }
     });
 
-    document.getElementById("resetBtn").addEventListener("click", () => {
-      localStorage.removeItem(STORAGE_KEY);
-      queryEl.value = "";
-      minDiscountEl.value = "50";
-      maxPriceEl.value = "";
-      setStatus("Zurückgesetzt");
+    els.copyDealsBtn.addEventListener("click", async () => {
+      try {
+        const res = await fetch("deals.json?t=" + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (data.deals && data.deals.length) {
+            const text = data.deals.map(d => `${d.name} (-${d.discount}%) -> ${d.url}`).join("\n");
+            await navigator.clipboard.writeText(text);
+            showToast("Live-Deals kopiert!");
+            return;
+          }
+        }
+        await navigator.clipboard.writeText(buildDealsUrl());
+        showToast("Deals-Link kopiert!");
+      } catch {
+        showToast("Kopieren fehlgeschlagen");
+      }
+    });
+
+    els.resetBtn.addEventListener("click", () => {
+      els.keyword.value = "";
+      els.category.value = "";
+      els.domain.value = "https://www.amazon.de/s";
+      els.minDiscount.value = 50;
+      els.maxDiscount.value = 100;
+      els.minPrice.value = "";
+      els.maxPrice.value = "";
+      els.sort.value = "price-asc-rank";
+      els.prime.checked = false;
+      els.dealsOnly.checked = true;
+      updateSliderUI();
+      saveState();
+      showToast("Zurückgesetzt");
     });
 
     async function loadLiveDeals() {
-      const section = document.getElementById("liveDealsSection");
-      const list = document.getElementById("liveDealsList");
-      const updated = document.getElementById("dealsUpdated");
-
       try {
         const res = await fetch("deals.json?t=" + Date.now());
         if (!res.ok) return;
         const data = await res.json();
         if (!data.deals || data.deals.length === 0) return;
 
-        updated.textContent = data.updated ? `Stand: ${data.updated}` : "";
-        list.innerHTML = data.deals.map(d => `
+        els.dealsUpdated.textContent = data.updated ? `Stand: ${data.updated}` : "";
+        els.liveDealsList.innerHTML = data.deals.map(d => `
           <a class="deal-card" href="${d.url}" target="_blank" rel="noopener noreferrer">
             <div class="deal-info">
               <strong>${d.name}</strong>
@@ -367,7 +934,7 @@
           </a>
         `).join("");
 
-        section.hidden = false;
+        els.liveDealsSection.hidden = false;
       } catch {
         // deals.json noch leer oder nicht erreichbar
       }
