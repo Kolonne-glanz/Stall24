@@ -749,6 +749,7 @@
       computers: "340844031"
     };
     const BOOK_EXCLUDE_QUERY = "-buch -bücher -kindle -hörbuch -taschenbuch -ebook";
+    const AUTO_REFRESH_MS = 5 * 60 * 1000;
     let toastTimer = null;
 
     function applyTheme(theme) {
@@ -967,7 +968,7 @@
 
     els.copyDealsBtn.addEventListener("click", async () => {
       try {
-        const res = await fetch("deals.json?t=" + Date.now());
+        const res = await fetch("deals.json?t=" + Date.now(), { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
           if (data.deals && data.deals.length) {
@@ -1003,7 +1004,7 @@
 
     async function loadLiveDeals() {
       try {
-        const res = await fetch("deals.json?t=" + Date.now());
+        const res = await fetch("deals.json?t=" + Date.now(), { cache: "no-store" });
         if (!res.ok) return;
         const data = await res.json();
         if (!data.deals || data.deals.length === 0) return;
@@ -1043,6 +1044,13 @@
 
     loadState();
     loadLiveDeals();
+
+    setInterval(loadLiveDeals, AUTO_REFRESH_MS);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") {
+        loadLiveDeals();
+      }
+    });
   </script>
 </body>
 </html>
