@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-26T23:45:37.379241+00:00",
+  "updated_at": "2026-12-26T23:50:37.924549+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310891,
+      "name": "GIGABYTE B840M D2H Mainboard – AMD Ryzen 9000 CPUs, 5+2+2 Phasen VRM, bis zu 7600 MHz DDR5, 1xPCIe 4.0 + 1xPCIe 3.0 M.2, 2.5GbE LAN, USB 3.2 Gen 1",
+      "category": "elektronik",
+      "price": 64.47,
+      "priceBefore": 84.63,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51j8l3wP63L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa2f5aaf61b99278?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:49:44+02:00"
+    },
+    {
+      "id": 302682,
+      "name": "Spear & Jackson 4550DF Edelstahl-Grabegabel mit Hartholz-Y-Griff | 4 spiegelpolierte Edelstahlzinken, einteiliger Hartholzstiel, zum Umgraben & Bodenlockern, Tr",
+      "category": "garten",
+      "price": 22.65,
+      "priceBefore": 30.03,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31mzrH7YyyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e11b9bb29ce11127?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T00:47:59+02:00"
+    },
     {
       "id": 160727,
       "name": "eufyCam C35, Überwachungskamera Außen, Solarpanel-kompatibel, ohne Abo | Farbnachtsicht, IP67 wetterfest, Lokaler Speicher, Magnetische Halterung, Schwarz",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/356814bf7d6d6fbf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:34:44+02:00"
-    },
-    {
-      "id": 310771,
-      "name": "Landora®: Baby- / Kinder-Badebekleidung kurzärmliges UV-Schutz 2er Set in Marine, Größe 98/104",
-      "category": "mode",
-      "price": 19.9,
-      "priceBefore": 32.9,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41GVSgFB2UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db8a349811070044?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:33:09+02:00"
-    },
-    {
-      "id": 11312,
-      "name": "MOVA LiDAX Ultra 1200 Mähroboter ohne Begrenzungskabel, 3D-LiDAR&KI Vision | Empfohlen für 1200 m², ohne RTK, automatische Kartenerstellung, 5 cm Kantenschnitt,",
-      "category": "werkzeug",
-      "price": 739.99,
-      "priceBefore": 0.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41UKEYlF9QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81da16c57c8c8100?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:30:59+02:00"
     }
   ]
 }
