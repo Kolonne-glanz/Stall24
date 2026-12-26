@@ -21,6 +21,11 @@ HEADERS = {
     "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
+AMAZON_URL_RE = re.compile(
+    r"https?://(?:www\.)?(?:amazon\.[a-z.]+|amzn\.to|amzn\.eu)/[^\s\"'<>)]+",
+    re.IGNORECASE,
+)
+
 
 def load_previous_deals() -> dict:
     if not os.path.exists(DEALS_FILE):
@@ -91,6 +96,26 @@ def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", unescaped).strip()
 
 
+def extract_direct_url(rss_link: str, raw_description: str) -> str:
+    if "amazon." in rss_link.lower() or "amzn." in rss_link.lower():
+        candidate = rss_link
+    else:
+        match = AMAZON_URL_RE.search(html.unescape(raw_description or ""))
+        candidate = match.group(0) if match else rss_link
+
+    if "amzn.to/" in candidate.lower() or "amzn.eu/" in candidate.lower():
+        try:
+            req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                final_url = resp.geturl()
+                if "amazon." in final_url.lower():
+                    return final_url
+        except Exception:
+            pass
+
+    return candidate
+
+
 def main():
     previous = load_previous_deals()
     previous_deals = previous.get("deals") or []
@@ -110,8 +135,9 @@ def main():
     batch_urls = set()
 
     for source_url, item in feed_items:
+        raw_desc = item.findtext("description") or ""
         title = clean_text(item.findtext("title") or "")
-        desc = clean_text(item.findtext("description") or "")
+        desc = clean_text(raw_desc)
         link = (item.findtext("link") or "").strip()
         if not title or not link or link in batch_urls:
             continue
@@ -119,12 +145,12 @@ def main():
 
         combined = f"{title} {desc}"
         price, discount = parse_price_and_discount(combined)
-        is_amazon = "amazon" in combined.lower() or "amazon" in link.lower()
+        resolved_url = extract_direct_url(link, raw_desc)
+        is_amazon = "amazon" in combined.lower() or "amazon" in resolved_url.lower()
 
         if ONLY_AMAZON and not is_amazon:
             continue
 
-        # Deals ohne Prozentangabe nicht komplett verwerfen, wenn es Amazon- oder Preis-Treffer sind
         if discount > 0 and discount < MIN_DISCOUNT:
             continue
         if discount == 0 and not is_amazon and price is None:
@@ -134,13 +160,12 @@ def main():
             "name": title,
             "price": price if price is not None else 0.0,
             "discount": discount,
-            "url": link,
+            "url": resolved_url,
             "source": source_url,
             "updated": now,
         })
-        print(f"[TREFFER] -{discount}% | {price} EUR | {title}")
+        print(f"[TREFFER] -{discount}% | {price} EUR | {title} -> {resolved_url} ({source_url})")
 
-    # Sortierung: höchste bekannte Rabatte zuerst, danach Amazon-Deals
     found_deals.sort(
         key=lambda d: (
             d["discount"],
