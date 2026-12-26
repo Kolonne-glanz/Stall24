@@ -429,7 +429,7 @@
       border-color: var(--accent);
     }
 
-    /* Live Top-Deals (neu aus deals.json) */
+    /* Live Top-Deals (aus deals.json) */
     .live-deals {
       margin-top: 20px;
       padding-top: 16px;
@@ -697,6 +697,9 @@
     };
 
     const STORAGE_PREFIX = "stall24_";
+    const DEALS_DEPARTMENT_IDS = {
+      computers: "340844031"
+    };
     let toastTimer = null;
 
     function applyTheme(theme) {
@@ -850,10 +853,19 @@
         if (maxP !== null) rangeFilters.price.max = maxP;
       }
 
+      const stateObj = {
+        rangeRefinementFilters: rangeFilters
+      };
+
+      const deptId = DEALS_DEPARTMENT_IDS[els.category.value];
+      if (deptId) {
+        stateObj.refinementFilters = {
+          departments: [deptId]
+        };
+      }
+
       const widgetObj = {
-        state: {
-          rangeRefinementFilters: rangeFilters
-        },
+        state: stateObj,
         version: 1
       };
 
