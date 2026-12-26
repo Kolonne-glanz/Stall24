@@ -409,18 +409,18 @@
 
     .btn-secondary-row {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
       margin-top: 10px;
     }
 
     .btn-secondary {
-      padding: 11px;
+      padding: 11px 6px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 0.88rem;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -591,6 +591,7 @@
       </button>
       <div class="btn-secondary-row">
         <button type="button" id="copyBtn" class="btn-secondary">Link kopieren</button>
+        <button type="button" id="copyDealsBtn" class="btn-secondary">Deals kopieren</button>
         <button type="button" id="resetBtn" class="btn-secondary">Zurücksetzen</button>
       </div>
     </form>
@@ -617,6 +618,7 @@
       dealsOnly: document.getElementById("dealsOnly"),
       dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
+      copyDealsBtn: document.getElementById("copyDealsBtn"),
       resetBtn: document.getElementById("resetBtn"),
       themeToggle: document.getElementById("themeToggle"),
       toast: document.getElementById("toast"),
@@ -754,17 +756,37 @@
       return `${els.domain.value}?${params.toString()}`;
     }
 
-    // Build Amazon /deals URL with exact percentOff widget JSON
+    // Build Amazon /deals URL with exact percentOff (+ optional price) widget JSON
     function buildDealsUrl() {
       const base = els.domain.value.replace(/\/s$/, "/deals");
       const minD = parseInt(els.minDiscount.value, 10);
       const maxD = parseInt(els.maxDiscount.value, 10);
 
+      const rangeFilters = {
+        percentOff: { min: minD, max: maxD }
+      };
+
+      let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value)) : null;
+      let maxP = els.maxPrice.value !== "" ? Math.round(parseFloat(els.maxPrice.value)) : null;
+
+      if (minP !== null && maxP !== null && minP > maxP) {
+        const tmpVal = els.minPrice.value;
+        els.minPrice.value = els.maxPrice.value;
+        els.maxPrice.value = tmpVal;
+        [minP, maxP] = [maxP, minP];
+        saveState();
+        showToast("Min- und Max-Preis getauscht");
+      }
+
+      if (minP !== null || maxP !== null) {
+        rangeFilters.price = {};
+        if (minP !== null) rangeFilters.price.min = minP;
+        if (maxP !== null) rangeFilters.price.max = maxP;
+      }
+
       const widgetObj = {
         state: {
-          rangeRefinementFilters: {
-            percentOff: { min: minD, max: maxD }
-          }
+          rangeRefinementFilters: rangeFilters
         },
         version: 1
       };
@@ -788,6 +810,15 @@
       try {
         await navigator.clipboard.writeText(buildUrl());
         showToast("Link kopiert!");
+      } catch {
+        showToast("Kopieren fehlgeschlagen");
+      }
+    });
+
+    els.copyDealsBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(buildDealsUrl());
+        showToast("Deals-Link kopiert!");
       } catch {
         showToast("Kopieren fehlgeschlagen");
       }
