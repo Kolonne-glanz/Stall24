@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T14:34:29.808444+00:00",
+  "updated_at": "2026-12-27T14:36:23.426810+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311945,
+      "name": "LEGO Star Wars SMART Play Bundle: Luke’s Red Five X-Wing All-In-One Set 75423 & Mos Eisley Cantina Compatible Set 75425 - Interactive Toys - Gifts for 8+ Year O",
+      "category": "spielzeug",
+      "price": 109.78,
+      "priceBefore": 169.98,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41gG0YylvhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c2363f04ef4a9ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:36:19+02:00"
+    },
+    {
+      "id": 228965,
+      "name": "Fixwal Glasvasen für Blumen, 36 Stück, Knospenvasen, Tafelaufsätze, Mini-Vasen, Vorteilspack, rustikale Hochzeitsdekoration, Vintage-Look, Heimtischdekoration, ",
+      "category": "haushalt",
+      "price": 34.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51vT0dWMolL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f771aadfa1c40f40?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:36:14+02:00"
+    },
+    {
+      "id": 295120,
+      "name": "The Outer Worlds 2 – Premium Edition –PlayStation 5 [Disc + Code in der Spieleverpackung]",
+      "category": "medien",
+      "price": 48.37,
+      "priceBefore": 99.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/51x3-xAgSnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/671754bb54d1a74e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:35:39+02:00"
+    },
+    {
+      "id": 311942,
+      "name": "Battlefield 6 Phantom Edition PCWin | Download Code EA App | Deutsch Phantom | PC Code - EA App",
+      "category": "medien",
+      "price": 49.99,
+      "priceBefore": 99.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/5175Yz+VHeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/956df28ffe6b047d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:35:14+02:00"
+    },
+    {
+      "id": 311941,
+      "name": "PowerA Verbesserter kabelgebundener Controller für Nintendo Switch - Meerschaumgrün, Gamepad, Game-Controller, kabelgebundener Controller, offiziell lizenziert",
+      "category": "medien",
+      "price": 15.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31Du4+aZceL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a80f8f09ba14f899?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:34:44+02:00"
+    },
     {
       "id": 228445,
       "name": "ROMMELSBACHER Waffel Automat WA 1250, für 2 Herzwaffeln, je 16 cm, Ø Antihaftbeschichtung, Backampel, stufenlos regelbar, 1250 Watt, schwarz/silber",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/91e367513c0b27a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:28:44+02:00"
-    },
-    {
-      "id": 190665,
-      "name": "Yankee Candle Duftkerze im Glas (groß) | Lavender Vanilla | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
-      "category": "haushalt",
-      "price": 22.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51J-Uw8i4UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/819bf14633bd142d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:27:49+02:00"
-    },
-    {
-      "id": 308259,
-      "name": "Crocs Peanuts Classic Clog, Mehrfarbig, Kleinkind, EU 22-23 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu r",
-      "category": "mode",
-      "price": 19.8,
-      "priceBefore": 49.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31k0OfjJz7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d825d72cd5d443e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:27:09+02:00"
-    },
-    {
-      "id": 291428,
-      "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
-      "category": "spielzeug",
-      "price": 79.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51SE+1TZ6EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bec1fddce748532?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:26:34+02:00"
-    },
-    {
-      "id": 153799,
-      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
-      "category": "lebensmittel",
-      "price": 18.38,
-      "priceBefore": 39.96,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:25:44+02:00"
-    },
-    {
-      "id": 311822,
-      "name": "ONLY Onlelisa Raincoat Otw Noos",
-      "category": "mode",
-      "price": 32.99,
-      "priceBefore": 49.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31dA00Z4P9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/856e0d1ebdac97ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:25:44+02:00"
     }
   ]
 }
