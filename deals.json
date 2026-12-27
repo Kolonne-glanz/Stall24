@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T18:18:23.650250+00:00",
+  "updated_at": "2026-12-27T18:20:37.929618+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 86126,
+      "name": "deuter Schmusebär Kinderrucksack (8 L)",
+      "category": "sonstiges",
+      "price": 32.36,
+      "priceBefore": 45.0,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41EYGugTcHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee2ad75a998b12fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:19+02:00"
+    },
+    {
+      "id": 312361,
+      "name": "Superfit Baby Jungen HUSKY1 warm gefütterte Gore-Tex Schneestiefel, SCHWARZ/GELB 0020, 19",
+      "category": "mode",
+      "price": 41.22,
+      "priceBefore": 69.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31o++G1Wg6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5258018f93cc303d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:04+02:00"
+    },
+    {
+      "id": 139663,
+      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
+      "category": "sonstiges",
+      "price": 9.86,
+      "priceBefore": 20.0,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:19:49+02:00"
+    },
+    {
+      "id": 144854,
+      "name": "VACTechPro Akku Staubsauger kabellos F02 mit 35KPa Saugkraft | Kabelloser Staubsauger mit abnehmbarem Akku,bis zu 35min Laufzeit,6 in 1 Akkustaubsauger Tierhaar",
+      "category": "haushalt",
+      "price": 92.24,
+      "priceBefore": 139.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41+XWn82EgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa976d7e39b1fa00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:19:44+02:00"
+    },
+    {
+      "id": 312358,
+      "name": "Simba 105733041 - Evi Love Puppy Love, mit DREI Babyhunden, mit Hundekorb und Zubehör, Ankleidepuppe, 12cm, für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 9.32,
+      "priceBefore": 13.51,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51IrMGDfSgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0140813ab0ad7d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:19:39+02:00"
+    },
+    {
+      "id": 6009,
+      "name": "Amazon Fire TV Stick HD (neueste Generation) | Starte Streaming mit schnellem HD, Mühelose Einrichtung, Free- und Live-TV, Finde Serien schneller mit Alexa+",
+      "category": "elektronik",
+      "price": 21.99,
+      "priceBefore": 64.99,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/404cd2f78a715b41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:18:49+02:00"
+    },
     {
       "id": 312356,
       "name": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Schwarz (Black/Bright White), 39",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c314df755b476669?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:15:44+02:00"
-    },
-    {
-      "id": 312242,
-      "name": "SwissWell Winterjacke Jungen mädchen Steppjacke mit Kapuze | Wasserabweisende Herbst- und Winterjacke für Jungen und Mädchen mit Fellfutter für Kinder von 6 bis",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 45.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41wi9vLyAHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1320abc83cd16760?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:15:09+02:00"
-    },
-    {
-      "id": 269736,
-      "name": "Jako - J-MS Nick EV",
-      "category": "mode",
-      "price": 22.99,
-      "priceBefore": 34.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/416omkzjmgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1434768a37c5f67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:13:44+02:00"
-    },
-    {
-      "id": 305553,
-      "name": "Walking Pad, 12 HIIT Programes Laufband für Zuhause mit 9% Steigung | Leises Laufband 1-10KM/H 2.5HP Bürstenloser Motor, Doppelter Stoßdämpfung Bis 150kg, LED-A",
-      "category": "sonstiges",
-      "price": 159.98,
-      "priceBefore": 259.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41mbrgokNVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10c2a63835400221?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:13:34+02:00"
-    },
-    {
-      "id": 312239,
-      "name": "KOSMOS EXIT - Das Spiel: Das geheime Labor | Level: Fortgeschrittene, EXIT Game für 1 bis 4 Spieler ab 12 Jahre, Escape Room Spiel für zu Hause, Rätsel für Erwa",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51e1ULS9TkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd44b97c9d3fb924?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:12:49+02:00"
-    },
-    {
-      "id": 312238,
-      "name": "Armani - ARMANI CODE FEMME edp vaporizador 50 ml",
-      "category": "drogerie",
-      "price": 80.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31qxTRr+FML._SL500_.jpg",
-      "url": "https://s.pirat.deals/facf41f9945174c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:12:39+02:00"
-    },
-    {
-      "id": 268638,
-      "name": "TOCOL für iPhone 13 Hülle, Kompatibel mit MagSafe, Alpengrün | Vollständiger Kameraschutz Handyhülle, Eingebauter Magnetring Case, Militärschutz Stoßfest Kratzf",
-      "category": "elektronik",
-      "price": 13.59,
-      "priceBefore": 15.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41TaULtiNRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a0e7e3003a6d9fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:10:54+02:00"
     }
   ]
 }
