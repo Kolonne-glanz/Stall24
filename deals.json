@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:40:49.448667+00:00",
+  "updated_at": "2026-12-27T08:42:29.021550+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 272829,
+      "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
+      "category": "haushalt",
+      "price": 125.0,
+      "priceBefore": 189.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41D0OHQQNvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9e46c768ed91f9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:41:19+02:00"
+    },
+    {
+      "id": 310352,
+      "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
+      "category": "mode",
+      "price": 19.96,
+      "priceBefore": 49.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31UNU9LE-DS._SL500_.jpg",
+      "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:41:04+02:00"
+    },
+    {
+      "id": 311319,
+      "name": "E&G Klasse 50 Weihnachtskarten mit 50 dunkelblauen Umschlägen, Goldene Festtagsnacht, A6 Klappkarten, Blau Gold, 270 g/m² Chromokarton",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51T6me-37zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9f7de0dd8dd0c5d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:40:59+02:00"
+    },
     {
       "id": 311318,
       "name": "AUYAO Bademantel Herren Damen, Leichter Bademantel Waffelpique (Grau-XL) | Hautfreundlich und Super Saugstark Morgenmantel, Mit Gürtel und Taschen, Schnelltrock",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/b149c74d8aed7c11?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:46:34+02:00"
-    },
-    {
-      "id": 311201,
-      "name": "HABA Showdown Langfinger auf flinken Pfoten, Sammelspiel, ab 10 Jahren für 2-4 Spieler",
-      "category": "spielzeug",
-      "price": 18.24,
-      "priceBefore": 24.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/513YvvXVcAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/60f144fba2b2b6dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:45:39+02:00"
-    },
-    {
-      "id": 308737,
-      "name": "SANODESK Höhenverstellbarer Schreibtisch elektrisch 110x54 cm | mit einteiliger Tischplatte, kompakter Computertisch für Homeoffice, ergonomischer Sitz-Steh-Sch",
-      "category": "haushalt",
-      "price": 64.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41lmSFRxkhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fa70550ac65d1af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:43:44+02:00"
-    },
-    {
-      "id": 290642,
-      "name": "BOSS Tempesto",
-      "category": "mode",
-      "price": 53.95,
-      "priceBefore": 79.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/219eK84R82L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d367202acf9434bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:43:39+02:00"
     }
   ]
 }
