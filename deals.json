@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T01:22:24.918612+00:00",
+  "updated_at": "2026-12-27T01:26:35.918566+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310954,
+      "name": "Blackview PlayPop 8 Spielekonsole für Fernseher, Spielkonsolen für Kinder | 176°-Ultraweitwinkel-Kamera, Bewegungsspiele ab 3 Jahre, Eltern-Kind-Interaktion, Ge",
+      "category": "spielzeug",
+      "price": 269.99,
+      "priceBefore": 399.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51gKQcBswfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e32f3b2c6814249?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:24:29+02:00"
+    },
+    {
+      "id": 81476,
+      "name": "Lenovo Folio-Hülle für Idea Tab (Polyurethan + Polycarbonat, Stoßschutz, integrierter Stifthalter, wandelbarer Ständer) - Mondgrau",
+      "category": "elektronik",
+      "price": 15.0,
+      "priceBefore": 20.99,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/21Ua9XedeUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4766fa280ddc0a16?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:24:14+02:00"
+    },
+    {
+      "id": 147510,
+      "name": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und Noise-Cancelling, Bluetooth-Over-Ear-Kopfhörer, Audiophile Kopfhörer, On-Ear-Kopfhörer mit Noise-Cancelli",
+      "category": "elektronik",
+      "price": 166.0,
+      "priceBefore": 249.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31ow3g+2HjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/671a82dc1cb4e2cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:23:34+02:00"
+    },
     {
       "id": 309265,
       "name": "Occulto Herren Radtrikot (Modell: Milano), Fahrradtrikot, Rennrad Trikot, Fahrrad Trikot Schwarz L",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/6e9f3092a0deee1b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:17:19+02:00"
-    },
-    {
-      "id": 73442,
-      "name": "Arcweg Badehose Herren Eng Kurz Badeshorts mit Tunnelzug Schwimmhose Wassersport Kurze Hose UV Schutz Jungen Schwimmwear Schulschwimmen Orange L（EU",
-      "category": "mode",
-      "price": 16.14,
-      "priceBefore": 25.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41Gye8fCnWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5f120754492cedd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:16:39+02:00"
-    },
-    {
-      "id": 303503,
-      "name": "Vibbang Projektor Weihnachten Innen, Rotierender Weihnachtsprojektor USB | Dynamische Rentier, Santa & Lebkuchenhaus Muster, zauberhafte Atmosphäre, tolles Gesc",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/61sIN8NxNxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/faccd7013bb90e4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:15:04+02:00"
-    },
-    {
-      "id": 194684,
-      "name": "Philips Multigroom Series 1000 Besonders präziser Bartstyler (Modell MG1100/16)",
-      "category": "drogerie",
-      "price": 17.98,
-      "priceBefore": 26.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/417iXsbALeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc33c6775770160c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:14:24+02:00"
     }
   ]
 }
