@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:02:32.666694+00:00",
+  "updated_at": "2026-12-27T05:04:21.291578+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:03:54+02:00"
+    },
     {
       "id": 4425,
       "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8033c830ef249aa3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:27:34+02:00"
-    },
-    {
-      "id": 9185,
-      "name": "X-Sense Smarter Rauchmelder WLAN mit Sprachausgabe und 17 Standorten, Feuermelder, Rauchmelder vernetzt, 33 mm, SBS50 Basisstation erforderlich, XS0B-MR, 1 Stüc",
-      "category": "werkzeug",
-      "price": 23.98,
-      "priceBefore": 29.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51JVo2azUCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb3414dc7be329b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:26:19+02:00"
     }
   ]
 }
