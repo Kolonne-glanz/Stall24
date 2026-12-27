@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T07:44:21.884635+00:00",
+  "updated_at": "2026-12-27T07:46:24.652290+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311201,
+      "name": "HABA Showdown Langfinger auf flinken Pfoten, Sammelspiel, ab 10 Jahren für 2-4 Spieler",
+      "category": "spielzeug",
+      "price": 18.24,
+      "priceBefore": 24.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/513YvvXVcAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/60f144fba2b2b6dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:45:39+02:00"
+    },
     {
       "id": 308737,
       "name": "SANODESK Höhenverstellbarer Schreibtisch elektrisch 110x54 cm | mit einteiliger Tischplatte, kompakter Computertisch für Homeoffice, ergonomischer Sitz-Steh-Sch",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/43a11c8d2d4c94c4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:10:34+02:00"
-    },
-    {
-      "id": 309984,
-      "name": "ecooe 1000ml Silberne Teekanne aus Glas Borosilikat Glas Teebereiter mit Abnehmbare 18/8 Edelstahl-Sieb Rostfrei Hitzebeständig für Schwarzen Tee Grüner",
-      "category": "haushalt",
-      "price": 16.59,
-      "priceBefore": 24.88,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/519vE3wlWdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc91bbcabc124059?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:06:54+02:00"
     }
   ]
 }
