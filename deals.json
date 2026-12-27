@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T00:24:23.899387+00:00",
+  "updated_at": "2026-12-27T00:26:22.345062+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 9185,
+      "name": "X-Sense Smarter Rauchmelder WLAN mit Sprachausgabe und 17 Standorten, Feuermelder, Rauchmelder vernetzt, 33 mm, SBS50 Basisstation erforderlich, XS0B-MR, 1 Stüc",
+      "category": "werkzeug",
+      "price": 23.98,
+      "priceBefore": 29.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51JVo2azUCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb3414dc7be329b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:26:19+02:00"
+    },
+    {
+      "id": 310918,
+      "name": "Calvin Klein Damen 3er Pack Slips Bikini Form Baumwolle mit Stretch, Mehrfarbig (Black/White/Grey Heather), 3XL",
+      "category": "mode",
+      "price": 32.67,
+      "priceBefore": 44.9,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41aWfglhawL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6289039eb918c4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:25:09+02:00"
+    },
     {
       "id": 310917,
       "name": "RYOBI HEPA Ersatzfilter für RSV18 / RSV18X-0 / RSV18BL - RAVACHF",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c20856362ce83ef1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:56:34+02:00"
-    },
-    {
-      "id": 310799,
-      "name": "SATECHI Kopfhörerständer 2-in-1 mit Kabellosem Ladegerät | 7,5W iPhone-Laden, 5W USB-C-Ausgang, gummierter Griff und Kabelhaken, für iPhone Duo/18-12 Serie & Ai",
-      "category": "elektronik",
-      "price": 53.99,
-      "priceBefore": 89.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/414-3yhCZbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcb58fb4d2172c59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:56:24+02:00"
-    },
-    {
-      "id": 206240,
-      "name": "uncover by Schiesser - Nightwear - Schlafanzug (44 Pflaume) | Zweiteilig - Nachtwäsche - Nightwear",
-      "category": "mode",
-      "price": 27.05,
-      "priceBefore": 44.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31tQwCQM+BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ff0e6504d9cb634?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:56:24+02:00"
     }
   ]
 }
