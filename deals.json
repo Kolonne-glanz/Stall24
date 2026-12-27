@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T20:28:23.358340+00:00",
+  "updated_at": "2026-12-27T20:30:54.009288+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 696,
+      "name": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschichtung, backofenfest, Edelstahl, geniete",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 74.96,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31OuFwylTGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ea2c09e6dcb2839?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:30:54+02:00"
+    },
+    {
+      "id": 107764,
+      "name": "BOSS Herren Rn 2p Co/EL T-Shirt, Black1, XL EU",
+      "category": "mode",
+      "price": 24.86,
+      "priceBefore": 39.95,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/21-gKD8ma2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/de9103ebfcf503fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:30:49+02:00"
+    },
+    {
+      "id": 299520,
+      "name": "DOCTOR BABOR Body Protector SPF 30 | Feuchtigkeitsspendende Körperlotion mit Lichtschutzfaktor, schnell einziehend, mit Vitamin E, 1 x 150 ml",
+      "category": "drogerie",
+      "price": 14.79,
+      "priceBefore": 49.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31EzxL4t2IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09d5417a1b261e55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:29:54+02:00"
+    },
+    {
+      "id": 312569,
+      "name": "adidas Unisex Kinder Essentials 3 Stripes Pants, Black/White, 4-5 Years",
+      "category": "sonstiges",
+      "price": 18.49,
+      "priceBefore": 30.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/21fQXGSRzsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e63f6055081a0b7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:29:29+02:00"
+    },
+    {
+      "id": 5466,
+      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
+      "category": "elektronik",
+      "price": 9.33,
+      "priceBefore": 10.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:29:24+02:00"
+    },
+    {
+      "id": 306241,
+      "name": "Freelander Geflügelschere Küchenschere Set, Küchen Geschenke | Geflügelschere Profi Fleischschere Scharf Knochenschere mit Rutschfestem Griff für Fleisch, Geflü",
+      "category": "werkzeug",
+      "price": 19.99,
+      "priceBefore": 25.59,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/5161LeROyoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/165a392002a1610e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:28:44+02:00"
+    },
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 2.39,
+      "priceBefore": 6.49,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:28:39+02:00"
+    },
     {
       "id": 6414,
       "name": "Oral-B iO Series 10 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, iOSense, Electric Toothbrush mit 7 Putzmodi für Zahnpflege",
@@ -988,18 +1072,6 @@
       "updated": "2026-12-27T20:31:39+02:00"
     },
     {
-      "id": 302345,
-      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
-      "category": "drogerie",
-      "price": 1.91,
-      "priceBefore": 6.49,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:28:34+02:00"
-    },
-    {
       "id": 296677,
       "name": "Ring Intercom Video (neueste Gen.) und Fire TV Stick 4K Plus | Upgrade für deine Gegensprechanlage",
       "category": "elektronik",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/a3abb6c32c4aceca?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:09:29+02:00"
-    },
-    {
-      "id": 312451,
-      "name": "Nike W Nike Structure 26 Running Shoes",
-      "category": "mode",
-      "price": 54.86,
-      "priceBefore": 139.99,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/41pMYZMxWzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f53d19ad81516fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:08:54+02:00"
-    },
-    {
-      "id": 301253,
-      "name": "Marc Jacobs THE Snapshot Bag",
-      "category": "mode",
-      "price": 182.22,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31iVYlrlaiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e589feb766b88a70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:08:44+02:00"
-    },
-    {
-      "id": 312449,
-      "name": "Apple MFi Zertifiziert Dünne Geldbörsen-Tracker-Karte (nur iOS), Kompatibel mit Apple Find My, Unterstützt Kabelloses Laden, bis zu 10 Jahr Akkulaufzeit, für Wa",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 129.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/41Vqen4zzpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df950948d21aaf7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:08:19+02:00"
-    },
-    {
-      "id": 3414,
-      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
-      "category": "mode",
-      "price": 28.99,
-      "priceBefore": 49.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:06:49+02:00"
-    },
-    {
-      "id": 312447,
-      "name": "48-teiliges Silvester Deko 2027 Set, Happy New Year Girlande, Brillen | 30 Fotorequisiten, 9 Kuchenstecker, Karton, Schwarz Gold, Brillen 13×15,5 cm, Silvester ",
-      "category": "spielzeug",
-      "price": 2.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/61U9yLjW7OL._SL500_.jpg",
-      "url": "https://s.pirat.deals/308371d18fbd0433?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:05:59+02:00"
-    },
-    {
-      "id": 215145,
-      "name": "MediaRange USB-Stick USB 2.0 8GB Schwarz | mit Drehkappe | Plug & Play | für Windows, macOS & Linux",
-      "category": "elektronik",
-      "price": 3.95,
-      "priceBefore": 6.49,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41UBFr2mPIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/203817b4d58bfeaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:04:39+02:00"
     }
   ]
 }
