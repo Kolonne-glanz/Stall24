@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T20:08:21.251401+00:00",
+  "updated_at": "2026-12-27T20:10:50.073221+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312543,
+      "name": "BOSS BELT",
+      "category": "mode",
+      "price": 27.65,
+      "priceBefore": 70.0,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/21WA5jODstL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0d85a5748de88e6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:10:34+02:00"
+    },
+    {
+      "id": 6338,
+      "name": "Ring Intercom Audio + Ring Innenkamera HD",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21XRUVWDKtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f72e5c61bada9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:10:34+02:00"
+    },
+    {
+      "id": 5978,
+      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
+      "category": "haushalt",
+      "price": 104.99,
+      "priceBefore": 149.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:09:09+02:00"
+    },
     {
       "id": 312540,
       "name": "Procter & Gamble AZ 3D White Ultra White Dentifricio 3 Benefici in 1 75ml",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/377b4a0431e05919?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:50:14+02:00"
-    },
-    {
-      "id": 310366,
-      "name": "SOLODOTO Profi Gartenschere– schärfer, Japanischer SK5-Kohlenstoffstahl, Bypass-Schneide, 25 mm Schnittdurchmesser, für trockenes, frisches Holz, Profi Rosensch",
-      "category": "werkzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51YZG05trlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87762189b208145e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:49:34+02:00"
-    },
-    {
-      "id": 312422,
-      "name": "K&N Tauschluftfilter passgenau | kompatibel mit Suzuki Jimny 1.5 2018- (33-3151)",
-      "category": "auto",
-      "price": 55.95,
-      "priceBefore": 89.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51nDY5M+s-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/691bf938ce97b7dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:49:24+02:00"
-    },
-    {
-      "id": 288254,
-      "name": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück | 270Std,870g,Weihnachtskerzen 100% Natürliches Sojawachs,Wichtel Geschenke,Kleine We",
-      "category": "haushalt",
-      "price": 8.48,
-      "priceBefore": 15.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51FdxQ8R2XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ddbd5f7e0b40709?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:48:04+02:00"
     }
   ]
 }
