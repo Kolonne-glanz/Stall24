@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T06:28:24.302148+00:00",
+  "updated_at": "2026-12-27T06:30:47.362414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292776,
+      "name": "MAMA Geschenk – Holz-Servierbrett, Untersetzer, Edelstahl-Löffel, Schlüsselanhänger & Grußkarte | Liebevolles Muttergeschenk, Muttertagsgeschenk, Geburtstagsges",
+      "category": "haushalt",
+      "price": 5.98,
+      "priceBefore": 17.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/51Bm0vZSAzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a013a0e84d39d4e4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:29:54+02:00"
+    },
+    {
+      "id": 311096,
+      "name": "Only & Sons Onsloom Slim B. Black 6921 Mat DNM Noos | Slim Fit, Casual, Bei max. 40 grad waschen",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 39.98,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31G4mz2LRrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc90da737a6b40e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:29:19+02:00"
+    },
+    {
+      "id": 94196,
+      "name": "SEVERIN Bodenstaubsauger mit Beutel, 4L, 850W | Leistungsstarker und leiser Staubsauger mit 360° Rollen, HEPA Filter, Zubehör für Teppich & Hartböden, Weiß-Grau",
+      "category": "haushalt",
+      "price": 96.1,
+      "priceBefore": 169.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41QaZIPVEoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/19f30c88e2b65de4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:29:19+02:00"
+    },
     {
       "id": 311094,
       "name": "Calvin Klein Mädchen Sweatshirt mit Rundhalsausschnitt, Türkis (Jadeite 16-5304 TCX), 6 Jahre",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4804dfd659a5ebf3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:26:39+02:00"
-    },
-    {
-      "id": 298505,
-      "name": "726 Patch Pocket Leaving Late",
-      "category": "mode",
-      "price": 37.63,
-      "priceBefore": 100.0,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/319-PY-SWNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5bcbb8db9d9a36f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:26:19+02:00"
-    },
-    {
-      "id": 7936,
-      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
-      "category": "sonstiges",
-      "price": 9.73,
-      "priceBefore": 16.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:25:34+02:00"
-    },
-    {
-      "id": 310974,
-      "name": "mVm Mülleimer Küche 30L, Mülleimer mit Deckel, Schwarz | Soft-Close, Herausnehmbarem Inneneimer, Fingerabdrucksicher & Geruchsdicht, Edelstahl, für Küche, Haus ",
-      "category": "elektronik",
-      "price": 33.95,
-      "priceBefore": 46.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/31eCK5t6GhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c622a9432b06db3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:24:34+02:00"
     }
   ]
 }
