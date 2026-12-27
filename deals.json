@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T08:38:22.448286+00:00",
+  "updated_at": "2026-12-27T08:40:49.448667+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311318,
+      "name": "AUYAO Bademantel Herren Damen, Leichter Bademantel Waffelpique (Grau-XL) | Hautfreundlich und Super Saugstark Morgenmantel, Mit Gürtel und Taschen, Schnelltrock",
+      "category": "mode",
+      "price": 14.24,
+      "priceBefore": 22.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41bYmjKKSKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d243d9ee9b2c88e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:40:44+02:00"
+    },
+    {
+      "id": 311317,
+      "name": "Superfit Weiblich FUSSBETTPANTOFFEL Rosa 5500",
+      "category": "mode",
+      "price": 6.32,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21q180EPeeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d3d71463dae00f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:40:39+02:00"
+    },
+    {
+      "id": 290202,
+      "name": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und Nero | Abnehmbarer Deckel, LED Beleuchtung und Classic Design, Boden aus Edelstahl und Schnel",
+      "category": "haushalt",
+      "price": 16.7,
+      "priceBefore": 25.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/51Sy9OUk6JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a750d968651926ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:39:54+02:00"
+    },
+    {
+      "id": 311315,
+      "name": "icon Natalia Sitzsack Sessel mit Füllung, Natürlich | In Deutschland Hergestellt, Sitzsack Erwachsene, Weicher Webstoff, Bequemer Sessel für Wohnzimmer und Schl",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 149.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51+tQIYgxqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/065dd0f6aa4e8e0a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:39:49+02:00"
+    },
+    {
+      "id": 14912,
+      "name": "roba Kombi-Hochstuhl, Hochstuhl mit Essbrett wandelbar zu Tisch & Stuhl, Kinderhochstuhl Holz natur, Sitz gepolstert Folie ‚Little Stars‘ 7512F190",
+      "category": "baby",
+      "price": 47.8,
+      "priceBefore": 79.9,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31nV28TvvnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0fe15b021c96baa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:39:09+02:00"
+    },
+    {
+      "id": 311313,
+      "name": "SonneSee 7-in-1 Wasserbalance Komplex mit Brennnessel Rosskastanie Gotu Kola & Magnesium 90 vegane Kapseln",
+      "category": "drogerie",
+      "price": 22.99,
+      "priceBefore": 34.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/51O7J2JWUBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a713f4a4b943435?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:39:04+02:00"
+    },
+    {
+      "id": 236241,
+      "name": "Uninell 20000Pa Saugroboter mit Wischfunktion, All-in-One-Station | Heißwasser-Moppreinigung und Heißlufttrocknung, Ausfahrbarer Wischmopp, Auto-Staubentleerung",
+      "category": "haushalt",
+      "price": 254.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/410IYoV-RvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa933749da359580?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:38:39+02:00"
+    },
     {
       "id": 311311,
       "name": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/d367202acf9434bf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:43:39+02:00"
-    },
-    {
-      "id": 172478,
-      "name": "Needit Park Lite elektronische Parkscheibe I Bis 3 Jahre Batterielaufzeit | Mit Zulassung vom Kraftfahrt-Bundesamt I Digitale Parkuhr mit 2 Displays & vielen Fu",
-      "category": "auto",
-      "price": 22.95,
-      "priceBefore": 32.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/4168CA0mVuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e2f0655ac3bb37f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:42:49+02:00"
-    },
-    {
-      "id": 12139,
-      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
-      "category": "medien",
-      "price": 69.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:41:59+02:00"
-    },
-    {
-      "id": 292518,
-      "name": "Nintendo Switch 2 (2026)",
-      "category": "medien",
-      "price": 459.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41lcdvj8MAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75f6512dd7b4260a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:41:29+02:00"
-    },
-    {
-      "id": 311195,
-      "name": "Naturehike Mongar Pro Ultraleichtes Zelte Winddicht Wasserdicht Trekkingzelt Tragbar 1 Personen Zelt 3-4 Saison für Camping Wandern（Hellgrau/1 Personen）",
-      "category": "sonstiges",
-      "price": 110.19,
-      "priceBefore": 145.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31Toe7+xfyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad155434d1a2be07?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:40:54+02:00"
-    },
-    {
-      "id": 731,
-      "name": "Nintendo Switch 2",
-      "category": "medien",
-      "price": 498.43,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31NOUnDw5KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40176d6ab06e2ac9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:40:39+02:00"
-    },
-    {
-      "id": 311193,
-      "name": "BEDLORE Matratzentopper 140x200cm, Atmungsaktives Bambus-Viskose(Beige) | Kühl Bambus-Viskose, Weich & Rückenschmerzlindernd, 30cm Tiefe Taschen, Oeko-TEX Zerti",
-      "category": "haushalt",
-      "price": 38.99,
-      "priceBefore": 51.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51x1m95ywmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4eabedc8371cd11e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:40:24+02:00"
-    },
-    {
-      "id": 297636,
-      "name": "Amazon Echo Dot Kids (5. Gen.), Regenbogenwirbel | Kindgerechte Alexa, Smarter WLAN- und Bluetooth-Lautsprecher, Mit sattem Klang, 1 Jahr Kids+ enthalten",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 99.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31+W8N2Ee-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/586330fb7770e209?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:39:59+02:00"
     }
   ]
 }
