@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T07:52:31.972215+00:00",
+  "updated_at": "2026-12-27T07:54:22.572467+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311220,
+      "name": "Nike FZ5593-002 Field General Herren Black/White-Gum Light Brown EU 37.5",
+      "category": "mode",
+      "price": 31.09,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31FL9Xy2ADL._SL500_.jpg",
+      "url": "https://s.pirat.deals/061cd2c26cb663ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:53:44+02:00"
+    },
+    {
+      "id": 311219,
+      "name": "KIKO Milano Volume & Plump Shampoo, Volumizing-Shampoo Mit Aufpolsterndem Effekt",
+      "category": "drogerie",
+      "price": 8.5,
+      "priceBefore": 16.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31EaEP4S52L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e8005d48de51304?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:53:39+02:00"
+    },
+    {
+      "id": 254555,
+      "name": "TOM TAILOR Jungen Kinder Tom Skinny Fit Jeans",
+      "category": "mode",
+      "price": 19.12,
+      "priceBefore": 35.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/31Dxlv2r7+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc4077dab652012?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:53:24+02:00"
+    },
+    {
+      "id": 305110,
+      "name": "Pink Papaya Steckenpferd, Happy, braunes Steckenpferd aus Plüsch mit schwarzer Mähne und Soundeffekten",
+      "category": "spielzeug",
+      "price": 24.99,
+      "priceBefore": 39.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41c0KZR3TrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/762ab8fca2d5094a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:53:19+02:00"
+    },
+    {
+      "id": 293242,
+      "name": "CYBEX Gold Kindersitz Pallas G3 i-Size Plus, Stone Grey | Ab ca. 15 Monate bis ca. 12 Jahre, 76 bis 150 cm, ca. 9 bis 50 kg, neigungsverstellbare Kopfstütze, in",
+      "category": "baby",
+      "price": 195.9,
+      "priceBefore": 289.95,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41pSjhXYNkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b66cdfa1e5d42c6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:53:19+02:00"
+    },
     {
       "id": 311215,
       "name": "Brandit Check Shirt Herren Baumwoll Hemd XXL Blau | Größen S bis 7XL, Freizeithemd, Überganshemd. Klassisch, Langarm, Regular Fit, Baumwolle",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/fa604bb8f92f1df2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:34:29+02:00"
-    },
-    {
-      "id": 302812,
-      "name": "Geox Stiefel Felicity, Glattleder, Schwarz, Damen EU 37",
-      "category": "mode",
-      "price": 64.76,
-      "priceBefore": 155.0,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31D39ZjJfDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/71ca7f6c8bae001b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:33:09+02:00"
-    },
-    {
-      "id": 309949,
-      "name": "EMSA CLIP & CLOSE 0,7 l, Edelstahl-Frischhaltedose N1150200 | Auslaufsicher, Mikrowellengeeignet, Spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 13.95,
-      "priceBefore": 26.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31IZtOfT0sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f53a6fbf5995f689?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:32:19+02:00"
-    },
-    {
-      "id": 311098,
-      "name": "GNRSPTY Poloshirt Herren Kurzarm Polohemd Giraffe Stickerei Einfarbig T-Shirt M-3XL,Grün,L",
-      "category": "mode",
-      "price": 24.58,
-      "priceBefore": 25.88,
-      "discount": 5,
-      "image": "https://m.media-amazon.com/images/I/31vB4BDsGZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80cff4992dbbe1fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:31:09+02:00"
-    },
-    {
-      "id": 292776,
-      "name": "MAMA Geschenk – Holz-Servierbrett, Untersetzer, Edelstahl-Löffel, Schlüsselanhänger & Grußkarte | Liebevolles Muttergeschenk, Muttertagsgeschenk, Geburtstagsges",
-      "category": "haushalt",
-      "price": 5.98,
-      "priceBefore": 17.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/51Bm0vZSAzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a013a0e84d39d4e4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:29:54+02:00"
-    },
-    {
-      "id": 311096,
-      "name": "Only & Sons Onsloom Slim B. Black 6921 Mat DNM Noos | Slim Fit, Casual, Bei max. 40 grad waschen",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 39.98,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31G4mz2LRrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc90da737a6b40e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:29:19+02:00"
     }
   ]
 }
