@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:40:50.061145+00:00",
+  "updated_at": "2026-12-27T05:42:22.662293+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311068,
+      "name": "Betterchoi 16 Stück Sensitive Aufsteckbürsten Kompatibel mit Oral B Elektrische Zahnbürsten, Weiche Borsten für überlegene und schonende Reinigung",
+      "category": "drogerie",
+      "price": 8.49,
+      "priceBefore": 9.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41Aox3Lu7fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df426df1a10f7551?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:40:54+02:00"
+    },
     {
       "id": 268382,
       "name": "LEDYA Animierte Nickbewegung Rentier, Beleuchtete Weihnachtsdekoration | 53 cm LED Rentier Weihnachtsbeleuchtung, 192 LEDs Kaltweiß, Innen/Außen Weihnachtshirsc",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3e28df6681ee5982?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:13:09+02:00"
-    },
-    {
-      "id": 310948,
-      "name": "HOMEDANT House Premium-Schwerlastregal Kellerregal Lagerregal Haushaltsregal Küchenregal Garagenregal 40 x 90 x 180cm Regal mit Laminat-MDF-Böden verstellbare A",
-      "category": "haushalt",
-      "price": 115.18,
-      "priceBefore": 143.98,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41LHnc2-yjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0137c541e299767?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:12:59+02:00"
     }
   ]
 }
