@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:00:55.248546+00:00",
+  "updated_at": "2026-12-27T13:02:21.982014+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311699,
+      "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
+      "category": "mode",
+      "price": 13.45,
+      "priceBefore": 27.9,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/21oS4uJV8rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22b42f4284bcde95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:02:19+02:00"
+    },
+    {
+      "id": 268515,
+      "name": "TXX LED Maske, Rot & Blau, 432 LED-Chips, 630/850/460 nm, 2×1000mAh | LED Gesichtsmaske, 5 Modi, Rotlicht Maske Gesicht, Magnetsteuerung, Timer 10/20/30 Min, Au",
+      "category": "drogerie",
+      "price": 115.58,
+      "priceBefore": 212.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/41gdAFUyfcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33a35be08dcd995f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:02:19+02:00"
+    },
+    {
+      "id": 311795,
+      "name": "LOUISA SECRET Opal Halskette Unendlichkeits-Doppelherz Halskette 925 Silber | 925 Sterling Silber Kette Damen Brithday Schmuck Geschenk Valentinstag Weihnachtst",
+      "category": "mode",
+      "price": 50.99,
+      "priceBefore": 59.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/31OcEH2TOjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08d297267462c051?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:01:24+02:00"
+    },
     {
       "id": 311374,
       "name": "Gritin Leselampe Buch Klemme, Aufladbare Buchlampe Augenschonend Leselicht | 3 Farbtemperaturen & Stufenlos Dimmbar, Winkel Eintsellbar Klemmleuchte für Buchlie",
@@ -1132,18 +1168,6 @@
       "updated": "2026-12-27T12:57:04+02:00"
     },
     {
-      "id": 311699,
-      "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
-      "category": "mode",
-      "price": 13.21,
-      "priceBefore": 35.98,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/21oS4uJV8rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22b42f4284bcde95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:56:04+02:00"
-    },
-    {
       "id": 190007,
       "name": "B.K.Licht - Stehlampe Vintage mit Fußtaster, Lampenschirm aus Stoff, schwenkbar, Leselampe, Deko Wohnzimmer, Lampe, Deckenfluter, Bogenlampe, Standleuchte, Indu",
       "category": "haushalt",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/3b2e36139e2ef795?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:43:34+02:00"
-    },
-    {
-      "id": 311675,
-      "name": "THOMAS SABO Damen Charm-Anhänger Hase Charm Club 925 Sterling Silber 0819-007-12",
-      "category": "mode",
-      "price": 53.1,
-      "priceBefore": 59.0,
-      "discount": 10,
-      "image": "https://m.media-amazon.com/images/I/41VJTF6W6DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/38fc8144fb718ef6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:40:54+02:00"
-    },
-    {
-      "id": 301999,
-      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:39:54+02:00"
     }
   ]
 }
