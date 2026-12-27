@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T12:48:32.069577+00:00",
+  "updated_at": "2026-12-27T12:50:39.859066+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311786,
+      "name": "Paulmann 939.04 Outdoor Plug & Shine Cover Kunststoff 93904 Trafobox Aussenleuchten Zubehör",
+      "category": "werkzeug",
+      "price": 15.95,
+      "priceBefore": 31.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31diyXp5T2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c25e56fe9864cf6a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:50:19+02:00"
+    },
+    {
+      "id": 309816,
+      "name": "Helly Hansen Herren Milford Jacket, Marineblau, L",
+      "category": "sonstiges",
+      "price": 47.28,
+      "priceBefore": 91.4,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e7633485cd44cb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:50:19+02:00"
+    },
+    {
+      "id": 280772,
+      "name": "Walking Pad mit 14% Automatischer Steigung, 5 In 1 Laufband für Zuhause mit 3.5 HP bürstenloser Motor, 10km/h Laufband Schreibtisch für Zuhause & Büro mit LED-D",
+      "category": "sonstiges",
+      "price": 199.48,
+      "priceBefore": 299.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41oDME+SR4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bc2f4d2dafb2cba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:50:19+02:00"
+    },
+    {
+      "id": 161008,
+      "name": "Philips Hue Lily Gartenbeleuchtung, Basis-Set, 3er-Pack | White and Colour Ambiance Licht, Smarte LED, 8 W, 590 lm, IP65, Niederspannungssystem, Hue Bridge erfo",
+      "category": "haushalt",
+      "price": 237.1,
+      "priceBefore": 349.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41zJhwI4EkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be2f13ce2bdc8031?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:50:09+02:00"
+    },
+    {
+      "id": 311783,
+      "name": "Calvin Klein Damen Bodycon Kleid Woven Label Ribbed Mini mit Stehkragen, Braun (Mocha Brown), L",
+      "category": "mode",
+      "price": 26.63,
+      "priceBefore": 109.9,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/31pjLP52YPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf23fc6228b7f20f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:49:44+02:00"
+    },
+    {
+      "id": 290669,
+      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
+      "category": "elektronik",
+      "price": 299.99,
+      "priceBefore": 699.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:48:49+02:00"
+    },
     {
       "id": 311781,
       "name": "COMOOKA Rentier Geweih Haarreif Weihnachten mit Ohren für Reh Kostüm | Rentier Haarreif Weihnachten & Halloween, Geweih Haarreif mit Ohren, Rentier Kopfschmuck ",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:34:34+02:00"
-    },
-    {
-      "id": 311667,
-      "name": "UMAY Laufband für Zuhause mit Steigung | Laufbänder 12KM/H, Treadmill for Home mit 3,0-PS-Motor und LED-Anzeige, Max Belastung 160KG",
-      "category": "sonstiges",
-      "price": 159.99,
-      "priceBefore": 209.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/4110RnDseGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d54a5bbf05d8ea2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:34:09+02:00"
-    },
-    {
-      "id": 311666,
-      "name": "MLB 26 - The Show (US)",
-      "category": "medien",
-      "price": 52.38,
-      "priceBefore": 76.77,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/51E8qF-2hmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f63994b6ae66eec4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:33:34+02:00"
-    },
-    {
-      "id": 235324,
-      "name": "Blink Outdoor 2K+ Kamera, 2er-Pack mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsic",
-      "category": "elektronik",
-      "price": 62.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21tqgciVQLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/74b584271ce367ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:33:09+02:00"
-    },
-    {
-      "id": 146660,
-      "name": "BROKIG Leichte Laufjacke Herren Hoodie Fitness Sportjacke Schwarz M | Trainingsjacke Herren mit Reißverschluss, Schnelltrocknende Fahrrad Jacke Herren, Running ",
-      "category": "mode",
-      "price": 36.09,
-      "priceBefore": 65.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41xmiTMoCPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42d1e1c0eab3f98a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:32:24+02:00"
-    },
-    {
-      "id": 171966,
-      "name": "Fitbit Google Versa 4 Smartwatch Fitness Tracker enthält eine 3 monatige Google Health Premium Mitgliedschaft, 6 Tage Akkulaufzeit – Kompatibel mit Android/iOS,",
-      "category": "elektronik",
-      "price": 100.34,
-      "priceBefore": 137.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41oYNCNtbyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8cf8f958f4ca72f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:31:34+02:00"
-    },
-    {
-      "id": 311662,
-      "name": "7Magic PG-545XL CL-546XL Ersatz für Canon Druckerpatronen 545 546 XL Multipack Compatible für Canon für Pixma TS3450 TS3451 TS3350 TS3351 TS3150 TR4550 TR4650 M",
-      "category": "haushalt",
-      "price": 24.99,
-      "priceBefore": 36.29,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51GVCiJuRGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9ba263c0206af00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:30:54+02:00"
     }
   ]
 }
