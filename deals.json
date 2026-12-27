@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T06:10:34.807574+00:00",
+  "updated_at": "2026-12-27T06:12:21.082624+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 5137,
+      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 169.98,
+      "discount": 79,
+      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:12:09+02:00"
+    },
+    {
+      "id": 309548,
+      "name": "Zenker Backform für 24 Husarenkrapfen & Engelsaugen, beschichtetes Backblech (38 x 27 cm), für leckere Kekse mit Füllung, Keks-Backform, Menge: 1 Stück",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 14.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41k+5zs4L7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c20b97c35375bcf4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:11:19+02:00"
+    },
+    {
+      "id": 178761,
+      "name": "effect Energy Drink BLACK ACAI - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, mit fruchtig-exotischem Acai Geschmac",
+      "category": "lebensmittel",
+      "price": 17.99,
+      "priceBefore": 26.16,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/417lKXpGFtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dbad29e7ac371a8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:11:19+02:00"
+    },
+    {
+      "id": 273465,
+      "name": "Uhren Herren Wasserdichte Digitale Herrenuhr mit Wecker Stoppuhr Kalender | Herren, Digital",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 29.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31ZbEFh7-mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0cf7b92da10a661a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:10:54+02:00"
+    },
     {
       "id": 311082,
       "name": "TOM TAILOR Leichte Steppjacke, baked clay orange, XXL",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/3b8b052c5b0660c9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:11:09+02:00"
-    },
-    {
-      "id": 5137,
-      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 169.98,
-      "discount": 79,
-      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:11:04+02:00"
-    },
-    {
-      "id": 200745,
-      "name": "Lefant Saugroboter mit Wischfunktion 23000Pa 75°C Heißwasser-Moppwäsche | 100% Anti-Tangle-Bürste, 210 min Akku, dToF-Navigation, 5G-WLAN, Für Tierhaare & Hartb",
-      "category": "elektronik",
-      "price": 289.99,
-      "priceBefore": 369.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41ZBspJgFYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/927f8d0564897bbf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:10:34+02:00"
-    },
-    {
-      "id": 8125,
-      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
-      "category": "sonstiges",
-      "price": 30.72,
-      "priceBefore": 60.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:09:54+02:00"
-    },
-    {
-      "id": 310962,
-      "name": "Liebeskind DamenArmbanduhr Multi Zifferblatt Quarz Edelstahl LT-0193-MM",
-      "category": "mode",
-      "price": 84.44,
-      "priceBefore": 109.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41GVk2dOJPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b7a8ebf905fd829?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:09:14+02:00"
     }
   ]
 }
