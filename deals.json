@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T10:20:37.125391+00:00",
+  "updated_at": "2026-12-27T10:22:21.818436+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 210582,
+      "name": "Invincible VS Collector's Edition - (Playstation 5) (Amazon Exclusive)",
+      "category": "medien",
+      "price": 63.59,
+      "priceBefore": 99.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41Nwy0eaSDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/924fbb16ddabf47a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:22:14+02:00"
+    },
+    {
+      "id": 311527,
+      "name": "PRE-ORDER - UFC 6 Standard Edition | Xbox Series X|S - Download Code",
+      "category": "medien",
+      "price": 47.99,
+      "priceBefore": 79.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/413NCzFoRBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a712f5a29e447fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:22:04+02:00"
+    },
+    {
+      "id": 311526,
+      "name": "PRE-ORDER - UFC 6 Ultimate Edition | Xbox Series X|S - Download Code",
+      "category": "medien",
+      "price": 65.99,
+      "priceBefore": 109.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51-0R+VEo-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b62a0c368d2e7bad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:21:44+02:00"
+    },
+    {
+      "id": 311525,
+      "name": "Flormar Sheer Up Lippenstift 011 Rosy Lust, Glanz-Finish | Zarte aufbaubare Farbe, Glättende ölangereicherte Textur, Feuchtigkeitsspendender Pflegekomplex, Ange",
+      "category": "drogerie",
+      "price": 3.44,
+      "priceBefore": 7.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31j+5-fy4uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a19db2ab014d6cc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:21:09+02:00"
+    },
+    {
+      "id": 285000,
+      "name": "Sanitas 273.22 SHK 28 Heizkissen",
+      "category": "drogerie",
+      "price": 26.45,
+      "priceBefore": 68.99,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/41IrhJgjOtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fbe0935b0b3d248?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:21:04+02:00"
+    },
+    {
+      "id": 311523,
+      "name": "G-STAR RAW Herren 3301 Regular Tapered Jeans",
+      "category": "mode",
+      "price": 50.89,
+      "priceBefore": 109.95,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41CEb3qrPIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e9c1db22a3303c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:20:54+02:00"
+    },
     {
       "id": 311522,
       "name": "Puma First Flip, Unisex-Erwachsene Zehentrenner, Weiß (white-gray violet 04), 43 EU (9 Erwachsene UK)",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/de24e0d8e723b8b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:28:34+02:00"
-    },
-    {
-      "id": 278588,
-      "name": "Träumegut24 AquaFlex 7-Zonen Kaltschaummatratze 90x200cm, 12cm, H2&H3 | Ergonomisch, Bezug abnehmbar & waschbar, Oeko-TEX® Standard 100 Zertifiziert",
-      "category": "haushalt",
-      "price": 39.0,
-      "priceBefore": 52.9,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41lF9uFydLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/49bedd4b2f274a17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:25:59+02:00"
-    },
-    {
-      "id": 296825,
-      "name": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Ins",
-      "category": "haushalt",
-      "price": 64.99,
-      "priceBefore": 159.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41j0qU32dAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27147e8fe0757360?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:25:34+02:00"
-    },
-    {
-      "id": 123063,
-      "name": "Ninja Heißluftfritteuse MAX Dual Zone, 2 Schubladen, 9,5 L, 6-in-1, Kochen ohne Öl, Air Fry, Max Crisp, Braten, Backen, Aufwärmen, Dörren, spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 156.0,
-      "priceBefore": 229.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31I2WE9fGPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d33c49eab25a685?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:54+02:00"
-    },
-    {
-      "id": 1374,
-      "name": "BISSELL Little Green Teppichreiniger 340W 4098N | Polsterreiniger für alltägliche Flecken & Verschmutzungen, Waschsauger für Teppiche, Polster, Auto & mehr",
-      "category": "haushalt",
-      "price": 89.98,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31XaihPqjTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a880288cb040255?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:54+02:00"
-    },
-    {
-      "id": 298444,
-      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
-      "category": "drogerie",
-      "price": 13.56,
-      "priceBefore": 37.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:49+02:00"
-    },
-    {
-      "id": 293675,
-      "name": "LEGO City Schienen 60205 | Spielzeug ab 5 Jahren für Jungen und Mädchen, Spielzeug Set, Erweiterungsset, 20 Stück, Geschenk für Kinder, 20 Teile",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 19.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51elXmbmqEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4787b6db65d4ffad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:14+02:00"
     }
   ]
 }
