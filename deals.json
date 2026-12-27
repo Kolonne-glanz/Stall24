@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T16:12:23.730990+00:00",
+  "updated_at": "2026-12-27T16:14:23.506719+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312143,
+      "name": "Manfrotto Befree Live Carbon Reisestativ Twist (Drehverschluss) mit Fluid-Video Kopf inkl. Tasche, für DSLR, spiegellose Kameras, Videokamera, Videozubehör, Tra",
+      "category": "elektronik",
+      "price": 282.45,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/413A6hMiLPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6736e9eb9b2c5a63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:13:14+02:00"
+    },
+    {
+      "id": 310534,
+      "name": "Barbie, Family & Friends Malibu Limitless Adventure Blonde Modepuppe | Gepäck und Accessoires rund ums Reisen, JMJ47",
+      "category": "spielzeug",
+      "price": 16.99,
+      "priceBefore": 29.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31aHFVioQvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aea319a36a9dcd98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:12:49+02:00"
+    },
     {
       "id": 312141,
       "name": "Kitsure Spielzeug-Organizer mit Metallrahmen, 6 Regalböden & 16 Boxen | Spielzeug nach Größe sortieren, Ordnung schaffen, für Kinderzimmer, Spielzimmer & Babyzi",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/6b8f82857500babe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:21:09+02:00"
-    },
-    {
-      "id": 312023,
-      "name": "Champion Harry Potter x Jungen Kapuzenpullover dunkelgrün, M",
-      "category": "mode",
-      "price": 32.18,
-      "priceBefore": 39.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/312RI5Hu2kL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ba6cc42a0f99621?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:21:04+02:00"
-    },
-    {
-      "id": 312022,
-      "name": "15er Set DONILU Mähroboter Messer Klingen – Titanbeschichtung – kompatibel mit Segway Navimow, Gardena, Husqvarna Automower u.v.m. – langlebige Ersatzklingen fü",
-      "category": "garten",
-      "price": 14.99,
-      "priceBefore": 21.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41JjlxJ5MjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6fbd58470818d5a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:20:54+02:00"
     }
   ]
 }
