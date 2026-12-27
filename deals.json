@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:26:24.470492+00:00",
+  "updated_at": "2026-12-27T22:28:32.236296+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312718,
+      "name": "Tommy Jeans Damen Tote Bag Tasche mit Magnetverschluss, Schwarz (Black), Einheitsgröße",
+      "category": "mode",
+      "price": 56.37,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31xFggOI+qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc037b1d344bf059?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:27:59+02:00"
+    },
+    {
+      "id": 290468,
+      "name": "Ficerd 3er-Pack Damen-T-Shirts mit Halben Ärmeln und Stehkragen, Tunika-Tops mit Halben Ärmeln, Lässige Sommer-Basic-T-Shirts(L,Schwarz, Weiß, Hellgrau)",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41QVbyfBieL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f2c67dcd0202952b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:27:54+02:00"
+    },
+    {
+      "id": 312716,
+      "name": "Soult Salt Lore Körperpeeling, Totes-Meersalz, natürliche Öle, Shea 350 g | Salz aus dem Toten Meer, Sheabutter, erfrischend und revitalisierend, luxuriöses Pee",
+      "category": "drogerie",
+      "price": 17.93,
+      "priceBefore": 28.73,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31yjQSh0crL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b75e33196c22c09?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:27:09+02:00"
+    },
     {
       "id": 312715,
       "name": "killtec Herren Outdoorparka mit abzippbarer Kapuze KOW 85 MN PRK, L | Funktionsparka, verschweißte Nähte, wasserdicht, winddicht, Brusttasche",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/aa1c04852b4b6783?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:50:54+02:00"
-    },
-    {
-      "id": 312598,
-      "name": "Superfit Mädchen Sparkle Sandale, Weiß Silber 1020, 35 EU",
-      "category": "mode",
-      "price": 35.59,
-      "priceBefore": 64.95,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/21VGllbDM0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5cc9d2f7ec31591f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:50:19+02:00"
-    },
-    {
-      "id": 312597,
-      "name": "TOM TAILOR Herren Hemd",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 49.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/31toQyHuVsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/100d4928b7591bc0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:50:14+02:00"
-    },
-    {
-      "id": 312596,
-      "name": "Camel Active Herren 58Cla07 Schwarz 43",
-      "category": "mode",
-      "price": 38.35,
-      "priceBefore": 99.95,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/41oBd5dHTAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e378ad63bd8fa25e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:49:54+02:00"
     }
   ]
 }
