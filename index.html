@@ -613,6 +613,7 @@
       text-align: center;
       font-size: 0.75rem;
       color: var(--muted);
+      line-height: 1.45;
     }
 
     .toast {
@@ -768,7 +769,10 @@
       <div id="liveDealsList"></div>
     </section>
 
-    <p class="footer-note">Der STALL24-Rabattfinder speichert alle Einstellungen auf deinem Gerät. Die App führt weder Werbung noch Tracking aus.</p>
+    <p class="footer-note">
+      Der STALL24-Rabattfinder speichert alle Einstellungen auf deinem Gerät und führt weder Werbung noch Tracking aus.
+      Partnerlink-Hinweis: Als Amazon-Partner verdiene ich an qualifizierten Verkäufen (Tag: stall24-21).
+    </p>
   </main>
 
   <div id="toast" class="toast">Link kopiert!</div>
@@ -799,6 +803,7 @@
     };
 
     const STORAGE_PREFIX = "stall24_";
+    const AFFILIATE_TAG = "stall24-21";
     const DEALS_DEPARTMENT_IDS = {
       computers: "340844031"
     };
@@ -912,6 +917,19 @@
       }
     }
 
+    function applyAffiliateTag(rawUrl) {
+      const safe = sanitizeUrl(rawUrl);
+      if (!safe || !AFFILIATE_TAG) return safe;
+      try {
+        const parsed = new URL(safe);
+        if (!/(\.|^)amazon\./i.test(parsed.hostname)) return safe;
+        parsed.searchParams.set("tag", AFFILIATE_TAG);
+        return parsed.href;
+      } catch {
+        return safe;
+      }
+    }
+
     function parsePrice(value) {
       if (typeof value === "number") return Number.isFinite(value) ? value : 0;
       const cleaned = String(value ?? "").replace(",", ".").replace(/[^\d.-]/g, "");
@@ -965,7 +983,7 @@
       }
 
       if (rh.length) params.set("rh", rh.join(","));
-      return `${els.domain.value}?${params.toString()}`;
+      return applyAffiliateTag(`${els.domain.value}?${params.toString()}`);
     }
 
     function buildDealsUrl() {
@@ -1012,11 +1030,11 @@
       };
 
       const encoded = encodeURIComponent(JSON.stringify(JSON.stringify(widgetObj)));
-      return `${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`;
+      return applyAffiliateTag(`${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`);
     }
 
     async function shareDeal(deal) {
-      const safeUrl = sanitizeUrl(deal.url);
+      const safeUrl = applyAffiliateTag(deal.url);
       if (!safeUrl) {
         showToast("Kein gültiger Link");
         return;
@@ -1090,7 +1108,7 @@
           : "";
 
         els.liveDealsList.innerHTML = data.deals.map((d, idx) => {
-          const safeUrl = sanitizeUrl(d.url);
+          const safeUrl = applyAffiliateTag(d.url);
           const safeImage = sanitizeUrl(d.image);
           const safeName = escapeHtml(d.name || "Deal");
           const price = parsePrice(d.price);
