@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T19:16:24.565641+00:00",
+  "updated_at": "2026-12-27T19:18:23.027573+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 79206,
+      "name": "Levoit Luftbefeuchter Schlafzimmer, Nachtlicht, Aroma Diffusor, Warmweiß | Kaltnebel, Top-Fill Humidifier, oberer Befüllung, Auto Shut-off, Raumbefeuchter für B",
+      "category": "haushalt",
+      "price": 35.99,
+      "priceBefore": 60.29,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41ibjMA7uuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc357100c002f650?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:18:04+02:00"
+    },
+    {
+      "id": 312460,
+      "name": "ONLY Onlmalika Life Jacket Otw | Langarm, Kurz, Occasionwear, Bei max. 30 grad waschen",
+      "category": "mode",
+      "price": 35.88,
+      "priceBefore": 59.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31ddInOB9aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0a9dcf741cde7b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:16:39+02:00"
+    },
     {
       "id": 290852,
       "name": "1500 ANSI & Mini Beamer 4K XuanPad Projektor with WiFi Bluetooth | 1080P FHD Unterstützt, Heimkino Video Projector Kompatibel Mit Tv Stick/HDMI/USB/AV/Laptop/iP",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/0f904e1575e23ae4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:10:54+02:00"
-    },
-    {
-      "id": 292582,
-      "name": "Snailax Beinmassagegerät mit Wärme und Kompression für Waden und Füße | 3 Modi und 3 Intensitäten für individuelle Massage, im Büro oder nach dem Sport, Geschen",
-      "category": "drogerie",
-      "price": 60.78,
-      "priceBefore": 89.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/51bh6RekP8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6abd5f3e2922b85b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:10:54+02:00"
-    },
-    {
-      "id": 312340,
-      "name": "726 Hr Flare True Blue Light",
-      "category": "mode",
-      "price": 49.66,
-      "priceBefore": 60.0,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/31JPAYfU38L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b57095b1e31dbb52?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:10:19+02:00"
     }
   ]
 }
