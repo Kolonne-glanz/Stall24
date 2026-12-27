@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:32:23.873838+00:00",
+  "updated_at": "2026-12-27T13:34:22.842162+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 101743,
+      "name": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und",
+      "category": "haushalt",
+      "price": 169.99,
+      "priceBefore": 249.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41Wcq4-9FnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa2da7d0f00e48db?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:32:29+02:00"
+    },
     {
       "id": 261807,
       "name": "INTETURE Akku Staubsauger Kabellos 600W 50KPa, Akkustaubsauger mit 65 Min Laufzeit, Selbststehender Stabstaubsauger mit Wandhalterung & Ladefunktion, Touchscree",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/617e766af09c0ef9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:05:29+02:00"
-    },
-    {
-      "id": 311714,
-      "name": "Tom Tailor Mädchen Langarmshirt mit Wendepailletten",
-      "category": "mode",
-      "price": 6.0,
-      "priceBefore": 17.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31bm+zpzIAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73ce766cd37ad721?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:03:19+02:00"
     }
   ]
 }
