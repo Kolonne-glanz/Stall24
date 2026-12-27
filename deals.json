@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T12:44:24.552910+00:00",
+  "updated_at": "2026-12-27T12:46:23.673836+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306737,
+      "name": "ROBUD Kinder Holzspielküche aus Massivholz, grün, ab 3 Jahren | Mit Geschirr, Töpfen und Gewürzen, fröhliche Farben, regt Rollenspiel und Fantasie an, Geschenki",
+      "category": "spielzeug",
+      "price": 89.09,
+      "priceBefore": 169.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/41RXzrjB3FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bdee2ad43b7ad0fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:45:49+02:00"
+    },
+    {
+      "id": 311778,
+      "name": "Skechers Damen Skechers Viper Court Reload Slip-InTurnschuhe, White Synthetic/ Navy Textile/ Pink Trim, 38.5 EU",
+      "category": "mode",
+      "price": 33.88,
+      "priceBefore": 99.95,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/41-3L22o8FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b84f4331022ac0bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:45:44+02:00"
+    },
+    {
+      "id": 288407,
+      "name": "Tragbarer Energiesparender Heizlüfter, 1500W PTC-Keramik-Heizlüfter, Leiser Klein Elektrische Heizung mit Fernbedienung, 2 Modi, Timer, Überhitzungs- & Kippschu",
+      "category": "werkzeug",
+      "price": 17.5,
+      "priceBefore": 34.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41nlUbQk4wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/34cf60f36d5c34a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:45:19+02:00"
+    },
+    {
+      "id": 305523,
+      "name": "PureCozy Vintage Teppich Wohnzimmer 200x300cm Beige Wohnzimmerteppich Waschbarer rutschfest Weich Kurzflor Teppiche Kinderzimmer Schlafzimmer Esszimmer Carpet B",
+      "category": "haushalt",
+      "price": 65.99,
+      "priceBefore": 109.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51ATxCL7nkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3fb14da5b34cc185?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:45:09+02:00"
+    },
+    {
+      "id": 73754,
+      "name": "LEGO City Traktor 60498 | Spielzeug ab 6 Jahren, Jungen & Mädchen, Bauernhof Fahrzeug Modellbau mit Bauern Minifigur, Geburtstagsgeschenk, 204 Teile",
+      "category": "spielzeug",
+      "price": 12.99,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/51avXqe+o6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6a3a8b9d52ffb436?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:45:04+02:00"
+    },
     {
       "id": 229436,
       "name": "PLAYMOBIL | Animals & Friends | Lustige Geburtstagsparty | Spielzeug ab 4 Jahren | Geschenk für Kinder | Fördert Kreativität | Mit leuchtender Girlande im Dunke",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/4beab63a7b7b0145?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:27:59+02:00"
-    },
-    {
-      "id": 59812,
-      "name": "AVENT Natural Response Geschenkset für Babys: 2x Natural Response Flaschen mit AirFree Ventil 260 ml (ab 1 Monat), 2x ultra air Schnuller (0-6M) (Modell SCD657/",
-      "category": "baby",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41g2TakDQQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/270ac728ffbd1f8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:27:59+02:00"
-    },
-    {
-      "id": 311658,
-      "name": "wolfcraft Metallbohrer HSS rollgewalzt, Ø 4 mm I 7500010 I Für Bohrungen in Metall",
-      "category": "werkzeug",
-      "price": 3.93,
-      "priceBefore": 4.15,
-      "discount": 5,
-      "image": "https://m.media-amazon.com/images/I/21+5SU2S+GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/caaa90c4fa912bfc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:26:34+02:00"
-    },
-    {
-      "id": 311219,
-      "name": "KIKO Milano Volume & Plump Shampoo, Volumizing-Shampoo Mit Aufpolsterndem Effekt",
-      "category": "drogerie",
-      "price": 8.5,
-      "priceBefore": 16.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31EaEP4S52L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e8005d48de51304?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:26:24+02:00"
-    },
-    {
-      "id": 153799,
-      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
-      "category": "lebensmittel",
-      "price": 16.54,
-      "priceBefore": 39.96,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:25:39+02:00"
-    },
-    {
-      "id": 223441,
-      "name": "FELIX So gut wie es aussieht, mit Huhn, 26 x 85g | Katzenfutter nass, Für ausgewachsene Katzen, Zarte Stückchen in Gelee, 100% komplett & ausgewogen, Ohne Farbs",
-      "category": "sonstiges",
-      "price": 10.59,
-      "priceBefore": 15.34,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51YrOzz9ctL._SL500_.jpg",
-      "url": "https://s.pirat.deals/889dbc0f8e5217c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:24:39+02:00"
     }
   ]
 }
