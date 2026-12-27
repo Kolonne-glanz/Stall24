@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T00:46:22.181221+00:00",
+  "updated_at": "2026-12-27T00:48:24.961736+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 304922,
+      "name": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 PC Memory | 288-Pin UDIMM DRAM Desktop Arbeitsspeicher, unterstützt Intel XMP 3.0/AMD EXPO, CL38-48-48-",
+      "category": "elektronik",
+      "price": 569.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31nipi3H5JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/63fef392db5d6bae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:48:19+02:00"
+    },
+    {
+      "id": 5466,
+      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
+      "category": "elektronik",
+      "price": 9.33,
+      "priceBefore": 10.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:47:24+02:00"
+    },
     {
       "id": 89395,
       "name": "Huepar Kreuzlinienlaser 360, Kompakt Laser Wasserwaage mit 152 cm Stativ | 3x360° Laser Nivelliergerät Selbstnivellierend, wiederaufladbar, starker Magnethalter",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/32468c4e70ee3b6a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:06:14+02:00"
-    },
-    {
-      "id": 303509,
-      "name": "FanttikRide K9 Pro 3-Rad-Elektroroller für Kinder 3-6 Jahren, Hellgrau | höhenverstellbar für Fahrer von 1,0-1,4 m, bis zu 40 Min. Fahrzeit, 6 km Reichweite, KI",
-      "category": "sonstiges",
-      "price": 115.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31eTMXkkBmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8de83e1ecb71d6c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:06:04+02:00"
-    },
-    {
-      "id": 171680,
-      "name": "Leifheit Fenster- & Rahmenwischer 4in1 Telescope, mit Teleskopstiel | 4in1 System für Scheiben, Rahmen und Ecken, 32 cm Silikonlippe, 3 Reinigungswinkel, Mikrof",
-      "category": "haushalt",
-      "price": 19.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21QtXXO9jKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee426239b0366bf5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:06:04+02:00"
     }
   ]
 }
