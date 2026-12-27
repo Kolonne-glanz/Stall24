@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:56:24.236737+00:00",
+  "updated_at": "2026-12-27T10:58:24.937718+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 138697,
+      "name": "CHERRY MW 2310 2.0, Kabellose Optische Maus, Beidhändig Nutzbar, Schwarz | Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Plug & Play, 10 m Reichweite, 6",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 25.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31AQ9llKlbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c08ffa6125b65859?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:57:54+02:00"
+    },
+    {
+      "id": 254616,
+      "name": "Automatischer Lockenstab mit Kabel, 12 Temperaturstufen, LED-Display | Timer-Signalton, PTC-Heizung, automatische Abschaltung nach 30 Min., ideal für Anfänger",
+      "category": "drogerie",
+      "price": 34.19,
+      "priceBefore": 59.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/21pNqOKrA9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b7e7c68ede59154?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:57:09+02:00"
+    },
     {
       "id": 301278,
       "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:54:04+02:00"
-    },
-    {
-      "id": 387,
-      "name": "Oral-B iO Series 5 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Reise-Etui, Electric Toothbrush mit 5 Putzmodi für Zahnpflege",
-      "category": "drogerie",
-      "price": 134.31,
-      "priceBefore": 199.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51g5bukuxqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29f4c02605748ef3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:53:24+02:00"
-    },
-    {
-      "id": 269672,
-      "name": "Risiko - Das Strategiespiel, Brettspiel für die ganze Familie, spannendes Gesellschaftsspiel, für Kinder & Erwachsene, der Klassiker beim Spieleabend",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/517T8gTdFuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75ddefe5f08adbab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:53:19+02:00"
     }
   ]
 }
