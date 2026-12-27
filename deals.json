@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T07:50:34.331897+00:00",
+  "updated_at": "2026-12-27T07:52:31.972215+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311215,
+      "name": "Brandit Check Shirt Herren Baumwoll Hemd XXL Blau | Größen S bis 7XL, Freizeithemd, Überganshemd. Klassisch, Langarm, Regular Fit, Baumwolle",
+      "category": "mode",
+      "price": 24.9,
+      "priceBefore": 44.9,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41WOAn9Z6zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5bc1cfcced719e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:51:19+02:00"
+    },
+    {
+      "id": 244839,
+      "name": "JACK & JONES JJECORP Logo Tee Play SS O-Neck NOOS JNR",
+      "category": "mode",
+      "price": 8.69,
+      "priceBefore": 12.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31P6pEshKVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3532a91dc3ca01c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:51:14+02:00"
+    },
+    {
+      "id": 311214,
+      "name": "Rosen Augenpads gegen Augenringe 30 Paare mit Niacinamid und Hyaluron | Geeignet für empfindliche Haut einfach 15 bis 20 Minuten einwirken lassen",
+      "category": "drogerie",
+      "price": 6.64,
+      "priceBefore": 9.49,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51NOOzDrV7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:51:14+02:00"
+    },
     {
       "id": 197275,
       "name": "Google Pixel 11 - Smartphone ohne SIM-Lock - Obsidian, 256GB | Android Smartphone mit Gemini Intelligence, mehr als 30 Stunden Akkulaufzeit und 6,3 Zoll großem ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/fc90da737a6b40e6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:29:19+02:00"
-    },
-    {
-      "id": 94196,
-      "name": "SEVERIN Bodenstaubsauger mit Beutel, 4L, 850W | Leistungsstarker und leiser Staubsauger mit 360° Rollen, HEPA Filter, Zubehör für Teppich & Hartböden, Weiß-Grau",
-      "category": "haushalt",
-      "price": 96.1,
-      "priceBefore": 169.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41QaZIPVEoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19f30c88e2b65de4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:29:19+02:00"
-    },
-    {
-      "id": 311094,
-      "name": "Calvin Klein Mädchen Sweatshirt mit Rundhalsausschnitt, Türkis (Jadeite 16-5304 TCX), 6 Jahre",
-      "category": "mode",
-      "price": 20.96,
-      "priceBefore": 64.9,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/41rvWzIGDSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0fdb7c9381723cf7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:24:39+02:00"
-    },
-    {
-      "id": 302100,
-      "name": "Tommy Hilfiger Herren Runner Sneaker Icon Summer Mix mit Logo, Schwarz (Black), 45",
-      "category": "mode",
-      "price": 38.37,
-      "priceBefore": 109.9,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31zmYyN4mwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d11b15acc743b8ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:24:34+02:00"
     }
   ]
 }
