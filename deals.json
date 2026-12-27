@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:08:25.235916+00:00",
+  "updated_at": "2026-12-27T05:10:35.504308+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311042,
+      "name": "Reber Wolfgang und Constanze Mozart-Herz, Alpenmilch-Schokolade, Alkoholhaltig, Sahne-Trüffel, Weinbrand-Sultanine, Marzipan, 9 Stück",
+      "category": "lebensmittel",
+      "price": 13.49,
+      "priceBefore": 21.6,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51EqiuWLCiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a6de4eead0dcc11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:08:44+02:00"
+    },
     {
       "id": 86364,
       "name": "WRANGLER Herren Relaxed Fit Jeans, Overdyed Schwarz, 29W / 34L",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c5887095eac31b7d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:40:54+02:00"
-    },
-    {
-      "id": 310922,
-      "name": "VAUDE Escape Light Regenjacke für Herren – Wasserdicht und atmungsaktiv mit 2-Lagen-Membran, Übergangsjacke für Wandern, Radfahren und Reisen – dark sea uni,",
-      "category": "sonstiges",
-      "price": 69.79,
-      "priceBefore": 120.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31qPkNq65AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/769e1bd1ee42e057?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:40:29+02:00"
     }
   ]
 }
