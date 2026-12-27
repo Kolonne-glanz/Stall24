@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:38:24.179248+00:00",
+  "updated_at": "2026-12-27T15:40:39.382799+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 89064,
+      "name": "GTV G-TECH LED Lampe A60 E27 9,5W 900lm 6500K Tageslichtweiß 230V 200° Glühbirne Birnenform Energiesparlampe",
+      "category": "haushalt",
+      "price": 0.58,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21VOrlFOiDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88a9f91204d8b3df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:40:34+02:00"
+    },
+    {
+      "id": 21004,
+      "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
+      "category": "haushalt",
+      "price": 111.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41AINGe9PKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29e124b6d5b1cb37?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:40:34+02:00"
+    },
+    {
+      "id": 147740,
+      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
+      "category": "drogerie",
+      "price": 243.79,
+      "priceBefore": 409.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/51PEbeNgcxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2ebe343d0d540f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:39:09+02:00"
+    },
+    {
+      "id": 312053,
+      "name": "Tommy Hilfiger Herren Brand Love RWB Graphic Tee Mw0mw44875 S/S T-Shirt, Weiß (Weiß), S",
+      "category": "mode",
+      "price": 18.68,
+      "priceBefore": 39.9,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/311KiRQ-XFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b020060704a6d3b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:38:29+02:00"
+    },
     {
       "id": 137481,
       "name": "Soehnle Digitale Küchenwaage Roma Silver, bis 5 kg Tragkraft | Haushaltswaage mit abnehmbarem Wiegeteller aus Sicherheitsglas, Backwaage mit großer LCD-Anzeige,",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:33:09+02:00"
-    },
-    {
-      "id": 301186,
-      "name": "Lico Marvin Herren Fitnessschuhe, Anthrazit Schwarz Lemon, 36 EU",
-      "category": "mode",
-      "price": 10.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31JCiqcU+aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b47b7a35c29d7d5a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:32:29+02:00"
-    },
-    {
-      "id": 305784,
-      "name": "GIGABYTE GeForce GTX 1650 D6 OC 4G (rev. 4.0) Grafikkarte, 4 GB GDDR6 128-bit, GV-N1656OC-4GD G40 Grafikkarte",
-      "category": "elektronik",
-      "price": 853.26,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41bNCEMJoiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40df809478e48a8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:31:54+02:00"
-    },
-    {
-      "id": 311934,
-      "name": "adidas Unisex Kinder Initiation J Shoes, Grey Three/Grey Five/Grey Two, 36 EU",
-      "category": "mode",
-      "price": 20.69,
-      "priceBefore": 60.0,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/312lCz2RfbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5649ec8ac010ea5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:31:39+02:00"
-    },
-    {
-      "id": 33391,
-      "name": "JACK & JONES JJEBASIC Sweat Crew Neck NOOS",
-      "category": "mode",
-      "price": 19.5,
-      "priceBefore": 29.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31CfAiA61VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9355dba7614cc0f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:30:54+02:00"
     }
   ]
 }
