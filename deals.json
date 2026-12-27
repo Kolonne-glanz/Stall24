@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T18:34:26.030090+00:00",
+  "updated_at": "2026-12-27T18:36:25.355824+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312399,
+      "name": "Diesel Mr. Daddy Uhr für Herren, Quarz-Multifunktionswerk mit Edelstahlarmband",
+      "category": "mode",
+      "price": 317.55,
+      "priceBefore": 489.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41oYg9fPh6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c51300c5bb049778?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:36:14+02:00"
+    },
+    {
+      "id": 312398,
+      "name": "Pritt Klebestift, kinderfreundlicher Kleber für Schule & Büro, 24x43g | 97% natürliche Inhaltsstoffe inkl. Wasser, lösemittelfrei, faltenfreies Kleben, auswasch",
+      "category": "haushalt",
+      "price": 25.0,
+      "priceBefore": 39.36,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41QOwC55tqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a5a7d79a84a7367?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:36:09+02:00"
+    },
+    {
+      "id": 312397,
+      "name": "RÖSLE Schüssel konisch, Hochwertige Edelstahlschüssel zur Zubereitung und Aufbewahrung von Speisen, Gastronomiegröße, Großmengen, Edelstahl 18/10, spülmaschinen",
+      "category": "haushalt",
+      "price": 33.29,
+      "priceBefore": 49.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31mxIpQz6aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9bbac0ceffb0714b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:35:39+02:00"
+    },
+    {
+      "id": 312396,
+      "name": "Gant Herren Reg Archive Shield Hoodie Kapuzenpullover, Evening Blue, L EU",
+      "category": "mode",
+      "price": 77.86,
+      "priceBefore": 140.0,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31LDgj68rfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9819c7f7b8e1e13f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:35:14+02:00"
+    },
+    {
+      "id": 176894,
+      "name": "Philips Hue Smart LED A60 Lampen, E27, 4er Pack | White & Color Ambiance Licht, 16 Mio. Farben, 810 lm, 6 W, Dimmbar, App- und Sprachsteuerung, Smart Home",
+      "category": "haushalt",
+      "price": 134.89,
+      "priceBefore": 199.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41l9U2GMndL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58800f908442a286?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:35:09+02:00"
+    },
+    {
+      "id": 303784,
+      "name": "Superfit Mädchen FUSSBETTPANTOFFEL Hausschuhe, SCHWARZ/SILBER 0100",
+      "category": "mode",
+      "price": 18.57,
+      "priceBefore": 33.95,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31rH4z6zBlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23f51cb4cc7accb1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:34:44+02:00"
+    },
+    {
+      "id": 312394,
+      "name": "Prophete Fahrradhelm, Erwachsenenhelm, INMOLD, 58-61cm,weiß",
+      "category": "sonstiges",
+      "price": 17.99,
+      "priceBefore": 29.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41xBKO5B79L._SL500_.jpg",
+      "url": "https://s.pirat.deals/58c89ff5501e77f7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:34:44+02:00"
+    },
     {
       "id": 312392,
       "name": "Clinique All About Clean™ Rinse-Off Foaming Cleanser | Creme-Mousse Gesichtsreiniger zum sanften Entfernen von Make-up | Schaumreiniger für gründliche Reinigung",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/3506046aba51e03e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:41:24+02:00"
-    },
-    {
-      "id": 312279,
-      "name": "Skechers Mädchen Microspec Max Advance Glitz Gala Turnschuhe, Black Synthetic Rose Gold Trim, 28 EU",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 49.95,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41qk7Yxi3pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7d6e7f41fdeafb7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:41:19+02:00"
-    },
-    {
-      "id": 188532,
-      "name": "BERING Damen Uhr Quarz Movement - Classic Collection mit Edelstahl und Saphirglas 12927-010",
-      "category": "mode",
-      "price": 62.27,
-      "priceBefore": 129.0,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/31kzxuu88HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b1f0bc1ece87745d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:41:09+02:00"
-    },
-    {
-      "id": 312277,
-      "name": "YASHE Elektrischer Faltbarer Allesschneider, 17cm Klinge, 180W | Brotschneidemaschine mit Edelstahl-Sägezahnschneide, Schnittstärke 0–15 mm, für Fleisch, Käse, ",
-      "category": "haushalt",
-      "price": 50.07,
-      "priceBefore": 59.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/31Cv3F+tyjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d0cb2d07ee94e49a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:41:04+02:00"
-    },
-    {
-      "id": 284649,
-      "name": "Fun House Peppa Pig Kindersitz, faltbar, Höhe 47 x B 54 x T 42 cm, Polyester, Rot",
-      "category": "haushalt",
-      "price": 17.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/418DuiuKjOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e86007c7fb1f494?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:39:59+02:00"
-    },
-    {
-      "id": 312275,
-      "name": "Sterntaler Mütze mit Ohrenklappen und Bindebändern, Alter: ab 0-2 Monate, Größe: 37, Blau (Marine)",
-      "category": "mode",
-      "price": 9.54,
-      "priceBefore": 14.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41g+ahN11CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9d380bff7837054?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:36:14+02:00"
-    },
-    {
-      "id": 157101,
-      "name": "Eisentabletten hochdosiert 180x mit 40 mg Eisen + Vitamin C (40 mg) aus Hagebutten - EISEN + Vitamin C FORTE mit bioverfügbarem Eisenbisglycinat - laborgeprüft ",
-      "category": "drogerie",
-      "price": 7.95,
-      "priceBefore": 12.95,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41VuEkhX2EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d29d160c30e84a9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:34:39+02:00"
-    },
-    {
-      "id": 717,
-      "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
-      "category": "haushalt",
-      "price": 119.99,
-      "priceBefore": 249.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41yD4QAlXNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:34:24+02:00"
     }
   ]
 }
