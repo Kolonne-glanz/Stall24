@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T10:58:24.937718+00:00",
+  "updated_at": "2026-12-27T11:00:58.798186+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311594,
+      "name": "KI Übersetzer Kopfhörer Echtzeit - 198 Sprachen 4-in-1 Übersetzungsgerät | German-English Translator, Bluetooth 6.4 AI-Übersetzungs-Ohrenhörer mit offenem Ohr- ",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 179.99,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/51ihsNt5qEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93e2449479918999?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:00:49+02:00"
+    },
+    {
+      "id": 292093,
+      "name": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub | Kindgerechte Alexa, Smarter WLAN- und Bluetooth-Lautsprecher, Mit sattem Klang, 1 Jahr Kids+ enthalten",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 99.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31dWJMnVE6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba33244a2885dd72?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:00:49+02:00"
+    },
+    {
+      "id": 309697,
+      "name": "Lomffy Dampfreiniger Handgerät mit Touchscreen, Handdampfreiniger mit 3 Modi & 12-Teiligem Zubehör & Sicherheitssperre, 400ML Wassertank Tragbarer Steam Cleaner",
+      "category": "haushalt",
+      "price": 24.64,
+      "priceBefore": 55.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/51Mr9IWmH2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:00:49+02:00"
+    },
+    {
+      "id": 311591,
+      "name": "Skechers Damen Arya-Swiftly Hands Free Slip-In-Sneaker, Schwarz, 36 EU | Modern Comfort Lässig, Slip-Ins, Luftgekühlter Memory-Schaum, Stretch-Passform, Maschin",
+      "category": "mode",
+      "price": 32.48,
+      "priceBefore": 79.95,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41IwVX51lvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2be997805b7b9bdb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:00:39+02:00"
+    },
+    {
+      "id": 847,
+      "name": "Effeet Sneaker Socken Herren Damen 10 Paar, Atmungsaktive Baumwolle Sportsocken, Kurz Halbsocken Laufsocken Schwarz 39-42",
+      "category": "mode",
+      "price": 10.43,
+      "priceBefore": 32.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/41RBY7UWjSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00c8ed28a53d0f0f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:00:04+02:00"
+    },
+    {
+      "id": 311589,
+      "name": "Get Trend Bluey Haarklammern Mädchen, 28-teiliges Haarschmuck Kinder Set | Haarreifen, Scrunchies, Claw Clips, Armband, Ring und Halskette, Haarstyling Geschenk",
+      "category": "spielzeug",
+      "price": 10.39,
+      "priceBefore": 17.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/51G0V2Tu38L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4eafafecb02e1107?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:58:39+02:00"
+    },
     {
       "id": 138697,
       "name": "CHERRY MW 2310 2.0, Kabellose Optische Maus, Beidhändig Nutzbar, Schwarz | Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Plug & Play, 10 m Reichweite, 6",
@@ -1300,18 +1372,6 @@
       "updated": "2026-12-27T10:58:59+02:00"
     },
     {
-      "id": 847,
-      "name": "Effeet Sneaker Socken Herren Damen 10 Paar, Atmungsaktive Baumwolle Sportsocken, Kurz Halbsocken Laufsocken Schwarz 39-42",
-      "category": "mode",
-      "price": 10.43,
-      "priceBefore": 32.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/41RBY7UWjSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00c8ed28a53d0f0f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:57:54+02:00"
-    },
-    {
       "id": 5978,
       "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
       "category": "haushalt",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:54:59+02:00"
-    },
-    {
-      "id": 622,
-      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
-      "category": "elektronik",
-      "price": 198.0,
-      "priceBefore": 249.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:49+02:00"
-    },
-    {
-      "id": 311472,
-      "name": "Lights4fun Set aus Koniferen-Girlande & LED-Kranz mit Timer, 216 cm & 60 cm | Batteriebetriebenes Set mit Zeitschaltuhr, Weihnachtsdeko für Außen",
-      "category": "haushalt",
-      "price": 124.99,
-      "priceBefore": 159.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/511w3pUkRxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b62e9882b9636baa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:39+02:00"
-    },
-    {
-      "id": 99885,
-      "name": "EASINE D90 Akku Nass Trockensauger Selbstreinigung Saugwischer | Wischsauger Kabellos, Leicht, Dual-Tank-Design, Smart-LED-Display mit Sprachausgabe, für Böden,",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 199.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31kKZg7NXLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb21a9c5353b8bf9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:09+02:00"
-    },
-    {
-      "id": 293951,
-      "name": "Calvin Klein Low Top",
-      "category": "mode",
-      "price": 28.18,
-      "priceBefore": 99.9,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/31MlQDZoNkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36abf98c9ef4dc59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:04+02:00"
-    },
-    {
-      "id": 309338,
-      "name": "Gesichtsmaske 102 Stück, Tuchmasken Set mit 17 Typen, Geschenk für Frauen | Feuchtigkeitsspendende Gesichtsmasken mit 17 Frucht & Pflanzenextrakten, Geschenk fü",
-      "category": "drogerie",
-      "price": 17.09,
-      "priceBefore": 29.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51IpCTwHlAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:04+02:00"
     }
   ]
 }
