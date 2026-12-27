@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T18:24:22.715925+00:00",
+  "updated_at": "2026-12-27T18:26:24.260405+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 266128,
+      "name": "Barbie Bubble Sparkle Meerjungfrau-Puppe mit Farbsträhnen im Haar | mit Seifenblasen-Funktion und -Flüssigkeit, Tablett und Bürste, langes Blondes Haar, JLW56",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 26.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31EMuWJUcDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80205ecba905be01?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:26:19+02:00"
+    },
+    {
+      "id": 301217,
+      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Violett (Lacey Lilac), 2XL",
+      "category": "mode",
+      "price": 19.06,
+      "priceBefore": 49.9,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/41G7h4FdheL._SL500_.jpg",
+      "url": "https://s.pirat.deals/94b4420aa15eaf8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:26:04+02:00"
+    },
+    {
+      "id": 312380,
+      "name": "JACK & JONES JJEMULTI BODYWARMER COLLAR PS",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 59.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31VTQPBUREL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d706e738da574a26?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:25:34+02:00"
+    },
+    {
+      "id": 312379,
+      "name": "Tommy Hilfiger Herren Flip Flops Tumble Beach Sandal mit Logo, Blau (Desert Sky), 44",
+      "category": "mode",
+      "price": 23.06,
+      "priceBefore": 39.9,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31e3Gx9kaWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad214588bb11e592?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:24:54+02:00"
+    },
+    {
+      "id": 312378,
+      "name": "Schiesser Herren 3 PACK Slips mit weichem Bund Baumwolle Multipack - 95/5 | Unterwäsche - Unterhose",
+      "category": "mode",
+      "price": 18.93,
+      "priceBefore": 25.18,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/418HRgfZu6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/30dd4d07c6b8b85c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:24:39+02:00"
+    },
     {
       "id": 312377,
       "name": "Sone Smart One ZigBee Bewegungsmelder Mini Tuya Home Assistant | 33x27mm, 120° erfassung, gateway nötig, klebemontage, innenbereich",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/02f863756bc639d0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:23:29+02:00"
-    },
-    {
-      "id": 312262,
-      "name": "CHOCOLISSIMO Schokolade Geschenk - 30 handgefertigte Pralinen zu Weihnachten in edler Verpackung, Weihnachtspralinen in Holzkiste - Weihnachtsschokolade, Gesche",
-      "category": "lebensmittel",
-      "price": 36.99,
-      "priceBefore": 49.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/412NivzCgVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70f468ed0050c1a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:23:24+02:00"
-    },
-    {
-      "id": 310534,
-      "name": "Barbie, Family & Friends Malibu Limitless Adventure Blonde Modepuppe | Gepäck und Accessoires rund ums Reisen, JMJ47",
-      "category": "spielzeug",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31aHFVioQvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aea319a36a9dcd98?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:23:19+02:00"
-    },
-    {
-      "id": 312260,
-      "name": "Enesco Willow Tree The Holy Family Figurine",
-      "category": "haushalt",
-      "price": 44.0,
-      "priceBefore": 62.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31iDWh-N0SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8709439ed567d12d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:59+02:00"
-    },
-    {
-      "id": 301832,
-      "name": "Lindt Schokolade | LINDOR Kugeln Mischung, 1370g Beutel, Großpackung | ca. 108 Kugeln in 11 Sorten, darunter Stracciatella, Nuss, Caramel, Cheesecake, Pistazie,",
-      "category": "lebensmittel",
-      "price": 38.62,
-      "priceBefore": 57.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41vsctIneJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/20abf86f6b2f93fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:39+02:00"
-    },
-    {
-      "id": 222060,
-      "name": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI",
-      "category": "elektronik",
-      "price": 168.24,
-      "priceBefore": 279.9,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c122eb6ba457bfa3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:34+02:00"
     }
   ]
 }
