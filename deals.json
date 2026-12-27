@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T15:18:29.722489+00:00",
+  "updated_at": "2026-12-27T15:20:38.296967+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 205200,
+      "name": "femometer Fieberthermometer für Babys, Kinder und Erwachsene, kontaktloses Stirnthermometer Infrarot Thermometer mit sofortiger genauer Ablesung, Fieberalarm (w",
+      "category": "elektronik",
+      "price": 16.99,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/316BmRfMfkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9eadbeb6536e5a21?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:20:29+02:00"
+    },
+    {
+      "id": 312020,
+      "name": "Green Cell® AC14B3K AC14B8K Laptop Akku für Acer Aspire 5 A515 A515-41G A515-51 A515-51G A515-52G A515-52G A517-51 A517-51G 7 A715 A715-71G A715-72G A717 A717-7",
+      "category": "elektronik",
+      "price": 27.63,
+      "priceBefore": 34.95,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/413fXlOVKxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b70ff949f9f44dbf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:20:09+02:00"
+    },
     {
       "id": 305863,
       "name": "Milka Milka Mini Stars, Kekse mit weißer Schokolade, 185 g (16er-Pack) | Knusprige Milka Mini Stars, Kekse mit zarter weißer Schokolade für süßen Genuss zum Tei",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/96f9ec18c0464dd0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:15:59+02:00"
-    },
-    {
-      "id": 172129,
-      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
-      "category": "lebensmittel",
-      "price": 29.73,
-      "priceBefore": 47.84,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:15:59+02:00"
-    },
-    {
-      "id": 246291,
-      "name": "Haarschneidemaschine Profi, Haarschneider USB C-Ladung Trimmer Herren LED Anzeige, IPX6 Wasserdichte Präzisionstrimmer,<65 dB,Profi Barber Set für Herren zu Hau",
-      "category": "drogerie",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51oqRp9ZszL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f27bb2d9c3c18a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:14:24+02:00"
     }
   ]
 }
