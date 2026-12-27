@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:01:05.027144+00:00",
+  "updated_at": "2026-12-27T12:02:50.310649+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311712,
+      "name": "NIKE Herren White/Black-White Herren Court Vision Low Next Nature Shoes 44.5",
+      "category": "mode",
+      "price": 49.75,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31R++El54TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9da93ffdff1f0ec4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:02:24+02:00"
+    },
+    {
+      "id": 76286,
+      "name": "Haarlosy IPL Geräte Haarentfernung Laser mit Schmerzfreie Kühlfunktion | 999,900 Lichtimpulse, 5 Energiestufen, 2 Mouds IPL Haarentfernung Laser für Frauen, Män",
+      "category": "drogerie",
+      "price": 69.96,
+      "priceBefore": 249.99,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/41nxqf4w0tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2918330ef16e1b55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:02:19+02:00"
+    },
+    {
+      "id": 311179,
+      "name": "PAW PATROL: Der Dino Film Dino Abenteuer Figuren 6er-Pack, ab 3 Jahre | Set aus Ryder, Dino Timmy, Rex, Marshall, Chase, Skye | Bewegliche Arme, Beine, Köpfe | ",
+      "category": "spielzeug",
+      "price": 13.97,
+      "priceBefore": 24.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/4142Z1T1HeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:01:34+02:00"
+    },
     {
       "id": 303673,
       "name": "VATAN Automatik Gürtel Herren, Ratsche Ledergürtel 35mm Breit | Herrengürtel mit Verstellbarer Schnalle, Passend Zuschneidbar, Ohne Löcher, Business Anzüge, Ges",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ba33244a2885dd72?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:00:49+02:00"
-    },
-    {
-      "id": 309697,
-      "name": "Lomffy Dampfreiniger Handgerät mit Touchscreen, Handdampfreiniger mit 3 Modi & 12-Teiligem Zubehör & Sicherheitssperre, 400ML Wassertank Tragbarer Steam Cleaner",
-      "category": "haushalt",
-      "price": 24.64,
-      "priceBefore": 55.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/51Mr9IWmH2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:00:49+02:00"
-    },
-    {
-      "id": 311591,
-      "name": "Skechers Damen Arya-Swiftly Hands Free Slip-In-Sneaker, Schwarz, 36 EU | Modern Comfort Lässig, Slip-Ins, Luftgekühlter Memory-Schaum, Stretch-Passform, Maschin",
-      "category": "mode",
-      "price": 32.48,
-      "priceBefore": 79.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41IwVX51lvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2be997805b7b9bdb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:00:39+02:00"
-    },
-    {
-      "id": 847,
-      "name": "Effeet Sneaker Socken Herren Damen 10 Paar, Atmungsaktive Baumwolle Sportsocken, Kurz Halbsocken Laufsocken Schwarz 39-42",
-      "category": "mode",
-      "price": 10.43,
-      "priceBefore": 32.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/41RBY7UWjSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00c8ed28a53d0f0f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:00:04+02:00"
     }
   ]
 }
