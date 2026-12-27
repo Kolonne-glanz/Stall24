@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:32:21.721705+00:00",
+  "updated_at": "2026-12-27T04:34:23.887744+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311024,
+      "name": "Lee Men's Legendary Athletic Tapered Leg Jean, Neptune, 31W x 34L",
+      "category": "mode",
+      "price": 49.86,
+      "priceBefore": 105.09,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/312CLfZ8ErL._SL500_.jpg",
+      "url": "https://s.pirat.deals/755362030abee4fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:33:49+02:00"
+    },
     {
       "id": 311023,
       "name": "Utopia Bedding Bettdecke Ohne Bezug 140x200 cm, Winterbettdecke, Weiß | 370 GSM Bettdecke weichem Polyester, Kassettensteppung und Oeko-TEX® Standard 100 Zertif",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:07:59+02:00"
-    },
-    {
-      "id": 291419,
-      "name": "Logitech G G522 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset, Full-Band-Mikrofon, Tri-Connect (Lightspeed, Bluetooth, USB A auf C), LIGHTS",
-      "category": "elektronik",
-      "price": 185.92,
-      "priceBefore": 239.98,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41SNm43xAwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8a9c7d24331a8da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:07:54+02:00"
     }
   ]
 }
