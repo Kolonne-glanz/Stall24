@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:08:38.242823+00:00",
+  "updated_at": "2026-12-27T22:10:36.451191+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312695,
+      "name": "Das fünfte Element [Blu-ray]",
+      "category": "medien",
+      "price": 6.07,
+      "priceBefore": 8.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/51kWSeTG0BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7418e902b885a62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:09:04+02:00"
+    },
+    {
+      "id": 312694,
+      "name": "Tommy Hilfiger Herren Jeans Hose Slim Denton Blue Straight Fit, Blau (Tex Blue), 30W/32L",
+      "category": "mode",
+      "price": 29.69,
+      "priceBefore": 39.87,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/31TyfFO6qJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67ad449fbe5a8c30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:09:04+02:00"
+    },
+    {
+      "id": 295366,
+      "name": "Tommy Hilfiger Herren Jeans Hose Madison Tate Regular Fit, Blau (Tate Rinse), 42W/32L",
+      "category": "mode",
+      "price": 31.22,
+      "priceBefore": 99.9,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/317gPr4ckIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eaa2ea256be4c72d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:08:39+02:00"
+    },
     {
       "id": 278581,
       "name": "Klein Heizlüfter - Energiesparend elektrische heizung mit Luftbefeuchter,1200w PTC Keramik Heizlüfter Schwenkbar mit Timer,Tragbare Tisch Elektro Heizofen Space",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1ad3150dc0c05a87?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:33:59+02:00"
-    },
-    {
-      "id": 306161,
-      "name": "JACK & JONES Jpstmarco Bowie Noos",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31xwDIjt1cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9798733fcdb00b14?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:32:14+02:00"
-    },
-    {
-      "id": 312574,
-      "name": "Skechers Damen On-The-Go Flex Radiant Sandy Turnschuhe, Navy, 40 EU",
-      "category": "mode",
-      "price": 31.79,
-      "priceBefore": 45.07,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41fSC7AWAqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80c1732fddd104cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:32:04+02:00"
-    },
-    {
-      "id": 296986,
-      "name": "Mini Weihnachtsbaum Kleiner Weihnachtsbaum mit Beleuchtung LED Tisch Weihnachtsbaum klein künstlich geschmückt für Weihnachten Deko 40cm (Rot)",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51JM8w95sYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07f6bf7c1c1af3b5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:31:34+02:00"
     }
   ]
 }
