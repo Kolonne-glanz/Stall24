@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:20:36.450468+00:00",
+  "updated_at": "2026-12-27T08:22:29.008592+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311275,
+      "name": "Amazon Alexa-Sprachfernbedienung für Fire TV (4. Gen.) | Mit TV-Steuerungstasten, Kompatibles Fire TV-Gerät erforderlich",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/314r0RGlpoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32ef1f1a62435f29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:21:49+02:00"
+    },
+    {
+      "id": 282348,
+      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
+      "category": "elektronik",
+      "price": 31.99,
+      "priceBefore": 39.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:21:24+02:00"
+    },
+    {
+      "id": 311273,
+      "name": "Helly Hansen Damen W Aden Jacke, Marineblau, 2XL",
+      "category": "sonstiges",
+      "price": 57.95,
+      "priceBefore": 103.95,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/315viYdrnHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/31507f7effea93ab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:21:04+02:00"
+    },
+    {
+      "id": 295915,
+      "name": "adidas Unisex COPA Pure III League Firm Ground/Multi Ground Football Boots, Core Black/Cloud White/Lucid Lemon, 44 2/3 EU",
+      "category": "mode",
+      "price": 42.47,
+      "priceBefore": 85.0,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31OUZwA1uzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6dd673b534c8d42e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:20:49+02:00"
+    },
     {
       "id": 2038,
       "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/e783b742bf4f0d0e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:12:59+02:00"
-    },
-    {
-      "id": 311155,
-      "name": "adidas Men's Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts 3 Assorted919_4Am015 L",
-      "category": "mode",
-      "price": 15.35,
-      "priceBefore": 24.81,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31Ap+H20HOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be0fdbb51d04ec86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:12:39+02:00"
-    },
-    {
-      "id": 311154,
-      "name": "Tommy Hilfiger Herren Jeans Hose Slim Denton Blue Straight Fit, Blau (Tex Blue), 33W/30L",
-      "category": "mode",
-      "price": 43.0,
-      "priceBefore": 51.76,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/31TyfFO6qJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a00beaa27735c4f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:12:19+02:00"
-    },
-    {
-      "id": 311153,
-      "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
-      "category": "mode",
-      "price": 45.52,
-      "priceBefore": 109.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31zvLvDXazL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:59+02:00"
-    },
-    {
-      "id": 311152,
-      "name": "Tosima W6 Pro Fensterputzroboter 7200Pa mit App & Fernbedienung, fensterroboter, Aufbewahrungsbox – fensterputzer elektrisch für Glas, Wintergarten, Große & Kle",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 199.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41z0jLjmrgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce1b2dd2e8b99ae6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:54+02:00"
     }
   ]
 }
