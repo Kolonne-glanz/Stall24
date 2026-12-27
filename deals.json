@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T22:06:30.723468+00:00",
+  "updated_at": "2026-12-27T22:08:38.242823+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 278581,
+      "name": "Klein Heizlüfter - Energiesparend elektrische heizung mit Luftbefeuchter,1200w PTC Keramik Heizlüfter Schwenkbar mit Timer,Tragbare Tisch Elektro Heizofen Space",
+      "category": "werkzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41lpnEiEgtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e81401e635f38263?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:08:24+02:00"
+    },
+    {
+      "id": 139663,
+      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
+      "category": "sonstiges",
+      "price": 10.13,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:06:59+02:00"
+    },
     {
       "id": 241718,
       "name": "PUMA Herren Teamgoal 23 Casuals Tee T-shirt, Puma Black, XL EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/07f6bf7c1c1af3b5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:31:34+02:00"
-    },
-    {
-      "id": 696,
-      "name": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschichtung, backofenfest, Edelstahl, geniete",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 74.96,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31OuFwylTGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ea2c09e6dcb2839?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:30:54+02:00"
-    },
-    {
-      "id": 107764,
-      "name": "BOSS Herren Rn 2p Co/EL T-Shirt, Black1, XL EU",
-      "category": "mode",
-      "price": 24.86,
-      "priceBefore": 39.95,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/21-gKD8ma2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/de9103ebfcf503fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:30:49+02:00"
     }
   ]
 }
