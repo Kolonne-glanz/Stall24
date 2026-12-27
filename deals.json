@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:20:37.682210+00:00",
+  "updated_at": "2026-12-27T21:22:23.554927+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312638,
+      "name": "4smile Weihnachtsbaum künstlich, 220 cm – Nordmanntanne | Premium Tannenbaum mit naturgetreuen PE-Spitzen und dichtem Nadelkleid – 10 Jahre Garantie, Holzstände",
+      "category": "haushalt",
+      "price": 84.76,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51j0KTNR-3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a651d007867f284?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:20:59+02:00"
+    },
     {
       "id": 312637,
       "name": "150cm Trampolin für Kinder, 5-in-1 Kleinkind Trampolin Innen & Außen mit Verstellbarer Gymnastikstange und Spielzeug, Geschenk für Jungen und Mädchen 3–8 Jahre ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/decf2a1c966e012e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:52:44+02:00"
-    },
-    {
-      "id": 301125,
-      "name": "HOTO Präzisions-Schraubendreher-Set, 48 in 1 Magnetische Bits, Werkzeug | Handy Reparatur für Brillen Uhren Uhrmacher PC Laptop Switch PS4/5 Kamera, Feinmechani",
-      "category": "werkzeug",
-      "price": 65.95,
-      "priceBefore": 89.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41OC27JkolL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e522a472b0c4171c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:52:34+02:00"
     }
   ]
 }
