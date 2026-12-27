@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:31:01.603686+00:00",
+  "updated_at": "2026-12-27T03:32:22.024873+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 160028,
+      "name": "PHILIPS Kaffeevollautomat LatteGo 3300 Serie, Chrom, 6 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, SilentBrew, Farb-Touch-Display",
+      "category": "haushalt",
+      "price": 341.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41ZYlPNs7JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a98cf7ad18b87bb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:31:14+02:00"
+    },
     {
       "id": 34446,
       "name": "WECLEAN C2 Nasssauger Polsterreiniger Gerät,Waschsauger für Teppich Sofas | mit 2 getrennte Wassertanks,Zwei Spezialbürsten für vielseitige Reinigung,ideal für ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3ae993e186236142?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:43:39+02:00"
-    },
-    {
-      "id": 310884,
-      "name": "Lexibook, Harry Potter, Magnetisches Schachbrett, CGM300HP | Magnetisches & klappbares Schachbrett, 32 Figuren, Familienspiel",
-      "category": "spielzeug",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51wEcanMIWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9c83bd07b88e5e3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:43:34+02:00"
     }
   ]
 }
