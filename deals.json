@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T16:58:23.783143+00:00",
+  "updated_at": "2026-12-27T17:01:04.932940+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292505,
+      "name": "Yibaijia Mini Whiteboard, magnetisch & doppelseitig, A4 Magnettafel | Trocken abwischbar, inkl. Stiften, Radiergummi & Magneten, 30 x 21 cm – für Büro, Zuhause",
+      "category": "haushalt",
+      "price": 7.88,
+      "priceBefore": 9.88,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41GBbn7IadL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f717bf0fe40ac55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:00:54+02:00"
+    },
+    {
+      "id": 288254,
+      "name": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück | 270Std,870g,Weihnachtskerzen 100% Natürliches Sojawachs,Wichtel Geschenke,Kleine We",
+      "category": "haushalt",
+      "price": 8.48,
+      "priceBefore": 15.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/51FdxQ8R2XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ddbd5f7e0b40709?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:00:14+02:00"
+    },
+    {
+      "id": 230391,
+      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Dark Blue/White, XXL",
+      "category": "sonstiges",
+      "price": 12.99,
+      "priceBefore": 20.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31DjAq6fp7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7cc8bde9c82b64cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:00:14+02:00"
+    },
+    {
+      "id": 2769,
+      "name": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindern",
+      "category": "haushalt",
+      "price": 329.99,
+      "priceBefore": 599.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87da10d91b91c2da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:00:04+02:00"
+    },
     {
       "id": 266212,
       "name": "SLUNSE FITNESS Heimtrainer Fahrrad mit App, Einstellbarer Magnetischer Widerstand Hometrainer Fahrrad, Leise & Bequem Ergometer Heimtrainer mit Hantelablage, LC",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/837434b00f8d218b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:54:24+02:00"
-    },
-    {
-      "id": 208645,
-      "name": "KNKA HEPA Luftreiniger für Allergiker, Pollen & Allergene, kompakt, Weiß | HEPA Air Purifier, 100 m³/h CADR, 4 Stufen, 2/4/8h Timer, blau-violettes Licht, Aroma",
-      "category": "werkzeug",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41ZbzUs1BwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/582b3e406c9782cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:54:09+02:00"
-    },
-    {
-      "id": 7936,
-      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
-      "category": "sonstiges",
-      "price": 9.74,
-      "priceBefore": 16.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:53:19+02:00"
-    },
-    {
-      "id": 136049,
-      "name": "Wera 950/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, 9-teilig, 05021406001",
-      "category": "werkzeug",
-      "price": 9.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Ad7LIZyPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ee5b36fe4576a92?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:53:19+02:00"
-    },
-    {
-      "id": 312091,
-      "name": "FourFurPets Kratzbaum groß mit Katzenkratzbaum für Maine Coons, Braun | 185 cm Stabil Kratzbaum für große Katzen, mit große Plattform, Körben, Grosse Höhle und ",
-      "category": "sonstiges",
-      "price": 139.99,
-      "priceBefore": 179.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41d4nywXSKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d7b8426df9c912e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:52:59+02:00"
     }
   ]
 }
