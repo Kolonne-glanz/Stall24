@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T23:22:22.720525+00:00",
+  "updated_at": "2026-12-27T23:24:26.569340+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312789,
+      "name": "ZAAWUUT 6 Stück Waschbecken-Überlaufabdeckungen, einlagig, massive Ringlochkappen, Waschbeckenverkleidung, Überlaufabdeckung, Einsatz in runden Löchern, Ersatzt",
+      "category": "haushalt",
+      "price": 1.2,
+      "priceBefore": 7.99,
+      "discount": 85,
+      "image": "https://m.media-amazon.com/images/I/31Mvngdr4xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47c7824f59597aeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:24:24+02:00"
+    },
+    {
+      "id": 312788,
+      "name": "Aigle Herren Parcours 2 Vario Gummistiefel, Braun (Brun), 39 EU | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdic",
+      "category": "mode",
+      "price": 105.76,
+      "priceBefore": 190.0,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/21YmAmcUAZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ae7dde33bafb602?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:22:44+02:00"
+    },
     {
       "id": 312787,
       "name": "Unicook Grillabdeckung Wetterfest, 152 x 58 x 107 cm | Wasserdicht, UV-beständig, Kältebeständig, mit Mesh-Luftöffnungen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/8b50e28e5cb93f27?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:50:29+02:00"
-    },
-    {
-      "id": 312669,
-      "name": "RÖSLE Edelstahl 18/10 Topf-Set 4-tlg., mit Glasdeckel und Schüttrand | 3 Universaltöpfe, 1 Stielkasserolle, Edelstahl 18/10, induktions- und spülmaschinengeeign",
-      "category": "haushalt",
-      "price": 75.99,
-      "priceBefore": 129.0,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/91LsTnDDsgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32d2c872b0b1eba9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:48:14+02:00"
-    },
-    {
-      "id": 312668,
-      "name": "Ralph Lauren Polo 67 Eau de Toilette, zitrischer Herrenduft, 200 ml | Frisches Männerparfüm mit spritziger Bergamotte, Ananas, Vetiver und Patchouli, sinnlicher",
-      "category": "drogerie",
-      "price": 71.96,
-      "priceBefore": 125.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31KHQVttXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a98e54783a6a4536?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:47:14+02:00"
     }
   ]
 }
