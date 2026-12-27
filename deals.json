@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T05:58:22.242761+00:00",
+  "updated_at": "2026-12-27T06:01:07.803976+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311079,
+      "name": "HORISUN Gelee‑Bügel‑freie BHS für Damen, Push‑Up‑Bralette Kabelloser BH | V‑Ausschnitt mit Muschelsaum,Vollflächige Abdeckung,Sanfte Unterstützung,Gepolsterter ",
+      "category": "mode",
+      "price": 18.89,
+      "priceBefore": 26.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/4105gwxF2KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2afb3e823f0f27f7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:00:59+02:00"
+    },
+    {
+      "id": 113333,
+      "name": "Simba Disney Lilo und Stitch, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 17.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/410ucZqW4ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:00:49+02:00"
+    },
+    {
+      "id": 311077,
+      "name": "TenhCreek Baby Neujahrsoutfit, 2Pcs Rentier Strampler Neugeborenes | Neugeborenes rotes Neujahrskostüm Junge Mädchen, Hoodie-Strampler und gestreifte Hose, fest",
+      "category": "spielzeug",
+      "price": 3.99,
+      "priceBefore": 18.99,
+      "discount": 79,
+      "image": "https://m.media-amazon.com/images/I/41lhWuWfHpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46c1105f2ba85901?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:00:44+02:00"
+    },
     {
       "id": 311076,
       "name": "Alvi Baby-Mäxchen Außensack Baumwolle Schäfchen beige - Beige 68/74 | Baby Schlafsack mit 2.5 TOG, für Sommer und Winter, Ganzjahresschlafsack, für Kleinkinder,",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:58:34+02:00"
-    },
-    {
-      "id": 172129,
-      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
-      "category": "lebensmittel",
-      "price": 29.73,
-      "priceBefore": 47.84,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:58:14+02:00"
-    },
-    {
-      "id": 310958,
-      "name": "VINATO Elektrischer Mini Zerkleinerer für Fleisch, Zwiebeln & Gemüse | Elektrischer Gemüse-Zerkleinerer, 200 W, 2 Klingen, 350 ml, Ein-Knopf-Bedienung, zerlegba",
-      "category": "haushalt",
-      "price": 20.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/4129IA6XP0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/79d1f2bb2505f0e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:51:09+02:00"
-    },
-    {
-      "id": 310957,
-      "name": "Canon XA60 Professionelle 4K Videokamera, 20x optischer Zoom, CMOS Sensor | Professionelle Videoproduktion; 4K UHD 25p Aufnahme, 20fach optischer Zoom, Hybrid-A",
-      "category": "elektronik",
-      "price": 0.0,
-      "priceBefore": 0.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/311s4NQ+HaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba24a41863557a34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:40:59+02:00"
     }
   ]
 }
