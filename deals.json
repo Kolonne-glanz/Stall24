@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:26:24.160624+00:00",
+  "updated_at": "2026-12-27T15:28:24.063603+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305053,
+      "name": "EWITTTI Pflanzenlampe LED Wachstumslichter für Zimmerpflanzen, Grow lampe,242 LEDs mit 4/8/12-Stunden-Timer,200W äquivalente höhenverstellbare Wachstumslichter ",
+      "category": "garten",
+      "price": 29.98,
+      "priceBefore": 39.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51-qT7htNfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bffbf524310219a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:28:19+02:00"
+    },
+    {
+      "id": 312032,
+      "name": "PULIOU Thermo Fahrradhandschuhe Herren & Damen, Warme Winterhandschuhe, Touchscreen-Fähig, Winddicht & rutschfest, Sporthandschuhe für Radfahren, Laufen, Wander",
+      "category": "sonstiges",
+      "price": 10.92,
+      "priceBefore": 29.99,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/41FQ7N5TK2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/597bb81b16967aeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:27:49+02:00"
+    },
+    {
+      "id": 1329,
+      "name": "Philips Sonicare 3100 elektrische Zahnbürste, Schallzahnbürste, Andruckkontrolle und Timer, Sugar Rose und Schwarz, Zweierpack, Modell HX3675/15",
+      "category": "drogerie",
+      "price": 65.24,
+      "priceBefore": 99.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41UJwf6ySbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2b80d3a788b89b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:27:44+02:00"
+    },
+    {
+      "id": 311294,
+      "name": "Baby Weihnachtsoutfit, 2Pcs Rentier Weihnachtsstrampler Baby 12-18 Monate | Neugeborene Rot Weihnachtskostüm Junge Mädchen, Kapuze Strampler und Gestreifter Hos",
+      "category": "mode",
+      "price": 3.99,
+      "priceBefore": 16.99,
+      "discount": 77,
+      "image": "https://m.media-amazon.com/images/I/51FraPHNHEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/05f200262f748119?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:27:04+02:00"
+    },
     {
       "id": 181784,
       "name": "Victorinox Swiss Classic Gemüsemesser & Sparschäler Set, Schwarz | Vielseitiges Küchen-Set für Obst und Gemüse, Rüstmesser mit spitzer Klinge und Pendelklinge a",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/a842a0821064fb14?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:20:54+02:00"
-    },
-    {
-      "id": 293739,
-      "name": "Yuhu Mütze Schal Handschuhe Set Damen, Thermo Geschenkset mit Loop Grau | Geschenke für Frauen, Weihnachtsgeschenke, Wintermütze Damen mit Loop als Nackenwärmer",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51k2zYQUfSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2bfd4c793adcec7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:20:44+02:00"
-    },
-    {
-      "id": 311912,
-      "name": "Mslitely Bühnenbeleuchtung, schwarze 2er-Packung Party-Diskokugel-Lichter, Mini-Projektions-Diskokugel-Lichter, geeignet für Partys, DJs, Discos, Bars, Clubs, W",
-      "category": "haushalt",
-      "price": 13.98,
-      "priceBefore": 17.98,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51bG1FljLnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f5fca108f4552ebe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:20:19+02:00"
-    },
-    {
-      "id": 311910,
-      "name": "Mslitely Bühnenbeleuchtung, weiße 2er-Packung Party-Diskokugellichter, Mini-Projektions-Diskokugellichter, geeignet für Partys, DJs, Discos, Bars, Clubs, Weihna",
-      "category": "haushalt",
-      "price": 10.98,
-      "priceBefore": 17.98,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/51GiGGtijOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96a1ccfc4f863c4f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:19:39+02:00"
-    },
-    {
-      "id": 311911,
-      "name": "Playshoes Winter-Bootie",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 25.42,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/410xDO3o2ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/1603270d1d77a1f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:19:39+02:00"
     }
   ]
 }
