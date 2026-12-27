@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T12:16:43.674334+00:00",
+  "updated_at": "2026-12-27T12:18:40.133298+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 250221,
+      "name": "Superfit Jungen Husky1 Gore-tex 1-006045 Stiefel, Blau Hellblau 8010, 22 EU",
+      "category": "mode",
+      "price": 44.25,
+      "priceBefore": 69.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31KJ3a7wwdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5a2669ff8a255fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:17:29+02:00"
+    },
     {
       "id": 311733,
       "name": "Android Tablet 10 Zoll Gemini AI, 30GB RAM+128GB ROM(2TB TF), 1280*800 HD Display, Octa Core Gaming Tablets, 8000mAh, 5G/2.4G WLAN, Widevine L1, 5+8MP/GMS, Tabl",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3f4191be04c83bce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:05:04+02:00"
-    },
-    {
-      "id": 311614,
-      "name": "Langarmtop,Pailletten Oberteile Damen Langarm Glitzer Silvester Outfit | V-Ausschnitt Bluse Silvester Damenbluse Glitzershirt Elegant Oberteile Festliche Party ",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41KaJ5wZFtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9722c6eaf2b87302?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:49+02:00"
     }
   ]
 }
