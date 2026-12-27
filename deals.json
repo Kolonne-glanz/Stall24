@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T19:04:23.786464+00:00",
+  "updated_at": "2026-12-27T19:06:27.737827+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312447,
+      "name": "48-teiliges Silvester Deko 2027 Set, Happy New Year Girlande, Brillen | 30 Fotorequisiten, 9 Kuchenstecker, Karton, Schwarz Gold, Brillen 13×15,5 cm, Silvester ",
+      "category": "spielzeug",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/61U9yLjW7OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/308371d18fbd0433?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:05:59+02:00"
+    },
+    {
+      "id": 215145,
+      "name": "MediaRange USB-Stick USB 2.0 8GB Schwarz | mit Drehkappe | Plug & Play | für Windows, macOS & Linux",
+      "category": "elektronik",
+      "price": 3.95,
+      "priceBefore": 6.49,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41UBFr2mPIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/203817b4d58bfeaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:04:39+02:00"
+    },
     {
       "id": 70674,
       "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/037c4daf46079744?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:07:09+02:00"
-    },
-    {
-      "id": 312327,
-      "name": "Melissa Damen Possession Ad Flache Sandalen, klar, 37 EU",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 55.0,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/410y5-WZ6mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe32290a99e54f88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:09+02:00"
-    },
-    {
-      "id": 312326,
-      "name": "Inglesina Tablett für Fast, Esstablett mit Getränkehalter für Tischsitz Fast Inglesina, Spülmaschinenfest",
-      "category": "baby",
-      "price": 20.0,
-      "priceBefore": 30.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/11phY+espAS._SL500_.jpg",
-      "url": "https://s.pirat.deals/3103542bc577175a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:04+02:00"
     }
   ]
 }
