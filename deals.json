@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T10:14:21.449349+00:00",
+  "updated_at": "2026-12-27T10:16:21.542547+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 221229,
+      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
+      "category": "drogerie",
+      "price": 21.5,
+      "priceBefore": 64.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f64145ba72ff85?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:15:54+02:00"
+    },
+    {
+      "id": 311511,
+      "name": "JACK & JONES Sense Trunks 3-Pack Noos",
+      "category": "mode",
+      "price": 17.46,
+      "priceBefore": 29.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31CtJHMbO2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2bc31b73f68aa364?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:15:54+02:00"
+    },
+    {
+      "id": 311509,
+      "name": "Yaheetech Tragbare Faltbank 6-Sitzer, Kein Zusammenbau Nötig, Schwarz | Campingbank mit Tragetasche Fußball Sitzbank Klappbank Campingbankstühle für Outdoor-Akt",
+      "category": "haushalt",
+      "price": 53.99,
+      "priceBefore": 79.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/413I55LFatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8e32a29e44612ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:15:49+02:00"
+    },
+    {
+      "id": 165475,
+      "name": "roborock F25 LT Gen 2 Nass Trockensauger, 20.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, 95°C Hochtemperatur Selbstreinigung, Dreifach-Kantenreinigung,",
+      "category": "haushalt",
+      "price": 229.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/3124M3fR6mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/da193bff8b1484ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:15:04+02:00"
+    },
+    {
+      "id": 300661,
+      "name": "Skechers Damen Max Cushioning Endeavour Sarasota Turnschuhe, Navy Textile/Trim, 40 EU",
+      "category": "mode",
+      "price": 29.79,
+      "priceBefore": 79.95,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41y8XuFIyWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc4535d003766669?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:14:59+02:00"
+    },
+    {
+      "id": 311506,
+      "name": "Cicy Bell Damen Button Down Bluse V Ausschnitt Langarmshirt Einfarbig Blusen Elegant Lässige Oberteile Himmelblau M",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 14.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/411T99SdwFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b317614a70387d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:14:24+02:00"
+    },
     {
       "id": 311504,
       "name": "LIKARTO® Montessori Lernposter A4, 12 Poster, Grundlagen 1, Buchstaben | Extra dickes Papier, beidseitig laminiert, Kinderzimmer, Kindergarten, Buchstaben lerne",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/2f9b66abf4be0e17?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:21:29+02:00"
-    },
-    {
-      "id": 68679,
-      "name": "ProtoArc EM11 NL Kabellos Ergonomische Vertikale Maus, Aufladbar, Schwarz | mit 3 Gerät (2*Bluetooth5.0+USB), für Kleine bis Mittelgroße Hände, für Computer, iP",
-      "category": "elektronik",
-      "price": 25.99,
-      "priceBefore": 29.99,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/31nX2BAXZzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d5a7fd7f542cc928?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:21:09+02:00"
-    },
-    {
-      "id": 311390,
-      "name": "NEXT Mädchen Stretch-Jerseyhose im Bootcut, 2er-Pack | Schwarz, 9 Jahre, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tro",
-      "category": "mode",
-      "price": 12.0,
-      "priceBefore": 35.0,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31FRzPgEYwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c44917985e3fa33?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:21:04+02:00"
-    },
-    {
-      "id": 304820,
-      "name": "Amazfit Active 2 Smartwatch 44mm, NFC Zahlung, AI, Sprachsteuerung | GPS & Kostenloses Kartenmaterial, 10 Tage Akku, Fitness Tracker mit 160+ Sportmodi, 5 ATM w",
-      "category": "sonstiges",
-      "price": 110.34,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41KwC6z5KVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/023f300759032334?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:19:39+02:00"
-    },
-    {
-      "id": 309491,
-      "name": "Android Tablet 17 mit GMS,Gemini AI,Widevine L1, 10-Zoll-Tablet mit Octa-Core,6000 mAh,5G/2,4 GHz WLAN 6, ,BT 5.1,2MP+8MP,30GB RAM+64GB ROM (TF/2 TB), Touchscre",
-      "category": "elektronik",
-      "price": 109.99,
-      "priceBefore": 249.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/51aOf649okL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc532fd65d4869af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:18:49+02:00"
-    },
-    {
-      "id": 311387,
-      "name": "JosiCat Sterilised Classic | 10kg | Katzenfutter trocken mit Geflügel | Premium Trockenfutter mit Reis für kastrierte erwachsene Katzen | wenig Fett & viel Prot",
-      "category": "sonstiges",
-      "price": 27.54,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31OfdMOQKIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28c8c937581db26c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:17:44+02:00"
-    },
-    {
-      "id": 308273,
-      "name": "Offene Ohr Kabellose Ohrhörer, Sport Bluetooth mit Echtzeitübersetzung | Kopfhörer mit 80 Stunden Akkulaufzeit, LED-Akkuanzeige, Geräuschunterdrückung, klarer S",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 169.99,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/41dLSEsJYnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5fc040754f04b27a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:17:29+02:00"
     }
   ]
 }
