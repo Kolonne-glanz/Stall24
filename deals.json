@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T07:04:36.390076+00:00",
+  "updated_at": "2026-12-27T07:06:24.165733+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311138,
+      "name": "Ribcage Flare H2'26 Belindas Light",
+      "category": "mode",
+      "price": 54.42,
+      "priceBefore": 130.0,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/313ZrWO9HSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/775136cdf84addf7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:06:19+02:00"
+    },
+    {
+      "id": 309549,
+      "name": "Pokémon-Sammelkartenspiel: Schwert und Schild 9: Strahlende Sterne – 3er Booster Display, Kartenspiel, ab Alter 6, für 2 Spieler, 10 Minuten Spielzeit",
+      "category": "spielzeug",
+      "price": 52.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51dtJckT+vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1435d53c0ca89c34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:04:59+02:00"
+    },
     {
       "id": 309816,
       "name": "Helly Hansen Herren Milford Jacket, Marineblau, L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e26646cf2c8ed4a7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T05:10:39+02:00"
-    },
-    {
-      "id": 311017,
-      "name": "BenQ MOBIUZ EX271QZ 27 Zoll Gaming Monitor, QD-OLED der 3. Generation, 500Hz, 0,03 ms, HDMI 2.1, USB-C, VESA DisplayHDR True Black 500, MOBIUZ-Farboptimierung, ",
-      "category": "elektronik",
-      "price": 676.97,
-      "priceBefore": 899.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41x+hoQSckL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3449535f0fdae4e4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:08:19+02:00"
-    },
-    {
-      "id": 311016,
-      "name": "KRÜGER Chai Latte Weiße Schokolade & Pistazie, 250g (10x 25g Sachets) | Instant-Pulver für Teegetränk | aromatisiert mit Pistazien-Aroma",
-      "category": "lebensmittel",
-      "price": 2.99,
-      "priceBefore": 3.39,
-      "discount": 12,
-      "image": "https://m.media-amazon.com/images/I/41Y+cOCTMhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a717d7bb2d53ada3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:51:14+02:00"
     }
   ]
 }
