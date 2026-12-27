@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T14:44:22.862597+00:00",
+  "updated_at": "2026-12-27T14:46:25.022185+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 293315,
+      "name": "JACK & JONES Male Slim Fit Jeans Glenn ICON JJ 357 50SPS 3436Blue Denim,Blue Denim,34W / 36L",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 79.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31J32j2RZAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/69922fe49a259e4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:45:09+02:00"
+    },
+    {
+      "id": 96048,
+      "name": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - [Nintendo Switch 2 - Key Card]",
+      "category": "medien",
+      "price": 26.99,
+      "priceBefore": 59.99,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/51m2vJeLDcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13351ba38897c278?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:45:09+02:00"
+    },
+    {
+      "id": 248285,
+      "name": "PLAYMOBIL | Cars | Magnum, P.I. Ferrari 308 GTS Quattrovalvole | Famous Cars | Supersportwagen | Sammlerstück für Autofans | Spielzeug für Sammler und Kinder ab",
+      "category": "spielzeug",
+      "price": 39.99,
+      "priceBefore": 69.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51mtXa+aXWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f34616ba4d0afd7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:45:04+02:00"
+    },
     {
       "id": 311966,
       "name": "Vidalo O-Neck L/S Knit Top- Noos",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/f993a1f55070caf6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:49:09+02:00"
-    },
-    {
-      "id": 311849,
-      "name": "PLAYMOBIL| City Action | SWAT-Multi-Terrain-Quad | Verwandelbares SEK Speedboot | Spielzeug für Kinder ab 5 Jahren | 71147",
-      "category": "spielzeug",
-      "price": 11.5,
-      "priceBefore": 22.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51eOhSEr1tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f847c30f8fcd377?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:48:54+02:00"
-    },
-    {
-      "id": 217870,
-      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:48:49+02:00"
-    },
-    {
-      "id": 297749,
-      "name": "Tommy Hilfiger Low Top",
-      "category": "mode",
-      "price": 48.99,
-      "priceBefore": 109.9,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31EXQgAbvlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c1f9a959d970459?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:48:29+02:00"
     }
   ]
 }
