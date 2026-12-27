@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T22:50:37.761980+00:00",
+  "updated_at": "2026-12-27T22:52:23.098886+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306643,
+      "name": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS free | 100% Vegetarian a",
+      "category": "drogerie",
+      "price": 5.47,
+      "priceBefore": 9.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/413Z-aWpJUS._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:51:54+02:00"
+    },
     {
       "id": 308959,
       "name": "ALLJOY Heizkissen,Ultraweich Wärmekissen für Nacken Rücken Schulter 60x30CM | Heizkissen mit Abschaltautomatik, Heizkissen Mit Schnellheizung, Maschinen Waschba",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/89793950ae60e418?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:18:54+02:00"
-    },
-    {
-      "id": 245192,
-      "name": "Logitech F310 kabelgebundenes Gamepad | Controller, Konsolen-Layout, 4 Tasten D-Pad, XInput/DirectInput, Griffflächen, 1,8 m Kabel, PC - Blau/Grau",
-      "category": "elektronik",
-      "price": 21.99,
-      "priceBefore": 34.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41M2a9KNaWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9053ff2c6415bf50?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:18:09+02:00"
     }
   ]
 }
