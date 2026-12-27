@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T19:26:24.086001+00:00",
+  "updated_at": "2026-12-27T19:28:18.201860+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 37,
+  "count": 36,
   "deals": [
     {
       "id": 291695,
@@ -398,18 +398,6 @@
       "url": "https://s.pirat.deals/71dee23ecbe00097?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:44:19+02:00"
-    },
-    {
-      "id": 4425,
-      "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 144.98,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/21c8WI8lBDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5cbc79ebc816df66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:02:24+02:00"
     },
     {
       "id": 287766,
