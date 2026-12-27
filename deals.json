@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T11:42:21.278161+00:00",
+  "updated_at": "2026-12-27T11:44:22.630351+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 285932,
+      "name": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 38 2/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
+      "category": "mode",
+      "price": 43.31,
+      "priceBefore": 80.0,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7649af2aab583c88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:43:39+02:00"
+    },
+    {
+      "id": 311676,
+      "name": "NIKE Herren White/Black-White Herren Court Vision Low Next Nature Shoes 42.5",
+      "category": "mode",
+      "price": 49.75,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31R++El54TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b2e36139e2ef795?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:43:34+02:00"
+    },
     {
       "id": 311675,
       "name": "THOMAS SABO Damen Charm-Anhänger Hase Charm Club 925 Sterling Silber 0819-007-12",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/471bea82d81db308?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:38:19+02:00"
-    },
-    {
-      "id": 244202,
-      "name": "LEGO Mario Kart – Mario & Standard-Kart 72037 | Bausatz für Erwachsene, Nintendo Figur und baubares Auto für Gaming Fans, Modellbau Gamer, Gaming Geschenk, 1972",
-      "category": "spielzeug",
-      "price": 118.99,
-      "priceBefore": 169.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41IJ7gyskaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07a551a61788f79a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:37:24+02:00"
-    },
-    {
-      "id": 311556,
-      "name": "SQlab Griffe 711 Stuby, Schwarz | Ergonomische Trekking Griffe mit kompakten Bar Ends für verschiedene Griffpositionen, Größe M",
-      "category": "sonstiges",
-      "price": 29.99,
-      "priceBefore": 49.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31kWroPV8cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de4f4bfba2ceebdb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:36:39+02:00"
     }
   ]
 }
