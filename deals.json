@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:12:25.304947+00:00",
+  "updated_at": "2026-12-27T14:14:22.635019+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 246291,
+      "name": "Haarschneidemaschine Profi, Haarschneider USB C-Ladung Trimmer Herren LED Anzeige, IPX6 Wasserdichte Präzisionstrimmer,<65 dB,Profi Barber Set für Herren zu Hau",
+      "category": "drogerie",
+      "price": 16.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51oqRp9ZszL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f27bb2d9c3c18a8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:14:24+02:00"
+    },
+    {
+      "id": 55287,
+      "name": "L'Oréal Men Expert XXL 5in1 Duschgel und Shampoo für Männer, Duschbad zur Reinigung von Körper, Haar und Gesicht, Herren Körperpflege für langanhaltende Frische",
+      "category": "drogerie",
+      "price": 4.42,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41IuEiH-3rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eeee6cee9bd3c38a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:14:19+02:00"
+    },
+    {
+      "id": 255186,
+      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
+      "category": "elektronik",
+      "price": 54.99,
+      "priceBefore": 159.98,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/21qrdbuIVlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce1aed552b8ab34e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:12:59+02:00"
+    },
+    {
+      "id": 247594,
+      "name": "Amazon Echo Spot, Schwarz + Ring Intercom Audio, Mach deine Gegensprechanlage intelligenter",
+      "category": "elektronik",
+      "price": 64.99,
+      "priceBefore": 199.98,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/31HVQCAruYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a47acc3fb0b2e92?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:12:49+02:00"
+    },
     {
       "id": 311896,
       "name": "Sharkoon Skiller SGP50 Black XXL",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/6f1bd5d2a1c1da4d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:46:34+02:00"
-    },
-    {
-      "id": 306737,
-      "name": "ROBUD Kinder Holzspielküche aus Massivholz, grün, ab 3 Jahren | Mit Geschirr, Töpfen und Gewürzen, fröhliche Farben, regt Rollenspiel und Fantasie an, Geschenki",
-      "category": "spielzeug",
-      "price": 89.09,
-      "priceBefore": 169.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41RXzrjB3FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bdee2ad43b7ad0fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:45:49+02:00"
-    },
-    {
-      "id": 311778,
-      "name": "Skechers Damen Skechers Viper Court Reload Slip-InTurnschuhe, White Synthetic/ Navy Textile/ Pink Trim, 38.5 EU",
-      "category": "mode",
-      "price": 33.88,
-      "priceBefore": 99.95,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/41-3L22o8FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b84f4331022ac0bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:45:44+02:00"
-    },
-    {
-      "id": 288407,
-      "name": "Tragbarer Energiesparender Heizlüfter, 1500W PTC-Keramik-Heizlüfter, Leiser Klein Elektrische Heizung mit Fernbedienung, 2 Modi, Timer, Überhitzungs- & Kippschu",
-      "category": "werkzeug",
-      "price": 17.5,
-      "priceBefore": 34.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41nlUbQk4wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/34cf60f36d5c34a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:45:19+02:00"
-    },
-    {
-      "id": 305523,
-      "name": "PureCozy Vintage Teppich Wohnzimmer 200x300cm Beige Wohnzimmerteppich Waschbarer rutschfest Weich Kurzflor Teppiche Kinderzimmer Schlafzimmer Esszimmer Carpet B",
-      "category": "haushalt",
-      "price": 65.99,
-      "priceBefore": 109.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51ATxCL7nkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3fb14da5b34cc185?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:45:09+02:00"
     }
   ]
 }
