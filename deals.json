@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T23:42:22.054106+00:00",
+  "updated_at": "2026-12-27T23:44:29.614354+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312819,
+      "name": "BOSS Paddy Structure 10280616 01",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 99.95,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/11-gkSxKW8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/86d8ed669cbe5973?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:42:59+02:00"
+    },
+    {
+      "id": 6861,
+      "name": "roborock H60 Ultra Akku Staubsauger, 210AW Saugleistung, bis 90Min Laufzeit | kabelloser staubsauger mit 90° Flexibler Saugrohr, Staubsauger kabellos, Anti-Tang",
+      "category": "haushalt",
+      "price": 178.0,
+      "priceBefore": 349.99,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41SwCE2SqhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2302d2cdd4ec4445?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:42:59+02:00"
+    },
     {
       "id": 312817,
       "name": "Calvin Klein Damen T-Shirt Kleid Monologo Mini, Schwarz (Black), S",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/661b3f12c492f939?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:12:59+02:00"
-    },
-    {
-      "id": 215190,
-      "name": "Jack Wolfskin ICELAND 3IN1 JKT K",
-      "category": "sonstiges",
-      "price": 48.71,
-      "priceBefore": 71.87,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31vrztQQKvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5a0f8320caed637?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:11:29+02:00"
-    },
-    {
-      "id": 312699,
-      "name": "Xiaomi TV F Pro 50 (127 cm), 4K UHD QLED, Smart TV, Fire OS8, MEMC | Triple Tuner DVB-C/S/S2/T/T2, HDR10.60Hz with 120Hz Game Boost Mode, Voice Control with Ale",
-      "category": "elektronik",
-      "price": 333.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41PtKqeY-+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5da3263a9c9f224?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:11:29+02:00"
     }
   ]
 }
