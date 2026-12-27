@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T23:40:38.145493+00:00",
+  "updated_at": "2026-12-27T23:42:22.054106+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312817,
+      "name": "Calvin Klein Damen T-Shirt Kleid Monologo Mini, Schwarz (Black), S",
+      "category": "mode",
+      "price": 20.6,
+      "priceBefore": 69.9,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/31sZ2THDSIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7be5563dc2745747?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:42:09+02:00"
+    },
+    {
+      "id": 247720,
+      "name": "Hama Smartwatch 8900 mit GPS, Wasserschutz IP68, Telefonfunktion, AMOLED | Silber, Touch Display, Sprachsteuerung, Sportmodi, Schlaftracker, Herzfrequenzmessung",
+      "category": "mode",
+      "price": 64.99,
+      "priceBefore": 149.0,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31uXM0GSkQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b35495c11a344cb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:41:29+02:00"
+    },
+    {
+      "id": 312815,
+      "name": "TORRAS Guardian für iPhone 15 Pro Max Hülle [Upgraded Zertifizierte Militärschutz] [Samtweiche Haptik] Handyhülle iPhone 15 Pro Max Stoßfest Matte mit Abnehmbar",
+      "category": "elektronik",
+      "price": 13.71,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/417+KuGgV8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4af88fe5abd99734?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:59+02:00"
+    },
+    {
+      "id": 312814,
+      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51nPdhRAnmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23515bbd2b58bf29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:49+02:00"
+    },
+    {
+      "id": 312813,
+      "name": "CRAFTYMELODY Kunstdrucke Zum Thema Psychische Gesundheit: „Es Ist Okay Nicht Okay Zu Sein“ – Wanddeko Street Art Kunstwerke Zur Sensibilisierung Für Psychische ",
+      "category": "haushalt",
+      "price": 4.79,
+      "priceBefore": 18.52,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/41cjohqDX5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/efe4afac64be0d11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:44+02:00"
+    },
+    {
+      "id": 280480,
+      "name": "FIBRAVE3er-Set Weihnachts-Geschenkboxen mit Goldener Schleifen-Wasserdicht | hochwertig und elegant, geeignet für den Innen- und Außenbereich sowie als.",
+      "category": "haushalt",
+      "price": 9.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51N+RfpHnlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11fdf5ccf5e933b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:39+02:00"
+    },
     {
       "id": 308341,
       "name": "Damen、Cami、Bodycon、Kleid、Casual、Basic、Solid、Spaghetti Strap、Maxikleid、TikTok Influencer (Khaki-1, L)",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/b5da3263a9c9f224?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:11:29+02:00"
-    },
-    {
-      "id": 197808,
-      "name": "Skechers Herren Uno Stand On Air Sneaker, Schwarz Durabuck/Besatz, 42 EU",
-      "category": "mode",
-      "price": 63.96,
-      "priceBefore": 89.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31ib8r+tm+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/356c682577f4803c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:10:54+02:00"
-    },
-    {
-      "id": 209534,
-      "name": "VTech Baby 3-in-1 Rollende Entdecker-Trommel, 9-36 Monate",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41X7PeQh3zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9662c1a28e2c0494?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:10:44+02:00"
-    },
-    {
-      "id": 312695,
-      "name": "Das fünfte Element [Blu-ray]",
-      "category": "medien",
-      "price": 6.07,
-      "priceBefore": 8.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/51kWSeTG0BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7418e902b885a62?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:09:04+02:00"
-    },
-    {
-      "id": 312694,
-      "name": "Tommy Hilfiger Herren Jeans Hose Slim Denton Blue Straight Fit, Blau (Tex Blue), 30W/32L",
-      "category": "mode",
-      "price": 29.69,
-      "priceBefore": 39.87,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/31TyfFO6qJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67ad449fbe5a8c30?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:09:04+02:00"
-    },
-    {
-      "id": 295366,
-      "name": "Tommy Hilfiger Herren Jeans Hose Madison Tate Regular Fit, Blau (Tate Rinse), 42W/32L",
-      "category": "mode",
-      "price": 31.22,
-      "priceBefore": 99.9,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/317gPr4ckIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eaa2ea256be4c72d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:08:39+02:00"
-    },
-    {
-      "id": 278581,
-      "name": "Klein Heizlüfter - Energiesparend elektrische heizung mit Luftbefeuchter,1200w PTC Keramik Heizlüfter Schwenkbar mit Timer,Tragbare Tisch Elektro Heizofen Space",
-      "category": "werkzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41lpnEiEgtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e81401e635f38263?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:08:24+02:00"
     }
   ]
 }
