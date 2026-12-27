@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T07:12:35.968053+00:00",
+  "updated_at": "2026-12-27T07:14:31.742004+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295244,
+      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 149.98,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/21F2oBulRYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26908768e56a1daa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:14:29+02:00"
+    },
+    {
+      "id": 161391,
+      "name": "Gaiatop Handwärmer wiederaufladbar, 2er-Pack, Avocado magnetisch Design | 3 Sek. Schnellwärme, 3 Heizstufen, wiederverwendbar, ultradünn 1,9 cm, passt in Handsc",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 29.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31c4-meghJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/548e2e2f4551d8b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:14:19+02:00"
+    },
+    {
+      "id": 193931,
+      "name": "MAM Supreme Schnuller, 16+ Monate, Fuchs/Traktor, 2 Stück | Beugt Zahnfehlstellungen vor, Hautfreundlich, SkinSoft Silikon, Inkl. Sterilisierbox",
+      "category": "baby",
+      "price": 7.0,
+      "priceBefore": 10.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41TXYivzMHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3951c57642551003?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:13:34+02:00"
+    },
+    {
+      "id": 311156,
+      "name": "hummel Herren hmlAuthentic Shorts, Schwarz, L",
+      "category": "sonstiges",
+      "price": 9.98,
+      "priceBefore": 24.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/319PIzn1XwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e783b742bf4f0d0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:12:59+02:00"
+    },
     {
       "id": 311155,
       "name": "adidas Men's Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts 3 Assorted919_4Am015 L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:03:54+02:00"
-    },
-    {
-      "id": 4425,
-      "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 144.98,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/21c8WI8lBDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5cbc79ebc816df66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:02:24+02:00"
-    },
-    {
-      "id": 311037,
-      "name": "Salter Kompakte digitale Personenwaage 150 kg, Glasplattform | Gut lesbares LCD-Display, misst kg/st/lb, 30 x 25 cm Plattform, schlankes Design, schwarze Oberfl",
-      "category": "drogerie",
-      "price": 21.9,
-      "priceBefore": 36.05,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/317TSq+oTVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4551ac216f055b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:02:19+02:00"
-    },
-    {
-      "id": 268052,
-      "name": "Only & Sons NOS Onsmark Slim Gw 0209 Pant Noos",
-      "category": "mode",
-      "price": 25.51,
-      "priceBefore": 39.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/21X0iF2wXtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/abbdfacb37e4e474?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:01:09+02:00"
-    },
-    {
-      "id": 311035,
-      "name": "Tommy Hilfiger Herren Jeans Hose Harlem Marcus Grey Mid Waist, Grau (Marcus Grey), 34W/36L",
-      "category": "mode",
-      "price": 26.53,
-      "priceBefore": 57.86,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/3148ORQzfbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/79f6d7f3376565c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:55:34+02:00"
     }
   ]
 }
