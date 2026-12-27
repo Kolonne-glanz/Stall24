@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T21:32:23.174954+00:00",
+  "updated_at": "2026-12-27T21:34:25.619162+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312656,
+      "name": "Oase EcoFlow 150 Aquarium-Innenfilter – kompakter, regelbarer Filter mit EasyClean-Mechanismus, Medienkammer und Sauerstoffanreicherung – für Aquarien bis 150 L",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 44.95,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31QlgvzkrhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/79826569be098364?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:34:19+02:00"
+    },
+    {
+      "id": 205389,
+      "name": "Eastpak Tranverz L Koffer 121L Groß Weichschale Rollen Reisegepäck | TSA Schloss",
+      "category": "mode",
+      "price": 122.0,
+      "priceBefore": 205.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21pCHjSvqTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e4df89d4e77f40b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:34:14+02:00"
+    },
+    {
+      "id": 302598,
+      "name": "IBF Schreibtisch Schwarz Computer Desk PC Tisch Gaming Bürotisch 140 cm | Büro Homeoffice Arbeitszimmer Schreibtisch Computertisch Bürotisch klein aus Holz Eich",
+      "category": "haushalt",
+      "price": 111.99,
+      "priceBefore": 139.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41vg-KASO9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/52566cddd8df7d90?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:33:44+02:00"
+    },
+    {
+      "id": 307879,
+      "name": "3 Stück Baseballkappe für Herren Damen Verstellbar Baseball Cap | Cotton Verstellbar Leicht & Atmungsaktiv Unisex Basecap Sonnenhut Sportkappe für Outdoor Sport",
+      "category": "mode",
+      "price": 4.99,
+      "priceBefore": 12.14,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41hiv-5Cw3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9def5fe3222d1983?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:33:14+02:00"
+    },
+    {
+      "id": 312653,
+      "name": "Jack Wolfskin PS Trail Low M",
+      "category": "mode",
+      "price": 57.78,
+      "priceBefore": 100.0,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31VQC+osOML._SL500_.jpg",
+      "url": "https://s.pirat.deals/df1ed6772787c274?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:33:14+02:00"
+    },
+    {
+      "id": 312652,
+      "name": "BOSS Cap",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 55.0,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/216Q5QYxQrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed8752f3f27e35c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:33:14+02:00"
+    },
+    {
+      "id": 312650,
+      "name": "Shark ThermaCharged Essenziale PowerDetect Nass- & Trocken-Saugroboter | DirtDetect, FloorDetect, automatische Reinigung, EdgeDetect, NeverStuck, 3 Std. ununter",
+      "category": "haushalt",
+      "price": 531.33,
+      "priceBefore": 949.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41wvm4ohNIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c6178ac94c04d251?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:32:54+02:00"
+    },
+    {
+      "id": 312649,
+      "name": "Kartell Masters, Stuhl, Gold, 2er-Satz",
+      "category": "haushalt",
+      "price": 791.18,
+      "priceBefore": 0.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31HmCm8nfuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cda97cf3ca951189?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:32:54+02:00"
+    },
     {
       "id": 312648,
       "name": "CAMELBAK Thrive Chug Wasserflasche mit Tritan Renew, auslaufsicherer Deckel, 950 ml, transparent",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:06:04+02:00"
-    },
-    {
-      "id": 312536,
-      "name": "Adidas Unisex-Adult Running Climacool Vest M",
-      "category": "sonstiges",
-      "price": 47.99,
-      "priceBefore": 75.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41CF-BLfQEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/718999ed4f137501?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:05:29+02:00"
-    },
-    {
-      "id": 298198,
-      "name": "Elizabeth Arden Eight Hour Cream Nourishing Lippenbalsam LSF 20 14,8 ml | Lippenbalsam mit LSF 20, Sheabutter und Vitaminen, pflegt trockene Lippen und spendet ",
-      "category": "drogerie",
-      "price": 14.54,
-      "priceBefore": 26.0,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31BkKH+s18L._SL500_.jpg",
-      "url": "https://s.pirat.deals/787211df1fab96a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:04:44+02:00"
-    },
-    {
-      "id": 312534,
-      "name": "Michelin Hochdruckreiniger MPX22EHDS mit Double Speed System (2200 W, 160 bar, 460 l/h)",
-      "category": "werkzeug",
-      "price": 66.1,
-      "priceBefore": 97.94,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/3154lcvR5cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac5715890dc474e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:03:59+02:00"
-    },
-    {
-      "id": 267027,
-      "name": "Toshiba 43UV3463DA Fernseher 43 Zoll VIDAA Smart TV mit 4K UHD Auflösung | Dolby Vision HDR | 3x HDMI | 2x USB | Dolby Audio | Sprachsteuerung | Frameless Desig",
-      "category": "elektronik",
-      "price": 269.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/412Ult-Ps8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba8006bb206661ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:03:59+02:00"
-    },
-    {
-      "id": 309548,
-      "name": "Zenker Backform für 24 Husarenkrapfen & Engelsaugen, beschichtetes Backblech (38 x 27 cm), für leckere Kekse mit Füllung, Keks-Backform, Menge: 1 Stück",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 14.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41k+5zs4L7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c20b97c35375bcf4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:03:04+02:00"
-    },
-    {
-      "id": 312531,
-      "name": "Echo Dot (5. Generation) | Weiß + OSRAM SMART+ Smarte Steckdose mit Matter, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 107.98,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41sxRc17gdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8dd3d7be3dd0201d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:02:59+02:00"
-    },
-    {
-      "id": 312078,
-      "name": "Superfit Weiblich HUSKY1 Blau/Rosa 8020",
-      "category": "mode",
-      "price": 42.2,
-      "priceBefore": 74.95,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31kbldmpLDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93e142d3ad694a12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:01:34+02:00"
-    },
-    {
-      "id": 312529,
-      "name": "Haribo Goldbären Dose 450g (in der Bärendose)",
-      "category": "drogerie",
-      "price": 4.59,
-      "priceBefore": 8.93,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/51N8GheE7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93fd9c3dd667b096?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:00:54+02:00"
     }
   ]
 }
