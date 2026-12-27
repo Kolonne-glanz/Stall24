@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T06:38:24.575048+00:00",
+  "updated_at": "2026-12-27T06:40:42.425594+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311109,
+      "name": "YouShow Sneaker Socken Herren Damen 10 Paar Grau Kurzsocken 39-42 | 81% Baumwolle, OEKO-TEX 100, sicherer Sitz ohne Verrutschen, verstärkte Spitze und Ferse, fe",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 32.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/41Qao9N3MZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/51a587d299637c4a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:40:34+02:00"
+    },
+    {
+      "id": 189386,
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kr",
+      "category": "auto",
+      "price": 12.99,
+      "priceBefore": 24.98,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/51wv4kK7dqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87b08b6fedd56091?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:39:49+02:00"
+    },
+    {
+      "id": 44052,
+      "name": "BOSS Parkour-L Runn nybsd",
+      "category": "mode",
+      "price": 89.31,
+      "priceBefore": 180.0,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41AswVNVQ+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/65938e3238d69b97?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:39:14+02:00"
+    },
+    {
+      "id": 179654,
+      "name": "tonies Hörfigur für Toniebox, Book, Astrid Lindgren: Die schönsten Geschichten von Pippi Langstrumpf, Michel, Madita, UVM, Hörspiel für Kinder ab 5 Jahren, Spie",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 14.89,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41behaBx7cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/289e3b6ab92a4bf5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:38:49+02:00"
+    },
+    {
+      "id": 215410,
+      "name": "Huhn mit Pastinaken, Löwenzahn und Kamille 400g/getreidefrei",
+      "category": "sonstiges",
+      "price": 14.74,
+      "priceBefore": 40.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/4162usRBz3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5db71cb10630b20a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:38:39+02:00"
+    },
     {
       "id": 14147,
       "name": "Hisense 75E7DS PRO Fernseher 75 Zoll, 4K UHD QLED, Smart TV, Hi-Concerto, 144Hz Game Mode, QLED Colour, Dolby Vision Atmos, Filmmaker, Audio, DTS Virtual, X, Fr",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/83e1faf04767a531?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:52:54+02:00"
-    },
-    {
-      "id": 310988,
-      "name": "Seidensticker Herren Business Hemd - Shaped Fit - Bügelfrei - Kent Kragen - Langarm - 100% Baumwolle",
-      "category": "mode",
-      "price": 44.67,
-      "priceBefore": 59.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/21bnWq3a6AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f12c484acb7f71a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:51:09+02:00"
-    },
-    {
-      "id": 310987,
-      "name": "Tommy Hilfiger Herren Rucksack Colour Rolltop, Blau (Space Blue), Einheitsgröße",
-      "category": "mode",
-      "price": 47.19,
-      "priceBefore": 65.35,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/315jisUML9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b63da93ade483a86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:49:54+02:00"
-    },
-    {
-      "id": 310986,
-      "name": "Deco Company Alu-Jalousie ohne Bohren, Zum Klemmen, Inkl. Klemmträgern, Sichtschutz, Lichtschutz, Blendschutz, Aluminium-Jalousie, Schiefer, 70 x 130 cm",
-      "category": "haushalt",
-      "price": 11.95,
-      "priceBefore": 19.38,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51jgAm+15zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02167744be354553?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:41:14+02:00"
-    },
-    {
-      "id": 310985,
-      "name": "BOSS TS_Structure Logo 10274735 01",
-      "category": "mode",
-      "price": 27.21,
-      "priceBefore": 69.95,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/21rZo9Tz0BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91c93a12129554fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:38:29+02:00"
-    },
-    {
-      "id": 220677,
-      "name": "LEGO Wednesday Nevermore Academy 76788 | Spielzeug ab 10 Jahren, Mädchen & Jungen, mit 3 Figuren inkl. Wednesday Addams, Enid Sinclair & Zubehör, Geschenk, 890 ",
-      "category": "spielzeug",
-      "price": 48.99,
-      "priceBefore": 69.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51hZyZGLGvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9621ff9b9c165666?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:38:29+02:00"
     }
   ]
 }
