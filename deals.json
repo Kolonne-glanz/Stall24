@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T11:48:23.965588+00:00",
+  "updated_at": "2026-12-27T11:50:37.020221+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311688,
+      "name": "Heybly Kratzbaum, 184 cm hoher Großraum-Katzenbaum Leoparden HCT060BW | mit 3 großen Ebenen, 2 Höhlen, 2 Körben & extragroßen Sisal-Kratzbrettern, Stabiler Spie",
+      "category": "sonstiges",
+      "price": 84.99,
+      "priceBefore": 109.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/510Ppf16SqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fefb63a370414e05?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:50:29+02:00"
+    },
+    {
+      "id": 310710,
+      "name": "ROCKCOON Schraubenschlüssel-Organizer mit 16 Fächern, Schwarz und Orange",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41pwtyPejiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/57b9935511412b03?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:50:24+02:00"
+    },
+    {
+      "id": 467,
+      "name": "BABOR Hydra Plus Ampullen (7 x 2 ml) | Vegane Gesichtspflege mit Hyaluronsäure, Sacchariden & ProVitamin B5 – für einen multidimensionalen Feuchtigkeits-Boost",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 24.9,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/91-GDSfbJeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe33b2ef4b7f7507?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:48:59+02:00"
+    },
+    {
+      "id": 311685,
+      "name": "Calvin Klein Braletteg80G800744 Bralette für Mädchen, Schwarz, 12–14 Jahre, 2 Stück",
+      "category": "mode",
+      "price": 23.89,
+      "priceBefore": 31.9,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41mZUUSyRPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6b2d20e495932ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:48:39+02:00"
+    },
+    {
+      "id": 291193,
+      "name": "Fasgear 70cm PCIe 5.0 12VHPWR Stromkabel, 16Pin(12+4 Pin) 12VHPWR Stecker auf Stecker Kabel mit Kabelkämmen,600W ATX 3.0 Stromkabel für RTX 3090Ti 4070Ti 4080 4",
+      "category": "elektronik",
+      "price": 30.99,
+      "priceBefore": 349.13,
+      "discount": 91,
+      "image": "https://m.media-amazon.com/images/I/51o9ylKUsmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07cf8e6f384e3104?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:48:29+02:00"
+    },
     {
       "id": 311683,
       "name": "JACK & JONES Jjestar Jj Tee Ss Noos Jnr",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/7a7701a559d26e85?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:45:19+02:00"
-    },
-    {
-      "id": 66997,
-      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
-      "category": "spielzeug",
-      "price": 10.49,
-      "priceBefore": 19.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:45:09+02:00"
-    },
-    {
-      "id": 311147,
-      "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
-      "category": "haushalt",
-      "price": 115.98,
-      "priceBefore": 189.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41m9scGrw1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9777c31809a7eca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:44:24+02:00"
-    },
-    {
-      "id": 132160,
-      "name": "Brandit Pure Slim Fit Pants, Farbe: Black, Größe: L",
-      "category": "mode",
-      "price": 33.19,
-      "priceBefore": 69.9,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31cD1OO8DML._SL500_.jpg",
-      "url": "https://s.pirat.deals/55204bc56627302d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:43:44+02:00"
-    },
-    {
-      "id": 309437,
-      "name": "BOSS Rippstrick-mütze Aus Schurwolle Mit Logo-Applikation",
-      "category": "mode",
-      "price": 37.95,
-      "priceBefore": 65.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31y+ZKawE1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb2f3a902e780d6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:42:54+02:00"
-    },
-    {
-      "id": 289918,
-      "name": "Vintage Beleuchtete Weihnachtsbaum Figur, 2 Stück Weihnachtsdeko Vintage | Vintage Deko, Festliche Feiertagsdekoration mit Leuchtende LEDs, Nostalgische Winter-",
-      "category": "haushalt",
-      "price": 9.91,
-      "priceBefore": 29.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/51N7bB4DIdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36bd05636f029970?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:41:19+02:00"
     }
   ]
 }
