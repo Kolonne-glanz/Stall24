@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T10:24:24.409516+00:00",
+  "updated_at": "2026-12-27T10:26:21.735274+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311538,
+      "name": "Dazzlewall Duschvorhang Rustik Hirsch Schnee Hütte 180x180cm mit 12 Haken | Weihnachts Aquarell Schnee Dorf Elch Tannenwald Motiv, Dicker wasserdichter Polyeste",
+      "category": "haushalt",
+      "price": 2.97,
+      "priceBefore": 7.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/51Jhf5ItENL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f454b6537f0c06f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:26:19+02:00"
+    },
+    {
+      "id": 70674,
+      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:25:44+02:00"
+    },
+    {
+      "id": 214831,
+      "name": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth | Touchscreen, Lautstärke 0–30, Punch-Zähler bis 99, 5–6 h Betriebszeit, bohrfreie Montage",
+      "category": "sonstiges",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/4155Ls7efjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba8e4719a0821feb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:25:34+02:00"
+    },
+    {
+      "id": 311535,
+      "name": "Beauoop Waschbar Teppich Rund 120 cm Beige Vintage Wohnzimmer Schlafzimmer | Kurzflor Weich rutschfest Orientalischer Teppich Rund Kindzimmer Schlafzimmer Wohnz",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/5173EYoki4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/778307ea97b73361?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:25:14+02:00"
+    },
+    {
+      "id": 309452,
+      "name": "Paulmann 28977 Standard 12V LED Reflektor GU4 12V 3er-Pack 3x1,8W 3x184lm 35mm Silber Glas 2700K - Warmweiß Leuchtmittel",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 20.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41vA1UKmt3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ab2528de1927dcf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:24:49+02:00"
+    },
     {
       "id": 311533,
       "name": "WOOWOOD Katzentreppe Wand 2er-Set, Kletterwand Katzen Stufen, Jute, Holz | Katzenstufen für die Wand mit Naturjute, Klettern und Kratzen in einem, Ø 16 cm, je S",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:36:14+02:00"
-    },
-    {
-      "id": 311418,
-      "name": "THERMOS STAINLESS KING Thermosflasche 1,20 l, 24 h heiß, copper | 24h kalt, mit Trinkbecher und Griff, absolut dicht, Edelstahl-Isolierflasche, spülmaschinenfes",
-      "category": "haushalt",
-      "price": 26.99,
-      "priceBefore": 33.44,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/31g1WdJxs1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd2dcc31041909ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:36:04+02:00"
-    },
-    {
-      "id": 311417,
-      "name": "Saodimallsu Damen Leichter Rollkragenpullover Mit Zopfmuster Grau S | Langarm Stehkragen Pullover Elegant Cable Knit Grobstrickpullover Pulli Turtleneck Casual ",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41U1sXfl06L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bf8cdf753ddb241?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:35:29+02:00"
-    },
-    {
-      "id": 303645,
-      "name": "Creality CR-PETG 3D-Druckfilament 1,75 mm, Ausgezeichnete Zähigkeit, Hohe Präzision, Geruchlos, Ungiftig, Feuchtigkeitsbeständig, 1 kg (2,2 lbs), Glänzendes PET",
-      "category": "elektronik",
-      "price": 13.11,
-      "priceBefore": 18.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41NLefW9DaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6aefdff5285e29de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:35:14+02:00"
-    },
-    {
-      "id": 306852,
-      "name": "Air Tracker Tags 4er-Pack (Nur iOS), Bluetooth Tracker Kompatibel mit „Wo ist?“, 100dB Alarm, Schlüsselfinder für Schlüssel, Koffer, Austauschbare Batterie & 2 ",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 99.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/517ygeEYgML._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ca683d80992def9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:34:39+02:00"
-    },
-    {
-      "id": 11894,
-      "name": "Grand Theft Auto VI - PlayStation 5 (Code in der Box)",
-      "category": "medien",
-      "price": 78.93,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51v4bQip2IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e164c0dd75174919?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:33:19+02:00"
     }
   ]
 }
