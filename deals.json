@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T14:06:24.167661+00:00",
+  "updated_at": "2026-12-27T14:08:21.873593+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 117422,
+      "name": "Intelligentes Braun ExactFit 5 Connect Oberarm-Blutdruckmessgerät | Braun Healthy Heart App | Farbcodierte Anzeige | 2 Manschettengrößen | Für zu Hause | BUA635",
+      "category": "drogerie",
+      "price": 39.0,
+      "priceBefore": 83.99,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41V5KJ7fknL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d130429e3b80688d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:08:19+02:00"
+    },
+    {
+      "id": 311886,
+      "name": "Lichterkette Außen 4 Stück 18cm Große Kugel Weihnachtsbeleuchtung Warmweiß | Globe Lichterkette Weihnachtsbaum mit Fernbedienung Timer, Hängende Leuchtkugel für",
+      "category": "haushalt",
+      "price": 25.99,
+      "priceBefore": 39.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/61g7SsGQ1KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1fcb3eef7bc66ad5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:07:39+02:00"
+    },
+    {
+      "id": 311742,
+      "name": "DOWNFOCUS Daunendecke 200x200cm Daunen Bettdecke - Warm Winterdecke 90% Daunen und 10% Federn Füllung, Federbettdecke with Öko-Tex, RDS, Waschbar Steppdecke Wei",
+      "category": "haushalt",
+      "price": 42.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41+oScXS2ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32299fdc054eab69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:06:59+02:00"
+    },
+    {
+      "id": 205261,
+      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:06:59+02:00"
+    },
+    {
+      "id": 311702,
+      "name": "Grogife Thermosflasche 500ml Geschenke für Männer Jäger Weihnachtsgeschenke | Lustige Jagd Geschenk für Jäger, Weihnachten Geburtstagsgeschenk für Papa Vater Eh",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 19.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41S7Vli+d1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e72444bebb5fe7a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:06:44+02:00"
+    },
     {
       "id": 311769,
       "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/eb4b791276c1ebe5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:40:44+02:00"
-    },
-    {
-      "id": 311766,
-      "name": "Sternenhimmel Auto Ladegerät 4 in 1 Autoladegerät Sternenhimmel Projektor Auto Handy Ladegerät Einziehbares Auto Ladegerät USB C Schnellladegerät Auto Zubehör (",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 15.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51gACh6r0CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a4bab23c55f0993e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:38:25+02:00"
-    },
-    {
-      "id": 240314,
-      "name": "Boyfield Weihnachtsdeko Fenster, 2 Stück Weihnachtsbeleuchtung Innen mit Saugnäpfe & Timer, Fensterdeko Weihnachten Batterie für Weihnachten Deko Party Innen",
-      "category": "haushalt",
-      "price": 5.99,
-      "priceBefore": 8.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51GoHC2stUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06f342df53a7e837?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:38:25+02:00"
-    },
-    {
-      "id": 311764,
-      "name": "Pro Breeze 2500W Ölradiator mit 11 Heizrippen und Rollen | Schnelle, gleichmäßige Wärme mit 3 Heizstufen und praktischem Tragegriff für flexiblen Einsatz",
-      "category": "werkzeug",
-      "price": 94.99,
-      "priceBefore": 139.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41bmzsjaTHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36c77b47fdeb4465?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:36:09+02:00"
-    },
-    {
-      "id": 306696,
-      "name": "Collistar Puro Lipstick Matte für Langanhaltende, Matter Lippenstift, Feuchtigkeitsspendende Lippenpflege, N. 111 Rosso Milano 3,5 ml",
-      "category": "drogerie",
-      "price": 5.32,
-      "priceBefore": 7.76,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/21Csa0VgeaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8f5af6b672e5e84?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:34:29+02:00"
-    },
-    {
-      "id": 311762,
-      "name": "Marc O'Polo Wendy 1 | aus Veloursleder, mittelhoch",
-      "category": "mode",
-      "price": 159.95,
-      "priceBefore": 229.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/215-CQyxqzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/15a7bb4f6df51a35?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:34:14+02:00"
     }
   ]
 }
