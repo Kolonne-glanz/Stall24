@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T09:54:23.932858+00:00",
+  "updated_at": "2026-12-27T09:56:24.837606+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 289410,
+      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
+      "category": "drogerie",
+      "price": 20.02,
+      "priceBefore": 54.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:55:44+02:00"
+    },
+    {
+      "id": 311477,
+      "name": "ZOEREA Mädchen Kleider Langarm Grün Weihnachtskleid Kinder Weihnachte Freizeitkleidn für Herbst Winter Swing Kleid 6-7 Jahre",
+      "category": "mode",
+      "price": 18.94,
+      "priceBefore": 42.27,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/51zrOw0Q5HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2623b10c4cd46655?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:55:44+02:00"
+    },
+    {
+      "id": 292510,
+      "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
+      "category": "spielzeug",
+      "price": 119.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51r7x9vYYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91be9afee92c4107?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:55:34+02:00"
+    },
+    {
+      "id": 113333,
+      "name": "Simba Disney Lilo und Stitch, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 17.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/410ucZqW4ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:59+02:00"
+    },
+    {
+      "id": 622,
+      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
+      "category": "elektronik",
+      "price": 198.0,
+      "priceBefore": 249.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:49+02:00"
+    },
+    {
+      "id": 311472,
+      "name": "Lights4fun Set aus Koniferen-Girlande & LED-Kranz mit Timer, 216 cm & 60 cm | Batteriebetriebenes Set mit Zeitschaltuhr, Weihnachtsdeko für Außen",
+      "category": "haushalt",
+      "price": 124.99,
+      "priceBefore": 159.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/511w3pUkRxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b62e9882b9636baa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:39+02:00"
+    },
     {
       "id": 99885,
       "name": "EASINE D90 Akku Nass Trockensauger Selbstreinigung Saugwischer | Wischsauger Kabellos, Leicht, Dual-Tank-Design, Smart-LED-Display mit Sprachausgabe, für Böden,",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/55aea7efd464ebb0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:03:29+02:00"
-    },
-    {
-      "id": 295824,
-      "name": "Goldwell StyleSign starkes Haarspray für starken Halt 300 ml | extra trockenes Hairspray, Fixierspray für Volumen und langanhaltende Styles, für alle Haartextur",
-      "category": "drogerie",
-      "price": 10.8,
-      "priceBefore": 21.5,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/314PaEb+6pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ca75f9403f844d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:03:09+02:00"
-    },
-    {
-      "id": 311356,
-      "name": "LOVEVOOK Rucksack Damen，Schulrucksack Teenager Schulranzen Mädchen Jungen 15.6 Zoll Laptop Schultasche Elegant Travel Backpack Women School Bag Tagesrucksack Wa",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 33.96,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/3193XRgvLxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3649ecba5fe7ecd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:03:04+02:00"
-    },
-    {
-      "id": 6009,
-      "name": "Amazon Fire TV Stick HD (neueste Generation) | Starte Streaming mit schnellem HD, Mühelose Einrichtung, Free- und Live-TV, Finde Serien schneller mit Alexa+",
-      "category": "elektronik",
-      "price": 21.99,
-      "priceBefore": 64.99,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/404cd2f78a715b41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:02:34+02:00"
-    },
-    {
-      "id": 302129,
-      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, Farbe: Kupfer",
-      "category": "haushalt",
-      "price": 12.99,
-      "priceBefore": 21.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/317KUiz+WjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4f698678c3cd3b5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:02:19+02:00"
-    },
-    {
-      "id": 311354,
-      "name": "deuter Phone Bag 0.7 Rahmentasche",
-      "category": "sonstiges",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41R6uTbnbsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80bb260187be54a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:02:19+02:00"
-    },
-    {
-      "id": 8102,
-      "name": "Amazon Fire TV Stick 4K Max (neueste Generation) | Leistungsstarkes 4K-Streaming, Dolby Vision/Atmos, Wi-Fi 6E, Free- und Live-TV, Finde Serien schneller mit Al",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 114.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/31llxOy7uqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/051cb8826916c209?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:01:54+02:00"
     }
   ]
 }
