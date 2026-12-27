@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T08:22:29.008592+00:00",
+  "updated_at": "2026-12-27T08:24:21.810402+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 239448,
+      "name": "Amazon Basics 12er-Pack wiederaufladbare AA-NiMH-Batterien mit hoher Kapazität, 2400 mAh, 1,2 V, bis zu 400-mal aufladbar, vorgeladen",
+      "category": "elektronik",
+      "price": 11.14,
+      "priceBefore": 17.6,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/512RsrNpvxS._SL500_.jpg",
+      "url": "https://s.pirat.deals/23b00337548da301?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:24:19+02:00"
+    },
+    {
+      "id": 210604,
+      "name": "Tristar Sandwichmaker, 21,6 x 12 cm, 750 W, Antihaftbeschichtung | Sicherheitsverschluss, Vertikale Aufbewahrung, Kontrollleuchten, Hitzeisolierter Griff, Antir",
+      "category": "haushalt",
+      "price": 11.63,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qksx+m4hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/25b6e4ffb1f81f68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:24:19+02:00"
+    },
+    {
+      "id": 311278,
+      "name": "Amazon Fire TV Stick 4K Plus und 12-cm-HDMI-Verlängerungskabel",
+      "category": "elektronik",
+      "price": 46.63,
+      "priceBefore": 91.98,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/21f4gjbhfsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e482cf212820896?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:24:14+02:00"
+    },
+    {
+      "id": 311277,
+      "name": "Zerellia 5℃ IPL Geräte Haarentfernung Laser mit Kühlfunktion, Weiß | IPL Haarentfernungsgerät mit 9 einstellbaren Energiestufen, 999900 Blitze, 600 NM Rotlicht,",
+      "category": "drogerie",
+      "price": 79.99,
+      "priceBefore": 139.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/3184z949hwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/082dbcf9bc3447d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:24:14+02:00"
+    },
+    {
+      "id": 7936,
+      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 9.73,
+      "priceBefore": 16.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:24:09+02:00"
+    },
     {
       "id": 311275,
       "name": "Amazon Alexa-Sprachfernbedienung für Fire TV (4. Gen.) | Mit TV-Steuerungstasten, Kompatibles Fire TV-Gerät erforderlich",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:18:04+02:00"
-    },
-    {
-      "id": 290202,
-      "name": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und Nero | Abnehmbarer Deckel, LED Beleuchtung und Classic Design, Boden aus Edelstahl und Schnel",
-      "category": "haushalt",
-      "price": 16.7,
-      "priceBefore": 30.26,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/51Sy9OUk6JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a750d968651926ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:15:49+02:00"
-    },
-    {
-      "id": 295244,
-      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
-      "category": "elektronik",
-      "price": 49.99,
-      "priceBefore": 149.98,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/21F2oBulRYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26908768e56a1daa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:14:29+02:00"
-    },
-    {
-      "id": 161391,
-      "name": "Gaiatop Handwärmer wiederaufladbar, 2er-Pack, Avocado magnetisch Design | 3 Sek. Schnellwärme, 3 Heizstufen, wiederverwendbar, ultradünn 1,9 cm, passt in Handsc",
-      "category": "sonstiges",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31c4-meghJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/548e2e2f4551d8b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:14:19+02:00"
-    },
-    {
-      "id": 193931,
-      "name": "MAM Supreme Schnuller, 16+ Monate, Fuchs/Traktor, 2 Stück | Beugt Zahnfehlstellungen vor, Hautfreundlich, SkinSoft Silikon, Inkl. Sterilisierbox",
-      "category": "baby",
-      "price": 7.0,
-      "priceBefore": 10.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41TXYivzMHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3951c57642551003?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:13:34+02:00"
-    },
-    {
-      "id": 311156,
-      "name": "hummel Herren hmlAuthentic Shorts, Schwarz, L",
-      "category": "sonstiges",
-      "price": 9.98,
-      "priceBefore": 24.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/319PIzn1XwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e783b742bf4f0d0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:12:59+02:00"
     }
   ]
 }
