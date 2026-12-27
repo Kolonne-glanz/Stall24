@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:36:22.882375+00:00",
+  "updated_at": "2026-12-27T21:38:25.657076+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 6182,
+      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 23.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:38:24+02:00"
+    },
+    {
+      "id": 312659,
+      "name": "NAME IT Nkfrusitta Ls Bow Blouse | Long Sleeved Top",
+      "category": "mode",
+      "price": 23.95,
+      "priceBefore": 39.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51YH1445IcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92e5c724b5ef49f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:37:44+02:00"
+    },
     {
       "id": 99581,
       "name": "Lily's Kitchen Mit natürlichen Zutaten hergestellt, Dosen-Nassfutter Hundesenior-Rezeptur mit Truthahn 6 x 400g",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:09:09+02:00"
-    },
-    {
-      "id": 312540,
-      "name": "Procter & Gamble AZ 3D White Ultra White Dentifricio 3 Benefici in 1 75ml",
-      "category": "drogerie",
-      "price": 5.5,
-      "priceBefore": 20.48,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/51G8Fs9CWRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2fa8050f93516865?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:07:34+02:00"
-    },
-    {
-      "id": 312539,
-      "name": "DIGITUS LAN Kabel Cat 6 – 1.0m – 1 Gbit/s – 1 Stück – ungeschirmt U-UTP – Slim AWG 32/7 – PoE+ – LSZH – 250 MHz – RJ45 Netzwerkkabel Patchkabel Ethernetkabel – ",
-      "category": "elektronik",
-      "price": 1.79,
-      "priceBefore": 4.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/310nGUNlNZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3f7e26bc77dfef1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:07:14+02:00"
     }
   ]
 }
