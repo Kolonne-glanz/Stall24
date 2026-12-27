@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T15:22:22.100913+00:00",
+  "updated_at": "2026-12-27T15:24:22.362433+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 231781,
+      "name": "LEGO Weihnachtsgesteck 40743 | Spielzeug ab 12 Jahren, Mädchen & Jungen, DIY Tischdeko und Kerzenständer mit Beeren, Sternen, Laub, Weihnachten, 433 Teile",
+      "category": "spielzeug",
+      "price": 24.99,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51at8DLngBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce2d6cbd1235d674?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:24:09+02:00"
+    },
+    {
+      "id": 312027,
+      "name": "Haier Waschtrockner 8/5kg I-PRO Serie 3 HWD80-B14939 | Energieklasse A, Kombiklasse D, 1.400 U/Min. & leiser Direktantrieb",
+      "category": "haushalt",
+      "price": 549.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41GRi+FQjVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0737988dbe5814b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:22:34+02:00"
+    },
     {
       "id": 46126,
       "name": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und Smartphone-Halterung, IP54, Bl",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:18:59+02:00"
-    },
-    {
-      "id": 292405,
-      "name": "ZWILLING TWIN Chef 2 Messerset, 3-tlg., Rostfrei, Ergonomischer Griff | Spick-/Garniermesser 10 cm, Fleischmesser 16 cm, Kochmesser 20 cm",
-      "category": "haushalt",
-      "price": 73.77,
-      "priceBefore": 109.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/319dDCTXFpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9592e96f44a009de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:18:54+02:00"
-    },
-    {
-      "id": 311907,
-      "name": "Aggroot Plüsch Hausschuhe für Mädchen Jungen Pantoffeln Winter Baumwolle Pantoffeln Kleinkind Wärme Weiche Bequem Hausschuhe Flauschige rutschfeste Slippers",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 28.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41kErHf+WYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0f2b12d596536b8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:18:49+02:00"
     }
   ]
 }
