@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T19:56:21.903927+00:00",
+  "updated_at": "2026-12-27T19:58:35.364230+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306852,
+      "name": "Air Tracker Tags 4er-Pack (Nur iOS), Bluetooth Tracker Kompatibel mit „Wo ist?“, 100dB Alarm, Schlüsselfinder für Schlüssel, Koffer, Austauschbare Batterie & 2 ",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 99.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/517ygeEYgML._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ca683d80992def9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:57:49+02:00"
+    },
+    {
+      "id": 312523,
+      "name": "Xx Cargo Straight Forest Night Canvas",
+      "category": "mode",
+      "price": 37.5,
+      "priceBefore": 90.0,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31+sI9Rsm7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc546b3571c8187c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:57:09+02:00"
+    },
     {
       "id": 307014,
       "name": "Low Top",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/8356f3c2cc25fa63?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:37:54+02:00"
-    },
-    {
-      "id": 90370,
-      "name": "Inateck ultradünne Bluetooth-Tastatur, 3 Bluetooth Kanäle, ergonomisch | Große Tasten, kompatibel mit iPad, Windows, Android, iOS, QWERTZ",
-      "category": "elektronik",
-      "price": 11.29,
-      "priceBefore": 21.99,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31nR6ueYJML._SL500_.jpg",
-      "url": "https://s.pirat.deals/1595e682ccf16308?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:37:34+02:00"
-    },
-    {
-      "id": 312403,
-      "name": "Transformers Spielzeug Legacy Evolution Commander-Klasse Armada Universe Optimus Prime, 19 cm, Action-Figur für Jungen und Mädchen ab 8",
-      "category": "spielzeug",
-      "price": 85.49,
-      "priceBefore": 109.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51zFEe77+NL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7506fbfa50c74c25?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:37:34+02:00"
     }
   ]
 }
