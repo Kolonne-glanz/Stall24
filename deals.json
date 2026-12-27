@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T08:00:57.053899+00:00",
+  "updated_at": "2026-12-27T08:02:22.082272+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305630,
+      "name": "BiFi Currywurst – 30er Pack (30 x 40g) – Salami Wurstsnack mit Currysauce in einem lockeren Teig - Wurst im Weizenbrötchen To Go - für Unterwegs, im Büro oder b",
+      "category": "lebensmittel",
+      "price": 15.47,
+      "priceBefore": 24.37,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41CGG9Y8KLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92e885c85c13f734?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:01:34+02:00"
+    },
+    {
+      "id": 304952,
+      "name": "CORSAIR Vengeance RS DDR5 32GB (2 x 16GB) Bis zu 6000MHz AMD Intel RAM | Arbeitsspeicher für Gaming-PCs, Kompatibel mit AMD EXPO und Intel XMP 3.0, CL38, Grau, ",
+      "category": "elektronik",
+      "price": 587.42,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/315S0LuJsHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/146e2f23fb4f4b3e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:01:34+02:00"
+    },
     {
       "id": 292943,
       "name": "BOSS Herren Trunk 3p Co/EL Boxershorts, Black 001, XXL EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/094c51e2ca21f9a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:46:09+02:00"
-    },
-    {
-      "id": 311114,
-      "name": "G-STAR Boys Boxy Fit Hemd, Grün (ensis Green D29660-01-6057), 6",
-      "category": "mode",
-      "price": 26.93,
-      "priceBefore": 60.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/41NtZyjY8fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d035c6d9f11dbfe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:45:59+02:00"
-    },
-    {
-      "id": 122313,
-      "name": "Balisto Yoberry Schokoriegel, Joghurt-Beeren Getreide, 20 x 37g (740g) | Knuspriger Getreide-Schokoriegel mit cremiger Joghurt-Beeren-Füllung — die Großpackung ",
-      "category": "lebensmittel",
-      "price": 7.66,
-      "priceBefore": 11.5,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41bmnJZTZ9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/73ad52e97122d1e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:44:24+02:00"
     }
   ]
 }
