@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T16:56:22.771102+00:00",
+  "updated_at": "2026-12-27T16:58:23.783143+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 266212,
+      "name": "SLUNSE FITNESS Heimtrainer Fahrrad mit App, Einstellbarer Magnetischer Widerstand Hometrainer Fahrrad, Leise & Bequem Ergometer Heimtrainer mit Hantelablage, LC",
+      "category": "sonstiges",
+      "price": 139.99,
+      "priceBefore": 229.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41CcaUsLXoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/262d92d939dcd1f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:57:49+02:00"
+    },
+    {
+      "id": 312209,
+      "name": "MAD MISSION Part 1 - 5: Alle Teile des asiatischen Action Klassikers mit Sam Hui und Karl Maka - Die beliebte Hong Kong Eastern Reihe",
+      "category": "medien",
+      "price": 12.97,
+      "priceBefore": 19.5,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51HptfP9PmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ec60c6459a156709?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:57:04+02:00"
+    },
     {
       "id": 311549,
       "name": "TERESA'S COLLECTIONS Weihnachten Deko,Gartendeko für Draußen,48cm Metall Weihnachtswichtel für Weihnachtsdeko Innen,Weihnachtsdeko Aussen mit Roter Santa Tomte ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d7b8426df9c912e9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:52:59+02:00"
-    },
-    {
-      "id": 312090,
-      "name": "BabybeFun Lernturm ab 1 Jahr - Lernturm klappbar inkl. 360° Sicherheitsnetz - Extra Stabiler und massiver Learning Tower - vormontiert geliefert mit Anti-Kipp-S",
-      "category": "haushalt",
-      "price": 119.99,
-      "priceBefore": 149.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41DKkCUFONL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72e8fc1937a561c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:52:54+02:00"
-    },
-    {
-      "id": 236020,
-      "name": "Dashcam Auto Vorne Hinten 4K+2K mit 64GB Speicherkarte | WLAN, Rückfahrkamera, 24H Parküberwachung, WDR Nachtsicht, 170° Weitwinkel",
-      "category": "elektronik",
-      "price": 59.99,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51aAQWTMvRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4436ad95f9be325d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:52:44+02:00"
     }
   ]
 }
