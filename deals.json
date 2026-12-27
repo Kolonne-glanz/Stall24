@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T15:40:39.382799+00:00",
+  "updated_at": "2026-12-27T15:42:21.751882+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 152269,
+      "name": "Russell Hobbs Reiskocher 1,2l inkl. Dampfgarer -Einsatz mit Aroma-Klappdeckel (Warmhaltefunktion, antihaftbeschichteter Gartopf, Reislöffel & Messbecher, Edelst",
+      "category": "haushalt",
+      "price": 48.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/416uJFXlYLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80e9432b08c25423?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:42:19+02:00"
+    },
+    {
+      "id": 274104,
+      "name": "Everyday Womens Waterproof Jacket Navy M",
+      "category": "sonstiges",
+      "price": 24.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31faA6Gz+aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:42:14+02:00"
+    },
+    {
+      "id": 110559,
+      "name": "Mattel Games Skip-BO Kartenspiel ab 7 Jahren, für 2-6 Spieler | Klassisches Reihenfolgespiel für Kinder und Familienabende, farbenblind-freundliches Kartenspiel",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 14.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41H1xhpG2tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a90b7bbb56ed0c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:42:04+02:00"
+    },
+    {
+      "id": 154431,
+      "name": "Milka Noisette Alpenmilch Schokoladenriegel, 90 g (25er-Pack) | Cremige Haselnussfüllung in zarter Alpenmilchschokolade, einzeln verpackte Riegel für Frische",
+      "category": "lebensmittel",
+      "price": 26.83,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51ZQyJNbKgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c1918263e963dcd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:41:19+02:00"
+    },
+    {
+      "id": 312058,
+      "name": "Quiksilver Men's Monkey Abyss Grey/Black/Brown - Combo 43 EU 9 UK",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 25.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31A6VRij4JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5e98faef2fd3e17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:41:04+02:00"
+    },
+    {
+      "id": 211629,
+      "name": "Calvin Klein Herren Pufferjacke Nylon Quilted mit Stehkragen, Blau (Dark Sapphire), XS",
+      "category": "mode",
+      "price": 30.94,
+      "priceBefore": 38.2,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/41bfJe-0cbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a083c0491cba7000?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:40:44+02:00"
+    },
     {
       "id": 89064,
       "name": "GTV G-TECH LED Lampe A60 E27 9,5W 900lm 6500K Tageslichtweiß 230V 200° Glühbirne Birnenform Energiesparlampe",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/671754bb54d1a74e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:35:39+02:00"
-    },
-    {
-      "id": 311942,
-      "name": "Battlefield 6 Phantom Edition PCWin | Download Code EA App | Deutsch Phantom | PC Code - EA App",
-      "category": "medien",
-      "price": 49.99,
-      "priceBefore": 99.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/5175Yz+VHeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/956df28ffe6b047d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:35:14+02:00"
-    },
-    {
-      "id": 311941,
-      "name": "PowerA Verbesserter kabelgebundener Controller für Nintendo Switch - Meerschaumgrün, Gamepad, Game-Controller, kabelgebundener Controller, offiziell lizenziert",
-      "category": "medien",
-      "price": 15.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Du4+aZceL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a80f8f09ba14f899?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:34:44+02:00"
-    },
-    {
-      "id": 228445,
-      "name": "ROMMELSBACHER Waffel Automat WA 1250, für 2 Herzwaffeln, je 16 cm, Ø Antihaftbeschichtung, Backampel, stufenlos regelbar, 1250 Watt, schwarz/silber",
-      "category": "haushalt",
-      "price": 43.7,
-      "priceBefore": 74.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41IcpxgmA5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b8241a20fd2d74c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:33:59+02:00"
-    },
-    {
-      "id": 222697,
-      "name": "L'AGRATY Heizdecke Beheizbare Poncho Wärmedecke mit 3m lange Stromkabel | Elektrische Beheizbare Poncho mit Abschaltautomatik, 10 Heizstufen & 8 Stunden Timer w",
-      "category": "drogerie",
-      "price": 39.98,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41-mpZvOfeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/288c4ef688c090b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:33:49+02:00"
-    },
-    {
-      "id": 291841,
-      "name": "Gritin Nachtlicht, Ideal Geschenke für Weihnachten Dimmbar Nachttischlampe | Aufladbar 4000mAH, Augenpflegend 3 Lichtfarbe, Memory-Funktion, Lange Laufzeit, Dek",
-      "category": "haushalt",
-      "price": 6.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31qB-p42QhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52b5a516c8b07d2f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:33:14+02:00"
-    },
-    {
-      "id": 131237,
-      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
-      "category": "haushalt",
-      "price": 99.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:33:09+02:00"
     }
   ]
 }
