@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T14:16:22.693199+00:00",
+  "updated_at": "2026-12-27T14:18:23.046934+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 281292,
+      "name": "Masters of the Universe Chronicles He-Man Actionfigur 2026 Film | MOTU 16,5 cm Sammlerfigur, 30 Gelenkpunkte, Nick Galitzine-Look, filmgetreu, JKJ26",
+      "category": "spielzeug",
+      "price": 20.79,
+      "priceBefore": 32.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41NXWaJf-9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/318bad4ab976ae9e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:18:04+02:00"
+    },
+    {
+      "id": 311904,
+      "name": "JACK & JONES Jpstmarco Bowie Sa Black Noos",
+      "category": "mode",
+      "price": 19.9,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/21KR7I-ZVaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f362095bac8ded7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:17:24+02:00"
+    },
+    {
+      "id": 250696,
+      "name": "MYATOTO Wireless CarPlay Android Auto Adapter, 2GB+16GB AI Box Für Autos mit Kabel-CarPlay, Integrierte Video-Apps (YouTube/Netflix), DriveChat AI, Dual-WiFi, Y",
+      "category": "elektronik",
+      "price": 39.84,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41-FK3JZ3ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:16:44+02:00"
+    },
     {
       "id": 311902,
       "name": "12 Stück Weihnachten Gesichtsmasken Pflege Set mit 4 Weihnachtskarten | Feuchtigkeitsmaske Gesicht, Intensive Feuchtigkeit, Lindert Spannungsgefühle, Weihnachts",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/6bc2f4d2dafb2cba?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:50:19+02:00"
-    },
-    {
-      "id": 161008,
-      "name": "Philips Hue Lily Gartenbeleuchtung, Basis-Set, 3er-Pack | White and Colour Ambiance Licht, Smarte LED, 8 W, 590 lm, IP65, Niederspannungssystem, Hue Bridge erfo",
-      "category": "haushalt",
-      "price": 237.1,
-      "priceBefore": 349.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41zJhwI4EkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be2f13ce2bdc8031?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:50:09+02:00"
-    },
-    {
-      "id": 311783,
-      "name": "Calvin Klein Damen Bodycon Kleid Woven Label Ribbed Mini mit Stehkragen, Braun (Mocha Brown), L",
-      "category": "mode",
-      "price": 26.63,
-      "priceBefore": 109.9,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/31pjLP52YPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf23fc6228b7f20f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:49:44+02:00"
-    },
-    {
-      "id": 290669,
-      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
-      "category": "elektronik",
-      "price": 299.99,
-      "priceBefore": 699.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:48:49+02:00"
     }
   ]
 }
