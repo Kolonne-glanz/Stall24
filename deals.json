@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T23:48:26.450378+00:00",
+  "updated_at": "2026-12-27T23:50:40.347867+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 126613,
+      "name": "JACK & JONES JJEORGANIC Basic Tee SS O-Neck 3PK MP",
+      "category": "mode",
+      "price": 11.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21L0uOmPw7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce5b7f5d280f3487?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:50:24+02:00"
+    },
+    {
+      "id": 312833,
+      "name": "SUNLU Matte PLA Filament 1.75mm Rosa, 3D Drucker Filament PLA Matte 1KG | Neatly Wound Filament, Einfach zu Bedienen, 1kg(2.2lbs) Spule PLA Filament für FDM 3D ",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 22.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51uu+MgGnaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/020f7c65fb1a6041?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:49:29+02:00"
+    },
+    {
+      "id": 312832,
+      "name": "Calvin Klein Herren Jeans Hose Pewter Rock Slim Fit, Grau (Pewter Rock), 33W/34L",
+      "category": "mode",
+      "price": 22.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31l6lpy3E3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/03500df6c5c7fb6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:49:19+02:00"
+    },
+    {
+      "id": 312830,
+      "name": "HORISUN Damen-Push-up-BH mit V-Ausschnitt, ohne Bügel und mit sanftem Halt | BH mit vorne verstellbaren Trägern, nahtlos und gepolstert – ideal als T-Shirt-BH f",
+      "category": "mode",
+      "price": 9.0,
+      "priceBefore": 26.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/316PirzRYzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a96cef90bcee5acb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:48:29+02:00"
+    },
+    {
+      "id": 312829,
+      "name": "PEARWAY™ Schwerlastrollen 100mm - bis 600kg mit 4x Bremse - extra leise & langlebig - Möbelrollen mit Bremse - Rollen für Möbel & Schwerlast - Lenkrollen für Mö",
+      "category": "elektronik",
+      "price": 32.99,
+      "priceBefore": 42.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41YZKxc1TZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8867adda74f81435?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:48:29+02:00"
+    },
+    {
+      "id": 312831,
+      "name": "Tefal Pizza Pronto elektrischer Outdoor-Pizzaofen, automatischer Drehstein | Pizza in Restaurantqualität, 4 Temperaturstufen (250-400°C), doppelte Heizzone, fal",
+      "category": "haushalt",
+      "price": 249.0,
+      "priceBefore": 311.93,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41G8DErmxYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/856ce1c195677fc1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:48:29+02:00"
+    },
     {
       "id": 312828,
       "name": "VANMASS 2027【Militär-Klasse】Handyhalterung Auto Upgrade【Stärkste Saugnapf & Lüftungshaken】4 in 1 Handy Halterung Auto 360° Drehbar Handyhalter Auto Armaturenbre",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/d3bb2f41ca22a8ba?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:24:59+02:00"
-    },
-    {
-      "id": 309235,
-      "name": "VOMI Solar Wandleuchte Außen mit Bewegungsmelder, 8W Faltbar Dimmbar, IP65 | LED Solarlampen Wasserdicht Superhelle Solarleuchten Einstellbare Farbtemperatur He",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 24.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41Mcdxp08mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97402daf90fc6354?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:22:49+02:00"
-    },
-    {
-      "id": 225759,
-      "name": "PULIOU Merino Socken Thermosocken Herren Damen Wandersocken Dicke Merinowolle Outdoor Trekkingsocken Anti-Blasen Arbeitssocken Wintersocken,3 Paar,Schwarz-3Pack",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 33.33,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41-CYoVUK7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b8c5dcbc2a3bfae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:22:39+02:00"
-    },
-    {
-      "id": 32427,
-      "name": "Dreo Energiesparender Heizlüfter, 34 dB Leiser 1500W Elektrischer PTC Keramik, Thermostat, Überhitzungs- & Kippschutz, 12 Std. Timer, Elektroheizung für Räume S",
-      "category": "werkzeug",
-      "price": 42.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419LOTmgtqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e06828cba605112?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:22:34+02:00"
-    },
-    {
-      "id": 312711,
-      "name": "LEGO Technic Ford Mustang GT Auto aus der Tuning-Werkstatt 42236 | Spielzeug ab 10 Jahren, Jungen & Mädchen, anpassbares Spielzeugauto mit Lenkung & 8-Zylinder-",
-      "category": "spielzeug",
-      "price": 59.99,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51RXVbVjFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8fb590d8812eb054?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:21:14+02:00"
-    },
-    {
-      "id": 204993,
-      "name": "ONLY Damen Mantel ONLFREJA Life Short DB Jacket OTW NOOS 15320983,Mocha Meringue/Detail:MELANGE,M",
-      "category": "mode",
-      "price": 46.33,
-      "priceBefore": 59.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41mwSM5xntL._SL500_.jpg",
-      "url": "https://s.pirat.deals/98ffea976b884a5d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:20:54+02:00"
-    },
-    {
-      "id": 312709,
-      "name": "CRAFTYMELODY 5 Stück Hufeisen Anhänger Messing Zirkonia Anhänger Mit 18 Karat Vergoldeten Hufeisen Anhängern In U Form Zur Schmuckherstellung",
-      "category": "mode",
-      "price": 3.29,
-      "priceBefore": 23.98,
-      "discount": 86,
-      "image": "https://m.media-amazon.com/images/I/41Q5iFtUZuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6f0d349b828caab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:20:29+02:00"
     }
   ]
 }
