@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:02:22.082272+00:00",
+  "updated_at": "2026-12-27T08:04:23.602687+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311238,
+      "name": "Superfit Jungen - Schuhe HAPPY Slipper, Modern, GRAU/ORANGE 4700, 26",
+      "category": "mode",
+      "price": 23.87,
+      "priceBefore": 36.95,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/319yOlDQzSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7bbcf08da613e239?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:04:19+02:00"
+    },
+    {
+      "id": 311237,
+      "name": "NATURTREU® Quercetin Bromelain Komplex 120 Kapseln Vegan - 500mg Quercetin | hochdosiert, 100mg Bromelain und 16mg Vitamin C pro Tagesdosis",
+      "category": "drogerie",
+      "price": 24.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51YN+GDpIjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db7c0af8a9ffe19f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:04:04+02:00"
+    },
+    {
+      "id": 267910,
+      "name": "L'Oréal Paris Permanente Haarfarbe, Haarfärbeset mit Coloration und Farbglanz-Pflegebalsam, Préférence, 4 Naturbraun, 3er Set",
+      "category": "drogerie",
+      "price": 9.49,
+      "priceBefore": 23.85,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41TlbTEAVyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/72d4ff68c40b8fab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:03:59+02:00"
+    },
+    {
+      "id": 292405,
+      "name": "ZWILLING TWIN Chef 2 Messerset, 3-tlg., Rostfrei, Ergonomischer Griff | Spick-/Garniermesser 10 cm, Fleischmesser 16 cm, Kochmesser 20 cm",
+      "category": "haushalt",
+      "price": 72.0,
+      "priceBefore": 109.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/319dDCTXFpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9592e96f44a009de?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:02:24+02:00"
+    },
     {
       "id": 305630,
       "name": "BiFi Currywurst – 30er Pack (30 x 40g) – Salami Wurstsnack mit Currysauce in einem lockeren Teig - Wurst im Weizenbrötchen To Go - für Unterwegs, im Büro oder b",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/fec533c55db92d95?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:50:59+02:00"
-    },
-    {
-      "id": 250696,
-      "name": "MYATOTO Wireless CarPlay Android Auto Adapter, 2GB+16GB AI Box Für Autos mit Kabel-CarPlay, Integrierte Video-Apps (YouTube/Netflix), DriveChat AI, Dual-WiFi, Y",
-      "category": "elektronik",
-      "price": 39.84,
-      "priceBefore": 88.99,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/41-FK3JZ3ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:47:19+02:00"
-    },
-    {
-      "id": 293194,
-      "name": "Lindt Schokolade | LINDOR Weihnachtsmann Mütze, 175g, Weihnachten, Geschenk | Weihnachtsschokolade, Santa Mütze, gefüllt mit Mini Kugeln aus Vollmilch Schokolad",
-      "category": "lebensmittel",
-      "price": 7.0,
-      "priceBefore": 14.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31Xwr3lcTrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3a63e91139d399b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:46:44+02:00"
-    },
-    {
-      "id": 131620,
-      "name": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Re",
-      "category": "sonstiges",
-      "price": 499.99,
-      "priceBefore": 889.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75481f0b4e870a5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:46:24+02:00"
-    },
-    {
-      "id": 311115,
-      "name": "Ever Clean Extrastarkes klumpendes Katzenstreu, 10 Liter, duftstofffrei, parfümfrei, Einheitsgröße, EEVC012",
-      "category": "sonstiges",
-      "price": 17.79,
-      "priceBefore": 24.78,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/51xUbKqm2YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/094c51e2ca21f9a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:46:09+02:00"
     }
   ]
 }
