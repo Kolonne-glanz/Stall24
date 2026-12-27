@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T19:54:22.934218+00:00",
+  "updated_at": "2026-12-27T19:56:21.903927+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 307014,
+      "name": "Low Top",
+      "category": "mode",
+      "price": 23.46,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/310zi0lUZqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f24e3134003770c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:55:09+02:00"
+    },
     {
       "id": 310417,
       "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/7506fbfa50c74c25?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:37:34+02:00"
-    },
-    {
-      "id": 312402,
-      "name": "FEPPO Warmhalteplatte Elektrisch, 90cm x 42cm, Wärmematte für Speisen | Warmhaltebehälter Essen mit 17 Temp & 0.5H-6H Timer, Chafing Dish Elektrisch, Speisenwär",
-      "category": "haushalt",
-      "price": 63.15,
-      "priceBefore": 89.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51+gZ5i+wQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f57847e2d1949a6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:37:24+02:00"
     }
   ]
 }
