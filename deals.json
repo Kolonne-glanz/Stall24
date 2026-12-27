@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T03:38:22.334165+00:00",
+  "updated_at": "2026-12-27T03:40:39.236053+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311007,
+      "name": "SANDISK 256 GB Ultra Dual Drive, USB-C & USB-A, bis zu 150MB/s Lesen | USB Flash-Laufwerk, versenkbare Anschlüsse, für Smartphones, Tablets & Computer, automati",
+      "category": "elektronik",
+      "price": 44.43,
+      "priceBefore": 55.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/21b8CQH30yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db8fa26d23eace17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:38:49+02:00"
+    },
+    {
+      "id": 105133,
+      "name": "Deerma DEM-VX96W Kabelloser Nass- und Trockensauger mit Selbstreinigung, 150W, Ideal für Haustiere und Hartböden, Space-grau",
+      "category": "haushalt",
+      "price": 69.76,
+      "priceBefore": 86.94,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31q9mm4LMJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83c1751ff2d45a12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:38:44+02:00"
+    },
+    {
+      "id": 311005,
+      "name": "Roninkier Teebeutel Aufbewahrung Organizer mit 5 verstellbaren Trennwänden | Transparente Kunststoff Box für Getränkepulver, Tee, Kaffeekapseln und Snacks, Küch",
+      "category": "haushalt",
+      "price": 12.79,
+      "priceBefore": 15.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/419sOC5+edL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9080ae08ac128285?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:38:39+02:00"
+    },
     {
       "id": 160028,
       "name": "PHILIPS Kaffeevollautomat LatteGo 3300 Serie, Chrom, 6 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, SilentBrew, Farb-Touch-Display",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/9b23625db01bcf69?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:44:24+02:00"
-    },
-    {
-      "id": 310887,
-      "name": "ULTIMEA 7.1 Vollständig Kabelloses Surround Sound System mit Dolby Atmos | 432W Soundbar für TV Geräte, 6,5\" Kabelloser Subwoofer, 2 Kabellose Rücklautsprecher,",
-      "category": "elektronik",
-      "price": 299.98,
-      "priceBefore": 399.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41DWHcN7vhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d3e509e4bcd54a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:44:14+02:00"
-    },
-    {
-      "id": 310886,
-      "name": "Tamaris Damen Boots Leder, braun, 37 EU | 1-25026-41 – Pull-on, TOUCH-IT Fußbett, Blockabsatz 4,5 cm",
-      "category": "mode",
-      "price": 55.95,
-      "priceBefore": 79.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41TSBwFqS-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3e6e77186d6b27e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:43:59+02:00"
-    },
-    {
-      "id": 189550,
-      "name": "SCHÜTTE 52465 LONDON Thermostat Duscharmatur, Brausethermostat Brausearmatur, Mischbatterie mit Verbrühschutz bei 38℃, Duschthermostat, Armatur für Dusche in Ch",
-      "category": "werkzeug",
-      "price": 59.99,
-      "priceBefore": 94.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31-pP-rM9bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ae993e186236142?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:43:39+02:00"
     }
   ]
 }
