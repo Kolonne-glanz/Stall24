@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T18:40:53.426117+00:00",
+  "updated_at": "2026-12-27T18:42:28.933021+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 168806,
+      "name": "LEGO Pokémon Bisaflor, Glurak und Turtok 72153 | Bausatz für Erwachsene, 3D Modellbau mit 3 Anime Figuren, DIY Schreibtisch oder Regal Deko, Gaming Geschenk, 68",
+      "category": "spielzeug",
+      "price": 494.92,
+      "priceBefore": 649.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/518zys2WcjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37b26dfae7e91c69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:42:14+02:00"
+    },
+    {
+      "id": 258555,
+      "name": "camel active 409501-6K27 | Weiche hochwertige Strickjacke aus reiner Wolle im bequemen Fit für Freizeit und Alltag",
+      "category": "mode",
+      "price": 95.59,
+      "priceBefore": 149.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31XDToJpFXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/142a787ed2080c87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:41:24+02:00"
+    },
+    {
+      "id": 74401,
+      "name": "by Amazon Lungo Aluminium-Kaffeekapseln, kompatibel mit Nespresso, mittelgeröstet, 100 Stück (5 Packungen mit je 20 Stück) – Rainforest Alliance zertifiziert",
+      "category": "lebensmittel",
+      "price": 17.96,
+      "priceBefore": 18.89,
+      "discount": 5,
+      "image": "https://m.media-amazon.com/images/I/411dvOgxzFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bd21ffe8dd777e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:41:04+02:00"
+    },
     {
       "id": 312413,
       "name": "BEDLORE Matratzen Topper 180x200cm, Kühlendes Bambus-Viskose(Beige) | Kühl Bambus-Viskose, Weich & Rückenschmerzlindernd, 40cm Tiefe Taschen, Oeko-TEX Zertifizi",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:51:49+02:00"
-    },
-    {
-      "id": 312296,
-      "name": "JACK & JONES JJEGLOBE Knit Crew Neck NOOS | Regular Fit, Einfarbig, Langarm, Casual, Bei max. 40°C im schongang waschen",
-      "category": "mode",
-      "price": 27.95,
-      "priceBefore": 39.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41Dripv7B8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/28b9b6bbc0d5a9e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:51:14+02:00"
-    },
-    {
-      "id": 312295,
-      "name": "NAME IT Nkfrunica Ss Tunic",
-      "category": "mode",
-      "price": 29.95,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51r36CJm61L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9b4297a55b6768b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:50:29+02:00"
-    },
-    {
-      "id": 5650,
-      "name": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten Farben, mit Kreissäge-Spielzeug, Werkzeug und Stempel, kreatives für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 10.99,
-      "priceBefore": 21.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41PXUI9WESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7f39d11c21701443?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:49:34+02:00"
     }
   ]
 }
