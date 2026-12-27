@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T05:38:22.558798+00:00",
+  "updated_at": "2026-12-27T05:40:50.061145+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 268382,
+      "name": "LEDYA Animierte Nickbewegung Rentier, Beleuchtete Weihnachtsdekoration | 53 cm LED Rentier Weihnachtsbeleuchtung, 192 LEDs Kaltweiß, Innen/Außen Weihnachtshirsc",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 69.99,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/51uUZpEKCIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83f7389a67cb766e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:40:34+02:00"
+    },
+    {
+      "id": 311066,
+      "name": "Calvin Klein Damen Kleid Baby Rib Henley mit V-Ausschnitt, Schwarz (Black), S",
+      "category": "mode",
+      "price": 34.14,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31DUlOUp8dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1cc9554abd5944e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:40:04+02:00"
+    },
+    {
+      "id": 311065,
+      "name": "BOSS TS_Structure Logo 10274735 01",
+      "category": "mode",
+      "price": 19.43,
+      "priceBefore": 35.01,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31Elf+htGYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2888d3cac0e08385?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:39:49+02:00"
+    },
+    {
+      "id": 300049,
+      "name": "BOSS Passerford 10280967 01",
+      "category": "mode",
+      "price": 35.17,
+      "priceBefore": 99.95,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/316icwctbiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b4d8fafd886cd23?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:39:44+02:00"
+    },
+    {
+      "id": 298278,
+      "name": "Tamaris COMFORT Damen Winterstiefel ohne Absatz Gefüttert Wasserabweisend, Braun (Camel), 36 EU",
+      "category": "mode",
+      "price": 51.29,
+      "priceBefore": 119.95,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41hk3hHAzhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0f8a1d6d8bd9774?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:39:14+02:00"
+    },
+    {
+      "id": 297776,
+      "name": "MoreCore Induktionsschutzmatte Herdabdeckplatte Kochfeld Abdeckung (5 Stk) | Robuste Silikonmatte schützt Induktionskochfelder vor Kratzern, Verschüttungen und ",
+      "category": "haushalt",
+      "price": 29.95,
+      "priceBefore": 41.95,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31NV0Cdu6qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2fb60266ccd5bf1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:39:14+02:00"
+    },
     {
       "id": 93,
       "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c0137c541e299767?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:12:59+02:00"
-    },
-    {
-      "id": 310947,
-      "name": "Julius Zöllner Babyschlafsack gefüttert Musselin 2,5 TOG Gr. 62/68 | 100% Baumwollmusselin | Oeko-TEX Standard 100 | grün",
-      "category": "baby",
-      "price": 29.08,
-      "priceBefore": 44.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31+gbsUdA0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/419a3bc422437c76?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:12:14+02:00"
-    },
-    {
-      "id": 287766,
-      "name": "Ultra Slim iPhone Powerbank für Magsafe, Ntaanoo Magnetische Power Bank Induktives Laden 5000mAh, 20W Schnellladung Wireless Externe Handyakkus Kabelloses Akkup",
-      "category": "elektronik",
-      "price": 21.99,
-      "priceBefore": 99.99,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/41OdYLCNbML._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b55ab5a6c9e5efe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:10:54+02:00"
-    },
-    {
-      "id": 131237,
-      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
-      "category": "haushalt",
-      "price": 99.98,
-      "priceBefore": 179.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:08:14+02:00"
-    },
-    {
-      "id": 146281,
-      "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
-      "category": "elektronik",
-      "price": 8.49,
-      "priceBefore": 18.98,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/51nQfFpYlJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83119be2b5bc9811?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:00:49+02:00"
-    },
-    {
-      "id": 310943,
-      "name": "TidyBliss Gummibesen mit Stiel 140 cm, Besen Gummiborsten Tierhaare, SilikonBesen Innen mit Abzieher zum Entfernen, Mikrofasertücher von Tiere Katzen Hunde Haar",
-      "category": "haushalt",
-      "price": 16.58,
-      "priceBefore": 21.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41pgsckh2QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4252c0620055a6e1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:00:29+02:00"
-    },
-    {
-      "id": 310942,
-      "name": "SANMEIHO Nakiri Messer 18cm Japanisches Gemüsemesser Küchenmesser | 5 Lagen Clad-Stahl mit 10Cr15MoV Kern, Ergonomischer Pakkaholz-Griff, Scharfe Klinge für Per",
-      "category": "elektronik",
-      "price": 31.57,
-      "priceBefore": 49.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/415GzLgKsNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800445e7284107a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:59:34+02:00"
     }
   ]
 }
