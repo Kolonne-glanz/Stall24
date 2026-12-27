@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:16:23.475280+00:00",
+  "updated_at": "2026-12-27T03:18:23.207464+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310994,
+      "name": "ABRRLO Hundepullover Weihnachten,Warm Weihnachtspullover Hund Katze mit Rentier Weihnachtsmann Muster,Elastisch Strickpullover für Kleine Mittelgroße Hunde,Fest",
+      "category": "sonstiges",
+      "price": 7.84,
+      "priceBefore": 15.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/51jEqm3CjRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef1b67fb8452e5e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:16:39+02:00"
+    },
     {
       "id": 263101,
       "name": "Shadowhawk Taschenlampe Led Aufladbar 1000000LM Extrem Hell – 2 Stück | COB Seitenlicht, 2 Schalter, Ein-Knopf Ein und Aus, 7 Modi, 145 g, für Camping, Wandern,",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/9784d563c736591e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:41:24+02:00"
-    },
-    {
-      "id": 310874,
-      "name": "Aigle Herren Parcours 2 Vario Gummistiefel, Grün (Bronze), 42 EU | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdi",
-      "category": "mode",
-      "price": 90.58,
-      "priceBefore": 190.0,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/21QBPxGR8DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3fc6e7c7b30121f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:41:14+02:00"
     }
   ]
 }
