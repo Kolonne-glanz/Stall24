@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T09:31:04.244792+00:00",
+  "updated_at": "2026-12-27T09:32:22.408327+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 296247,
+      "name": "LINKUP - AVA5 Armour PCIE 5.0 Riser-Kabel | Linkswinkel, Schwarz 15cm | (Gesamtlänge 19cm) RTX5090 RX9070 GPU Bereit, x16 128GB/s Geschwindigkeit, PCIe 4.0 & WR",
+      "category": "elektronik",
+      "price": 74.93,
+      "priceBefore": 844.15,
+      "discount": 91,
+      "image": "https://m.media-amazon.com/images/I/31whhcERxFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91bb6fa69cfebc48?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:32:04+02:00"
+    },
+    {
+      "id": 268903,
+      "name": "Style Cadiz Masterpiece Moderne Five-Pocket",
+      "category": "mode",
+      "price": 64.47,
+      "priceBefore": 99.95,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31usjbid3tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bea35435c3374189?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:31:39+02:00"
+    },
     {
       "id": 41601,
       "name": "Levoit Luftbefeuchter Schlafzimmer, 23dB, Top-Fill Humidifier, Weiß | Kinderzimmer, Kühler Nebel Raumbefeuchter für Pflanzen, Auto Shut-off, bis 25 Std., 2,5L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/05f200262f748119?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:29:39+02:00"
-    },
-    {
-      "id": 6184,
-      "name": "Schwiizer Schüümli Espresso – 1 kg Kaffeebohnen, Stärke 4/5 | Mittlere Röstung, 100% Arabica, Rainforest Alliance zertifiziert, für Kaffeevollautomaten, in der ",
-      "category": "lebensmittel",
-      "price": 17.01,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/417nZ3xXKoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88e78ee4c9c7bbfa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:29:29+02:00"
-    },
-    {
-      "id": 304414,
-      "name": "JUKMO 1.5“ (38mm) Leder-Ratschengürtel für Männer in Geschenkbox | Automatische Schiebeschließe, zuschnittbar zum Anpassen, für Anzugshose & Chinos",
-      "category": "mode",
-      "price": 13.98,
-      "priceBefore": 19.98,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41-rBdBCSzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2e7cce89fc250ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:28:54+02:00"
     }
   ]
 }
