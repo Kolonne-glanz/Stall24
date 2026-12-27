@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T06:06:21.376928+00:00",
+  "updated_at": "2026-12-27T06:08:21.101370+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309984,
+      "name": "ecooe 1000ml Silberne Teekanne aus Glas Borosilikat Glas Teebereiter mit Abnehmbare 18/8 Edelstahl-Sieb Rostfrei Hitzebeständig für Schwarzen Tee Grüner",
+      "category": "haushalt",
+      "price": 16.59,
+      "priceBefore": 24.88,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/519vE3wlWdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc91bbcabc124059?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:06:54+02:00"
+    },
     {
       "id": 301021,
       "name": "BOSS, Men, Pio 1 10277278 01, Jersey, Medium Yellow 727, M",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/6fe5501cb3df2beb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:01:19+02:00"
-    },
-    {
-      "id": 20051,
-      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
-      "category": "sonstiges",
-      "price": 43.99,
-      "priceBefore": 89.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:58:34+02:00"
     }
   ]
 }
