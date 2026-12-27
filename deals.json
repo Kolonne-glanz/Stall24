@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T10:52:23.244431+00:00",
+  "updated_at": "2026-12-27T10:54:21.749845+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311582,
+      "name": "LIEBESKIND Berlin Armband (roségold)",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 69.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41N+yyslk3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4dd5dab707482e19?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:54:09+02:00"
+    },
+    {
+      "id": 190487,
+      "name": "CHIVALZ 6L Luftbefeuchter Schlafzimmer, 26dB Leise, 50h Laufzeit, Weiß | Top-Fill Luftbefeuchter mit 360° Düse, Aroma Diffusor & Nachtlicht, für Schlafzimmer, 1",
+      "category": "werkzeug",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41xOf2Yxg2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa604bb8f92f1df2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:54:04+02:00"
+    },
+    {
+      "id": 311580,
+      "name": "Skechers Snoop One Og Damen-Sneaker aus Leder, Schwarzes Segeltuch, violetter Rand, 38.5 EU",
+      "category": "mode",
+      "price": 24.83,
+      "priceBefore": 30.66,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/316+5vpb2RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b38edf21cd657e54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:53:34+02:00"
+    },
+    {
+      "id": 311579,
+      "name": "PINSPARK Golfrock Damen 19 Zoll mit 4 Taschen Hohe Taille UPF50+ Tennisrock | Sportrock Damen mit Innenhose und 4 praktischen Taschen, weiches, elastisches Mate",
+      "category": "mode",
+      "price": 21.59,
+      "priceBefore": 26.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31lnE4+rSyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c37da4bbb8e05216?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:52:54+02:00"
+    },
+    {
+      "id": 311578,
+      "name": "Marc O'Polo Phia 21 | aus Leder, elegant",
+      "category": "mode",
+      "price": 79.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21XGpnUQooL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36a41839cc015cee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:52:49+02:00"
+    },
     {
       "id": 34829,
       "name": "SHOKZ OpenRun Knochenschall Kopfhörer, IP67 Wasserdicht, Schwarz | 8 Std. Akku, IP67, Noise-Cancelling-Mikrofon, USB-C, Open-Ear Sport Kopfhörer, mit Sport-Stir",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/cfd5f58ac4c6123c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:52:14+02:00"
-    },
-    {
-      "id": 311462,
-      "name": "Dermadry Total Iontophorese-Gerät gegen übermäßiges Schwitzen an Händen, Füßen und Achseln, für den Heimgebrauch",
-      "category": "drogerie",
-      "price": 377.0,
-      "priceBefore": 539.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41TLNwHnKFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb258cfd311694fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:51:54+02:00"
-    },
-    {
-      "id": 292488,
-      "name": "Pokémon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 110.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51IJPx8mbOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d4c4f44c795bdcb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:51:04+02:00"
-    },
-    {
-      "id": 311460,
-      "name": "TOM TAILOR Herren Basic Piqué Poloshirt, 27475 - Grey Mint, S",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 19.98,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31YIVcM8b5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fdecfa78fbc94fb2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:50:44+02:00"
-    },
-    {
-      "id": 20051,
-      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
-      "category": "sonstiges",
-      "price": 43.99,
-      "priceBefore": 89.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:50:19+02:00"
-    },
-    {
-      "id": 311458,
-      "name": "Pepsi Cola Original, 24x0,33l – koffeinhaltige Cola in der Dose | Pepsi Cola Original als Dosen Getränk für Party und Vorrat, ideal gekühlt genießen. Verpackung",
-      "category": "lebensmittel",
-      "price": 12.18,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41bpDN1hjJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9d3cbb4867c432e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:49:34+02:00"
     }
   ]
 }
