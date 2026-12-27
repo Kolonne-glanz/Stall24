@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T11:16:22.870058+00:00",
+  "updated_at": "2026-12-27T11:18:23.448663+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311642,
+      "name": "Dyson Cool™ AM07 Turmventilator – Leistungsstarke Air Multiplier™ Kühlung für Große Räume, Leiser Betrieb, 10 Geschwindigkeitsstufen, 70° Rotation, Fernbedienun",
+      "category": "haushalt",
+      "price": 278.02,
+      "priceBefore": 356.85,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/21ldpDvLDrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1acf08207e739c67?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:18:39+02:00"
+    },
+    {
+      "id": 311641,
+      "name": "Dyson Clean+Wash Hygiene Nassreiniger, 2-in-1, Copper und Prussian Blue | Entfernung Nasser Und Trockener Verschmutzungen, Haarentwirrungstechnologie, Selbstrei",
+      "category": "haushalt",
+      "price": 349.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31lVDlhjgjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3c05069d7b9db6ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:18:19+02:00"
+    },
+    {
+      "id": 41732,
+      "name": "Dyson Cyclone V10 Kabelloser Staubsauger, Nickel und Kupfer, 150 Airwatt | Hohe Saugleistung, Bis Zu 60 Minuten Laufzeit, Low-Reach-Adapter Für Niedrige Bereich",
+      "category": "haushalt",
+      "price": 479.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/219NMmGTt-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2fc44700cfc2fc3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:18:19+02:00"
+    },
+    {
+      "id": 239893,
+      "name": "3M 4515 Schutzanzug, Typ 5/6, Größe L, Weiß | Overall, atmungsaktiv, komfortabel, CE Kat III Typ 5/6, bietet Schutz vor gesundheitsschädlichem Staub wie Asbestf",
+      "category": "elektronik",
+      "price": 4.45,
+      "priceBefore": 6.57,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/21kcT03XvmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2bee3ac9726980a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:18:14+02:00"
+    },
     {
       "id": 311638,
       "name": "Calvin Klein Men Ss Classic Monogram Tee 2Pk Lv04Rd001G Tees, Multi (Bright White/Breezy Blue), L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/8e9c1db22a3303c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:20:54+02:00"
-    },
-    {
-      "id": 311522,
-      "name": "Puma First Flip, Unisex-Erwachsene Zehentrenner, Weiß (white-gray violet 04), 43 EU (9 Erwachsene UK)",
-      "category": "mode",
-      "price": 6.17,
-      "priceBefore": 17.95,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/419j6r4CW3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d94a5a0ec434840?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:20:34+02:00"
-    },
-    {
-      "id": 8125,
-      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
-      "category": "sonstiges",
-      "price": 30.72,
-      "priceBefore": 60.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:19:39+02:00"
-    },
-    {
-      "id": 311520,
-      "name": "Miracle Balm 1 Stück – Beruhigende Pflege für Gelenke & Muskeln – Mit natürlichen Pflanzenextrakten – Leichte Textur nicht fettend – Für Rücken, Hände, Beine & ",
-      "category": "drogerie",
-      "price": 1.99,
-      "priceBefore": 9.99,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/51-4ZADyUIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2238943d49f87747?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:19:34+02:00"
-    },
-    {
-      "id": 311519,
-      "name": "Garnier Ambre Solaire Super UV-Stick SPF50+ für das Gesicht, empfindliche | Kakaobutter, Kakaobutter, Vitamin E, unsichtbar, nicht fettend, getestet für empfind",
-      "category": "drogerie",
-      "price": 4.22,
-      "priceBefore": 11.4,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31fPnNv534L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f03c7dfdc30e36b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:19:34+02:00"
     }
   ]
 }
