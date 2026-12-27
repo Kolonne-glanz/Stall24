@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T18:52:24.180499+00:00",
+  "updated_at": "2026-12-27T18:54:22.126524+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310363,
+      "name": "flexi Giant S/M Hunde Roll-Leine, 8m Gurt, schwarz/neon-gelb | Für die Großen: Die in Deutschland gefertigte flexi-Leine mit besonders robuster Konstruktion für",
+      "category": "sonstiges",
+      "price": 22.74,
+      "priceBefore": 35.84,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/410E0KAZMmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb7f4989d6e37248?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:53:24+02:00"
+    },
+    {
+      "id": 286626,
+      "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 25.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/51u6UGNa7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:53:19+02:00"
+    },
+    {
+      "id": 312435,
+      "name": "CABAIA Rucksack Damen Adventurer Fortaleza 18L - Wasserabweisend | Laptopfach 13\" · Handgepäck · Weite Öffnung · MOLLE-System · Individualisierbar · Peta vegan ",
+      "category": "mode",
+      "price": 62.0,
+      "priceBefore": 89.0,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41wftZyfRSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa9abad5631c56a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:52:44+02:00"
+    },
     {
       "id": 312434,
       "name": "Etseinri 10K 8K 4K HDMI 2.1 Kabel 1M Zertifiziert Ultra High Speed 2 Stück | HDMI-Kabel 48 Gbit/s 4K bei 240/165/144/120/60 Hz 0.01 ms eARC VRR HDR10+ Fernseher",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e0ba265dea090606?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:05:14+02:00"
-    },
-    {
-      "id": 298830,
-      "name": "SONOFF Smart Heizkörperthermostat TRVZB, Smart Heizungsthermostat mit App-Funktion, Zigbee Thermostat Benötigt Zigbee 3.0 Hub, kompatibel mit Amazon Alexa/Home ",
-      "category": "werkzeug",
-      "price": 19.95,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/216NJsArnkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14c6bf828c7433f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:44+02:00"
-    },
-    {
-      "id": 222972,
-      "name": "dreame L50s Pro Ultra Saugroboter mit Wischfunktion, 30.000 Pa | Mopp-Selbstreinigung 100 °C, Ecken/Kanten-Tiefenreinigung, DuoBrush mit 100% Haarentwirrung, 4 ",
-      "category": "haushalt",
-      "price": 499.0,
-      "priceBefore": 749.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41cwY0ToP8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f340d19defcabd7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:44+02:00"
-    },
-    {
-      "id": 42254,
-      "name": "Vitamin D3 K2 hochdosiert Tropfen - 20000I.E. pro Dosis, Laborgeprüft | mit Vitamin K2 MK7 200 mcg pro Dosis, 10 ml, Ohne Zusätze, Laborgeprüft, Vegetarisch",
-      "category": "drogerie",
-      "price": 13.99,
-      "priceBefore": 21.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41cfLWVtx5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f412827ceb13b93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:35+02:00"
     }
   ]
 }
