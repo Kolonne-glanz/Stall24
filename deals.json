@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T21:26:22.989665+00:00",
+  "updated_at": "2026-12-27T21:28:21.792663+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295143,
+      "name": "Tefal Ingenio Black Stone 3-teiliges Pfannenset abnehmbarer Griff, 24/28 cm, stapelbar, platzsparend, Pfannenset Induktion mit Antihaftversiegelung, einfache Ha",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 82.52,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/31xD-L5d3YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d5de0678c6fe8ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:28:19+02:00"
+    },
+    {
+      "id": 312645,
+      "name": "Cindeyar Herren Hosen Slim Fit Casual Jogger Sporthose Freizeithose Cargo Chino Jeans Hose",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 36.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31QM3luCQtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b031a65ed2c38074?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:27:59+02:00"
+    },
+    {
+      "id": 299143,
+      "name": "Tefal Jamie Oliver Classic Cook Bratpfanne 28 cm, inkl. Pfannenschoner, antihaftbeschichtete Keramikoberfläche, Thermo-Signal, für alle Herdarten, Edelstahl, H8",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31KR5QUYByL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c4c41201e14fc9b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:27:54+02:00"
+    },
+    {
+      "id": 101203,
+      "name": "Brennenstuhl Eco-Line Steckdosenleiste 10-fach | Mehrfachsteckdose mit erhöhtem Berührungsschutz, Schalter und 3m Kabel, schwarz",
+      "category": "werkzeug",
+      "price": 11.98,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31-o-pLA2WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bf00a8ef626d399?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:27:14+02:00"
+    },
+    {
+      "id": 312642,
+      "name": "Paw Patrol Hörspielbox 2: Zehn Episoden auf drei CDs",
+      "category": "medien",
+      "price": 8.07,
+      "priceBefore": 19.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/511Qe8bU50L._SL500_.jpg",
+      "url": "https://s.pirat.deals/209e03c36c692074?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:27:04+02:00"
+    },
+    {
+      "id": 312641,
+      "name": "NBNBANI LS Body NOOS",
+      "category": "mode",
+      "price": 8.01,
+      "priceBefore": 12.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41WCxPDMw8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7d9a66ea506def5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:26:24+02:00"
+    },
     {
       "id": 96048,
       "name": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - [Nintendo Switch 2 - Key Card]",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/8ca64ca3f3143652?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:00:19+02:00"
-    },
-    {
-      "id": 312526,
-      "name": "GROHE Lineare, Waschtischarmatur, Zugstangen-Ablauf, 16cm hoch | Ideal für kleine Waschtische, inkl. Keramikkartusche, einfache Montage (edelstahl, 32109DC1)",
-      "category": "werkzeug",
-      "price": 154.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/316D4h4s6fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/621ac56bd9526004?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:00:04+02:00"
-    },
-    {
-      "id": 218289,
-      "name": "MAGCOMSEN Herren Tanktop T-Shirt Ohne Ärmel Sport Shirt Atmungsaktiv Muskelshirt Herren Leicht Fitness Unterhemd Schnell Trockend Stretch Funktionsshirts für Bo",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 18.98,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/418dDkk1lhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8dd7dbe660807783?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:59:29+02:00"
-    },
-    {
-      "id": 306852,
-      "name": "Air Tracker Tags 4er-Pack (Nur iOS), Bluetooth Tracker Kompatibel mit „Wo ist?“, 100dB Alarm, Schlüsselfinder für Schlüssel, Koffer, Austauschbare Batterie & 2 ",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 99.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/517ygeEYgML._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ca683d80992def9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:57:49+02:00"
-    },
-    {
-      "id": 312523,
-      "name": "Xx Cargo Straight Forest Night Canvas",
-      "category": "mode",
-      "price": 37.5,
-      "priceBefore": 90.0,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31+sI9Rsm7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc546b3571c8187c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:57:09+02:00"
-    },
-    {
-      "id": 307014,
-      "name": "Low Top",
-      "category": "mode",
-      "price": 23.46,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/310zi0lUZqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f24e3134003770c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:55:09+02:00"
-    },
-    {
-      "id": 310417,
-      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
-      "category": "mode",
-      "price": 4.49,
-      "priceBefore": 7.49,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:54:09+02:00"
     }
   ]
 }
