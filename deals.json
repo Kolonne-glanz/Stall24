@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T14:48:37.496146+00:00",
+  "updated_at": "2026-12-27T14:50:40.195026+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311978,
+      "name": "Legero Weiblich Tanaro 5.0 Vivid PINK (PINK) 5650",
+      "category": "mode",
+      "price": 48.81,
+      "priceBefore": 99.95,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/21frEJ51uOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2188c3bf9be7d6cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:50:34+02:00"
+    },
+    {
+      "id": 311977,
+      "name": "Geox Woman D BULMYA B Sneakers Dove Grey 35_EU",
+      "category": "mode",
+      "price": 49.99,
+      "priceBefore": 99.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41tjCJLYA4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a19674fb665aed6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:49:34+02:00"
+    },
+    {
+      "id": 7191,
+      "name": "Melitta BellaCrema Speciale, Kaffeebohnen, Stärke 3/5, 1KG - Coffee Roast Level",
+      "category": "lebensmittel",
+      "price": 14.99,
+      "priceBefore": 21.49,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41oHDrNK-DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab6acc7aaf999de9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:49:34+02:00"
+    },
+    {
+      "id": 224165,
+      "name": "Xyndyx Höhenverstellbarer Schreibtisch, 80x60 cm, Hochwertige Tischplatte, elektrischer Schreibtisch höhenverstellbar, Computertisch mit Memory Funktion, Weiß",
+      "category": "haushalt",
+      "price": 79.96,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41EVSO1R6uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc0a91f991959d91?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:48:59+02:00"
+    },
+    {
+      "id": 311484,
+      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
+      "category": "mode",
+      "price": 69.99,
+      "priceBefore": 139.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:48:49+02:00"
+    },
     {
       "id": 311973,
       "name": "Newshows Strickkleid Damen Winter Herbst Langarm Herbstkleid Winterkleid Elegant Rollkragen Hochzeit Kleid Braun,M",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:52:39+02:00"
-    },
-    {
-      "id": 311256,
-      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
-      "category": "garten",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:52:34+02:00"
-    },
-    {
-      "id": 62600,
-      "name": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 52-B1200si, Blau | Kabelloser Elektrorasierer, Trimmer mit 50 Min. Akku, Wasserdicht, Made in Germany,",
-      "category": "drogerie",
-      "price": 74.99,
-      "priceBefore": 159.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41z4BJpcVjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19bfb675b525ca45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:51:49+02:00"
-    },
-    {
-      "id": 311856,
-      "name": "Just For Men Bart und Schnurrbart Mittelbraun M35 | Bartfarbe, Bart Tönung für Männer, einfache Anwendung, eliminiert Graue Haare - Verpackung kann von der Abbi",
-      "category": "drogerie",
-      "price": 8.46,
-      "priceBefore": 13.87,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/511lhZLiRLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb31822349d1e752?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:51:04+02:00"
-    },
-    {
-      "id": 57804,
-      "name": "VERO MODA Female Strickjacke VMMAYBE Strickjacke | Cardigan",
-      "category": "mode",
-      "price": 31.45,
-      "priceBefore": 44.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41KG0Bpt4dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f7af0f0a0d8b651?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:50:59+02:00"
-    },
-    {
-      "id": 311854,
-      "name": "LETOUR Nordlicht Projektor Aurora Lampe Ozean Polarlicht Stimmungslicht | 16 RGB Colors 4 Timer USB Aufladen Nachtlicht Sternenprojektor Zimmer Deko Teenie Mädc",
-      "category": "haushalt",
-      "price": 27.19,
-      "priceBefore": 33.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51ro+AeRYuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4278be2040002ed1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:50:34+02:00"
     }
   ]
 }
