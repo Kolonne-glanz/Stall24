@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T09:00:54.805573+00:00",
+  "updated_at": "2026-12-27T09:02:23.502861+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 302129,
+      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, Farbe: Kupfer",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 21.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/317KUiz+WjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f4f698678c3cd3b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:02:19+02:00"
+    },
+    {
+      "id": 311354,
+      "name": "deuter Phone Bag 0.7 Rahmentasche",
+      "category": "sonstiges",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41R6uTbnbsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80bb260187be54a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:02:19+02:00"
+    },
+    {
+      "id": 8102,
+      "name": "Amazon Fire TV Stick 4K Max (neueste Generation) | Leistungsstarkes 4K-Streaming, Dolby Vision/Atmos, Wi-Fi 6E, Free- und Live-TV, Finde Serien schneller mit Al",
+      "category": "elektronik",
+      "price": 54.99,
+      "priceBefore": 114.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/31llxOy7uqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/051cb8826916c209?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:01:54+02:00"
+    },
+    {
+      "id": 199414,
+      "name": "Mattel Games UNO House Rules Kartenspiel, ab 7 Jahren, 2-10 Spieler | Neue Regeln erfinden mit Add-a-Rule- und Game Changer-Karten für Kinder, Teens und Spielea",
+      "category": "spielzeug",
+      "price": 5.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51QYzObkyRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/374ad15e15fcf183?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:01:34+02:00"
+    },
+    {
+      "id": 311350,
+      "name": "TN2420 TN-2420 Kompatibel für Brother MFC L2710DW Toner TN 2420 TN2410 | Kompatibel für MFC-L2710DW HL-L2350DW MFC-L2710DN HL-L2310D DCP-L2530DW MFC-L2750DW DCP",
+      "category": "elektronik",
+      "price": 25.03,
+      "priceBefore": 31.59,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/51++LnTF1yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aeddd5199889636e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:01:09+02:00"
+    },
     {
       "id": 100155,
       "name": "Corsair K65 PRO Mini RGB 65% Optisch Mechanische Gaming Tastatur - Schwarz | QWERTZ DE, OPX Schalter, PBT Double-Shot Keycaps, iCUE Kompatibel, PC, PS5, PS4, Xb",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/9592e96f44a009de?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:02:24+02:00"
-    },
-    {
-      "id": 305630,
-      "name": "BiFi Currywurst – 30er Pack (30 x 40g) – Salami Wurstsnack mit Currysauce in einem lockeren Teig - Wurst im Weizenbrötchen To Go - für Unterwegs, im Büro oder b",
-      "category": "lebensmittel",
-      "price": 15.47,
-      "priceBefore": 24.37,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41CGG9Y8KLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/92e885c85c13f734?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:01:34+02:00"
-    },
-    {
-      "id": 304952,
-      "name": "CORSAIR Vengeance RS DDR5 32GB (2 x 16GB) Bis zu 6000MHz AMD Intel RAM | Arbeitsspeicher für Gaming-PCs, Kompatibel mit AMD EXPO und Intel XMP 3.0, CL38, Grau, ",
-      "category": "elektronik",
-      "price": 587.42,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/315S0LuJsHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/146e2f23fb4f4b3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:01:34+02:00"
-    },
-    {
-      "id": 292943,
-      "name": "BOSS Herren Trunk 3p Co/EL Boxershorts, Black 001, XXL EU",
-      "category": "mode",
-      "price": 29.9,
-      "priceBefore": 44.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/21uXbnHQlsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/58d6a369fa21626d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:00:39+02:00"
-    },
-    {
-      "id": 11780,
-      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
-      "category": "mode",
-      "price": 25.45,
-      "priceBefore": 44.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:00:09+02:00"
-    },
-    {
-      "id": 262096,
-      "name": "ETOOLAB Metalldetektor Kinder, Hochpräziser Metalldetektor Set LCD-Display | Verstellbar 61–102 cm, Schaufel, Rechen, Tasche & 9V-Batterie – für Schatzsuche am ",
-      "category": "garten",
-      "price": 21.84,
-      "priceBefore": 49.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41X-vn4s3ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/edd366b26c35f8fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:59:29+02:00"
     }
   ]
 }
