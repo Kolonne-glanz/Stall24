@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T07:10:37.264845+00:00",
+  "updated_at": "2026-12-27T07:12:35.968053+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311155,
+      "name": "adidas Men's Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts 3 Assorted919_4Am015 L",
+      "category": "mode",
+      "price": 15.35,
+      "priceBefore": 24.81,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31Ap+H20HOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be0fdbb51d04ec86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:12:39+02:00"
+    },
+    {
+      "id": 311154,
+      "name": "Tommy Hilfiger Herren Jeans Hose Slim Denton Blue Straight Fit, Blau (Tex Blue), 33W/30L",
+      "category": "mode",
+      "price": 43.0,
+      "priceBefore": 51.76,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/31TyfFO6qJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a00beaa27735c4f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:12:19+02:00"
+    },
+    {
+      "id": 311153,
+      "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
+      "category": "mode",
+      "price": 45.52,
+      "priceBefore": 109.95,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/31zvLvDXazL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:59+02:00"
+    },
+    {
+      "id": 311152,
+      "name": "Tosima W6 Pro Fensterputzroboter 7200Pa mit App & Fernbedienung, fensterroboter, Aufbewahrungsbox – fensterputzer elektrisch für Glas, Wintergarten, Große & Kle",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 199.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41z0jLjmrgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce1b2dd2e8b99ae6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:54+02:00"
+    },
+    {
+      "id": 311151,
+      "name": "Tosima X1 Fensterputzroboter – Fensterroboter mit Doppeldüsen & Ultraschall-Wasserzerstäubung, 85-ml-Wassertank mit Sichtfenster, Extra Starke Haftung automatis",
+      "category": "haushalt",
+      "price": 109.99,
+      "priceBefore": 139.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41NPh2vwpcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bbafaaae96e8178c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:54+02:00"
+    },
+    {
+      "id": 311150,
+      "name": "Skechers Damen Flex Appeal 5.0 New PathSneaker, Schwarzes Netzgewebe mit grauem Rand, 5 UK Wide",
+      "category": "mode",
+      "price": 29.82,
+      "priceBefore": 74.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31AxGTX97AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f5d77f29e86013d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:49+02:00"
+    },
+    {
+      "id": 310417,
+      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
+      "category": "mode",
+      "price": 4.49,
+      "priceBefore": 7.49,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:34+02:00"
+    },
+    {
+      "id": 311148,
+      "name": "Triumph Damen BH Amourette 300 W X, mit Bügel, ohne Polsterung, Verstellbare Träger, 75D, Schwarz",
+      "category": "mode",
+      "price": 21.51,
+      "priceBefore": 54.0,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41iwSMi1SkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aac937bee29bb030?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:11:09+02:00"
+    },
     {
       "id": 311147,
       "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/79f6d7f3376565c0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T05:55:34+02:00"
-    },
-    {
-      "id": 311034,
-      "name": "Calvin Klein Solid Pique Polo LS Lvcktjb15b S/S, Schwarz (Pvh Schwarz), 14 Jahre Kinder und Jugendliche",
-      "category": "mode",
-      "price": 29.07,
-      "priceBefore": 38.4,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31j+gicjoxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9cc130cc54463e01?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:54:39+02:00"
-    },
-    {
-      "id": 311033,
-      "name": "Petrebels Kratzbaum XXL Bengal 199 cm hoch, Design Maine Coon Kratzbaum für große Katzen, Farbe Schwarz",
-      "category": "sonstiges",
-      "price": 549.0,
-      "priceBefore": 699.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41OR02CVhlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/262c72a64c77cc84?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:54:19+02:00"
-    },
-    {
-      "id": 311032,
-      "name": "Diverse Damen Steppjacke mit Kapuze EVO KRISTEN 265 Schokolade XS | Casual Steppmantel Damen Lang mit Stehkragen, Regular Fit, Urban Stil, Bequem Herbstjacke, 8",
-      "category": "mode",
-      "price": 103.99,
-      "priceBefore": 129.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31DyvKQLpmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f84167e6ffa453c7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:53:54+02:00"
-    },
-    {
-      "id": 311031,
-      "name": "BOSS Tee 10 10262150 01",
-      "category": "mode",
-      "price": 14.29,
-      "priceBefore": 31.95,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31MoYSgWrRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e195782777540f8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:51:04+02:00"
-    },
-    {
-      "id": 311030,
-      "name": "Calvin Klein Herren T-Shirts Kurzarm Stretch Cotton Slim mit Rundhalsausschnitt, Weiß (Bright White/Bright White), 2XL",
-      "category": "mode",
-      "price": 19.92,
-      "priceBefore": 38.14,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31BsJVc9x9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b8ca18034824f4f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:45:04+02:00"
-    },
-    {
-      "id": 311029,
-      "name": "Minifire 27\" FHD 120Hz Monitor,DP&HDMI,Eye-Care,Bildschirm (MF27X3AL) | HDMI- &DisplayPort-Anschlüsse, ultradünnes Gehäuse, Flicker-Free & Low Blue Light,Büro, ",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 116.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/51zdXpKdEHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44b9b12168af242b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:41:24+02:00"
-    },
-    {
-      "id": 311027,
-      "name": "Calvin Klein Belts (Packung mit 2)",
-      "category": "mode",
-      "price": 44.78,
-      "priceBefore": 119.8,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/21qXHGGtAtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e13a1db662220597?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:40:04+02:00"
-    },
-    {
-      "id": 311028,
-      "name": "Amazfit Cheetah 2 Ultra GPS-Smartwatch 47mm, 30 Tage Akkulaufzeit, 64GB | 1,5\" AMOLED, Saphirglas, Titangehäuse, Taschenlampe, NFC, Offline-Karten, 5 ATM, 180+ ",
-      "category": "sonstiges",
-      "price": 408.39,
-      "priceBefore": 599.9,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41ErjKYw4eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe4623eb791d495b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:40:04+02:00"
     }
   ]
 }
