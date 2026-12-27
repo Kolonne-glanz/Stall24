@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:42:24.138369+00:00",
+  "updated_at": "2026-12-27T20:44:23.239606+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 299870,
+      "name": "Davidoff Cool Water Duschgel für Damen | Duschgel mit Melone, Maiglöckchen und holzigen Noten, reinigt sanft die Haut und hinterlässt eine frische Duftspur.",
+      "category": "drogerie",
+      "price": 13.0,
+      "priceBefore": 20.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/21WG2mD-TqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6042704d7e8f14df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:44:19+02:00"
+    },
+    {
+      "id": 298428,
+      "name": "Levi's Herren 559™ Relaxed Strt Pants,559 Relaxed Strt Beyond THE Sky, 29W / 32L",
+      "category": "mode",
+      "price": 17.85,
+      "priceBefore": 90.0,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/31+Ksuwc2mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/578fd5173447c6ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:42:59+02:00"
+    },
     {
       "id": 312588,
       "name": "Inslogic Vorgetrocknetes PA6/66 Nylon Filament 1,75 mm, Schwarz, 1 kg | Polyamid PA6/66, Leicht Druckbares Nylon, Hohe Festigkeit & Verschleißfest, Wenig Verzug",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/7e1b5e525abd83d6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:21:19+02:00"
-    },
-    {
-      "id": 312469,
-      "name": "jojofuny LED Herz Leuchtstab mit 15 Farben für Konzert Party 21,5cm | FüNfzehn Lichtfarben Und Eine Handliche Herzform UnterstüTzen Sichtbare Fanmomente Bei Kon",
-      "category": "sonstiges",
-      "price": 9.79,
-      "priceBefore": 16.89,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41UjxmYFqEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fbf96378a033750?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:21:14+02:00"
-    },
-    {
-      "id": 244876,
-      "name": "Anker Zolo Powerbank 20000mAh 30W Max, integriertes USB-C Kabel | 2025 Upgrade, Schnellladen, kompatibel mit iPhone 18/17 / 16/15 Serie, Samsung Galaxy S26 / S2",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 34.99,
-      "discount": 14,
-      "image": "https://m.media-amazon.com/images/I/31UUOWEUlcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a46ba0826197753?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:21:14+02:00"
     }
   ]
 }
