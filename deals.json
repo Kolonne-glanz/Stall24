@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:32:33.055450+00:00",
+  "updated_at": "2026-12-27T14:34:29.808444+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 228445,
+      "name": "ROMMELSBACHER Waffel Automat WA 1250, für 2 Herzwaffeln, je 16 cm, Ø Antihaftbeschichtung, Backampel, stufenlos regelbar, 1250 Watt, schwarz/silber",
+      "category": "haushalt",
+      "price": 43.7,
+      "priceBefore": 74.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41IcpxgmA5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b8241a20fd2d74c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:33:59+02:00"
+    },
+    {
+      "id": 222697,
+      "name": "L'AGRATY Heizdecke Beheizbare Poncho Wärmedecke mit 3m lange Stromkabel | Elektrische Beheizbare Poncho mit Abschaltautomatik, 10 Heizstufen & 8 Stunden Timer w",
+      "category": "drogerie",
+      "price": 39.98,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41-mpZvOfeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/288c4ef688c090b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:33:49+02:00"
+    },
+    {
+      "id": 291841,
+      "name": "Gritin Nachtlicht, Ideal Geschenke für Weihnachten Dimmbar Nachttischlampe | Aufladbar 4000mAH, Augenpflegend 3 Lichtfarbe, Memory-Funktion, Lange Laufzeit, Dek",
+      "category": "haushalt",
+      "price": 6.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qB-p42QhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52b5a516c8b07d2f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:33:14+02:00"
+    },
+    {
+      "id": 131237,
+      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
+      "category": "haushalt",
+      "price": 99.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:33:09+02:00"
+    },
     {
       "id": 301186,
       "name": "Lico Marvin Herren Fitnessschuhe, Anthrazit Schwarz Lemon, 36 EU",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/856e0d1ebdac97ec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:25:44+02:00"
-    },
-    {
-      "id": 297776,
-      "name": "MoreCore Induktionsschutzmatte Herdabdeckplatte Kochfeld Abdeckung (5 Stk) | Robuste Silikonmatte schützt Induktionskochfelder vor Kratzern, Verschüttungen und ",
-      "category": "haushalt",
-      "price": 29.95,
-      "priceBefore": 41.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31NV0Cdu6qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2fb60266ccd5bf1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:23:19+02:00"
-    },
-    {
-      "id": 311819,
-      "name": "s.Oliver Junior Jungen Jeans – Relaxed Fit, Wide Leg, Mid Rise",
-      "category": "mode",
-      "price": 23.31,
-      "priceBefore": 35.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41NsMMsj0eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bad80b95244b235?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:22:44+02:00"
-    },
-    {
-      "id": 311818,
-      "name": "Parker IM Kugelschreiber | Mattschwarz mit Chrom-Zierteilen | mittlere Spitze mit blauer Tinte | Geschenkbox",
-      "category": "haushalt",
-      "price": 15.9,
-      "priceBefore": 24.25,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/21BBi51VQiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30c5d82760bbcc6a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:21:54+02:00"
-    },
-    {
-      "id": 286817,
-      "name": "JACK & JONES Herren Strickpullover Rundhals Basic Langarm Sweater Baumwolle Shirt JJEHILL, Blau (Navy Blazer Navy Blazer), XL",
-      "category": "mode",
-      "price": 24.45,
-      "priceBefore": 34.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31nXoTtoyJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb9fd0a3f1347587?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:21:14+02:00"
     }
   ]
 }
