@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T02:24:22.007372+00:00",
+  "updated_at": "2026-12-27T02:26:21.799050+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 298505,
+      "name": "726 Patch Pocket Leaving Late",
+      "category": "mode",
+      "price": 37.63,
+      "priceBefore": 100.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/319-PY-SWNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e5bcbb8db9d9a36f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:26:19+02:00"
+    },
+    {
+      "id": 7936,
+      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 9.73,
+      "priceBefore": 16.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:25:34+02:00"
+    },
+    {
+      "id": 310974,
+      "name": "mVm Mülleimer Küche 30L, Mülleimer mit Deckel, Schwarz | Soft-Close, Herausnehmbarem Inneneimer, Fingerabdrucksicher & Geruchsdicht, Edelstahl, für Küche, Haus ",
+      "category": "elektronik",
+      "price": 33.95,
+      "priceBefore": 46.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/31eCK5t6GhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c622a9432b06db3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:24:34+02:00"
+    },
     {
       "id": 65434,
       "name": "Siemens Kaffeevollautomat EQ500 classic, farbiges TFT-Display, 5 Kaffee- und Milchgetränke, Doppeltassenfunktion, einfache Reinigung, entnehmbare Brüheinheit, m",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3c07fcd9ae976192?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:26:29+02:00"
-    },
-    {
-      "id": 310856,
-      "name": "JACK & JONES Herren Jacbasic White Wb 5 Pack Noos Trunk, Forest Night, L EU | Baumwolle | Slim fit | Gemustert | schnell trocknend | Pull-on | Casual-Style | id",
-      "category": "mode",
-      "price": 30.0,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41XheTCqSXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/499841031b92604f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:26:29+02:00"
-    },
-    {
-      "id": 310854,
-      "name": "BOSS Multi Zifferblatt Quarz Uhr für Herren Kollektion TOURMASTER mit Rotgoldfarbenes Edelstahlarmband - 1514288",
-      "category": "mode",
-      "price": 249.99,
-      "priceBefore": 379.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41Itxgo2eML._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8760d785af61ebe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:25:44+02:00"
-    },
-    {
-      "id": 310855,
-      "name": "Buff Stirnbänder Merino Wide Erwachsene Cloud Einheitsgröße",
-      "category": "sonstiges",
-      "price": 18.99,
-      "priceBefore": 27.95,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31V1ymE02PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800f29a85ebfbbb2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:25:44+02:00"
     }
   ]
 }
