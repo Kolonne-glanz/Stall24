@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:24:22.786571+00:00",
+  "updated_at": "2026-12-27T12:26:36.660086+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308114,
+      "name": "2027 Neueste Tablet Kinder 9-Zoll Android 16, Tablet Kinder ab 3-14 Jahre, 32GB+TF 2TB, WiFi 6, BT 5.0, 5000mAh Akku, 1340x800 pixels, Widevine L1, Kindersicher",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 169.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/51BbUk4iFHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75a336c5ef4f7372?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:26:24+02:00"
+    },
+    {
+      "id": 205261,
+      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:25:49+02:00"
+    },
+    {
+      "id": 311746,
+      "name": "CHERRY KW 9200 MINI, Kompakte Multi-Device-Tastatur, Schweiz, Schwarz | Schweizer Layout (QWERTZ), Bluetooth, 2,4 GHz Funk & Kabel, Leise, Flaches Design, Wiede",
+      "category": "elektronik",
+      "price": 48.94,
+      "priceBefore": 78.13,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/3171XKcm-KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/afbfae50fcdedeea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:24:49+02:00"
+    },
     {
       "id": 2969,
       "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ecc36ff22c0d9d26?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:09:04+02:00"
-    },
-    {
-      "id": 311628,
-      "name": "COSMO DARTS Fit Wellengetriebe das normal Spin Typ D Blau Größe 5 3",
-      "category": "spielzeug",
-      "price": 8.14,
-      "priceBefore": 63.92,
-      "discount": 87,
-      "image": "https://m.media-amazon.com/images/I/31wckx8inDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2dd22ece2ecc56e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:08:19+02:00"
-    },
-    {
-      "id": 282348,
-      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
-      "category": "elektronik",
-      "price": 31.99,
-      "priceBefore": 39.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:07:34+02:00"
-    },
-    {
-      "id": 311626,
-      "name": "Backpack",
-      "category": "mode",
-      "price": 40.45,
-      "priceBefore": 89.9,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31pp3weS6gL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d70a26ce91ab7a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:07:14+02:00"
     }
   ]
 }
