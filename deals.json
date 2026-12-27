@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:34:20.781102+00:00",
+  "updated_at": "2026-12-27T06:36:23.400184+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311102,
+      "name": "District Front gr Relaxed r t ss",
+      "category": "mode",
+      "price": 27.96,
+      "priceBefore": 39.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31F+ELQ8+6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2475b9537a9f3beb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:35:09+02:00"
+    },
+    {
+      "id": 190487,
+      "name": "CHIVALZ 6L Luftbefeuchter Schlafzimmer, 26dB Leise, 50h Laufzeit, Weiß | Top-Fill Luftbefeuchter mit 360° Düse, Aroma Diffusor & Nachtlicht, für Schlafzimmer, 1",
+      "category": "werkzeug",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41xOf2Yxg2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa604bb8f92f1df2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:34:29+02:00"
+    },
     {
       "id": 302812,
       "name": "Geox Stiefel Felicity, Glattleder, Schwarz, Damen EU 37",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1f2a81d73dc3434a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:38:19+02:00"
-    },
-    {
-      "id": 310981,
-      "name": "Tommy Hilfiger Damen Ballerinas mit Monogramm-Prägung, Schwarz (Black), 40",
-      "category": "mode",
-      "price": 45.28,
-      "priceBefore": 67.19,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31HZ5fF4JgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06033f856e8a4f30?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:37:44+02:00"
-    },
-    {
-      "id": 121694,
-      "name": "HUAWEI Watch FIT 4 Pro Smartwatch, GPS, Fitness Tracker mit EKG, Grün | Schlaf-Monitoring, 3000 Nits Display, Saphirglas, Bis zu 10 Tage Akkulaufzeit, 5ATM, für",
-      "category": "elektronik",
-      "price": 172.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/517dUa+xl-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/03d94642ffc32ab7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:37:24+02:00"
     }
   ]
 }
