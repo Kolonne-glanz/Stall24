@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:28:23.310705+00:00",
+  "updated_at": "2026-12-27T12:30:49.645750+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311752,
+      "name": "Donpapa Hausschuhe Damen Herren Plüsch Memory Foam Faux Lammfell Pantoffeln | Winter, Warme Slippers, Flauschige & Bequeme Weiche, Rutschfeste Sohle, Indoor Out",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 30.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41xY7aWn2IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c90a2a161612f47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:29:29+02:00"
+    },
+    {
+      "id": 14145,
+      "name": "Bosch Küchenmaschine Serie 4, 1000W, 3,9L Edelstahlschüssel, MUM58710, rot | extra starker Motor, 7 Geschwindigkeitsstufen, Knethaken mit Schlag und Rührbesen, ",
+      "category": "haushalt",
+      "price": 172.0,
+      "priceBefore": 329.0,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/41lu7TWv2bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f4a87405249cc94f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:29:19+02:00"
+    },
+    {
+      "id": 311750,
+      "name": "Crewhpo Damen Langarmshirt mit V-Ausschnitt Daumenlöchern und Stretch | Weicher Griff, Elastisches Material, Raglanärmel, Daumenlöcher, Figurbetonte Passform, A",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 19.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41WOt8JAxCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/048b721bde77b83a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:28:44+02:00"
+    },
     {
       "id": 311749,
       "name": "Remington Multi- Haarschneidemaschine Profi [Nasenhaartrimmer, Ohrenhaartrimmer, Augenbrauenrasierer, Barttrimmer] Trimmer inkl. Aufsteckkamm+Detail&Barttrimmer",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/2667fbd16846119b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:11:24+02:00"
-    },
-    {
-      "id": 4252,
-      "name": "DICTAC Spiegelschrank Bad mit Beleuchtung, Steckdose und Lichtschalter Badschrank mit Beleuchtung und Spiegel,Badezimmer Spiegelschrank mit 3 Türen, Hängeschran",
-      "category": "haushalt",
-      "price": 79.23,
-      "priceBefore": 104.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41e2tQgRbuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/49442ef6bdb808ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:11:09+02:00"
-    },
-    {
-      "id": 69308,
-      "name": "GOOLOO GP4000 4000A Starthilfe Powerbank für Alle Benziner & bis 10L Diesel | Supersafe Powerbank Starthilfe mit USB-Schnellladung, LED & Starthilfekabel, Tragb",
-      "category": "auto",
-      "price": 84.99,
-      "priceBefore": 99.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41NLolmWBML._SL500_.jpg",
-      "url": "https://s.pirat.deals/899b2ef5d521327b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:11:04+02:00"
-    },
-    {
-      "id": 311630,
-      "name": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT WHEAT NUBUCK",
-      "category": "mode",
-      "price": 105.99,
-      "priceBefore": 180.0,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/3172CK-TksL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cde1380a3df1ba49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:09:09+02:00"
     }
   ]
 }
