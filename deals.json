@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:14:24.016617+00:00",
+  "updated_at": "2026-12-27T21:16:24.066893+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312630,
+      "name": "mumbi 10m Basteldraht 1mm, Schmuckdraht Aludraht Dekodraht Aluminiumdraht rostfreier Draht in Lindgrün",
+      "category": "haushalt",
+      "price": 2.39,
+      "priceBefore": 4.76,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41waY1GjmnS._SL500_.jpg",
+      "url": "https://s.pirat.deals/c20e6c22d13c26fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:15:59+02:00"
+    },
+    {
+      "id": 308138,
+      "name": "JACK & JONES JJEMULTI BODYWARMER COLLAR NOOS | Regular Fit, Colour Blocking, Ohne Ärmel, Normal, Casual, Bei max. 30°C im schongang waschen",
+      "category": "mode",
+      "price": 23.26,
+      "priceBefore": 49.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/31ZzHnVVg9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a6388635ff87484?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:15:54+02:00"
+    },
     {
       "id": 312628,
       "name": "OLYMPIA LCD 1110 Taschenrechner – 10-stelliger Solar Rechner mit Batterie – Dual Power Taschenrechner mit Prozent-, Wurzel- & Speicherfunktion – Kompakter Rechn",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/256d70fc8fafb9df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:49:59+02:00"
-    },
-    {
-      "id": 312510,
-      "name": "Timberland, Jungen, T-Shirt aus Jersey, Keksbeige, 8 Jahre",
-      "category": "mode",
-      "price": 8.75,
-      "priceBefore": 19.0,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31uOVdVBIPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c50a9a1ff42a03fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:49:34+02:00"
-    },
-    {
-      "id": 312509,
-      "name": "DRAXUS 60x Spülkasten Tabs I Wasserkastenwürfel für den Spülkasten im XXL Pack I Färbt das Wasser blau I Sorgt für extra Frische und hält die Toilette sauber (3",
-      "category": "drogerie",
-      "price": 110.0,
-      "priceBefore": 140.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/51JbRTHv0fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d90a73bcbc8eaf58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:49:19+02:00"
     }
   ]
 }
