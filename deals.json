@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T06:44:22.480121+00:00",
+  "updated_at": "2026-12-27T06:46:22.745798+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311115,
+      "name": "Ever Clean Extrastarkes klumpendes Katzenstreu, 10 Liter, duftstofffrei, parfümfrei, Einheitsgröße, EEVC012",
+      "category": "sonstiges",
+      "price": 17.79,
+      "priceBefore": 24.78,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51xUbKqm2YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/094c51e2ca21f9a0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:46:09+02:00"
+    },
+    {
+      "id": 311114,
+      "name": "G-STAR Boys Boxy Fit Hemd, Grün (ensis Green D29660-01-6057), 6",
+      "category": "mode",
+      "price": 26.93,
+      "priceBefore": 60.0,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/41NtZyjY8fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d035c6d9f11dbfe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:45:59+02:00"
+    },
+    {
+      "id": 122313,
+      "name": "Balisto Yoberry Schokoriegel, Joghurt-Beeren Getreide, 20 x 37g (740g) | Knuspriger Getreide-Schokoriegel mit cremiger Joghurt-Beeren-Füllung — die Großpackung ",
+      "category": "lebensmittel",
+      "price": 7.66,
+      "priceBefore": 11.5,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41bmnJZTZ9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/73ad52e97122d1e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:44:24+02:00"
+    },
     {
       "id": 311112,
       "name": "Bosch Professional 12V System Akku Schlagbohrschrauber GSB 12V-35 (Drehmoment hart/weich 20/35 Nm, inkl. 2x 3.0Ah Akku, Ladegerät GAL 12V-40, L-BOXX)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ea44eb0917751d75?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:20:59+02:00"
-    },
-    {
-      "id": 310994,
-      "name": "ABRRLO Hundepullover Weihnachten,Warm Weihnachtspullover Hund Katze mit Rentier Weihnachtsmann Muster,Elastisch Strickpullover für Kleine Mittelgroße Hunde,Fest",
-      "category": "sonstiges",
-      "price": 7.84,
-      "priceBefore": 15.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51jEqm3CjRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef1b67fb8452e5e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:16:39+02:00"
-    },
-    {
-      "id": 263101,
-      "name": "Shadowhawk Taschenlampe Led Aufladbar 1000000LM Extrem Hell – 2 Stück | COB Seitenlicht, 2 Schalter, Ein-Knopf Ein und Aus, 7 Modi, 145 g, für Camping, Wandern,",
-      "category": "haushalt",
-      "price": 16.95,
-      "priceBefore": 25.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/519gxdccsnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11721ac35ac0da32?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:11:09+02:00"
-    },
-    {
-      "id": 294865,
-      "name": "Corsair PCIe 5.x 180° 12V-2x6 GPU Power Bridge - Für NVIDIA® GeForce RTX™ 40 und 50 Series Grafikkarten - Optimiertes Kabelmanagement - Stil A - Weiß",
-      "category": "elektronik",
-      "price": 21.79,
-      "priceBefore": 265.88,
-      "discount": 92,
-      "image": "https://m.media-amazon.com/images/I/31F62gIHHwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cbed0ab7566c60ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:06:49+02:00"
     }
   ]
 }
