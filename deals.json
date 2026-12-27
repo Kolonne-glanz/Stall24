@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:01:04.932940+00:00",
+  "updated_at": "2026-12-27T17:02:43.947220+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292995,
+      "name": "Intenso 2TB M.2 SSD PCIe Premium, bis zu 2100 MB/s, (PCI Express Gen.3x4 NVMe 1.3, Solid State Drive)",
+      "category": "elektronik",
+      "price": 237.82,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41nqBitgn0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/82b338e2482e8aa2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:02:44+02:00"
+    },
+    {
+      "id": 312216,
+      "name": "Proraso Wood & Spice Bartöl, Beard Oil, 30 ml | Für lange & krause Bärte, mit Macadamia- & Avocado-Öl, Bart Weichmacher gegen Trockenheit & Juckreiz, Made in It",
+      "category": "drogerie",
+      "price": 9.0,
+      "priceBefore": 13.75,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41DPkx-bH9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/29ae0cd4174aaa94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:02:24+02:00"
+    },
+    {
+      "id": 312215,
+      "name": "CYZLANN Damen-Schals, 100% Seide, lange, leichte Schals für Damen, Helles Pink, Einheitsgröße",
+      "category": "mode",
+      "price": 8.93,
+      "priceBefore": 13.77,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31U9+DHqoEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ff8a0921f0de6311?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:02:24+02:00"
+    },
     {
       "id": 292505,
       "name": "Yibaijia Mini Whiteboard, magnetisch & doppelseitig, A4 Magnettafel | Trocken abwischbar, inkl. Stiften, Radiergummi & Magneten, 30 x 21 cm – für Büro, Zuhause",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/6dabe6cfc0f062d8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:55:34+02:00"
-    },
-    {
-      "id": 307026,
-      "name": "Calvin Klein Damen Hoodie mit Reißverschluss Terry Logo Waist Cropped, Beige (Vanilla Heather), M",
-      "category": "mode",
-      "price": 45.89,
-      "priceBefore": 99.9,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41ZmP7D5e6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/40921a86803e14be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:54:54+02:00"
-    },
-    {
-      "id": 32427,
-      "name": "Dreo Energiesparender Heizlüfter, 34 dB Leiser 1500W Elektrischer PTC Keramik, Thermostat, Überhitzungs- & Kippschutz, 12 Std. Timer, Elektroheizung für Räume S",
-      "category": "werkzeug",
-      "price": 42.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419LOTmgtqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e06828cba605112?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:54:49+02:00"
-    },
-    {
-      "id": 312095,
-      "name": "EZVIZ LC3 4MP WLAN Outdoor Flutlicht Kamera mit Einstellbarer Helligkeit | Integrierter 32GB eMMC Speicher, helles LED Flutlicht, KI Bewegungserkennung, Farbnac",
-      "category": "werkzeug",
-      "price": 89.98,
-      "priceBefore": 119.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/21ooiJ2ZkAS._SL500_.jpg",
-      "url": "https://s.pirat.deals/837434b00f8d218b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:54:24+02:00"
     }
   ]
 }
