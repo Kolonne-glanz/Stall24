@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T18:36:25.355824+00:00",
+  "updated_at": "2026-12-27T18:38:21.940215+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312406,
+      "name": "HexClad Hybrid-Topf mit Deckel 2 l – Kochtopf für alle Herdarten | Antihaftbeschichtung, Wabenstruktur, Glasdeckel, Stieltopf & Suppentopf, ofen- & spülmaschine",
+      "category": "haushalt",
+      "price": 109.0,
+      "priceBefore": 166.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31R8nOfSKeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7799c06f3714317e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:38:14+02:00"
+    },
+    {
+      "id": 312407,
+      "name": "Lonnky 7-in-1 Solarpanel-Verlängerungskabel mit Anderson, XT60, DC7909, DC6530, DC35135, DC5521, DC8020, kompatibel mit Solarpanels, Powerstations & Generatoren",
+      "category": "elektronik",
+      "price": 16.98,
+      "priceBefore": 23.85,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41zmn9lNt5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/685e21d3314f7d7a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:38:14+02:00"
+    },
+    {
+      "id": 300688,
+      "name": "Novilla Matratzen Topper 140x200 cm, Gel Memory Foam, 5cm Höhe, Oeko-TEx | atmungsaktives Material, feuchtigkeitsabsorbierende, wärmeleitende Fasern; rutschfest",
+      "category": "haushalt",
+      "price": 51.99,
+      "priceBefore": 69.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/31HbPPWaalL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8356f3c2cc25fa63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:37:54+02:00"
+    },
+    {
+      "id": 90370,
+      "name": "Inateck ultradünne Bluetooth-Tastatur, 3 Bluetooth Kanäle, ergonomisch | Große Tasten, kompatibel mit iPad, Windows, Android, iOS, QWERTZ",
+      "category": "elektronik",
+      "price": 11.29,
+      "priceBefore": 21.99,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31nR6ueYJML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1595e682ccf16308?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:37:34+02:00"
+    },
+    {
+      "id": 312403,
+      "name": "Transformers Spielzeug Legacy Evolution Commander-Klasse Armada Universe Optimus Prime, 19 cm, Action-Figur für Jungen und Mädchen ab 8",
+      "category": "spielzeug",
+      "price": 85.49,
+      "priceBefore": 109.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51zFEe77+NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7506fbfa50c74c25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:37:34+02:00"
+    },
+    {
+      "id": 312402,
+      "name": "FEPPO Warmhalteplatte Elektrisch, 90cm x 42cm, Wärmematte für Speisen | Warmhaltebehälter Essen mit 17 Temp & 0.5H-6H Timer, Chafing Dish Elektrisch, Speisenwär",
+      "category": "haushalt",
+      "price": 63.15,
+      "priceBefore": 89.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51+gZ5i+wQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f57847e2d1949a6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:37:24+02:00"
+    },
+    {
+      "id": 312401,
+      "name": "ALPINA XIMO Kinderfahrradhelm, White Bear Gloss, 49-54 cm | individuelle Größenanpassung - optimale Belüftung - reflektierende Elemente - besonders leicht",
+      "category": "sonstiges",
+      "price": 31.0,
+      "priceBefore": 39.95,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51d5Buf8yVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/437d93fdcf3018da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:37:09+02:00"
+    },
+    {
+      "id": 312400,
+      "name": "Vogel's Comfort TVM 3405 Feste Flache TV-Wandhalterung für 32-77 Zoll TVs | Schlankes Design, Sicheres ClickLoc-Einrastsystem, 50 kg Tragkraft, TÜV-Zertifiziert",
+      "category": "elektronik",
+      "price": 33.75,
+      "priceBefore": 49.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31Ld0VPt3jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/401a523114ec41ee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:36:59+02:00"
+    },
     {
       "id": 312399,
       "name": "Diesel Mr. Daddy Uhr für Herren, Quarz-Multifunktionswerk mit Edelstahlarmband",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/dee9bf9feca5a314?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:43:59+02:00"
-    },
-    {
-      "id": 312287,
-      "name": "12 Stück Poolabdeckung Gewichte Wassersack, Pool Beschwerungssack Mit Haken, Pool-Wasserbeutel, Winter Pool Abdeckplane Beschwerungssack Für Poolabdeckung 35x24",
-      "category": "garten",
-      "price": 2.88,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41yUS70wdZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/730df3226abf2183?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:43:19+02:00"
-    },
-    {
-      "id": 305874,
-      "name": "Anne Klein Damen-Armbanduhr mit Kristallbesatz, AK/2245RTST",
-      "category": "mode",
-      "price": 23.62,
-      "priceBefore": 29.78,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/4146+q+oLJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/65cc06efbf939c9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:54+02:00"
-    },
-    {
-      "id": 7932,
-      "name": "Ninja Artisan Outdoor-Pizzaofen & Heißluftfritteuse, 4 Funktionen, Grau | Pizza, Air Fry, Bake, Prove, 5 Pizzaeinstellungen, 30-cm-Pizzastein, Pizzaschale, Back",
-      "category": "haushalt",
-      "price": 222.22,
-      "priceBefore": 349.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41Sv35u0LnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09cfbddfd6540d75?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:49+02:00"
-    },
-    {
-      "id": 312284,
-      "name": "Aigle Unisex Baby Flac Play2 Gummistiefel, Mehrfarbig Flower Power, 20 EU",
-      "category": "mode",
-      "price": 27.29,
-      "priceBefore": 45.0,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/31LuuF9QQqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f53ab16565e742ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:29+02:00"
-    },
-    {
-      "id": 237323,
-      "name": "Novilla Matratzen Topper 180x200 7.5 Höhe Gel Topper Memory Foam MatratzenTopper für Boxspringbett Wohnwagen Schlafsofa Matratzenauflage Bezug Waschbar Oeko-TEx",
-      "category": "haushalt",
-      "price": 63.99,
-      "priceBefore": 98.04,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31iln7wqGDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10fdb21833637e4b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:14+02:00"
-    },
-    {
-      "id": 312282,
-      "name": "Coswind Hausschuhe Herren Winter Warme Weiches Memory Schaum Pantoffeln | Weite Passform, Filz-Obermaterial mit Sherpa-Futter, Schlupf, Bequem Slippers, Rutschf",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 28.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/417bzb7sKqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c11560a9b81210c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:09+02:00"
-    },
-    {
-      "id": 312281,
-      "name": "SanDisk microSDXC Karte für Nintendo Switch Fortnite Edition 256 GB (für die Nintendo Switch, Lesen bis zu 100 MB/s, Schreiben bis zu 90 MB/s, 30 Jahre eingesch",
-      "category": "elektronik",
-      "price": 52.24,
-      "priceBefore": 77.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41y+K+lJoRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0795ca05acc2bd97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:42:04+02:00"
-    },
-    {
-      "id": 291695,
-      "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
-      "category": "drogerie",
-      "price": 1.43,
-      "priceBefore": 9.99,
-      "discount": 86,
-      "image": "https://m.media-amazon.com/images/I/21pjAjTg93L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3506046aba51e03e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:41:24+02:00"
     }
   ]
 }
