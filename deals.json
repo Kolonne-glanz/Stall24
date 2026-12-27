@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T11:24:21.638921+00:00",
+  "updated_at": "2026-12-27T11:26:24.187259+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311219,
+      "name": "KIKO Milano Volume & Plump Shampoo, Volumizing-Shampoo Mit Aufpolsterndem Effekt",
+      "category": "drogerie",
+      "price": 8.5,
+      "priceBefore": 16.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31EaEP4S52L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e8005d48de51304?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:26:24+02:00"
+    },
+    {
+      "id": 153799,
+      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
+      "category": "lebensmittel",
+      "price": 16.54,
+      "priceBefore": 39.96,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:25:39+02:00"
+    },
+    {
+      "id": 223441,
+      "name": "FELIX So gut wie es aussieht, mit Huhn, 26 x 85g | Katzenfutter nass, Für ausgewachsene Katzen, Zarte Stückchen in Gelee, 100% komplett & ausgewogen, Ohne Farbs",
+      "category": "sonstiges",
+      "price": 10.59,
+      "priceBefore": 15.34,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51YrOzz9ctL._SL500_.jpg",
+      "url": "https://s.pirat.deals/889dbc0f8e5217c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:24:39+02:00"
+    },
     {
       "id": 221731,
       "name": "Milka Haselnuss Tafelschokolade, 90 g (24er-Pack) | Leckere und zartschmelzende Milka Alpenmilchschokolade mit Haselnussstückchen",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1f454b6537f0c06f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:26:19+02:00"
-    },
-    {
-      "id": 70674,
-      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 44.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:25:44+02:00"
-    },
-    {
-      "id": 214831,
-      "name": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth | Touchscreen, Lautstärke 0–30, Punch-Zähler bis 99, 5–6 h Betriebszeit, bohrfreie Montage",
-      "category": "sonstiges",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/4155Ls7efjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba8e4719a0821feb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:25:34+02:00"
-    },
-    {
-      "id": 311535,
-      "name": "Beauoop Waschbar Teppich Rund 120 cm Beige Vintage Wohnzimmer Schlafzimmer | Kurzflor Weich rutschfest Orientalischer Teppich Rund Kindzimmer Schlafzimmer Wohnz",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/5173EYoki4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/778307ea97b73361?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:25:14+02:00"
     }
   ]
 }
