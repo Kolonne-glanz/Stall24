@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:50:56.880042+00:00",
+  "updated_at": "2026-12-27T02:52:24.203686+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310988,
+      "name": "Seidensticker Herren Business Hemd - Shaped Fit - Bügelfrei - Kent Kragen - Langarm - 100% Baumwolle",
+      "category": "mode",
+      "price": 44.67,
+      "priceBefore": 59.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/21bnWq3a6AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f12c484acb7f71a8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:51:09+02:00"
+    },
     {
       "id": 310987,
       "name": "Tommy Hilfiger Herren Rucksack Colour Rolltop, Blau (Space Blue), Einheitsgröße",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/01fc42b93ec8808a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:30:44+02:00"
-    },
-    {
-      "id": 292272,
-      "name": "Domotherm TH1 Digital Fieberthermometer, 1 St. Fieberthermometer",
-      "category": "drogerie",
-      "price": 3.49,
-      "priceBefore": 6.07,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21cDVRG0kjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66351bf10033b950?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:29:24+02:00"
     }
   ]
 }
