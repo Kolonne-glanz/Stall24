@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T18:58:30.359689+00:00",
+  "updated_at": "2026-12-27T19:01:00.512260+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 185087,
+      "name": "Tamaris Damen Boots Textil, schwarz, 40 EU | 1-25372-41 – Reißverschluss, TOUCH-IT Fußbett, Blockabsatz 5 cm, ANTIslide Funktion",
+      "category": "mode",
+      "price": 35.93,
+      "priceBefore": 59.95,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21PoeVqkxFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f40f4056f2688194?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:00:09+02:00"
+    },
     {
       "id": 312441,
       "name": "KitchenAid Kabelloser Zerkleinerer - Go Cordless - 1,18L - 2 Geschwindigkeiten und Pulse - Mit Edelstahlklinge und Schneebesen - 25 Minuten Nutzungsdauer pro La",
@@ -1428,18 +1440,6 @@
       "discount": 50,
       "image": "https://m.media-amazon.com/images/I/31Po6o3NLvL._SL500_.jpg",
       "url": "https://s.pirat.deals/dc2f8d9cc267d4df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:06:09+02:00"
-    },
-    {
-      "id": 2969,
-      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
-      "category": "haushalt",
-      "price": 48.66,
-      "priceBefore": 53.46,
-      "discount": 9,
-      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:06:09+02:00"
     }
