@@ -405,7 +405,7 @@
 
     .btn-secondary-row {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-columns: 1fr 1fr;
       gap: 8px;
       margin-top: 10px;
     }
@@ -759,7 +759,6 @@
       </button>
       <div class="btn-secondary-row">
         <button type="button" id="copyBtn" class="btn-secondary">Link kopieren</button>
-        <button type="button" id="copyDealsBtn" class="btn-secondary">Deals kopieren</button>
         <button type="button" id="resetBtn" class="btn-secondary">Zurücksetzen</button>
       </div>
     </form>
@@ -790,7 +789,6 @@
       prime: document.getElementById("prime"),
       dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
-      copyDealsBtn: document.getElementById("copyDealsBtn"),
       resetBtn: document.getElementById("resetBtn"),
       themeToggle: document.getElementById("themeToggle"),
       toast: document.getElementById("toast"),
@@ -1060,30 +1058,6 @@
 
     els.copyBtn.addEventListener("click", async () => {
       await copyText(buildUrl(), "Link kopiert!");
-    });
-
-    els.copyDealsBtn.addEventListener("click", async () => {
-      try {
-        const res = await fetch(`deals.json?t=${Date.now()}&r=${Math.random().toString(36).slice(2)}`, {
-          cache: "no-store",
-          headers: { "Cache-Control": "no-cache" }
-        });
-        if (res.ok) {
-          const data = await res.json();
-          if (data.deals && data.deals.length) {
-            const text = data.deals.map(d => {
-              const code = getDealCode(d);
-              const codePart = code ? ` [Code: ${code}]` : "";
-              return `${d.name} (-${d.discount}%)${codePart} -> ${d.url}`;
-            }).join("\n");
-            await copyText(text, "Live-Deals kopiert!");
-            return;
-          }
-        }
-        await copyText(buildDealsUrl(), "Deals-Link kopiert!");
-      } catch {
-        showToast("Kopieren fehlgeschlagen");
-      }
     });
 
     els.resetBtn.addEventListener("click", () => {
