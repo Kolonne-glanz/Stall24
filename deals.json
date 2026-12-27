@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T10:22:21.818436+00:00",
+  "updated_at": "2026-12-27T10:24:24.409516+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311533,
+      "name": "WOOWOOD Katzentreppe Wand 2er-Set, Kletterwand Katzen Stufen, Jute, Holz | Katzenstufen für die Wand mit Naturjute, Klettern und Kratzen in einem, Ø 16 cm, je S",
+      "category": "sonstiges",
+      "price": 39.0,
+      "priceBefore": 49.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41mMU2IkdgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62bc6e04789436b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:24:19+02:00"
+    },
+    {
+      "id": 311384,
+      "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
+      "category": "haushalt",
+      "price": 7.8,
+      "priceBefore": 25.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/511Eb3XsbzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:24:04+02:00"
+    },
+    {
+      "id": 116254,
+      "name": "Ladekabel Ladegerät for iPhone 14 13 Schnellladegerät 2M Schnellladekabel | 20W USB C Charger for iPhone 12 11 Pro Max Plus Mini XS XR X SE 8 7 6S 5S Type C Net",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 25.0,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31FfkbpKj3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/921af372a22ff92c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:24:04+02:00"
+    },
+    {
+      "id": 311530,
+      "name": "Utopia Bedding - Spannbettlaken 180x200cm Bis 30 cm - Marineblau | 100% Polyester Mikrofaser Spannbetttuch - Oeko-Tex Zertifiziertes - Spannbettlaken für Babybe",
+      "category": "haushalt",
+      "price": 12.74,
+      "priceBefore": 18.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41+hCEhZDCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be4b075033634ba5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:23:19+02:00"
+    },
+    {
+      "id": 311529,
+      "name": "Komfortec Spannbettlaken Jersey 100% Baumwolle 180x200 bis 25 cm - Grau",
+      "category": "haushalt",
+      "price": 14.39,
+      "priceBefore": 18.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41FSA7Zu4mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc18bbb75691caea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:23:14+02:00"
+    },
     {
       "id": 210582,
       "name": "Invincible VS Collector's Edition - (Playstation 5) (Amazon Exclusive)",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/e164c0dd75174919?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:33:19+02:00"
-    },
-    {
-      "id": 296247,
-      "name": "LINKUP - AVA5 Armour PCIE 5.0 Riser-Kabel | Linkswinkel, Schwarz 15cm | (Gesamtlänge 19cm) RTX5090 RX9070 GPU Bereit, x16 128GB/s Geschwindigkeit, PCIe 4.0 & WR",
-      "category": "elektronik",
-      "price": 74.93,
-      "priceBefore": 844.15,
-      "discount": 91,
-      "image": "https://m.media-amazon.com/images/I/31whhcERxFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91bb6fa69cfebc48?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:32:04+02:00"
-    },
-    {
-      "id": 268903,
-      "name": "Style Cadiz Masterpiece Moderne Five-Pocket",
-      "category": "mode",
-      "price": 64.47,
-      "priceBefore": 99.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31usjbid3tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bea35435c3374189?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:31:39+02:00"
-    },
-    {
-      "id": 41601,
-      "name": "Levoit Luftbefeuchter Schlafzimmer, 23dB, Top-Fill Humidifier, Weiß | Kinderzimmer, Kühler Nebel Raumbefeuchter für Pflanzen, Auto Shut-off, bis 25 Std., 2,5L",
-      "category": "haushalt",
-      "price": 28.47,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41eBIiVVe-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6f848cc4340a173?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:30:04+02:00"
-    },
-    {
-      "id": 311410,
-      "name": "Vorspack Ryanair Handgepäck 40x20x25, Klein 20L Erweiterbar Reiserucksack | Leicht Handgepäck Rucksack mit 15,6 Zoll Laptopfach, für Reisen Arbeit Business",
-      "category": "mode",
-      "price": 12.79,
-      "priceBefore": 20.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41skn0L8vDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/956ec61b038d7a32?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:29:24+02:00"
-    },
-    {
-      "id": 308217,
-      "name": "WMF Gourmet Vierkantreibe, 8 x 24 cm, Reibe Edelstahl, 4 Reibeflächen, ideal als Kartoffelreibe, Gemüsehobel, Cromargan, spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 17.49,
-      "priceBefore": 43.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/4129wbgef9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/de24e0d8e723b8b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:28:34+02:00"
     }
   ]
 }
