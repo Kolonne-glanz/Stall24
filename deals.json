@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T09:02:23.502861+00:00",
+  "updated_at": "2026-12-27T09:04:23.486759+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311362,
+      "name": "Tommy Jeans Herren Geldbeutel Daily Ripstop Trifold zum Umhängen, Schwarz (Black), Einheitsgröße",
+      "category": "mode",
+      "price": 20.26,
+      "priceBefore": 44.9,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/111KEcylpKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81f45dc11bc4de7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:04:24+02:00"
+    },
+    {
+      "id": 302415,
+      "name": "adidas Herren CRAZYCHAOS 2000 Shoes, Dark Blue/Aurora Ink/Off White, 39 1/3 EU",
+      "category": "mode",
+      "price": 29.03,
+      "priceBefore": 80.0,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/31+J4tHYalL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41a0c90d97e7d539?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:04:04+02:00"
+    },
+    {
+      "id": 311360,
+      "name": "ONLY Female Steppjacke ONLTAHIA Steppjacke | Langarm, Occasionwear, Bei max. 30 grad waschen",
+      "category": "mode",
+      "price": 28.03,
+      "priceBefore": 44.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31ztx4tgRKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4663e32273749062?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:03:54+02:00"
+    },
+    {
+      "id": 240895,
+      "name": "WISO Steuer 2027 Amazon Exklusiv (für Steuerjahr 2026) Für Windows, Mac, Smartphones und Tablets | 2027 | Aktivierungscode per Email",
+      "category": "medien",
+      "price": 27.99,
+      "priceBefore": 49.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41wkxsOxsZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70e6259e0e2d5f3b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:03:49+02:00"
+    },
+    {
+      "id": 104133,
+      "name": "Beko FSE1074N Tischgefrierschrank/abnehmbare Arbeitsplatte - unterbaufähig/ 37 dB",
+      "category": "haushalt",
+      "price": 223.81,
+      "priceBefore": 339.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/11ok1Z+LyXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55aea7efd464ebb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:03:29+02:00"
+    },
+    {
+      "id": 295824,
+      "name": "Goldwell StyleSign starkes Haarspray für starken Halt 300 ml | extra trockenes Hairspray, Fixierspray für Volumen und langanhaltende Styles, für alle Haartextur",
+      "category": "drogerie",
+      "price": 10.8,
+      "priceBefore": 21.5,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/314PaEb+6pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ca75f9403f844d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:03:09+02:00"
+    },
+    {
+      "id": 311356,
+      "name": "LOVEVOOK Rucksack Damen，Schulrucksack Teenager Schulranzen Mädchen Jungen 15.6 Zoll Laptop Schultasche Elegant Travel Backpack Women School Bag Tagesrucksack Wa",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 33.96,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/3193XRgvLxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3649ecba5fe7ecd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:03:04+02:00"
+    },
+    {
+      "id": 6009,
+      "name": "Amazon Fire TV Stick HD (neueste Generation) | Starte Streaming mit schnellem HD, Mühelose Einrichtung, Free- und Live-TV, Finde Serien schneller mit Alexa+",
+      "category": "elektronik",
+      "price": 21.99,
+      "priceBefore": 64.99,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/404cd2f78a715b41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:02:34+02:00"
+    },
     {
       "id": 302129,
       "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, Farbe: Kupfer",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/fdcc7b1aeee100c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:06:49+02:00"
-    },
-    {
-      "id": 309885,
-      "name": "schleich BAYALA | Magischer Pfau 70794 | ab 5 Jahren | 18 x 30 x 17 cm | detailgetreue Figur mit beweglichen, transparenten Flügeln & Magnet | tolles Geschenk f",
-      "category": "spielzeug",
-      "price": 14.0,
-      "priceBefore": 24.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41YVpuwYs2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eadc1b2b162f44cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:06:04+02:00"
-    },
-    {
-      "id": 311242,
-      "name": "eneloop pro, AAA/Micro Ni-MH Akku, 4er-Pack, Kapazität mit min. 930 mAh, Ready-to-Use Ni-MH Akkus, bis zu 500 Mal wiederaufladbar, plastikfreier Verpackung, pro",
-      "category": "elektronik",
-      "price": 13.47,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/418cL1GNwWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f159aa7670cab714?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:06:04+02:00"
-    },
-    {
-      "id": 311240,
-      "name": "CRAFTYMELODY 100 Stück Rugby Perlen Im Tibetischen Stil Rugby Sportperlen Aus Legierung Antiksilberfarbene Sportperlen Europäische Große Loch Abstandshalterperl",
-      "category": "haushalt",
-      "price": 4.09,
-      "priceBefore": 27.78,
-      "discount": 85,
-      "image": "https://m.media-amazon.com/images/I/51U1RarPm1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/af0e063675bd7ecc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:04:49+02:00"
-    },
-    {
-      "id": 309825,
-      "name": "Sterntaler Beanie Dino - Lässige Baby Mütze aus Melange Jersey mit allover Druck - Jungen UV-Schutz 50+ Beanie Mütze - variabel tragbar - Baby und Kinder Überga",
-      "category": "mode",
-      "price": 6.49,
-      "priceBefore": 17.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41OAJbn-48L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ff8fc0daeecee956?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:04:34+02:00"
-    },
-    {
-      "id": 311238,
-      "name": "Superfit Jungen - Schuhe HAPPY Slipper, Modern, GRAU/ORANGE 4700, 26",
-      "category": "mode",
-      "price": 23.87,
-      "priceBefore": 36.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/319yOlDQzSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7bbcf08da613e239?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:04:19+02:00"
-    },
-    {
-      "id": 311237,
-      "name": "NATURTREU® Quercetin Bromelain Komplex 120 Kapseln Vegan - 500mg Quercetin | hochdosiert, 100mg Bromelain und 16mg Vitamin C pro Tagesdosis",
-      "category": "drogerie",
-      "price": 24.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51YN+GDpIjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db7c0af8a9ffe19f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:04:04+02:00"
-    },
-    {
-      "id": 267910,
-      "name": "L'Oréal Paris Permanente Haarfarbe, Haarfärbeset mit Coloration und Farbglanz-Pflegebalsam, Préférence, 4 Naturbraun, 3er Set",
-      "category": "drogerie",
-      "price": 9.49,
-      "priceBefore": 23.85,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41TlbTEAVyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72d4ff68c40b8fab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:03:59+02:00"
-    },
-    {
-      "id": 292405,
-      "name": "ZWILLING TWIN Chef 2 Messerset, 3-tlg., Rostfrei, Ergonomischer Griff | Spick-/Garniermesser 10 cm, Fleischmesser 16 cm, Kochmesser 20 cm",
-      "category": "haushalt",
-      "price": 72.0,
-      "priceBefore": 109.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/319dDCTXFpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9592e96f44a009de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:02:24+02:00"
     }
   ]
 }
