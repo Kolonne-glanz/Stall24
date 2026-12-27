@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:30:47.175012+00:00",
+  "updated_at": "2026-12-27T04:32:21.721705+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311023,
+      "name": "Utopia Bedding Bettdecke Ohne Bezug 140x200 cm, Winterbettdecke, Weiß | 370 GSM Bettdecke weichem Polyester, Kassettensteppung und Oeko-TEX® Standard 100 Zertif",
+      "category": "haushalt",
+      "price": 23.09,
+      "priceBefore": 38.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41KyWD+xfKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f8e4ce9c2ab6af1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:31:09+02:00"
+    },
     {
       "id": 248029,
       "name": "LEGO Harry Potter Stein der Weisen – Sammleredition 76466 | Bausatz für Erwachsene, Modellbau mit Miniatur Filmszenen, Hedwig Eulenfigur & 3 Minifiguren, Gesche",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/e8a9c7d24331a8da?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:07:54+02:00"
-    },
-    {
-      "id": 291418,
-      "name": "One Piece Card Game - 3er Mystery Booster Pack Set & BBTT Toploader | japanische Boosterpacks 3 unterschiedliche Packungen",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51raHuGsROL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d4fc755dbcc0460?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:06:59+02:00"
     }
   ]
 }
