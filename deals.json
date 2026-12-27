@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T08:42:29.021550+00:00",
+  "updated_at": "2026-12-27T08:44:21.215673+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311322,
+      "name": "580 Blätter Haftnotizen, Transparent Sticky Notes Haftstreifen Seitenmarker | Haftnotizen Klebezettel Klein, Durchsichtige Seitenmarker Selbstklebend, Haftmarke",
+      "category": "haushalt",
+      "price": 2.99,
+      "priceBefore": 4.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31FfTwcxFRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02aad5eeced19a83?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:42:54+02:00"
+    },
     {
       "id": 272829,
       "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/93eb6ea7161cd574?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:46:44+02:00"
-    },
-    {
-      "id": 309863,
-      "name": "NAME IT Mädchen Nmfvigga 3P Capsl Top, Pirouette, 116 (3er Pack)",
-      "category": "mode",
-      "price": 11.58,
-      "priceBefore": 26.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/31RSjiQ-23L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b149c74d8aed7c11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:46:34+02:00"
     }
   ]
 }
