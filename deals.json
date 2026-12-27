@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:40:36.248510+00:00",
+  "updated_at": "2026-12-27T02:42:21.671726+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310986,
+      "name": "Deco Company Alu-Jalousie ohne Bohren, Zum Klemmen, Inkl. Klemmträgern, Sichtschutz, Lichtschutz, Blendschutz, Aluminium-Jalousie, Schiefer, 70 x 130 cm",
+      "category": "haushalt",
+      "price": 11.95,
+      "priceBefore": 19.38,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51jgAm+15zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02167744be354553?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:41:14+02:00"
+    },
     {
       "id": 310985,
       "name": "BOSS TS_Structure Logo 10274735 01",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/55dc369672893d3b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:28:29+02:00"
-    },
-    {
-      "id": 310866,
-      "name": "Musiin 49-Tasten-Staubschutz kompatibel mit Arturia KeyLab 49 Mk3",
-      "category": "medien",
-      "price": 20.79,
-      "priceBefore": 26.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31EXgpCXwZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d938367c4c0fd845?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:28:19+02:00"
     }
   ]
 }
