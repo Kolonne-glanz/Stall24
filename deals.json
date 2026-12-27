@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T07:30:49.106921+00:00",
+  "updated_at": "2026-12-27T07:32:21.847084+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 192056,
+      "name": "iRobot Roomba 115 Saugroboter, 15.000 Pa Saugkraft, Laser-Navigation | Borsten-Gummibürste mit Kammstruktur gegen Verheddern, ausziehbare Seitenbürste, Kantenre",
+      "category": "haushalt",
+      "price": 129.0,
+      "priceBefore": 249.0,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31e0Yd+sMbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c962bf828867624?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:31:39+02:00"
+    },
+    {
+      "id": 311180,
+      "name": "ZOXOZ Kurze Hosen Herren Shorts Sommer Freizeit Chino Stretch Kurze Hose Herren Baumwolle mit Taschen Himmelblau XL",
+      "category": "mode",
+      "price": 26.33,
+      "priceBefore": 30.98,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/31WKytpnmhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88ed76322d1c4886?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:31:09+02:00"
+    },
     {
       "id": 311178,
       "name": "Calvin Klein Unisex Small Chest Inst. Logo Reg Cn LV1CKTJB10 Other Sweatshirts, PINK (Mangano Calcite), 6 Jahre",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:38:19+02:00"
-    },
-    {
-      "id": 94267,
-      "name": "Logitech MK270 Kabelloses Set mit Tastatur und Maus für Windows | 2,4 GHz kabellos, Kompakte Maus, 8 Sondertasten, 2 Jahre Batterielaufzeit, Für PC, Laptop, Deu",
-      "category": "elektronik",
-      "price": 18.29,
-      "priceBefore": 29.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/31MpQTsgnML._SL500_.jpg",
-      "url": "https://s.pirat.deals/a65f65b3a31637a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:36:49+02:00"
-    },
-    {
-      "id": 295155,
-      "name": "SHOKZ OpenMove Open-Ear-Knochenleitungs-Kopfhörer, leicht 29g, Grau | Open-Ear Kopfhörer, Bluetooth 5.1, 6 Std. Akku, schweißfest IP55, Umgebung hören, klarer S",
-      "category": "elektronik",
-      "price": 64.0,
-      "priceBefore": 89.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31GcZ-YXaAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66ad02e2d705133c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:34:44+02:00"
     }
   ]
 }
