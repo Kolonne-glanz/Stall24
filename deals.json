@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:40:37.279479+00:00",
+  "updated_at": "2026-12-27T01:42:24.836457+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310957,
+      "name": "Canon XA60 Professionelle 4K Videokamera, 20x optischer Zoom, CMOS Sensor | Professionelle Videoproduktion; 4K UHD 25p Aufnahme, 20fach optischer Zoom, Hybrid-A",
+      "category": "elektronik",
+      "price": 0.0,
+      "priceBefore": 0.0,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/311s4NQ+HaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba24a41863557a34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:40:59+02:00"
+    },
     {
       "id": 220798,
       "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/a6c131419b4e1072?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:18:29+02:00"
-    },
-    {
-      "id": 296250,
-      "name": "Calvin Klein Damen Steppmantel Shine Long Glänzend, Schwarz (Black), XL",
-      "category": "mode",
-      "price": 122.44,
-      "priceBefore": 279.9,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41UpMay5YwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/60055dce42ab1830?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:18:24+02:00"
     }
   ]
 }
