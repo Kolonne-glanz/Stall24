@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T09:10:36.847110+00:00",
+  "updated_at": "2026-12-27T09:12:24.055638+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 270955,
+      "name": "Miracase für iPhone 17 Hülle mit Magsafe TOP MIL, Schwarz | [TOP Militärschutz & Magnetkraft] Stoßfest Kratzfest mit Samtiger Haptik Extrem Langlebig Handyhülle",
+      "category": "elektronik",
+      "price": 16.95,
+      "priceBefore": 19.98,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41PyykFU6+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3973e1d24008a1d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:11:29+02:00"
+    },
+    {
+      "id": 311377,
+      "name": "Lego 30710 Technic Kompaktlader, Baustelle, bewegliche Schaufel",
+      "category": "spielzeug",
+      "price": 4.65,
+      "priceBefore": 7.25,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/4130d4yBOkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aef1495f66a20bbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:11:19+02:00"
+    },
+    {
+      "id": 311179,
+      "name": "PAW PATROL: Der Dino Film Dino Abenteuer Figuren 6er-Pack, ab 3 Jahre | Set aus Ryder, Dino Timmy, Rex, Marshall, Chase, Skye | Bewegliche Arme, Beine, Köpfe | ",
+      "category": "spielzeug",
+      "price": 13.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/4142Z1T1HeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:11:19+02:00"
+    },
+    {
+      "id": 59710,
+      "name": "Musikbox Bluetooth Groß mit 2 Mikrofonen, tragbarer 3-in-1 Bluetooth Lautsprecher, Partybox Bluetooth mit Licht, Party-Lautsprecher Outdoor Indoor, Außen-Lautsp",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 69.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41po3nxSFJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad3270dc15135136?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:10:44+02:00"
+    },
     {
       "id": 311374,
       "name": "Gritin Leselampe Buch Klemme, Aufladbare Buchlampe Augenschonend Leselicht | 3 Farbtemperaturen & Stufenlos Dimmbar, Winkel Eintsellbar Klemmleuchte für Buchlie",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/ba0c635ecd1d720f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:14:19+02:00"
-    },
-    {
-      "id": 311258,
-      "name": "Missleep Nackenstützkissen, ergonomisches Kissen, Schmetterlingskissen, Zwei Höhen für Seiten-, Rücken- und Bauchschläfer, Memory Foam Kissen mit Kühlbezug, Wei",
-      "category": "haushalt",
-      "price": 41.79,
-      "priceBefore": 69.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41QNoiVelRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afb27080f264c808?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:12:54+02:00"
-    },
-    {
-      "id": 311257,
-      "name": "Michael Kors Premium Damen Goldfarbenes Messing Armband, MKJ8598710",
-      "category": "mode",
-      "price": 68.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/317rhWiyQ9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/322bed963ca62c0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:12:49+02:00"
-    },
-    {
-      "id": 311256,
-      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
-      "category": "garten",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:12:14+02:00"
-    },
-    {
-      "id": 217870,
-      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:12:04+02:00"
     }
   ]
 }
