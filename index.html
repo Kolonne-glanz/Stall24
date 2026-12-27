@@ -448,6 +448,20 @@
       color: var(--muted);
     }
 
+    .deals-controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .deals-controls select {
+      padding: 9px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+
     .deal-card {
       display: flex;
       justify-content: space-between;
@@ -618,6 +632,59 @@
       transform: scale(0.92);
     }
 
+    .btn-load-more {
+      width: 100%;
+      margin-top: 4px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+
+    .btn-load-more:active {
+      transform: scale(0.98);
+    }
+
+    .deals-empty {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding: 18px 8px;
+    }
+
+    /* Schwebende Meldung für neue Deals beim Scrollen */
+    .new-deals-banner {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-90px);
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(0, 82, 204, 0.35);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      z-index: 1000;
+      white-space: nowrap;
+    }
+
+    .new-deals-banner.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
     .footer-note {
       margin-top: 16px;
       text-align: center;
@@ -650,6 +717,10 @@
   </style>
 </head>
 <body>
+  <button type="button" id="newDealsBanner" class="new-deals-banner" aria-live="polite">
+    Neue Deals verfügbar ↑
+  </button>
+
   <main class="app">
     <header class="header">
       <div class="brand">
@@ -776,7 +847,21 @@
 
     <section class="live-deals" id="liveDealsSection" hidden>
       <h2>Live Top-Deals <span id="dealsUpdated"></span></h2>
+      <div class="deals-controls">
+        <select id="dealSort" aria-label="Deals sortieren">
+          <option value="newest">Sortierung: Neueste</option>
+          <option value="discount">Höchster Rabatt %</option>
+          <option value="price-asc">Günstigster Preis</option>
+        </select>
+        <select id="dealMinDiscount" aria-label="Mindestrabatt">
+          <option value="0">Rabatt: Alle</option>
+          <option value="30">ab 30% Rabatt</option>
+          <option value="50">ab 50% Rabatt</option>
+          <option value="70">ab 70% Rabatt</option>
+        </select>
+      </div>
       <div id="liveDealsList"></div>
+      <button type="button" id="loadMoreDealsBtn" class="btn-load-more" hidden></button>
     </section>
 
     <p class="footer-note">
@@ -809,7 +894,11 @@
       presets: document.querySelectorAll(".preset-btn"),
       liveDealsSection: document.getElementById("liveDealsSection"),
       liveDealsList: document.getElementById("liveDealsList"),
-      dealsUpdated: document.getElementById("dealsUpdated")
+      dealsUpdated: document.getElementById("dealsUpdated"),
+      dealSort: document.getElementById("dealSort"),
+      dealMinDiscount: document.getElementById("dealMinDiscount"),
+      loadMoreDealsBtn: document.getElementById("loadMoreDealsBtn"),
+      newDealsBanner: document.getElementById("newDealsBanner")
     };
 
     const STORAGE_PREFIX = "stall24_";
@@ -818,7 +907,15 @@
       computers: "340844031"
     };
     const AUTO_REFRESH_MS = 2 * 60 * 1000;
+    const DEALS_PAGE_SIZE = 20;
+
     let toastTimer = null;
+    let allDeals = [];
+    let visibleDealsCount = DEALS_PAGE_SIZE;
+    let knownDealIds = new Set();
+    let pendingNewDeals = null;
+    let pendingUpdatedAt = "";
+    let hasLoadedOnce = false;
 
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
@@ -1073,6 +1170,143 @@
       await copyText(`${shareText}\n${shareUrl}`, "Deal-Link kopiert!");
     }
 
+    function getDealKey(deal) {
+      return String(deal?.id ?? deal?.url ?? deal?.name ?? "");
+    }
+
+    function getFilteredSortedDeals() {
+      const minDisc = Number(els.dealMinDiscount.value || 0);
+      const sortMode = els.dealSort.value;
+
+      const filtered = allDeals.filter(d => Number(d.discount || 0) >= minDisc);
+
+      if (sortMode === "discount") {
+        filtered.sort((a, b) => Number(b.discount || 0) - Number(a.discount || 0));
+      } else if (sortMode === "price-asc") {
+        filtered.sort((a, b) => parsePrice(a.price) - parsePrice(b.price));
+      }
+      return filtered;
+    }
+
+    function renderLiveDeals() {
+      const filtered = getFilteredSortedDeals();
+      const visible = filtered.slice(0, visibleDealsCount);
+
+      if (filtered.length === 0) {
+        els.liveDealsList.innerHTML = `<p class="deals-empty">Keine Deals mit diesem Mindest-Rabatt gefunden.</p>`;
+        els.loadMoreDealsBtn.hidden = true;
+        return;
+      }
+
+      els.liveDealsList.innerHTML = visible.map((d, idx) => {
+        const safeUrl = applyAffiliateTag(d.url);
+        const safeImage = sanitizeUrl(d.image);
+        const safeName = escapeHtml(d.name || "Deal");
+        const price = parsePrice(d.price);
+        const oldPrice = parsePrice(d.priceBefore);
+        const discount = Number(d.discount || 0);
+        const code = getDealCode(d);
+
+        return `
+          <div class="deal-card">
+            <div class="deal-main">
+              <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
+                ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                <div class="deal-info">
+                  <strong>${safeName}</strong>
+                  <div class="deal-meta">
+                    <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
+                    ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
+                  </div>
+                </div>
+              </a>
+              ${code ? `
+                <div class="deal-code-row">
+                  <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
+                  <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
+                </div>
+              ` : ""}
+            </div>
+            <div class="deal-actions">
+              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
+              <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      els.liveDealsList.querySelectorAll(".deal-copy-code").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.codeIndex);
+          const code = getDealCode(visible[i]);
+          if (code) copyText(code, `Code ${code} kopiert!`);
+        });
+      });
+
+      els.liveDealsList.querySelectorAll(".deal-share").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.dealIndex);
+          const deal = visible[i];
+          if (deal) shareDeal(deal);
+        });
+      });
+
+      const remaining = filtered.length - visible.length;
+      if (remaining > 0) {
+        const nextBatch = Math.min(DEALS_PAGE_SIZE, remaining);
+        els.loadMoreDealsBtn.textContent = `Weitere ${nextBatch} Deals anzeigen (noch ${remaining})`;
+        els.loadMoreDealsBtn.hidden = false;
+      } else {
+        els.loadMoreDealsBtn.hidden = true;
+      }
+    }
+
+    function applyNewDeals(newDealsList, updatedAt) {
+      allDeals = newDealsList;
+      knownDealIds = new Set(allDeals.map(getDealKey));
+      if (updatedAt) {
+        els.dealsUpdated.textContent = `Stand: ${new Date(updatedAt).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
+      }
+      renderLiveDeals();
+    }
+
+    els.dealSort.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.dealMinDiscount.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.loadMoreDealsBtn.addEventListener("click", () => {
+      visibleDealsCount += DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.newDealsBanner.addEventListener("click", () => {
+      if (pendingNewDeals) {
+        visibleDealsCount = DEALS_PAGE_SIZE;
+        applyNewDeals(pendingNewDeals, pendingUpdatedAt);
+        pendingNewDeals = null;
+      }
+      els.newDealsBanner.classList.remove("show");
+      els.liveDealsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
     els.form.addEventListener("submit", (e) => {
       e.preventDefault();
       saveState();
@@ -1126,75 +1360,28 @@
           }
         }
 
-        els.dealsUpdated.textContent = data.updated_at
-          ? `Stand: ${new Date(data.updated_at).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`
-          : "";
+        if (!hasLoadedOnce) {
+          hasLoadedOnce = true;
+          applyNewDeals(data.deals, data.updated_at);
+          els.liveDealsSection.hidden = false;
+          return;
+        }
 
-        els.liveDealsList.innerHTML = data.deals.map((d, idx) => {
-          const safeUrl = applyAffiliateTag(d.url);
-          const safeImage = sanitizeUrl(d.image);
-          const safeName = escapeHtml(d.name || "Deal");
-          const price = parsePrice(d.price);
-          const oldPrice = parsePrice(d.priceBefore);
-          const discount = Number(d.discount || 0);
-          const code = getDealCode(d);
+        const newCount = data.deals.filter(d => !knownDealIds.has(getDealKey(d))).length;
+        const sectionTop = els.liveDealsSection.getBoundingClientRect().top;
+        const userScrolledDown = sectionTop < -120;
 
-          return `
-            <div class="deal-card">
-              <div class="deal-main">
-                <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
-                  ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
-                  <div class="deal-info">
-                    <strong>${safeName}</strong>
-                    <div class="deal-meta">
-                      <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
-                      ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
-                    </div>
-                  </div>
-                </a>
-                ${code ? `
-                  <div class="deal-code-row">
-                    <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
-                    <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
-                  </div>
-                ` : ""}
-              </div>
-              <div class="deal-actions">
-                ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
-                <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="18" cy="5" r="3"></circle>
-                    <circle cx="6" cy="12" r="3"></circle>
-                    <circle cx="18" cy="19" r="3"></circle>
-                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          `;
-        }).join("");
+        if (newCount > 0 && userScrolledDown) {
+          pendingNewDeals = data.deals;
+          pendingUpdatedAt = data.updated_at || "";
+          els.newDealsBanner.textContent = newCount === 1
+            ? "1 neuer Deal verfügbar ↑"
+            : `${newCount} neue Deals verfügbar ↑`;
+          els.newDealsBanner.classList.add("show");
+          return;
+        }
 
-        els.liveDealsList.querySelectorAll(".deal-copy-code").forEach(btn => {
-          btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const i = Number(btn.dataset.codeIndex);
-            const code = getDealCode(data.deals[i]);
-            if (code) copyText(code, `Code ${code} kopiert!`);
-          });
-        });
-
-        els.liveDealsList.querySelectorAll(".deal-share").forEach(btn => {
-          btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            const i = Number(btn.dataset.dealIndex);
-            const deal = data.deals[i];
-            if (deal) shareDeal(deal);
-          });
-        });
-
+        applyNewDeals(data.deals, data.updated_at);
         els.liveDealsSection.hidden = false;
       } catch {
         // deals.json noch leer oder nicht erreichbar
