@@ -1447,33 +1447,48 @@
         }
       }
 
-      function unlockAudio() {
+      async function unlockAudio() {
         try {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-          if (!AudioContextClass) return;
-          audioCtx = audioCtx || new AudioContextClass();
-          if (audioCtx.state === "suspended") {
-            audioCtx.resume();
+          if (!AudioContextClass) return null;
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
           }
-        } catch (_) {}
+          if (audioCtx.state === "suspended") {
+            await audioCtx.resume();
+          }
+          return audioCtx;
+        } catch (_) {
+          return null;
+        }
       }
 
-      function playAlertSound() {
+      async function playAlertSound() {
         try {
-          unlockAudio();
-          if (!audioCtx) return;
-          const now = audioCtx.currentTime;
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = "sine";
-          osc.frequency.setValueAtTime(880, now);
-          osc.frequency.setValueAtTime(1174, now + 0.12);
-          gain.gain.setValueAtTime(0.18, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(now);
-          osc.stop(now + 0.35);
+          const ctx = await unlockAudio();
+          if (!ctx || ctx.state !== "running") return;
+
+          const now = ctx.currentTime;
+          const notes = [
+            { freq: 880, start: 0, dur: 0.16 },
+            { freq: 1174.66, start: 0.18, dur: 0.28 }
+          ];
+
+          notes.forEach(({ freq, start, dur }) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + start);
+
+            gain.gain.setValueAtTime(0.001, now + start);
+            gain.gain.linearRampToValueToTime(0.45, now + start + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + start);
+            osc.stop(now + start + dur + 0.02);
+          });
         } catch (_) {}
       }
 
@@ -1482,7 +1497,7 @@
         const body = data.message || "Neues Schnäppchen gefunden.";
         const clickUrl = data.click || window.location.href;
 
-        playAlertSound();
+        void playAlertSound();
 
         if (typeof showToast === "function") {
           showToast(title);
@@ -1538,14 +1553,14 @@
       }
 
       async function onActivateClick() {
-        unlockAudio();
+        await unlockAudio();
         if ("Notification" in window && Notification.permission === "default") {
           try {
             await Notification.requestPermission();
           } catch (_) {}
         }
         updateButton();
-        playAlertSound();
+        void playAlertSound();
         connectStream();
       }
 
