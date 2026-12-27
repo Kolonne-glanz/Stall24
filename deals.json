@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T20:30:54.009288+00:00",
+  "updated_at": "2026-12-27T20:32:21.890004+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306161,
+      "name": "JACK & JONES Jpstmarco Bowie Noos",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31xwDIjt1cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9798733fcdb00b14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:32:14+02:00"
+    },
+    {
+      "id": 312574,
+      "name": "Skechers Damen On-The-Go Flex Radiant Sandy Turnschuhe, Navy, 40 EU",
+      "category": "mode",
+      "price": 31.79,
+      "priceBefore": 45.07,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41fSC7AWAqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80c1732fddd104cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:32:04+02:00"
+    },
+    {
+      "id": 296986,
+      "name": "Mini Weihnachtsbaum Kleiner Weihnachtsbaum mit Beleuchtung LED Tisch Weihnachtsbaum klein künstlich geschmückt für Weihnachten Deko 40cm (Rot)",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51JM8w95sYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07f6bf7c1c1af3b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:31:34+02:00"
+    },
     {
       "id": 696,
       "name": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschichtung, backofenfest, Edelstahl, geniete",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/fcda38f983417785?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:11:09+02:00"
-    },
-    {
-      "id": 312454,
-      "name": "Strickjacken für Damen Leicht Kurz Cardigan Casual Weiche Jacke | Strickjacke Langarm Herbstjack mit Taschen Reißverschluss Cardigan für Fruhling Sommer Herbst ",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41FPRCg4VRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad93b48c4812f760?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:10:44+02:00"
-    },
-    {
-      "id": 286409,
-      "name": "Tommy Hilfiger Damen Handtasche Daily Crossover Verstellbarer Tragegurt, Blau (Space Blue), Einheitsgröße",
-      "category": "mode",
-      "price": 45.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41lZze8zZOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83d395f131e3c8e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:10:34+02:00"
-    },
-    {
-      "id": 312452,
-      "name": "Schiesser Herren 2PACK Long-Shorts - 95/5 Multipacks",
-      "category": "mode",
-      "price": 11.63,
-      "priceBefore": 16.9,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31D8ZXWJvCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3abb6c32c4aceca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:09:29+02:00"
     }
   ]
 }
