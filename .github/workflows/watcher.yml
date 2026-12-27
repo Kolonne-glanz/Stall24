@@ -1,8 +1,6 @@
 name: STALL24 Preis-Wächter
 
 on:
-  schedule:
-    - cron: "*/15 * * * *" # Alle 15 Minuten automatisch prüfen
   workflow_dispatch: # Zum manuellen Testen per Klick
 
 permissions:
