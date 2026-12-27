@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:54:36.029055+00:00",
+  "updated_at": "2026-12-27T08:56:21.291042+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 29993,
+      "name": "Power Bank 27000mAh, Ultra Kompakte Powerbank Schnellladen mit 3-in-1 Kabel | Externer Akku mit LED Display für Reisen und Alltag, 3 Ports für iPhone 18/17/16 S",
+      "category": "elektronik",
+      "price": 21.83,
+      "priceBefore": 35.22,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41ShwryO2ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a62c4368c22d5b2c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:55:34+02:00"
+    },
+    {
+      "id": 145903,
+      "name": "LEGO Creator 3in1 Graue Katze 31163 | Spielzeug ab 8 Jahren für Mädchen und Jungen, Tierfigur umbaubar in Taube oder Hund, kreatives Geburtstagsgeschenk, 407 Te",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/518+b1oJW4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ca26a31fa8f71af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:55:34+02:00"
+    },
+    {
+      "id": 311339,
+      "name": "INDIA GATE Premium Basmati Reis – Feiner, aromatischer Langkornreis aus Indien, feines Langkorn (1 x 5 kg)",
+      "category": "lebensmittel",
+      "price": 15.19,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51blFI12O8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e88aeea916961ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:54:49+02:00"
+    },
     {
       "id": 290669,
       "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/0066cf0f5a266496?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:54:49+02:00"
-    },
-    {
-      "id": 311221,
-      "name": "Calvin Klein Herren Jeans Hose Skinny Tide Jean High Waist, Blau (High Tide), 31W/34L",
-      "category": "mode",
-      "price": 19.18,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41fohDYduQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ba2aa8ebb4d6459?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:54:34+02:00"
-    },
-    {
-      "id": 311220,
-      "name": "Nike FZ5593-002 Field General Herren Black/White-Gum Light Brown EU 37.5",
-      "category": "mode",
-      "price": 31.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31FL9Xy2ADL._SL500_.jpg",
-      "url": "https://s.pirat.deals/061cd2c26cb663ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:53:44+02:00"
-    },
-    {
-      "id": 311219,
-      "name": "KIKO Milano Volume & Plump Shampoo, Volumizing-Shampoo Mit Aufpolsterndem Effekt",
-      "category": "drogerie",
-      "price": 8.5,
-      "priceBefore": 16.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31EaEP4S52L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e8005d48de51304?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:53:39+02:00"
     }
   ]
 }
