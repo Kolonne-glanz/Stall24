@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T23:01:07.017066+00:00",
+  "updated_at": "2026-12-27T23:02:23.996596+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306374,
+      "name": "GLOTRENDS PCIe 5.0 GPU-Halterung zur vertikalen Montage für 2-Slot-GPU, RTX 5090(Ti)/RX 9070(XT) bereit, belegt 7-Slot-Blende, inkl. 180 mm PCIe 5.0-Riser-Kabel",
+      "category": "elektronik",
+      "price": 98.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/318c3VyWWmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4bd058f15d8c88a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:02:24+02:00"
+    },
     {
       "id": 312761,
       "name": "adidas Unisex Kinder Grand Court 00S Children Shoes, Collegiate Green/Off White/Gum, 35 EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/6bf00a8ef626d399?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:27:14+02:00"
-    },
-    {
-      "id": 312642,
-      "name": "Paw Patrol Hörspielbox 2: Zehn Episoden auf drei CDs",
-      "category": "medien",
-      "price": 8.07,
-      "priceBefore": 19.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/511Qe8bU50L._SL500_.jpg",
-      "url": "https://s.pirat.deals/209e03c36c692074?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:27:04+02:00"
     }
   ]
 }
