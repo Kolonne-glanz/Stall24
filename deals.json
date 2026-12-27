@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:50:35.488163+00:00",
+  "updated_at": "2026-12-27T05:52:21.804169+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311076,
+      "name": "Alvi Baby-Mäxchen Außensack Baumwolle Schäfchen beige - Beige 68/74 | Baby Schlafsack mit 2.5 TOG, für Sommer und Winter, Ganzjahresschlafsack, für Kleinkinder,",
+      "category": "sonstiges",
+      "price": 26.39,
+      "priceBefore": 38.53,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/21BIjVJj1RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7353d33126fd503?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:51:49+02:00"
+    },
+    {
+      "id": 282607,
+      "name": "MALOL Esszimmerstühle 4er Set, Stuhl Esszimmer, Küche Essstühle, Gepolsterte Küchenstühle mit Rückenlehne & Holzbeinen, Stoff-Dining Chairs für Esszimmer, Resta",
+      "category": "haushalt",
+      "price": 178.49,
+      "priceBefore": 209.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41OjauFfCSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23e49b944e1d7371?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:50:44+02:00"
+    },
     {
       "id": 311074,
       "name": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle (Erhältlich in Big & Tall), Braunheide, L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/ba24a41863557a34?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:40:59+02:00"
-    },
-    {
-      "id": 220798,
-      "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
-      "category": "haushalt",
-      "price": 399.98,
-      "priceBefore": 689.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80c8965483fed152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:40:19+02:00"
-    },
-    {
-      "id": 304967,
-      "name": "JACQUELINE de YONG Jdygeggo Life Belt Pant JRS Noos",
-      "category": "mode",
-      "price": 18.33,
-      "priceBefore": 34.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/21IOngDhh2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7351ff73861f3b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:38:24+02:00"
     }
   ]
 }
