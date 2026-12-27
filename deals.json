@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T18:38:21.940215+00:00",
+  "updated_at": "2026-12-27T18:40:53.426117+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312413,
+      "name": "BEDLORE Matratzen Topper 180x200cm, Kühlendes Bambus-Viskose(Beige) | Kühl Bambus-Viskose, Weich & Rückenschmerzlindernd, 40cm Tiefe Taschen, Oeko-TEX Zertifizi",
+      "category": "haushalt",
+      "price": 50.24,
+      "priceBefore": 66.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51x1m95ywmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1aadf05b7172761f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:39:24+02:00"
+    },
+    {
+      "id": 312412,
+      "name": "Bacalar® Topper 180x200cm H1/H2, Kaltschaum mit Stützkraft | 5 cm hoch, Anti-Rutsch-System, Matratzentopper mit waschbarem Bezug, Matratzen Topper für Bett, Box",
+      "category": "haushalt",
+      "price": 69.99,
+      "priceBefore": 89.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/411kSw7GFeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46fd0fe4c999efa9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:39:04+02:00"
+    },
+    {
+      "id": 81459,
+      "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
+      "category": "lebensmittel",
+      "price": 16.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51EBc3DlF4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:39:04+02:00"
+    },
+    {
+      "id": 312410,
+      "name": "Yaheetech Bürostuhl Schreibtischstuhl ohne Armlehne Drehstuhl mit Rollen | Schreibtischstuhl ergonomischer Bürosessel, Höhenverstellbar Polsterstuhl mit Wippfun",
+      "category": "haushalt",
+      "price": 55.97,
+      "priceBefore": 69.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41wP5++ZndL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7170e085a69810ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:38:34+02:00"
+    },
+    {
+      "id": 312409,
+      "name": "CHINLY Bluetooth 10 W RGBW Twinkle LED Fiber Optic Star Deckenleuchten-Kit APP/Fernbedienung 550 St¨¹ck*0,75 mm*4 m f¨¹r Zuhause/Auto",
+      "category": "haushalt",
+      "price": 148.79,
+      "priceBefore": 185.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51QMKkIifDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32628b0ca26ebad2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:38:34+02:00"
+    },
+    {
+      "id": 73754,
+      "name": "LEGO City Traktor 60498 | Spielzeug ab 6 Jahren, Jungen & Mädchen, Bauernhof Fahrzeug Modellbau mit Bauern Minifigur, Geburtstagsgeschenk, 204 Teile",
+      "category": "spielzeug",
+      "price": 12.99,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/51avXqe+o6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6a3a8b9d52ffb436?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:38:24+02:00"
+    },
     {
       "id": 312406,
       "name": "HexClad Hybrid-Topf mit Deckel 2 l – Kochtopf für alle Herdarten | Antihaftbeschichtung, Wabenstruktur, Glasdeckel, Stieltopf & Suppentopf, ofen- & spülmaschine",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/7f39d11c21701443?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:49:34+02:00"
-    },
-    {
-      "id": 311909,
-      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
-      "category": "sonstiges",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:48:49+02:00"
-    },
-    {
-      "id": 312292,
-      "name": "Blopens Schablonen Set F",
-      "category": "haushalt",
-      "price": 3.82,
-      "priceBefore": 4.64,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/41vSuy62SQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aaa38ea894bf06cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:48:09+02:00"
-    },
-    {
-      "id": 312291,
-      "name": "Mattel Brick Shop Masters of the Universe – Der Angriff des Sammlers | Bauset mit 593 Teilen und 12 Figuren, Spezialeffekte, für erwachsene Sammler und Kinder a",
-      "category": "spielzeug",
-      "price": 33.99,
-      "priceBefore": 54.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51dfkpDgB4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/61fe53c57cfa4204?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:48:04+02:00"
-    },
-    {
-      "id": 312290,
-      "name": "Maxi-Cosi RodiFix S i-Size, Kindersitz, 100–150 cm, Tonal Black | ISOFIX Kindersitz Auto, 3.5–12 Jahre, 3 Liegepositionen, Verstellbare Höhe/Breite, G-CELL Side",
-      "category": "baby",
-      "price": 117.99,
-      "priceBefore": 179.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31dKvN2DKEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e31c2b136dcbc229?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:47:24+02:00"
-    },
-    {
-      "id": 7063,
-      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
-      "category": "drogerie",
-      "price": 201.0,
-      "priceBefore": 499.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41B5jk8q9RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6572f2e5c55c7c8b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:46:44+02:00"
-    },
-    {
-      "id": 312288,
-      "name": "ProGrade Digital SDXC UHS-II V60 Gold Speicherkarte (256GB) | Lesen bis zu 250 MB/s, Schreiben bis zu 130 MB/s für Schnelle Aufnahmen, Dateiübertragungen und Pr",
-      "category": "elektronik",
-      "price": 181.49,
-      "priceBefore": 241.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41MW5W1zicL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dee9bf9feca5a314?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:43:59+02:00"
     }
   ]
 }
