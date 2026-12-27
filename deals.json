@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:20:36.947226+00:00",
+  "updated_at": "2026-12-27T06:22:21.634030+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 86474,
+      "name": "RAVIAD USB C Ladegerät 2er-Pack 20W Schnellladegerät mit 60W USB C Kabel 2M | Handy Schnellladekabel USB C Ladegerät Netzteil für iPhone 18 Pro Max 17 16 16e 15",
+      "category": "elektronik",
+      "price": 9.92,
+      "priceBefore": 11.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/31GeDYqN3+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/91ff5e0364b29910?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:21:09+02:00"
+    },
+    {
+      "id": 311089,
+      "name": "XSHOT Insanity Blitz Hammer (48 Darts) von ZURU | 40-Pfeil-Drehlauf, Schnellfeuer-Power, Air Pocket Tech Pfeile, extremer Outdoor-Blaster Fuer Kids & Teens",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 24.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51zcoRJ8GKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dcd4cd1eedfd20e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:20:44+02:00"
+    },
     {
       "id": 234734,
       "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f6d671fb065dafac?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:17:44+02:00"
-    },
-    {
-      "id": 304459,
-      "name": "BOSS Men Passenger 10256683 01 Open Green 370 XXXL",
-      "category": "mode",
-      "price": 35.94,
-      "priceBefore": 89.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/21dDj6ih4kL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0251373016512325?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:17:29+02:00"
-    },
-    {
-      "id": 306312,
-      "name": "BOSS Men Paddy 10241663 01 Dark Pink 654 L",
-      "category": "mode",
-      "price": 41.94,
-      "priceBefore": 99.95,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/211Iqg0caUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9180d27ee2ebc90c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:11:34+02:00"
     }
   ]
 }
