@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:04:23.602687+00:00",
+  "updated_at": "2026-12-27T08:06:21.703385+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309885,
+      "name": "schleich BAYALA | Magischer Pfau 70794 | ab 5 Jahren | 18 x 30 x 17 cm | detailgetreue Figur mit beweglichen, transparenten Flügeln & Magnet | tolles Geschenk f",
+      "category": "spielzeug",
+      "price": 14.0,
+      "priceBefore": 24.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41YVpuwYs2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/eadc1b2b162f44cb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:06:04+02:00"
+    },
+    {
+      "id": 311242,
+      "name": "eneloop pro, AAA/Micro Ni-MH Akku, 4er-Pack, Kapazität mit min. 930 mAh, Ready-to-Use Ni-MH Akkus, bis zu 500 Mal wiederaufladbar, plastikfreier Verpackung, pro",
+      "category": "elektronik",
+      "price": 13.47,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/418cL1GNwWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f159aa7670cab714?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:06:04+02:00"
+    },
+    {
+      "id": 311240,
+      "name": "CRAFTYMELODY 100 Stück Rugby Perlen Im Tibetischen Stil Rugby Sportperlen Aus Legierung Antiksilberfarbene Sportperlen Europäische Große Loch Abstandshalterperl",
+      "category": "haushalt",
+      "price": 4.09,
+      "priceBefore": 27.78,
+      "discount": 85,
+      "image": "https://m.media-amazon.com/images/I/51U1RarPm1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/af0e063675bd7ecc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:04:49+02:00"
+    },
+    {
+      "id": 309825,
+      "name": "Sterntaler Beanie Dino - Lässige Baby Mütze aus Melange Jersey mit allover Druck - Jungen UV-Schutz 50+ Beanie Mütze - variabel tragbar - Baby und Kinder Überga",
+      "category": "mode",
+      "price": 6.49,
+      "priceBefore": 17.99,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/41OAJbn-48L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ff8fc0daeecee956?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:04:34+02:00"
+    },
     {
       "id": 311238,
       "name": "Superfit Jungen - Schuhe HAPPY Slipper, Modern, GRAU/ORANGE 4700, 26",
@@ -1288,18 +1336,6 @@
       "updated": "2026-12-27T08:03:04+02:00"
     },
     {
-      "id": 309885,
-      "name": "schleich BAYALA | Magischer Pfau 70794 | ab 5 Jahren | 18 x 30 x 17 cm | detailgetreue Figur mit beweglichen, transparenten Flügeln & Magnet | tolles Geschenk f",
-      "category": "spielzeug",
-      "price": 14.0,
-      "priceBefore": 24.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41YVpuwYs2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eadc1b2b162f44cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:02:24+02:00"
-    },
-    {
       "id": 292509,
       "name": "Protect Shield Box passend für alle Pokemon Top Trainer Boxen/Elite Trainer Boxen - Storage Box bietet eine sichere Lagerung der Produkte",
       "category": "haushalt",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/685ad0375a410403?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:53:29+02:00"
-    },
-    {
-      "id": 296825,
-      "name": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Ins",
-      "category": "haushalt",
-      "price": 59.79,
-      "priceBefore": 159.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41j0qU32dAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27147e8fe0757360?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:53:24+02:00"
-    },
-    {
-      "id": 311120,
-      "name": "kodinsiivous 6 Paare Socken Damen Herren Tennissocken Sportsocken Leoparden | Streifen Baumwolle Socks 39-42 Tennis Sport Socken für Damen Frauen",
-      "category": "mode",
-      "price": 3.99,
-      "priceBefore": 5.58,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41i+gtqlzuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba0c635ecd1d720f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:50:59+02:00"
-    },
-    {
-      "id": 72750,
-      "name": "X-Sense Smarter Rauchmelder WLAN mit Sprachausgabe und 17 Standorten, Feuermelder, Rauchmelder vernetzt, 33 mm, Brandmelder mit SBS50 Basisstation, XS0B-MR121, ",
-      "category": "werkzeug",
-      "price": 215.99,
-      "priceBefore": 279.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41GkfQGBIiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fec533c55db92d95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:50:59+02:00"
     }
   ]
 }
