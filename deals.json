@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:52:22.702037+00:00",
+  "updated_at": "2026-12-27T08:54:36.029055+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 290669,
+      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
+      "category": "elektronik",
+      "price": 299.99,
+      "priceBefore": 699.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:54:09+02:00"
+    },
+    {
+      "id": 172044,
+      "name": "BEDSURE Daunendecke 135x200 Ganzjahresdecke Federbettdecke - 4 Jahreszeiten | Warmes Weihnachtsgeschenke, 70% Federn & 30% Daunen, Oeko-TEX Zertifiziert, Hypoal",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51ExeAQUMmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a8d1309c65bf239?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:54:04+02:00"
+    },
+    {
+      "id": 311214,
+      "name": "Rosen Augenpads gegen Augenringe 30 Paare mit Niacinamid und Hyaluron | Geeignet für empfindliche Haut einfach 15 bis 20 Minuten einwirken lassen",
+      "category": "drogerie",
+      "price": 6.64,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NOOzDrV7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:52:34+02:00"
+    },
     {
       "id": 311335,
       "name": "Schraubstock 100mm mit Amboss 360° drehbar | Werkbank Schraubstock, geschmiedeter Stahl mit Mikrozahnung, 4 Zoll Backenbreite, robuste Drehbasis, für Metallbear",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/8e8005d48de51304?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:53:39+02:00"
-    },
-    {
-      "id": 254555,
-      "name": "TOM TAILOR Jungen Kinder Tom Skinny Fit Jeans",
-      "category": "mode",
-      "price": 19.12,
-      "priceBefore": 35.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/31Dxlv2r7+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7dc4077dab652012?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:53:24+02:00"
-    },
-    {
-      "id": 305110,
-      "name": "Pink Papaya Steckenpferd, Happy, braunes Steckenpferd aus Plüsch mit schwarzer Mähne und Soundeffekten",
-      "category": "spielzeug",
-      "price": 24.99,
-      "priceBefore": 39.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41c0KZR3TrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/762ab8fca2d5094a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:53:19+02:00"
-    },
-    {
-      "id": 293242,
-      "name": "CYBEX Gold Kindersitz Pallas G3 i-Size Plus, Stone Grey | Ab ca. 15 Monate bis ca. 12 Jahre, 76 bis 150 cm, ca. 9 bis 50 kg, neigungsverstellbare Kopfstütze, in",
-      "category": "baby",
-      "price": 195.9,
-      "priceBefore": 289.95,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41pSjhXYNkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b66cdfa1e5d42c6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:53:19+02:00"
     }
   ]
 }
