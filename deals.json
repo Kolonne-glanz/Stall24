@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T15:06:23.500779+00:00",
+  "updated_at": "2026-12-27T15:10:40.863776+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312010,
+      "name": "BOSS Tee Collar 10279542 01",
+      "category": "mode",
+      "price": 16.22,
+      "priceBefore": 69.95,
+      "discount": 77,
+      "image": "https://m.media-amazon.com/images/I/31REliBbYqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f44c651ec918ba6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:10:39+02:00"
+    },
+    {
+      "id": 223187,
+      "name": "HAMUNI Satin Gefütterte Beanie Mütze Damen mit Kunstpelz Bommel | Wollmischung Wintermütze mit Seidenfutter, Bommelmütze, Schützen Sie Frisur, Weniger Statisch,",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41dVumMwm0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/373cbb787f865f4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:09:59+02:00"
+    },
+    {
+      "id": 278637,
+      "name": "HOMCOM Sessel 2er-Set Wohnzimmer Loungesessel mit Chenille-Optik, Creme | Moderner Lesesessel mit Armlehnen, Metallbeinen Relaxsessel Polsterstuhl für Schlafzim",
+      "category": "haushalt",
+      "price": 34.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31IwbF1TTBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8189cb3a17dd46c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:09:59+02:00"
+    },
+    {
+      "id": 312007,
+      "name": "Ziener Kinder Lett-Z Ski-Handschuhe/Wintersport, Black, 5 (8 Jahre) | wasserdicht, atmungsaktiv, Cordlock, lange Stulpe",
+      "category": "sonstiges",
+      "price": 24.3,
+      "priceBefore": 35.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41ZrQ7c-R7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/918e687c4f998590?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:09:14+02:00"
+    },
+    {
+      "id": 312006,
+      "name": "ToyUnited 40PCS Spielzeug Figuren Set-14 Drehbare Magnetische Actionfiguren + 6 Tiere + Bausteinzubehör, Kompatibel mit Magnetische Bausteine Set, Ideales STEM ",
+      "category": "spielzeug",
+      "price": 38.37,
+      "priceBefore": 49.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/61MgxYEf+wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b14966532ca1291a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:06:59+02:00"
+    },
+    {
+      "id": 33110,
+      "name": "Wella Professionals INVIGO NUTRI ENRICH Shampoo (500ml) | Feuchtigkeitsspendendes Tiefenreinigungsshampoo für strapaziertes Haar – Intensivpflege",
+      "category": "drogerie",
+      "price": 11.25,
+      "priceBefore": 23.2,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41qA0NHkCOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c64b05bfc3275bb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:06:49+02:00"
+    },
+    {
+      "id": 21926,
+      "name": "afri cola | Cola-Drink 24x330 ml Dosen | deutsche Kultcola | koffeinhaltig | Koffeinhaltige Cola-Limonade mit intensivem, einzigartigem afri cola Geschmack in p",
+      "category": "lebensmittel",
+      "price": 14.26,
+      "priceBefore": 20.4,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51UPGTsf88L._SL500_.jpg",
+      "url": "https://s.pirat.deals/867bf01bd01e24c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:06:49+02:00"
+    },
+    {
+      "id": 312003,
+      "name": "Lorsaberus Duell-Lichtschwert Smooth Swing Voller Größe für Erwachsene | 12 RGB-Farben,16 Sound-Fonts, Bewegungssteuerung, 36-Zoll-Klinge, Metallgriff, Light up",
+      "category": "spielzeug",
+      "price": 119.99,
+      "priceBefore": 159.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31q-WDzUuPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7aac8dbb828057?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:06:29+02:00"
+    },
     {
       "id": 312002,
       "name": "STAR WARS Zero Company Deluxe Edition | PC Code - EA App",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/523002d72e704d41?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:09:09+02:00"
-    },
-    {
-      "id": 246873,
-      "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e02ab133c63b279?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:09:04+02:00"
-    },
-    {
-      "id": 302630,
-      "name": "Ribcage Flare H2'26 Belindas Light",
-      "category": "mode",
-      "price": 32.45,
-      "priceBefore": 40.06,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/217czXLiIUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e206fb3a386251c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:08:59+02:00"
-    },
-    {
-      "id": 289006,
-      "name": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel | 45W Powerbank Schnellladung Externe Handyakkus,Flugzeug Geeignet,Reise Gadgets für iPho",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 107.1,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/31jyYtD3M2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:08:29+02:00"
-    },
-    {
-      "id": 117422,
-      "name": "Intelligentes Braun ExactFit 5 Connect Oberarm-Blutdruckmessgerät | Braun Healthy Heart App | Farbcodierte Anzeige | 2 Manschettengrößen | Für zu Hause | BUA635",
-      "category": "drogerie",
-      "price": 39.0,
-      "priceBefore": 83.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41V5KJ7fknL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d130429e3b80688d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:08:19+02:00"
-    },
-    {
-      "id": 311886,
-      "name": "Lichterkette Außen 4 Stück 18cm Große Kugel Weihnachtsbeleuchtung Warmweiß | Globe Lichterkette Weihnachtsbaum mit Fernbedienung Timer, Hängende Leuchtkugel für",
-      "category": "haushalt",
-      "price": 25.99,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/61g7SsGQ1KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1fcb3eef7bc66ad5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:07:39+02:00"
-    },
-    {
-      "id": 311742,
-      "name": "DOWNFOCUS Daunendecke 200x200cm Daunen Bettdecke - Warm Winterdecke 90% Daunen und 10% Federn Füllung, Federbettdecke with Öko-Tex, RDS, Waschbar Steppdecke Wei",
-      "category": "haushalt",
-      "price": 42.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41+oScXS2ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32299fdc054eab69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:06:59+02:00"
-    },
-    {
-      "id": 205261,
-      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:06:59+02:00"
-    },
-    {
-      "id": 311702,
-      "name": "Grogife Thermosflasche 500ml Geschenke für Männer Jäger Weihnachtsgeschenke | Lustige Jagd Geschenk für Jäger, Weihnachten Geburtstagsgeschenk für Papa Vater Eh",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 19.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41S7Vli+d1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e72444bebb5fe7a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:06:44+02:00"
     }
   ]
 }
