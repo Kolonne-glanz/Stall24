@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T19:48:25.015896+00:00",
+  "updated_at": "2026-12-27T19:50:38.901139+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312513,
+      "name": "Jifenkla Slipper Damen, Warme Hausschuhe mit Plüschfutter, Dicke Sohle | Pantoffeln Damen Winter, Rutschfeste Struktursohle, 36–41 EU, für Drinnen & Draußen, Be",
+      "category": "mode",
+      "price": 12.99,
+      "priceBefore": 29.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31Ff9VorCOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6542b51d09e905a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:50:29+02:00"
+    },
+    {
+      "id": 263252,
+      "name": "Osram LED Base Classic B Lampe, in Kerzenform mit E14-Sockel, nicht dimmbar, Ersetzt 40 Watt, Filementstil Klar, Warmweiß - 2700 Kelvin, 3 Stück (1er Pack)",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 11.39,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31e4sWi2W-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7177fcdfca46053?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:50:19+02:00"
+    },
+    {
+      "id": 305019,
+      "name": "Hensam Kabellose Akku-Wandleuchte mit Bewegungssensor und Fernbedienung | LED Wandlampen für Innenbereich, 2000 mAh Akku Nachtleuchte für Schlafzimmer, 3 Farbte",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31U0dYXvjoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/256d70fc8fafb9df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:49:59+02:00"
+    },
+    {
+      "id": 312510,
+      "name": "Timberland, Jungen, T-Shirt aus Jersey, Keksbeige, 8 Jahre",
+      "category": "mode",
+      "price": 8.75,
+      "priceBefore": 19.0,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31uOVdVBIPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c50a9a1ff42a03fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:49:34+02:00"
+    },
+    {
+      "id": 312509,
+      "name": "DRAXUS 60x Spülkasten Tabs I Wasserkastenwürfel für den Spülkasten im XXL Pack I Färbt das Wasser blau I Sorgt für extra Frische und hält die Toilette sauber (3",
+      "category": "drogerie",
+      "price": 110.0,
+      "priceBefore": 140.0,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/51JbRTHv0fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d90a73bcbc8eaf58?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:49:19+02:00"
+    },
     {
       "id": 312508,
       "name": "St.Tropez Self Tan Instant Glow, Light/Medium Shade, Smudge-Proof Body Makeup, Vegan, Natural & Cruelty Free, 100ml",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/23f51cb4cc7accb1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:34:44+02:00"
-    },
-    {
-      "id": 312394,
-      "name": "Prophete Fahrradhelm, Erwachsenenhelm, INMOLD, 58-61cm,weiß",
-      "category": "sonstiges",
-      "price": 17.99,
-      "priceBefore": 29.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41xBKO5B79L._SL500_.jpg",
-      "url": "https://s.pirat.deals/58c89ff5501e77f7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:34:44+02:00"
-    },
-    {
-      "id": 312392,
-      "name": "Clinique All About Clean™ Rinse-Off Foaming Cleanser | Creme-Mousse Gesichtsreiniger zum sanften Entfernen von Make-up | Schaumreiniger für gründliche Reinigung",
-      "category": "drogerie",
-      "price": 16.33,
-      "priceBefore": 36.5,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/21q4BiEAIRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/422d1759bbd12816?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:34:24+02:00"
-    },
-    {
-      "id": 312391,
-      "name": "Tommy Jeans Damen Jeans Hose Nora Skinny Fit, Blau (Denim Dark), 29W/28L",
-      "category": "mode",
-      "price": 37.42,
-      "priceBefore": 109.9,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31YTv0oHLdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80297d3b4289c772?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:33:54+02:00"
-    },
-    {
-      "id": 312390,
-      "name": "Allthemen Herren Anzug 3-Teilig Herrenanzug Slim Fit Business Anzüge Modern Sakko Weste Hose für Hochzeit Schwarz XXL",
-      "category": "mode",
-      "price": 59.99,
-      "priceBefore": 109.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/315lSvkqi8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f435721890b9ccb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:33:14+02:00"
-    },
-    {
-      "id": 312389,
-      "name": "TechniSat TECHNICONTROL Fernbedienung (passend zu ISIO-Digitalreceivern und ISIO-TV-Geräten von TechniSat) schwarz",
-      "category": "elektronik",
-      "price": 23.0,
-      "priceBefore": 39.0,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41Zi64gdGoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ada2998d31ece466?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:33:04+02:00"
     }
   ]
 }
