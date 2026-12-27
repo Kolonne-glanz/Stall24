@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T23:38:25.913556+00:00",
+  "updated_at": "2026-12-27T23:40:38.145493+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308341,
+      "name": "Damen、Cami、Bodycon、Kleid、Casual、Basic、Solid、Spaghetti Strap、Maxikleid、TikTok Influencer (Khaki-1, L)",
+      "category": "mode",
+      "price": 5.41,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31FnLmYWkmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e1998e22bb748a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:29+02:00"
+    },
+    {
+      "id": 248627,
+      "name": "Piarhlie 30kPa Handstaubsauger Akku Kabellos Mini Stark Autostaubsauger Auto Staubsauger Handsauger mit Bürstenloser Motor für Autos, Büros, Küche, Schlafzimmer",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/412ezcjTfLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be21d7b2324d6f4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:40:19+02:00"
+    },
+    {
+      "id": 282219,
+      "name": "bmani Kabelloser Bluetooth Over-Ear-Kopfhörer mit Hybrid Active Noise Cancelling, 120 Stunden Lange Spielzeit, 6 ENC-HD-Mikrofone, Hi-Res-Audio, ANC-Kopfhörer f",
+      "category": "elektronik",
+      "price": 50.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41EJROR4k3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/50a2d42489340801?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:39:59+02:00"
+    },
+    {
+      "id": 80815,
+      "name": "VATAN Automatik Gürtel Herren, Ratsche Ledergürtel 35mm Breit | Herrengürtel mit Verstellbarer Schnalle, Passend Zuschneidbar, Ohne Löcher, Business Anzüge, Ges",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41HyMOaL6OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5bfc6a0425a9f361?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:39:09+02:00"
+    },
+    {
+      "id": 305407,
+      "name": "Kreatin Monohydrat Gummies, 5g Creatin Monohydrat Gummies mit L-Carnitin, Vitamin B6 B12, Für Muskelaufbau, Zuckerfrei, Anti-Schmelz-Formel, Vegan, Glutenfrei, ",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51iYQI2WjkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/762a751f45eed9e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:38:59+02:00"
+    },
+    {
+      "id": 287145,
+      "name": "Pourbibi Magnetische Bausteine,Magnetbausteine 108 Teile, Professioneller | Magnetspielzeug,Magnetische Spielzeug Magnetblöcke für Kinder ab 3 4 5 6 7 8 9 Jahre",
+      "category": "spielzeug",
+      "price": 17.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/61pChyKR+BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48470a6c22473796?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:38:44+02:00"
+    },
     {
       "id": 292021,
       "name": "#DoYourDart Dartscheibe elektronisch - inkl. 12 Darts & 100 Ersatzspitzen | Dartboard mit automatischem Punktezähler, LCD-Display, Soundausgabe, E Dartscheibe b",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/e81401e635f38263?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:08:24+02:00"
-    },
-    {
-      "id": 139663,
-      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
-      "category": "sonstiges",
-      "price": 10.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:06:59+02:00"
-    },
-    {
-      "id": 241718,
-      "name": "PUMA Herren Teamgoal 23 Casuals Tee T-shirt, Puma Black, XL EU",
-      "category": "sonstiges",
-      "price": 11.67,
-      "priceBefore": 21.95,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/21RwQs1gRkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/269f737a9a1c7718?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:06:09+02:00"
-    },
-    {
-      "id": 312689,
-      "name": "JACK & JONES Boy Steppjacke Steppjacke Junior 12238853 ,Magical Forest ,M",
-      "category": "mode",
-      "price": 16.18,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31QfB4QDa8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f407afbb870b741?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:03:59+02:00"
-    },
-    {
-      "id": 297505,
-      "name": "Crucial T700 1TB SSD PCIe Gen5 NVMe M.2 Interne SSD, bis zu 11.700MB/s, Microsoft DirectStorage, PCIe 4.0 abwärtskompatibel, Solid State Drive - CT1000T700SSD3",
-      "category": "elektronik",
-      "price": 291.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31OjKG-2gUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc7f7fdcd19881f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:03:49+02:00"
-    },
-    {
-      "id": 312687,
-      "name": "MERACH Laufband für Zuhause, 15% Automatische Laufband mit Steigung | 136 KG Tragkraft, 15% Automatische/8% Manuelle Steigung, Laufband 1–12 km/h, 90% Vormontie",
-      "category": "sonstiges",
-      "price": 464.99,
-      "priceBefore": 599.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/414nUjmBvSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11cbc59bc1de8847?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:03:19+02:00"
-    },
-    {
-      "id": 57879,
-      "name": "Carlton Badmintonset Match 2 Spieler (2 Schläger, 2 Bälle + Tasche), Red/Black",
-      "category": "sonstiges",
-      "price": 15.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41sBBqhxAUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c218065637391a24?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:02:29+02:00"
     }
   ]
 }
