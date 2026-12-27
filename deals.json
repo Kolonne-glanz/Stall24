@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T16:38:24.108259+00:00",
+  "updated_at": "2026-12-27T16:40:38.002214+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 147147,
+      "name": "Brandit Bronx Winterjacke Schwarz XXL | Brusttaschen mit Klettverschluss, Seitentaschen mit Druckknöpfen, Ärmeltasche, verstellbare Kapuze, Alltagskleidung",
+      "category": "mode",
+      "price": 49.37,
+      "priceBefore": 99.9,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/31Kmdtzvm7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8be76ddaf5c6348f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:39:59+02:00"
+    },
+    {
+      "id": 312179,
+      "name": "Calvin Klein Damen Flatform Sneaker Lace Up Canvas Tcap mit Plateau, Schwarz (Ck Black), 41",
+      "category": "mode",
+      "price": 45.81,
+      "priceBefore": 119.9,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/21hJLH-8moL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ba3387021ad0fd9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:39:34+02:00"
+    },
+    {
+      "id": 282348,
+      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
+      "category": "elektronik",
+      "price": 31.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:39:04+02:00"
+    },
     {
       "id": 71891,
       "name": "Samsung Crystal U7099H 4K 75 Zoll (189 cm), UHD Fernseher, Smart TV, 2026 | Crystal Prozessor 4K, HDR10+, Vision AI Companion, Gaming Hub, Metal Stream Design, ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:42:14+02:00"
-    },
-    {
-      "id": 110559,
-      "name": "Mattel Games Skip-BO Kartenspiel ab 7 Jahren, für 2-6 Spieler | Klassisches Reihenfolgespiel für Kinder und Familienabende, farbenblind-freundliches Kartenspiel",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 14.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41H1xhpG2tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a90b7bbb56ed0c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:42:04+02:00"
-    },
-    {
-      "id": 154431,
-      "name": "Milka Noisette Alpenmilch Schokoladenriegel, 90 g (25er-Pack) | Cremige Haselnussfüllung in zarter Alpenmilchschokolade, einzeln verpackte Riegel für Frische",
-      "category": "lebensmittel",
-      "price": 26.83,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51ZQyJNbKgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c1918263e963dcd5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:41:19+02:00"
-    },
-    {
-      "id": 312058,
-      "name": "Quiksilver Men's Monkey Abyss Grey/Black/Brown - Combo 43 EU 9 UK",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 25.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31A6VRij4JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5e98faef2fd3e17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:41:04+02:00"
     }
   ]
 }
