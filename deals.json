@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T21:16:24.066893+00:00",
+  "updated_at": "2026-12-27T21:18:25.263409+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 245192,
+      "name": "Logitech F310 kabelgebundenes Gamepad | Controller, Konsolen-Layout, 4 Tasten D-Pad, XInput/DirectInput, Griffflächen, 1,8 m Kabel, PC - Blau/Grau",
+      "category": "elektronik",
+      "price": 21.99,
+      "priceBefore": 34.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41M2a9KNaWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9053ff2c6415bf50?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:18:09+02:00"
+    },
+    {
+      "id": 312633,
+      "name": "Pepe Jeans Herren Straight Cash Fs Ecru Jeans, Blau (Denim-), 28 W/32 L",
+      "category": "mode",
+      "price": 21.02,
+      "priceBefore": 89.0,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/21o272QXQ+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d94f34a3e19e61e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:17:24+02:00"
+    },
+    {
+      "id": 312632,
+      "name": "STABILO - Textmarker - swing cool NatureCOLORS | 6er Pack",
+      "category": "haushalt",
+      "price": 8.09,
+      "priceBefore": 12.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41EEdmflC3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2e963ac32721dd3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:16:44+02:00"
+    },
+    {
+      "id": 312631,
+      "name": "Play-Doh Marvel Spider-Man Netz-Action Set, 2 Spielfiguren und vielen Knetformen, 4 Dosen Modelliermasse in passenden Farben, kreatives für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 11.49,
+      "priceBefore": 19.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51wZSmgm8fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dea11220faa4dc25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:16:34+02:00"
+    },
     {
       "id": 312630,
       "name": "mumbi 10m Basteldraht 1mm, Schmuckdraht Aludraht Dekodraht Aluminiumdraht rostfreier Draht in Lindgrün",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/3834953f6fc94782?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:51:14+02:00"
-    },
-    {
-      "id": 95469,
-      "name": "hummel, hmlLOGO SET KIDS, TRUE BLUE, 152",
-      "category": "sonstiges",
-      "price": 12.83,
-      "priceBefore": 27.95,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31XmAEJO4WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/813c7ebc815aa4ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:51:04+02:00"
-    },
-    {
-      "id": 312513,
-      "name": "Jifenkla Slipper Damen, Warme Hausschuhe mit Plüschfutter, Dicke Sohle | Pantoffeln Damen Winter, Rutschfeste Struktursohle, 36–41 EU, für Drinnen & Draußen, Be",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 29.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/31Ff9VorCOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6542b51d09e905a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:50:29+02:00"
-    },
-    {
-      "id": 263252,
-      "name": "Osram LED Base Classic B Lampe, in Kerzenform mit E14-Sockel, nicht dimmbar, Ersetzt 40 Watt, Filementstil Klar, Warmweiß - 2700 Kelvin, 3 Stück (1er Pack)",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 11.39,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31e4sWi2W-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7177fcdfca46053?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:50:19+02:00"
-    },
-    {
-      "id": 305019,
-      "name": "Hensam Kabellose Akku-Wandleuchte mit Bewegungssensor und Fernbedienung | LED Wandlampen für Innenbereich, 2000 mAh Akku Nachtleuchte für Schlafzimmer, 3 Farbte",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31U0dYXvjoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/256d70fc8fafb9df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:49:59+02:00"
     }
   ]
 }
