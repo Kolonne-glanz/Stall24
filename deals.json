@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:18:22.114985+00:00",
+  "updated_at": "2026-12-27T17:20:52.790622+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 622,
+      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
+      "category": "elektronik",
+      "price": 198.0,
+      "priceBefore": 249.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:20:24+02:00"
+    },
+    {
+      "id": 312248,
+      "name": "PURITO SEOUL Wonder Releaf Centella Daily Sun Lotion SPF50+ PA++++ (60 ml)",
+      "category": "drogerie",
+      "price": 10.32,
+      "priceBefore": 19.93,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31RYsu8JtGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aee7f6bdc3ccd536?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:20:04+02:00"
+    },
+    {
+      "id": 310432,
+      "name": "Ravensburger Kinderspiel Bluey Memory - Spiele-Klassiker ab 3 Jahre | Spiel für 2-8 Spieler, 32 Karten-Paare, Merkspiel für Bluey Fans, Geschenk für Jungen und ",
+      "category": "spielzeug",
+      "price": 11.37,
+      "priceBefore": 17.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51psImDaq2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ef7be722f11f5c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:18:54+02:00"
+    },
     {
       "id": 201832,
       "name": "NAME IT Boy Jeans Slim Fit Sweat | Jeans",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/10b257ae2e91ed23?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:08:29+02:00"
-    },
-    {
-      "id": 312129,
-      "name": "Klarstein Alina Dunstabzugshaube - 60cm Kopffreihaube, 600 m³/h Luftstrom, Touch Control, A Energieeffizienz, LED Beleuchtung, Umluft & Abluft",
-      "category": "haushalt",
-      "price": 153.41,
-      "priceBefore": 199.98,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31uzUkaR6FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8467c40aa53cb469?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:59+02:00"
-    },
-    {
-      "id": 1820,
-      "name": "Ninja SLUSHi XL Slush-Eismaschine, SlushAssist, 3,7 l, Mokka | Maximale Füllmenge 2.840 ml, für Slush, gefrorene Cocktails und mehr - FS601EUBR",
-      "category": "haushalt",
-      "price": 221.0,
-      "priceBefore": 329.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41TcV-gKx+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f8113e4fe3ceb60?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:39+02:00"
-    },
-    {
-      "id": 312128,
-      "name": "Klarstein Gasherd für Propan/Erdgas, Gas Kochplatte aus Edelstahl, Gaskochfeld mit 10400W Einbau-Gaskochfeld 5 Flammig, Propangas Gaskochfeld für Camping Wohnmo",
-      "category": "haushalt",
-      "price": 197.14,
-      "priceBefore": 256.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/51eHhTtFZoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d731f70c4f63a2b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:39+02:00"
     }
   ]
 }
