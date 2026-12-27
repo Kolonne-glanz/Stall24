@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T09:42:23.708665+00:00",
+  "updated_at": "2026-12-27T09:44:20.955649+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311449,
+      "name": "USB C Ladegerät,65W Schnellladegerät, 6-Port USB C Mehrfachstecker mit 3 USB-C & 3 USB-A Ports, Schnellladegerät Netzteil Power Adapter Für iPhone 17/16/15/14/1",
+      "category": "elektronik",
+      "price": 11.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31VLBjzkOwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a37e8c785a94f91a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:44:19+02:00"
+    },
+    {
+      "id": 311448,
+      "name": "UNICRAFTALE 2 Stück in 2 Stilen Marine Anker Münze Inspirierende Herausforderungsmünze Matrosencredo Herausforderungsmünzen Nautische Souvenir Anreizauszeichnun",
+      "category": "spielzeug",
+      "price": 5.79,
+      "priceBefore": 21.98,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/51dw6pzQAuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2b8ae595d108366?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:43:44+02:00"
+    },
+    {
+      "id": 249136,
+      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), L",
+      "category": "mode",
+      "price": 141.04,
+      "priceBefore": 299.9,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e9daf5a40ab0aae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:43:44+02:00"
+    },
+    {
+      "id": 297868,
+      "name": "Rieker Damen Stiefel Z4773-01 schwarz Gr. 42",
+      "category": "mode",
+      "price": 59.59,
+      "priceBefore": 89.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/412n9t83WEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b14547d05309829?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:43:44+02:00"
+    },
+    {
+      "id": 23377,
+      "name": "Jack & Jones Herren Jjethan Tee Crew Neck 3pk Mp Noos T Shirt, Schwarz, XXL EU",
+      "category": "mode",
+      "price": 13.36,
+      "priceBefore": 34.99,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/31PWgEG8UbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fd397a932034930a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:42:34+02:00"
+    },
     {
       "id": 287846,
       "name": "BonAura® Luftentfeuchter ohne Strom - Raumentfeuchter für Keller, Bad uvm. - 680g Luftentfeuchter Nachfüllpack inklusive - Entfeuchter und Luftentfeuchter Granu",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ce87f23d392aaf9d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:48:14+02:00"
-    },
-    {
-      "id": 63981,
-      "name": "Braun Multigroom All-in-One Series 5, 13-in-1 Trimmer, AIO5565, Schwarz | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 L",
-      "category": "drogerie",
-      "price": 49.99,
-      "priceBefore": 84.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/417jSBvbqqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a497f14efa48dec6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:48:04+02:00"
-    },
-    {
-      "id": 311329,
-      "name": "Messiaen Spielt Messiaen",
-      "category": "medien",
-      "price": 4.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41SmYlll9rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b6bad07535ace11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:48:04+02:00"
-    },
-    {
-      "id": 294599,
-      "name": "Heizlüfter Energiesparend, 2000W, PTC Keramik Heizung,LED-Anzeige,70° Oszillation,12-Stunden-Timer,Extrem Leiser,Eco-Modus",
-      "category": "werkzeug",
-      "price": 39.98,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41E4LzXY0CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/24964581bbb560d7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:47:24+02:00"
-    },
-    {
-      "id": 146281,
-      "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
-      "category": "elektronik",
-      "price": 8.49,
-      "priceBefore": 18.99,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/51nQfFpYlJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83119be2b5bc9811?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:45:49+02:00"
-    },
-    {
-      "id": 301278,
-      "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/512c25icCfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:45:49+02:00"
     }
   ]
 }
