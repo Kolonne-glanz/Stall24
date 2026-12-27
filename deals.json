@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T09:32:22.408327+00:00",
+  "updated_at": "2026-12-27T09:34:33.118975+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 11894,
+      "name": "Grand Theft Auto VI - PlayStation 5 (Code in der Box)",
+      "category": "medien",
+      "price": 78.93,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51v4bQip2IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e164c0dd75174919?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:33:19+02:00"
+    },
     {
       "id": 296247,
       "name": "LINKUP - AVA5 Armour PCIE 5.0 Riser-Kabel | Linkswinkel, Schwarz 15cm | (Gesamtlänge 19cm) RTX5090 RX9070 GPU Bereit, x16 128GB/s Geschwindigkeit, PCIe 4.0 & WR",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/9ae02ae9353040c1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:30:14+02:00"
-    },
-    {
-      "id": 311294,
-      "name": "Baby Weihnachtsoutfit, 2Pcs Rentier Weihnachtsstrampler Baby 12-18 Monate | Neugeborene Rot Weihnachtskostüm Junge Mädchen, Kapuze Strampler und Gestreifter Hos",
-      "category": "mode",
-      "price": 3.99,
-      "priceBefore": 16.99,
-      "discount": 77,
-      "image": "https://m.media-amazon.com/images/I/51FraPHNHEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/05f200262f748119?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:29:39+02:00"
     }
   ]
 }
