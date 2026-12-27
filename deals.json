@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T22:20:39.406598+00:00",
+  "updated_at": "2026-12-27T22:22:24.272947+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312711,
+      "name": "LEGO Technic Ford Mustang GT Auto aus der Tuning-Werkstatt 42236 | Spielzeug ab 10 Jahren, Jungen & Mädchen, anpassbares Spielzeugauto mit Lenkung & 8-Zylinder-",
+      "category": "spielzeug",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51RXVbVjFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8fb590d8812eb054?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:21:14+02:00"
+    },
+    {
+      "id": 204993,
+      "name": "ONLY Damen Mantel ONLFREJA Life Short DB Jacket OTW NOOS 15320983,Mocha Meringue/Detail:MELANGE,M",
+      "category": "mode",
+      "price": 46.33,
+      "priceBefore": 59.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41mwSM5xntL._SL500_.jpg",
+      "url": "https://s.pirat.deals/98ffea976b884a5d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:20:54+02:00"
+    },
     {
       "id": 312709,
       "name": "CRAFTYMELODY 5 Stück Hufeisen Anhänger Messing Zirkonia Anhänger Mit 18 Karat Vergoldeten Hufeisen Anhängern In U Form Zur Schmuckherstellung",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/6ab625f4082ca10f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:46:39+02:00"
-    },
-    {
-      "id": 312591,
-      "name": "adidas Unisex Kinder Terrex Ax4R Mid Rain.Rdy Hiking Traxion Kids Shoes, Cblack/Grefou/Greysix, 33.5 EU",
-      "category": "mode",
-      "price": 55.25,
-      "priceBefore": 85.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/3169m0eGP3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dd5160dcdec87a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:45:14+02:00"
-    },
-    {
-      "id": 299870,
-      "name": "Davidoff Cool Water Duschgel für Damen | Duschgel mit Melone, Maiglöckchen und holzigen Noten, reinigt sanft die Haut und hinterlässt eine frische Duftspur.",
-      "category": "drogerie",
-      "price": 13.0,
-      "priceBefore": 20.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/21WG2mD-TqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6042704d7e8f14df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:44:19+02:00"
     }
   ]
 }
