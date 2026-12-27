@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T15:14:32.904963+00:00",
+  "updated_at": "2026-12-27T15:16:32.373638+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 20392,
+      "name": "Tommy Hilfiger Jewelry Armband für Herren aus Edelstahl - 2790245",
+      "category": "mode",
+      "price": 50.73,
+      "priceBefore": 79.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41abcuzJzbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3119bfc4fcf5b64c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:15:09+02:00"
+    },
     {
       "id": 310573,
       "name": "Biotherm Biocorps Body Scrub, Körperpeeling für jeden Hauttyp, 200ml | Erneuerndes Körperpeeling gegen rauhe Haut, bekämpft effektiv Stumpfheit und Rauheit der ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8a47acc3fb0b2e92?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:12:49+02:00"
-    },
-    {
-      "id": 311896,
-      "name": "Sharkoon Skiller SGP50 Black XXL",
-      "category": "elektronik",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21Zx44Ye+cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:11:29+02:00"
     }
   ]
 }
