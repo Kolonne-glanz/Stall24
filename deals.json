@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T15:02:24.049375+00:00",
+  "updated_at": "2026-12-27T15:04:24.280083+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311996,
+      "name": "SUPERDANT Unterglasur Transferpapier Keramik Abziehbilder für Töpferei | Einfache Anwendung,Reißfestes Stabil Papier,Schwarze Farbe,4 Stück,52×37cm,Großformat F",
+      "category": "haushalt",
+      "price": 6.39,
+      "priceBefore": 7.09,
+      "discount": 10,
+      "image": "https://m.media-amazon.com/images/I/51EyoIs6SQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2663f54548589334?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:03:34+02:00"
+    },
+    {
+      "id": 311995,
+      "name": "Zenacasa Schmutzfangmatte Innen, Fußmatte 40x60 cm Türmatte Mikrofaser | Beige · Teppich Eingangsbereich Innen · Rutschfester TPR-Rücken · Weiche Polyester-Mikr",
+      "category": "haushalt",
+      "price": 12.74,
+      "priceBefore": 22.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/51cGtZ9rmTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3b33fbfac72a968?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:03:14+02:00"
+    },
     {
       "id": 238660,
       "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/271c8ebbe170d2da?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:03:59+02:00"
-    },
-    {
-      "id": 143433,
-      "name": "Severin Milchaufschäumer Stab, kompakter Milchschäumer aus Edelstahl, elektrischer Milchaufschäumer mit Batteriebetrieb und einfacher Handhabung, inkl. 2 Batter",
-      "category": "haushalt",
-      "price": 7.42,
-      "priceBefore": 14.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/31iYZJANy+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/60b80651b302b316?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:03:49+02:00"
-    },
-    {
-      "id": 311089,
-      "name": "XSHOT Insanity Blitz Hammer (48 Darts) von ZURU | 40-Pfeil-Drehlauf, Schnellfeuer-Power, Air Pocket Tech Pfeile, extremer Outdoor-Blaster Fuer Kids & Teens",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51zcoRJ8GKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcd4cd1eedfd20e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:03:14+02:00"
     }
   ]
 }
