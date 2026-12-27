@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:22:23.455992+00:00",
+  "updated_at": "2026-12-27T13:24:39.146491+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 297776,
+      "name": "MoreCore Induktionsschutzmatte Herdabdeckplatte Kochfeld Abdeckung (5 Stk) | Robuste Silikonmatte schützt Induktionskochfelder vor Kratzern, Verschüttungen und ",
+      "category": "haushalt",
+      "price": 29.95,
+      "priceBefore": 41.95,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31NV0Cdu6qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2fb60266ccd5bf1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:23:19+02:00"
+    },
+    {
+      "id": 311819,
+      "name": "s.Oliver Junior Jungen Jeans – Relaxed Fit, Wide Leg, Mid Rise",
+      "category": "mode",
+      "price": 23.31,
+      "priceBefore": 35.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41NsMMsj0eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bad80b95244b235?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:22:44+02:00"
+    },
     {
       "id": 311818,
       "name": "Parker IM Kugelschreiber | Mattschwarz mit Chrom-Zierteilen | mittlere Spitze mit blauer Tinte | Geschenkbox",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/86533ba519dc6c2a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:57:04+02:00"
-    },
-    {
-      "id": 190007,
-      "name": "B.K.Licht - Stehlampe Vintage mit Fußtaster, Lampenschirm aus Stoff, schwenkbar, Leselampe, Deko Wohnzimmer, Lampe, Deckenfluter, Bogenlampe, Standleuchte, Indu",
-      "category": "haushalt",
-      "price": 48.17,
-      "priceBefore": 79.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31S74JlsG7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fb6e05ea00b32dc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:55:44+02:00"
-    },
-    {
-      "id": 311697,
-      "name": "TOM TAILOR Herren Basic T-Shirt mit V-Ausschnitt",
-      "category": "mode",
-      "price": 6.32,
-      "priceBefore": 15.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31gA0FOU1ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6711f376af48d63a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:54:59+02:00"
     }
   ]
 }
