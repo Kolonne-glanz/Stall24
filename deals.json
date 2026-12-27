@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T21:54:22.633113+00:00",
+  "updated_at": "2026-12-27T21:58:22.533090+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312676,
+      "name": "Eichhorn Spiel- und Lauflernwagen, 36 Teile, ab 12 Monaten | Birkenholz, 39 x 25 x 44 cm, Montage in 15 Minuten, Stapel- und Greifspiel",
+      "category": "spielzeug",
+      "price": 15.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41oGzwHadoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a499536636eb278?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:57:14+02:00"
+    },
+    {
+      "id": 312675,
+      "name": "Fisher-Price Coffee-To-Go-Set aus Holz | 15-teiliges Holzspielset, Tassen und Lebensmittel, Rollenspiel für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 11.65,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41-JQs9lstL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2d2367dcebc3d1e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:56:29+02:00"
+    },
+    {
+      "id": 312674,
+      "name": "Grsta Thermosflasche, Trinkflasche 0 5 liter, BPA-Freie, Edelstahl, Doppelwandige Vakuumisolierte, Metall, Auslaufsicher für Camping, Schule, Büros",
+      "category": "haushalt",
+      "price": 6.63,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41tWg4kNhtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/17ed006935bcb1ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:55:44+02:00"
+    },
     {
       "id": 312673,
       "name": "WONGS BEDDING Weihnachts Kuscheldecke 150x200cm Flanell Decke Schneeflocken | Flanell-Mikrofaser Weihnachtsmotiv Schneeflocken Wärmend & Kuschlig Für Sofa & Bet",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e3e6c0c6017007b3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:22:34+02:00"
-    },
-    {
-      "id": 209614,
-      "name": "PUMA Unisex ST Runner v2 Full L Sneaker, Black-Black-White, 45 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Sch",
-      "category": "mode",
-      "price": 30.95,
-      "priceBefore": 59.95,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31XyyNT81fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/725e0817b2b37722?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:21:09+02:00"
-    },
-    {
-      "id": 312555,
-      "name": "naspaluro Ergonomischer Bürostuhl mit Atmungsaktiver Netzbespannung, Schreibtischstuhl mit Verstellbarer Armlehnen, Kopfstütze, Lordosenstütze, Höhenverstellung",
-      "category": "haushalt",
-      "price": 67.98,
-      "priceBefore": 69.98,
-      "discount": 3,
-      "image": "https://m.media-amazon.com/images/I/41R3pqBuGqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3cd463013449b2c3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:20:44+02:00"
-    },
-    {
-      "id": 282389,
-      "name": "Calvin Klein Herren Übergangsjacke Padded Nylon mit Kapuze, Schwarz (Black), L",
-      "category": "mode",
-      "price": 42.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/317H5U7SHoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/45210f06f58bd8bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:20:09+02:00"
     }
   ]
 }
