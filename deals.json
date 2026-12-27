@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T19:12:23.248320+00:00",
+  "updated_at": "2026-12-27T19:14:22.223409+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 290852,
+      "name": "1500 ANSI & Mini Beamer 4K XuanPad Projektor with WiFi Bluetooth | 1080P FHD Unterstützt, Heimkino Video Projector Kompatibel Mit Tv Stick/HDMI/USB/AV/Laptop/iP",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 82.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41e9AQVnekL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ea71b6e712eea67?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:13:39+02:00"
+    },
+    {
+      "id": 309388,
+      "name": "Calvin Klein Damen Cupsole Sneaker Chunky Laceup aus Leder, Beige (Light Cashew/Lapis Blue/Marshmallow), 37",
+      "category": "mode",
+      "price": 33.51,
+      "priceBefore": 129.9,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/21lZLzdfqhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2314e504a14ee634?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:13:04+02:00"
+    },
+    {
+      "id": 39478,
+      "name": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 2 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Lase",
+      "category": "drogerie",
+      "price": 329.99,
+      "priceBefore": 609.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/411CSAjUwtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc4a49264b4317f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:12:59+02:00"
+    },
     {
       "id": 304878,
       "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/b57095b1e31dbb52?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:10:19+02:00"
-    },
-    {
-      "id": 183012,
-      "name": "ZENACROSS Sporthandtuch Fitnessstudio aus Mikrofaser, Reißverschluss Tasche und Magnet | Gym Handtuch Kompakt, rutschfest & Schnelltrocknend | Fitness Handtuch ",
-      "category": "sonstiges",
-      "price": 13.99,
-      "priceBefore": 22.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41mHw-M-GwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4057a2d4ef81672?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:09:49+02:00"
-    },
-    {
-      "id": 312338,
-      "name": "ProGrade Digital microSDXC UHS-II V60 Gold Speicherkarte (256GB) | Lesen bis zu 300 MB/s, Schreiben bis zu 275 MB/s für Schnelle Aufnahmen, Dateiübertragungen u",
-      "category": "elektronik",
-      "price": 182.32,
-      "priceBefore": 243.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41NW6QgM-nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e44992de93ff8c3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:59+02:00"
-    },
-    {
-      "id": 312337,
-      "name": "Salewa Wildfire 2 Gore-Tex® Schuh Damen | Mesh, Gore-TEX, POMOCA Sohle, Switchfit, Kevlar-Netz, 348g, Approach",
-      "category": "mode",
-      "price": 141.91,
-      "priceBefore": 190.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31cMzB-nfRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b0595f9c5a351cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:54+02:00"
     }
   ]
 }
