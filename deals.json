@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T16:44:23.796333+00:00",
+  "updated_at": "2026-12-27T16:46:23.863350+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 267109,
+      "name": "Glangeh Ganzmetall Ultradünne handyhalterung Auto Magnet, [95 LBS starker Vakuum- und Gel-Saugnapf] autohalterung magsafe mit Metallring, 360° verstellbar kfz A",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51TDfSow4mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed57626e4e523d8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:45:14+02:00"
+    },
     {
       "id": 312186,
       "name": "TOM TAILOR Damen Strickpullover aus Baumwolle",
@@ -1428,18 +1440,6 @@
       "discount": 43,
       "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
       "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:45:54+02:00"
-    },
-    {
-      "id": 250182,
-      "name": "Android Tablet 10.1 Zoll, 8000mAh, Gemini KI, Tablet mit Tastatur und Maus | 22GB RAM+128GB ROM(2TB TF), FHD 1280 * 800, Widevine L1, 2.4G+5G WLAN, BT 5.0, Octa",
-      "category": "elektronik",
-      "price": 95.99,
-      "priceBefore": 159.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51PcUDvK28L._SL500_.jpg",
-      "url": "https://s.pirat.deals/09840deb41359eb2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:45:54+02:00"
     }
