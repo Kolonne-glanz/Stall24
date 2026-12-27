@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T03:42:22.143724+00:00",
+  "updated_at": "2026-12-27T03:44:36.540302+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311014,
+      "name": "TOM TAILOR Damen T-Shirt",
+      "category": "mode",
+      "price": 9.66,
+      "priceBefore": 25.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31JlupsTr6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4330860e0f4c63ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:42:39+02:00"
+    },
+    {
+      "id": 311015,
+      "name": "Superfit Weiblich Cooper Lila/Pink 8500",
+      "category": "mode",
+      "price": 22.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21xGAs7RyfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/51d7fa79f3c2148c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:42:39+02:00"
+    },
     {
       "id": 311013,
       "name": "OPUS Shirtbluse Damen Honey Butter, 40",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d2df005638a93c96?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:53:54+02:00"
-    },
-    {
-      "id": 310895,
-      "name": "Novastellara Hoodie Damen Warm Fleece Gefüttert Kapuzenpullover | Warmer Pullover Damen Herbst Winter Elegant Baumwolle mit Sherpa-Futter Gefütterte Fleece Swea",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41KV2NXPOKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88587c0fe2700459?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:51:59+02:00"
-    },
-    {
-      "id": 258675,
-      "name": "Lefant M280 Saugroboter mit Wischfunktion Roller Kantenreinigung, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp Hebbarer & Ausfahrbarer, Echtzeit-Selbstreinigun",
-      "category": "elektronik",
-      "price": 299.98,
-      "priceBefore": 699.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41kcZC37tFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a56b3ea5f241513e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:51:14+02:00"
     }
   ]
 }
