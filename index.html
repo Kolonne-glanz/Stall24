@@ -1150,33 +1150,192 @@
       const name = String(deal.name || "Deal").trim();
       const price = parsePrice(deal.price);
       const discount = Number(deal.discount || 0);
-      const text = `${name}${discount ? ` (-${discount}%)` : ""}${price ? ` für ${price.toFixed(2).replace(".", ",")} €` : ""}`;
+      const code = getDealCode(deal);
+
+      const priceText = price > 0 ? ` für ${price.toFixed(2).replace(".", ",")} €` : "";
+      const discountText = discount > 0 ? ` (-${discount}%)` : "";
+      const codeText = code ? ` | Code: ${code}` : "";
+      const shareText = `STALL24 Deal: ${name}${priceText}${discountText}${codeText}`;
+      const title = `${name}${priceText}${discountText}`;
 
       if (navigator.share) {
         try {
-          await navigator.share({ title: "STALL24 Deal", text, url: shareUrl });
+          await navigator.share({ title, text: shareText, url: shareUrl });
           return;
-        } catch {}
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
       }
-      copyText(`${text} — ${shareUrl}`, "Deal-Link kopiert!");
+
+      await copyText(`${shareText}\n${shareUrl}`, "Deal-Link kopiert!");
     }
 
-    // Hinweis: Zwischen shareDeal und loadLiveDeals war dein Paste abgeschnitten;
-    // falls du getDealKey / applyNewDeals / renderDeals schon in deiner Datei hast, behalte sie dort.
     function getDealKey(deal) {
       return String(deal?.id ?? deal?.url ?? deal?.name ?? "");
     }
 
-    function applyNewDeals(deals, updatedAt) {
-      allDeals = Array.isArray(deals) ? deals : [];
-      knownDealIds = new Set(allDeals.map(getDealKey));
-      if (updatedAt && els.dealsUpdated) {
-        els.dealsUpdated.textContent = `Stand: ${updatedAt}`;
+    function getFilteredSortedDeals() {
+      const minDisc = Number(els.dealMinDiscount.value || 0);
+      const sortMode = els.dealSort.value;
+
+      const filtered = allDeals.filter(d => Number(d.discount || 0) >= minDisc);
+
+      if (sortMode === "discount") {
+        filtered.sort((a, b) => Number(b.discount || 0) - Number(a.discount || 0));
+      } else if (sortMode === "price-asc") {
+        filtered.sort((a, b) => parsePrice(a.price) - parsePrice(b.price));
       }
-      if (typeof renderDeals === "function") {
-        renderDeals();
+      return filtered;
+    }
+
+    function renderLiveDeals() {
+      const filtered = getFilteredSortedDeals();
+      const visible = filtered.slice(0, visibleDealsCount);
+
+      if (filtered.length === 0) {
+        els.liveDealsList.innerHTML = `<p class="deals-empty">Keine Deals mit diesem Mindest-Rabatt gefunden.</p>`;
+        els.loadMoreDealsBtn.hidden = true;
+        return;
+      }
+
+      els.liveDealsList.innerHTML = visible.map((d, idx) => {
+        const safeUrl = applyAffiliateTag(d.url);
+        const safeImage = sanitizeUrl(d.image);
+        const safeName = escapeHtml(d.name || "Deal");
+        const price = parsePrice(d.price);
+        const oldPrice = parsePrice(d.priceBefore);
+        const discount = Number(d.discount || 0);
+        const code = getDealCode(d);
+
+        return `
+          <div class="deal-card">
+            <div class="deal-main">
+              <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
+                ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                <div class="deal-info">
+                  <strong>${safeName}</strong>
+                  <div class="deal-meta">
+                    <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
+                    ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
+                  </div>
+                </div>
+              </a>
+              ${code ? `
+                <div class="deal-code-row">
+                  <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
+                  <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
+                </div>
+              ` : ""}
+            </div>
+            <div class="deal-actions">
+              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
+              <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      els.liveDealsList.querySelectorAll(".deal-copy-code").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.codeIndex);
+          const code = getDealCode(visible[i]);
+          if (code) copyText(code, `Code ${code} kopiert!`);
+        });
+      });
+
+      els.liveDealsList.querySelectorAll(".deal-share").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.dealIndex);
+          const deal = visible[i];
+          if (deal) shareDeal(deal);
+        });
+      });
+
+      const remaining = filtered.length - visible.length;
+      if (remaining > 0) {
+        const nextBatch = Math.min(DEALS_PAGE_SIZE, remaining);
+        els.loadMoreDealsBtn.textContent = `Weitere ${nextBatch} Deals anzeigen (noch ${remaining})`;
+        els.loadMoreDealsBtn.hidden = false;
+      } else {
+        els.loadMoreDealsBtn.hidden = true;
       }
     }
+
+    function applyNewDeals(newDealsList, updatedAt) {
+      allDeals = newDealsList;
+      knownDealIds = new Set(allDeals.map(getDealKey));
+      if (updatedAt) {
+        els.dealsUpdated.textContent = `Stand: ${new Date(updatedAt).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
+      }
+      renderLiveDeals();
+    }
+
+    els.dealSort.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.dealMinDiscount.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.loadMoreDealsBtn.addEventListener("click", () => {
+      visibleDealsCount += DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.newDealsBanner.addEventListener("click", () => {
+      if (pendingNewDeals) {
+        visibleDealsCount = DEALS_PAGE_SIZE;
+        applyNewDeals(pendingNewDeals, pendingUpdatedAt);
+        pendingNewDeals = null;
+      }
+      els.newDealsBanner.classList.remove("show");
+      els.liveDealsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    els.form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      saveState();
+      window.open(buildUrl(), "_blank", "noopener,noreferrer");
+    });
+
+    els.dealsBtn.addEventListener("click", () => {
+      saveState();
+      window.open(buildDealsUrl(), "_blank", "noopener,noreferrer");
+    });
+
+    els.copyBtn.addEventListener("click", async () => {
+      await copyText(buildUrl(), "Link kopiert!");
+    });
+
+    els.resetBtn.addEventListener("click", () => {
+      els.keyword.value = "";
+      els.category.value = "";
+      els.domain.value = "https://www.amazon.de/s";
+      els.minDiscount.value = 50;
+      els.maxDiscount.value = 100;
+      els.minPrice.value = "";
+      els.maxPrice.value = "";
+      els.sort.value = "price-asc-rank";
+      els.prime.checked = false;
+      updateSliderUI();
+      saveState();
+      showToast("Zurückgesetzt");
+    });
 
     async function loadLiveDeals() {
       try {
