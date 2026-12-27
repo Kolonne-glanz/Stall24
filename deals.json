@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T08:56:21.291042+00:00",
+  "updated_at": "2026-12-27T08:58:31.380945+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 55951,
+      "name": "Lindt Schokolade | Vollmilch Tafel, 100g, Geschenk | Vollmilch Schokolade, zum Teilen & Verschenken, mild & extra cremig, Genussmomente, Klassiker, zartschmelze",
+      "category": "lebensmittel",
+      "price": 2.19,
+      "priceBefore": 3.85,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/4160NfgJerL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed17b078c7c99abd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:57:49+02:00"
+    },
+    {
+      "id": 311342,
+      "name": "adidas Unisex Kinder Tiro 26 League Windbreaker Kids Coat, team yellow/black, 9-10 Years",
+      "category": "sonstiges",
+      "price": 11.52,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41QpQfQvJIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27836a4ad1aff7e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:56:44+02:00"
+    },
     {
       "id": 29993,
       "name": "Power Bank 27000mAh, Ultra Kompakte Powerbank Schnellladen mit 3-in-1 Kabel | Externer Akku mit LED Display für Reisen und Alltag, 3 Ports für iPhone 18/17/16 S",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/ca26b1d6c51c8004?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:55:29+02:00"
-    },
-    {
-      "id": 298444,
-      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
-      "category": "drogerie",
-      "price": 19.38,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:55:19+02:00"
-    },
-    {
-      "id": 311222,
-      "name": "10er LED Kerzen Teelichter Wiederaufladbar mit Ladestation Fernbedienung | Dimmbar Teelichter mit 4 Lichtmodi und Timer, 2.5 Std. Ladezeit, 60-160 Std. Laufzeit",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 35.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/51E+JtNHTIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0066cf0f5a266496?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:54:49+02:00"
     }
   ]
 }
