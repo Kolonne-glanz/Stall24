@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T08:31:05.442533+00:00",
+  "updated_at": "2026-12-27T08:32:29.493923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311298,
+      "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
+      "category": "spielzeug",
+      "price": 12.49,
+      "priceBefore": 21.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51++DpcSyiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/487cc5511340e2e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:32:19+02:00"
+    },
     {
       "id": 9560,
       "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
@@ -1428,18 +1440,6 @@
       "discount": 70,
       "image": "https://m.media-amazon.com/images/I/31kGvYvasKL._SL500_.jpg",
       "url": "https://s.pirat.deals/da4bcfc3f5a6db18?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:30:09+02:00"
-    },
-    {
-      "id": 311179,
-      "name": "PAW PATROL: Der Dino Film Dino Abenteuer Figuren 6er-Pack, ab 3 Jahre | Set aus Ryder, Dino Timmy, Rex, Marshall, Chase, Skye | Bewegliche Arme, Beine, Köpfe | ",
-      "category": "spielzeug",
-      "price": 13.97,
-      "priceBefore": 24.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/4142Z1T1HeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:30:09+02:00"
     }
