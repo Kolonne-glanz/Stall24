@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T08:36:25.379299+00:00",
+  "updated_at": "2026-12-27T08:38:22.448286+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311311,
+      "name": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
+      "category": "sonstiges",
+      "price": 67.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41iFJpFUQZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e8a18027f43c230?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:38:19+02:00"
+    },
+    {
+      "id": 311310,
+      "name": "Jean & Len Silky & Rich Treatment Cardamom & Tonka, vegan, 75 ml | Reichhaltige Handcreme für weiche Hände, ohne Parabene & Silikone",
+      "category": "drogerie",
+      "price": 4.49,
+      "priceBefore": 6.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/310UwErSOvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f5071dd597d8e9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:37:44+02:00"
+    },
+    {
+      "id": 262322,
+      "name": "Deals of The Day, Warme Winterjacke Damen Mantel Lose Langarm-Pulli Frauen Mit Kapuzen Übergröße Lange Jacke Solide Trendig Eleganter Büromantel Lässiger Older ",
+      "category": "mode",
+      "price": 7.79,
+      "priceBefore": 22.32,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41deby-sImL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96c259140bd18450?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:36:59+02:00"
+    },
+    {
+      "id": 311308,
+      "name": "Vila Vipapaya L/S Bomber Jacket - Noos",
+      "category": "mode",
+      "price": 30.58,
+      "priceBefore": 44.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31Rc0UbRUbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b674d51d97dbe14c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:36:54+02:00"
+    },
+    {
+      "id": 5650,
+      "name": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten Farben, mit Kreissäge-Spielzeug, Werkzeug und Stempel, kreatives für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 10.99,
+      "priceBefore": 21.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41PXUI9WESL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f39d11c21701443?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:36:49+02:00"
+    },
+    {
+      "id": 310417,
+      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
+      "category": "mode",
+      "price": 4.49,
+      "priceBefore": 7.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:36:49+02:00"
+    },
     {
       "id": 153605,
       "name": "Sommerurlaub Must Have, Tages Deal, Parka Damen Übergangsjacke Schwarz Frauen Wollknopf Winter Plus Mantel Cushions Jacke Mit Kapuze Lose Größe Jacke Für Frauen",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/586330fb7770e209?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:39:59+02:00"
-    },
-    {
-      "id": 311191,
-      "name": "adidas Damen Essentials 3-Stripes Lifestyle Woven Parachute Pants, Black/White, M",
-      "category": "sonstiges",
-      "price": 37.94,
-      "priceBefore": 50.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/316mjnIhYCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f6711876d371adb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:39:49+02:00"
-    },
-    {
-      "id": 311190,
-      "name": "Owlet Dream Duo – Smartes Babyphone mit App | Dusty Rose | Sensorbasierte Babyüberwachung mit Dream Sock®, 2K HD Kamera, Schlaftracking & Echtzeit-Benachrichtig",
-      "category": "baby",
-      "price": 289.0,
-      "priceBefore": 379.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41KdokY4vaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5030f42d8ed20da3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:39:34+02:00"
-    },
-    {
-      "id": 307830,
-      "name": "Gillette Labs Body & Intimate Rasierer, Intimrasierer Mann, Schwarz | Körperrasierer Herren, Schutz Vor Eingewachsenen Haaren Und Irritationen, Inkl. Handstück,",
-      "category": "drogerie",
-      "price": 26.03,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51+1IFeFHcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b3839a65dbbf0f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:39:19+02:00"
-    },
-    {
-      "id": 293485,
-      "name": "Hasbro Games - Junior Collection",
-      "category": "medien",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51U1rPWmY-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d43287583fa4e0af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:39:04+02:00"
-    },
-    {
-      "id": 311187,
-      "name": "MaxMiuly Kaffeebereiter French Press 0,35 Liter Klein Kaffeezubereiter Doppelwandig Edelstahl Französische Kaffeepresse inikl. Ersatzfilter 350ml, 2 Tassen, Sch",
-      "category": "haushalt",
-      "price": 20.72,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/315nj3q+swL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e47bfc426843440?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:38:59+02:00"
-    },
-    {
-      "id": 137001,
-      "name": "Skechers Damen Uno Golden Air Sneaker, Schwarz Durabuck/Mesh-Besatz, 39.5 EU",
-      "category": "mode",
-      "price": 58.9,
-      "priceBefore": 89.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31-MuPlhaAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4b9cde4419660d5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:36:54+02:00"
     }
   ]
 }
