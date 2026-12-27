@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:40:38.931332+00:00",
+  "updated_at": "2026-12-27T13:42:23.253401+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311843,
+      "name": "HoYLluDLL 120W Soundbar für TV Geräte mit Subwoofer, 2.1CH Surround Sound | 2026 Neu 2-in-1 Split Lautsprecher für Fernseher, 3 EQ Modi & Deep Bass&VoiceMX, 5,9",
+      "category": "elektronik",
+      "price": 79.99,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51tVqIeix0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/31eee798b8cd1844?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:41:29+02:00"
+    },
+    {
+      "id": 7159,
+      "name": "Amazon Echo Show 15 (neueste Generation), 15,6-Zoll-Full-HD-Smart-Display | Familien-Organisationszentrale, Integriertes Fire TV, Alexa-Sprachfernbedienung, Kra",
+      "category": "elektronik",
+      "price": 219.99,
+      "priceBefore": 379.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/21W9uJYR2hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f284519bcfdb103?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:41:24+02:00"
+    },
     {
       "id": 74946,
       "name": "adidas Unisex Baseball Lightweights Metal Hat, Black, M-L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/a3c0cdda3b190a0d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:10:39+02:00"
-    },
-    {
-      "id": 182996,
-      "name": "Peasur Warmweiß Solarlampen für außen mit bewegungsmelder [3 Stück], 168 Led Strahler mit Bewegungsmelder Außen 3 Modi, IP65 Wasserdichte Bewegungsmelder Aussen",
-      "category": "haushalt",
-      "price": 16.98,
-      "priceBefore": 26.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41RTDp9MLcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba72f5f150dd3822?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:09:54+02:00"
-    },
-    {
-      "id": 311722,
-      "name": "NARYVORA 4 Stück Winterschutz Pflanzen Außen, 60x80cm Pflanzenschutz Winter | Atmungsaktiv 80g/m² Wintervlies für Pflanzen Frostschutz, Kübelpflanzensack mit Re",
-      "category": "garten",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41xra0xUJaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffc55933e9dbcac6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:09:19+02:00"
     }
   ]
 }
