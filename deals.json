@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T16:34:38.079952+00:00",
+  "updated_at": "2026-12-27T16:36:22.337463+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 224249,
+      "name": "Krups KH442D Control Line Premium Toaster, Edelstahl, 2 kurze Schlitze für 2 Scheiben, Brötchenaufsatz, 6 Bräunungsgrade, 850 W, 23.6 x 32.4 x 20.2 cm, Silber/ ",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 61.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41tCvSvh6KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e30d5bb4111350e5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:36:09+02:00"
+    },
+    {
+      "id": 312175,
+      "name": "dreame Mega Pro 409 L Kühlschrank mit SpaceBoost Mega-Kapazität, schlankem Design, schneller und gleichmäßiger Kühlung, FreshFlex Multi-Modus-Zone, AeroFresh Re",
+      "category": "haushalt",
+      "price": 399.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21R-8We+vgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d05f471c664d85a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:36:04+02:00"
+    },
+    {
+      "id": 312174,
+      "name": "DWDVBL 40cm Deckenventilator Mit Beleuchtung 48W 220V Dimmbare Deckenleuchte Mit Fernbedienung Und APP 6 Geschwindigkeiten Lampe Mit Ventilator Timer Schlafzimm",
+      "category": "haushalt",
+      "price": 62.99,
+      "priceBefore": 89.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51Fcc46K6RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f22a640ce3d10ebc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:35:49+02:00"
+    },
+    {
+      "id": 235182,
+      "name": "benuta Basic Kunstfell-Teppich Furry - Taupe 160x230 cm - Weicher Wohnzimmerteppich - Anti-Rutsch-Rückseite - Waschbar - Für Fußbodenheizung geeignet",
+      "category": "haushalt",
+      "price": 64.4,
+      "priceBefore": 159.0,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/4189-rRJoJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0663c8d771ab86e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:35:19+02:00"
+    },
+    {
+      "id": 15767,
+      "name": "PETKIT Pura Max 2 Selbstreinigende Katzentoilette, 76L Katzenklo Selbstreinigend,xSecure,Geruchsbeseitigung,App-Steuerung,Große Fassungsvermögen,Automatisches K",
+      "category": "sonstiges",
+      "price": 459.99,
+      "priceBefore": 599.0,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/414fu9ls+NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8fbbdf0672457a99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:35:09+02:00"
+    },
+    {
+      "id": 312171,
+      "name": "K-Swiss Herren Arvee 1.5 Sneaker, WHT/NVY/GRYVLT/Split, 43 EU",
+      "category": "mode",
+      "price": 69.99,
+      "priceBefore": 99.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31AHD7EVtAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f626c6a396ea15e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:34:54+02:00"
+    },
+    {
+      "id": 312170,
+      "name": "ONLY Onlpower Mid Pushup Dest Skinny DNM",
+      "category": "mode",
+      "price": 13.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31d2CH0DADL._SL500_.jpg",
+      "url": "https://s.pirat.deals/193f5fa5521f3eb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:34:44+02:00"
+    },
     {
       "id": 87045,
       "name": "DJI Osmo 360 Standard Combo, 360 Grad Kamera | 1-Zoll 360° Aufnahmen, Natives 8K 360° Video, Action-Kamera, 4K/120fps & 170° Boost Video, 120MP 360° Foto",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/a083c0491cba7000?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:40:44+02:00"
-    },
-    {
-      "id": 89064,
-      "name": "GTV G-TECH LED Lampe A60 E27 9,5W 900lm 6500K Tageslichtweiß 230V 200° Glühbirne Birnenform Energiesparlampe",
-      "category": "haushalt",
-      "price": 0.58,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21VOrlFOiDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88a9f91204d8b3df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:40:34+02:00"
-    },
-    {
-      "id": 21004,
-      "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
-      "category": "haushalt",
-      "price": 111.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41AINGe9PKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29e124b6d5b1cb37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:40:34+02:00"
-    },
-    {
-      "id": 147740,
-      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
-      "category": "drogerie",
-      "price": 243.79,
-      "priceBefore": 409.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/51PEbeNgcxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2ebe343d0d540f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:39:09+02:00"
-    },
-    {
-      "id": 312053,
-      "name": "Tommy Hilfiger Herren Brand Love RWB Graphic Tee Mw0mw44875 S/S T-Shirt, Weiß (Weiß), S",
-      "category": "mode",
-      "price": 18.68,
-      "priceBefore": 39.9,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/311KiRQ-XFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b020060704a6d3b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:38:29+02:00"
-    },
-    {
-      "id": 137481,
-      "name": "Soehnle Digitale Küchenwaage Roma Silver, bis 5 kg Tragkraft | Haushaltswaage mit abnehmbarem Wiegeteller aus Sicherheitsglas, Backwaage mit großer LCD-Anzeige,",
-      "category": "haushalt",
-      "price": 14.55,
-      "priceBefore": 25.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31RGM1pzrlS._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa0a72d9f1fef3f7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:38:19+02:00"
-    },
-    {
-      "id": 312051,
-      "name": "Technaxx KFZ Wechselrichter 12V auf 230V 600W, Inverter, TÜV geprüft TE19 | 1200W Spitzenleistung, 2 Schuko-Steckdosen und 2 USB-Anschlüsse (5V/3,1A), ideal für",
-      "category": "elektronik",
-      "price": 44.98,
-      "priceBefore": 74.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41C9TMMgGvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef86159658a699dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:37:49+02:00"
-    },
-    {
-      "id": 289006,
-      "name": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel | 45W Powerbank Schnellladung Externe Handyakkus,Flugzeug Geeignet,Reise Gadgets für iPho",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 107.1,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/31jyYtD3M2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:36:49+02:00"
     }
   ]
 }
