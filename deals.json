@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T00:12:22.213402+00:00",
+  "updated_at": "2026-12-27T00:14:25.691429+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310913,
+      "name": "Adidas Unisex Everyset Shoes, Dark Blue/Cloud White/Lucid Blue, 38 EU",
+      "category": "mode",
+      "price": 26.33,
+      "priceBefore": 90.0,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/31a3YAvDr-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1fcba2adbaf68018?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:14:09+02:00"
+    },
+    {
+      "id": 310912,
+      "name": "Jack Wolfskin Herren Cold Camp Coat M, Dark Navy, XL EU | Wasserdicht, atmungsaktiv, wärmend – Männer Wintermantel",
+      "category": "sonstiges",
+      "price": 199.0,
+      "priceBefore": 250.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31yfzPvJEgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c16fb1365c7010fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:13:59+02:00"
+    },
+    {
+      "id": 310910,
+      "name": "JERSEY TROUSERS",
+      "category": "mode",
+      "price": 40.53,
+      "priceBefore": 129.95,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31bnk3EEcEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e096e1d264b9d2fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:12:49+02:00"
+    },
+    {
+      "id": 310911,
+      "name": "adidas Herren Trunk (5 Pack) - Active Flex Cotton - Boxershorts | Bequeme Unterwäsche",
+      "category": "mode",
+      "price": 36.25,
+      "priceBefore": 54.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31c3qK2Tl5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b76232929e181cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:12:49+02:00"
+    },
     {
       "id": 310909,
       "name": "DiMarzio HSS Verkabelung für Stratocaster E-Gitarre | Verlötetes, einbaufertiges Set mit Potis, Buchse, Kondensatoren, Schalter (GW2113)",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/0322d266a881d207?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:54:59+02:00"
-    },
-    {
-      "id": 115157,
-      "name": "Schwarzkopf Professional OSiS Flexwax Haarstyling Wachs Umformbare Creme Haarwachs Haftung Textur Natürlicher Glanz Starker Halt 85 ml",
-      "category": "drogerie",
-      "price": 9.1,
-      "priceBefore": 19.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31vxzt3yciL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f1eacca15bfa820?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:53:29+02:00"
-    },
-    {
-      "id": 310792,
-      "name": "Replay Herren Jeans Anbass Slim-Fit mit Comfort Stretch, Dark Grey 096 (Grau), 31W / 30L",
-      "category": "mode",
-      "price": 74.95,
-      "priceBefore": 99.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31-boEqWMrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1001a607e3aee2f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:51:09+02:00"
-    },
-    {
-      "id": 310791,
-      "name": "Geox Junior Boy J Perth Boy Sneakers Black 39_EU",
-      "category": "mode",
-      "price": 33.99,
-      "priceBefore": 59.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41TzMLpTY+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/573ebaa9e9844556?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:50:29+02:00"
-    },
-    {
-      "id": 310790,
-      "name": "BOSS Paddy Structure 10280616 01",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 99.95,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/21Zuz-MtsUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/34d3e0fce41d61d5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:47:09+02:00"
     }
   ]
 }
