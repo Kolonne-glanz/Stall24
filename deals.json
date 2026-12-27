@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T00:56:22.872339+00:00",
+  "updated_at": "2026-12-27T00:58:24.059092+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310937,
+      "name": "BAUBECK Sägeblatt 305x30 3mm Zuschnitt in Holz & Alu, 48 Zähne für Kappägen, wie Metabo KGS 305 M, Bosch GCM 12 GDL/SDE kompatibel, Kreissägeblatt 305, Kappsäge",
+      "category": "elektronik",
+      "price": 29.0,
+      "priceBefore": 42.9,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/51EPVDuZUmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc4f9a2cf1cb4b21?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:57:49+02:00"
+    },
+    {
+      "id": 249578,
+      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), M",
+      "category": "mode",
+      "price": 109.0,
+      "priceBefore": 299.9,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f7f1e955e951c8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:57:24+02:00"
+    },
+    {
+      "id": 34575,
+      "name": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, et",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 47.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30a59690252b4940?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:56:54+02:00"
+    },
+    {
+      "id": 310934,
+      "name": "Tommy Hilfiger Herren Jeans Hose Straight Dover Tate Regular Fit, Blau (Tate Rinse), 33W/36L",
+      "category": "mode",
+      "price": 30.09,
+      "priceBefore": 99.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31YVxovxOEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18411df795806768?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:56:39+02:00"
+    },
     {
       "id": 310933,
       "name": "upHere ARGB Grafikkarten Halter GPU Aerospace 5V 3Pin Aluminium Grafikkarten Halterung（GH03ARGB）",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/154c05f2e101f7b8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:10:14+02:00"
-    },
-    {
-      "id": 253020,
-      "name": "Superfit Breeze Unisex Kinder Lauflernschuhe , Lila Rosa 8510 1, 23 EU | Weite M IV (mittel), 2 Klettverschlüsse, Obermaterial Nubukleder, Futter Leder, Wechsel",
-      "category": "mode",
-      "price": 38.95,
-      "priceBefore": 64.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21-IYsEeVnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7038b4fff83e49f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:09:54+02:00"
-    },
-    {
-      "id": 310816,
-      "name": "Echoes of Aincrad - Sword Art Online",
-      "category": "medien",
-      "price": 36.99,
-      "priceBefore": 69.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51EsMhj5MZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1a67a9b315d1f37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:09:49+02:00"
-    },
-    {
-      "id": 310681,
-      "name": "DAVID ARCHY Herren-Thermo-Unterwäsche-Set, Lange Unterhosen und langärmlige Oberteile, Ski-Winter-Unterwäsche zum Skifahren und Wandern, Thermo-gefütterte Unter",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31dX1jnEnIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e670cddd757ece4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:09:04+02:00"
-    },
-    {
-      "id": 232909,
-      "name": "Under Armour Herren UA Blitzing Low Stretch Fit Cap Schwarz M-L",
-      "category": "sonstiges",
-      "price": 12.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31yhqV37uqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/41deb076fad947cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:06:49+02:00"
     }
   ]
 }
