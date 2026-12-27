@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T14:58:21.330480+00:00",
+  "updated_at": "2026-12-27T15:01:00.480773+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 290642,
+      "name": "BOSS Tempesto",
+      "category": "mode",
+      "price": 53.95,
+      "priceBefore": 79.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/219eK84R82L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d367202acf9434bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:59:24+02:00"
+    },
     {
       "id": 249205,
       "name": "Cecotec Akkuschrauber PowerGyro 3500 Angle Set, 4 V, 6 Nm, 1500 mAh, LED | 90°-Winkelaufsatz, 200 U/min, 1/4-Zoll-Bithalter 6,35 mm Sechskant, 10 Bits, Koffer, ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:02:19+02:00"
-    },
-    {
-      "id": 33110,
-      "name": "Wella Professionals INVIGO NUTRI ENRICH Shampoo (500ml) | Feuchtigkeitsspendendes Tiefenreinigungsshampoo für strapaziertes Haar – Intensivpflege",
-      "category": "drogerie",
-      "price": 11.25,
-      "priceBefore": 23.2,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41qA0NHkCOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c64b05bfc3275bb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:01:39+02:00"
     }
   ]
 }
