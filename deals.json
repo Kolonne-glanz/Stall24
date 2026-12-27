@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:34:22.842162+00:00",
+  "updated_at": "2026-12-27T13:36:32.381107+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311837,
+      "name": "SHEBA Adult Selection Huhn Katzennassfutter in Sauce 22 x 85 g | 100% hochwertige Zutaten, Huhn, Nahrung für Erwachsene Katzen, Hauptfutter, ohne künstliche Kon",
+      "category": "sonstiges",
+      "price": 9.9,
+      "priceBefore": 14.0,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41IavvLmUaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/95837ac19b85f802?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:35:29+02:00"
+    },
+    {
+      "id": 311836,
+      "name": "Crocs Peanuts Classic Clog, Mehrfarbig, Kleinkind, EU 19-20 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu r",
+      "category": "mode",
+      "price": 17.92,
+      "priceBefore": 49.99,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/31k0OfjJz7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f56bc0650fee5ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:35:19+02:00"
+    },
+    {
+      "id": 311835,
+      "name": "Welsauber Nasssauger Polsterreiniger Gerät, Waschsauger und Teppichreiniger | Kompakter Textilreiniger mit 1,8 L Wassertank und 18 kPa Saugkraft für Teppiche, P",
+      "category": "haushalt",
+      "price": 61.74,
+      "priceBefore": 99.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41iJb+DLB7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2604abf0650af56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:34:49+02:00"
+    },
     {
       "id": 101743,
       "name": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3df8a725412c3ece?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:07:39+02:00"
-    },
-    {
-      "id": 275951,
-      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
-      "category": "baby",
-      "price": 136.48,
-      "priceBefore": 299.0,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:06:04+02:00"
-    },
-    {
-      "id": 311716,
-      "name": "GUESS HWSA6995280TPG VIKKY TOTE Women TAUPE LOGO Size One Size",
-      "category": "mode",
-      "price": 45.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41o1mrIBWVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d2fbdb6d92f1b8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:05:49+02:00"
-    },
-    {
-      "id": 282033,
-      "name": "Deconovo Vorhang Transparent Gardinen Transparent Ösenvorhang Weiß | 2er Set, H180 x B140 cm,gardinen Weiss halbtransparent, Vorhang durchsichtig, Schlafzimmer ",
-      "category": "haushalt",
-      "price": 13.2,
-      "priceBefore": 22.49,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41Z-U3fd99L._SL500_.jpg",
-      "url": "https://s.pirat.deals/617e766af09c0ef9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:05:29+02:00"
     }
   ]
 }
