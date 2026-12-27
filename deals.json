@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:10:42.345707+00:00",
+  "updated_at": "2026-12-27T21:12:24.804082+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312626,
+      "name": "Raclette Set für 8 Personen - Grill oval - Crepes Funktion - Tischgrill inkl. Pfännchen & Schaber mit Grillplatte - (RUND)",
+      "category": "haushalt",
+      "price": 39.95,
+      "priceBefore": 59.42,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51N+0495tRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e5bbb0af1005cab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:12:09+02:00"
+    },
+    {
+      "id": 312625,
+      "name": "Twinzen Spannbettlaken 90x200cm/ 90x190cm, 25cm große Mütze, Aqua | Weiche Mikrofaser・Pflegeleicht & schnelltrocknend・Oeko-Tex Zertifiziert・Steghöhe 25 cm・Strap",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/416b8Pf6IDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/862527a37cf5f217?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:11:19+02:00"
+    },
     {
       "id": 312624,
       "name": "Tees",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/29e124b6d5b1cb37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:46:44+02:00"
-    },
-    {
-      "id": 6009,
-      "name": "Amazon Fire TV Stick HD (neueste Generation) | Starte Streaming mit schnellem HD, Mühelose Einrichtung, Free- und Live-TV, Finde Serien schneller mit Alexa+",
-      "category": "elektronik",
-      "price": 21.99,
-      "priceBefore": 64.99,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/404cd2f78a715b41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:44:19+02:00"
-    },
-    {
-      "id": 312380,
-      "name": "JACK & JONES JJEMULTI BODYWARMER COLLAR PS",
-      "category": "mode",
-      "price": 32.99,
-      "priceBefore": 59.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31VTQPBUREL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d706e738da574a26?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:44:19+02:00"
     }
   ]
 }
