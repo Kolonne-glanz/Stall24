@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T11:58:22.835048+00:00",
+  "updated_at": "2026-12-27T12:01:05.027144+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 303673,
+      "name": "VATAN Automatik Gürtel Herren, Ratsche Ledergürtel 35mm Breit | Herrengürtel mit Verstellbarer Schnalle, Passend Zuschneidbar, Ohne Löcher, Business Anzüge, Ges",
+      "category": "mode",
+      "price": 12.34,
+      "priceBefore": 29.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41HyMOaL6OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/052119b8d9978336?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:00:54+02:00"
+    },
+    {
+      "id": 311708,
+      "name": "Ralph Lauren Ralph's Club Eau de Toilette, holziger Herrenduft, 50 ml | Fruchtiges Männerparfüm mit Grapefruit, Lavandin und Patchouli, nachfüllbarer Duft mit l",
+      "category": "drogerie",
+      "price": 55.99,
+      "priceBefore": 99.0,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31Qi+wszsnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0ce0abbcdcc2caa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:00:14+02:00"
+    },
+    {
+      "id": 160769,
+      "name": "Cecotec Saugroboter mit Wischfunktion Conga M10 Advance Aqua Pro, 3000 Pa | 2000-mAh-Akku, Gyroskop-Navigation, 150 Minuten Laufzeit, 8 cm flaches Design, App-S",
+      "category": "haushalt",
+      "price": 68.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51T1YzeHYrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac4e0510886fada0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:59:29+02:00"
+    },
+    {
+      "id": 68082,
+      "name": "Poke Art Bastelset Kinder, Prinzessin Basteln Spielzeug für mädchen 4-8 | DIY Klassische Prinzessinnen Spielzeug, Basteln Mädchen 4-8 Jahre, Geschenk Mädchen, G",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 19.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/61J3fSFmFNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f4252f0c48dfc9e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:59:14+02:00"
+    },
     {
       "id": 311705,
       "name": "Tommy Hilfiger Damen Schlüsselanhänger Charms Script mit Branding, Rot (Primary Red), Einheitsgröße",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/00c8ed28a53d0f0f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:00:04+02:00"
-    },
-    {
-      "id": 311589,
-      "name": "Get Trend Bluey Haarklammern Mädchen, 28-teiliges Haarschmuck Kinder Set | Haarreifen, Scrunchies, Claw Clips, Armband, Ring und Halskette, Haarstyling Geschenk",
-      "category": "spielzeug",
-      "price": 10.39,
-      "priceBefore": 17.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/51G0V2Tu38L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4eafafecb02e1107?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:58:39+02:00"
-    },
-    {
-      "id": 138697,
-      "name": "CHERRY MW 2310 2.0, Kabellose Optische Maus, Beidhändig Nutzbar, Schwarz | Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Plug & Play, 10 m Reichweite, 6",
-      "category": "elektronik",
-      "price": 14.99,
-      "priceBefore": 25.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31AQ9llKlbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c08ffa6125b65859?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:57:54+02:00"
-    },
-    {
-      "id": 254616,
-      "name": "Automatischer Lockenstab mit Kabel, 12 Temperaturstufen, LED-Display | Timer-Signalton, PTC-Heizung, automatische Abschaltung nach 30 Min., ideal für Anfänger",
-      "category": "drogerie",
-      "price": 34.19,
-      "priceBefore": 59.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21pNqOKrA9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b7e7c68ede59154?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:57:09+02:00"
-    },
-    {
-      "id": 301278,
-      "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/512c25icCfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:56:19+02:00"
     }
   ]
 }
