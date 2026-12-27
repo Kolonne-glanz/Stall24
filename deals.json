@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T17:20:52.790622+00:00",
+  "updated_at": "2026-12-27T17:22:25.899978+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 288582,
+      "name": "EMS Fußmassagegerät, Elektrische Fußmassageräte, 3D Fussmassagegerät mit Display, 6 Massagemodi, 15 Intensitätsstufen, 15-Minuten-Timer, Kabellose Fernbedienung",
+      "category": "drogerie",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41iH0PgdBSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6158eefc37d2507?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:22:19+02:00"
+    },
+    {
+      "id": 312253,
+      "name": "STABILO - Pastellkreidestift - CarbOthello | ARTY+, 60er Metalletui",
+      "category": "haushalt",
+      "price": 91.62,
+      "priceBefore": 159.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/61rhChs2gbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0abadf3d8e7f0281?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:22:14+02:00"
+    },
+    {
+      "id": 312252,
+      "name": "PLAYMOBIL | My Life | Orthopädie | Liebevolle Behandlung von Patient:innen | Zu über 80 % aus recycelten und biobasierten Materialien | Detailreiches Spielzeug ",
+      "category": "spielzeug",
+      "price": 15.79,
+      "priceBefore": 24.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51gHgKjoaCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e2d53de3d97e9df3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:22:04+02:00"
+    },
+    {
+      "id": 312251,
+      "name": "Schott NYC Herren Lc1259 Jacke, Schwarz (Black 90), XXL",
+      "category": "mode",
+      "price": 533.95,
+      "priceBefore": 979.95,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/3154DqbmbwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9b1e18c4634e15dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:21:19+02:00"
+    },
+    {
+      "id": 305850,
+      "name": "Skechers Herren Slade Caster Slip-InTurnschuhe, Black Knitted Mesh / Synthetic, 47.5 EU",
+      "category": "mode",
+      "price": 48.31,
+      "priceBefore": 84.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41SBTUPNZtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9ac3972134d180e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:21:14+02:00"
+    },
     {
       "id": 622,
       "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/797a7018fd6da06d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:10:34+02:00"
-    },
-    {
-      "id": 192607,
-      "name": "Selfie Stick & Handy Stativ bis 170cm 3-in-1 für Smartphone | mit Bluetooth-Fernauslöser, leichtes Handystativ für Reise und Alltag",
-      "category": "elektronik",
-      "price": 7.99,
-      "priceBefore": 19.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41NaG-NTqRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/424fc88174887df3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:10:24+02:00"
-    },
-    {
-      "id": 252212,
-      "name": "Fitabok Energiesparender Heizlüfter - 2000W Leiser PTC Keramik Heizlüfter mit 3 Modi, Fernbedienung & 12h Timer, Klein Elektrische Heizung mit ECO Modus, 70° Os",
-      "category": "werkzeug",
-      "price": 52.99,
-      "priceBefore": 89.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41JVKw0bj1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/757e5beae67030dd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:09:54+02:00"
-    },
-    {
-      "id": 309338,
-      "name": "Gesichtsmaske 102 Stück, Tuchmasken Set mit 17 Typen, Geschenk für Frauen | Feuchtigkeitsspendende Gesichtsmasken mit 17 Frucht & Pflanzenextrakten, Geschenk fü",
-      "category": "drogerie",
-      "price": 17.09,
-      "priceBefore": 29.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51IpCTwHlAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:09:49+02:00"
-    },
-    {
-      "id": 312131,
-      "name": "WORX WG330E.9 Akku-Astschere 20V, 25mm Schnitttiefe, ohne Akku & Ladegerät | Bürstenloser Motor, Müheloses Schneiden durch elektrischen Antrieb, Leicht und komp",
-      "category": "werkzeug",
-      "price": 49.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xlOw8Ao3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ffbb76fa0598c08?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:09:04+02:00"
-    },
-    {
-      "id": 312130,
-      "name": "Aigle Fleecejacke für Kinder, Mädchen und Jungen | Warm und Bequem, Stehkragen, Leicht, Weiche Fleece für Aktivitäten im Freien, Unisex",
-      "category": "mode",
-      "price": 9.15,
-      "priceBefore": 45.0,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/21kwNSb1kqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10b257ae2e91ed23?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:08:29+02:00"
     }
   ]
 }
