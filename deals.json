@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T23:02:23.996596+00:00",
+  "updated_at": "2026-12-27T23:04:29.923742+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312765,
+      "name": "Superfit Mädchen Bonny 0-800283 Hausschuhe, Blau Pink 8800, 34 EU",
+      "category": "mode",
+      "price": 16.54,
+      "priceBefore": 27.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31W63qxS9hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfcf9ba5a3b8acf4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:03:19+02:00"
+    },
+    {
+      "id": 312764,
+      "name": "Crocs Unisex Kinder Crocband Clog Kids Clog, Bright Cobalt/Charcoal, 19/20 EU",
+      "category": "mode",
+      "price": 18.07,
+      "priceBefore": 31.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41a2kUz+ipL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef10b6547c25ed8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:02:54+02:00"
+    },
+    {
+      "id": 200939,
+      "name": "Paco Home Hochflor Teppich Wohnzimmer rutschfest Fellteppich Shaggy Flauschig Weich Modern Kunstfell Fell Imitat Einfarbig, Grösse:80x150 cm, Farbe:Grau",
+      "category": "haushalt",
+      "price": 11.96,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51Qm9tJnV8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/842cfc97057790e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:02:29+02:00"
+    },
     {
       "id": 306374,
       "name": "GLOTRENDS PCIe 5.0 GPU-Halterung zur vertikalen Montage für 2-Slot-GPU, RTX 5090(Ti)/RX 9070(XT) bereit, belegt 7-Slot-Blende, inkl. 180 mm PCIe 5.0-Riser-Kabel",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/8d5de0678c6fe8ae?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:28:19+02:00"
-    },
-    {
-      "id": 312645,
-      "name": "Cindeyar Herren Hosen Slim Fit Casual Jogger Sporthose Freizeithose Cargo Chino Jeans Hose",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 36.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31QM3luCQtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b031a65ed2c38074?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:27:59+02:00"
-    },
-    {
-      "id": 299143,
-      "name": "Tefal Jamie Oliver Classic Cook Bratpfanne 28 cm, inkl. Pfannenschoner, antihaftbeschichtete Keramikoberfläche, Thermo-Signal, für alle Herdarten, Edelstahl, H8",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31KR5QUYByL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c4c41201e14fc9b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:27:54+02:00"
-    },
-    {
-      "id": 101203,
-      "name": "Brennenstuhl Eco-Line Steckdosenleiste 10-fach | Mehrfachsteckdose mit erhöhtem Berührungsschutz, Schalter und 3m Kabel, schwarz",
-      "category": "werkzeug",
-      "price": 11.98,
-      "priceBefore": 19.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31-o-pLA2WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bf00a8ef626d399?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:27:14+02:00"
     }
   ]
 }
