@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T16:54:25.746695+00:00",
+  "updated_at": "2026-12-27T16:56:22.771102+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311549,
+      "name": "TERESA'S COLLECTIONS Weihnachten Deko,Gartendeko für Draußen,48cm Metall Weihnachtswichtel für Weihnachtsdeko Innen,Weihnachtsdeko Aussen mit Roter Santa Tomte ",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 22.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41edhys90CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0d86c249467b8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:56:19+02:00"
+    },
+    {
+      "id": 97349,
+      "name": "Gillette Fusion One Hybrid Rasierer Herren Elektrisch, Schwarz | Barttrimmer Und Körperrasierer, Bodygroom, 45-Min Akku, Wasserdichter Trimmer, Inkl. 3 Kammaufs",
+      "category": "drogerie",
+      "price": 26.55,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/419xmHi4gEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dc8e4e14b17d50a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:56:19+02:00"
+    },
     {
       "id": 191856,
       "name": "UGREEN Docking Station 2 Monitore mit HDMI & DisplayPort USB C Hub | Revodok Pro 10Gbps USB C Dock, HDMI 4K@60Hz & DP 4K@120Hz, 40cm Kabellänge, SD/TF Kartenles",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/4436ad95f9be325d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:52:44+02:00"
-    },
-    {
-      "id": 312088,
-      "name": "REDSHIFT ShockStop Endurance Suspension Seatpost for Bike, 27.2mm x 350mm | Active Suspension for Gravel & Road;Reduces Rider Fatigue & Vibrations;Dual-Spring C",
-      "category": "garten",
-      "price": 211.99,
-      "priceBefore": 264.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/415RMG5tVyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dba75cf2cb19e162?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:52:34+02:00"
-    },
-    {
-      "id": 312086,
-      "name": "ProGrade Digital SDXC UHS-II V60 Gold Speicherkarte (128GB) | Lesen bis zu 250 MB/s, Schreiben bis zu 100 MB/s für Schnelle Aufnahmen, Dateiübertragungen und Pr",
-      "category": "elektronik",
-      "price": 107.24,
-      "priceBefore": 142.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41XRLhGKM8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/662f1350aa494cd5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:44+02:00"
     }
   ]
 }
