@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:40:42.425594+00:00",
+  "updated_at": "2026-12-27T06:42:22.170092+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 6768,
+      "name": "Ninja Double Stack XL Heißluftfritteuse, 9,5 L, 6-in-1, Schwarz/Kupfer | 2 vertikale Schubladen, 4 Kochstufen, 2 Einschübe, platzsparendes Design, 8 Portionen, ",
+      "category": "haushalt",
+      "price": 169.99,
+      "priceBefore": 269.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41d-kzAYLTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dbfa540059ca4ebf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:41:19+02:00"
+    },
+    {
+      "id": 311110,
+      "name": "PUMA Herren Liga Baselayer Tee Ls Warm Shirt, Puma Red, L EU",
+      "category": "sonstiges",
+      "price": 21.99,
+      "priceBefore": 49.95,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41uXNqcP6VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e27d5ebeb929da88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:41:04+02:00"
+    },
     {
       "id": 311109,
       "name": "YouShow Sneaker Socken Herren Damen 10 Paar Grau Kurzsocken 39-42 | 81% Baumwolle, OEKO-TEX 100, sicherer Sitz ohne Verrutschen, verstärkte Spitze und Ferse, fe",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/82e9954a2946f6cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:02:24+02:00"
-    },
-    {
-      "id": 3713,
-      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
-      "category": "spielzeug",
-      "price": 122.73,
-      "priceBefore": 159.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:01:39+02:00"
-    },
-    {
-      "id": 297360,
-      "name": "Split Fiction PS5 | Disc | Deutsch",
-      "category": "medien",
-      "price": 28.99,
-      "priceBefore": 49.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/510ZD+reRtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83e1faf04767a531?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:52:54+02:00"
     }
   ]
 }
