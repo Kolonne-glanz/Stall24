@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:46:23.809274+00:00",
+  "updated_at": "2026-12-27T20:48:22.904290+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 282851,
+      "name": "KITBEZN Handstaubsauger Akku, 28000Pa Autostaubsauger Kabellos Satrk | Upgrade mit LED-Akkustandsdisplay, 7800-mAh-Akku schnellladbar, 4-in-1 Akku Staubsauger p",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41dvQiafo1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ab625f4082ca10f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:46:39+02:00"
+    },
     {
       "id": 312591,
       "name": "adidas Unisex Kinder Terrex Ax4R Mid Rain.Rdy Hiking Traxion Kids Shoes, Cblack/Grefou/Greysix, 33.5 EU",
@@ -1428,18 +1440,6 @@
       "discount": 33,
       "image": "https://m.media-amazon.com/images/I/31wmOsKJCPL._SL500_.jpg",
       "url": "https://s.pirat.deals/d8a5ec0751a87ce4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:21:49+02:00"
-    },
-    {
-      "id": 312472,
-      "name": "Agilestic Höhenverstellbarer Schreibtisch mit Monitorständer 160 x 60 cm | Schreibtisch elektrisch mit Steckdosen & LED-Beleuchtung, 70 kg Belastbarkeit, Comput",
-      "category": "haushalt",
-      "price": 167.99,
-      "priceBefore": 209.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41E2NbTUO3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/64af09cf5d446470?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:21:49+02:00"
     }
