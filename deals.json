@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T19:52:23.526700+00:00",
+  "updated_at": "2026-12-27T19:54:22.934218+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310417,
+      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
+      "category": "mode",
+      "price": 4.49,
+      "priceBefore": 7.49,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:54:09+02:00"
+    },
+    {
+      "id": 312520,
+      "name": "Fanient Jungen Pullover Mädchen Flammenwolf Drucken Hoodies Kinder Täglicher Hoodie Bunt Langarm Sweatshirts für Kids 6-7 Jahre,S",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 29.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/51oxquWdptL._SL500_.jpg",
+      "url": "https://s.pirat.deals/704b88940cd1d230?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:53:24+02:00"
+    },
+    {
+      "id": 311396,
+      "name": "LEGO DC The Batman: Batmobil 76332 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Superhelden Modellbau zum Sammeln mit Minifigur, goldene Münze, Geschenk, 330 Teil",
+      "category": "spielzeug",
+      "price": 18.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51tTX4l0ddL._SL500_.jpg",
+      "url": "https://s.pirat.deals/decf2a1c966e012e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:52:44+02:00"
+    },
+    {
+      "id": 301125,
+      "name": "HOTO Präzisions-Schraubendreher-Set, 48 in 1 Magnetische Bits, Werkzeug | Handy Reparatur für Brillen Uhren Uhrmacher PC Laptop Switch PS4/5 Kamera, Feinmechani",
+      "category": "werkzeug",
+      "price": 65.95,
+      "priceBefore": 89.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41OC27JkolL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e522a472b0c4171c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:52:34+02:00"
+    },
     {
       "id": 291459,
       "name": "Vichy Capital Soleil Bräunungsintensivierendes Sonnenspray LSF 30, 200 ml | Für empfindliche Haut, bis zu 1 Monat längere Bräune, mit Beta-Carotin & Vitamin E, ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/f57847e2d1949a6b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:37:24+02:00"
-    },
-    {
-      "id": 312401,
-      "name": "ALPINA XIMO Kinderfahrradhelm, White Bear Gloss, 49-54 cm | individuelle Größenanpassung - optimale Belüftung - reflektierende Elemente - besonders leicht",
-      "category": "sonstiges",
-      "price": 31.0,
-      "priceBefore": 39.95,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51d5Buf8yVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/437d93fdcf3018da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:37:09+02:00"
-    },
-    {
-      "id": 312400,
-      "name": "Vogel's Comfort TVM 3405 Feste Flache TV-Wandhalterung für 32-77 Zoll TVs | Schlankes Design, Sicheres ClickLoc-Einrastsystem, 50 kg Tragkraft, TÜV-Zertifiziert",
-      "category": "elektronik",
-      "price": 33.75,
-      "priceBefore": 49.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31Ld0VPt3jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/401a523114ec41ee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:36:59+02:00"
-    },
-    {
-      "id": 312399,
-      "name": "Diesel Mr. Daddy Uhr für Herren, Quarz-Multifunktionswerk mit Edelstahlarmband",
-      "category": "mode",
-      "price": 317.55,
-      "priceBefore": 489.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41oYg9fPh6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c51300c5bb049778?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:36:14+02:00"
-    },
-    {
-      "id": 312398,
-      "name": "Pritt Klebestift, kinderfreundlicher Kleber für Schule & Büro, 24x43g | 97% natürliche Inhaltsstoffe inkl. Wasser, lösemittelfrei, faltenfreies Kleben, auswasch",
-      "category": "haushalt",
-      "price": 25.0,
-      "priceBefore": 39.36,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41QOwC55tqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a5a7d79a84a7367?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:36:09+02:00"
     }
   ]
 }
