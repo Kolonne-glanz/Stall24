@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:44:24.373422+00:00",
+  "updated_at": "2026-12-27T21:46:21.801128+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312667,
+      "name": "Brandit Lord Canterbury Jacket, Farbe: black, Größe: L | Übergangsvariante, Farbe: black, Größen: S bis 5XL",
+      "category": "mode",
+      "price": 30.44,
+      "priceBefore": 49.9,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/311K+Z3c+xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f2909a0f04cd1c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:45:59+02:00"
+    },
     {
       "id": 187877,
       "name": "Logitech C920 HD PRO Webcam, Full-HD 1080p, 78° Sichtfeld, Autofokus, Klarer Stereo-Sound, Belichtungskorrektur, USB-Anschluss, Für Skype, FaceTime, Hangouts, e",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:16:34+02:00"
-    },
-    {
-      "id": 312547,
-      "name": "adidas Damen Essentials 3-Stripes High Waisted Biker Tights, Black/White, M",
-      "category": "sonstiges",
-      "price": 14.9,
-      "priceBefore": 25.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31JRHu29lbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cfae9517f28f482?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:14:19+02:00"
     }
   ]
 }
