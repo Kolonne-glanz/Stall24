@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T14:08:21.873593+00:00",
+  "updated_at": "2026-12-27T14:10:39.175376+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311893,
+      "name": "Guess GJ G06 MOM",
+      "category": "mode",
+      "price": 31.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41QySyl85RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7f92af3cdad83e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:10:39+02:00"
+    },
+    {
+      "id": 87091,
+      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
+      "category": "lebensmittel",
+      "price": 12.74,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:09:59+02:00"
+    },
+    {
+      "id": 311891,
+      "name": "Rosenerde Plantop 45 Liter NEU Blumenerde Rosen-Erde Gärtnerqualität aus Bayern!",
+      "category": "garten",
+      "price": 8.39,
+      "priceBefore": 14.84,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41ffo7HVUVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/523002d72e704d41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:09:09+02:00"
+    },
+    {
+      "id": 246873,
+      "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
+      "category": "spielzeug",
+      "price": 29.99,
+      "priceBefore": 44.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e02ab133c63b279?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:09:04+02:00"
+    },
+    {
+      "id": 302630,
+      "name": "Ribcage Flare H2'26 Belindas Light",
+      "category": "mode",
+      "price": 32.45,
+      "priceBefore": 40.06,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/217czXLiIUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e206fb3a386251c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:08:59+02:00"
+    },
+    {
+      "id": 289006,
+      "name": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel | 45W Powerbank Schnellladung Externe Handyakkus,Flugzeug Geeignet,Reise Gadgets für iPho",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 107.1,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/31jyYtD3M2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:08:29+02:00"
+    },
     {
       "id": 117422,
       "name": "Intelligentes Braun ExactFit 5 Connect Oberarm-Blutdruckmessgerät | Braun Healthy Heart App | Farbcodierte Anzeige | 2 Manschettengrößen | Für zu Hause | BUA635",
@@ -988,18 +1060,6 @@
       "updated": "2026-12-27T14:11:19+02:00"
     },
     {
-      "id": 87091,
-      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
-      "category": "lebensmittel",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:08:29+02:00"
-    },
-    {
       "id": 311804,
       "name": "BTHRORO Kinderschmuck Weihnachten Weihnachts Kette Armband Ohrringe Ringe | Weihnachts Schmuckset Mädchen Perlen Halskette Armbänder Ringe Ohrclips Weihnachten ",
       "category": "mode",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/f3b86dccd591cc51?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:42:59+02:00"
-    },
-    {
-      "id": 305229,
-      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, L",
-      "category": "mode",
-      "price": 33.27,
-      "priceBefore": 99.9,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:42:49+02:00"
-    },
-    {
-      "id": 295526,
-      "name": "Dr. Pen M7S Microneedling Pen Drahtloser Derma Pen mit 27 Ersatzkartuschen | Originalprodukt, Einfach bedienbar, LED-Anzeige, 6 Stufen, Einstellbare Nadeltiefe,",
-      "category": "drogerie",
-      "price": 49.99,
-      "priceBefore": 99.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41pM9p52j0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/340c0d28d6cedddf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:42:44+02:00"
-    },
-    {
-      "id": 295126,
-      "name": "JACK & JONES Jfwbale Pu Sneaker Noos",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 59.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/21ITE5Xf6HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/147067861d2e04a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:41:54+02:00"
-    },
-    {
-      "id": 311768,
-      "name": "PRSTENLY Oma Geschenk Geburtstag, 9OZ Lavendel Duftkerze | Geschenk für Oma zum Geburtstag Muttertag Ostern, Oma Geburtstagsgeschenk Muttertagsgeschenke Von En",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51sXmoDSShL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2004106018a3bcff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:41:14+02:00"
-    },
-    {
-      "id": 222268,
-      "name": "SHEBA Filets Katzennassfutter Weißfisch 16 x 60g (16er-Pack) | Ergänzendes Katzenfutter aus natürlichen Zutaten, ASC-Zertifiziert und ohne Farbstoffe, verantwor",
-      "category": "sonstiges",
-      "price": 13.59,
-      "priceBefore": 22.24,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/51-NR8kLgxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb4b791276c1ebe5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:40:44+02:00"
     }
   ]
 }
