@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:54:22.163384+00:00",
+  "updated_at": "2026-12-27T13:56:25.116677+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311864,
+      "name": "heekpek Weihnachts T Shirt Damen Lustig Tshirt Weihnachten Baumwolle Rundhalsausschnitt Kurzarm T-Shirt Freizeit Bedruckte Weihnachts Oberteil, Grün Schneeflock",
+      "category": "mode",
+      "price": 7.99,
+      "priceBefore": 14.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41nFWLsTxRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/730a5f38b14cf713?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:56:24+02:00"
+    },
     {
       "id": 311863,
       "name": "Weihnachtskissenbezüge 50x50cm 2er Set Bauernhaus Weihnachtsdeko Sofa | Kurzplüsch-Polyester, verdeckter Reißverschluss, einseitiger Druck für Couch, Heim Weihn",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:24:09+02:00"
-    },
-    {
-      "id": 311744,
-      "name": "PUMA Herren Tad Ess Small Logo Tee T-Shirt, Black, 3XL",
-      "category": "sonstiges",
-      "price": 11.57,
-      "priceBefore": 22.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/313GZmyq-gL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8117e45af9f2c49a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:23:24+02:00"
     }
   ]
 }
