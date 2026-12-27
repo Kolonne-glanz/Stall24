@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T07:32:21.847084+00:00",
+  "updated_at": "2026-12-27T07:34:22.029387+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 70674,
+      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:33:59+02:00"
+    },
+    {
+      "id": 311183,
+      "name": "BOSS Passerby",
+      "category": "mode",
+      "price": 23.35,
+      "priceBefore": 42.35,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/21UppR9LCuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f42d6cf5ec83134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:33:04+02:00"
+    },
+    {
+      "id": 569,
+      "name": "Fanttik Slim V8 APEX Kabelloser Akku Autostaubsauger, 4-in-1 Mini (Schwarz) | tragbarer RobustClean™ Handstaubsauger mit 19000 Pa/45 AW, 2 Saugmodi, One-Touch-E",
+      "category": "haushalt",
+      "price": 66.99,
+      "priceBefore": 99.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41l8D27LhgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/284011129a2e0495?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:33:04+02:00"
+    },
     {
       "id": 192056,
       "name": "iRobot Roomba 115 Saugroboter, 15.000 Pa Saugkraft, Laser-Navigation | Borsten-Gummibürste mit Kammstruktur gegen Verheddern, ausziehbare Seitenbürste, Kantenre",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/0b4d8fafd886cd23?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:39:44+02:00"
-    },
-    {
-      "id": 298278,
-      "name": "Tamaris COMFORT Damen Winterstiefel ohne Absatz Gefüttert Wasserabweisend, Braun (Camel), 36 EU",
-      "category": "mode",
-      "price": 51.29,
-      "priceBefore": 119.95,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41hk3hHAzhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0f8a1d6d8bd9774?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:39:14+02:00"
-    },
-    {
-      "id": 297776,
-      "name": "MoreCore Induktionsschutzmatte Herdabdeckplatte Kochfeld Abdeckung (5 Stk) | Robuste Silikonmatte schützt Induktionskochfelder vor Kratzern, Verschüttungen und ",
-      "category": "haushalt",
-      "price": 29.95,
-      "priceBefore": 41.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31NV0Cdu6qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2fb60266ccd5bf1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:39:14+02:00"
-    },
-    {
-      "id": 93,
-      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:38:19+02:00"
     }
   ]
 }
