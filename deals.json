@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:40:35.903820+00:00",
+  "updated_at": "2026-12-27T10:42:22.487129+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 289918,
+      "name": "Vintage Beleuchtete Weihnachtsbaum Figur, 2 Stück Weihnachtsdeko Vintage | Vintage Deko, Festliche Feiertagsdekoration mit Leuchtende LEDs, Nostalgische Winter-",
+      "category": "haushalt",
+      "price": 9.91,
+      "priceBefore": 29.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/51N7bB4DIdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36bd05636f029970?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:41:19+02:00"
+    },
+    {
+      "id": 311563,
+      "name": "BH für Damen ohne Bügel mit Weicher Unterstützung Bequeme Nahtlose Bralette | Gepolstert, Soft, Bügelloses Bustier Komfort BHS für Alltag, V-Ausschnitt, Seamles",
+      "category": "mode",
+      "price": 33.24,
+      "priceBefore": 39.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/31xHM2xboTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/175ce31837170e4a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:41:14+02:00"
+    },
     {
       "id": 28718,
       "name": "Kryptonite Evolution Standard Bügelschloss, Sicherheitslevel 8/10, Fahrrad | Gehärteter Stahl, Vinylbeschichtung, Flexframe-Halterung, für Fahrräder, E-Bikes, S",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/fd397a932034930a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:42:34+02:00"
-    },
-    {
-      "id": 287846,
-      "name": "BonAura® Luftentfeuchter ohne Strom - Raumentfeuchter für Keller, Bad uvm. - 680g Luftentfeuchter Nachfüllpack inklusive - Entfeuchter und Luftentfeuchter Granu",
-      "category": "werkzeug",
-      "price": 12.9,
-      "priceBefore": 19.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41J0qiLUK2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb4639d925e46a70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:42:09+02:00"
-    },
-    {
-      "id": 215410,
-      "name": "Huhn mit Pastinaken, Löwenzahn und Kamille 400g/getreidefrei",
-      "category": "sonstiges",
-      "price": 14.74,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/4162usRBz3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5db71cb10630b20a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:41:59+02:00"
     }
   ]
 }
