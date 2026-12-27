@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:48:23.255702+00:00",
+  "updated_at": "2026-12-27T10:50:40.113463+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311576,
+      "name": "Cecotec Inselhaube Bolero Flux CCT 1806900 Inox A++, 180 cm, 689,5 m³/h | 689,5 m³/h, DC-Motor, Touch-Panel, 3 Stufen + 2 Booster, Wärmesensor, Air Cleaning, di",
+      "category": "haushalt",
+      "price": 738.99,
+      "priceBefore": 969.0,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/316uZ7FReNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7ed7bc543bbce16f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:50:39+02:00"
+    },
+    {
+      "id": 211551,
+      "name": "Bosch IXO 8 Akkuschrauber - inkl. Bitsatz, Winkel-/Exzentervorsatz und Box, Battery Powered, Akkubetrieben, Grün",
+      "category": "werkzeug",
+      "price": 50.51,
+      "priceBefore": 79.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41Ux8l3qXxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4611eeb558394fec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:49:34+02:00"
+    },
     {
       "id": 212392,
       "name": "Schmidt Spiele 59480 Thomas Kinkade, Disney, Rapunzel, 1000 Teile Puzzle, single, Meerkleurig",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:49:04+02:00"
-    },
-    {
-      "id": 311456,
-      "name": "adidas Unisex Kinder Predator League Firm Ground Football Boots Kids Shoes, Core Black/FTWR White/Lucid Red, 32 EU",
-      "category": "mode",
-      "price": 35.45,
-      "priceBefore": 70.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31GfLugjH2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f3dcbcfbe9fe59ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:48:54+02:00"
-    },
-    {
-      "id": 129317,
-      "name": "Ozongenerator 168,000mg/h Ozongerät - 2-In-1 Ozon Luftreiniger,240-Minuten-Timer,Mit Temperatur- und Feuchtigkeitsanzeige,Ozonisator Industrieller O3 für Auto W",
-      "category": "werkzeug",
-      "price": 42.99,
-      "priceBefore": 79.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/41+H--TfO9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae9978cfd25cd857?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:48:49+02:00"
     }
   ]
 }
