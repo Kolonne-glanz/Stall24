@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T16:00:59.035103+00:00",
+  "updated_at": "2026-12-27T16:02:24.296215+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 290707,
+      "name": "Tom Tailor Damen Puffer-Jacke mit Kapuze",
+      "category": "mode",
+      "price": 65.99,
+      "priceBefore": 119.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41aDv82JuvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb274758e6a51f73?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:01:39+02:00"
+    },
+    {
+      "id": 312109,
+      "name": "Aidotop Damen Bikini Set Triangel Badeanzug Strand Ties Zweiteiliger Bademode Bikinihose（17Pink,S）",
+      "category": "mode",
+      "price": 18.57,
+      "priceBefore": 21.67,
+      "discount": 14,
+      "image": "https://m.media-amazon.com/images/I/41pLlJK9TEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef9944b5136f717f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:01:19+02:00"
+    },
     {
       "id": 312107,
       "name": "Rieker Herren U2200 Sneaker Low Blau 41",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:01:34+02:00"
-    },
-    {
-      "id": 290642,
-      "name": "BOSS Tempesto",
-      "category": "mode",
-      "price": 53.95,
-      "priceBefore": 79.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/219eK84R82L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d367202acf9434bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:59:24+02:00"
-    },
-    {
-      "id": 249205,
-      "name": "Cecotec Akkuschrauber PowerGyro 3500 Angle Set, 4 V, 6 Nm, 1500 mAh, LED | 90°-Winkelaufsatz, 200 U/min, 1/4-Zoll-Bithalter 6,35 mm Sechskant, 10 Bits, Koffer, ",
-      "category": "werkzeug",
-      "price": 15.99,
-      "priceBefore": 30.29,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41xsQ+jEYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de1b9b5d1d5b375b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:57:14+02:00"
     }
   ]
 }
