@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:50:43.810654+00:00",
+  "updated_at": "2026-12-27T03:52:28.240883+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311016,
+      "name": "KRÜGER Chai Latte Weiße Schokolade & Pistazie, 250g (10x 25g Sachets) | Instant-Pulver für Teegetränk | aromatisiert mit Pistazien-Aroma",
+      "category": "lebensmittel",
+      "price": 2.99,
+      "priceBefore": 3.39,
+      "discount": 12,
+      "image": "https://m.media-amazon.com/images/I/41Y+cOCTMhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a717d7bb2d53ada3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:51:14+02:00"
+    },
     {
       "id": 311014,
       "name": "TOM TAILOR Damen T-Shirt",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/ac20ab95feeb2ef3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:54:14+02:00"
-    },
-    {
-      "id": 298109,
-      "name": "Cecotec Lebensmittelprozessor Paprika 1300, 2000W Leistung, Edelstahl, Schüssel 3,5 L, 2 Geschwindigkeiten, 3 Schneidscheiben, 1 Messer zum Hacken und 1 zum Kne",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 89.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41UYoCLeAXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2df005638a93c96?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:53:54+02:00"
     }
   ]
 }
