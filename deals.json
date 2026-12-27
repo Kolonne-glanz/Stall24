@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T16:16:22.837697+00:00",
+  "updated_at": "2026-12-27T16:18:22.962121+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 254087,
+      "name": "Only Women's Onlroyal High Waist Skinny Fit - 1 Medium Blue Denim M / 30L",
+      "category": "mode",
+      "price": 9.56,
+      "priceBefore": 22.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31UB7bd1GsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/12cf0ba4aa776c70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:17:19+02:00"
+    },
+    {
+      "id": 244912,
+      "name": "JACK & JONES Mens JJEBASIC Sweat Crew Neck NOOS PS Sweatshirt, Navy Blazer, EU4XL US2XL/",
+      "category": "mode",
+      "price": 24.45,
+      "priceBefore": 39.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/31F8PzA2HCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bcce9124374c6aeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:16:44+02:00"
+    },
+    {
+      "id": 1020,
+      "name": "BaByliss Rose Gold Glätteisen - Haarglätter zum Glätten or Locken, Rosa | Schwimmende Keramikplatten, weltweit einsetzbar, ultraschnelles Aufheizen in 15 Sekund",
+      "category": "drogerie",
+      "price": 56.41,
+      "priceBefore": 99.9,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41h9f7X6ZaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d8ff426ee1f735a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:16:34+02:00"
+    },
     {
       "id": 310435,
       "name": "Gibson Home Zen Buffet Porzellan-Geschirr-Set, Service für 6 Personen (30 Stück), Weiß (Coupe)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/05f200262f748119?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:27:04+02:00"
-    },
-    {
-      "id": 181784,
-      "name": "Victorinox Swiss Classic Gemüsemesser & Sparschäler Set, Schwarz | Vielseitiges Küchen-Set für Obst und Gemüse, Rüstmesser mit spitzer Klinge und Pendelklinge a",
-      "category": "haushalt",
-      "price": 7.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31mbM1H1J1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0fea7512a6f87c7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:26:19+02:00"
-    },
-    {
-      "id": 231781,
-      "name": "LEGO Weihnachtsgesteck 40743 | Spielzeug ab 12 Jahren, Mädchen & Jungen, DIY Tischdeko und Kerzenständer mit Beeren, Sternen, Laub, Weihnachten, 433 Teile",
-      "category": "spielzeug",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51at8DLngBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce2d6cbd1235d674?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:24:09+02:00"
-    },
-    {
-      "id": 312027,
-      "name": "Haier Waschtrockner 8/5kg I-PRO Serie 3 HWD80-B14939 | Energieklasse A, Kombiklasse D, 1.400 U/Min. & leiser Direktantrieb",
-      "category": "haushalt",
-      "price": 549.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41GRi+FQjVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0737988dbe5814b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:22:34+02:00"
     }
   ]
 }
