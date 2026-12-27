@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T07:40:37.536441+00:00",
+  "updated_at": "2026-12-27T07:42:23.932466+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 12139,
+      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:41:59+02:00"
+    },
+    {
+      "id": 292518,
+      "name": "Nintendo Switch 2 (2026)",
+      "category": "medien",
+      "price": 459.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41lcdvj8MAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75f6512dd7b4260a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:41:29+02:00"
+    },
+    {
+      "id": 311195,
+      "name": "Naturehike Mongar Pro Ultraleichtes Zelte Winddicht Wasserdicht Trekkingzelt Tragbar 1 Personen Zelt 3-4 Saison für Camping Wandern（Hellgrau/1 Personen）",
+      "category": "sonstiges",
+      "price": 110.19,
+      "priceBefore": 145.0,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31Toe7+xfyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad155434d1a2be07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:40:54+02:00"
+    },
+    {
+      "id": 731,
+      "name": "Nintendo Switch 2",
+      "category": "medien",
+      "price": 498.43,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31NOUnDw5KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40176d6ab06e2ac9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:40:39+02:00"
+    },
     {
       "id": 311193,
       "name": "BEDLORE Matratzentopper 140x200cm, Atmungsaktives Bambus-Viskose(Beige) | Kühl Bambus-Viskose, Weich & Rückenschmerzlindernd, 30cm Tiefe Taschen, Oeko-TEX Zerti",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/46c1105f2ba85901?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:00:44+02:00"
-    },
-    {
-      "id": 311076,
-      "name": "Alvi Baby-Mäxchen Außensack Baumwolle Schäfchen beige - Beige 68/74 | Baby Schlafsack mit 2.5 TOG, für Sommer und Winter, Ganzjahresschlafsack, für Kleinkinder,",
-      "category": "sonstiges",
-      "price": 26.39,
-      "priceBefore": 38.53,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/21BIjVJj1RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7353d33126fd503?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:51:49+02:00"
-    },
-    {
-      "id": 282607,
-      "name": "MALOL Esszimmerstühle 4er Set, Stuhl Esszimmer, Küche Essstühle, Gepolsterte Küchenstühle mit Rückenlehne & Holzbeinen, Stoff-Dining Chairs für Esszimmer, Resta",
-      "category": "haushalt",
-      "price": 178.49,
-      "priceBefore": 209.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41OjauFfCSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23e49b944e1d7371?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:50:44+02:00"
-    },
-    {
-      "id": 311074,
-      "name": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle (Erhältlich in Big & Tall), Braunheide, L",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 22.4,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41co67x9j4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a48a9c4f49dd305?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:47:59+02:00"
-    },
-    {
-      "id": 307461,
-      "name": "Andrea Conti 0021017 Damen Low Top Sneaker",
-      "category": "mode",
-      "price": 15.96,
-      "priceBefore": 79.95,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/315YEbcd9jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eceb245f762887e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:45:34+02:00"
     }
   ]
 }
