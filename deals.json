@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:46:21.553907+00:00",
+  "updated_at": "2026-12-27T08:48:40.186098+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 13630,
+      "name": "Corsair MM350 Champion Series Premium-Gaming-Mauspad – Mittel, Schwarz | 32 x 27 cm, Stoff, Anti-Fray Genähte Ränder",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 14.79,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/318H7DUh3oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce87f23d392aaf9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:48:14+02:00"
+    },
+    {
+      "id": 63981,
+      "name": "Braun Multigroom All-in-One Series 5, 13-in-1 Trimmer, AIO5565, Schwarz | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 L",
+      "category": "drogerie",
+      "price": 49.99,
+      "priceBefore": 84.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/417jSBvbqqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a497f14efa48dec6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:48:04+02:00"
+    },
+    {
+      "id": 311329,
+      "name": "Messiaen Spielt Messiaen",
+      "category": "medien",
+      "price": 4.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41SmYlll9rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9b6bad07535ace11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:48:04+02:00"
+    },
+    {
+      "id": 294599,
+      "name": "Heizlüfter Energiesparend, 2000W, PTC Keramik Heizung,LED-Anzeige,70° Oszillation,12-Stunden-Timer,Extrem Leiser,Eco-Modus",
+      "category": "werkzeug",
+      "price": 39.98,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41E4LzXY0CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24964581bbb560d7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:47:24+02:00"
+    },
     {
       "id": 146281,
       "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/b29cb3a9667acc3a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:49:14+02:00"
-    },
-    {
-      "id": 3414,
-      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
-      "category": "mode",
-      "price": 27.36,
-      "priceBefore": 49.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:48:09+02:00"
-    },
-    {
-      "id": 214887,
-      "name": "DIGITUS Keystone-Modul Cat 6A – 24 Stück – Geschirmt – 500 MHz 10GBase-T | Werkzeugfrei – LSA – PoE++ – AWG 26-22 – RJ45 Buchse – 10 Gbit/s – Für Anschlussdosen",
-      "category": "elektronik",
-      "price": 42.83,
-      "priceBefore": 71.9,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41-8jc1G3IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9c462b83d01a27c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:48:04+02:00"
-    },
-    {
-      "id": 59971,
-      "name": "heat it - Insektenstichheiler für dein Smartphone - Chemiefreie Behandlung von Juckreiz & Schmerz mit konzentrierter Wärme - für Android & iPhone 15/16/17/18 (U",
-      "category": "drogerie",
-      "price": 24.99,
-      "priceBefore": 39.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31n-ZBDlKOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/deee1a0a252d52e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:48:04+02:00"
-    },
-    {
-      "id": 311207,
-      "name": "Mattel KPop Demon Hunters 10 cm Sammelfigur (Modelle können variieren) | Beliebte Charaktere mit Zubehör und Karte, Verpackung im Snack-Design, inspiriert vom F",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41NNKDjpLBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd62d982a5ff62a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:47:59+02:00"
     }
   ]
 }
