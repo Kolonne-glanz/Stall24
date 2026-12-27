@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:04:22.065200+00:00",
+  "updated_at": "2026-12-27T13:06:21.698248+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311384,
+      "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
+      "category": "haushalt",
+      "price": 7.8,
+      "priceBefore": 25.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/511Eb3XsbzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:06:09+02:00"
+    },
+    {
+      "id": 235655,
+      "name": "Coca-Cola Classic - prickelndes Erfrischungsgetränk mit unverwechselbarem Coke-Geschmack - koffeinhaltiger Softdrink in Einweg Dosen (6 x 330 ml) (Packung mit 2",
+      "category": "lebensmittel",
+      "price": 6.0,
+      "priceBefore": 19.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41DoqXBVOFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5d7059991c65508?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:06:04+02:00"
+    },
+    {
+      "id": 22818,
+      "name": "LISEN 54W Zigarettenanzünder USB C, PD&QC3.0 Auto Ladegerät KFZ | 12V USB Adapter Auto Zigarettenanzünder Steckdose 24V für iPhone 18 Pro Max Air, Galaxy S26Ult",
+      "category": "elektronik",
+      "price": 4.92,
+      "priceBefore": 8.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31dX0YOTsSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62f5170a9947a57e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:06:04+02:00"
+    },
     {
       "id": 5137,
       "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/57d44fba5a201962?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:48:09+02:00"
-    },
-    {
-      "id": 311681,
-      "name": "Bosch PRO Handwerkzeug – Hammer | PRO Schlosserhammer 500g",
-      "category": "werkzeug",
-      "price": 19.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21Lo8k63lPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/972b181ffb35e37e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:46:34+02:00"
-    },
-    {
-      "id": 58020,
-      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
-      "category": "spielzeug",
-      "price": 4.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:45:59+02:00"
-    },
-    {
-      "id": 144551,
-      "name": "JBL Reflect Aero In-Ear Ohrhörer – True Adaptive Noise Cancelling Technologie – Wasserdichtes Design – 8 Stunden Akkulaufzeit – Blau",
-      "category": "elektronik",
-      "price": 48.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31S43QIPDKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7b7213c23879b7c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:45:04+02:00"
     }
   ]
 }
