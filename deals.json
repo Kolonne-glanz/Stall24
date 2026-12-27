@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:00:58.505851+00:00",
+  "updated_at": "2026-12-27T10:02:21.948755+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311484,
+      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
+      "category": "mode",
+      "price": 69.99,
+      "priceBefore": 139.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:01:39+02:00"
+    },
+    {
+      "id": 309468,
+      "name": "s.Oliver Collier für Damen mit Kristallen von Swarovski, Edelstahl, IP Rose",
+      "category": "mode",
+      "price": 21.32,
+      "priceBefore": 33.38,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/417rQL51BwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/805c9dc8e371ab6a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:01:34+02:00"
+    },
     {
       "id": 311482,
       "name": "Cecotec Cecofry Bucket Set mit 3 Runden Silikonformen für Airfryer, 5-8L | Zubehör, BPA - Frei, Wiederverwendbar, Temperaturen von - 40 °C Bis +250 °C, Einfache",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/feab80111dbac302?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:05:19+02:00"
-    },
-    {
-      "id": 311364,
-      "name": "Tom Tailor Herren 1050738 Hose, 10359-Driftwood Taupe, 30W x 32L",
-      "category": "mode",
-      "price": 18.83,
-      "priceBefore": 39.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31ijH+6J4rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4999cd99614c728c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:04:44+02:00"
-    },
-    {
-      "id": 311363,
-      "name": "WOLTU Gardinen mit Kräuselband Vorhänge Leicht 225x140cm Weiß | 130g/m² Gardine Leicht & Weich für Wohnzimmer Kinderzimmer 225cm Lang (1 Stück)",
-      "category": "haushalt",
-      "price": 7.56,
-      "priceBefore": 16.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31+UBJtB1hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f594d8761bc55016?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:04:34+02:00"
     }
   ]
 }
