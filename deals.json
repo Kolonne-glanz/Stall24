@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T20:54:22.554550+00:00",
+  "updated_at": "2026-12-27T20:56:23.426398+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 42612,
+      "name": "UGREEN 2.4G Maus kabellos mit 4000 DPI Wireless Mouse mit USB Empfänger | Ergonomisches Design, 18 Monate Akkulaufzeit, Funkmaus kompatibel mit Laptop Computer ",
+      "category": "elektronik",
+      "price": 7.99,
+      "priceBefore": 11.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31PS3hSClrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26c838094f263893?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:56:19+02:00"
+    },
+    {
+      "id": 246873,
+      "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
+      "category": "spielzeug",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e02ab133c63b279?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:56:19+02:00"
+    },
+    {
+      "id": 227464,
+      "name": "Gant Herren Reg Shield Full Zip Sweatshirt, Evening Blue, L EU",
+      "category": "mode",
+      "price": 65.0,
+      "priceBefore": 130.0,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31xkEcnJfBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a4abde586cc5060?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:55:44+02:00"
+    },
+    {
+      "id": 145880,
+      "name": "Severin Eierkocher für 3 Eier mit elektronischer Kochzeitüberwachung | inkl. Messbecher mit Eierstecher, Eier Kocher für ideale Härtestufe, Edelstahl-gebürstet/",
+      "category": "haushalt",
+      "price": 23.39,
+      "priceBefore": 39.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31VKVOxeQcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9beb84bb1ab3769e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:55:34+02:00"
+    },
+    {
+      "id": 291630,
+      "name": "anker eufy Türklingel E340,2K-Auflösung und SD-Kartenslot& Doorbell Chime | Ohne ABO, Kopf-bis-Fuß-Ansicht, Farbnachtsicht, Gegensprechen, Akku oder kabelgebund",
+      "category": "werkzeug",
+      "price": 159.99,
+      "priceBefore": 238.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41toLSmCVEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02c2267b89c10ba0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:54:59+02:00"
+    },
     {
       "id": 312601,
       "name": "Mentos Kaugummi Always White Pfefferminz, 8 XL-Dosen, zuckerfrei | Chewing Gum Dragees ohne Zucker mit Pfefferminz-Geschmack für strahlendes Lächeln, Großpackun",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/8e8a18027f43c230?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:33:54+02:00"
-    },
-    {
-      "id": 312486,
-      "name": "Vans Atwood Canvas VTUY187, Herren Sneaker, Schwarz (Black VTUY187), 42.5 EU (8.5 UK)",
-      "category": "mode",
-      "price": 26.81,
-      "priceBefore": 54.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/31nxtCfIuXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3aea0fe1595aff9c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:33:44+02:00"
-    },
-    {
-      "id": 207735,
-      "name": "EA Sports FC 27 Standard Edition PlayStation5 |Physische Disc I VideoGame |Deutsch",
-      "category": "medien",
-      "price": 37.99,
-      "priceBefore": 79.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/51y4GGS37hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/49c5463fe69eee45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:33:04+02:00"
-    },
-    {
-      "id": 312484,
-      "name": "Vlazom Damen Schlafanzug Flanell Hausanzug Winter Pyjama Set Lang Zweiteiliger Schlafanzug（M,Dunkelgrau mit Kapuze）",
-      "category": "mode",
-      "price": 19.79,
-      "priceBefore": 32.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31Fe-A7O05L._SL500_.jpg",
-      "url": "https://s.pirat.deals/420aba5f8c10cd4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:31:39+02:00"
-    },
-    {
-      "id": 296677,
-      "name": "Ring Intercom Video (neueste Gen.) und Fire TV Stick 4K Plus | Upgrade für deine Gegensprechanlage",
-      "category": "elektronik",
-      "price": 72.99,
-      "priceBefore": 184.98,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/21WVzjwMMlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3168d1f94dc7e796?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:28:34+02:00"
-    },
-    {
-      "id": 312481,
-      "name": "Dampfreiniger,10-in-1Dampfbesen mit Handgerät Steam Zubehör Bügeleisensohle | 350-ml-Tank,10 Sekunden Aufheizzeit,120 °C Dampfbesen, 2-stufige Temperaturregelun",
-      "category": "haushalt",
-      "price": 65.99,
-      "priceBefore": 99.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/413ZiUT6pLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c77e636bea2f0db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:27:59+02:00"
     }
   ]
 }
