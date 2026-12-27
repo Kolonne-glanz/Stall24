@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T04:38:20.541719+00:00",
+  "updated_at": "2026-12-27T04:40:36.819329+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311027,
+      "name": "Calvin Klein Belts (Packung mit 2)",
+      "category": "mode",
+      "price": 44.78,
+      "priceBefore": 119.8,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/21qXHGGtAtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e13a1db662220597?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:40:04+02:00"
+    },
+    {
+      "id": 311028,
+      "name": "Amazfit Cheetah 2 Ultra GPS-Smartwatch 47mm, 30 Tage Akkulaufzeit, 64GB | 1,5\" AMOLED, Saphirglas, Titangehäuse, Taschenlampe, NFC, Offline-Karten, 5 ATM, 180+ ",
+      "category": "sonstiges",
+      "price": 408.39,
+      "priceBefore": 599.9,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41ErjKYw4eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe4623eb791d495b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:40:04+02:00"
+    },
+    {
+      "id": 301021,
+      "name": "BOSS, Men, Pio 1 10277278 01, Jersey, Medium Yellow 727, M",
+      "category": "mode",
+      "price": 41.94,
+      "priceBefore": 97.89,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/21fs73WIpHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33cc991c6d26246b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:39:49+02:00"
+    },
+    {
+      "id": 311025,
+      "name": "Street One Damen High Waist Bootcut Jeans im Slim Fit",
+      "category": "mode",
+      "price": 42.0,
+      "priceBefore": 59.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31jkeNRZUdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfaf58f931850af2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:39:24+02:00"
+    },
     {
       "id": 311024,
       "name": "Lee Men's Legendary Athletic Tapered Leg Jean, Neptune, 31W x 34L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/37a130a2be251089?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:12:19+02:00"
-    },
-    {
-      "id": 310908,
-      "name": "Brennenstuhl LED Strahler JARO 7060 / LED-Leuchte 50W für außen | LED-Außenstrahler zur Wandmontage, LED-Fluter 5800lm aus Aluminium, IP65",
-      "category": "haushalt",
-      "price": 26.28,
-      "priceBefore": 39.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/51iKjH3tMJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7d5e20567a58ce4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:12:09+02:00"
-    },
-    {
-      "id": 310906,
-      "name": "Marc OߴPolo Damen Daunenjacke, Braun, 44 | mit Kapuze, Regular Fit",
-      "category": "mode",
-      "price": 235.29,
-      "priceBefore": 399.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31673smK2oL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6af18eb39bb8a949?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:11:04+02:00"
-    },
-    {
-      "id": 310907,
-      "name": "Deconovo Ösengardinen Licht Blockieren Dekoschals Thermogardinen Dicke Thermovorhänge Vorhänge Verdunklung Vorhänge Fenster, 180x140 cm(HöhexBreite), Taupe, 2er",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 18.98,
-      "discount": 16,
-      "image": "https://m.media-amazon.com/images/I/51ZZrWcv2sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02f7c4d869be2238?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:11:04+02:00"
-    },
-    {
-      "id": 291425,
-      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
-      "category": "spielzeug",
-      "price": 89.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:07:59+02:00"
     }
   ]
 }
