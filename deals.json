@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T14:18:23.046934+00:00",
+  "updated_at": "2026-12-27T14:20:38.342171+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311912,
+      "name": "Mslitely Bühnenbeleuchtung, schwarze 2er-Packung Party-Diskokugel-Lichter, Mini-Projektions-Diskokugel-Lichter, geeignet für Partys, DJs, Discos, Bars, Clubs, W",
+      "category": "haushalt",
+      "price": 13.98,
+      "priceBefore": 17.98,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51bG1FljLnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5fca108f4552ebe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:20:19+02:00"
+    },
+    {
+      "id": 311910,
+      "name": "Mslitely Bühnenbeleuchtung, weiße 2er-Packung Party-Diskokugellichter, Mini-Projektions-Diskokugellichter, geeignet für Partys, DJs, Discos, Bars, Clubs, Weihna",
+      "category": "haushalt",
+      "price": 10.98,
+      "priceBefore": 17.98,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/51GiGGtijOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96a1ccfc4f863c4f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:19:39+02:00"
+    },
+    {
+      "id": 311911,
+      "name": "Playshoes Winter-Bootie",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 25.42,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/410xDO3o2ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1603270d1d77a1f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:19:39+02:00"
+    },
+    {
+      "id": 311909,
+      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
+      "category": "sonstiges",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:18:59+02:00"
+    },
+    {
+      "id": 292405,
+      "name": "ZWILLING TWIN Chef 2 Messerset, 3-tlg., Rostfrei, Ergonomischer Griff | Spick-/Garniermesser 10 cm, Fleischmesser 16 cm, Kochmesser 20 cm",
+      "category": "haushalt",
+      "price": 73.77,
+      "priceBefore": 109.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/319dDCTXFpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9592e96f44a009de?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:18:54+02:00"
+    },
+    {
+      "id": 311907,
+      "name": "Aggroot Plüsch Hausschuhe für Mädchen Jungen Pantoffeln Winter Baumwolle Pantoffeln Kleinkind Wärme Weiche Bequem Hausschuhe Flauschige rutschfeste Slippers",
+      "category": "mode",
+      "price": 23.0,
+      "priceBefore": 28.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41kErHf+WYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0f2b12d596536b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:18:49+02:00"
+    },
+    {
+      "id": 311906,
+      "name": "Fjällräven Damen Bergtagen GTX Pro Jacke, Flame Orange, L",
+      "category": "sonstiges",
+      "price": 504.18,
+      "priceBefore": 899.95,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41aIZEnGMmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26fd8fe489d8450d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:18:24+02:00"
+    },
     {
       "id": 281292,
       "name": "Masters of the Universe Chronicles He-Man Actionfigur 2026 Film | MOTU 16,5 cm Sammlerfigur, 30 Gelenkpunkte, Nick Galitzine-Look, filmgetreu, JKJ26",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/5c4f4d60f2c318bb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:00:09+02:00"
-    },
-    {
-      "id": 310194,
-      "name": "Shadowhawk 500000LM 3 Stück Taschenlampe LED Aufladbar Extrem Hell 1200 m | LCD-Ladeanzeige, USB-C, 3 Modi, 3 Sek. halten zum Ausschalten, Zoom, IP67, Aluminium",
-      "category": "haushalt",
-      "price": 31.98,
-      "priceBefore": 47.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51ESs6m9euL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9ccb176f1708682?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:57:59+02:00"
-    },
-    {
-      "id": 311789,
-      "name": "Matratzen Topper 140x200cm H3/H4, 7,5 cm Matratzentopper 140x200 mit Gel-Viscoschaum & Komfortschaum, 2-in-1 Härtegrad, 7-Zonen Topper für Boxspringbett, Schlaf",
-      "category": "haushalt",
-      "price": 99.71,
-      "priceBefore": 145.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41nDOjCuCEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f16f5723182e111?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:54:49+02:00"
-    },
-    {
-      "id": 159082,
-      "name": "Amazon Fire TV Stick 4K (neueste Generation) | Einfaches 4K-Streaming, Mühelose Einrichtung, Fire TV-Fernbedienung, Free- und Live-TV, Finde Serien schneller mi",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31h1p-LTT0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2eb2582ecf741c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:54:49+02:00"
-    },
-    {
-      "id": 311788,
-      "name": "monTEK Schwenkbare Fahrrad Wandhalterung bis 35 kg | Kein Hochheben nötig, einfaches Ein- und Aushängen, schnelle Montage und mehr Platz in Garage, Keller oder ",
-      "category": "werkzeug",
-      "price": 65.98,
-      "priceBefore": 74.98,
-      "discount": 12,
-      "image": "https://m.media-amazon.com/images/I/516hnHqkLmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3e06c66a7b84c66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:51:19+02:00"
-    },
-    {
-      "id": 311786,
-      "name": "Paulmann 939.04 Outdoor Plug & Shine Cover Kunststoff 93904 Trafobox Aussenleuchten Zubehör",
-      "category": "werkzeug",
-      "price": 15.95,
-      "priceBefore": 31.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31diyXp5T2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c25e56fe9864cf6a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:50:19+02:00"
-    },
-    {
-      "id": 309816,
-      "name": "Helly Hansen Herren Milford Jacket, Marineblau, L",
-      "category": "sonstiges",
-      "price": 47.28,
-      "priceBefore": 91.4,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e7633485cd44cb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:50:19+02:00"
-    },
-    {
-      "id": 280772,
-      "name": "Walking Pad mit 14% Automatischer Steigung, 5 In 1 Laufband für Zuhause mit 3.5 HP bürstenloser Motor, 10km/h Laufband Schreibtisch für Zuhause & Büro mit LED-D",
-      "category": "sonstiges",
-      "price": 199.48,
-      "priceBefore": 299.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41oDME+SR4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bc2f4d2dafb2cba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:50:19+02:00"
     }
   ]
 }
