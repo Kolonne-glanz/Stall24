@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:22:25.087934+00:00",
+  "updated_at": "2026-12-27T20:24:22.619577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 717,
+      "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 249.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41yD4QAlXNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:23:19+02:00"
+    },
+    {
+      "id": 312557,
+      "name": "Maeau Badeanzug Dreiteilig Mädchen 12 13 Jahre Bademode Bikini Kinder Mädchen 150 Zweiteiliger Badeanzug Bedruckt Blumen Floral Badebekleidung 3 teiler Hawaii B",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 13.98,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41OVj8ZUfQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3e6c0c6017007b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:22:34+02:00"
+    },
     {
       "id": 209614,
       "name": "PUMA Unisex ST Runner v2 Full L Sneaker, Black-Black-White, 45 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Sch",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f0e71ecef3f8766d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:57:49+02:00"
-    },
-    {
-      "id": 312438,
-      "name": "EKSHER Sneaker Socken Herren 43-46 Schwarz Baumwolle Laufsocken 10 Paar | Unisex Atmungsaktive Halbsocken und Low Socks mit Fersenlasche und Fußgewölbestütze; A",
-      "category": "mode",
-      "price": 10.44,
-      "priceBefore": 29.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31rZZ9tHHQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cf92f98bb8ed216?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:57:14+02:00"
-    },
-    {
-      "id": 310363,
-      "name": "flexi Giant S/M Hunde Roll-Leine, 8m Gurt, schwarz/neon-gelb | Für die Großen: Die in Deutschland gefertigte flexi-Leine mit besonders robuster Konstruktion für",
-      "category": "sonstiges",
-      "price": 22.74,
-      "priceBefore": 35.84,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/410E0KAZMmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb7f4989d6e37248?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:53:24+02:00"
     }
   ]
 }
