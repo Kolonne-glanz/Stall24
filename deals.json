@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T11:30:49.378324+00:00",
+  "updated_at": "2026-12-27T11:32:25.389286+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 146660,
+      "name": "BROKIG Leichte Laufjacke Herren Hoodie Fitness Sportjacke Schwarz M | Trainingsjacke Herren mit Reißverschluss, Schnelltrocknende Fahrrad Jacke Herren, Running ",
+      "category": "mode",
+      "price": 36.09,
+      "priceBefore": 65.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41xmiTMoCPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/42d1e1c0eab3f98a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:32:24+02:00"
+    },
+    {
+      "id": 171966,
+      "name": "Fitbit Google Versa 4 Smartwatch Fitness Tracker enthält eine 3 monatige Google Health Premium Mitgliedschaft, 6 Tage Akkulaufzeit – Kompatibel mit Android/iOS,",
+      "category": "elektronik",
+      "price": 100.34,
+      "priceBefore": 137.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41oYNCNtbyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8cf8f958f4ca72f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:31:34+02:00"
+    },
+    {
+      "id": 311662,
+      "name": "7Magic PG-545XL CL-546XL Ersatz für Canon Druckerpatronen 545 546 XL Multipack Compatible für Canon für Pixma TS3450 TS3451 TS3350 TS3351 TS3150 TR4550 TR4650 M",
+      "category": "haushalt",
+      "price": 24.99,
+      "priceBefore": 36.29,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51GVCiJuRGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9ba263c0206af00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:30:54+02:00"
+    },
     {
       "id": 286442,
       "name": "YOUTHUP Herren Wanderschuhe Wasserdicht Leicht Trekkingschuhe | Stützender Knöchelschutz rutschfest Wanderstiefel Atmungsaktiv Mesh Outdoorschuhe Trekking Campi",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4915e046020fbfdb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:31:34+02:00"
-    },
-    {
-      "id": 58020,
-      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
-      "category": "spielzeug",
-      "price": 4.0,
-      "priceBefore": 19.99,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:29+02:00"
-    },
-    {
-      "id": 258117,
-      "name": "Oura Ring 5 Smart Ring - Stealth - Gr. 13 - Schlaf & Fitness-Tracker | Größe mit Größenset prüfen| Weltweit kompaktester Smart Ring | Herzfrequenz & Frauengesun",
-      "category": "elektronik",
-      "price": 399.0,
-      "priceBefore": 529.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/313M5wbk-5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/81c2411b5bdd56d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:14+02:00"
-    },
-    {
-      "id": 299278,
-      "name": "Amazon Echo Time (neu), Graphit | Smarter Wecker, Personalisierbare Uhren-Designs, Geräuschlandschaften, Smart-Home-Hub, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 104.99,
-      "priceBefore": 214.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/21R1FIH+VwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a7291fe6e4e06e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:29:29+02:00"
     }
   ]
 }
