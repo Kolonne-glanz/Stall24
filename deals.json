@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:30:52.143613+00:00",
+  "updated_at": "2026-12-27T15:32:37.483663+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312041,
+      "name": "JACK & JONES Jjepaulos Tee Ss Crew Neck Noos",
+      "category": "mode",
+      "price": 8.13,
+      "priceBefore": 14.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31+eWru5cgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/53b42830a0d21f4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:31:44+02:00"
+    },
+    {
+      "id": 312040,
+      "name": "RUF Vanillepudding, Puddingpulver Vanillegeschmack, Vegan, 5x37g | Glutenfreie Zubereitung mit Milch oder Pflanzendrink, auch zum Kirschen andicken. Vanille-Not",
+      "category": "lebensmittel",
+      "price": 0.43,
+      "priceBefore": 0.45,
+      "discount": 4,
+      "image": "https://m.media-amazon.com/images/I/41Zz5kA+fcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eefe65ea20dcb422?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:31:34+02:00"
+    },
+    {
+      "id": 179523,
+      "name": "nutella biscuits - knuspriger Keks mit cremigem nutella Herz, 304 g | Als Adventskalender-Füllung, knuspriger Keks mit einem cremigen Herz aus nutella Haselnuss",
+      "category": "lebensmittel",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/410DuZ+V1jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b84d775619f05b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:31:34+02:00"
+    },
+    {
+      "id": 312038,
+      "name": "TORRAS Ostand Q1 für iPhone 17 Pro Hülle, Case mit MagSafe Ständer, Orange | [19N Magnetkraft] Bündig integrierter Ständer, Hoch- & Querformat, Militär-Fallschu",
+      "category": "elektronik",
+      "price": 27.19,
+      "priceBefore": 31.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41Cdz++xIaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c1b47317cc5d36a9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:30:59+02:00"
+    },
     {
       "id": 48071,
       "name": "effect Energy Drink COCONUT BLUEBERRY - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, tropisch-frischer Kokosnuss-Bl",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/aa4b9b60314a2d3a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:23:59+02:00"
-    },
-    {
-      "id": 311921,
-      "name": "G-STAR Men's Dakota Regular Straight Jeans, Blue, 36 W/34 L",
-      "category": "mode",
-      "price": 38.14,
-      "priceBefore": 52.32,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31UBWl9OoZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3445104b197ab68d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:23:44+02:00"
-    },
-    {
-      "id": 311920,
-      "name": "Kabellose Bluetooth Kopfhörer Over Ear, 45 dB Hybrid Active Noise Cancelling, bis zu 120 Stunden Akkulaufzeit, 6 ENC-Mikrofone, Hi-Res Audio, Transparenzmodus, ",
-      "category": "elektronik",
-      "price": 119.99,
-      "priceBefore": 250.0,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41F6y5t3+eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3a2f3a4c9e0bf17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:22:39+02:00"
-    },
-    {
-      "id": 307296,
-      "name": "3M Trennscheibe Cubitron3 125x1mm für Inox/Stahl, Präzisionskorn, gerade Form",
-      "category": "elektronik",
-      "price": 26.48,
-      "priceBefore": 46.82,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41UkvjP0SFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b9f3b9835b1a180?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:22:24+02:00"
-    },
-    {
-      "id": 311918,
-      "name": "NICENEEDED 24 Stück Weihnachts Press On Nägel Kurzer Quadratischer Kunstnagel Mit Schneeflocken Design Winter Xmas Künstliche Nägel Für Frauen Maniküre Kunst",
-      "category": "drogerie",
-      "price": 3.68,
-      "priceBefore": 5.08,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41QRvyn9f+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/33668c687cddfa68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:21:59+02:00"
     }
   ]
 }
