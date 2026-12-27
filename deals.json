@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T17:46:23.834161+00:00",
+  "updated_at": "2026-12-27T17:48:21.869824+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312292,
+      "name": "Blopens Schablonen Set F",
+      "category": "haushalt",
+      "price": 3.82,
+      "priceBefore": 4.64,
+      "discount": 18,
+      "image": "https://m.media-amazon.com/images/I/41vSuy62SQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aaa38ea894bf06cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:48:09+02:00"
+    },
+    {
+      "id": 312291,
+      "name": "Mattel Brick Shop Masters of the Universe – Der Angriff des Sammlers | Bauset mit 593 Teilen und 12 Figuren, Spezialeffekte, für erwachsene Sammler und Kinder a",
+      "category": "spielzeug",
+      "price": 33.99,
+      "priceBefore": 54.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51dfkpDgB4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/61fe53c57cfa4204?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:48:04+02:00"
+    },
+    {
+      "id": 312290,
+      "name": "Maxi-Cosi RodiFix S i-Size, Kindersitz, 100–150 cm, Tonal Black | ISOFIX Kindersitz Auto, 3.5–12 Jahre, 3 Liegepositionen, Verstellbare Höhe/Breite, G-CELL Side",
+      "category": "baby",
+      "price": 117.99,
+      "priceBefore": 179.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31dKvN2DKEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e31c2b136dcbc229?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:47:24+02:00"
+    },
+    {
+      "id": 7063,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 201.0,
+      "priceBefore": 499.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41B5jk8q9RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6572f2e5c55c7c8b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:46:44+02:00"
+    },
     {
       "id": 312288,
       "name": "ProGrade Digital SDXC UHS-II V60 Gold Speicherkarte (256GB) | Lesen bis zu 250 MB/s, Schreiben bis zu 130 MB/s für Schnelle Aufnahmen, Dateiübertragungen und Pr",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/0663c8d771ab86e9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:35:19+02:00"
-    },
-    {
-      "id": 15767,
-      "name": "PETKIT Pura Max 2 Selbstreinigende Katzentoilette, 76L Katzenklo Selbstreinigend,xSecure,Geruchsbeseitigung,App-Steuerung,Große Fassungsvermögen,Automatisches K",
-      "category": "sonstiges",
-      "price": 459.99,
-      "priceBefore": 599.0,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/414fu9ls+NL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8fbbdf0672457a99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:35:09+02:00"
-    },
-    {
-      "id": 312171,
-      "name": "K-Swiss Herren Arvee 1.5 Sneaker, WHT/NVY/GRYVLT/Split, 43 EU",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 99.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31AHD7EVtAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f626c6a396ea15e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:34:54+02:00"
-    },
-    {
-      "id": 312170,
-      "name": "ONLY Onlpower Mid Pushup Dest Skinny DNM",
-      "category": "mode",
-      "price": 13.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31d2CH0DADL._SL500_.jpg",
-      "url": "https://s.pirat.deals/193f5fa5521f3eb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:34:44+02:00"
-    },
-    {
-      "id": 87045,
-      "name": "DJI Osmo 360 Standard Combo, 360 Grad Kamera | 1-Zoll 360° Aufnahmen, Natives 8K 360° Video, Action-Kamera, 4K/120fps & 170° Boost Video, 120MP 360° Foto",
-      "category": "elektronik",
-      "price": 299.0,
-      "priceBefore": 479.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41tASVmrOgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5830605cc9c62f6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:33:44+02:00"
     }
   ]
 }
