@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T12:32:26.801419+00:00",
+  "updated_at": "2026-12-27T12:34:24.178929+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311762,
+      "name": "Marc O'Polo Wendy 1 | aus Veloursleder, mittelhoch",
+      "category": "mode",
+      "price": 159.95,
+      "priceBefore": 229.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/215-CQyxqzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/15a7bb4f6df51a35?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:34:14+02:00"
+    },
+    {
+      "id": 254226,
+      "name": "KAUGIC Inhalationsgerät für Erwachsene und Kinder – Leiser Vernebler mit 2 Modi, Tragbarer Inhalator mit 3 Masken, USB-C Wiederaufladbar für Zuhause und unterwe",
+      "category": "drogerie",
+      "price": 11.54,
+      "priceBefore": 32.98,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41C5szZIE+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a9b752698910f9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:33:59+02:00"
+    },
+    {
+      "id": 311760,
+      "name": "Innerking Skibrille Damen Herren, OTG Ski Brille für Brillenträger UV400 | Snowboard Brille mit Antibeschlag-Doppelscheibe und großem Sichtfeld, helmkompatibel ",
+      "category": "sonstiges",
+      "price": 28.49,
+      "priceBefore": 38.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/31ew4l25MKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/760a389e8d50cbc8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:33:54+02:00"
+    },
+    {
+      "id": 311759,
+      "name": "Klauke 16538. 100pc (S) – Electrical Terminals (100 PC (S), 5.8 mm)",
+      "category": "werkzeug",
+      "price": 7.07,
+      "priceBefore": 43.67,
+      "discount": 84,
+      "image": "https://m.media-amazon.com/images/I/41TOgzab19L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6aaa5357df135163?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:33:24+02:00"
+    },
     {
       "id": 7114,
       "name": "SANDISK Extreme PRO SDXC Speicherkarte 128 GB, bis zu 200 MB/s Lesen",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/1bc8812ed0e22379?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:18:54+02:00"
-    },
-    {
-      "id": 311642,
-      "name": "Dyson Cool™ AM07 Turmventilator – Leistungsstarke Air Multiplier™ Kühlung für Große Räume, Leiser Betrieb, 10 Geschwindigkeitsstufen, 70° Rotation, Fernbedienun",
-      "category": "haushalt",
-      "price": 278.02,
-      "priceBefore": 356.85,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/21ldpDvLDrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1acf08207e739c67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:18:39+02:00"
-    },
-    {
-      "id": 311641,
-      "name": "Dyson Clean+Wash Hygiene Nassreiniger, 2-in-1, Copper und Prussian Blue | Entfernung Nasser Und Trockener Verschmutzungen, Haarentwirrungstechnologie, Selbstrei",
-      "category": "haushalt",
-      "price": 349.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31lVDlhjgjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c05069d7b9db6ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:18:19+02:00"
-    },
-    {
-      "id": 41732,
-      "name": "Dyson Cyclone V10 Kabelloser Staubsauger, Nickel und Kupfer, 150 Airwatt | Hohe Saugleistung, Bis Zu 60 Minuten Laufzeit, Low-Reach-Adapter Für Niedrige Bereich",
-      "category": "haushalt",
-      "price": 479.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/219NMmGTt-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2fc44700cfc2fc3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:18:19+02:00"
-    },
-    {
-      "id": 239893,
-      "name": "3M 4515 Schutzanzug, Typ 5/6, Größe L, Weiß | Overall, atmungsaktiv, komfortabel, CE Kat III Typ 5/6, bietet Schutz vor gesundheitsschädlichem Staub wie Asbestf",
-      "category": "elektronik",
-      "price": 4.45,
-      "priceBefore": 6.57,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/21kcT03XvmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2bee3ac9726980a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:18:14+02:00"
     }
   ]
 }
