@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T12:30:49.645750+00:00",
+  "updated_at": "2026-12-27T12:32:26.801419+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 7114,
+      "name": "SANDISK Extreme PRO SDXC Speicherkarte 128 GB, bis zu 200 MB/s Lesen",
+      "category": "elektronik",
+      "price": 40.0,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51DFxIcTHGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a4d79049cf818dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:32:29+02:00"
+    },
+    {
+      "id": 311757,
+      "name": "Automatische Selbstreinigende Katzentoilette mit App-Steuerung, 10 Sicherheitssensoren, Großes Volumen, App-Steuerung & LED-Display, Effektive Geruchs- & Geräus",
+      "category": "sonstiges",
+      "price": 129.99,
+      "priceBefore": 299.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41V4ZT-4IkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abe2be0ce9563733?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:32:24+02:00"
+    },
+    {
+      "id": 148332,
+      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:32:24+02:00"
+    },
+    {
+      "id": 309266,
+      "name": "Bresdk BH Damen ohne Bügel Große Brüste Seamless Gepolstert Soft Beige XL | Seamless BH Damen, BH breite Träger ohne Bügel, V-Ausschnitt, halbfixierte Cups, U-R",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/414F-NlBe+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/57ab6a6e0216d697?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:32:19+02:00"
+    },
+    {
+      "id": 311754,
+      "name": "Kärcher Terrassenreiniger PCL 6, Druck: max. 10 bar | Wasserdurchfluss: max. 180 l/h, Arbeitsbreite: 300 mm, Bürstendrehzahl 600-800 U/min, für Holz und Kunstst",
+      "category": "werkzeug",
+      "price": 194.0,
+      "priceBefore": 249.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31QrosCwSOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d5657051f30a09a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:32:09+02:00"
+    },
+    {
+      "id": 142953,
+      "name": "Apple iPhone 18 Pro Silikon Case mit MagSafe - Burgunder ​​​​​​​",
+      "category": "elektronik",
+      "price": 57.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21LdtNH5cfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abde14593ad47076?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:31:04+02:00"
+    },
     {
       "id": 311752,
       "name": "Donpapa Hausschuhe Damen Herren Plüsch Memory Foam Faux Lammfell Pantoffeln | Winter, Warme Slippers, Flauschige & Bequeme Weiche, Rutschfeste Sohle, Indoor Out",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c2bee3ac9726980a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:18:14+02:00"
-    },
-    {
-      "id": 311638,
-      "name": "Calvin Klein Men Ss Classic Monogram Tee 2Pk Lv04Rd001G Tees, Multi (Bright White/Breezy Blue), L",
-      "category": "mode",
-      "price": 27.45,
-      "priceBefore": 59.9,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31c8sEQnhzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f96209e822baabbb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:16:49+02:00"
-    },
-    {
-      "id": 151960,
-      "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
-      "category": "drogerie",
-      "price": 184.0,
-      "priceBefore": 399.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41n2dev8bNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:16:34+02:00"
-    },
-    {
-      "id": 215049,
-      "name": "Vitabay Vitamin D3 Depot 20.000 I.E. – 120 vegane Tabletten aus Flechten | 1 Tablette alle 20 Tage (entspricht 1.000 I.E. bzw. 25 µg täglich) – laborgeprüft",
-      "category": "drogerie",
-      "price": 9.71,
-      "priceBefore": 16.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/414EZhMt-0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/11078c8e7e333bdc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:14:39+02:00"
-    },
-    {
-      "id": 307360,
-      "name": "VERO MODA Vmcoco L/S Bomber Noos | Recyceltes Material | Regulär geschnitten Fit | Rundhals | unifarben | wärmend | Reißverschluss | casual-Style",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21qyf0U62TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11a670ef12a36049?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:12:09+02:00"
-    },
-    {
-      "id": 311298,
-      "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
-      "category": "spielzeug",
-      "price": 12.49,
-      "priceBefore": 21.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51++DpcSyiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/487cc5511340e2e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:12:09+02:00"
-    },
-    {
-      "id": 311633,
-      "name": "Handmaster Plus Handtrainer Fingertrainer Unterarmtrainer, leicht, BLAU",
-      "category": "sonstiges",
-      "price": 9.69,
-      "priceBefore": 25.9,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/3179800dTaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2667fbd16846119b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:11:24+02:00"
     }
   ]
 }
