@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T17:54:25.464168+00:00",
+  "updated_at": "2026-12-27T17:56:23.381887+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 298819,
+      "name": "Calvin Klein Unisex Mini Badge Cn LV1CKTJB11 Andere Sweatshirts, Grün (Dusty Olive), 12 Jahre",
+      "category": "mode",
+      "price": 30.54,
+      "priceBefore": 38.36,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31lARE3n3qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdac602d88c7a22e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:55:49+02:00"
+    },
+    {
+      "id": 11780,
+      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
+      "category": "mode",
+      "price": 25.45,
+      "priceBefore": 44.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:55:34+02:00"
+    },
+    {
+      "id": 298150,
+      "name": "F1 25 Standard Edition XBOX Series X | Deutsch",
+      "category": "medien",
+      "price": 26.58,
+      "priceBefore": 32.94,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51MdvufHgiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b534e55742d5cd2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:55:34+02:00"
+    },
+    {
+      "id": 312303,
+      "name": "725 High Rise Bootcut Good Find",
+      "category": "mode",
+      "price": 27.42,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31jnRy8qY+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fe9a39e830e871a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:55:24+02:00"
+    },
+    {
+      "id": 115477,
+      "name": "Vtopmart 5Pack 975ml Meal Prep Boxen | Glasbehälter mit Deckel, Frischhaltedosen Glas mit Deckel für Mikrowelle, Ofen, Gefrierschrank und SpüLmaschine",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.88,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/513+B+M4S7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bb50b52677299fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:54:49+02:00"
+    },
+    {
+      "id": 296456,
+      "name": "NIKE Jordan HEIR Basketballschuh",
+      "category": "mode",
+      "price": 30.17,
+      "priceBefore": 37.14,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/31u1iv+ALsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3786fe755ce7650?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:54:49+02:00"
+    },
     {
       "id": 303725,
       "name": "Low Top",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/ed57626e4e523d8f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:45:14+02:00"
-    },
-    {
-      "id": 312186,
-      "name": "TOM TAILOR Damen Strickpullover aus Baumwolle",
-      "category": "mode",
-      "price": 15.49,
-      "priceBefore": 39.99,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/41ur+JgJbJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c72b98b4b8e337a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:44:24+02:00"
-    },
-    {
-      "id": 298201,
-      "name": "Nothing Ear (3a) Noise-Cancelling-Buds, 45 dB Hybrid ANC Hi-Res Audio Weiß | 12-mm-Treiber und kräftigerem Bass, 6 Mikrofone für klare Anrufe und Aufnahmen, Dua",
-      "category": "elektronik",
-      "price": 63.2,
-      "priceBefore": 99.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41mYNxDS1HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/344291bd5ba58883?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:42:49+02:00"
-    },
-    {
-      "id": 312184,
-      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Dark Blue/White, XL",
-      "category": "sonstiges",
-      "price": 12.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31DjAq6fp7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f18674ff9ba6a97a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:42:04+02:00"
-    },
-    {
-      "id": 175493,
-      "name": "Lefant M210 PRO Omni Saugroboter mit Roller Wischfunktion,20.000 Pa | Rollenmopp-Selbstreinigung,PSD 2.0-Hindernisvermeidung,100% verwicklungsfrei,3 Reinigungsm",
-      "category": "elektronik",
-      "price": 209.99,
-      "priceBefore": 699.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/4179m5om1gL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d36270143eb4e065?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:41:19+02:00"
-    },
-    {
-      "id": 312182,
-      "name": "Yinet-EU Soundbar für TV Geräte, 90W 2-in-1 Trennbare Tower- Lautsprecher Systeme mit Bluetooth 5.3/ARC/Opt/AUX – Wandmontagefähige Home Cinema Sound bar mit Su",
-      "category": "elektronik",
-      "price": 69.98,
-      "priceBefore": 99.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31AtQL-g-lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/92cb10cf6b2891e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:40:44+02:00"
-    },
-    {
-      "id": 55489,
-      "name": "PUMA Damen Softride Remi Knit Laufschuhe, Ash Gray-White-Rose Gold, 39 EU | Komfort bei jedem Schritt, SOFTRIDE Dämpfung und Strickobermaterial, ganz einfach an",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 54.95,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/317hZ2ApSGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6241b0b01604068?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:40:39+02:00"
     }
   ]
 }
