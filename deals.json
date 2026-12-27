@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:12:21.648573+00:00",
+  "updated_at": "2026-12-27T05:16:22.168719+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311045,
+      "name": "alfi SKYLINE Isolierkanne 1,00 l, 12 h heiß, rosewood mat | 24h kalt, Hartglaseinsatz, Edelstahlkörper, Thermoskanne für Kaffee & Tee, Drucktaste für Einhandbed",
+      "category": "elektronik",
+      "price": 32.85,
+      "priceBefore": 47.3,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31KEWsevkSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b56968169dc8c4c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:12:49+02:00"
+    },
     {
       "id": 311044,
       "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d83cbe819f5f8245?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:42:54+02:00"
-    },
-    {
-      "id": 310925,
-      "name": "Lico Jungen BIOLINE KIDS Pantoletten, Marine/ Orange, 39 EU",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 29.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31Cvk1OQJ2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a747ac890ba3fb7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:42:19+02:00"
     }
   ]
 }
