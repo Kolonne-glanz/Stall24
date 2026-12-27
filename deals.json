@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:06:22.259078+00:00",
+  "updated_at": "2026-12-27T05:08:25.235916+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 86364,
+      "name": "WRANGLER Herren Relaxed Fit Jeans, Overdyed Schwarz, 29W / 34L",
+      "category": "mode",
+      "price": 19.52,
+      "priceBefore": 39.96,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/31MG9eJbQeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49dce13be2b29323?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:08:19+02:00"
+    },
     {
       "id": 293161,
       "name": "Ilse Jacobsen - Jacke - ART06 - Damen | Regenmantel, Steppjacke, Übergangsjacke",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/769e1bd1ee42e057?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:40:29+02:00"
-    },
-    {
-      "id": 13236,
-      "name": "TUC Sour Cream & Onion, Cracker, 100 g | Knusprige Cracker mit Sauerrahm- und Zwiebelgeschmack, perfekter Snack für Lunch, Picknicks & Käsebegleitung",
-      "category": "lebensmittel",
-      "price": 1.04,
-      "priceBefore": 1.29,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/41IQwDYIaXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0eba9052ae023264?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:31:04+02:00"
     }
   ]
 }
