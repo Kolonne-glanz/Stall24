@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T07:48:22.653038+00:00",
+  "updated_at": "2026-12-27T07:50:34.331897+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 197275,
+      "name": "Google Pixel 11 - Smartphone ohne SIM-Lock - Obsidian, 256GB | Android Smartphone mit Gemini Intelligence, mehr als 30 Stunden Akkulaufzeit und 6,3 Zoll großem ",
+      "category": "elektronik",
+      "price": 666.0,
+      "priceBefore": 999.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31PW283UaZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3514b5057b84c73e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:50:29+02:00"
+    },
+    {
+      "id": 82848,
+      "name": "Odol-med3 Zahnpasta Extreme Fresh, starke Frische, Atemschutz, Kariesprophylaxe, tägliche Zahncreme, weißere Zähne, 75 ml",
+      "category": "drogerie",
+      "price": 4.25,
+      "priceBefore": 11.96,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/5184pPtpROL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b29cb3a9667acc3a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:49:14+02:00"
+    },
     {
       "id": 3414,
       "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d11b15acc743b8ec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:24:34+02:00"
-    },
-    {
-      "id": 311092,
-      "name": "ACASIS M.2 NVMe & SATA SSD Gehäuse, 10Gbps Aluminium Festplattengehäuse | Werkzeuglos 10Gbps Aluminium Gehäuse für M.2 SSD 2230/2242/2260/2280 mit USB 3.2，Unter",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41AnScqRG9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/09557a4fb4629bd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:23:24+02:00"
-    },
-    {
-      "id": 307426,
-      "name": "LK für iPhone 17 Pro Max/iPhone 18 Pro Max Panzerglas | Staubfreie 1-Schritt-Montage, HD, blasenfrei, kratzfest, bruchsicher, kompatibel mit Hülle Handyanhänge",
-      "category": "elektronik",
-      "price": 3.99,
-      "priceBefore": 8.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/51O6Uk+n7ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e246c4f5f048f54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:22:34+02:00"
     }
   ]
 }
