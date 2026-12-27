@@ -452,12 +452,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       padding: 10px 12px;
       border-radius: 12px;
       background: var(--input-bg);
       border: 1px solid var(--border);
-      text-decoration: none;
       color: var(--text);
       margin-bottom: 8px;
       transition: border-color 0.15s ease;
@@ -465,6 +464,16 @@
 
     .deal-card:hover {
       border-color: var(--accent);
+    }
+
+    .deal-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+      text-decoration: none;
+      color: inherit;
     }
 
     .deal-thumb {
@@ -513,6 +522,13 @@
       text-decoration: line-through;
     }
 
+    .deal-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
     .deal-badge {
       background: #dc2626;
       color: #ffffff;
@@ -522,6 +538,29 @@
       border-radius: 999px;
       white-space: nowrap;
       flex-shrink: 0;
+    }
+
+    .deal-share {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .deal-share:hover {
+      border-color: var(--accent);
+    }
+
+    .deal-share:active {
+      transform: scale(0.92);
     }
 
     .footer-note {
@@ -830,6 +869,13 @@
       }
     }
 
+    function parsePrice(value) {
+      if (typeof value === "number") return Number.isFinite(value) ? value : 0;
+      const cleaned = String(value ?? "").replace(",", ".").replace(/[^\d.-]/g, "");
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) ? num : 0;
+    }
+
     function buildUrl() {
       const params = new URLSearchParams();
       const q = els.keyword.value.trim();
@@ -913,6 +959,39 @@
       return `${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`;
     }
 
+    async function shareDeal(deal) {
+      const safeUrl = sanitizeUrl(deal.url);
+      if (!safeUrl) {
+        showToast("Kein gültiger Link");
+        return;
+      }
+
+      const name = String(deal.name || "Deal").trim();
+      const price = parsePrice(deal.price);
+      const discount = Number(deal.discount || 0);
+
+      const priceText = price > 0 ? ` für ${price.toFixed(2).replace(".", ",")} €` : "";
+      const discountText = discount > 0 ? ` (-${discount}%)` : "";
+      const shareText = `STALL24 Deal: ${name}${priceText}${discountText}`;
+      const title = `${name}${priceText}${discountText}`;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, text: shareText, url: safeUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+      }
+
+      try {
+        await navigator.clipboard.writeText(`${shareText} -> ${safeUrl}`);
+        showToast("Deal-Link kopiert!");
+      } catch {
+        showToast("Teilen fehlgeschlagen");
+      }
+    }
+
     els.form.addEventListener("submit", (e) => {
       e.preventDefault();
       saveState();
@@ -984,28 +1063,43 @@
           ? `Stand: ${new Date(data.updated_at).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`
           : "";
 
-        els.liveDealsList.innerHTML = data.deals.map(d => {
+        els.liveDealsList.innerHTML = data.deals.map((d, idx) => {
           const safeUrl = sanitizeUrl(d.url);
           const safeImage = sanitizeUrl(d.image);
           const safeName = escapeHtml(d.name || "Deal");
-          const price = Number(d.price || 0);
-          const oldPrice = Number(d.priceBefore || 0);
+          const price = parsePrice(d.price);
+          const oldPrice = parsePrice(d.priceBefore);
           const discount = Number(d.discount || 0);
 
           return `
-            <a class="deal-card" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
-              ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
-              <div class="deal-info">
-                <strong>${safeName}</strong>
-                <div class="deal-meta">
-                  <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
-                  ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
+            <div class="deal-card">
+              <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
+                ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                <div class="deal-info">
+                  <strong>${safeName}</strong>
+                  <div class="deal-meta">
+                    <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
+                    ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
+                  </div>
                 </div>
+              </a>
+              <div class="deal-actions">
+                ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
+                <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">📤</button>
               </div>
-              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
-            </a>
+            </div>
           `;
         }).join("");
+
+        els.liveDealsList.querySelectorAll(".deal-share").forEach(btn => {
+          btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const i = Number(btn.dataset.dealIndex);
+            const deal = data.deals[i];
+            if (deal) shareDeal(deal);
+          });
+        });
 
         els.liveDealsSection.hidden = false;
       } catch {
