@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T16:28:22.652490+00:00",
+  "updated_at": "2026-12-27T16:30:52.731029+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310596,
+      "name": "Chicco Eco+ Laufrad - Green Hopper, Fahrrad für Kinder von 18 Monaten bis 3 Jahren (bis zu 25 kg), Laufrad ohne Pedale, Ergonomischer Lenker und Sattel, Anti-Pa",
+      "category": "spielzeug",
+      "price": 20.2,
+      "priceBefore": 35.5,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41LJdt7lrEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3dbd768d56745ca8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:30:49+02:00"
+    },
+    {
+      "id": 312164,
+      "name": "Calvin Klein Damen Athens Schiebe-Sandalen, Schwarz 978, 35.5 EU",
+      "category": "mode",
+      "price": 16.01,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31DmboR+ueL._SL500_.jpg",
+      "url": "https://s.pirat.deals/737340226cf27ea0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:30:49+02:00"
+    },
+    {
+      "id": 308474,
+      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 100.0,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/315yUl86SLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e19d37d84f7f90b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:29:29+02:00"
+    },
+    {
+      "id": 65361,
+      "name": "JBL Flip Essential 3 SE, Tragbarer Bluetooth‑Lautsprecher, Schwarz | Wiederaufladbarem Akku, IP67 Wasser‑ und Staubdicht, 12 Stunden Akkulaufzeit",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 129.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/412Uq+NxrxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/548926dfe47c9735?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:29:24+02:00"
+    },
     {
       "id": 5951,
       "name": "Einhell Akku-Kettensäge GE-LC 18/25 Li-Solo | PXC | 18 V | bis 1,5 PS/1,1 kW | 23 cm Schnittlänge | 4,5 m/s Kettengeschwindigkeit | Kettenschmierung | ohne Akku",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/31c04e315ec5f75f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:35:29+02:00"
-    },
-    {
-      "id": 312044,
-      "name": "Coffee 2.0 Pilzkaffee Pulver mit Kollagen und L-Carnitin, 2026 New Instant-Kaffeemischung mit ausgewählten Pilzextrakten, aromatischer Kaffeegenuss,besondere Ka",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 25.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/51nUVa25RZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/773ad25061541aba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:34:34+02:00"
-    },
-    {
-      "id": 77712,
-      "name": "Victorinox 6x Frühstücksmesser 11 cm Wellenschliff, Tomatenmesser | Vielseitiges Brötchenmesser Set mit rundem Wellenschliff für Brot und Gemüse, ergonomischer ",
-      "category": "haushalt",
-      "price": 22.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/416HNgZWsYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6595fcd18d2cab2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:34:34+02:00"
-    },
-    {
-      "id": 282199,
-      "name": "SEVERIN Mikrowelle Solo, zum Auftauen und Erhitzen, Mikrowellengerät mit Drehteller für gleichmäßige Wärmeverteilung 17 L, 600 W, Weiß/Edelstahl, MW 7883",
-      "category": "haushalt",
-      "price": 51.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31qhoAZAvvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75c4edcc9ec748c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:33:04+02:00"
-    },
-    {
-      "id": 312041,
-      "name": "JACK & JONES Jjepaulos Tee Ss Crew Neck Noos",
-      "category": "mode",
-      "price": 8.13,
-      "priceBefore": 14.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31+eWru5cgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/53b42830a0d21f4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:31:44+02:00"
     }
   ]
 }
