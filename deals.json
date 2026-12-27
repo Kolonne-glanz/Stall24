@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T15:52:23.258338+00:00",
+  "updated_at": "2026-12-27T15:54:24.498449+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312095,
+      "name": "EZVIZ LC3 4MP WLAN Outdoor Flutlicht Kamera mit Einstellbarer Helligkeit | Integrierter 32GB eMMC Speicher, helles LED Flutlicht, KI Bewegungserkennung, Farbnac",
+      "category": "werkzeug",
+      "price": 89.98,
+      "priceBefore": 119.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/21ooiJ2ZkAS._SL500_.jpg",
+      "url": "https://s.pirat.deals/837434b00f8d218b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:54:24+02:00"
+    },
+    {
+      "id": 208645,
+      "name": "KNKA HEPA Luftreiniger für Allergiker, Pollen & Allergene, kompakt, Weiß | HEPA Air Purifier, 100 m³/h CADR, 4 Stufen, 2/4/8h Timer, blau-violettes Licht, Aroma",
+      "category": "werkzeug",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41ZbzUs1BwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/582b3e406c9782cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:54:09+02:00"
+    },
+    {
+      "id": 7936,
+      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 9.74,
+      "priceBefore": 16.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:53:19+02:00"
+    },
+    {
+      "id": 136049,
+      "name": "Wera 950/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, 9-teilig, 05021406001",
+      "category": "werkzeug",
+      "price": 9.09,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31Ad7LIZyPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ee5b36fe4576a92?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:53:19+02:00"
+    },
+    {
+      "id": 312091,
+      "name": "FourFurPets Kratzbaum groß mit Katzenkratzbaum für Maine Coons, Braun | 185 cm Stabil Kratzbaum für große Katzen, mit große Plattform, Körben, Grosse Höhle und ",
+      "category": "sonstiges",
+      "price": 139.99,
+      "priceBefore": 179.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41d4nywXSKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d7b8426df9c912e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:52:59+02:00"
+    },
+    {
+      "id": 312090,
+      "name": "BabybeFun Lernturm ab 1 Jahr - Lernturm klappbar inkl. 360° Sicherheitsnetz - Extra Stabiler und massiver Learning Tower - vormontiert geliefert mit Anti-Kipp-S",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 149.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41DKkCUFONL._SL500_.jpg",
+      "url": "https://s.pirat.deals/72e8fc1937a561c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:52:54+02:00"
+    },
+    {
+      "id": 236020,
+      "name": "Dashcam Auto Vorne Hinten 4K+2K mit 64GB Speicherkarte | WLAN, Rückfahrkamera, 24H Parküberwachung, WDR Nachtsicht, 170° Weitwinkel",
+      "category": "elektronik",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51aAQWTMvRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4436ad95f9be325d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:52:44+02:00"
+    },
+    {
+      "id": 312088,
+      "name": "REDSHIFT ShockStop Endurance Suspension Seatpost for Bike, 27.2mm x 350mm | Active Suspension for Gravel & Road;Reduces Rider Fatigue & Vibrations;Dual-Spring C",
+      "category": "garten",
+      "price": 211.99,
+      "priceBefore": 264.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/415RMG5tVyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dba75cf2cb19e162?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:52:34+02:00"
+    },
     {
       "id": 312086,
       "name": "ProGrade Digital SDXC UHS-II V60 Gold Speicherkarte (128GB) | Lesen bis zu 250 MB/s, Schreiben bis zu 100 MB/s für Schnelle Aufnahmen, Dateiübertragungen und Pr",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/ab6acc7aaf999de9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:49:34+02:00"
-    },
-    {
-      "id": 224165,
-      "name": "Xyndyx Höhenverstellbarer Schreibtisch, 80x60 cm, Hochwertige Tischplatte, elektrischer Schreibtisch höhenverstellbar, Computertisch mit Memory Funktion, Weiß",
-      "category": "haushalt",
-      "price": 79.96,
-      "priceBefore": 129.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41EVSO1R6uL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc0a91f991959d91?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:48:59+02:00"
-    },
-    {
-      "id": 311484,
-      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 139.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:48:49+02:00"
-    },
-    {
-      "id": 311973,
-      "name": "Newshows Strickkleid Damen Winter Herbst Langarm Herbstkleid Winterkleid Elegant Rollkragen Hochzeit Kleid Braun,M",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 36.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31+qrpUzPzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a2174470594da71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:48:14+02:00"
-    },
-    {
-      "id": 311972,
-      "name": "Drohne mit 4K UHD Kamera, 4,5″ LCD Bildschirm auf der Fernbedienung, Drohne mit Bildschirm, FPV Live Bürstenlosem Motor, Erwachsene und Anfänger, Faltbarer RC Q",
-      "category": "auto",
-      "price": 69.99,
-      "priceBefore": 199.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41fPIjuAzgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97cd462204ed161e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:48:04+02:00"
-    },
-    {
-      "id": 83485,
-      "name": "by Amazon Classic Toilettenpapier, 3-lagig, 20 Rollen (1 Packung mit 20), 200 Blatt pro Rolle, FSC-zertifiziert",
-      "category": "drogerie",
-      "price": 7.18,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31E7JmGN7XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aeb9bc58959ed89e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:48:04+02:00"
-    },
-    {
-      "id": 59710,
-      "name": "Musikbox Bluetooth Groß mit 2 Mikrofonen, tragbarer 3-in-1 Bluetooth Lautsprecher, Partybox Bluetooth mit Licht, Party-Lautsprecher Outdoor Indoor, Außen-Lautsp",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41po3nxSFJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad3270dc15135136?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:46:34+02:00"
-    },
-    {
-      "id": 293315,
-      "name": "JACK & JONES Male Slim Fit Jeans Glenn ICON JJ 357 50SPS 3436Blue Denim,Blue Denim,34W / 36L",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 79.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31J32j2RZAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69922fe49a259e4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:45:09+02:00"
-    },
-    {
-      "id": 96048,
-      "name": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - [Nintendo Switch 2 - Key Card]",
-      "category": "medien",
-      "price": 26.99,
-      "priceBefore": 59.99,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/51m2vJeLDcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13351ba38897c278?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:45:09+02:00"
     }
   ]
 }
