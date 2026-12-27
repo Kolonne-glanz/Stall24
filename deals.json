@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T09:14:38.117142+00:00",
+  "updated_at": "2026-12-27T09:16:22.175841+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311384,
+      "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
+      "category": "haushalt",
+      "price": 7.8,
+      "priceBefore": 25.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/511Eb3XsbzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:15:49+02:00"
+    },
+    {
+      "id": 221229,
+      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
+      "category": "drogerie",
+      "price": 21.5,
+      "priceBefore": 64.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f64145ba72ff85?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:15:49+02:00"
+    },
+    {
+      "id": 279191,
+      "name": "animonda vom Feinsten Senior Katzenfutter nass Nassfutter mit Rind (32x 100g), Katzenfutter ab 7 Jahren, ohne Getreide ohne Zucker, mit frischen, fleischigen Zu",
+      "category": "sonstiges",
+      "price": 14.09,
+      "priceBefore": 28.48,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/51sqv7ljA-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d890233db33f45f7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:15:14+02:00"
+    },
+    {
+      "id": 138136,
+      "name": "LIEBESKIND Berlin Damen-Handketten Edelstahl (gold)",
+      "category": "mode",
+      "price": 36.99,
+      "priceBefore": 69.9,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/31+SSZlaiuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1676527cce0fbfa0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:15:04+02:00"
+    },
     {
       "id": 268620,
       "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose ergonomische RGB-Gaming-Maus - optischer 35K DPI Sensor (4-Wege-Scrollrad, 13 anpassbare ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/0cb3f4a8ab7c3837?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:18:04+02:00"
-    },
-    {
-      "id": 305964,
-      "name": "Marc OߴPolo Denim Damen Übergangsjacke, Beige, S | mit abnehmbarem Teddykragen, Regular Fit",
-      "category": "mode",
-      "price": 99.95,
-      "priceBefore": 199.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/415cTz1CV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e7f47a0be086965?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:17:59+02:00"
-    },
-    {
-      "id": 311263,
-      "name": "Calvin Klein Herren Übergangsjacke Padded Nylon Harrington mit Stehkragen, Schwarz (Black), S",
-      "category": "mode",
-      "price": 46.95,
-      "priceBefore": 67.5,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31Kikoa2nKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/782dc6a0c49d36cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:17:19+02:00"
-    },
-    {
-      "id": 311262,
-      "name": "adidas Herren Entrada 26 Sweatshirt, Black/White, M",
-      "category": "sonstiges",
-      "price": 25.83,
-      "priceBefore": 45.0,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31Y8jNDehBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf0c2685cf4a7166?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:15:14+02:00"
-    },
-    {
-      "id": 264033,
-      "name": "ECtury Weihnachtsgeschenke für Kinder, Glitzerstifte, Geschenke für Mädchen | 12 Filzstifte Outline Zauberstifte, Basteln Mädchen, Geschenk Mädchen 4-12 Jahre, ",
-      "category": "haushalt",
-      "price": 6.95,
-      "priceBefore": 10.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/61jlOJzcUJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09da70cad8011026?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:15:04+02:00"
     }
   ]
 }
