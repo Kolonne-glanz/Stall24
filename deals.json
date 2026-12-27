@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:54:24.498449+00:00",
+  "updated_at": "2026-12-27T15:56:23.491476+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312099,
+      "name": "NAME IT Nmflinlas Ls Top Box",
+      "category": "mode",
+      "price": 6.52,
+      "priceBefore": 10.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/21JFdxTEnqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d7eb4d04d694d8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:55:44+02:00"
+    },
+    {
+      "id": 312098,
+      "name": "Fondue Set für 8 Personen mit Fonduegabeln - Käse & Schokolade - Rostfrei & Regulierbar (Fondue)",
+      "category": "haushalt",
+      "price": 44.99,
+      "priceBefore": 79.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41w19kKmUnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6dabe6cfc0f062d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:55:34+02:00"
+    },
+    {
+      "id": 307026,
+      "name": "Calvin Klein Damen Hoodie mit Reißverschluss Terry Logo Waist Cropped, Beige (Vanilla Heather), M",
+      "category": "mode",
+      "price": 45.89,
+      "priceBefore": 99.9,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41ZmP7D5e6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/40921a86803e14be?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:54:54+02:00"
+    },
+    {
+      "id": 32427,
+      "name": "Dreo Energiesparender Heizlüfter, 34 dB Leiser 1500W Elektrischer PTC Keramik, Thermostat, Überhitzungs- & Kippschutz, 12 Std. Timer, Elektroheizung für Räume S",
+      "category": "werkzeug",
+      "price": 42.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/419LOTmgtqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e06828cba605112?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:54:49+02:00"
+    },
     {
       "id": 312095,
       "name": "EZVIZ LC3 4MP WLAN Outdoor Flutlicht Kamera mit Einstellbarer Helligkeit | Integrierter 32GB eMMC Speicher, helles LED Flutlicht, KI Bewegungserkennung, Farbnac",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/fc3daa87fb288a37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:51:24+02:00"
-    },
-    {
-      "id": 269588,
-      "name": "JIATAOBAO Boxershorts Herren 6er Pack Unterhosen Männer Baumwolle Atmungsaktiv Weiche Herrenunterwäsche Ohne Kratzenden Zettel, Sportunterhosen Retroshorts Gr. ",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 13.99,
-      "discount": 7,
-      "image": "https://m.media-amazon.com/images/I/31KGbdiNaAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e93e79da39645593?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:51:14+02:00"
-    },
-    {
-      "id": 311978,
-      "name": "Legero Weiblich Tanaro 5.0 Vivid PINK (PINK) 5650",
-      "category": "mode",
-      "price": 48.81,
-      "priceBefore": 99.95,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/21frEJ51uOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2188c3bf9be7d6cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:50:34+02:00"
-    },
-    {
-      "id": 311977,
-      "name": "Geox Woman D BULMYA B Sneakers Dove Grey 35_EU",
-      "category": "mode",
-      "price": 49.99,
-      "priceBefore": 99.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41tjCJLYA4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a19674fb665aed6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:49:34+02:00"
-    },
-    {
-      "id": 7191,
-      "name": "Melitta BellaCrema Speciale, Kaffeebohnen, Stärke 3/5, 1KG - Coffee Roast Level",
-      "category": "lebensmittel",
-      "price": 14.99,
-      "priceBefore": 21.49,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41oHDrNK-DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab6acc7aaf999de9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:49:34+02:00"
     }
   ]
 }
