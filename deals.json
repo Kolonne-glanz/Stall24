@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:32:29.493923+00:00",
+  "updated_at": "2026-12-27T08:34:36.056027+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 289410,
+      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
+      "category": "drogerie",
+      "price": 20.02,
+      "priceBefore": 54.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:34:34+02:00"
+    },
+    {
+      "id": 270241,
+      "name": "AUVON Tablettenbox 7 Tage Morgens Abends, einseitig öffnend, gut bedienbar | Tragbare Medikamentenbox Pillendose für Medikamente, Vitamine, Fischöl, Nahrungserg",
+      "category": "drogerie",
+      "price": 6.95,
+      "priceBefore": 10.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41kbpflbKzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d374ef0d972a9781?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:33:49+02:00"
+    },
+    {
+      "id": 261653,
+      "name": "LEGO Creator 3in1 Spaceshuttle 31134 | Spielzeug ab 6 Jahren, Jungen & Mädchen, Raumschiff und Astronaut, Konstruktionsspielzeug für Kinder, Geschenkidee, 144 T",
+      "category": "spielzeug",
+      "price": 7.63,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41GBaVMMAPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18ac8250e89ea72a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:33:49+02:00"
+    },
+    {
+      "id": 219981,
+      "name": "Weihnachtsbeleuchtung Außen Innen mit Weihnachtsmannmuster 208x96cm 140LED | Warmweiß Lichtervorhang Weihnachten, Wasserdicht Lichterkette Außen Strom mit Timer",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 22.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/51SemK9cJ2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f0eaea6e266a4ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:33:09+02:00"
+    },
     {
       "id": 311298,
       "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/4f42d6cf5ec83134?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:33:04+02:00"
-    },
-    {
-      "id": 569,
-      "name": "Fanttik Slim V8 APEX Kabelloser Akku Autostaubsauger, 4-in-1 Mini (Schwarz) | tragbarer RobustClean™ Handstaubsauger mit 19000 Pa/45 AW, 2 Saugmodi, One-Touch-E",
-      "category": "haushalt",
-      "price": 66.99,
-      "priceBefore": 99.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41l8D27LhgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/284011129a2e0495?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:33:04+02:00"
-    },
-    {
-      "id": 192056,
-      "name": "iRobot Roomba 115 Saugroboter, 15.000 Pa Saugkraft, Laser-Navigation | Borsten-Gummibürste mit Kammstruktur gegen Verheddern, ausziehbare Seitenbürste, Kantenre",
-      "category": "haushalt",
-      "price": 129.0,
-      "priceBefore": 249.0,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31e0Yd+sMbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c962bf828867624?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:31:39+02:00"
-    },
-    {
-      "id": 311180,
-      "name": "ZOXOZ Kurze Hosen Herren Shorts Sommer Freizeit Chino Stretch Kurze Hose Herren Baumwolle mit Taschen Himmelblau XL",
-      "category": "mode",
-      "price": 26.33,
-      "priceBefore": 30.98,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/31WKytpnmhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88ed76322d1c4886?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:31:09+02:00"
-    },
-    {
-      "id": 311178,
-      "name": "Calvin Klein Unisex Small Chest Inst. Logo Reg Cn LV1CKTJB10 Other Sweatshirts, PINK (Mangano Calcite), 6 Jahre",
-      "category": "mode",
-      "price": 16.68,
-      "priceBefore": 54.9,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/31kGvYvasKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/da4bcfc3f5a6db18?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:30:09+02:00"
     }
   ]
 }
