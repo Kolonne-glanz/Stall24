@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:00:58.465849+00:00",
+  "updated_at": "2026-12-27T22:02:24.483896+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312685,
+      "name": "NBEADS Skript PET Malschablone 29.7 × 21cm Wiederverwendbare DIY Kunstschablonen Hohle Malschablone Zum Bemalen von Holz Stoff Papier Wänden Leinwand Und Möbeln",
+      "category": "haushalt",
+      "price": 4.19,
+      "priceBefore": 14.01,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41j5v9HCL-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6645f262ef7070bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:01:54+02:00"
+    },
+    {
+      "id": 270650,
+      "name": "Fuze Tea Zero Schwarztee Zitrone-Zitronengras, Einweg Flasche, 12 x 400 ml | Zuckerfreies Erfrischungsgetränk mit Schwarztee und Zitronengeschmack, Tee aus nach",
+      "category": "lebensmittel",
+      "price": 9.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51mvuSh3hbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/72b8859ed40a045b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:01:49+02:00"
+    },
+    {
+      "id": 222590,
+      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
+      "category": "drogerie",
+      "price": 9.84,
+      "priceBefore": 17.01,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:01:44+02:00"
+    },
     {
       "id": 304878,
       "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:28:39+02:00"
-    },
-    {
-      "id": 6414,
-      "name": "Oral-B iO Series 10 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, iOSense, Electric Toothbrush mit 7 Putzmodi für Zahnpflege",
-      "category": "drogerie",
-      "price": 299.99,
-      "priceBefore": 609.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51CNbAJa2pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9671da8ffce5c215?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:27:49+02:00"
-    },
-    {
-      "id": 312564,
-      "name": "camel active Damen 57AAN02-200430_37 Taupe 37 EU",
-      "category": "mode",
-      "price": 35.22,
-      "priceBefore": 64.88,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31Ync-qSbEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9771c643109e8f11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:27:39+02:00"
-    },
-    {
-      "id": 298516,
-      "name": "721 High Rise Skinny Good Find",
-      "category": "mode",
-      "price": 30.23,
-      "priceBefore": 42.84,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31ZWJi7XemL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33e5b197d243ee6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:27:29+02:00"
     }
   ]
 }
