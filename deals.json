@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:50:45.075930+00:00",
+  "updated_at": "2026-12-27T13:52:24.774971+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 62600,
+      "name": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 52-B1200si, Blau | Kabelloser Elektrorasierer, Trimmer mit 50 Min. Akku, Wasserdicht, Made in Germany,",
+      "category": "drogerie",
+      "price": 74.99,
+      "priceBefore": 159.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41z4BJpcVjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/19bfb675b525ca45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:51:49+02:00"
+    },
+    {
+      "id": 311856,
+      "name": "Just For Men Bart und Schnurrbart Mittelbraun M35 | Bartfarbe, Bart Tönung für Männer, einfache Anwendung, eliminiert Graue Haare - Verpackung kann von der Abbi",
+      "category": "drogerie",
+      "price": 8.46,
+      "priceBefore": 13.87,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/511lhZLiRLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb31822349d1e752?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:51:04+02:00"
+    },
+    {
+      "id": 57804,
+      "name": "VERO MODA Female Strickjacke VMMAYBE Strickjacke | Cardigan",
+      "category": "mode",
+      "price": 31.45,
+      "priceBefore": 44.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41KG0Bpt4dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f7af0f0a0d8b651?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:50:59+02:00"
+    },
     {
       "id": 311854,
       "name": "LETOUR Nordlicht Projektor Aurora Lampe Ozean Polarlicht Stimmungslicht | 16 RGB Colors 4 Timer USB Aufladen Nachtlicht Sternenprojektor Zimmer Deko Teenie Mädc",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/d15d3b509cbfc61e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:20:29+02:00"
-    },
-    {
-      "id": 305925,
-      "name": "721 High Rise Skinny Good Find",
-      "category": "mode",
-      "price": 32.46,
-      "priceBefore": 43.36,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31ZWJi7XemL._SL500_.jpg",
-      "url": "https://s.pirat.deals/180cf71f22545c30?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:20:04+02:00"
-    },
-    {
-      "id": 283019,
-      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox",
-      "category": "mode",
-      "price": 27.68,
-      "priceBefore": 75.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2ecc3f108731058?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:19:39+02:00"
-    },
-    {
-      "id": 311735,
-      "name": "Upgrade4cars 2 x Auto Luftentfeuchter Kissen 1 kg wiederverwendbar | Gegen Feuchtigkeit & Beschlag | ohne Strom | Unkomplizierte & Schnelle Montage | besonders ",
-      "category": "werkzeug",
-      "price": 28.45,
-      "priceBefore": 39.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41Rj5-ROWLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/378f8e0574674346?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:18:54+02:00"
     }
   ]
 }
