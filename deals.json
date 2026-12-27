@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T20:02:23.156219+00:00",
+  "updated_at": "2026-12-27T20:04:22.462312+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312534,
+      "name": "Michelin Hochdruckreiniger MPX22EHDS mit Double Speed System (2200 W, 160 bar, 460 l/h)",
+      "category": "werkzeug",
+      "price": 66.1,
+      "priceBefore": 97.94,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/3154lcvR5cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac5715890dc474e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:03:59+02:00"
+    },
+    {
+      "id": 267027,
+      "name": "Toshiba 43UV3463DA Fernseher 43 Zoll VIDAA Smart TV mit 4K UHD Auflösung | Dolby Vision HDR | 3x HDMI | 2x USB | Dolby Audio | Sprachsteuerung | Frameless Desig",
+      "category": "elektronik",
+      "price": 269.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/412Ult-Ps8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba8006bb206661ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:03:59+02:00"
+    },
+    {
+      "id": 309548,
+      "name": "Zenker Backform für 24 Husarenkrapfen & Engelsaugen, beschichtetes Backblech (38 x 27 cm), für leckere Kekse mit Füllung, Keks-Backform, Menge: 1 Stück",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 14.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41k+5zs4L7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c20b97c35375bcf4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:03:04+02:00"
+    },
+    {
+      "id": 312531,
+      "name": "Echo Dot (5. Generation) | Weiß + OSRAM SMART+ Smarte Steckdose mit Matter, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 107.98,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41sxRc17gdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dd3d7be3dd0201d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:02:59+02:00"
+    },
     {
       "id": 312078,
       "name": "Superfit Weiblich HUSKY1 Blau/Rosa 8020",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/142a787ed2080c87?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:41:24+02:00"
-    },
-    {
-      "id": 74401,
-      "name": "by Amazon Lungo Aluminium-Kaffeekapseln, kompatibel mit Nespresso, mittelgeröstet, 100 Stück (5 Packungen mit je 20 Stück) – Rainforest Alliance zertifiziert",
-      "category": "lebensmittel",
-      "price": 17.96,
-      "priceBefore": 18.89,
-      "discount": 5,
-      "image": "https://m.media-amazon.com/images/I/411dvOgxzFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bd21ffe8dd777e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:41:04+02:00"
-    },
-    {
-      "id": 312413,
-      "name": "BEDLORE Matratzen Topper 180x200cm, Kühlendes Bambus-Viskose(Beige) | Kühl Bambus-Viskose, Weich & Rückenschmerzlindernd, 40cm Tiefe Taschen, Oeko-TEX Zertifizi",
-      "category": "haushalt",
-      "price": 50.24,
-      "priceBefore": 66.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51x1m95ywmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1aadf05b7172761f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:39:24+02:00"
-    },
-    {
-      "id": 312412,
-      "name": "Bacalar® Topper 180x200cm H1/H2, Kaltschaum mit Stützkraft | 5 cm hoch, Anti-Rutsch-System, Matratzentopper mit waschbarem Bezug, Matratzen Topper für Bett, Box",
-      "category": "haushalt",
-      "price": 69.99,
-      "priceBefore": 89.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/411kSw7GFeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46fd0fe4c999efa9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:39:04+02:00"
-    },
-    {
-      "id": 81459,
-      "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
-      "category": "lebensmittel",
-      "price": 16.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51EBc3DlF4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:39:04+02:00"
     }
   ]
 }
