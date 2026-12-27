@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:02:50.310649+00:00",
+  "updated_at": "2026-12-27T12:04:24.604422+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311714,
+      "name": "Tom Tailor Mädchen Langarmshirt mit Wendepailletten",
+      "category": "mode",
+      "price": 6.0,
+      "priceBefore": 17.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31bm+zpzIAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73ce766cd37ad721?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:03:19+02:00"
+    },
+    {
+      "id": 311713,
+      "name": "Homematic IP Bewässerungsaktor | Smart Home, Stiftung Warentest Sieger 05/2026, App-Steuerung, intelligente Gartenbewässerung, Bewässerungscomputer, 162114A0",
+      "category": "haushalt",
+      "price": 78.13,
+      "priceBefore": 97.65,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31UF6rlO9cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2c470b9122b76dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:03:04+02:00"
+    },
     {
       "id": 311712,
       "name": "NIKE Herren White/Black-White Herren Court Vision Low Next Nature Shoes 44.5",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/01a92aca0f0947bc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:01:09+02:00"
-    },
-    {
-      "id": 311594,
-      "name": "KI Übersetzer Kopfhörer Echtzeit - 198 Sprachen 4-in-1 Übersetzungsgerät | German-English Translator, Bluetooth 6.4 AI-Übersetzungs-Ohrenhörer mit offenem Ohr- ",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 179.99,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/51ihsNt5qEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93e2449479918999?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:00:49+02:00"
-    },
-    {
-      "id": 292093,
-      "name": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub | Kindgerechte Alexa, Smarter WLAN- und Bluetooth-Lautsprecher, Mit sattem Klang, 1 Jahr Kids+ enthalten",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 99.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31dWJMnVE6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba33244a2885dd72?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:00:49+02:00"
     }
   ]
 }
