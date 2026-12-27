@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T15:58:27.048295+00:00",
+  "updated_at": "2026-12-27T16:00:59.035103+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312107,
+      "name": "Rieker Herren U2200 Sneaker Low Blau 41",
+      "category": "mode",
+      "price": 23.54,
+      "priceBefore": 79.95,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/31eRUgjNp-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d927b4104953661?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:00:59+02:00"
+    },
+    {
+      "id": 312108,
+      "name": "DJ·Wang Ergonomischer Gaming Stuhl, Sofa-Komfort Schreibtischstuhl mit Taschenfederkern, 135° Liegefunktion & Fußstütze, PU-Leder PC Bürostuhl bis 150kg, Schwar",
+      "category": "haushalt",
+      "price": 79.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41iHqBhZryL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a790997f98fe1cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:00:59+02:00"
+    },
+    {
+      "id": 236386,
+      "name": "Ring Akku-Videotürklingel 2K Plus (neueste Gen.) | Battery Video Doorbell 2K Plus, Kabellose Türklingel-Kamera, Retinal 2K, 6x-Zoom, Schnellwechsel-Akkupack",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 179.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/21vtpC8e71L._SL500_.jpg",
+      "url": "https://s.pirat.deals/24ac02ad4dfc69a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:00:49+02:00"
+    },
+    {
+      "id": 312105,
+      "name": "MERACH CV30 Vibrationsplatte, Leistungsstarke und Leise | Bluetooth-Lautsprecher, Leiser Betrieb, Komfortable Silikonoberfläche, Fernbedienung, Heimtraining",
+      "category": "sonstiges",
+      "price": 79.98,
+      "priceBefore": 99.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51Wd1nc8AxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdc924a1581972c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:00:14+02:00"
+    },
+    {
+      "id": 312104,
+      "name": "OtterBox Trusted Glass Displayschutz für Samsung Galaxy A23 5G | Gehärtetes Glas, Schutz vor Kratzern und Stürzen",
+      "category": "elektronik",
+      "price": 8.49,
+      "priceBefore": 19.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41C7RfZfqEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd9b7ec8677b6fc7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:58:34+02:00"
+    },
+    {
+      "id": 7932,
+      "name": "Ninja Artisan Outdoor-Pizzaofen & Heißluftfritteuse, 4 Funktionen, Grau | Pizza, Air Fry, Bake, Prove, 5 Pizzaeinstellungen, 30-cm-Pizzastein, Pizzaschale, Back",
+      "category": "haushalt",
+      "price": 222.22,
+      "priceBefore": 349.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41Sv35u0LnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09cfbddfd6540d75?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:58:34+02:00"
+    },
     {
       "id": 7464,
       "name": "fischer Meister-Box Wohnraum, 160-teiliges Dübel- und Schraubenset, 6-8 mm Durchmesser, 30-50 mm Länge, für Heimwerker und Profis, universeller Einsatz für unbe",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/de1b9b5d1d5b375b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:57:14+02:00"
-    },
-    {
-      "id": 2697,
-      "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 144.98,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/21R+BxjzfUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f33c5c209c0b0772?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:57:04+02:00"
-    },
-    {
-      "id": 310002,
-      "name": "OTraki Duschvorhang 120x200cm, Duschvorhang Durchsichtig Antischimmel Waschbar Eva Badewannenvorhang für Badezimmer Familie mit 8 Ringen",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 14.68,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41QlgF9bvlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a578a45148f07478?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:57:04+02:00"
-    },
-    {
-      "id": 104430,
-      "name": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech | PFAS-freie Keramikbeschichtung, Automatische Luftstrom-Regulierung, 2630W, Eissilber",
-      "category": "haushalt",
-      "price": 259.99,
-      "priceBefore": 401.29,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41toPsNm3YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd51418eac8e5bbe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:56:29+02:00"
-    },
-    {
-      "id": 286409,
-      "name": "Tommy Hilfiger Damen Handtasche Daily Crossover Verstellbarer Tragegurt, Blau (Space Blue), Einheitsgröße",
-      "category": "mode",
-      "price": 46.37,
-      "priceBefore": 56.56,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/41lZze8zZOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83d395f131e3c8e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:56:24+02:00"
-    },
-    {
-      "id": 311984,
-      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted918_4Am014 XL | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 17.02,
-      "priceBefore": 36.95,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31pESJv2zqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ee0f81c617a7c68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:55:44+02:00"
-    },
-    {
-      "id": 69475,
-      "name": "Proraso Aftershave Balsam Rote Linie",
-      "category": "drogerie",
-      "price": 6.29,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41AjUnteH5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9878e7fa2e7766f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:55:34+02:00"
     }
   ]
 }
