@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T19:06:27.737827+00:00",
+  "updated_at": "2026-12-27T19:08:23.467656+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312449,
+      "name": "Apple MFi Zertifiziert Dünne Geldbörsen-Tracker-Karte (nur iOS), Kompatibel mit Apple Find My, Unterstützt Kabelloses Laden, bis zu 10 Jahr Akkulaufzeit, für Wa",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 129.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/41Vqen4zzpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df950948d21aaf7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:08:19+02:00"
+    },
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:06:49+02:00"
+    },
     {
       "id": 312447,
       "name": "48-teiliges Silvester Deko 2027 Set, Happy New Year Girlande, Brillen | 30 Fotorequisiten, 9 Kuchenstecker, Karton, Schwarz Gold, Brillen 13×15,5 cm, Silvester ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c148b02a76555d06?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:07:19+02:00"
-    },
-    {
-      "id": 304161,
-      "name": "Maserati Damen Uhr, COMPETIZIONE Kollektion, Zeit und Datum - R8853100509",
-      "category": "mode",
-      "price": 126.74,
-      "priceBefore": 169.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31sJQc4u-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c819faafd2a081bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:19+02:00"
-    },
-    {
-      "id": 312328,
-      "name": "Skechers Mädchen Microspec Max Advance Glitz Gala Turnschuhe, Black Synthetic Rose Gold Trim, 27 EU",
-      "category": "mode",
-      "price": 31.91,
-      "priceBefore": 49.95,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41qk7Yxi3pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/037c4daf46079744?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:09+02:00"
     }
   ]
 }
