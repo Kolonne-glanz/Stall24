@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:40:36.819329+00:00",
+  "updated_at": "2026-12-27T04:42:23.236674+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311029,
+      "name": "Minifire 27\" FHD 120Hz Monitor,DP&HDMI,Eye-Care,Bildschirm (MF27X3AL) | HDMI- &DisplayPort-Anschlüsse, ultradünnes Gehäuse, Flicker-Free & Low Blue Light,Büro, ",
+      "category": "elektronik",
+      "price": 99.99,
+      "priceBefore": 116.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/51zdXpKdEHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44b9b12168af242b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:41:24+02:00"
+    },
     {
       "id": 311027,
       "name": "Calvin Klein Belts (Packung mit 2)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/1b76232929e181cf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:12:49+02:00"
-    },
-    {
-      "id": 310909,
-      "name": "DiMarzio HSS Verkabelung für Stratocaster E-Gitarre | Verlötetes, einbaufertiges Set mit Potis, Buchse, Kondensatoren, Schalter (GW2113)",
-      "category": "medien",
-      "price": 100.69,
-      "priceBefore": 149.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/5154cNQuCrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37a130a2be251089?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:12:19+02:00"
     }
   ]
 }
