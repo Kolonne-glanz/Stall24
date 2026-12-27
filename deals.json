@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:26:24.216232+00:00",
+  "updated_at": "2026-12-27T08:28:21.188648+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 294236,
+      "name": "WMF Function 4 Topfset Induktion 4-teilig, Cromargan Edelstahl poliert, Glasdeckel mit 4 Abgießfunktionen, Induktionstöpfe, Innenskalierung",
+      "category": "haushalt",
+      "price": 259.58,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41zuM1SYL-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/75469085f19e7901?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:27:54+02:00"
+    },
+    {
+      "id": 311289,
+      "name": "Crucial Pro DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL36, Overclocking Gaming, Intel XMP 3.0 / AMD Expo, PC Computer Arbeitsspeicher, Weiß - CP2K16G60C36U5W",
+      "category": "elektronik",
+      "price": 593.01,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/310mzf8nkNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b29ca80a87f27dc5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:27:14+02:00"
+    },
+    {
+      "id": 311162,
+      "name": "Calvin Klein Herren Sweatshirt Monologo Waffle Rundhalsausschnitt, Elfenbein (Ivory), XXS",
+      "category": "mode",
+      "price": 13.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31k8R-MgZsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b7b3ed166101691?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:27:04+02:00"
+    },
     {
       "id": 311287,
       "name": "Hama TV Wandhalterung, neigbar (TV Wandhalterung 32-75 Zoll, VESA 50x50 bis VESA 600x400, bis 40 kg, mit Fischer-Dübeln) schwarz",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/2c791dc60a1b6140?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:24:14+02:00"
-    },
-    {
-      "id": 311171,
-      "name": "AFERIY P010 800 W Solargenerator mit 100 W Solarpanel, 512 Wh LiFePO4-Akku | 1,5 Std. Schnellladung, Tragbare Powerstation mit USV < 10 ms, 8 Ausgängen, BMS, fü",
-      "category": "werkzeug",
-      "price": 390.0,
-      "priceBefore": 499.0,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51dH6QwyJkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d26a21d39aacf86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:24:14+02:00"
-    },
-    {
-      "id": 131549,
-      "name": "Apple AirPods 5 Kabellose In Ear Kopfhörer | Bluetooth Kopfhörer, Aktive Geräuschunterdrückung, Personalisiertes 3D Audio, Live Übersetzung, USB C Ladecase, H2 ",
-      "category": "elektronik",
-      "price": 129.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21a0Axklq-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d09dbdb8c1cf900?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:24:14+02:00"
-    },
-    {
-      "id": 311168,
-      "name": "Forest PAL 2,5 g # 16 Pastell Grün",
-      "category": "sonstiges",
-      "price": 6.16,
-      "priceBefore": 43.12,
-      "discount": 86,
-      "image": "https://m.media-amazon.com/images/I/41Lv-MPZULL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22c8f177f65a7431?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:23:24+02:00"
     }
   ]
 }
