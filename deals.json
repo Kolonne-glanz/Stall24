@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T18:46:33.028440+00:00",
+  "updated_at": "2026-12-27T18:48:36.091452+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 288254,
+      "name": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück | 270Std,870g,Weihnachtskerzen 100% Natürliches Sojawachs,Wichtel Geschenke,Kleine We",
+      "category": "haushalt",
+      "price": 8.48,
+      "priceBefore": 15.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/51FdxQ8R2XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ddbd5f7e0b40709?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:48:04+02:00"
+    },
+    {
+      "id": 312420,
+      "name": "adidas Damen Ripstream Team Thin Straps V-Back Swimwear, Black, 28W",
+      "category": "sonstiges",
+      "price": 22.49,
+      "priceBefore": 35.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/21lMn+ZXxcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c4434a1ed385b78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:46:34+02:00"
+    },
     {
       "id": 312419,
       "name": "Einhell VDE 20-tlg. Schraubendreher-Set | Schraubendrehergriff | Wechselklingen | SL / PH / PZ / T | Phasenprüfer | Schaltschrankschlüssel | inkl. Tasche",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/6bb50b52677299fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:54:49+02:00"
-    },
-    {
-      "id": 296456,
-      "name": "NIKE Jordan HEIR Basketballschuh",
-      "category": "mode",
-      "price": 30.17,
-      "priceBefore": 37.14,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/31u1iv+ALsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3786fe755ce7650?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:54:49+02:00"
-    },
-    {
-      "id": 303725,
-      "name": "Low Top",
-      "category": "mode",
-      "price": 29.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31af+U1VRNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f670d18e716a60d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:54:14+02:00"
     }
   ]
 }
