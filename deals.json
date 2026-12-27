@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:16:24.181847+00:00",
+  "updated_at": "2026-12-27T22:18:21.508155+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291879,
+      "name": "LG 27UP85ZK-W 27 Zoll 4K UHD IPS Monitor, DisplayHDR 400, 95% DCI-P3, 1x USB-C (90W), 2X HDMI 2.0, 1x DisplayPort 1.4, Weiß",
+      "category": "elektronik",
+      "price": 199.74,
+      "priceBefore": 299.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51x6U+JwxEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b19809c4ef3e985c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:18:14+02:00"
+    },
+    {
+      "id": 312705,
+      "name": "Fjällräven Damen Keb Trousers Curved W Pants, Schwarz, 34 EU",
+      "category": "sonstiges",
+      "price": 154.05,
+      "priceBefore": 239.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31eB6G1T4eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4209e1ac61094275?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:17:44+02:00"
+    },
+    {
+      "id": 295321,
+      "name": "Calvin Klein Damen Bikini 2Pk LV00QF9364 Bikini, Diamond Logo Oxford Tan/Soft Mokka, L",
+      "category": "mode",
+      "price": 18.64,
+      "priceBefore": 44.9,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41q+A2FtJBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/721063a81ec54df8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:17:34+02:00"
+    },
     {
       "id": 312703,
       "name": "Die Märchenbraut - Die komplette 13 teilige Serie [2 DVDs]",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/2cf58a1e66d3dc0e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:40:44+02:00"
-    },
-    {
-      "id": 241179,
-      "name": "adidas Herren Entrada 26 Sweatshirt, White/Black, L",
-      "category": "sonstiges",
-      "price": 30.49,
-      "priceBefore": 45.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/21jZA9DAvmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/457bf7f0ff0af582?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:39:09+02:00"
-    },
-    {
-      "id": 312585,
-      "name": "Beyblade X Clip & Rip Starter mit rechtsdrehendem Takara Tomy Angriffs-Typ Kreisel, Battle-Kreisel Spielzeug, ab 8 Jahren",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51f0bOJ8lGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7da26ea669fd9f5b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:38:29+02:00"
-    },
-    {
-      "id": 12139,
-      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
-      "category": "medien",
-      "price": 69.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:37:19+02:00"
     }
   ]
 }
