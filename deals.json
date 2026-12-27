@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T14:26:23.446666+00:00",
+  "updated_at": "2026-12-27T14:28:22.086558+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311927,
+      "name": "SCHOTT ZWIESEL Bordeaux Rotweinglas Classico (6er-Set), klassische Bordeauxgläser für Rotwein, spülmaschinenfeste Tritan-Kristallgläser, Made in Germany (Art.-N",
+      "category": "haushalt",
+      "price": 21.45,
+      "priceBefore": 27.5,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41F4bFXLHOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a726a8fa854a5fd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:27:39+02:00"
+    },
+    {
+      "id": 265408,
+      "name": "Kismile Slow Juicer Entsafter, Touchscreen, 135 mm Einfüllschacht, 300 W | Intuitiver Touchscreen, schlankes platzsparendes Design für Obst- und Gemüsesäfte",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41Ta+ou6iOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4b885c27eb0561b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:27:09+02:00"
+    },
+    {
+      "id": 11780,
+      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
+      "category": "mode",
+      "price": 25.45,
+      "priceBefore": 44.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:26:24+02:00"
+    },
     {
       "id": 265688,
       "name": "TAN REN Heavy Duty Machete mit Scheide, Full Tang Jagdmesser, Survival | Full Tang Jagdmesser mit feststehender Klinge und Holzgriff; Heavy Duty Machete mit Sch",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/847142b2d9cc3d9b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:12:59+02:00"
-    },
-    {
-      "id": 311807,
-      "name": "JP 1880, Herren, Große Größen, Sakko Zeus FLEXNAMIC®",
-      "category": "mode",
-      "price": 57.88,
-      "priceBefore": 199.99,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/31uvUyT52IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8cdf1051c3cecbf5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:12:54+02:00"
-    },
-    {
-      "id": 311806,
-      "name": "COSLUS C42 kabelloser Nagelfräser mit Präziser 35000U/min Rosa Boxiß | Professionelle Maniküre und Pediküre, wiederaufladbar für Heimstudio und Reisen, für Anfä",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 15.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41uX+72pf4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/866bb5044f805daa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:11:19+02:00"
-    },
-    {
-      "id": 311804,
-      "name": "BTHRORO Kinderschmuck Weihnachten Weihnachts Kette Armband Ohrringe Ringe | Weihnachts Schmuckset Mädchen Perlen Halskette Armbänder Ringe Ohrclips Weihnachten ",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/51y93j-o-wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aff03a28244a2f68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:06:59+02:00"
     }
   ]
 }
