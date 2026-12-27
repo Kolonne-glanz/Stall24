@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T23:16:23.344017+00:00",
+  "updated_at": "2026-12-27T23:18:22.761316+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 144282,
+      "name": "Rieker Damen Slip-On Sneaker 45913, Frauen Halbschuhe, Grün ,40 EU | Entdecken Sie den Rieker Damen Halbschuh Slipper: Komfortabel, modisch und schockabsorbiere",
+      "category": "mode",
+      "price": 45.52,
+      "priceBefore": 69.95,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/419AHnbQlrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7385797a6ef84e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:18:09+02:00"
+    },
+    {
+      "id": 312779,
+      "name": "Marc OߴPolo Damen Shirtbluse aus Viskose Langarm, Cremefarben (Stony Sand), 36",
+      "category": "mode",
+      "price": 16.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31hxouj2WVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d78dbb25e63c82cb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:16:59+02:00"
+    },
+    {
+      "id": 312778,
+      "name": "Jack & Jones Herren Cargohose Jack & Jones Male Cargo-Hose Cargo Fit Cargo-Hose",
+      "category": "mode",
+      "price": 11.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21ldxt+65CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73603ce0b55f7d81?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:16:34+02:00"
+    },
     {
       "id": 229528,
       "name": "Calvin Klein Damen Cupsole Sneaker Chunky Laceup aus Leder, Mehrfarbig (Black/White/Black), 39",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/b4cd83f6ab0c67eb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:38:59+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:38:24+02:00"
-    },
-    {
-      "id": 312659,
-      "name": "NAME IT Nkfrusitta Ls Bow Blouse | Long Sleeved Top",
-      "category": "mode",
-      "price": 23.95,
-      "priceBefore": 39.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51YH1445IcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/92e5c724b5ef49f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:37:44+02:00"
-    },
-    {
-      "id": 99581,
-      "name": "Lily's Kitchen Mit natürlichen Zutaten hergestellt, Dosen-Nassfutter Hundesenior-Rezeptur mit Truthahn 6 x 400g",
-      "category": "sonstiges",
-      "price": 18.73,
-      "priceBefore": 23.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/61YDhGabLqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/49d20605cc9a1df3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:36:19+02:00"
     }
   ]
 }
