@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T16:36:22.337463+00:00",
+  "updated_at": "2026-12-27T16:38:24.108259+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 71891,
+      "name": "Samsung Crystal U7099H 4K 75 Zoll (189 cm), UHD Fernseher, Smart TV, 2026 | Crystal Prozessor 4K, HDR10+, Vision AI Companion, Gaming Hub, Metal Stream Design, ",
+      "category": "elektronik",
+      "price": 559.2,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41LmjNE-PML._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d448fe34c3c7511?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:36:59+02:00"
+    },
     {
       "id": 224249,
       "name": "Krups KH442D Control Line Premium Toaster, Edelstahl, 2 kurze Schlitze für 2 Scheiben, Brötchenaufsatz, 6 Bräunungsgrade, 850 W, 23.6 x 32.4 x 20.2 cm, Silber/ ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/a5e98faef2fd3e17?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:41:04+02:00"
-    },
-    {
-      "id": 211629,
-      "name": "Calvin Klein Herren Pufferjacke Nylon Quilted mit Stehkragen, Blau (Dark Sapphire), XS",
-      "category": "mode",
-      "price": 30.94,
-      "priceBefore": 38.2,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/41bfJe-0cbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a083c0491cba7000?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:40:44+02:00"
     }
   ]
 }
