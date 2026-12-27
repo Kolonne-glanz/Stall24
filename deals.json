@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T14:04:22.839786+00:00",
+  "updated_at": "2026-12-27T14:06:24.167661+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311769,
+      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
+      "category": "haushalt",
+      "price": 12.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:06:09+02:00"
+    },
+    {
+      "id": 311881,
+      "name": "StarTech VESA Halterung für Mini-PC/NUC/Thin Client (DOCK-NUC-VESA-MOUNT) | Adapterplatte, VESA 75x75 und 100x100 kompatibel, Für Dockingstationen, Diebstahlsch",
+      "category": "elektronik",
+      "price": 15.44,
+      "priceBefore": 21.41,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/21urdIXpZqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c6a5572db421ca4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:05:44+02:00"
+    },
+    {
+      "id": 301999,
+      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 28.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:05:39+02:00"
+    },
+    {
+      "id": 311879,
+      "name": "Fjällräven Herren Bergtagen GTX Pro Jacke, Black, XS",
+      "category": "sonstiges",
+      "price": 521.28,
+      "priceBefore": 899.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31r6jE4JkZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dcc8c57020a94f80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:05:29+02:00"
+    },
+    {
+      "id": 311878,
+      "name": "Fjällräven Damen Bergtagen GTX Pro Jacke, Black, L",
+      "category": "sonstiges",
+      "price": 545.68,
+      "priceBefore": 899.95,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41Hs2xktApL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ebd24c601e32cb2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:04:24+02:00"
+    },
     {
       "id": 296044,
       "name": "Ring Akku-Videotürklingel Plus 1536p und Schnellwechsel-Akkupack",
@@ -1300,18 +1360,6 @@
       "updated": "2026-12-27T13:41:54+02:00"
     },
     {
-      "id": 311769,
-      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
-      "category": "haushalt",
-      "price": 12.95,
-      "priceBefore": 16.95,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
-      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:41:39+02:00"
-    },
-    {
       "id": 311768,
       "name": "PRSTENLY Oma Geschenk Geburtstag, 9OZ Lavendel Duftkerze | Geschenk für Oma zum Geburtstag Muttertag Ostern, Oma Geburtstagsgeschenk Muttertagsgeschenke Von En",
       "category": "haushalt",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/15a7bb4f6df51a35?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:34:14+02:00"
-    },
-    {
-      "id": 254226,
-      "name": "KAUGIC Inhalationsgerät für Erwachsene und Kinder – Leiser Vernebler mit 2 Modi, Tragbarer Inhalator mit 3 Masken, USB-C Wiederaufladbar für Zuhause und unterwe",
-      "category": "drogerie",
-      "price": 11.54,
-      "priceBefore": 32.98,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41C5szZIE+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a9b752698910f9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:33:59+02:00"
-    },
-    {
-      "id": 311760,
-      "name": "Innerking Skibrille Damen Herren, OTG Ski Brille für Brillenträger UV400 | Snowboard Brille mit Antibeschlag-Doppelscheibe und großem Sichtfeld, helmkompatibel ",
-      "category": "sonstiges",
-      "price": 28.49,
-      "priceBefore": 38.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31ew4l25MKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/760a389e8d50cbc8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:33:54+02:00"
-    },
-    {
-      "id": 311759,
-      "name": "Klauke 16538. 100pc (S) – Electrical Terminals (100 PC (S), 5.8 mm)",
-      "category": "werkzeug",
-      "price": 7.07,
-      "priceBefore": 43.67,
-      "discount": 84,
-      "image": "https://m.media-amazon.com/images/I/41TOgzab19L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6aaa5357df135163?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:33:24+02:00"
-    },
-    {
-      "id": 7114,
-      "name": "SANDISK Extreme PRO SDXC Speicherkarte 128 GB, bis zu 200 MB/s Lesen",
-      "category": "elektronik",
-      "price": 40.0,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51DFxIcTHGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a4d79049cf818dd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:32:29+02:00"
     }
   ]
 }
