@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T15:50:40.236761+00:00",
+  "updated_at": "2026-12-27T15:52:23.258338+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312086,
+      "name": "ProGrade Digital SDXC UHS-II V60 Gold Speicherkarte (128GB) | Lesen bis zu 250 MB/s, Schreiben bis zu 100 MB/s für Schnelle Aufnahmen, Dateiübertragungen und Pr",
+      "category": "elektronik",
+      "price": 107.24,
+      "priceBefore": 142.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41XRLhGKM8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/662f1350aa494cd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:44+02:00"
+    },
+    {
+      "id": 312087,
+      "name": "DWDVBL 50cm Deckenventilator Mit Beleuchtung 48W 220V Dimmbare Deckenleuchte Mit Fernbedienung Und APP 6 Geschwindigkeiten Lampe Mit Ventilator Timer Schlafzimm",
+      "category": "haushalt",
+      "price": 75.99,
+      "priceBefore": 99.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41QIOoERyuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d7f81e9040bced3b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:44+02:00"
+    },
+    {
+      "id": 312085,
+      "name": "Belkin BoostCharge 45 W USB-C Ladegerät, Schnellladegerät, 1-m-USB-C-Kabel | Kompaktes USB-C- Netzteil, PD 3.1, PPS, Typ C Handyladegerät für iPhone Duo, iPhone",
+      "category": "elektronik",
+      "price": 22.0,
+      "priceBefore": 34.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/216LsXYRP9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a0c8e8a117e1d70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:29+02:00"
+    },
+    {
+      "id": 33412,
+      "name": "Bosch Handrührgerät, 2 Rührbesen, 2 Knethaken, Edelstahl, spülmaschinenfest, 4 Stufen, Turbostufe, leicht, leise, 400 W, weiß, CleverMixx MFQ24200",
+      "category": "haushalt",
+      "price": 32.99,
+      "priceBefore": 43.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/316QSSctnKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fedf6ea332814be5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:19+02:00"
+    },
+    {
+      "id": 312082,
+      "name": "Tosima W5 Fensterputzroboter mit Sprühfunktion, 6400 Pa Saugkraft, automatischer Fensterroboter mit intelligenter Navigation, Kantenerkennung, 3 Reinigungsmodi ",
+      "category": "haushalt",
+      "price": 139.99,
+      "priceBefore": 189.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41LW-QymbPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d285e48ae3d0718?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:09+02:00"
+    },
+    {
+      "id": 312083,
+      "name": "ProGrade Digital microSDXC UHS-II V60 Gold Speicherkarte (128GB) | Lesen bis zu 300 MB/s, Schreiben bis zu 200 MB/s für Schnelle Aufnahmen, Dateiübertragungen u",
+      "category": "elektronik",
+      "price": 108.07,
+      "priceBefore": 144.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/419j+Ep5NkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ffc78c6b8f0e028?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:51:09+02:00"
+    },
+    {
+      "id": 312081,
+      "name": "Skechers Damen Uno Jungle Nite Turnschuhe, Black Durabuck/Leopard Printed Suede/ Mesh Tr, 38 EU",
+      "category": "mode",
+      "price": 52.13,
+      "priceBefore": 89.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41QvngX0R2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0eb73bc64c90e1bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:50:44+02:00"
+    },
     {
       "id": 262822,
       "name": "OEHLBACH NF Sub Cinch Subwoofer-Kabel OFC 3m Schwarz | Für Aktiv-Subwoofer & AV-Receiver | 2-fach geschirmt, störungsfrei | 24 Karat vergoldete Stecker",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/13351ba38897c278?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:45:09+02:00"
-    },
-    {
-      "id": 248285,
-      "name": "PLAYMOBIL | Cars | Magnum, P.I. Ferrari 308 GTS Quattrovalvole | Famous Cars | Supersportwagen | Sammlerstück für Autofans | Spielzeug für Sammler und Kinder ab",
-      "category": "spielzeug",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51mtXa+aXWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f34616ba4d0afd7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:45:04+02:00"
-    },
-    {
-      "id": 311966,
-      "name": "Vidalo O-Neck L/S Knit Top- Noos",
-      "category": "mode",
-      "price": 16.45,
-      "priceBefore": 32.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41Shj9issCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/605fcaf2929ee49c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:43:39+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 12.99,
-      "priceBefore": 20.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:43:34+02:00"
-    },
-    {
-      "id": 244839,
-      "name": "JACK & JONES JJECORP Logo Tee Play SS O-Neck NOOS JNR",
-      "category": "mode",
-      "price": 8.69,
-      "priceBefore": 12.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31P6pEshKVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3532a91dc3ca01c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:43:34+02:00"
-    },
-    {
-      "id": 69647,
-      "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41IWqsUke+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7dc00504c2e2b8b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:42:54+02:00"
-    },
-    {
-      "id": 275857,
-      "name": "Tragbare Elektrische Kaffeemühle mit Mahlwerk, 1,7X Schnellere Mahlleistung mit 90 Externen Einstellmöglichkeiten, Keramikmahlwerk & 1800mAh Akku, Tragbar für R",
-      "category": "haushalt",
-      "price": 14.99,
-      "priceBefore": 44.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31FvmGL5YQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/71be174c0a6736ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:42:04+02:00"
-    },
-    {
-      "id": 311961,
-      "name": "Street One Studio Damen Mid Waist Wide Leg Hose im Casual Fit",
-      "category": "mode",
-      "price": 48.0,
-      "priceBefore": 59.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31iQ5w1o7GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eea3e43c3c8ab98b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:41:49+02:00"
     }
   ]
 }
