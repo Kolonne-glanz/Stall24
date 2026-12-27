@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T00:16:22.982606+00:00",
+  "updated_at": "2026-12-27T00:18:22.785625+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310916,
+      "name": "Calvin Klein Herren Runner Sneaker Retro Lace zum Schnüren, Mehrfarbig (Taupe Smog/White/Adrenaline Rush), 43",
+      "category": "mode",
+      "price": 22.37,
+      "priceBefore": 30.68,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/31JHC3fb3xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f320547d09817bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:16:34+02:00"
+    },
     {
       "id": 305690,
       "name": "Levi's Herren 557™ Western Straight Pants,557 Western Straight Rocky Rinse, 32W / 32L",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8c418214fa75ceb4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:56:14+02:00"
-    },
-    {
-      "id": 142667,
-      "name": "BaByliss Shape & Smooth Warmluftbürste – Leistungsstarke 800W Föhnbürste | Hairstyler mit 30mm & 20mm Aufsätze, Kaltluftfunktion, Schnelles Trocknen & Styling, ",
-      "category": "drogerie",
-      "price": 19.99,
-      "priceBefore": 39.9,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41bljjFjdvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4adf65527d9c728?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:55:29+02:00"
     }
   ]
 }
