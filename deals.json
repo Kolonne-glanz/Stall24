@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:46:34.766638+00:00",
+  "updated_at": "2026-12-27T05:48:23.195810+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311074,
+      "name": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle (Erhältlich in Big & Tall), Braunheide, L",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 22.4,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41co67x9j4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a48a9c4f49dd305?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:47:59+02:00"
+    },
     {
       "id": 307461,
       "name": "Andrea Conti 0021017 Damen Low Top Sneaker",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/a7351ff73861f3b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:38:24+02:00"
-    },
-    {
-      "id": 310954,
-      "name": "Blackview PlayPop 8 Spielekonsole für Fernseher, Spielkonsolen für Kinder | 176°-Ultraweitwinkel-Kamera, Bewegungsspiele ab 3 Jahre, Eltern-Kind-Interaktion, Ge",
-      "category": "spielzeug",
-      "price": 269.99,
-      "priceBefore": 399.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51gKQcBswfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e32f3b2c6814249?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:24:29+02:00"
     }
   ]
 }
