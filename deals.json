@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T17:24:25.794472+00:00",
+  "updated_at": "2026-12-27T17:26:22.226624+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312267,
+      "name": "Klarstein Victoria Dunstabzugshaube - 60 cm Abzugshaube Küche, 336 m³/h Luftstrom, A++ Energieeffizienz, Touch-Bedienfeld, LED-Dunstabzugshaube, Leise 52 dB, Cr",
+      "category": "haushalt",
+      "price": 185.64,
+      "priceBefore": 241.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/31J5dp+nZwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e46410229dd15b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:24:44+02:00"
+    },
     {
       "id": 312266,
       "name": "Klarstein Alina Dunstabzugshaube 90 cm, 615 m³/h, 69 dB, Energieklasse A, Touchpanel, LED-Hintergrundbeleuchtung, Abzugshaube für die Küche, Schwarz",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/bcce9124374c6aeb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:16:44+02:00"
-    },
-    {
-      "id": 1020,
-      "name": "BaByliss Rose Gold Glätteisen - Haarglätter zum Glätten or Locken, Rosa | Schwimmende Keramikplatten, weltweit einsetzbar, ultraschnelles Aufheizen in 15 Sekund",
-      "category": "drogerie",
-      "price": 56.41,
-      "priceBefore": 99.9,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41h9f7X6ZaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8ff426ee1f735a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:16:34+02:00"
     }
   ]
 }
