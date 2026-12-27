@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:56:25.116677+00:00",
+  "updated_at": "2026-12-27T13:58:28.675159+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311866,
+      "name": "TP-Link, grau/weiß, TL-WR840N",
+      "category": "elektronik",
+      "price": 10.33,
+      "priceBefore": 12.95,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31Zgn2yX0ZS._SL500_.jpg",
+      "url": "https://s.pirat.deals/a05a751eba4f25e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:57:24+02:00"
+    },
+    {
+      "id": 282199,
+      "name": "SEVERIN Mikrowelle Solo, zum Auftauen und Erhitzen, Mikrowellengerät mit Drehteller für gleichmäßige Wärmeverteilung 17 L, 600 W, Weiß/Edelstahl, MW 7883",
+      "category": "haushalt",
+      "price": 51.99,
+      "priceBefore": 89.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31qhoAZAvvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75c4edcc9ec748c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:57:09+02:00"
+    },
     {
       "id": 311864,
       "name": "heekpek Weihnachts T Shirt Damen Lustig Tshirt Weihnachten Baumwolle Rundhalsausschnitt Kurzarm T-Shirt Freizeit Bedruckte Weihnachts Oberteil, Grün Schneeflock",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:25:49+02:00"
-    },
-    {
-      "id": 311746,
-      "name": "CHERRY KW 9200 MINI, Kompakte Multi-Device-Tastatur, Schweiz, Schwarz | Schweizer Layout (QWERTZ), Bluetooth, 2,4 GHz Funk & Kabel, Leise, Flaches Design, Wiede",
-      "category": "elektronik",
-      "price": 48.94,
-      "priceBefore": 78.13,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/3171XKcm-KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afbfae50fcdedeea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:24:49+02:00"
-    },
-    {
-      "id": 2969,
-      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
-      "category": "haushalt",
-      "price": 51.54,
-      "priceBefore": 53.46,
-      "discount": 4,
-      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:24:09+02:00"
     }
   ]
 }
