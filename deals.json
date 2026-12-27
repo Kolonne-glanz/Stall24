@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T16:52:22.640876+00:00",
+  "updated_at": "2026-12-27T16:54:25.746695+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 191856,
+      "name": "UGREEN Docking Station 2 Monitore mit HDMI & DisplayPort USB C Hub | Revodok Pro 10Gbps USB C Dock, HDMI 4K@60Hz & DP 4K@120Hz, 40cm Kabellänge, SD/TF Kartenles",
+      "category": "elektronik",
+      "price": 37.49,
+      "priceBefore": 55.21,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41fmbG9CcqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd2a9cfd5a00b778?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:53:24+02:00"
+    },
+    {
+      "id": 309137,
+      "name": "LED Kabellos Tischlampe mit 3 Farbmodi und RGB Farben [Energieklasse A] | IP54 Wasserdicht Touch Dimmbar aufladbar tischlampe mit 7 Modi Stufenlos für Restauran",
+      "category": "haushalt",
+      "price": 9.01,
+      "priceBefore": 21.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41UCXw7hXIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/526d011a22aa4412?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:53:14+02:00"
+    },
+    {
+      "id": 312204,
+      "name": "Levi's Herren 559™ Relaxed Strt, Cougar, 36W / 32L",
+      "category": "mode",
+      "price": 34.16,
+      "priceBefore": 90.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/31oIescggkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49a31d5f230a32b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:52:49+02:00"
+    },
+    {
+      "id": 298428,
+      "name": "Levi's Herren 559™ Relaxed Strt Pants,559 Relaxed Strt Beyond THE Sky, 29W / 32L",
+      "category": "mode",
+      "price": 17.85,
+      "priceBefore": 90.0,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/31+Ksuwc2mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/578fd5173447c6ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:52:44+02:00"
+    },
+    {
+      "id": 307279,
+      "name": "Calvin Klein Damen Low Top Sneaker Low Pro aus Wildleder, Schwarz (Black/Bright White), 37",
+      "category": "mode",
+      "price": 22.34,
+      "priceBefore": 99.9,
+      "discount": 78,
+      "image": "https://m.media-amazon.com/images/I/31CrOJCjjyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41e4973efbcae36d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:52:24+02:00"
+    },
     {
       "id": 312201,
       "name": "Amazfit T-Rex 3 Pro Outdoor Smartwatch 44mm, Taschenlampe, Schwarz | Saphir-AMOLED, Titanlünette, Dual-Band GPS, Offline-Karten, bis zu 17 Tage Akku, 10 ATM, 18",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/662f1350aa494cd5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:51:44+02:00"
-    },
-    {
-      "id": 312087,
-      "name": "DWDVBL 50cm Deckenventilator Mit Beleuchtung 48W 220V Dimmbare Deckenleuchte Mit Fernbedienung Und APP 6 Geschwindigkeiten Lampe Mit Ventilator Timer Schlafzimm",
-      "category": "haushalt",
-      "price": 75.99,
-      "priceBefore": 99.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41QIOoERyuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d7f81e9040bced3b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:44+02:00"
-    },
-    {
-      "id": 312085,
-      "name": "Belkin BoostCharge 45 W USB-C Ladegerät, Schnellladegerät, 1-m-USB-C-Kabel | Kompaktes USB-C- Netzteil, PD 3.1, PPS, Typ C Handyladegerät für iPhone Duo, iPhone",
-      "category": "elektronik",
-      "price": 22.0,
-      "priceBefore": 34.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/216LsXYRP9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a0c8e8a117e1d70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:29+02:00"
-    },
-    {
-      "id": 33412,
-      "name": "Bosch Handrührgerät, 2 Rührbesen, 2 Knethaken, Edelstahl, spülmaschinenfest, 4 Stufen, Turbostufe, leicht, leise, 400 W, weiß, CleverMixx MFQ24200",
-      "category": "haushalt",
-      "price": 32.99,
-      "priceBefore": 43.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/316QSSctnKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fedf6ea332814be5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:19+02:00"
-    },
-    {
-      "id": 312082,
-      "name": "Tosima W5 Fensterputzroboter mit Sprühfunktion, 6400 Pa Saugkraft, automatischer Fensterroboter mit intelligenter Navigation, Kantenerkennung, 3 Reinigungsmodi ",
-      "category": "haushalt",
-      "price": 139.99,
-      "priceBefore": 189.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41LW-QymbPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d285e48ae3d0718?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:09+02:00"
-    },
-    {
-      "id": 312083,
-      "name": "ProGrade Digital microSDXC UHS-II V60 Gold Speicherkarte (128GB) | Lesen bis zu 300 MB/s, Schreiben bis zu 200 MB/s für Schnelle Aufnahmen, Dateiübertragungen u",
-      "category": "elektronik",
-      "price": 108.07,
-      "priceBefore": 144.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/419j+Ep5NkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ffc78c6b8f0e028?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:51:09+02:00"
     }
   ]
 }
