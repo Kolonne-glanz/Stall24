@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:24:21.722086+00:00",
+  "updated_at": "2026-12-27T05:26:23.720755+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 219150,
+      "name": "Cecotec Italienischer Kaffeekocher Cumbia Mokclassic 600 Black, 300 Ml | Aus Aluminium mit Einer Kapazität 6 Tassen Kaffee, Geeignet für Alle Arten von Kochfeld",
+      "category": "haushalt",
+      "price": 10.99,
+      "priceBefore": 26.69,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41rA4g8LcVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f24f25198ef1e93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:25:34+02:00"
+    },
+    {
+      "id": 311056,
+      "name": "BIBS Supreme Schnuller, 6-18 Monate, 2er-Pack, Woodchuck/Blush | Symmetrischer Sauger | Naturkautschuklatex | Größe 2 | BPA-frei | Hergestellt in Dänemark | Hoh",
+      "category": "baby",
+      "price": 8.76,
+      "priceBefore": 14.33,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41hThWOdGZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a58c5506d1e6d45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:25:34+02:00"
+    },
     {
       "id": 311054,
       "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/cc4f9a2cf1cb4b21?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:57:49+02:00"
-    },
-    {
-      "id": 249578,
-      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), M",
-      "category": "mode",
-      "price": 109.0,
-      "priceBefore": 299.9,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f7f1e955e951c8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:57:24+02:00"
-    },
-    {
-      "id": 34575,
-      "name": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, et",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 47.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30a59690252b4940?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:56:54+02:00"
     }
   ]
 }
