@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T02:08:24.404364+00:00",
+  "updated_at": "2026-12-27T02:12:23.009785+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306312,
+      "name": "BOSS Men Paddy 10241663 01 Dark Pink 654 L",
+      "category": "mode",
+      "price": 41.94,
+      "priceBefore": 99.95,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/211Iqg0caUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9180d27ee2ebc90c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:11:34+02:00"
+    },
+    {
+      "id": 310967,
+      "name": "Schiesser Jungen Schlafanzug Set Pyjama lang ohne Bündchen Größe 98 bis 176",
+      "category": "mode",
+      "price": 16.62,
+      "priceBefore": 23.24,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/31g3hWZGdgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/925484b94c93a753?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:11:14+02:00"
+    },
+    {
+      "id": 310966,
+      "name": "Tommy Hilfiger Herren Hose Denton Chino Straight Fit, Grün (Dark Artichoke), 34W/34L",
+      "category": "mode",
+      "price": 25.41,
+      "priceBefore": 33.46,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/311xEVS8rML._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b8b052c5b0660c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:11:09+02:00"
+    },
+    {
+      "id": 5137,
+      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 169.98,
+      "discount": 79,
+      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:11:04+02:00"
+    },
+    {
+      "id": 200745,
+      "name": "Lefant Saugroboter mit Wischfunktion 23000Pa 75°C Heißwasser-Moppwäsche | 100% Anti-Tangle-Bürste, 210 min Akku, dToF-Navigation, 5G-WLAN, Für Tierhaare & Hartb",
+      "category": "elektronik",
+      "price": 289.99,
+      "priceBefore": 369.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41ZBspJgFYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/927f8d0564897bbf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:10:34+02:00"
+    },
+    {
+      "id": 8125,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 30.72,
+      "priceBefore": 60.0,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:09:54+02:00"
+    },
+    {
+      "id": 310962,
+      "name": "Liebeskind DamenArmbanduhr Multi Zifferblatt Quarz Edelstahl LT-0193-MM",
+      "category": "mode",
+      "price": 84.44,
+      "priceBefore": 109.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41GVk2dOJPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b7a8ebf905fd829?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:09:14+02:00"
+    },
     {
       "id": 95050,
       "name": "JOYROOM 2500mAh Powerbank für Apple Watch 11 mit USB C Ladekabel, [LED-Display] Magnetisch Kabellos Tragbares iWatch Ladegerät kompatibel mit Apple Watch 11/10/",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/19cb6e5545f27abf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:24:10+02:00"
-    },
-    {
-      "id": 303407,
-      "name": "Amazon Echo Show 5 (neueste Generation), Anthrazit | Kompakter smarter Touchscreen, Klarer Klang, Videoanrufe, Smart-Home-Steuerung, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 64.99,
-      "priceBefore": 119.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31UG1+yJQUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/47c2213bcfce27ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:24:04+02:00"
-    },
-    {
-      "id": 248752,
-      "name": "Slivamo S16PRO Akku Staubsauger Kabellos 55kPa/650W/60min, Abnehmbarer Akku | Kabelloser Staubsauger bürstenloser Motor, HEPA-Filter, Selbststehend, LED-Display",
-      "category": "haushalt",
-      "price": 123.48,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31tUdyR7XoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0d7d0a0b397c041?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:23:19+02:00"
-    },
-    {
-      "id": 310846,
-      "name": "Echo Dot (5. Generation) | Anthrazit + OSRAM SMART+ Smarte Steckdose mit Matter, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 82.98,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41Ufk-l4D8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2da816915c3b9f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:22:04+02:00"
-    },
-    {
-      "id": 310661,
-      "name": "Aigle Giboulee 2 – Wasserdichte, gefütterte Regenstiefel für Kinder | Aus Naturkautschuk, sehr warmes Fellfutter, reflektierendes Sicherheitsband, für Winter un",
-      "category": "mode",
-      "price": 25.64,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21GcMkrtReL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a545b68c183ef0f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:21:49+02:00"
-    },
-    {
-      "id": 183376,
-      "name": "Gant Herren Reg Contrast Pique Rugger Polohemd, Evening Blue, L EU",
-      "category": "mode",
-      "price": 45.05,
-      "priceBefore": 90.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/319vEbKo0yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6251aa8b36217921?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:21:09+02:00"
-    },
-    {
-      "id": 310844,
-      "name": "VAUDE Fahrradtaschen für Gepäckträger Aqua Back 2x24L – Rot | Fahrrad Gepäckträgertasche hinten – einfache Befestigung – Made in Germany - 48L Gesamtvolumen - w",
-      "category": "sonstiges",
-      "price": 107.49,
-      "priceBefore": 150.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41nStx47cuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ccb81c81e08bac4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:21:09+02:00"
-    },
-    {
-      "id": 310841,
-      "name": "JACK & JONES Jjearchive Twill Overshirt Ls Noos",
-      "category": "mode",
-      "price": 18.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31NsFQPqaiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29a0c6c6f862ce36?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:21:04+02:00"
     }
   ]
 }
