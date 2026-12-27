@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T09:46:24.211451+00:00",
+  "updated_at": "2026-12-27T09:48:21.231042+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 211425,
+      "name": "Cecotec Elektrogrill Rock'nGrill Smart, 2000W Leistung, Einstellsystem für Zeit und Temperatur, 180º Öffnung, Herausnehmbare spülmaschinenfeste Platten, Fettauf",
+      "category": "haushalt",
+      "price": 78.08,
+      "priceBefore": 116.98,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/419xokBOrHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33d444d0a08cc054?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:48:09+02:00"
+    },
     {
       "id": 230395,
       "name": "Beurer KS 22 Küchenwaage (klein und handlich)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/0e9905e8fd300872?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:52:04+02:00"
-    },
-    {
-      "id": 311334,
-      "name": "vsafety 11017 AL Feuerlöscher Schild, Puder ID, selbstklebend, Landschaft, 150 mm x 100 mm, blau/grün/rot",
-      "category": "elektronik",
-      "price": 1.53,
-      "priceBefore": 3.2,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41zMqlqz-VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9e02ff0765c22c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:51:14+02:00"
     }
   ]
 }
