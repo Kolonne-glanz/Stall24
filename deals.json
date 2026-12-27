@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:22:23.051634+00:00",
+  "updated_at": "2026-12-27T12:24:22.786571+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 2969,
+      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
+      "category": "haushalt",
+      "price": 51.54,
+      "priceBefore": 53.46,
+      "discount": 4,
+      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:24:09+02:00"
+    },
+    {
+      "id": 311744,
+      "name": "PUMA Herren Tad Ess Small Logo Tee T-Shirt, Black, 3XL",
+      "category": "sonstiges",
+      "price": 11.57,
+      "priceBefore": 22.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/313GZmyq-gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8117e45af9f2c49a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:23:24+02:00"
+    },
+    {
+      "id": 311743,
+      "name": "Bodyprotect leichte Daunendecke, Sommerdecke 100% neuen Daunen (60%) & Federn (40%), Kassettendecke, Bettdecke 100% Baumwolle (Daunenbatist), Downpass, Nomite, ",
+      "category": "haushalt",
+      "price": 42.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21kUN2vge7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/db01403b93c63619?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:23:19+02:00"
+    },
     {
       "id": 311742,
       "name": "DOWNFOCUS Daunendecke 200x200cm Daunen Bettdecke - Warm Winterdecke 90% Daunen und 10% Federn Füllung, Federbettdecke with Öko-Tex, RDS, Waschbar Steppdecke Wei",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/7d70a26ce91ab7a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:07:14+02:00"
-    },
-    {
-      "id": 311625,
-      "name": "Schiesser Damen Hose 3/4 - Mix + Relax",
-      "category": "mode",
-      "price": 9.06,
-      "priceBefore": 44.95,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/41Zqpy0FavL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1deee81b44ad8594?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:06:54+02:00"
-    },
-    {
-      "id": 289681,
-      "name": "SMARTBOX Kabinenkoffer Erweiterbar 37x23x55 cm, 42–48L Handgepäck Koffer | Leichter Hartschalen Trolley aus Polypropylen, 4 Doppelrollen, TSA Schloss, Carry On ",
-      "category": "mode",
-      "price": 49.95,
-      "priceBefore": 119.95,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31dEx2JVwVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88ed2b500ac04e61?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:06:54+02:00"
-    },
-    {
-      "id": 311623,
-      "name": "Swedemount Freeride Skianzug Damen Einteiler, Skioverall Wasserdicht | Einteiliger Skianzug, 20.000 mm Wassersäule, versiegelte Nähte, winddicht, 20.000 g/m²/24",
-      "category": "mode",
-      "price": 279.0,
-      "priceBefore": 349.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31nyRvvrapL._SL500_.jpg",
-      "url": "https://s.pirat.deals/332310b6baf8c9b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:06:49+02:00"
     }
   ]
 }
