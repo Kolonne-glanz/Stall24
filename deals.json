@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T00:42:24.528758+00:00",
+  "updated_at": "2026-12-27T00:44:21.507093+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 89395,
+      "name": "Huepar Kreuzlinienlaser 360, Kompakt Laser Wasserwaage mit 152 cm Stativ | 3x360° Laser Nivelliergerät Selbstnivellierend, wiederaufladbar, starker Magnethalter",
+      "category": "werkzeug",
+      "price": 115.99,
+      "priceBefore": 145.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41xXVNm+tIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6712b7e2cadfb046?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:43:54+02:00"
+    },
+    {
+      "id": 310929,
+      "name": "KIVY Gewürzgläser mit Regal - 24x 120ml - Gewürz Organizer Schublade | Inkl. 240 Etiketten & Streueinsatz - Gewürzregal Schublade Organizer - Luftdichte Gewürzg",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 69.99,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/510Y4tfsbzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/452bd5faab91bcf2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:43:49+02:00"
+    },
+    {
+      "id": 310927,
+      "name": "YAAMOO Gummistiefel Kinder Gefüttert aus Naturkautschuk, Gefütterte Regenstiefel Wasserdicht & Rutschfest, Kinder Gummistiefel mit Dinosaurier-Motiv für Jungen ",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 34.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31zftzoxY1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c70f013461ae4b20?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:43:19+02:00"
+    },
+    {
+      "id": 310928,
+      "name": "RockDove Damen Hausschuhe Memory Foam, 39 EU, Castaño | Mokassin-Design, Warm gefüttert, Vegan, Gummi-Laufsohle, Pantoffeln für Damen, Ideal für Haus und Büro",
+      "category": "mode",
+      "price": 19.54,
+      "priceBefore": 29.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/413HARg2VuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/05dd55b6a2b206d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:43:19+02:00"
+    },
+    {
+      "id": 310926,
+      "name": "Bulova Super Seville 98B462 Herren Quarzuhr, Blau/Mehrfarbig 37 mm | Edelstahlgehäuse, Edelstahlarmband, wasserdicht bis 3 bar, Datumsanzeige",
+      "category": "mode",
+      "price": 453.0,
+      "priceBefore": 699.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41ubVViCdhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d83cbe819f5f8245?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:42:54+02:00"
+    },
     {
       "id": 310925,
       "name": "Lico Jungen BIOLINE KIDS Pantoletten, Marine/ Orange, 39 EU",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ee426239b0366bf5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:06:04+02:00"
-    },
-    {
-      "id": 140866,
-      "name": "Sonive Matratzenschoner 90 x 200 Wasserdicht, Dünner Matratzenschutz | Weicher Matratzenbezug, Atmungsaktiver Schutz für Matratzen und Boxspringbett bis zu 38 c",
-      "category": "haushalt",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Um07PkQ9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2e75d884e26a7f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:05:19+02:00"
-    },
-    {
-      "id": 77820,
-      "name": "STABILO - Premium-Filzstift - Pen 68 | 18er Pack",
-      "category": "haushalt",
-      "price": 13.38,
-      "priceBefore": 20.64,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/613loNGIBpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e25f7310238611f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:04:40+02:00"
-    },
-    {
-      "id": 310808,
-      "name": "hummel Kinder hmlCore Xk Core Poly T-Shirt, Schwarz, Größe 176",
-      "category": "sonstiges",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31sGwYJL6hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85935c2340f3e5e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:01:04+02:00"
-    },
-    {
-      "id": 292596,
-      "name": "Fisoew Damen Pullover Rundhals Fuzzy Strickpullover Oversized Herbst Pulli Warm Winter Langarm Oberteile(Schwarz, M",
-      "category": "mode",
-      "price": 22.79,
-      "priceBefore": 32.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41JREl8xA6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/43fe0149ccd24ed2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:00:59+02:00"
-    },
-    {
-      "id": 310806,
-      "name": "Sterntaler Adventure-Socks Herzen mit Gummisohle, pastellviolett, Größe 20 | Elastische, schnelltrocknende Kindersocken mit profilierter Gummisohle, herausnehmb",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 13.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/417f9OpVOUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fb7247c19d04b06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:00:14+02:00"
     }
   ]
 }
