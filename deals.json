@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:50:39.145286+00:00",
+  "updated_at": "2026-12-27T04:52:22.822501+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311031,
+      "name": "BOSS Tee 10 10262150 01",
+      "category": "mode",
+      "price": 14.29,
+      "priceBefore": 31.95,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/31MoYSgWrRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e195782777540f8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:51:04+02:00"
+    },
     {
       "id": 311030,
       "name": "Calvin Klein Herren T-Shirts Kurzarm Stretch Cotton Slim mit Rundhalsausschnitt, Weiß (Bright White/Bright White), 2XL",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c16fb1365c7010fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:13:59+02:00"
-    },
-    {
-      "id": 310910,
-      "name": "JERSEY TROUSERS",
-      "category": "mode",
-      "price": 40.53,
-      "priceBefore": 129.95,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31bnk3EEcEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e096e1d264b9d2fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:12:49+02:00"
     }
   ]
 }
