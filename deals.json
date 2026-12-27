@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:24:39.146491+00:00",
+  "updated_at": "2026-12-27T13:26:24.244226+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 153799,
+      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
+      "category": "lebensmittel",
+      "price": 18.38,
+      "priceBefore": 39.96,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:25:44+02:00"
+    },
+    {
+      "id": 311822,
+      "name": "ONLY Onlelisa Raincoat Otw Noos",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 49.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31dA00Z4P9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/856e0d1ebdac97ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:25:44+02:00"
+    },
     {
       "id": 297776,
       "name": "MoreCore Induktionsschutzmatte Herdabdeckplatte Kochfeld Abdeckung (5 Stk) | Robuste Silikonmatte schützt Induktionskochfelder vor Kratzern, Verschüttungen und ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:57:49+02:00"
-    },
-    {
-      "id": 311702,
-      "name": "Grogife Thermosflasche 500ml Geschenke für Männer Jäger Weihnachtsgeschenke | Lustige Jagd Geschenk für Jäger, Weihnachten Geburtstagsgeschenk für Papa Vater Eh",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41S7Vli+d1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e72444bebb5fe7a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:57:09+02:00"
-    },
-    {
-      "id": 6018,
-      "name": "Ninja UltraCrush Mixer, 1,9 l, 3 Geschwindigkeitsstufen, Schwarz | Manueller Impulsmodus, Fassungsvermögen für Flüssigkeiten, für Smoothies, Dips, Soßen und meh",
-      "category": "haushalt",
-      "price": 79.99,
-      "priceBefore": 119.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41vWtOE41WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86533ba519dc6c2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:57:04+02:00"
     }
   ]
 }
