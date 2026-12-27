@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T08:28:21.188648+00:00",
+  "updated_at": "2026-12-27T08:31:05.442533+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 9560,
+      "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 31.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/31HEcxBJELL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2e6a19b36464da6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:30:49+02:00"
+    },
+    {
+      "id": 310576,
+      "name": "Intenson Kollagen Tabletten, 120 Tabletten, Hydrolysierte Kollagenpeptide | Unterstützt Haut, Haare und Nägel, 40-Tage-Vorrat",
+      "category": "drogerie",
+      "price": 3.94,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31IjLEPPfCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3061163009ad90f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:30:49+02:00"
+    },
+    {
+      "id": 292425,
+      "name": "Severin Elektro-Grill für Balkon mit Standfuß, Grillplatte und Haube, 2000W | Standgrill für draußen, Kugelgrill, schnelles Aufheizen, Electric Grill, Camping-G",
+      "category": "haushalt",
+      "price": 90.71,
+      "priceBefore": 169.9,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41CALKI025L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ae02ae9353040c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:30:14+02:00"
+    },
+    {
+      "id": 311294,
+      "name": "Baby Weihnachtsoutfit, 2Pcs Rentier Weihnachtsstrampler Baby 12-18 Monate | Neugeborene Rot Weihnachtskostüm Junge Mädchen, Kapuze Strampler und Gestreifter Hos",
+      "category": "mode",
+      "price": 3.99,
+      "priceBefore": 16.99,
+      "discount": 77,
+      "image": "https://m.media-amazon.com/images/I/51FraPHNHEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/05f200262f748119?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:29:39+02:00"
+    },
+    {
+      "id": 6184,
+      "name": "Schwiizer Schüümli Espresso – 1 kg Kaffeebohnen, Stärke 4/5 | Mittlere Röstung, 100% Arabica, Rainforest Alliance zertifiziert, für Kaffeevollautomaten, in der ",
+      "category": "lebensmittel",
+      "price": 17.01,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/417nZ3xXKoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88e78ee4c9c7bbfa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:29:29+02:00"
+    },
+    {
+      "id": 304414,
+      "name": "JUKMO 1.5“ (38mm) Leder-Ratschengürtel für Männer in Geschenkbox | Automatische Schiebeschließe, zuschnittbar zum Anpassen, für Anzugshose & Chinos",
+      "category": "mode",
+      "price": 13.98,
+      "priceBefore": 19.98,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41-rBdBCSzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e2e7cce89fc250ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:28:54+02:00"
+    },
+    {
+      "id": 310763,
+      "name": "SUPPOU Elektrischer Fußwärmer, Getrennt für Damen und Herren, mit Plüschfutter, 6 Wärmeeinstellungen, 4 Timer, maschinenwaschbar, weiches Futter",
+      "category": "sonstiges",
+      "price": 34.99,
+      "priceBefore": 59.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41BjdWDF6+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/48ad96c489e955f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:28:34+02:00"
+    },
     {
       "id": 294236,
       "name": "WMF Function 4 Topfset Induktion 4-teilig, Cromargan Edelstahl poliert, Glasdeckel mit 4 Abgießfunktionen, Induktionstöpfe, Innenskalierung",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:30:09+02:00"
-    },
-    {
-      "id": 311177,
-      "name": "Street One Strukturpullover Striking Coral Mel. 42",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31ggcIAnOZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b27cbf2794b2ff6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:30:04+02:00"
-    },
-    {
-      "id": 311176,
-      "name": "LORENZ | Snack-Hits | 8 x 280 g | Knabbermischung",
-      "category": "lebensmittel",
-      "price": 17.76,
-      "priceBefore": 27.61,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/511phExsluL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e293d3003bccb5f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:29:29+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:29:19+02:00"
-    },
-    {
-      "id": 311174,
-      "name": "ESS Small No. 1 Logo Tee (s) Loden Green",
-      "category": "sonstiges",
-      "price": 9.72,
-      "priceBefore": 21.75,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31DsCGzdNSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffd9e44f6e110d42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:28:34+02:00"
-    },
-    {
-      "id": 285,
-      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 319.0,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:25:44+02:00"
-    },
-    {
-      "id": 19384,
-      "name": "ESN Flexpresso Protein Coffee - Coffee Flavor - 30 Portionen - 908 g | Proteinpulver aus Whey-Isolat & -Konzentrat mit echtem Kaffee - hoher Proteingehalt (23 g",
-      "category": "drogerie",
-      "price": 34.32,
-      "priceBefore": 53.9,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/412uTYXgtPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8468d3813ff4f274?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:25:44+02:00"
-    },
-    {
-      "id": 297411,
-      "name": "BATTLEFIELD 6 GOTY EDITION | Xbox Series X|S - Download Code",
-      "category": "medien",
-      "price": 54.99,
-      "priceBefore": 109.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41JNYpNygvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c791dc60a1b6140?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:24:14+02:00"
     }
   ]
 }
