@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:52:22.532970+00:00",
+  "updated_at": "2026-12-27T06:54:21.887316+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311122,
+      "name": "YONGFOTO 117x183cm Cartoon Muster Verdunkelungsvorhänge Astronaut Rakete Sterne Kosmische Galaxie Planeten Sonnensystem für Wohnzimmer Kinderzimmer Fenstervorhä",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 43.98,
+      "discount": 84,
+      "image": "https://m.media-amazon.com/images/I/516P8E3DyQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/685ad0375a410403?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:53:29+02:00"
+    },
+    {
+      "id": 296825,
+      "name": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Ins",
+      "category": "haushalt",
+      "price": 59.79,
+      "priceBefore": 159.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41j0qU32dAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27147e8fe0757360?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:53:24+02:00"
+    },
     {
       "id": 311120,
       "name": "kodinsiivous 6 Paare Socken Damen Herren Tennissocken Sportsocken Leoparden | Streifen Baumwolle Socks 39-42 Tennis Sport Socken für Damen Frauen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5653da856f071d6f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:26:49+02:00"
-    },
-    {
-      "id": 311001,
-      "name": "MARCO TOZZI Damen Stiefeletten mit Lederanteil Blockabsatz, Schwarz (Black), 41 EU",
-      "category": "mode",
-      "price": 31.54,
-      "priceBefore": 79.95,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/31vAtjzqM-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/89ce3ddf26b37ccc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:26:44+02:00"
-    },
-    {
-      "id": 74834,
-      "name": "Samsung SSD 990, Interne M.2 NVMe SSD Festplatte, 2TB, PCIe 4.0 x4 | Datenspeicher, NVMe 2.0, Bis zu 7.250/6.450 MB/s Lese-/Schreibgeschwindigkeit, Für Arbeit, ",
-      "category": "elektronik",
-      "price": 391.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31YO67hrAiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:26:34+02:00"
     }
   ]
 }
