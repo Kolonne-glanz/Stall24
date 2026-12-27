@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:10:39.257925+00:00",
+  "updated_at": "2026-12-27T13:12:25.945973+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311806,
+      "name": "COSLUS C42 kabelloser Nagelfräser mit Präziser 35000U/min Rosa Boxiß | Professionelle Maniküre und Pediküre, wiederaufladbar für Heimstudio und Reisen, für Anfä",
+      "category": "drogerie",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41uX+72pf4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/866bb5044f805daa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:11:19+02:00"
+    },
     {
       "id": 87091,
       "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d6b2d20e495932ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:48:39+02:00"
-    },
-    {
-      "id": 291193,
-      "name": "Fasgear 70cm PCIe 5.0 12VHPWR Stromkabel, 16Pin(12+4 Pin) 12VHPWR Stecker auf Stecker Kabel mit Kabelkämmen,600W ATX 3.0 Stromkabel für RTX 3090Ti 4070Ti 4080 4",
-      "category": "elektronik",
-      "price": 30.99,
-      "priceBefore": 349.13,
-      "discount": 91,
-      "image": "https://m.media-amazon.com/images/I/51o9ylKUsmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07cf8e6f384e3104?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:48:29+02:00"
     }
   ]
 }
