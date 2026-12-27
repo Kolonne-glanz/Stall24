@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:24:22.619577+00:00",
+  "updated_at": "2026-12-27T20:26:22.667122+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 108972,
+      "name": "Bosch Akku-Staubsauger Unlimited 7, BSS711W, Weiß | Kabelloser Handstaubsauger, Beutellos, Wechselakku, Knickrohr, Hygiene-Filter, XXL-Polsterdüse, LED-Beleucht",
+      "category": "haushalt",
+      "price": 295.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/4163cdJzZYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f68e9f06ec812575?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:25:54+02:00"
+    },
     {
       "id": 717,
       "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
@@ -1428,18 +1440,6 @@
       "discount": 37,
       "image": "https://m.media-amazon.com/images/I/51TTVsholOL._SL500_.jpg",
       "url": "https://s.pirat.deals/cc1c6e32f9a5267c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:57:49+02:00"
-    },
-    {
-      "id": 225425,
-      "name": "Leitz IQ Home Aktenvernichter, 7-6 Blatt (70-80 g/m²), TÜV+GS Zertifiziert | Kleiner Partikelschnitt Schredder, Sicherheitsstufe P4, 15 Liter Behälter, Leise & ",
-      "category": "haushalt",
-      "price": 36.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31J877KLgPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0e71ecef3f8766d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:57:49+02:00"
     }
