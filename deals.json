@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T11:44:22.630351+00:00",
+  "updated_at": "2026-12-27T11:46:22.778106+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 58020,
+      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
+      "category": "spielzeug",
+      "price": 4.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:45:59+02:00"
+    },
+    {
+      "id": 144551,
+      "name": "JBL Reflect Aero In-Ear Ohrhörer – True Adaptive Noise Cancelling Technologie – Wasserdichtes Design – 8 Stunden Akkulaufzeit – Blau",
+      "category": "elektronik",
+      "price": 48.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31S43QIPDKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7b7213c23879b7c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:45:04+02:00"
+    },
+    {
+      "id": 283207,
+      "name": "Wrangler - Jeans Herren - Authentic Straight Fit - Texas - Schwarz Overdye",
+      "category": "mode",
+      "price": 40.59,
+      "priceBefore": 89.95,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/318KeJnZmkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ab0f792c1f0e838?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:44:24+02:00"
+    },
     {
       "id": 285932,
       "name": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 38 2/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/dd62d982a5ff62a5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:39:04+02:00"
-    },
-    {
-      "id": 311560,
-      "name": "VAUDE Moab Tech II MTB Schuhe – Khaki – Gr. 39 | MTB Schuhe Flat Pedal mit BOA® Fit System – Mountainbike Schuhe mit SUPtraction-Sohle – 410g – ideal für Enduro",
-      "category": "elektronik",
-      "price": 119.0,
-      "priceBefore": 170.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/21efJ6h37PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ff986c9d8191192?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:38:49+02:00"
-    },
-    {
-      "id": 311559,
-      "name": "COOFANDY Herren Shorts Kurze Hosen Herren Cargo Baumwolle Olivgrün 5XL | 97% Baumwolle, Schwerer Baumwollköper, Kurze Cargohose Herren, Sommer Shorts Männer, El",
-      "category": "mode",
-      "price": 22.99,
-      "priceBefore": 29.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41-C8z0vZkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d911c21a0ef59b6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:38:34+02:00"
-    },
-    {
-      "id": 112348,
-      "name": "LEGO Fortnite Schlachtenbus 77073 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Fahrzeug-Bauset zum Videospiel mit Minifiguren, Gamer Geschenk, 954 Teile",
-      "category": "spielzeug",
-      "price": 77.89,
-      "priceBefore": 99.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51EKaNVQ9AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/471bea82d81db308?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:38:19+02:00"
     }
   ]
 }
