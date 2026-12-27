@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T06:08:21.101370+00:00",
+  "updated_at": "2026-12-27T06:10:34.807574+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311082,
+      "name": "TOM TAILOR Leichte Steppjacke, baked clay orange, XXL",
+      "category": "mode",
+      "price": 29.65,
+      "priceBefore": 50.1,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31O8TFQJygL._SL500_.jpg",
+      "url": "https://s.pirat.deals/43a11c8d2d4c94c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:10:34+02:00"
+    },
     {
       "id": 309984,
       "name": "ecooe 1000ml Silberne Teekanne aus Glas Borosilikat Glas Teebereiter mit Abnehmbare 18/8 Edelstahl-Sieb Rostfrei Hitzebeständig für Schwarzen Tee Grüner",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/5b7a8ebf905fd829?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:09:14+02:00"
-    },
-    {
-      "id": 95050,
-      "name": "JOYROOM 2500mAh Powerbank für Apple Watch 11 mit USB C Ladekabel, [LED-Display] Magnetisch Kabellos Tragbares iWatch Ladegerät kompatibel mit Apple Watch 11/10/",
-      "category": "elektronik",
-      "price": 13.18,
-      "priceBefore": 16.98,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/31TgG7wIuYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6fe5501cb3df2beb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:01:19+02:00"
     }
   ]
 }
