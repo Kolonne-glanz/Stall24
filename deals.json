@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:28:21.792663+00:00",
+  "updated_at": "2026-12-27T21:31:03.431253+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312648,
+      "name": "CAMELBAK Thrive Chug Wasserflasche mit Tritan Renew, auslaufsicherer Deckel, 950 ml, transparent",
+      "category": "sonstiges",
+      "price": 17.48,
+      "priceBefore": 23.0,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/21-t05B4yVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1527ff4710225e7d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:30:54+02:00"
+    },
+    {
+      "id": 312647,
+      "name": "JAKO Unisex Feldspielerhandschuhe Fleece, Schwarz, 9",
+      "category": "sonstiges",
+      "price": 8.42,
+      "priceBefore": 14.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41Rfr9gAiML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c86279012fa31b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:29:29+02:00"
+    },
     {
       "id": 295143,
       "name": "Tefal Ingenio Black Stone 3-teiliges Pfannenset abnehmbarer Griff, 24/28 cm, stapelbar, platzsparend, Pfannenset Induktion mit Antihaftversiegelung, einfache Ha",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/93fd9c3dd667b096?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:00:54+02:00"
-    },
-    {
-      "id": 21280,
-      "name": "BERING Damen Uhr Quarz Movement - Classic Collection mit Edelstahl und Saphirglas 12927-000",
-      "category": "mode",
-      "price": 52.52,
-      "priceBefore": 119.0,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41chHQOXRrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e3fc033b25a20ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:00:24+02:00"
-    },
-    {
-      "id": 302417,
-      "name": "Calvin Klein Damen Cupsole Sneaker Lace-Up aus Leder, Schwarz (Black/Bright White), 39",
-      "category": "mode",
-      "price": 38.26,
-      "priceBefore": 46.94,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/31py2ho8iBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ca64ca3f3143652?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:00:19+02:00"
     }
   ]
 }
