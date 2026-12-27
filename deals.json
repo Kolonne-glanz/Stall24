@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T16:06:23.950685+00:00",
+  "updated_at": "2026-12-27T16:08:22.925687+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312129,
+      "name": "Klarstein Alina Dunstabzugshaube - 60cm Kopffreihaube, 600 m³/h Luftstrom, Touch Control, A Energieeffizienz, LED Beleuchtung, Umluft & Abluft",
+      "category": "haushalt",
+      "price": 153.41,
+      "priceBefore": 199.98,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/31uzUkaR6FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8467c40aa53cb469?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:06:59+02:00"
+    },
+    {
+      "id": 1820,
+      "name": "Ninja SLUSHi XL Slush-Eismaschine, SlushAssist, 3,7 l, Mokka | Maximale Füllmenge 2.840 ml, für Slush, gefrorene Cocktails und mehr - FS601EUBR",
+      "category": "haushalt",
+      "price": 221.0,
+      "priceBefore": 329.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41TcV-gKx+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f8113e4fe3ceb60?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:06:39+02:00"
+    },
+    {
+      "id": 312128,
+      "name": "Klarstein Gasherd für Propan/Erdgas, Gas Kochplatte aus Edelstahl, Gaskochfeld mit 10400W Einbau-Gaskochfeld 5 Flammig, Propangas Gaskochfeld für Camping Wohnmo",
+      "category": "haushalt",
+      "price": 197.14,
+      "priceBefore": 256.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/51eHhTtFZoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d731f70c4f63a2b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:06:39+02:00"
+    },
+    {
+      "id": 86084,
+      "name": "adidas Unisex Kinder Runfalcon 6 Children Shoes, core Black/FTWR White/core Black, 28 EU",
+      "category": "mode",
+      "price": 22.96,
+      "priceBefore": 40.0,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31McjxTu0xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf52e76cedefa182?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:06:29+02:00"
+    },
     {
       "id": 312125,
       "name": "Geox Tutim Schuhe EU 21",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/3f44c651ec918ba6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:10:39+02:00"
-    },
-    {
-      "id": 223187,
-      "name": "HAMUNI Satin Gefütterte Beanie Mütze Damen mit Kunstpelz Bommel | Wollmischung Wintermütze mit Seidenfutter, Bommelmütze, Schützen Sie Frisur, Weniger Statisch,",
-      "category": "mode",
-      "price": 16.98,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41dVumMwm0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/373cbb787f865f4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:09:59+02:00"
-    },
-    {
-      "id": 278637,
-      "name": "HOMCOM Sessel 2er-Set Wohnzimmer Loungesessel mit Chenille-Optik, Creme | Moderner Lesesessel mit Armlehnen, Metallbeinen Relaxsessel Polsterstuhl für Schlafzim",
-      "category": "haushalt",
-      "price": 34.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31IwbF1TTBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8189cb3a17dd46c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:09:59+02:00"
-    },
-    {
-      "id": 312007,
-      "name": "Ziener Kinder Lett-Z Ski-Handschuhe/Wintersport, Black, 5 (8 Jahre) | wasserdicht, atmungsaktiv, Cordlock, lange Stulpe",
-      "category": "sonstiges",
-      "price": 24.3,
-      "priceBefore": 35.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41ZrQ7c-R7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/918e687c4f998590?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:09:14+02:00"
-    },
-    {
-      "id": 312006,
-      "name": "ToyUnited 40PCS Spielzeug Figuren Set-14 Drehbare Magnetische Actionfiguren + 6 Tiere + Bausteinzubehör, Kompatibel mit Magnetische Bausteine Set, Ideales STEM ",
-      "category": "spielzeug",
-      "price": 38.37,
-      "priceBefore": 49.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/61MgxYEf+wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b14966532ca1291a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:06:59+02:00"
     }
   ]
 }
