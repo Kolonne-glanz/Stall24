@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T12:18:40.133298+00:00",
+  "updated_at": "2026-12-27T12:20:49.130699+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 38277,
+      "name": "BOSS TShirtRN 3P Classic 10267939 0",
+      "category": "mode",
+      "price": 22.47,
+      "priceBefore": 44.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/21QY4CkX67L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a536697730502974?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:20:29+02:00"
+    },
+    {
+      "id": 228296,
+      "name": "Prophete URBANICER 3.0 Urban Kompakt-E-Bike 20\", Grün | AEG 250W Mittelmotor,70 Nm, 110 km Reichweite, 7-Gang, Hydraulische Scheibenbremsen, Prophete LED-Beleuc",
+      "category": "sonstiges",
+      "price": 0.0,
+      "priceBefore": 0.0,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/31JlHy53ilL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d15d3b509cbfc61e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:20:29+02:00"
+    },
+    {
+      "id": 305925,
+      "name": "721 High Rise Skinny Good Find",
+      "category": "mode",
+      "price": 32.46,
+      "priceBefore": 43.36,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31ZWJi7XemL._SL500_.jpg",
+      "url": "https://s.pirat.deals/180cf71f22545c30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:20:04+02:00"
+    },
+    {
+      "id": 283019,
+      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox",
+      "category": "mode",
+      "price": 27.68,
+      "priceBefore": 75.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2ecc3f108731058?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:19:39+02:00"
+    },
+    {
+      "id": 311735,
+      "name": "Upgrade4cars 2 x Auto Luftentfeuchter Kissen 1 kg wiederverwendbar | Gegen Feuchtigkeit & Beschlag | ohne Strom | Unkomplizierte & Schnelle Montage | besonders ",
+      "category": "werkzeug",
+      "price": 28.45,
+      "priceBefore": 39.95,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41Rj5-ROWLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/378f8e0574674346?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:18:54+02:00"
+    },
     {
       "id": 250221,
       "name": "Superfit Jungen Husky1 Gore-tex 1-006045 Stiefel, Blau Hellblau 8010, 22 EU",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ba7e709af3d2fc99?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:05:49+02:00"
-    },
-    {
-      "id": 311619,
-      "name": "MERACH Trampolin Outdoor Ø 183 cm/244 cm/305 cm/366 cm/427 cm/488 cm | Outdoor Gartentrampolindie für Familie,Rundes Kindertrampolin mit Sicherheitsnetz,verstär",
-      "category": "sonstiges",
-      "price": 239.99,
-      "priceBefore": 299.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51nnAc0ppfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5333a00de61cc903?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:39+02:00"
-    },
-    {
-      "id": 2446,
-      "name": "Amazon Echo Spot, Weiß (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 79.98,
-      "priceBefore": 239.98,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/415995dePML._SL500_.jpg",
-      "url": "https://s.pirat.deals/0cb3f4a8ab7c3837?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:19+02:00"
-    },
-    {
-      "id": 311275,
-      "name": "Amazon Alexa-Sprachfernbedienung für Fire TV (4. Gen.) | Mit TV-Steuerungstasten, Kompatibles Fire TV-Gerät erforderlich",
-      "category": "elektronik",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/314r0RGlpoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32ef1f1a62435f29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:19+02:00"
-    },
-    {
-      "id": 6414,
-      "name": "Oral-B iO Series 10 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, iOSense, Electric Toothbrush mit 7 Putzmodi für Zahnpflege",
-      "category": "drogerie",
-      "price": 299.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51CNbAJa2pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9671da8ffce5c215?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:19+02:00"
-    },
-    {
-      "id": 311615,
-      "name": "Haltungskorrektur BH Damen Ohne Bügel 1er/2er/3er-Pack Sport BH-Sets Nahtloser BHS mit Vorderverschluss Vollschalen Push Up Bustier Verstellbarer Jelly Bra Seam",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 25.98,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51ivaF-Ml5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f4191be04c83bce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:04+02:00"
     }
   ]
 }
