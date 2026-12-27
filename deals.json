@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:28:36.573849+00:00",
+  "updated_at": "2026-12-27T13:30:50.430979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 287623,
+      "name": "s.Oliver Herren Sakko – Slim Fit, Woll-Optik, voll gefüttert",
+      "category": "mode",
+      "price": 87.85,
+      "priceBefore": 139.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31u59dDPdzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e786e3f81e1a8b8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:30:09+02:00"
+    },
+    {
+      "id": 311826,
+      "name": "Dntorx 2 Stück Snackbox mit Fächern Edelstahl, 3 Fächer Lunchbox 600ML Auslaufsicher Brotdose mit Fächern, Bento Box mit Deckel Meal Prep Boxen für Kinder, Erwa",
+      "category": "haushalt",
+      "price": 9.64,
+      "priceBefore": 15.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41JR3OZEQrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91e367513c0b27a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:28:44+02:00"
+    },
     {
       "id": 190665,
       "name": "Yankee Candle Duftkerze im Glas (groß) | Lavender Vanilla | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f0ce0abbcdcc2caa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:00:14+02:00"
-    },
-    {
-      "id": 160769,
-      "name": "Cecotec Saugroboter mit Wischfunktion Conga M10 Advance Aqua Pro, 3000 Pa | 2000-mAh-Akku, Gyroskop-Navigation, 150 Minuten Laufzeit, 8 cm flaches Design, App-S",
-      "category": "haushalt",
-      "price": 68.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51T1YzeHYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac4e0510886fada0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:59:29+02:00"
-    },
-    {
-      "id": 68082,
-      "name": "Poke Art Bastelset Kinder, Prinzessin Basteln Spielzeug für mädchen 4-8 | DIY Klassische Prinzessinnen Spielzeug, Basteln Mädchen 4-8 Jahre, Geschenk Mädchen, G",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 19.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/61J3fSFmFNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4252f0c48dfc9e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:59:14+02:00"
     }
   ]
 }
