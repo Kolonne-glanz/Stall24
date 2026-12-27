@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:46:41.546524+00:00",
+  "updated_at": "2026-12-27T13:48:22.406180+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 167508,
+      "name": "Amazfit Balance 2 Smartwatch 47mm, 1.5''AMOLED Sapphire Glass, Dualband-GPS | Offline-Karten, 21 Tage Akkulaufzeit, 180+ Sportmodi, HYROX & Golfmodus, Herzfrequ",
+      "category": "elektronik",
+      "price": 251.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41LnYn4Xi-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2dee81b8c4847f0c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:48:09+02:00"
+    },
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:47:19+02:00"
+    },
     {
       "id": 311844,
       "name": "adidas Herren Entrada 26 Sweatshirt, Team Power Red 2/White, M",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5d3c35ba69f66332?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:12:04+02:00"
-    },
-    {
-      "id": 268732,
-      "name": "RÖSLE ELEGANCE Servierpfanne 24 cm, ProCera Keramikversiegelung | Schmorpfanne aus Edelstahl mit langlebiger Antihaftversiegelung, hitzebeständig bis 260 °C für",
-      "category": "haushalt",
-      "price": 31.17,
-      "priceBefore": 49.95,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31WE9WJdK3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8f1b343bcab9414?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:11:09+02:00"
-    },
-    {
-      "id": 221326,
-      "name": "Halloween Vampir Zähne Erwachsene Fangzähne: 4 Paar Vampirzähne Kleben Halloween Vampir Schminke Cosplay Kostüm Accessoires Damen Herren Vampirgebiss, Vampire T",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 9.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51WE41golQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2a2ed47ac0c5c54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:10:44+02:00"
     }
   ]
 }
