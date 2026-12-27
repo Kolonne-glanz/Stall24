@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T09:40:36.239856+00:00",
+  "updated_at": "2026-12-27T09:42:23.708665+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 287846,
+      "name": "BonAura® Luftentfeuchter ohne Strom - Raumentfeuchter für Keller, Bad uvm. - 680g Luftentfeuchter Nachfüllpack inklusive - Entfeuchter und Luftentfeuchter Granu",
+      "category": "werkzeug",
+      "price": 12.9,
+      "priceBefore": 19.9,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41J0qiLUK2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb4639d925e46a70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:42:09+02:00"
+    },
+    {
+      "id": 215410,
+      "name": "Huhn mit Pastinaken, Löwenzahn und Kamille 400g/getreidefrei",
+      "category": "sonstiges",
+      "price": 14.74,
+      "priceBefore": 39.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/4162usRBz3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5db71cb10630b20a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:41:59+02:00"
+    },
+    {
+      "id": 311442,
+      "name": "YOSH Handyhalterung Auto mit Ladefunktion für Magsafe, 15W Magnetladegerät | [Schnelles & stabiles Laden], Metall-Doppelhaken für Lüftungsschlitze, 360° drehbar",
+      "category": "elektronik",
+      "price": 16.98,
+      "priceBefore": 19.98,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41ZczjVQXXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e7e4abc115ce856?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:41:04+02:00"
+    },
+    {
+      "id": 255874,
+      "name": "SIEGENTHAL Herren Bademantel 100% Baumwolle mit Kapuze - Dunkelgrau M-L | Samtweiches Frottee-Velours – saugfähig, angenehm warm und ideal als Morgenmantel für ",
+      "category": "mode",
+      "price": 39.98,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31uuaMa3DbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2cad5ceb9ce0d243?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:40:39+02:00"
+    },
     {
       "id": 309649,
       "name": "Gleeso Kinder Tablet 10 Zoll Tablets für Kinder Kindersicherung mit Stift | 24GB+64GB/1TB TF, Tablets für Kinder 3-12 Jahre, Kindersicherung, 6000mAh, WiFi 6, B",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:45:49+02:00"
-    },
-    {
-      "id": 209956,
-      "name": "Rowenta Premiss 2.0, Personenwaage, gut ablesbar, BS1803 | Hohe Tragkraft, Automatisches Ein- und Ausschalten, Flaches Format für platzsparende Aufbewahrung, Fa",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31Oc2XA2DBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/047fffae54299c79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:45:49+02:00"
-    },
-    {
-      "id": 271753,
-      "name": "Rattenfalle Elektrisch 8000V, Elektrisch Mausefalle Große Einzug Für Garage | Elektrischer Mausfänger 11,5*25,5 cm, Automatische Tür, Effektive Elektronische Sc",
-      "category": "garten",
-      "price": 32.99,
-      "priceBefore": 39.99,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/51rtmNXn-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ae222cea79efe90?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:45:24+02:00"
-    },
-    {
-      "id": 311322,
-      "name": "580 Blätter Haftnotizen, Transparent Sticky Notes Haftstreifen Seitenmarker | Haftnotizen Klebezettel Klein, Durchsichtige Seitenmarker Selbstklebend, Haftmarke",
-      "category": "haushalt",
-      "price": 2.99,
-      "priceBefore": 4.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31FfTwcxFRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02aad5eeced19a83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:42:54+02:00"
-    },
-    {
-      "id": 272829,
-      "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
-      "category": "haushalt",
-      "price": 125.0,
-      "priceBefore": 189.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41D0OHQQNvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9e46c768ed91f9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:41:19+02:00"
     }
   ]
 }
