@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T21:08:23.906867+00:00",
+  "updated_at": "2026-12-27T21:10:42.345707+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312624,
+      "name": "Tees",
+      "category": "mode",
+      "price": 24.58,
+      "priceBefore": 59.9,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/310401D1zGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/029dace59cd6986f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:09:34+02:00"
+    },
+    {
+      "id": 312623,
+      "name": "ARENA Solid Challenge Team Badeanzug für Damen, Damenbadeanzug aus Schnelltrocknendem Material, Sportlicher Schwimmanzug aus MaxLife Eco Gewebe, Chlorresistent,",
+      "category": "sonstiges",
+      "price": 25.47,
+      "priceBefore": 38.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/3130vNwSFAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92d32fa70491895f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:09:09+02:00"
+    },
+    {
+      "id": 301886,
+      "name": "Calvin Klein Damen Flatform Sneaker Flatform Moire mit Plateau-Sohle, Schwarz (Triple Black), 38",
+      "category": "mode",
+      "price": 32.17,
+      "priceBefore": 89.9,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/31CqfkANxEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3233f77574cc5023?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:08:29+02:00"
+    },
     {
       "id": 312621,
       "name": "Utensilsto 6 Paare Socken Damen Herren 39-42 Sportsocken Schwarz Weiß Grau | Tennissocken Streifen Sportsocken Baumwolle Socks Crew Sport Socken für Damen Herre",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/d706e738da574a26?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:44:19+02:00"
-    },
-    {
-      "id": 309649,
-      "name": "Gleeso Kinder Tablet 10 Zoll Tablets für Kinder Kindersicherung mit Stift | 24GB+64GB/1TB TF, Tablets für Kinder 3-12 Jahre, Kindersicherung, 6000mAh, WiFi 6, B",
-      "category": "elektronik",
-      "price": 89.98,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41OuNTXeJLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a09bcba81023889a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:42:49+02:00"
-    },
-    {
-      "id": 285,
-      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 319.0,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:41:09+02:00"
-    },
-    {
-      "id": 312502,
-      "name": "Elektrischer Folienrasierer: Tragbarer Mini-Elektrorasierer für Bart & Gesicht – IPX7 wasserdicht, kabellos, LED-Display, USB-C-Schnellladung, Präzisionsklingen",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 89.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41zGDxoadOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/918d73a15a766058?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:39:54+02:00"
     }
   ]
 }
