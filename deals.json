@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T20:58:23.124166+00:00",
+  "updated_at": "2026-12-27T21:00:57.971335+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312609,
+      "name": "QUEENWEN WLAN Steckdose 16A Smart WiFi Steckdose mit Stromzähler | Smart Steckdosen mit Zeitschaltuhr Smart Plug mit Sprachsteuerung, Kompatibel mit Tuya APP Sm",
+      "category": "elektronik",
+      "price": 8.99,
+      "priceBefore": 13.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41+GJY5BssL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fd0c9256d4e4a96f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:00:09+02:00"
+    },
+    {
+      "id": 312608,
+      "name": "adidas Herren Entrada 26 Track Sweatshirt, Black/White, XXL",
+      "category": "sonstiges",
+      "price": 24.99,
+      "priceBefore": 40.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31pIG+4B6-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d38a76ae99afab1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:59:24+02:00"
+    },
+    {
+      "id": 312607,
+      "name": "Amazon Essentials Damen Leichter, wasserabweisender, verstaubarer Puffermantel mit Kapuze, Schwarz, S",
+      "category": "mode",
+      "price": 21.05,
+      "priceBefore": 26.89,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41OTLow81yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/425b004fb667b6e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:58:34+02:00"
+    },
     {
       "id": 42612,
       "name": "UGREEN 2.4G Maus kabellos mit 4000 DPI Wireless Mouse mit USB Empfänger | Ergonomisches Design, 18 Monate Akkulaufzeit, Funkmaus kompatibel mit Laptop Computer ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/068207b0cd41c99d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:34:44+02:00"
-    },
-    {
-      "id": 207188,
-      "name": "TOM TAILOR Jungen Kinder Matt Extra Skinny Jeans, 10110 - Blue Denim, 134",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 22.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41rsoTXfpIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d916c8de9b3fd3a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:34:44+02:00"
-    },
-    {
-      "id": 214217,
-      "name": "Play-Doh Zahnarzt Dr. Wackelzahn Bastel-Set mit 8 x 56g Becher und 10 Werkzuegen zum Formen, mit Kariesknete und metallfarbener Knete, kreatives für Kinder",
-      "category": "spielzeug",
-      "price": 10.99,
-      "priceBefore": 23.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/51qjco4dTAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de0764962d59f793?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:34:34+02:00"
-    },
-    {
-      "id": 311311,
-      "name": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
-      "category": "sonstiges",
-      "price": 67.98,
-      "priceBefore": 170.0,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41iFJpFUQZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e8a18027f43c230?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:33:54+02:00"
     }
   ]
 }
