@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:02:21.982014+00:00",
+  "updated_at": "2026-12-27T13:04:22.065200+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 5137,
+      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:03:49+02:00"
+    },
+    {
+      "id": 311799,
+      "name": "Morph Aufblasbares Alien Kostüm Kinder, Faschingskostüme Kinder Junge | Aufblasanzug mit Ventilator, Grünes Alien-Design, Bläst in 60 Sekunden auf, Perfekt für ",
+      "category": "spielzeug",
+      "price": 39.99,
+      "priceBefore": 54.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/31tUknRvERL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18a9d09cbf1e6213?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:03:19+02:00"
+    },
+    {
+      "id": 290430,
+      "name": "Handstaubsauger Akku 32000Pa kabellos, 3 Stufen für Auto und Haushalt | 4-in-1 Autostaubsauger Stark mit 3 Saugstufen und 9 Aufsätzen sowie bürstenlosem Motor, ",
+      "category": "haushalt",
+      "price": 32.99,
+      "priceBefore": 59.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/416zu244oPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/295c7ec72458a289?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:03:14+02:00"
+    },
     {
       "id": 311699,
       "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e7b7213c23879b7c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:45:04+02:00"
-    },
-    {
-      "id": 283207,
-      "name": "Wrangler - Jeans Herren - Authentic Straight Fit - Texas - Schwarz Overdye",
-      "category": "mode",
-      "price": 40.59,
-      "priceBefore": 89.95,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/318KeJnZmkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ab0f792c1f0e838?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:44:24+02:00"
-    },
-    {
-      "id": 285932,
-      "name": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 38 2/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
-      "category": "mode",
-      "price": 43.31,
-      "priceBefore": 80.0,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7649af2aab583c88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:43:39+02:00"
-    },
-    {
-      "id": 311676,
-      "name": "NIKE Herren White/Black-White Herren Court Vision Low Next Nature Shoes 42.5",
-      "category": "mode",
-      "price": 49.75,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31R++El54TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b2e36139e2ef795?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:43:34+02:00"
     }
   ]
 }
