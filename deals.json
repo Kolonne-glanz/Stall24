@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:18:23.358639+00:00",
+  "updated_at": "2026-12-27T05:20:45.866025+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310091,
+      "name": "SHEBA Selection Portionsbeutel Lachs in Sauce 28 x 85g",
+      "category": "sonstiges",
+      "price": 9.45,
+      "priceBefore": 23.79,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41uql3eI4mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b17cbbfec63102c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:20:19+02:00"
+    },
+    {
+      "id": 311049,
+      "name": "Purple Dragon Outdoor Survival Messer,D2 Stahl Klinge,Schwarz G10 Ringgriff | Feststehendes Messer Full-Tang mit Kydex Scheide für Camping, Wandern, Angeln, Bus",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/410e8q2GRIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd54ec9c19958a88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:18:29+02:00"
+    },
     {
       "id": 292586,
       "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:47:24+02:00"
-    },
-    {
-      "id": 89395,
-      "name": "Huepar Kreuzlinienlaser 360, Kompakt Laser Wasserwaage mit 152 cm Stativ | 3x360° Laser Nivelliergerät Selbstnivellierend, wiederaufladbar, starker Magnethalter",
-      "category": "werkzeug",
-      "price": 115.99,
-      "priceBefore": 145.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41xXVNm+tIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6712b7e2cadfb046?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:43:54+02:00"
-    },
-    {
-      "id": 310929,
-      "name": "KIVY Gewürzgläser mit Regal - 24x 120ml - Gewürz Organizer Schublade | Inkl. 240 Etiketten & Streueinsatz - Gewürzregal Schublade Organizer - Luftdichte Gewürzg",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 69.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/510Y4tfsbzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/452bd5faab91bcf2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:43:49+02:00"
     }
   ]
 }
