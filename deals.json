@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:34:22.336422+00:00",
+  "updated_at": "2026-12-27T05:36:22.880511+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295155,
+      "name": "SHOKZ OpenMove Open-Ear-Knochenleitungs-Kopfhörer, leicht 29g, Grau | Open-Ear Kopfhörer, Bluetooth 5.1, 6 Std. Akku, schweißfest IP55, Umgebung hören, klarer S",
+      "category": "elektronik",
+      "price": 64.0,
+      "priceBefore": 89.95,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31GcZ-YXaAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/66ad02e2d705133c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:34:44+02:00"
+    },
     {
       "id": 240993,
       "name": "Rieker N3271 Damen - Sneaker blau Kombi, 42 EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/e06bc4706c0fdda6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:58:54+02:00"
-    },
-    {
-      "id": 304939,
-      "name": "OSRAM LED-Lampe Filament A60 Kolbenform E27 7W 806lm IP20 | LED Base Classic A 60 Filament, LED Lamps, klar, 60 mm dia, 10000 h, 5-Pack",
-      "category": "haushalt",
-      "price": 9.49,
-      "priceBefore": 12.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31eoPO70-iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd255379c8b94ca5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:58:34+02:00"
     }
   ]
 }
