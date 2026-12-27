@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T18:06:24.302533+00:00",
+  "updated_at": "2026-12-27T18:08:23.494056+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 42382,
+      "name": "Rockstar Energy Drink Mocktail Piña Colada Zero Sugar, 12x330ml – 0,0% | Rockstar Mocktail Piña Colada Zero Sugar als alkoholfreier Mocktail für Partys. Verpack",
+      "category": "lebensmittel",
+      "price": 9.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51nqPwsHR7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf2b972b448d0fd0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:08:19+02:00"
+    },
+    {
+      "id": 312332,
+      "name": "Salewa PUEZ ALTAVIA PL HD JKT M, M, faded green",
+      "category": "sonstiges",
+      "price": 87.0,
+      "priceBefore": 120.0,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41EkIUcmDRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e846b505eb6aed6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:49+02:00"
+    },
+    {
+      "id": 148332,
+      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:39+02:00"
+    },
+    {
+      "id": 312330,
+      "name": "Philips Rasierer i9000 Prestige, Nass- und Trockenrasierer für Herren mit integriertem Trimmer, dunkelgrau, Drucksensor, Reinigungsstation, Ladestation und Reis",
+      "category": "drogerie",
+      "price": 229.99,
+      "priceBefore": 329.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41VkpwMR-UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c148b02a76555d06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:19+02:00"
+    },
+    {
+      "id": 304161,
+      "name": "Maserati Damen Uhr, COMPETIZIONE Kollektion, Zeit und Datum - R8853100509",
+      "category": "mode",
+      "price": 126.74,
+      "priceBefore": 169.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31sJQc4u-AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c819faafd2a081bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:19+02:00"
+    },
+    {
+      "id": 312328,
+      "name": "Skechers Mädchen Microspec Max Advance Glitz Gala Turnschuhe, Black Synthetic Rose Gold Trim, 27 EU",
+      "category": "mode",
+      "price": 31.91,
+      "priceBefore": 49.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41qk7Yxi3pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/037c4daf46079744?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:09+02:00"
+    },
+    {
+      "id": 312327,
+      "name": "Melissa Damen Possession Ad Flache Sandalen, klar, 37 EU",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 55.0,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/410y5-WZ6mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe32290a99e54f88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:09+02:00"
+    },
+    {
+      "id": 312326,
+      "name": "Inglesina Tablett für Fast, Esstablett mit Getränkehalter für Tischsitz Fast Inglesina, Spülmaschinenfest",
+      "category": "baby",
+      "price": 20.0,
+      "priceBefore": 30.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/11phY+espAS._SL500_.jpg",
+      "url": "https://s.pirat.deals/3103542bc577175a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:07:04+02:00"
+    },
     {
       "id": 280095,
       "name": "TP-Link Archer MR200 Cat4 + AC750 Mbps Dualband 4G LTE WLAN Router (150 Mbit/s im Download, simultanes 300 /s 2,4GHz + 433 /s 5GHz, frei konfigurierbarer LAN/WA",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/3f717bf0fe40ac55?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:00:54+02:00"
-    },
-    {
-      "id": 288254,
-      "name": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück | 270Std,870g,Weihnachtskerzen 100% Natürliches Sojawachs,Wichtel Geschenke,Kleine We",
-      "category": "haushalt",
-      "price": 8.48,
-      "priceBefore": 15.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51FdxQ8R2XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ddbd5f7e0b40709?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:00:14+02:00"
-    },
-    {
-      "id": 230391,
-      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Dark Blue/White, XXL",
-      "category": "sonstiges",
-      "price": 12.99,
-      "priceBefore": 20.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31DjAq6fp7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7cc8bde9c82b64cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:00:14+02:00"
-    },
-    {
-      "id": 2769,
-      "name": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindern",
-      "category": "haushalt",
-      "price": 329.99,
-      "priceBefore": 599.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87da10d91b91c2da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:00:04+02:00"
-    },
-    {
-      "id": 266212,
-      "name": "SLUNSE FITNESS Heimtrainer Fahrrad mit App, Einstellbarer Magnetischer Widerstand Hometrainer Fahrrad, Leise & Bequem Ergometer Heimtrainer mit Hantelablage, LC",
-      "category": "sonstiges",
-      "price": 139.99,
-      "priceBefore": 229.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41CcaUsLXoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/262d92d939dcd1f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:57:49+02:00"
-    },
-    {
-      "id": 312209,
-      "name": "MAD MISSION Part 1 - 5: Alle Teile des asiatischen Action Klassikers mit Sam Hui und Karl Maka - Die beliebte Hong Kong Eastern Reihe",
-      "category": "medien",
-      "price": 12.97,
-      "priceBefore": 19.5,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51HptfP9PmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec60c6459a156709?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:57:04+02:00"
-    },
-    {
-      "id": 311549,
-      "name": "TERESA'S COLLECTIONS Weihnachten Deko,Gartendeko für Draußen,48cm Metall Weihnachtswichtel für Weihnachtsdeko Innen,Weihnachtsdeko Aussen mit Roter Santa Tomte ",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 22.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/41edhys90CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a0d86c249467b8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:56:19+02:00"
-    },
-    {
-      "id": 97349,
-      "name": "Gillette Fusion One Hybrid Rasierer Herren Elektrisch, Schwarz | Barttrimmer Und Körperrasierer, Bodygroom, 45-Min Akku, Wasserdichter Trimmer, Inkl. 3 Kammaufs",
-      "category": "drogerie",
-      "price": 26.55,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419xmHi4gEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8dc8e4e14b17d50a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:56:19+02:00"
-    },
-    {
-      "id": 191856,
-      "name": "UGREEN Docking Station 2 Monitore mit HDMI & DisplayPort USB C Hub | Revodok Pro 10Gbps USB C Dock, HDMI 4K@60Hz & DP 4K@120Hz, 40cm Kabellänge, SD/TF Kartenles",
-      "category": "elektronik",
-      "price": 37.49,
-      "priceBefore": 55.21,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41fmbG9CcqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd2a9cfd5a00b778?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:53:24+02:00"
     }
   ]
 }
