@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:36:32.381107+00:00",
+  "updated_at": "2026-12-27T13:38:23.576439+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 14416,
+      "name": "Calvin Klein Herren 3er Pack Boxershorts Briefs Boxer Brief Stretch, Schwarz (Black W Black Wb), L",
+      "category": "mode",
+      "price": 28.04,
+      "priceBefore": 44.9,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4a11ef07eea38aa7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:37:59+02:00"
+    },
+    {
+      "id": 311839,
+      "name": "Inkbird Fleischthermometer kabellos, Grillthermometer mit APP, 4 Sonden | Wi‑Fi 2.4G und Bluetooth 5.4 Signal 91 m, ±1 °C präzise, IPX67 wasserdicht, Backofenth",
+      "category": "elektronik",
+      "price": 119.99,
+      "priceBefore": 199.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41wbEX532tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0c73495e0c3371f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:37:39+02:00"
+    },
+    {
+      "id": 311838,
+      "name": "kurzgesagt Habit Journal | Gewohnheitstracker (Englische Ausgabe) | Journal für Gewohnheiten, Routinen, Selbstreflexion | Habit Tracker basiert auf wissenschaft",
+      "category": "haushalt",
+      "price": 22.0,
+      "priceBefore": 28.9,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41Peo-AQa3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/799da7f23396592e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:36:34+02:00"
+    },
     {
       "id": 311837,
       "name": "SHEBA Adult Selection Huhn Katzennassfutter in Sauce 22 x 85 g | 100% hochwertige Zutaten, Huhn, Nahrung für Erwachsene Katzen, Hauptfutter, ohne künstliche Kon",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:09:04+02:00"
-    },
-    {
-      "id": 311720,
-      "name": "Blink Outdoor 2K+ Kamera, 4er-Pack mit Kabel-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nac",
-      "category": "elektronik",
-      "price": 107.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21+dFtQdwqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37a8865d92f9a417?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:08:19+02:00"
-    },
-    {
-      "id": 311719,
-      "name": "ONLY ONLALVILDA LIFE WRAP COAT OTW",
-      "category": "mode",
-      "price": 45.99,
-      "priceBefore": 69.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31mP2wzQcKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c595c99a79198d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:07:44+02:00"
-    },
-    {
-      "id": 304861,
-      "name": "Superfit Jungen Rush HELLGRÜN/ORANGE 7500",
-      "category": "mode",
-      "price": 27.05,
-      "priceBefore": 79.95,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/21mK6X8520L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3df8a725412c3ece?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:07:39+02:00"
     }
   ]
 }
