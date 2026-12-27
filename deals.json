@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T11:28:23.596025+00:00",
+  "updated_at": "2026-12-27T11:30:49.378324+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 286442,
+      "name": "YOUTHUP Herren Wanderschuhe Wasserdicht Leicht Trekkingschuhe | Stützender Knöchelschutz rutschfest Wanderstiefel Atmungsaktiv Mesh Outdoorschuhe Trekking Campi",
+      "category": "mode",
+      "price": 26.5,
+      "priceBefore": 59.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41kLkabwbRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4533f4996094352b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:28:39+02:00"
+    },
     {
       "id": 311659,
       "name": "Sterntaler Halstuch aus Teddyflausch, gefüttert, mit Klettverschluss - Unisex Accessoires für Babys & Kleinkinder - warm, weich und bequem - ecru, Gr. 2",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/5a7291fe6e4e06e5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:29:29+02:00"
-    },
-    {
-      "id": 311541,
-      "name": "Dntorx 4 Stück Aufbewahrungstasche Mit Deckel, 93L Faltbare, Beige | Stabile Griffe, Reißverschluss, Etikettenfach, PP-Gewebe, für Umzug Kleideraufbewahrung Bet",
-      "category": "haushalt",
-      "price": 8.58,
-      "priceBefore": 14.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41NY4wHpiML._SL500_.jpg",
-      "url": "https://s.pirat.deals/45130eb6c3199b58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:27:44+02:00"
     }
   ]
 }
