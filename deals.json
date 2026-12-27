@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T07:42:23.932466+00:00",
+  "updated_at": "2026-12-27T07:44:21.884635+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308737,
+      "name": "SANODESK Höhenverstellbarer Schreibtisch elektrisch 110x54 cm | mit einteiliger Tischplatte, kompakter Computertisch für Homeoffice, ergonomischer Sitz-Steh-Sch",
+      "category": "haushalt",
+      "price": 64.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41lmSFRxkhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fa70550ac65d1af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:43:44+02:00"
+    },
+    {
+      "id": 290642,
+      "name": "BOSS Tempesto",
+      "category": "mode",
+      "price": 53.95,
+      "priceBefore": 79.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/219eK84R82L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d367202acf9434bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:43:39+02:00"
+    },
+    {
+      "id": 172478,
+      "name": "Needit Park Lite elektronische Parkscheibe I Bis 3 Jahre Batterielaufzeit | Mit Zulassung vom Kraftfahrt-Bundesamt I Digitale Parkuhr mit 2 Displays & vielen Fu",
+      "category": "auto",
+      "price": 22.95,
+      "priceBefore": 32.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/4168CA0mVuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e2f0655ac3bb37f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:42:49+02:00"
+    },
     {
       "id": 12139,
       "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/fc91bbcabc124059?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:06:54+02:00"
-    },
-    {
-      "id": 301021,
-      "name": "BOSS, Men, Pio 1 10277278 01, Jersey, Medium Yellow 727, M",
-      "category": "mode",
-      "price": 41.94,
-      "priceBefore": 99.95,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/21fs73WIpHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33cc991c6d26246b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:01:34+02:00"
-    },
-    {
-      "id": 311079,
-      "name": "HORISUN Gelee‑Bügel‑freie BHS für Damen, Push‑Up‑Bralette Kabelloser BH | V‑Ausschnitt mit Muschelsaum,Vollflächige Abdeckung,Sanfte Unterstützung,Gepolsterter ",
-      "category": "mode",
-      "price": 18.89,
-      "priceBefore": 26.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/4105gwxF2KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2afb3e823f0f27f7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:00:59+02:00"
-    },
-    {
-      "id": 311077,
-      "name": "TenhCreek Baby Neujahrsoutfit, 2Pcs Rentier Strampler Neugeborenes | Neugeborenes rotes Neujahrskostüm Junge Mädchen, Hoodie-Strampler und gestreifte Hose, fest",
-      "category": "spielzeug",
-      "price": 3.99,
-      "priceBefore": 18.99,
-      "discount": 79,
-      "image": "https://m.media-amazon.com/images/I/41lhWuWfHpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46c1105f2ba85901?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:00:44+02:00"
     }
   ]
 }
