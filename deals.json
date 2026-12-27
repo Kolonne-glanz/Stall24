@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:20:49.130699+00:00",
+  "updated_at": "2026-12-27T12:22:23.051634+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311742,
+      "name": "DOWNFOCUS Daunendecke 200x200cm Daunen Bettdecke - Warm Winterdecke 90% Daunen und 10% Federn Füllung, Federbettdecke with Öko-Tex, RDS, Waschbar Steppdecke Wei",
+      "category": "haushalt",
+      "price": 85.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41+oScXS2ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32299fdc054eab69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:22:19+02:00"
+    },
+    {
+      "id": 311147,
+      "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
+      "category": "haushalt",
+      "price": 115.98,
+      "priceBefore": 189.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41m9scGrw1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9777c31809a7eca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:21:49+02:00"
+    },
+    {
+      "id": 311740,
+      "name": "Calvin Klein Herren Casual Rollschnalle 40 mm LV04D7098G Gürtel, Braun (CK Kastanienbraun/Antiksilber), 95",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 49.9,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41WqqY+tG5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/055e687f0d62b8c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:21:19+02:00"
+    },
     {
       "id": 38277,
       "name": "BOSS TShirtRN 3P Classic 10267939 0",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/332310b6baf8c9b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:06:49+02:00"
-    },
-    {
-      "id": 93,
-      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:06:09+02:00"
-    },
-    {
-      "id": 172044,
-      "name": "BEDSURE Daunendecke 135x200 Ganzjahresdecke Federbettdecke - 4 Jahreszeiten | Warmes Weihnachtsgeschenke, 70% Federn & 30% Daunen, Oeko-TEX Zertifiziert, Hypoal",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 79.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51ExeAQUMmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a8d1309c65bf239?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:06:04+02:00"
-    },
-    {
-      "id": 311620,
-      "name": "Ekezon 3D Wandpaneele Selbstklebend,10 Stück Wandtapete(Großer Roter Stein) | Wandaufkleber Wasserdicht, 30x 30cm Wall Panel für Wohnzimmer,Schlafzimmer,Küche,B",
-      "category": "werkzeug",
-      "price": 20.89,
-      "priceBefore": 25.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51Jb9oWstUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba7e709af3d2fc99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:05:49+02:00"
     }
   ]
 }
