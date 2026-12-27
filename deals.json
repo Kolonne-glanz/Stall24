@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T18:50:44.466000+00:00",
+  "updated_at": "2026-12-27T18:52:24.180499+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312434,
+      "name": "Etseinri 10K 8K 4K HDMI 2.1 Kabel 1M Zertifiziert Ultra High Speed 2 Stück | HDMI-Kabel 48 Gbit/s 4K bei 240/165/144/120/60 Hz 0.01 ms eARC VRR HDR10+ Fernseher",
+      "category": "elektronik",
+      "price": 15.19,
+      "priceBefore": 26.44,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51maSLRC6aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/436933f96ef93fb1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:52:04+02:00"
+    },
+    {
+      "id": 312433,
+      "name": "Oirlv Cremeweiß Holz Uhrenbox Uhrenständer 13x9,5cm | Box mit Kissen – schützt Uhren & Armbänder. Ideal für Reise & Zuhause",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 28.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41Wmn9GTFNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/716a1a94756c9062?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:51:54+02:00"
+    },
+    {
+      "id": 286872,
+      "name": "The Body Source Himalaya Salzlampe (3-5 kg) mit Dimmerschalterlicht aus der Salt Range Pakistan auf einem Holzständer - Nachtlicht inkl.10W Glühbirnen und Gesch",
+      "category": "haushalt",
+      "price": 23.74,
+      "priceBefore": 42.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/51SZqLyWJaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a71923ca785660ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:51:49+02:00"
+    },
+    {
+      "id": 88875,
+      "name": "bugatti-Herren-Sneaker-341-AWS01, Black, 41",
+      "category": "mode",
+      "price": 75.84,
+      "priceBefore": 89.95,
+      "discount": 16,
+      "image": "https://m.media-amazon.com/images/I/31H5LvBJIWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2beb551d00aa1972?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:51:19+02:00"
+    },
+    {
+      "id": 274104,
+      "name": "Everyday Womens Waterproof Jacket Navy M",
+      "category": "sonstiges",
+      "price": 24.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31faA6Gz+aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:51:14+02:00"
+    },
+    {
+      "id": 312429,
+      "name": "K2 Skates Jungen Schlittschuhe Raider Ice, green - orange, 25G0110.1.1.S",
+      "category": "sonstiges",
+      "price": 74.0,
+      "priceBefore": 95.0,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41YZhrlEAJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d05bdf51425dd37d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:54+02:00"
+    },
     {
       "id": 312428,
       "name": "Cecotec Espressomaschine Cafelizzia Fast Pro, 1350 W, Thermoblock | ForceAroma - Technologie mit 20 Bars, Verstellbare Dampfdüse, Doppelter Auslauf, Tassenwärme",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/0f412827ceb13b93?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:04:35+02:00"
-    },
-    {
-      "id": 312314,
-      "name": "Superfit Mädchen CRISS CROSS HELLBLAU/LILA 8410",
-      "category": "mode",
-      "price": 31.39,
-      "priceBefore": 69.95,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/21Q2fy+IkjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46f87412420f7e78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:29+02:00"
-    },
-    {
-      "id": 75503,
-      "name": "Effeet Bambus Sneaker Socken Damen 6/12 Paar, Atmungsaktive Gepolsterte Sportsocken Laufsocken, Anti Schweiß Kurze Socken Damen 39-42 35-38 Bunt, Geschenke für ",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 24.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41oGKxHrq8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/abd5c73a86d13cb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:19+02:00"
-    },
-    {
-      "id": 3713,
-      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
-      "category": "spielzeug",
-      "price": 122.73,
-      "priceBefore": 159.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:04:14+02:00"
-    },
-    {
-      "id": 312311,
-      "name": "Nero Formatwandler | Converter Software | Video: MP4, MPEG, VOB, DAT | Audio: MP3, WAV, FLAC, MP2 | Windows 11 / 10 / 8 / 7 | 1 Gerät | Unlimitierte Lizenz | Ak",
-      "category": "medien",
-      "price": 14.99,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/51zD3grm7FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23666c07e7bac951?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:00:59+02:00"
-    },
-    {
-      "id": 281840,
-      "name": "Theo Klein Miele Küche Wave Spicy Rollenspielzeug ab 3 Jahren | Beidseitig bespielbar mit Sound, Eiswürfelspender, Hamburger-Set, 30 Teile, Art.-Nr. 7101",
-      "category": "spielzeug",
-      "price": 52.61,
-      "priceBefore": 119.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41zUqv4xUHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/818ef6ef434e4444?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:59:39+02:00"
-    },
-    {
-      "id": 266044,
-      "name": "Skechers Damen Uno Night Shades Trainers, Hot Pink Durabuck, 41 EU",
-      "category": "mode",
-      "price": 52.72,
-      "priceBefore": 89.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31Rm2y2sxiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa4b95bc81eccff9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:59:29+02:00"
     }
   ]
 }
