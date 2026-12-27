@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T12:10:42.676261+00:00",
+  "updated_at": "2026-12-27T12:12:35.415178+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311729,
+      "name": "Blink Outdoor 2K+ Kamera, 4er-Pack mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, ",
+      "category": "elektronik",
+      "price": 107.99,
+      "priceBefore": 379.98,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/115X9r20FaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0688faf77042a258?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:12:14+02:00"
+    },
+    {
+      "id": 238660,
+      "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
+      "category": "spielzeug",
+      "price": 20.79,
+      "priceBefore": 32.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51vZLmsEGPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:12:09+02:00"
+    },
+    {
+      "id": 311727,
+      "name": "Pokémon PKW4937 Fukano Battle Spinner Pack | Battle Spinner mit Superball-Launcher",
+      "category": "spielzeug",
+      "price": 15.9,
+      "priceBefore": 23.13,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51ti8hF3MTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d3c35ba69f66332?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:12:04+02:00"
+    },
+    {
+      "id": 268732,
+      "name": "RÖSLE ELEGANCE Servierpfanne 24 cm, ProCera Keramikversiegelung | Schmorpfanne aus Edelstahl mit langlebiger Antihaftversiegelung, hitzebeständig bis 260 °C für",
+      "category": "haushalt",
+      "price": 31.17,
+      "priceBefore": 49.95,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31WE9WJdK3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8f1b343bcab9414?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:11:09+02:00"
+    },
     {
       "id": 221326,
       "name": "Halloween Vampir Zähne Erwachsene Fangzähne: 4 Paar Vampirzähne Kleben Halloween Vampir Schminke Cosplay Kostüm Accessoires Damen Herren Vampirgebiss, Vampire T",
@@ -1372,18 +1420,6 @@
       "updated": "2026-12-27T12:04:34+02:00"
     },
     {
-      "id": 238660,
-      "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
-      "category": "spielzeug",
-      "price": 20.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51vZLmsEGPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:34+02:00"
-    },
-    {
       "id": 311610,
       "name": "Glitzershirt,Pailletten Oberteile Damen Bluse Glitzer Silvester Outfit | Elegant Silvester Damenbluse Glitzershirt Casual Langarm Oberteile Festliche Party Tuni",
       "category": "mode",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/443026dc45e45bf3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:04:19+02:00"
-    },
-    {
-      "id": 239491,
-      "name": "LG 75NU8E0B3LA Nano 4K UHD TV, 75 Zoll, α7 Gen9 4K AI Prozessor, webOS 26, 60Hz, VRR bis zu 60Hz, Modelljahr 2026, Energieklasse E",
-      "category": "elektronik",
-      "price": 702.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41VboQ0RunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a060186211149b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:19+02:00"
-    },
-    {
-      "id": 230059,
-      "name": "KitchenAid Handmixer kabellos - Go Cordless - Mit 7 geschwindigkeiten und soft start - 2 Edelstahl turborührbesen - 60 Minuten Nutzungsdauer pro Ladung - Schwar",
-      "category": "haushalt",
-      "price": 89.0,
-      "priceBefore": 149.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31uG-JYxlZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffe477f86cf195ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:03:59+02:00"
-    },
-    {
-      "id": 20051,
-      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
-      "category": "sonstiges",
-      "price": 43.99,
-      "priceBefore": 89.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:03:49+02:00"
     }
   ]
 }
