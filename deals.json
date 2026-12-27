@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:52:38.385037+00:00",
+  "updated_at": "2026-12-27T21:54:22.633113+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312673,
+      "name": "WONGS BEDDING Weihnachts Kuscheldecke 150x200cm Flanell Decke Schneeflocken | Flanell-Mikrofaser Weihnachtsmotiv Schneeflocken Wärmend & Kuschlig Für Sofa & Bet",
+      "category": "haushalt",
+      "price": 8.96,
+      "priceBefore": 15.95,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/512zVHqTDSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02b9ad3ea457a89b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:53:24+02:00"
+    },
+    {
+      "id": 309752,
+      "name": "Bauknecht BBA285HU1K Einbau-Backofen, 71 l",
+      "category": "haushalt",
+      "price": 245.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qi5+LNJFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee88b0afd2c90d8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:53:19+02:00"
+    },
     {
       "id": 312671,
       "name": "5X Ø 8 cm Kunststoff Kugeln Acryl Kugel Weihnachten - Glasklar Transparent mit Öse für Weihnachten zum Aufhängen - aus Acryl Weihnachtskugel & Kunststoffkugel a",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/45210f06f58bd8bf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:20:09+02:00"
-    },
-    {
-      "id": 312553,
-      "name": "Emporio Armani Men's Pattern Mix Long Pajamas Blue L",
-      "category": "mode",
-      "price": 59.26,
-      "priceBefore": 90.28,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/312pmIo1RrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28e6784633ebafee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:19:54+02:00"
-    },
-    {
-      "id": 312552,
-      "name": "Schiesser Herren Schlafhose lang Web - Mix + Relax - Cotton",
-      "category": "mode",
-      "price": 29.97,
-      "priceBefore": 49.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41NgJIR82BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb39ffa7550b306b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:19:04+02:00"
     }
   ]
 }
