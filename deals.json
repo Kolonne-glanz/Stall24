@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:30:49.107628+00:00",
+  "updated_at": "2026-12-27T02:32:23.514231+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 246227,
+      "name": "fischer Red-Box DuoPower + Schraube, Sortimentsbox, 280-teilig mit Schrauben & DuoPower Dübeln in verschiedenen Größen, vorsortiertes Set für zahlreiche Baustof",
+      "category": "werkzeug",
+      "price": 29.74,
+      "priceBefore": 39.29,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51zSRI9CMbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c6adc27c1a4f122?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:31:14+02:00"
+    },
     {
       "id": 310978,
       "name": "Clarks Damen Mykah Izzy Stiefel, Dark Tan Suede, 40 EU",
@@ -1428,18 +1440,6 @@
       "discount": 33,
       "image": "https://m.media-amazon.com/images/I/41Gm-UxXbNL._SL500_.jpg",
       "url": "https://s.pirat.deals/8b3018d4930f37a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:04+02:00"
-    },
-    {
-      "id": 310859,
-      "name": "Diesel Herrenuhr Baby Chief, Chronographenwerk, 43mm Silbernes Edelstahlgehäuse mit Lederarmband, DZ4592",
-      "category": "mode",
-      "price": 179.48,
-      "priceBefore": 269.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41jJp1tDfjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/140322e395b7fe09?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:27:04+02:00"
     }
