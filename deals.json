@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T10:32:22.511683+00:00",
+  "updated_at": "2026-12-27T10:34:21.702400+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311554,
+      "name": "TaroKitc 1200ml Weihnachts-Thermobecher mit Griff und Strohhalm, Dreiwandige Vakuumisolierung Weihnachts Trinkflasche, Passend für Auto-Getränkehalter, Auslaufs",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 20.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/51kgilYgTKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c474736ada306ad3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:33:14+02:00"
+    },
+    {
+      "id": 303691,
+      "name": "Bauknecht DBHVA 62F LM K Dunstabzugshaube",
+      "category": "haushalt",
+      "price": 87.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21xN8dXIAZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7d8029e88b7afdd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:32:49+02:00"
+    },
+    {
+      "id": 311552,
+      "name": "QUARKZMAN Uhren Schnellwechsel Federsteg Set 24 Stück 18mm Breite 1,8mm ⌀ | Uhrenstifte Edelstahl Uhrpins Ersatzband Verbindungspins Bügel für Uhrband Bänder Uh",
+      "category": "mode",
+      "price": 4.79,
+      "priceBefore": 5.52,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/41gxAsKD4aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1427bc5efbd230b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:32:24+02:00"
+    },
     {
       "id": 309429,
       "name": "Barbie Dreamland Cabrio in Pink mit tollen Details | Fahrzeug für 2 Puppen, realistische Details, ab 3 Jahren, HBT92",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:39:49+02:00"
-    },
-    {
-      "id": 310413,
-      "name": "Mega Bloks First Builders Große Bausteintasche für Kleinkinder, Pink | 60 bunte Teile, kreatives freies Spiel, Aufbewahrung, Pink, Kleinkinder ab 1 Jahr, DCH54",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51++1I5hdsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b06d1c67bae545c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:39:49+02:00"
-    },
-    {
-      "id": 148513,
-      "name": "Playstation DualSense Wireless-Controller + 50 Store Guthaben | PSN Deutsches Konto [Code per Email]",
-      "category": "medien",
-      "price": 109.99,
-      "priceBefore": 129.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41p6Gl3qwPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5cf84aad21c103a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:39:44+02:00"
-    },
-    {
-      "id": 239,
-      "name": "Ninja SLUSHi Maschine für Slush, Eis-Cocktails, Frappé, 1,9 L, Blau & Grau | Milchshakes & gefrorener Saft, ohne Eis oder Vorbereitungsaufwand, WhisperChill-Tec",
-      "category": "haushalt",
-      "price": 199.99,
-      "priceBefore": 349.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41WsZuZhiyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72918b8d67276a67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:39:34+02:00"
     }
   ]
 }
