@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T11:00:58.798186+00:00",
+  "updated_at": "2026-12-27T11:02:30.934453+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 102,
+      "name": "WMF Touch Küchenschere 21 cm, Haushaltsschere mit Sägeschliff, Schere Küche, Cromargan Edelstahl, Softgriff, schwarz",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31wd8ia6bRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3c2d9a363054d6f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:02:29+02:00"
+    },
+    {
+      "id": 622,
+      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
+      "category": "elektronik",
+      "price": 198.0,
+      "priceBefore": 249.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:02:19+02:00"
+    },
+    {
+      "id": 311596,
+      "name": "Air Tracker Tag 2 Pack mit Leuchtmodi,Schlüsselfinder Kompatibel mit Apple Wo ist? App (nur iOS),Smart Tag for Nachtwanderungen,Camping,Laufen,Wandern,Radfahren",
+      "category": "elektronik",
+      "price": 12.99,
+      "priceBefore": 49.99,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/41XESxjO2oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80cd756f36bda567?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:01:34+02:00"
+    },
+    {
+      "id": 311597,
+      "name": "Tesori d'Oriente EDT Byzantium | Schwarze Rose & Labdanum | 100 ml | Aromatisches Eau de Toilette für Körper & Sinne.",
+      "category": "drogerie",
+      "price": 5.79,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41TPXGkBtML._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe6df2be3685dbe9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:01:34+02:00"
+    },
+    {
+      "id": 311595,
+      "name": "X-Sense Tragbarer Kohlenmonoxidmelder mit LCD, XC0N-SR, 1 Stück | Für Wohnmobile geeignet; austauschbare Batterien; mit CO-Spitzenwertspeicher",
+      "category": "werkzeug",
+      "price": 17.84,
+      "priceBefore": 20.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/31yTOK9Zi3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/01a92aca0f0947bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:01:09+02:00"
+    },
     {
       "id": 311594,
       "name": "KI Übersetzer Kopfhörer Echtzeit - 198 Sprachen 4-in-1 Übersetzungsgerät | German-English Translator, Bluetooth 6.4 AI-Übersetzungs-Ohrenhörer mit offenem Ohr- ",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:57:49+02:00"
-    },
-    {
-      "id": 311479,
-      "name": "Samsung Kühl-Gefrier-Kombination, Kühlschrank mit Gefrierfach, 203 cm, 390 l Gesamtvolumen, 114 l Gefrierteil, AI Energy Mode, Flaschenregal, Premium Black Stee",
-      "category": "haushalt",
-      "price": 550.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21i-KZAf2mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab28d715de24f757?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:57:49+02:00"
-    },
-    {
-      "id": 289410,
-      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
-      "category": "drogerie",
-      "price": 20.02,
-      "priceBefore": 54.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:55:44+02:00"
-    },
-    {
-      "id": 311477,
-      "name": "ZOEREA Mädchen Kleider Langarm Grün Weihnachtskleid Kinder Weihnachte Freizeitkleidn für Herbst Winter Swing Kleid 6-7 Jahre",
-      "category": "mode",
-      "price": 18.94,
-      "priceBefore": 42.27,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/51zrOw0Q5HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2623b10c4cd46655?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:55:44+02:00"
-    },
-    {
-      "id": 292510,
-      "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 119.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51r7x9vYYAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91be9afee92c4107?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:55:34+02:00"
-    },
-    {
-      "id": 113333,
-      "name": "Simba Disney Lilo und Stitch, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
-      "category": "spielzeug",
-      "price": 11.99,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/410ucZqW4ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:54:59+02:00"
     }
   ]
 }
