@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T17:14:21.941562+00:00",
+  "updated_at": "2026-12-27T17:18:22.114985+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 201832,
+      "name": "NAME IT Boy Jeans Slim Fit Sweat | Jeans",
+      "category": "mode",
+      "price": 17.1,
+      "priceBefore": 29.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41UAyS4o2GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4a8aea07072f6530?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:17:29+02:00"
+    },
+    {
+      "id": 280924,
+      "name": "Toviluna bürostuhl ergonomisch mit 6D Armlehnen Lordosenstütze",
+      "category": "haushalt",
+      "price": 165.99,
+      "priceBefore": 259.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31FJdIQhvhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b875b8a279d1a41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:17:19+02:00"
+    },
+    {
+      "id": 79206,
+      "name": "Levoit Luftbefeuchter Schlafzimmer, Nachtlicht, Aroma Diffusor, Warmweiß | Kaltnebel, Top-Fill Humidifier, oberer Befüllung, Auto Shut-off, Raumbefeuchter für B",
+      "category": "haushalt",
+      "price": 35.99,
+      "priceBefore": 60.29,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41ibjMA7uuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc357100c002f650?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:16:39+02:00"
+    },
+    {
+      "id": 312243,
+      "name": "Reis RLCJPAWA Schutzhandschuhe, Beige-Helle Farbe, 10 Größe, 12 Stück",
+      "category": "elektronik",
+      "price": 6.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51561bEoFBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c314df755b476669?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:15:44+02:00"
+    },
+    {
+      "id": 312242,
+      "name": "SwissWell Winterjacke Jungen mädchen Steppjacke mit Kapuze | Wasserabweisende Herbst- und Winterjacke für Jungen und Mädchen mit Fellfutter für Kinder von 6 bis",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 45.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41wi9vLyAHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1320abc83cd16760?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:15:09+02:00"
+    },
     {
       "id": 269736,
       "name": "Jako - J-MS Nick EV",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/6d731f70c4f63a2b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:06:39+02:00"
-    },
-    {
-      "id": 86084,
-      "name": "adidas Unisex Kinder Runfalcon 6 Children Shoes, core Black/FTWR White/core Black, 28 EU",
-      "category": "mode",
-      "price": 22.96,
-      "priceBefore": 40.0,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31McjxTu0xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf52e76cedefa182?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:29+02:00"
-    },
-    {
-      "id": 312125,
-      "name": "Geox Tutim Schuhe EU 21",
-      "category": "mode",
-      "price": 23.99,
-      "priceBefore": 49.95,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/31lPB8LmtML._SL500_.jpg",
-      "url": "https://s.pirat.deals/93e0ca9ebb84f298?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:19+02:00"
-    },
-    {
-      "id": 310522,
-      "name": "GLETSCHEREIS kühlen und erfrischenden Geschmack, 200 g",
-      "category": "lebensmittel",
-      "price": 0.98,
-      "priceBefore": 1.69,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/A1q2IH3oaLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9362bb69daa9d245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:06:09+02:00"
-    },
-    {
-      "id": 312122,
-      "name": "Pleated Loose Tapered Chino",
-      "category": "mode",
-      "price": 54.0,
-      "priceBefore": 120.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31xeWj1TVQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc7924f792d64102?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:44+02:00"
-    },
-    {
-      "id": 312123,
-      "name": "FINGERINSPIRE Schädelgemälde-Schablone 29.7x21cm Plastik-Pirat-Zeichnungsschablone Wiederverwendbare Schablonen zum Malen auf Holz, Boden, Wand und Stoff",
-      "category": "haushalt",
-      "price": 4.59,
-      "priceBefore": 5.59,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/41euHjbqrDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ab507b7d5e2b9b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:44+02:00"
     }
   ]
 }
