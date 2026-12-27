@@ -27,7 +27,7 @@ SHORT_REDIRECT_DOMAINS = (
     "pirate.deals",
 )
 
-MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "0"))
+ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "75"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "120"))
 RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -80,25 +80,28 @@ def resolve_amazon_url(url: str) -> str:
     return ""
 
 
-def load_existing_deal_keys(path: str) -> set:
+def deal_keys(deal) -> list:
+    keys = []
+    deal_id = deal.get("id")
+    if deal_id is not None:
+        keys.append(f"id:{deal_id}")
+    norm_title = re.sub(r"[^a-z0-9]+", "", (deal.get("name") or "").lower())[:80]
+    if norm_title:
+        keys.append(f"t:{norm_title}")
+    return keys
+
+
+def load_existing_deals(path: str) -> list:
     if not os.path.exists(path):
-        return set()
+        return []
     try:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         items = data.get("deals") if isinstance(data, dict) else []
-        keys = set()
-        for deal in items or []:
-            deal_id = deal.get("id")
-            if deal_id is not None:
-                keys.add(f"id:{deal_id}")
-            norm_title = re.sub(r"[^a-z0-9]+", "", (deal.get("name") or "").lower())[:80]
-            if norm_title:
-                keys.add(f"t:{norm_title}")
-        return keys
+        return items if isinstance(items, list) else []
     except Exception as exc:
         print(f"[WARN] Konnte bestehende {path} nicht lesen: {exc}")
-        return set()
+        return []
 
 
 def fetch_piratedeals_api(now: str):
@@ -116,10 +119,6 @@ def fetch_piratedeals_api(now: str):
         if source != "amazon":
             continue
 
-        discount = int(item.get("discount") or 0)
-        if discount < MIN_DISCOUNT:
-            continue
-
         raw_link = item.get("link") or item.get("shortLink") or ""
         resolved_url = resolve_amazon_url(raw_link)
         if not resolved_url:
@@ -129,6 +128,7 @@ def fetch_piratedeals_api(now: str):
         if not title:
             continue
 
+        discount = int(item.get("discount") or 0)
         price = parse_price(item.get("price"))
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
@@ -148,17 +148,6 @@ def fetch_piratedeals_api(now: str):
 
     deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
     return deals[:MAX_DEALS]
-
-
-def deal_keys(deal) -> list:
-    keys = []
-    deal_id = deal.get("id")
-    if deal_id is not None:
-        keys.append(f"id:{deal_id}")
-    norm_title = re.sub(r"[^a-z0-9]+", "", (deal.get("name") or "").lower())[:80]
-    if norm_title:
-        keys.append(f"t:{norm_title}")
-    return keys
 
 
 def deduplicate_deals(deals):
@@ -208,20 +197,24 @@ def send_ntfy_deal(deal: dict) -> bool:
 
 def main():
     now = datetime.now(timezone.utc).isoformat()
-    previous_keys = load_existing_deal_keys(OUTPUT_FILE)
+    previous_deals = load_existing_deals(OUTPUT_FILE)
+    previous_keys = set()
+    for d in previous_deals:
+        previous_keys.update(deal_keys(d))
+
     raw_deals = fetch_piratedeals_api(now)
     deals = deduplicate_deals(raw_deals)
 
-    new_deals = [
+    hot_new_deals = [
         d for d in deals
-        if d["discount"] >= MIN_DISCOUNT and not any(k in previous_keys for k in deal_keys(d))
+        if d["discount"] >= ALERT_MIN_DISCOUNT and not any(k in previous_keys for k in deal_keys(d))
     ]
 
     sent = 0
     if not NTFY_TOPIC:
         print("[NTFY] Kein NTFY_TOPIC gesetzt — Versand übersprungen.")
     else:
-        for deal in new_deals[:10]:  # Schutz gegen Spam bei Erstlauf
+        for deal in hot_new_deals[:10]:
             if send_ntfy_deal(deal):
                 sent += 1
 
@@ -235,7 +228,11 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"[DONE] {len(deals)} Deals gespeichert | {len(new_deals)} neu | {sent} ntfy-Pushes gesendet.")
+    print(
+        f"[DONE] {len(deals)} Live-Deals gespeichert | "
+        f"{len(hot_new_deals)} neue >= {ALERT_MIN_DISCOUNT}% | "
+        f"{sent} ntfy-Pushes gesendet."
+    )
 
 
 if __name__ == "__main__":
