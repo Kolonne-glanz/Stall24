@@ -600,6 +600,16 @@
       transition: border-color 0.15s ease, transform 0.1s ease;
     }
 
+    .deal-share svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
     .deal-share:hover {
       border-color: var(--accent);
     }
@@ -1034,11 +1044,11 @@
     }
 
     async function shareDeal(deal) {
-      const safeUrl = applyAffiliateTag(deal.url);
-      if (!safeUrl) {
-        showToast("Kein gültiger Link");
-        return;
-      }
+      const baseUrl = window.location.origin + window.location.pathname;
+      const dealId = deal.id ? String(deal.id) : "";
+      const shareUrl = dealId
+        ? `${baseUrl}?deal=${encodeURIComponent(dealId)}`
+        : baseUrl;
 
       const name = String(deal.name || "Deal").trim();
       const price = parsePrice(deal.price);
@@ -1053,14 +1063,14 @@
 
       if (navigator.share) {
         try {
-          await navigator.share({ title, text: shareText, url: safeUrl });
+          await navigator.share({ title, text: shareText, url: shareUrl });
           return;
         } catch (err) {
           if (err && err.name === "AbortError") return;
         }
       }
 
-      await copyText(`${shareText} -> ${safeUrl}`, "Deal-Link kopiert!");
+      await copyText(`${shareText}\n${shareUrl}`, "Deal-Link kopiert!");
     }
 
     els.form.addEventListener("submit", (e) => {
@@ -1103,6 +1113,19 @@
         const data = await res.json();
         if (!data.deals || data.deals.length === 0) return;
 
+        const params = new URLSearchParams(window.location.search);
+        const requestedDealId = params.get("deal");
+        if (requestedDealId) {
+          const matched = data.deals.find(d => String(d.id) === String(requestedDealId));
+          if (matched && matched.url) {
+            const target = applyAffiliateTag(matched.url);
+            if (target) {
+              window.location.replace(target);
+              return;
+            }
+          }
+        }
+
         els.dealsUpdated.textContent = data.updated_at
           ? `Stand: ${new Date(data.updated_at).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`
           : "";
@@ -1138,7 +1161,15 @@
               </div>
               <div class="deal-actions">
                 ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
-                <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">📤</button>
+                <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                  </svg>
+                </button>
               </div>
             </div>
           `;
