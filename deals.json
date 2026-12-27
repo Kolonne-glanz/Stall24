@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T11:06:22.106714+00:00",
+  "updated_at": "2026-12-27T11:08:22.752526+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311628,
+      "name": "COSMO DARTS Fit Wellengetriebe das normal Spin Typ D Blau Größe 5 3",
+      "category": "spielzeug",
+      "price": 8.14,
+      "priceBefore": 63.92,
+      "discount": 87,
+      "image": "https://m.media-amazon.com/images/I/31wckx8inDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2dd22ece2ecc56e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:08:19+02:00"
+    },
+    {
+      "id": 282348,
+      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
+      "category": "elektronik",
+      "price": 31.99,
+      "priceBefore": 39.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:07:34+02:00"
+    },
+    {
+      "id": 311626,
+      "name": "Backpack",
+      "category": "mode",
+      "price": 40.45,
+      "priceBefore": 89.9,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/31pp3weS6gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d70a26ce91ab7a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:07:14+02:00"
+    },
+    {
+      "id": 311625,
+      "name": "Schiesser Damen Hose 3/4 - Mix + Relax",
+      "category": "mode",
+      "price": 9.06,
+      "priceBefore": 44.95,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/41Zqpy0FavL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1deee81b44ad8594?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:06:54+02:00"
+    },
+    {
+      "id": 289681,
+      "name": "SMARTBOX Kabinenkoffer Erweiterbar 37x23x55 cm, 42–48L Handgepäck Koffer | Leichter Hartschalen Trolley aus Polypropylen, 4 Doppelrollen, TSA Schloss, Carry On ",
+      "category": "mode",
+      "price": 49.95,
+      "priceBefore": 119.95,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31dEx2JVwVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88ed2b500ac04e61?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:06:54+02:00"
+    },
+    {
+      "id": 311623,
+      "name": "Swedemount Freeride Skianzug Damen Einteiler, Skioverall Wasserdicht | Einteiliger Skianzug, 20.000 mm Wassersäule, versiegelte Nähte, winddicht, 20.000 g/m²/24",
+      "category": "mode",
+      "price": 279.0,
+      "priceBefore": 349.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31nyRvvrapL._SL500_.jpg",
+      "url": "https://s.pirat.deals/332310b6baf8c9b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:06:49+02:00"
+    },
     {
       "id": 93,
       "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/b8e32a29e44612ce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:15:49+02:00"
-    },
-    {
-      "id": 165475,
-      "name": "roborock F25 LT Gen 2 Nass Trockensauger, 20.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, 95°C Hochtemperatur Selbstreinigung, Dreifach-Kantenreinigung,",
-      "category": "haushalt",
-      "price": 229.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/3124M3fR6mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/da193bff8b1484ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:15:04+02:00"
-    },
-    {
-      "id": 300661,
-      "name": "Skechers Damen Max Cushioning Endeavour Sarasota Turnschuhe, Navy Textile/Trim, 40 EU",
-      "category": "mode",
-      "price": 29.79,
-      "priceBefore": 79.95,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41y8XuFIyWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc4535d003766669?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:14:59+02:00"
-    },
-    {
-      "id": 311506,
-      "name": "Cicy Bell Damen Button Down Bluse V Ausschnitt Langarmshirt Einfarbig Blusen Elegant Lässige Oberteile Himmelblau M",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 14.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/411T99SdwFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b317614a70387d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:14:24+02:00"
-    },
-    {
-      "id": 311504,
-      "name": "LIKARTO® Montessori Lernposter A4, 12 Poster, Grundlagen 1, Buchstaben | Extra dickes Papier, beidseitig laminiert, Kinderzimmer, Kindergarten, Buchstaben lerne",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 16.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/61r5SLIowvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc9f85ae1bca30fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:12:44+02:00"
-    },
-    {
-      "id": 311505,
-      "name": "Cecotec Lötstation CecoRaptor Perfect Solder 360 Advance. 4 V 1.500 mAh, Leistung 8 W, Temperatur 450°C, Heizzeit 20 Sekunden, automatische Abschaltung nach 10 ",
-      "category": "werkzeug",
-      "price": 13.99,
-      "priceBefore": 19.9,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41338vNuSNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3664b387f8fde653?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:12:44+02:00"
-    },
-    {
-      "id": 291335,
-      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
-      "category": "spielzeug",
-      "price": 34.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:12:04+02:00"
     }
   ]
 }
