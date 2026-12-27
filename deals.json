@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:20:37.970229+00:00",
+  "updated_at": "2026-12-27T13:22:23.455992+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311818,
+      "name": "Parker IM Kugelschreiber | Mattschwarz mit Chrom-Zierteilen | mittlere Spitze mit blauer Tinte | Geschenkbox",
+      "category": "haushalt",
+      "price": 15.9,
+      "priceBefore": 24.25,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/21BBi51VQiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30c5d82760bbcc6a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:21:54+02:00"
+    },
+    {
+      "id": 286817,
+      "name": "JACK & JONES Herren Strickpullover Rundhals Basic Langarm Sweater Baumwolle Shirt JJEHILL, Blau (Navy Blazer Navy Blazer), XL",
+      "category": "mode",
+      "price": 24.45,
+      "priceBefore": 34.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31nXoTtoyJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb9fd0a3f1347587?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:21:14+02:00"
+    },
     {
       "id": 309700,
       "name": "Fußmassagegerät für Knöchel, 8 Modi, 30 EMS-Stufen, 3 Wärmestufen | Fußgelenkmassagegerät mit Fernbedienung und weichem Stoff zur Linderung von Fußermüdung für ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/6711f376af48d63a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:54:59+02:00"
-    },
-    {
-      "id": 265625,
-      "name": "Anybear Stabmixer 1100W, Kupfermotor & Edelstahlgehäuse | Vollkupfermotor, Edelstahlgehäuse, Anti-Kratz-Klinge, 15 Stufen & Turbo. Ideal Für Smoothies, Suppen &",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 99.0,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41GZu7cf84L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c03873276e114f68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:54:54+02:00"
-    },
-    {
-      "id": 291410,
-      "name": "Creality PETG Filament Nachfüllfilament für 3D-Drucker, 1 kg 1,75 mm (2,2 lb) Refilament für wiederverwendbare Spule von Bambu Lab, Maßgenauigkeit ±0,03 mm, PET",
-      "category": "haushalt",
-      "price": 11.04,
-      "priceBefore": 15.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51TjfDpkAGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/47ac2068929a2c29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:54:49+02:00"
     }
   ]
 }
