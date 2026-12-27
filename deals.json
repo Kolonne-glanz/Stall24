@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T02:22:22.138660+00:00",
+  "updated_at": "2026-12-27T02:24:22.007372+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 65434,
+      "name": "Siemens Kaffeevollautomat EQ500 classic, farbiges TFT-Display, 5 Kaffee- und Milchgetränke, Doppeltassenfunktion, einfache Reinigung, entnehmbare Brüheinheit, m",
+      "category": "haushalt",
+      "price": 312.94,
+      "priceBefore": 445.32,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31Aiw3oil8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55a5f79de8481210?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:24:04+02:00"
+    },
+    {
+      "id": 304937,
+      "name": "SUNLU PLA+ Filament 1.75mm, Verbesserte Haltbarkeit und Hohe Festigkeit | PLA Plus 3D Druckerfilament für 3D FDM Drucker, 1KG Spule, pla+ Transparentblau",
+      "category": "elektronik",
+      "price": 16.23,
+      "priceBefore": 23.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/51S25IZV6LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a9c315e4923a269?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:22:24+02:00"
+    },
     {
       "id": 310971,
       "name": "557 Western Straight Howdy Partner",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/800f29a85ebfbbb2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:25:44+02:00"
-    },
-    {
-      "id": 310853,
-      "name": "Paulmann 99995 LED Einbauleuchte 3-Step-Dim 10er-Pack schwenkbar 82mm 70° 10x4,8W 10x450lm 230V 3000K Weiß",
-      "category": "haushalt",
-      "price": 57.99,
-      "priceBefore": 86.49,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/419wPpwnrCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f1a4288878a1d40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:25:39+02:00"
-    },
-    {
-      "id": 39788,
-      "name": "PLAYMOBIL | Dollhouse |Spielzeug für Kinder ab 4 Jahren | Mitnehm-Puppenhaus mit Griff | 70985",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51ioLLLr0AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5072f87d058b4b8b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:25:34+02:00"
     }
   ]
 }
