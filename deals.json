@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T10:28:25.279165+00:00",
+  "updated_at": "2026-12-27T10:30:47.232555+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 299278,
+      "name": "Amazon Echo Time (neu), Graphit | Smarter Wecker, Personalisierbare Uhren-Designs, Geräuschlandschaften, Smart-Home-Hub, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 104.99,
+      "priceBefore": 214.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/21R1FIH+VwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a7291fe6e4e06e5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:29:29+02:00"
+    },
     {
       "id": 311541,
       "name": "Dntorx 4 Stück Aufbewahrungstasche Mit Deckel, 93L Faltbare, Beige | Stabile Griffe, Reißverschluss, Etikettenfach, PP-Gewebe, für Umzug Kleideraufbewahrung Bet",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/2527da39ee7700f5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:37:09+02:00"
-    },
-    {
-      "id": 311422,
-      "name": "GIBBON SlackBoard, Balance Board für Kinder & Erwachsene, Slackline Balance | Balancetrainer aus Holz, Trainingsgerät, Heim-Fitness-Training, Stehpult-Übung, Yo",
-      "category": "sonstiges",
-      "price": 149.99,
-      "priceBefore": 259.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41f6aNt2BlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/951791bb825d74ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:37:04+02:00"
     }
   ]
 }
