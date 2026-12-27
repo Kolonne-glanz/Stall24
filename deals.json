@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T19:10:37.028416+00:00",
+  "updated_at": "2026-12-27T19:12:23.248320+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 304878,
+      "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
+      "category": "mode",
+      "price": 15.0,
+      "priceBefore": 49.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31cyryQGEKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df23d8e5e7e094ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:11:19+02:00"
+    },
+    {
+      "id": 312455,
+      "name": "Blutdruckmessgerät Oberarm mit verstellbarer Manschette (22-42cm) | LCD-Digitalanzeige Ein Knopf Bedienung 2 Benutzermodi mit 2×99 Speicherplätzen & duale Strom",
+      "category": "drogerie",
+      "price": 17.98,
+      "priceBefore": 19.98,
+      "discount": 10,
+      "image": "https://m.media-amazon.com/images/I/41lai5-gM-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fcda38f983417785?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:11:09+02:00"
+    },
+    {
+      "id": 312454,
+      "name": "Strickjacken für Damen Leicht Kurz Cardigan Casual Weiche Jacke | Strickjacke Langarm Herbstjack mit Taschen Reißverschluss Cardigan für Fruhling Sommer Herbst ",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41FPRCg4VRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad93b48c4812f760?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:10:44+02:00"
+    },
     {
       "id": 286409,
       "name": "Tommy Hilfiger Damen Handtasche Daily Crossover Verstellbarer Tragegurt, Blau (Space Blue), Einheitsgröße",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1b0595f9c5a351cf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:08:54+02:00"
-    },
-    {
-      "id": 312336,
-      "name": "Jan & Jul Fleece-gefütterte Regenjacke für Jungen, Wasserdichte Jacke mit Taschen (Bergbär, 6 Jahre)",
-      "category": "mode",
-      "price": 58.0,
-      "priceBefore": 73.36,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41VQ4azXVAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/841b57ff35cbd715?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:54+02:00"
-    },
-    {
-      "id": 107652,
-      "name": "PLAYMOBIL Dinos Dinoversteck | Dino-Forscher mit Quad, T-Rex-Baby & Brachiosaurus-Baby | Kinder Spielzeug ab 4 Jahren | 72069",
-      "category": "spielzeug",
-      "price": 23.16,
-      "priceBefore": 29.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/51aIqFgIf4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/370b84acf0b335f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:44+02:00"
-    },
-    {
-      "id": 312334,
-      "name": "adidas Damen Essentials Linear Cotton Shirt, medium Grey Heather/Black, M",
-      "category": "sonstiges",
-      "price": 12.51,
-      "priceBefore": 20.0,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31ivHpIIkyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f704bd2ca02fae1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:29+02:00"
     }
   ]
 }
