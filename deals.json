@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T21:06:22.225836+00:00",
+  "updated_at": "2026-12-27T21:08:23.906867+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312621,
+      "name": "Utensilsto 6 Paare Socken Damen Herren 39-42 Sportsocken Schwarz Weiß Grau | Tennissocken Streifen Sportsocken Baumwolle Socks Crew Sport Socken für Damen Herre",
+      "category": "mode",
+      "price": 3.99,
+      "priceBefore": 7.96,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/418+mdiKqdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13c5af4733d7a1d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:08:24+02:00"
+    },
+    {
+      "id": 312620,
+      "name": "FERIETELF B18 Drohne mit Kamera 4K für Erwachsene und Kinder, Faltbarer RC-Quadrocopter mit 4,5-Zoll-LCD-Bildschirm, Bürstenlosem Motor, Gesten-Selfie, 3D-Flip,",
+      "category": "auto",
+      "price": 79.99,
+      "priceBefore": 139.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51LNcQvusmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ff97bbc6311fc9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:08:24+02:00"
+    },
+    {
+      "id": 291655,
+      "name": "Wolf RS-EN lose Aktions-Gartenschere",
+      "category": "garten",
+      "price": 8.52,
+      "priceBefore": 12.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31GQRKL3F2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d8ba380143fbf93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:07:44+02:00"
+    },
+    {
+      "id": 60215,
+      "name": "FALARY Herren Slip Baumwolle Unterhosen Männer 6er Pack Schwarz | 100% Baumwolle, Stabiler Halt und angenehme Passform, 3D-Schritt mit viel Platz, weich und hau",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 49.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/415n7iylWkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af5b6ea6b4ae58cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:06:59+02:00"
+    },
+    {
+      "id": 303456,
+      "name": "Utopia Bedding Wasserdichter Matratzenbezug aus Viskose – Atmungsaktiver Matratzenschoner mit Reißverschluss, Oeko-TEX Zertifiziert",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 10.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41WxxduQL7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/21d91a820310edca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:06:49+02:00"
+    },
     {
       "id": 312616,
       "name": "WOLTU WPC Terrassenfliesen Holzoptik 30x30cm, Grau (22 Stück / 2 m²) | Wetterfest & UV-beständig, schneller Aufbau per Klick, ideal für Terrasse und Balkon, pfl",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/918d73a15a766058?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:39:54+02:00"
-    },
-    {
-      "id": 229752,
-      "name": "EA SPORTS FC 27 Standard Edition | XBOX Series X|S and XBOX One - Download Code",
-      "category": "medien",
-      "price": 31.99,
-      "priceBefore": 79.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/51HS0mQNGrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cadb84bfd1e0bda9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:39:14+02:00"
-    },
-    {
-      "id": 312500,
-      "name": "INTEX \"Easy Set\" XL Pool rund Aufstellpool 305 x 76 cm, Volumen 3.853 l, Großer Aufblasbarer Pool Garten – Aufstellpool Schwimmbecken Kinder ab 6 Jahren, blau (",
-      "category": "garten",
-      "price": 49.95,
-      "priceBefore": 63.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/31vLPNfGyjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ad7b08f3d7dd480?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:38:54+02:00"
-    },
-    {
-      "id": 312499,
-      "name": "KIKO Milano Twist 'N Twinkle Holiday Secret Santa Make Up Gift Set, Make-up-Geschenkset: Mini-Mascara, Wimperntusche, Wimperntusche mit Maxi-Volumen-Effekt und ",
-      "category": "drogerie",
-      "price": 8.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31+BP7B8SNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e68b7fb39fe8ad8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:38:19+02:00"
-    },
-    {
-      "id": 231991,
-      "name": "Beck Unisex Kinder Bobby Hausschuhe, Pink, 28 EU",
-      "category": "mode",
-      "price": 18.81,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51QSjbrR3sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7082b8aa9228425?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:37:39+02:00"
-    },
-    {
-      "id": 6018,
-      "name": "Ninja UltraCrush Mixer, 1,9 l, 3 Geschwindigkeitsstufen, Schwarz | Manueller Impulsmodus, Fassungsvermögen für Flüssigkeiten, für Smoothies, Dips, Soßen und meh",
-      "category": "haushalt",
-      "price": 79.99,
-      "priceBefore": 119.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41vWtOE41WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86533ba519dc6c2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:37:34+02:00"
     }
   ]
 }
