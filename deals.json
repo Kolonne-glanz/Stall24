@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T07:56:23.498158+00:00",
+  "updated_at": "2026-12-27T07:58:22.016810+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311228,
+      "name": "Ganado Damen BH Tiefem V-Ausschnitt Nahtloser BH Ohne Bügel Push Up BHS Bralette Soft Bequem BHS Bügellos Bustier (Weiß, M)",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 49.88,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41jsM2pTIaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c5578150a094c54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:57:59+02:00"
+    },
+    {
+      "id": 311227,
+      "name": "Cecotec Kühlkombi Bolero CoolMarket Combi FD 450 Elite Black Glass D, 450 L | Frischezone mit 6 Temperaturen, XL-Türfächer für 5 Extra-Flaschen, Feuchtigkeitsfa",
+      "category": "haushalt",
+      "price": 549.99,
+      "priceBefore": 811.9,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/21zYhF8EHEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dcb85a6893d6972b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:56:39+02:00"
+    },
     {
       "id": 206556,
       "name": "Gaiatop Handwärmer Elektrisch 2er-Pack Taschenwärmer Wiederverwendbar Braun | Elektrische Handwärmer Aufladbar, Süße Geschenke Wichtelgeschenk Für Frauen Männer",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/51a587d299637c4a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:40:34+02:00"
-    },
-    {
-      "id": 189386,
-      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kr",
-      "category": "auto",
-      "price": 12.99,
-      "priceBefore": 24.98,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/51wv4kK7dqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87b08b6fedd56091?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:39:49+02:00"
-    },
-    {
-      "id": 44052,
-      "name": "BOSS Parkour-L Runn nybsd",
-      "category": "mode",
-      "price": 89.31,
-      "priceBefore": 180.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41AswVNVQ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/65938e3238d69b97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:39:14+02:00"
     }
   ]
 }
