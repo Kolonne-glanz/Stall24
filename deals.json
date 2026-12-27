@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T23:54:29.345213+00:00",
+  "updated_at": "2026-12-27T23:56:24.099576+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 280610,
+      "name": "TARAINYA Texture Henley Sweatshirt Herren Baumwolle Pullover Langarmshirt | 3 Tasten,Regular fit,Herbst und Winter,leicht elastisch,gerippte bündchen Kragen und",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 26.98,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41mHuxe2y+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4adc448ecf529a9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:54:59+02:00"
+    },
     {
       "id": 312843,
       "name": "PETG Filament 1.75mm, TINMORRY Rapid PETG-Eco 3D Druck Filament, Kompatibel mit Bambu Lab/Creality K1C / FLASHFORGE Adventurer 5M /Anycubic Kobra 3 / QIDI FDM 3",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f7845cc0b0b68d19?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:33:44+02:00"
-    },
-    {
-      "id": 302437,
-      "name": "Columbia Watch Cap Beanie | Warme Strickmütze für winterlichen Komfort; Farbe: Stone Green, Collegiate Navy Marled; Größe: O/S",
-      "category": "sonstiges",
-      "price": 13.86,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51TUgXuLQlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78247caa3d0fceaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:31:04+02:00"
     }
   ]
 }
