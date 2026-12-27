@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T16:10:41.583213+00:00",
+  "updated_at": "2026-12-27T16:12:23.730990+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312141,
+      "name": "Kitsure Spielzeug-Organizer mit Metallrahmen, 6 Regalböden & 16 Boxen | Spielzeug nach Größe sortieren, Ordnung schaffen, für Kinderzimmer, Spielzimmer & Babyzi",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51kO4Ei519L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e4bbeb229226225?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:11:29+02:00"
+    },
+    {
+      "id": 312140,
+      "name": "STARRYBOT Nasssauger Polsterreiniger Gerät 1,8L Tank,Waschsauger | Nasssauger & Polsterreiniger, beseitigt Flecken auf Teppich, Sofa & Auto, ideal für Haustiere",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41WJzB1m83L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7aabd4b68e1cefc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:11:19+02:00"
+    },
+    {
+      "id": 212636,
+      "name": "Acer Nitro XV271UM3 Gaming Monitor 27 Zoll (68,6 cm) WQHD, 180Hz | 27 Zoll (69 cm Bildschirm) WQHD, 180Hz, 1ms/0.5ms (GTG,Min.), HDMI 2.0, DP 1.2, höhenverstell",
+      "category": "elektronik",
+      "price": 149.0,
+      "priceBefore": 179.9,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/516uV0lvh-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a72763db3c68a31d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:11:14+02:00"
+    },
+    {
+      "id": 312138,
+      "name": "Urban Classics Damen Einteiler Ladies Lace Block Jumpsuit per Pack Schwarz (Black 00007), Medium (Herstellergröße: M)",
+      "category": "mode",
+      "price": 29.7,
+      "priceBefore": 59.9,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31bsVpUj6YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e21acadd0cdd7d87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:10:44+02:00"
+    },
     {
       "id": 134919,
       "name": "Ozongenerator 160,000mg/g - 2-In-1 Ozon Luftreiniger,Ozongerät mit Temperatur- und Feuchtigkeitsanzeige,120-Minuten-Timer,Ozonisator Industrieller O3 für Auto W",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/a6fbd58470818d5a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:20:54+02:00"
-    },
-    {
-      "id": 205200,
-      "name": "femometer Fieberthermometer für Babys, Kinder und Erwachsene, kontaktloses Stirnthermometer Infrarot Thermometer mit sofortiger genauer Ablesung, Fieberalarm (w",
-      "category": "elektronik",
-      "price": 16.99,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/316BmRfMfkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9eadbeb6536e5a21?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:20:29+02:00"
-    },
-    {
-      "id": 312020,
-      "name": "Green Cell® AC14B3K AC14B8K Laptop Akku für Acer Aspire 5 A515 A515-41G A515-51 A515-51G A515-52G A515-52G A517-51 A517-51G 7 A715 A715-71G A715-72G A717 A717-7",
-      "category": "elektronik",
-      "price": 27.63,
-      "priceBefore": 34.95,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/413fXlOVKxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b70ff949f9f44dbf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:20:09+02:00"
-    },
-    {
-      "id": 305863,
-      "name": "Milka Milka Mini Stars, Kekse mit weißer Schokolade, 185 g (16er-Pack) | Knusprige Milka Mini Stars, Kekse mit zarter weißer Schokolade für süßen Genuss zum Tei",
-      "category": "lebensmittel",
-      "price": 23.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41c2GXfdSNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97a13f01a32e763d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:18:04+02:00"
-    },
-    {
-      "id": 198266,
-      "name": "OSRAM LED Base PIN 30 300° Warmweiß 2700 K 2,6 W 320 lm",
-      "category": "haushalt",
-      "price": 11.74,
-      "priceBefore": 24.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41co39S+V3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e482646f10352848?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:16:34+02:00"
     }
   ]
 }
