@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:38:23.576439+00:00",
+  "updated_at": "2026-12-27T13:40:38.931332+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 74946,
+      "name": "adidas Unisex Baseball Lightweights Metal Hat, Black, M-L",
+      "category": "sonstiges",
+      "price": 10.8,
+      "priceBefore": 18.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/3132qBHpSUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c6dbe6321fc001c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:39:44+02:00"
+    },
     {
       "id": 14416,
       "name": "Calvin Klein Herren 3er Pack Boxershorts Briefs Boxer Brief Stretch, Schwarz (Black W Black Wb), L",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/ffc55933e9dbcac6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:09:19+02:00"
-    },
-    {
-      "id": 311153,
-      "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
-      "category": "mode",
-      "price": 45.52,
-      "priceBefore": 109.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31zvLvDXazL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:09:04+02:00"
     }
   ]
 }
