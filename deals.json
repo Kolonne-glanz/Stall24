@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T12:50:39.859066+00:00",
+  "updated_at": "2026-12-27T12:52:23.969560+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311788,
+      "name": "monTEK Schwenkbare Fahrrad Wandhalterung bis 35 kg | Kein Hochheben nötig, einfaches Ein- und Aushängen, schnelle Montage und mehr Platz in Garage, Keller oder ",
+      "category": "werkzeug",
+      "price": 65.98,
+      "priceBefore": 74.98,
+      "discount": 12,
+      "image": "https://m.media-amazon.com/images/I/516hnHqkLmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3e06c66a7b84c66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:51:19+02:00"
+    },
     {
       "id": 311786,
       "name": "Paulmann 939.04 Outdoor Plug & Shine Cover Kunststoff 93904 Trafobox Aussenleuchten Zubehör",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/13a6dd35d35e1a9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:34:59+02:00"
-    },
-    {
-      "id": 289006,
-      "name": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel | 45W Powerbank Schnellladung Externe Handyakkus,Flugzeug Geeignet,Reise Gadgets für iPho",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 107.1,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/31jyYtD3M2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:34:34+02:00"
     }
   ]
 }
