@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T12:42:25.129244+00:00",
+  "updated_at": "2026-12-27T12:44:24.552910+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 229436,
+      "name": "PLAYMOBIL | Animals & Friends | Lustige Geburtstagsparty | Spielzeug ab 4 Jahren | Geschenk für Kinder | Fördert Kreativität | Mit leuchtender Girlande im Dunke",
+      "category": "spielzeug",
+      "price": 19.3,
+      "priceBefore": 29.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/519wD4wYshL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3652621c2bbd1107?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:43:34+02:00"
+    },
+    {
+      "id": 311773,
+      "name": "GRANNY SAYS hänge Organizer, Hängeorganizer Schrank 30,5x30,5x75,5 cm, Grau | 1 Stück Hängeaufbewahrung Schrank, Faltbare hänge Regal mit 3 Fächern, Organizer H",
+      "category": "haushalt",
+      "price": 9.49,
+      "priceBefore": 14.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31rF2sIiADL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f3b86dccd591cc51?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:42:59+02:00"
+    },
+    {
+      "id": 305229,
+      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, L",
+      "category": "mode",
+      "price": 33.27,
+      "priceBefore": 99.9,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:42:49+02:00"
+    },
+    {
+      "id": 295526,
+      "name": "Dr. Pen M7S Microneedling Pen Drahtloser Derma Pen mit 27 Ersatzkartuschen | Originalprodukt, Einfach bedienbar, LED-Anzeige, 6 Stufen, Einstellbare Nadeltiefe,",
+      "category": "drogerie",
+      "price": 49.99,
+      "priceBefore": 99.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41pM9p52j0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/340c0d28d6cedddf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:42:44+02:00"
+    },
     {
       "id": 295126,
       "name": "JACK & JONES Jfwbale Pu Sneaker Noos",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/889dbc0f8e5217c8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:24:39+02:00"
-    },
-    {
-      "id": 221731,
-      "name": "Milka Haselnuss Tafelschokolade, 90 g (24er-Pack) | Leckere und zartschmelzende Milka Alpenmilchschokolade mit Haselnussstückchen",
-      "category": "lebensmittel",
-      "price": 20.54,
-      "priceBefore": 33.83,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/514BwhewqcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/25b1451062037c45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:24:14+02:00"
-    },
-    {
-      "id": 306601,
-      "name": "Calvin Klein Low Top",
-      "category": "mode",
-      "price": 25.74,
-      "priceBefore": 99.9,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/31-jaVhELJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e96ac0c180eeb9bd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:24:04+02:00"
-    },
-    {
-      "id": 311652,
-      "name": "SXLXQM LED Deckenleuchte Wohnzimmer, Deckenlampe Dimmbar, 100 cm, Schwarz | Modernes Design, 4 C-Ringe, 50 W, 4500 lm, Fernbedienung & App, 3000-6000 K, Memory,",
-      "category": "haushalt",
-      "price": 79.99,
-      "priceBefore": 99.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41+sV1L9elL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c48794fd7a325568?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:22:39+02:00"
-    },
-    {
-      "id": 311651,
-      "name": "Hunde Pullover Kleine Hund, Warm Hundepulli Hunde | Stretch Hundepullover für Chihuahua, Dackel, Pomeranian, Malteser, Pudel",
-      "category": "sonstiges",
-      "price": 3.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41OpPqq2XUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e7ff57744617618?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:22:39+02:00"
     }
   ]
 }
