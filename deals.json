@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T07:34:22.029387+00:00",
+  "updated_at": "2026-12-27T07:36:22.869502+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311185,
+      "name": "725 High Rise Bootcut Tint Time",
+      "category": "mode",
+      "price": 39.22,
+      "priceBefore": 56.95,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31QlSyLzPRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4bd2a42814747fe5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:36:24+02:00"
+    },
     {
       "id": 70674,
       "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/2888d3cac0e08385?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:39:49+02:00"
-    },
-    {
-      "id": 300049,
-      "name": "BOSS Passerford 10280967 01",
-      "category": "mode",
-      "price": 35.17,
-      "priceBefore": 99.95,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/316icwctbiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b4d8fafd886cd23?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:39:44+02:00"
     }
   ]
 }
