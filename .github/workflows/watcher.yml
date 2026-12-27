@@ -1,7 +1,6 @@
 name: STALL24 Preis-Wächter
 
 on:
-
   workflow_dispatch: # Zum manuellen Testen per Klick
 
 permissions:
@@ -21,7 +20,7 @@ jobs:
 
       - name: Wächter starten
         env:
-          NTFY_TOPIC: "stall24-deals-hier-anpassen"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RESOLVE_REDIRECTS: "0"
           MIN_DISCOUNT: "0"
         run: python watcher.py
@@ -32,3 +31,12 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add deals.json
           git diff --cached --quiet || (git commit -m "Update deals.json" && git push)
+
+      - name: Notify ntfy Test
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s -X POST "https://ntfy.sh/${NTFY_TOPIC}" \
+            -H "Title: STALL24 Test" \
+            -H "Click: https://kolonne-glanz.github.io/Stall24/" \
+            -d "Neuer Deal-Check durch"
