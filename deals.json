@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:42:25.727208+00:00",
+  "updated_at": "2026-12-27T21:44:24.373422+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 187877,
+      "name": "Logitech C920 HD PRO Webcam, Full-HD 1080p, 78° Sichtfeld, Autofokus, Klarer Stereo-Sound, Belichtungskorrektur, USB-Anschluss, Für Skype, FaceTime, Hangouts, e",
+      "category": "elektronik",
+      "price": 59.9,
+      "priceBefore": 94.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41BDRjuWuvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffb23d480b6ded4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:43:44+02:00"
+    },
     {
       "id": 305688,
       "name": "BOSS SW_Hoodie 10280170 01",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/4cfae9517f28f482?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:14:19+02:00"
-    },
-    {
-      "id": 312546,
-      "name": "Ekouaer Nachthemd Damen Langarm Schlafshirt Nachtwäsche Kurz Blau-1 L | Kurz Nachtwäsche, Knie-lang, Lockere Passform, Atmungsaktives, Winter Weiches Schlafklei",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41vG5jgKkeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0e117ac4ba4f88c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:12:54+02:00"
     }
   ]
 }
