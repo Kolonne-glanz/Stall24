@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T09:44:20.955649+00:00",
+  "updated_at": "2026-12-27T09:46:24.211451+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 230395,
+      "name": "Beurer KS 22 Küchenwaage (klein und handlich)",
+      "category": "drogerie",
+      "price": 13.62,
+      "priceBefore": 25.49,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41QG2Yr5y3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/313c1c4ed012cdbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:45:49+02:00"
+    },
+    {
+      "id": 311452,
+      "name": "Timberland GREYFIELD MID CHELSEA BOOT BLACK",
+      "category": "mode",
+      "price": 77.23,
+      "priceBefore": 140.0,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31FGR7JPFXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2d12b7314384761?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:45:14+02:00"
+    },
+    {
+      "id": 311451,
+      "name": "Acer MSC100 Micro SD Karte 64GB, UHS-I U3 V30 A1 C10 Speicherkarte, Lesegeschwindigkeit bis zu 100 MB/s, 4K-UHD-Videoaufzeichnung für Dashcam/Überwachungskamera",
+      "category": "elektronik",
+      "price": 13.99,
+      "priceBefore": 19.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31TVETPsGXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8c37469ca682ff3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:45:04+02:00"
+    },
+    {
+      "id": 311450,
+      "name": "UNOLD 68520 BACKMEISTER Big White für bis zu 1.500g Brot, mit 15 Programmen für glutenfreies Brot, Timerfunktion, Waremhaltefunktion, LCD Display, weiß",
+      "category": "haushalt",
+      "price": 101.3,
+      "priceBefore": 149.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31ON7HF8sgS._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f420808f9369913?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:44:29+02:00"
+    },
     {
       "id": 311449,
       "name": "USB C Ladegerät,65W Schnellladegerät, 6-Port USB C Mehrfachstecker mit 3 USB-C & 3 USB-A Ports, Schnellladegerät Netzteil Power Adapter Für iPhone 17/16/15/14/1",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/d9e02ff0765c22c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:51:14+02:00"
-    },
-    {
-      "id": 311333,
-      "name": "JAP Rudolf das Rentier Rot - Lustiger Hässlicher Weihnachtspullover Für Damen und Herren Ugly Christmas Sweater 9-10Y",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 39.99,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/51VsNEiq0lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2a8f7bef9fde6297?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:50:59+02:00"
-    },
-    {
-      "id": 311332,
-      "name": "adidas Herren Runfalcon 6 Running Shoes, Core Black/FTWR White/Carbon, 44 2/3 EU",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21MZ7nkD54L._SL500_.jpg",
-      "url": "https://s.pirat.deals/681d5cf688a1a527?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:50:24+02:00"
-    },
-    {
-      "id": 53201,
-      "name": "Turtle Beach PlayTrek Hartschalen-Reiseetui Donkey Kong, Nintendo Switch 2 | Lizenziert für Switch 2/Lite/OLED, Tragetasche, 12-Game-Card-Halter, Hülle, Aufbewa",
-      "category": "medien",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41mKxSbHeTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42685fd086c884f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:48:54+02:00"
-    },
-    {
-      "id": 13630,
-      "name": "Corsair MM350 Champion Series Premium-Gaming-Mauspad – Mittel, Schwarz | 32 x 27 cm, Stoff, Anti-Fray Genähte Ränder",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 14.79,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/318H7DUh3oL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce87f23d392aaf9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:48:14+02:00"
     }
   ]
 }
