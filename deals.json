@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:48:40.142250+00:00",
+  "updated_at": "2026-12-27T02:50:56.880042+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310987,
+      "name": "Tommy Hilfiger Herren Rucksack Colour Rolltop, Blau (Space Blue), Einheitsgröße",
+      "category": "mode",
+      "price": 47.19,
+      "priceBefore": 65.35,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/315jisUML9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b63da93ade483a86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:49:54+02:00"
+    },
     {
       "id": 310986,
       "name": "Deco Company Alu-Jalousie ohne Bohren, Zum Klemmen, Inkl. Klemmträgern, Sichtschutz, Lichtschutz, Blendschutz, Aluminium-Jalousie, Schiefer, 70 x 130 cm",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/66351bf10033b950?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:29:24+02:00"
-    },
-    {
-      "id": 310867,
-      "name": "WUBEN L1 Taschenlampe LED Aufladbar, 2000 Lumens Doppelte Lichtquelle | Taktische Taschenlampe 180° Drehbarer Doppellichtkopf, Magnetische IP68 6 Lichtmodi für ",
-      "category": "haushalt",
-      "price": 55.19,
-      "priceBefore": 68.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41-wBjwpZpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/55dc369672893d3b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:28:29+02:00"
     }
   ]
 }
