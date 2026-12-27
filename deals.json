@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T12:40:36.500668+00:00",
+  "updated_at": "2026-12-27T12:42:25.129244+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295126,
+      "name": "JACK & JONES Jfwbale Pu Sneaker Noos",
+      "category": "mode",
+      "price": 25.0,
+      "priceBefore": 59.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/21ITE5Xf6HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/147067861d2e04a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:41:54+02:00"
+    },
+    {
+      "id": 311769,
+      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
+      "category": "haushalt",
+      "price": 12.95,
+      "priceBefore": 16.95,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:41:39+02:00"
+    },
+    {
+      "id": 311768,
+      "name": "PRSTENLY Oma Geschenk Geburtstag, 9OZ Lavendel Duftkerze | Geschenk für Oma zum Geburtstag Muttertag Ostern, Oma Geburtstagsgeschenk Muttertagsgeschenke Von En",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51sXmoDSShL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2004106018a3bcff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:41:14+02:00"
+    },
+    {
+      "id": 222268,
+      "name": "SHEBA Filets Katzennassfutter Weißfisch 16 x 60g (16er-Pack) | Ergänzendes Katzenfutter aus natürlichen Zutaten, ASC-Zertifiziert und ohne Farbstoffe, verantwor",
+      "category": "sonstiges",
+      "price": 13.59,
+      "priceBefore": 22.24,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/51-NR8kLgxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb4b791276c1ebe5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:40:44+02:00"
+    },
     {
       "id": 311766,
       "name": "Sternenhimmel Auto Ladegerät 4 in 1 Autoladegerät Sternenhimmel Projektor Auto Handy Ladegerät Einziehbares Auto Ladegerät USB C Schnellladegerät Auto Zubehör (",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/7e7ff57744617618?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:22:39+02:00"
-    },
-    {
-      "id": 311650,
-      "name": "Elfcam® - 300m Geschirmtes Stahl-Glasfaserkabel für Außen- und Innenbereich LC/UPC zu LC/UPC OS2 Duplex Monomode 9/125μm LSZH,Schwarz (300M)",
-      "category": "elektronik",
-      "price": 198.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41GG6hXFOCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b325fe13f6bfd75?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:21:49+02:00"
-    },
-    {
-      "id": 311649,
-      "name": "Tlater Kaffeebecher to Go, 13oz/380ml Thermobecher Kaffee to Go mit Deckel - Coffee Becher - Doppelwandiger Vakuum-Edelstahl Kaffeebecher Thermo für Heiß- und K",
-      "category": "haushalt",
-      "price": 10.99,
-      "priceBefore": 13.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41mmVPivrpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c3791a4e718c8a2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:21:24+02:00"
-    },
-    {
-      "id": 311648,
-      "name": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Silber, 8) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schlaf",
-      "category": "elektronik",
-      "price": 46.99,
-      "priceBefore": 99.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41pl3FLkjiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e5564543aa3ab2c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:21:04+02:00"
-    },
-    {
-      "id": 101797,
-      "name": "Schmidt Spiele 49447 Die Quacksalber von Quedlinburg, Das Duell, Familienspiel",
-      "category": "spielzeug",
-      "price": 11.71,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/615SOyvxPdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/497ebec9e3bab088?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:21:04+02:00"
     }
   ]
 }
