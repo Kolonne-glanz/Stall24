@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T17:10:37.489849+00:00",
+  "updated_at": "2026-12-27T17:12:24.068278+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 268638,
+      "name": "TOCOL für iPhone 13 Hülle, Kompatibel mit MagSafe, Alpengrün | Vollständiger Kameraschutz Handyhülle, Eingebauter Magnetring Case, Militärschutz Stoßfest Kratzf",
+      "category": "elektronik",
+      "price": 13.59,
+      "priceBefore": 15.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41TaULtiNRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a0e7e3003a6d9fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:10:54+02:00"
+    },
+    {
+      "id": 205302,
+      "name": "Tangle Teezer Große Ultimate Detangler Haarbürste – Nasses & Trockenes Haar – Entwirrungsbürste für Dickes, Lockiges & Langes Haar – Zweistufige Borsten Reduzie",
+      "category": "drogerie",
+      "price": 11.87,
+      "priceBefore": 19.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/412VIuSxSiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73c8076bf95b8124?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:10:39+02:00"
+    },
     {
       "id": 312235,
       "name": "Polar Grit X2 Pro Titan Outdoor-GPS-Uhr mit Saphirglas | Offline-Karten, Elixir Biosensorik, Dual-Frequenz-GPS, Robustes Design",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/06fb90d06a562334?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:05:14+02:00"
-    },
-    {
-      "id": 8125,
-      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
-      "category": "sonstiges",
-      "price": 30.72,
-      "priceBefore": 60.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:04:34+02:00"
-    },
-    {
-      "id": 300833,
-      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
-      "category": "elektronik",
-      "price": 8.36,
-      "priceBefore": 13.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:04:34+02:00"
     }
   ]
 }
