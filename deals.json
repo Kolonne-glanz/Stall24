@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T23:52:23.291600+00:00",
+  "updated_at": "2026-12-27T23:54:29.345213+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312843,
+      "name": "PETG Filament 1.75mm, TINMORRY Rapid PETG-Eco 3D Druck Filament, Kompatibel mit Bambu Lab/Creality K1C / FLASHFORGE Adventurer 5M /Anycubic Kobra 3 / QIDI FDM 3",
+      "category": "haushalt",
+      "price": 11.98,
+      "priceBefore": 15.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41gRS0fksFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f756093bf797874?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:52:29+02:00"
+    },
     {
       "id": 312842,
       "name": "Sanilo WC Sitz mit Absenkautomatik & Quick-Release aus Holz, Dahlien | Toilettendeckel mit Soft-Close & Schnellverschluss, per Knopfdruck abnehmbar, einfache Mo",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/78247caa3d0fceaf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:31:04+02:00"
-    },
-    {
-      "id": 287967,
-      "name": "ARENA The One Schwimmmaske für Erwachsene, Unisex-Schwimmbrille mit Großen Linsen, UV-Schutz, Selbstregulierender Nasensteg, Orbit-Proof-Dichtungen, Anti-Beschl",
-      "category": "sonstiges",
-      "price": 15.99,
-      "priceBefore": 28.0,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31kqQe9a8lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4ef6e121581897e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:30:59+02:00"
     }
   ]
 }
