@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:24:21.726765+00:00",
+  "updated_at": "2026-12-27T06:26:22.096132+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311094,
+      "name": "Calvin Klein Mädchen Sweatshirt mit Rundhalsausschnitt, Türkis (Jadeite 16-5304 TCX), 6 Jahre",
+      "category": "mode",
+      "price": 20.96,
+      "priceBefore": 64.9,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/41rvWzIGDSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0fdb7c9381723cf7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:24:39+02:00"
+    },
+    {
+      "id": 302100,
+      "name": "Tommy Hilfiger Herren Runner Sneaker Icon Summer Mix mit Logo, Schwarz (Black), 45",
+      "category": "mode",
+      "price": 38.37,
+      "priceBefore": 109.9,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31zmYyN4mwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d11b15acc743b8ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:24:34+02:00"
+    },
     {
       "id": 311092,
       "name": "ACASIS M.2 NVMe & SATA SSD Gehäuse, 10Gbps Aluminium Festplattengehäuse | Werkzeuglos 10Gbps Aluminium Gehäuse für M.2 SSD 2230/2242/2260/2280 mit USB 3.2，Unter",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/6c622a9432b06db3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:24:34+02:00"
-    },
-    {
-      "id": 65434,
-      "name": "Siemens Kaffeevollautomat EQ500 classic, farbiges TFT-Display, 5 Kaffee- und Milchgetränke, Doppeltassenfunktion, einfache Reinigung, entnehmbare Brüheinheit, m",
-      "category": "haushalt",
-      "price": 312.94,
-      "priceBefore": 445.32,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31Aiw3oil8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/55a5f79de8481210?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:24:04+02:00"
-    },
-    {
-      "id": 304937,
-      "name": "SUNLU PLA+ Filament 1.75mm, Verbesserte Haltbarkeit und Hohe Festigkeit | PLA Plus 3D Druckerfilament für 3D FDM Drucker, 1KG Spule, pla+ Transparentblau",
-      "category": "elektronik",
-      "price": 16.23,
-      "priceBefore": 23.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/51S25IZV6LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a9c315e4923a269?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:22:24+02:00"
     }
   ]
 }
