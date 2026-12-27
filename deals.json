@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T18:56:25.635597+00:00",
+  "updated_at": "2026-12-27T18:58:30.359689+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312441,
+      "name": "KitchenAid Kabelloser Zerkleinerer - Go Cordless - 1,18L - 2 Geschwindigkeiten und Pulse - Mit Edelstahlklinge und Schneebesen - 25 Minuten Nutzungsdauer pro La",
+      "category": "haushalt",
+      "price": 113.9,
+      "priceBefore": 179.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/313-WMuoE8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3fde2ae2167f5ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:57:54+02:00"
+    },
+    {
+      "id": 15393,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 33.61,
+      "priceBefore": 53.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51TTVsholOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc1c6e32f9a5267c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:57:49+02:00"
+    },
+    {
+      "id": 225425,
+      "name": "Leitz IQ Home Aktenvernichter, 7-6 Blatt (70-80 g/m²), TÜV+GS Zertifiziert | Kleiner Partikelschnitt Schredder, Sicherheitsstufe P4, 15 Liter Behälter, Leise & ",
+      "category": "haushalt",
+      "price": 36.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31J877KLgPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0e71ecef3f8766d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:57:49+02:00"
+    },
+    {
+      "id": 312438,
+      "name": "EKSHER Sneaker Socken Herren 43-46 Schwarz Baumwolle Laufsocken 10 Paar | Unisex Atmungsaktive Halbsocken und Low Socks mit Fersenlasche und Fußgewölbestütze; A",
+      "category": "mode",
+      "price": 10.44,
+      "priceBefore": 29.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31rZZ9tHHQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4cf92f98bb8ed216?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:57:14+02:00"
+    },
     {
       "id": 310363,
       "name": "flexi Giant S/M Hunde Roll-Leine, 8m Gurt, schwarz/neon-gelb | Für die Großen: Die in Deutschland gefertigte flexi-Leine mit besonders robuster Konstruktion für",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:06:09+02:00"
-    },
-    {
-      "id": 291672,
-      "name": "STABILO - Textmarker - swing cool NatureCOLORS Wildflower | 4er Pack, 4 Farben",
-      "category": "haushalt",
-      "price": 3.99,
-      "priceBefore": 8.19,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/614mRXOs6PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc6c6f5867d12b56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:06:04+02:00"
-    },
-    {
-      "id": 312320,
-      "name": "Melitta Barista Classic Crema & Barista Classic Espresso, Ganze Kaffee-Bohnen 1kg, ungemahlen, Kaffeebohnen für Kaffee-Vollautomat, kräftige Röstung, Stärke 5",
-      "category": "lebensmittel",
-      "price": 25.98,
-      "priceBefore": 41.98,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41OnCSoZqIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6d24bd078c7c4df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:05:54+02:00"
-    },
-    {
-      "id": 312319,
-      "name": "Superfit Jungen Mike 3.0 Sandale, Blau Hellgrün 8000, 29 EU",
-      "category": "mode",
-      "price": 34.97,
-      "priceBefore": 54.95,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31RXGl+zhKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd9532ede20b4434?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:05:29+02:00"
-    },
-    {
-      "id": 312318,
-      "name": "Superfit Mädchen Tensy Sandale, Blau 8000, 25 EU",
-      "category": "mode",
-      "price": 37.48,
-      "priceBefore": 74.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31shHwms4yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0ba265dea090606?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:05:14+02:00"
     }
   ]
 }
