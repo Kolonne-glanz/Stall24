@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:58:20.828081+00:00",
+  "updated_at": "2026-12-27T18:00:58.705612+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312311,
+      "name": "Nero Formatwandler | Converter Software | Video: MP4, MPEG, VOB, DAT | Audio: MP3, WAV, FLAC, MP2 | Windows 11 / 10 / 8 / 7 | 1 Gerät | Unlimitierte Lizenz | Ak",
+      "category": "medien",
+      "price": 14.99,
+      "priceBefore": 39.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/51zD3grm7FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23666c07e7bac951?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:00:59+02:00"
+    },
+    {
+      "id": 281840,
+      "name": "Theo Klein Miele Küche Wave Spicy Rollenspielzeug ab 3 Jahren | Beidseitig bespielbar mit Sound, Eiswürfelspender, Hamburger-Set, 30 Teile, Art.-Nr. 7101",
+      "category": "spielzeug",
+      "price": 52.61,
+      "priceBefore": 119.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41zUqv4xUHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/818ef6ef434e4444?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:59:39+02:00"
+    },
+    {
+      "id": 266044,
+      "name": "Skechers Damen Uno Night Shades Trainers, Hot Pink Durabuck, 41 EU",
+      "category": "mode",
+      "price": 52.72,
+      "priceBefore": 89.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31Rm2y2sxiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa4b95bc81eccff9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:59:29+02:00"
+    },
     {
       "id": 296986,
       "name": "Mini Weihnachtsbaum Kleiner Weihnachtsbaum mit Beleuchtung LED Tisch Weihnachtsbaum klein künstlich geschmückt für Weihnachten Deko 40cm (Rot)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/0668c729386be2f2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:47:24+02:00"
-    },
-    {
-      "id": 296825,
-      "name": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Ins",
-      "category": "haushalt",
-      "price": 64.99,
-      "priceBefore": 159.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41j0qU32dAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27147e8fe0757360?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:47:19+02:00"
-    },
-    {
-      "id": 312191,
-      "name": "Simba Disney Lilo und Stitch Angel, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
-      "category": "spielzeug",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419a5qi8LXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8b4cafb69efcbe99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:47:19+02:00"
-    },
-    {
-      "id": 312189,
-      "name": "Gant Herren Reg Archive Shield Emb T-Shirt T Shirt, Schwarz, L EU",
-      "category": "mode",
-      "price": 22.55,
-      "priceBefore": 50.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/317QwqnXo+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/07cbf62ead14cf3f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:46:44+02:00"
     }
   ]
 }
