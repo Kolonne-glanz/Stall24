@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T11:22:22.718297+00:00",
+  "updated_at": "2026-12-27T11:24:21.638921+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 221731,
+      "name": "Milka Haselnuss Tafelschokolade, 90 g (24er-Pack) | Leckere und zartschmelzende Milka Alpenmilchschokolade mit Haselnussstückchen",
+      "category": "lebensmittel",
+      "price": 20.54,
+      "priceBefore": 33.83,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/514BwhewqcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/25b1451062037c45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:24:14+02:00"
+    },
+    {
+      "id": 306601,
+      "name": "Calvin Klein Low Top",
+      "category": "mode",
+      "price": 25.74,
+      "priceBefore": 99.9,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/31-jaVhELJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e96ac0c180eeb9bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:24:04+02:00"
+    },
     {
       "id": 311652,
       "name": "SXLXQM LED Deckenleuchte Wohnzimmer, Deckenlampe Dimmbar, 100 cm, Schwarz | Modernes Design, 4 C-Ringe, 50 W, 4500 lm, Fernbedienung & App, 3000-6000 K, Memory,",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/778307ea97b73361?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:25:14+02:00"
-    },
-    {
-      "id": 309452,
-      "name": "Paulmann 28977 Standard 12V LED Reflektor GU4 12V 3er-Pack 3x1,8W 3x184lm 35mm Silber Glas 2700K - Warmweiß Leuchtmittel",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 20.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41vA1UKmt3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ab2528de1927dcf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:24:49+02:00"
-    },
-    {
-      "id": 311533,
-      "name": "WOOWOOD Katzentreppe Wand 2er-Set, Kletterwand Katzen Stufen, Jute, Holz | Katzenstufen für die Wand mit Naturjute, Klettern und Kratzen in einem, Ø 16 cm, je S",
-      "category": "sonstiges",
-      "price": 39.0,
-      "priceBefore": 49.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41mMU2IkdgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62bc6e04789436b5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:24:19+02:00"
     }
   ]
 }
