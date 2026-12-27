@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T00:40:36.698818+00:00",
+  "updated_at": "2026-12-27T00:42:24.528758+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310925,
+      "name": "Lico Jungen BIOLINE KIDS Pantoletten, Marine/ Orange, 39 EU",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 29.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31Cvk1OQJ2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4a747ac890ba3fb7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:42:19+02:00"
+    },
     {
       "id": 310924,
       "name": "Lico Unisex Barracuda V Badeschuhe, Marine Lemon, 39 EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/9fb7247c19d04b06?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:00:14+02:00"
-    },
-    {
-      "id": 304105,
-      "name": "Akku Staubsauger kabellos 70KPa/600W/70Min für Tierhaare/Teppiche/Hartbö | Vacsora Staubsauger kabellos,Abnehmbarer Akku,Anti-Haarverfangungs,Antiallergisch,Fre",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 259.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/410HWdOoFsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc41d5b8bd801248?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:58:09+02:00"
     }
   ]
 }
