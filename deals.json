@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:10:35.504308+00:00",
+  "updated_at": "2026-12-27T05:12:21.648573+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311044,
+      "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
+      "category": "drogerie",
+      "price": 8.44,
+      "priceBefore": 9.94,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41OB42vgDOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ae5c340999b3925?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:11:09+02:00"
+    },
+    {
+      "id": 306465,
+      "name": "Blink Outdoor 4 Kamera mit Batterie-Erweiterungspack, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Verlängerte Batterielaufzeit, Zwei-Wege-Audio, Nac",
+      "category": "elektronik",
+      "price": 33.99,
+      "priceBefore": 104.98,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/21QD9QGPSKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dddc1c2a80b03d47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:10:44+02:00"
+    },
     {
       "id": 311042,
       "name": "Reber Wolfgang und Constanze Mozart-Herz, Alpenmilch-Schokolade, Alkoholhaltig, Sahne-Trüffel, Weinbrand-Sultanine, Marzipan, 9 Stück",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/4a747ac890ba3fb7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:42:19+02:00"
-    },
-    {
-      "id": 310924,
-      "name": "Lico Unisex Barracuda V Badeschuhe, Marine Lemon, 39 EU",
-      "category": "mode",
-      "price": 12.47,
-      "priceBefore": 19.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31wdn+itNoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b6315d606dc696a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:41:04+02:00"
-    },
-    {
-      "id": 307090,
-      "name": "Grundig, VCC 3850 A Bodenstaubsauger mit Beutel, 800W, 2,1 L, Schwarz/Rot | Staubsauger mit Kabel · Saugkraftregulierung · Kombibürste · 7,5 m Aktionsradius · A",
-      "category": "haushalt",
-      "price": 49.29,
-      "priceBefore": 58.95,
-      "discount": 16,
-      "image": "https://m.media-amazon.com/images/I/418kAZ4DRQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c5887095eac31b7d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:40:54+02:00"
     }
   ]
 }
