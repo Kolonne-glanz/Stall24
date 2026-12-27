@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T14:50:40.195026+00:00",
+  "updated_at": "2026-12-27T14:52:23.750960+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311347,
+      "name": "WLAN Verstärker, 300Mbit/s WLAN Repeater, 4 Antennen WiFi Range Extender WiFi Booster mit Repeater/Router/Access Point Modus",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31GR7jAB3KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ca2c190621294eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:51:49+02:00"
+    },
+    {
+      "id": 311980,
+      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Grau (Snow Heather), XS",
+      "category": "mode",
+      "price": 20.84,
+      "priceBefore": 49.9,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41l0QzFT2EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc3daa87fb288a37?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:51:24+02:00"
+    },
+    {
+      "id": 269588,
+      "name": "JIATAOBAO Boxershorts Herren 6er Pack Unterhosen Männer Baumwolle Atmungsaktiv Weiche Herrenunterwäsche Ohne Kratzenden Zettel, Sportunterhosen Retroshorts Gr. ",
+      "category": "mode",
+      "price": 12.99,
+      "priceBefore": 13.99,
+      "discount": 7,
+      "image": "https://m.media-amazon.com/images/I/31KGbdiNaAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e93e79da39645593?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:51:14+02:00"
+    },
     {
       "id": 311978,
       "name": "Legero Weiblich Tanaro 5.0 Vivid PINK (PINK) 5650",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1b84d775619f05b0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:54:04+02:00"
-    },
-    {
-      "id": 311861,
-      "name": "Braun Rasierer Herren Elektrisch Series 9 PRO+, 9617psi, Silber | Elektrorasierer, Trimmer mit 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. Reiseetui, Lade",
-      "category": "drogerie",
-      "price": 273.99,
-      "priceBefore": 351.46,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41VLSU8zFfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8c6129559666c53?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:53:54+02:00"
-    },
-    {
-      "id": 302894,
-      "name": "Fussmassagegerät, 3-in-1 Fußmassagegerät für Schmerzlinderung & Durchblutung, Wiederaufladbar Knöchel & Ferse Massage 2er Pack mit Wärme, Anthrazit,Universelle ",
-      "category": "drogerie",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41zGGkxahVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/84896f1acbebce7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:53:34+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:52:39+02:00"
     }
   ]
 }
