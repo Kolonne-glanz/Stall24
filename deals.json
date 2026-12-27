@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T17:04:21.593618+00:00",
+  "updated_at": "2026-12-27T17:06:23.576518+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312225,
+      "name": "Simple Joys by Carter's Baby Mädchen 6-Pack Short-Sleeve Bodysuit Body, Rosa/Schwarz/Weiß, Frühchen (6er Pack)",
+      "category": "mode",
+      "price": 13.89,
+      "priceBefore": 21.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51yKmrKWoYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/622c1c8593c61dba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:06:19+02:00"
+    },
+    {
+      "id": 312224,
+      "name": "D'Addario Humidipak Gitarren Maintain-Packs, 24er-Pack Feuchtekontrolle | VLOOKUP (B706, Blatt 2!A: H, 2, Falsch)",
+      "category": "medien",
+      "price": 93.71,
+      "priceBefore": 151.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41EDfXUI8EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/78c566ed7b1281f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:06:09+02:00"
+    },
+    {
+      "id": 50203,
+      "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
+      "category": "elektronik",
+      "price": 35.0,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31EVlj70VkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:06:09+02:00"
+    },
+    {
+      "id": 15393,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 33.61,
+      "priceBefore": 53.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51TTVsholOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc1c6e32f9a5267c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:05:29+02:00"
+    },
+    {
+      "id": 25502,
+      "name": "uandu Glasbehälter mit Deckel 5er Set – Meal Prep Boxen Glas | Borosilikatglas, Vorratsdosen Luftdicht, Mikrowellengeeignet, Gefriergeeignet, Auslaufsichere Fri",
+      "category": "haushalt",
+      "price": 19.98,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51-r5KS5ijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9314784740bc19b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:05:19+02:00"
+    },
+    {
+      "id": 1374,
+      "name": "BISSELL Little Green Teppichreiniger 340W 4098N | Polsterreiniger für alltägliche Flecken & Verschmutzungen, Waschsauger für Teppiche, Polster, Auto & mehr",
+      "category": "haushalt",
+      "price": 89.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31XaihPqjTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a880288cb040255?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:05:19+02:00"
+    },
+    {
+      "id": 312219,
+      "name": "AVEDA Nutriplenish™ Shampoo Deep Moisture 250 ml | Feuchtigkeitsspendendes Shampoo | Für trockenes bis sehr trockenes Haar",
+      "category": "drogerie",
+      "price": 23.0,
+      "priceBefore": 40.5,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31vzzlKbXcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27cb07f28c780889?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:05:04+02:00"
+    },
+    {
+      "id": 286626,
+      "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 25.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/51u6UGNa7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:04:39+02:00"
+    },
     {
       "id": 292995,
       "name": "Intenso 2TB M.2 SSD PCIe Premium, bis zu 2100 MB/s, (PCI Express Gen.3x4 NVMe 1.3, Solid State Drive)",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/24ac02ad4dfc69a5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:00:49+02:00"
-    },
-    {
-      "id": 312105,
-      "name": "MERACH CV30 Vibrationsplatte, Leistungsstarke und Leise | Bluetooth-Lautsprecher, Leiser Betrieb, Komfortable Silikonoberfläche, Fernbedienung, Heimtraining",
-      "category": "sonstiges",
-      "price": 79.98,
-      "priceBefore": 99.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51Wd1nc8AxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdc924a1581972c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:00:14+02:00"
-    },
-    {
-      "id": 312104,
-      "name": "OtterBox Trusted Glass Displayschutz für Samsung Galaxy A23 5G | Gehärtetes Glas, Schutz vor Kratzern und Stürzen",
-      "category": "elektronik",
-      "price": 8.49,
-      "priceBefore": 19.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41C7RfZfqEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd9b7ec8677b6fc7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:58:34+02:00"
-    },
-    {
-      "id": 7932,
-      "name": "Ninja Artisan Outdoor-Pizzaofen & Heißluftfritteuse, 4 Funktionen, Grau | Pizza, Air Fry, Bake, Prove, 5 Pizzaeinstellungen, 30-cm-Pizzastein, Pizzaschale, Back",
-      "category": "haushalt",
-      "price": 222.22,
-      "priceBefore": 349.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41Sv35u0LnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09cfbddfd6540d75?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:58:34+02:00"
-    },
-    {
-      "id": 7464,
-      "name": "fischer Meister-Box Wohnraum, 160-teiliges Dübel- und Schraubenset, 6-8 mm Durchmesser, 30-50 mm Länge, für Heimwerker und Profis, universeller Einsatz für unbe",
-      "category": "werkzeug",
-      "price": 11.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41yAWecqRbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bca3de1196f67254?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:57:49+02:00"
-    },
-    {
-      "id": 312101,
-      "name": "BERGERLIN Chalcedon Halskette weiss - weisse Kette - Silber - M-L | Facettierte Naturstein Perlenkette: bunte Halskette Damen & Herren, echte Edelsteine – vom d",
-      "category": "mode",
-      "price": 33.99,
-      "priceBefore": 49.0,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31nmjoYND0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f1d7ae8ed6b4411?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:57:24+02:00"
-    },
-    {
-      "id": 305312,
-      "name": "Skechers Damen UNO Metallic Love Sneaker, Weiß & Mehrfarbig Metallic-Herzmuster Durabuck, 41 EU",
-      "category": "mode",
-      "price": 45.45,
-      "priceBefore": 109.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41LKEFbVXiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bfec95debb58d2ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:57:14+02:00"
-    },
-    {
-      "id": 312099,
-      "name": "NAME IT Nmflinlas Ls Top Box",
-      "category": "mode",
-      "price": 6.52,
-      "priceBefore": 10.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/21JFdxTEnqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d7eb4d04d694d8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:55:44+02:00"
-    },
-    {
-      "id": 312098,
-      "name": "Fondue Set für 8 Personen mit Fonduegabeln - Käse & Schokolade - Rostfrei & Regulierbar (Fondue)",
-      "category": "haushalt",
-      "price": 44.99,
-      "priceBefore": 79.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41w19kKmUnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6dabe6cfc0f062d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:55:34+02:00"
     }
   ]
 }
