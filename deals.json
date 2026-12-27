@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:44:23.239606+00:00",
+  "updated_at": "2026-12-27T20:46:23.809274+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312591,
+      "name": "adidas Unisex Kinder Terrex Ax4R Mid Rain.Rdy Hiking Traxion Kids Shoes, Cblack/Grefou/Greysix, 33.5 EU",
+      "category": "mode",
+      "price": 55.25,
+      "priceBefore": 85.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/3169m0eGP3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0dd5160dcdec87a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:45:14+02:00"
+    },
     {
       "id": 299870,
       "name": "Davidoff Cool Water Duschgel für Damen | Duschgel mit Melone, Maiglöckchen und holzigen Noten, reinigt sanft die Haut und hinterlässt eine frische Duftspur.",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/64af09cf5d446470?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:21:49+02:00"
-    },
-    {
-      "id": 312470,
-      "name": "PureLink Lautsprecherkabel Boxenkabel OFC 2x4,00mm² 20m Kabel mit Kennlinie | Reines sauerstofffreies Kupfer (99,99%), 0,10 mm Litzenstruktur, für Verstärker, E",
-      "category": "elektronik",
-      "price": 57.0,
-      "priceBefore": 76.49,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/411L+eJyb1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e1b5e525abd83d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:21:19+02:00"
     }
   ]
 }
