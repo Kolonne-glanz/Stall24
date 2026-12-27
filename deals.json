@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:12:24.804082+00:00",
+  "updated_at": "2026-12-27T21:14:24.016617+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312628,
+      "name": "OLYMPIA LCD 1110 Taschenrechner – 10-stelliger Solar Rechner mit Batterie – Dual Power Taschenrechner mit Prozent-, Wurzel- & Speicherfunktion – Kompakter Rechn",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 8.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41yBrpZAM0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a1397da4c6c806b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:12:59+02:00"
+    },
+    {
+      "id": 312627,
+      "name": "Meta Glasses, Fury AI Glasses, Schwarz, Gläser: Braun mit Farbverlauf | Quadratisch, 12-MP-Kamera, Video in 3K, 6 Mikrofone, Unisex, Standard, anpassbar, Brille",
+      "category": "medien",
+      "price": 199.0,
+      "priceBefore": 309.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31c5-1CqISL._SL500_.jpg",
+      "url": "https://s.pirat.deals/375c53fcad4a1664?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:12:49+02:00"
+    },
     {
       "id": 312626,
       "name": "Raclette Set für 8 Personen - Grill oval - Crepes Funktion - Tischgrill inkl. Pfännchen & Schaber mit Grillplatte - (RUND)",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d90a73bcbc8eaf58?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:49:19+02:00"
-    },
-    {
-      "id": 312508,
-      "name": "St.Tropez Self Tan Instant Glow, Light/Medium Shade, Smudge-Proof Body Makeup, Vegan, Natural & Cruelty Free, 100ml",
-      "category": "drogerie",
-      "price": 25.63,
-      "priceBefore": 61.56,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31r5HdgL3zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a71ef9ac059bc1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:47:19+02:00"
-    },
-    {
-      "id": 21004,
-      "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
-      "category": "haushalt",
-      "price": 111.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41AINGe9PKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29e124b6d5b1cb37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:46:44+02:00"
     }
   ]
 }
