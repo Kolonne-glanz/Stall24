@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:40:50.985518+00:00",
+  "updated_at": "2026-12-27T20:42:24.138369+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312588,
+      "name": "Inslogic Vorgetrocknetes PA6/66 Nylon Filament 1,75 mm, Schwarz, 1 kg | Polyamid PA6/66, Leicht Druckbares Nylon, Hohe Festigkeit & Verschleißfest, Wenig Verzug",
+      "category": "haushalt",
+      "price": 20.0,
+      "priceBefore": 48.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41Y1aDPQqQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0d419ba4e4e9c92d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:41:34+02:00"
+    },
     {
       "id": 312587,
       "name": "TOCOL für iPhone 15 Pro Max für Panzerglas 6,7 Zoll, Einfache Montage | Blasenfrei Folie, 9H Stoßfest Kratzfest Displayschutz Glas, Anti-Fingerabdruck HD Klar S",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/7a46ba0826197753?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:21:14+02:00"
-    },
-    {
-      "id": 312467,
-      "name": "Cult of the Lamb: Definitive Edition - PS5",
-      "category": "medien",
-      "price": 44.99,
-      "priceBefore": 59.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51-bsb-oiZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/168ef436385f75d1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:20:59+02:00"
     }
   ]
 }
