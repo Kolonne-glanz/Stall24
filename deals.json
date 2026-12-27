@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T06:16:23.541232+00:00",
+  "updated_at": "2026-12-27T06:18:23.602422+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 109313,
+      "name": "PUMA Unisex Epic Flip V3 Flip-Flops, Poised Pink-Berry, 42 EU | Reinschlüpfen und den Sommer spüren, leichtes Fußbett aus EVA und strukturierte Sohle für Strand",
+      "category": "mode",
+      "price": 7.98,
+      "priceBefore": 17.95,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41i6zpxtjxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16897a88a0acbc12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:17:24+02:00"
+    },
     {
       "id": 5137,
       "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/925484b94c93a753?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:11:14+02:00"
-    },
-    {
-      "id": 310966,
-      "name": "Tommy Hilfiger Herren Hose Denton Chino Straight Fit, Grün (Dark Artichoke), 34W/34L",
-      "category": "mode",
-      "price": 25.41,
-      "priceBefore": 33.46,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/311xEVS8rML._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b8b052c5b0660c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:11:09+02:00"
     }
   ]
 }
