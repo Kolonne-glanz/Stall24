@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T11:32:25.389286+00:00",
+  "updated_at": "2026-12-27T11:34:23.394781+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311667,
+      "name": "UMAY Laufband für Zuhause mit Steigung | Laufbänder 12KM/H, Treadmill for Home mit 3,0-PS-Motor und LED-Anzeige, Max Belastung 160KG",
+      "category": "sonstiges",
+      "price": 159.99,
+      "priceBefore": 209.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/4110RnDseGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d54a5bbf05d8ea2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:34:09+02:00"
+    },
+    {
+      "id": 311666,
+      "name": "MLB 26 - The Show (US)",
+      "category": "medien",
+      "price": 52.38,
+      "priceBefore": 76.77,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/51E8qF-2hmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f63994b6ae66eec4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:33:34+02:00"
+    },
+    {
+      "id": 235324,
+      "name": "Blink Outdoor 2K+ Kamera, 2er-Pack mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsic",
+      "category": "elektronik",
+      "price": 62.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21tqgciVQLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/74b584271ce367ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:33:09+02:00"
+    },
     {
       "id": 146660,
       "name": "BROKIG Leichte Laufjacke Herren Hoodie Fitness Sportjacke Schwarz M | Trainingsjacke Herren mit Reißverschluss, Schnelltrocknende Fahrrad Jacke Herren, Running ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/446cd84cab3fb766?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:31:54+02:00"
-    },
-    {
-      "id": 311546,
-      "name": "2Stück 18V 10,0 Ah BL1860B Ersatzakku für Makita LXT BL1850B BL1850 | 10.0Ah Hohe Kapazität, Für Alle LXT 18V Geräte,Kompatibel BL1830 BL1840 BL1850 BL1860, Pas",
-      "category": "elektronik",
-      "price": 39.79,
-      "priceBefore": 148.99,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/41EsoBX-vBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e45d35e548131df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:44+02:00"
-    },
-    {
-      "id": 311547,
-      "name": "DENKRIESEN Stadt Land Vollpfosten Brettspiel Weihnachten Christmas Edition | Weihnachtsspiel inkl. Classic-Erweiterung · Stadt Land Fluss für Familie & Erwachse",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41Hj3saEeiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37fee99e17303d38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:44+02:00"
-    },
-    {
-      "id": 310198,
-      "name": "Bear Milchpumpe Elektrisch FreihäNdig Tragbare, 4 Modi & 9 Stufen Mit Auslaufsicherer Flansch, Brustpumpen HäNde Frei Stillpumpen Tragbar, Leise & Leicht FüR Un",
-      "category": "drogerie",
-      "price": 22.17,
-      "priceBefore": 59.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41lYQEKC6eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4915e046020fbfdb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:34+02:00"
     }
   ]
 }
