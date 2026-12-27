@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T21:58:22.533090+00:00",
+  "updated_at": "2026-12-27T22:00:58.465849+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 304878,
+      "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
+      "category": "mode",
+      "price": 15.5,
+      "priceBefore": 49.9,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31cyryQGEKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df23d8e5e7e094ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:00:59+02:00"
+    },
+    {
+      "id": 276930,
+      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox",
+      "category": "mode",
+      "price": 27.68,
+      "priceBefore": 75.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/caee78364beb0d7e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:00:54+02:00"
+    },
+    {
+      "id": 312680,
+      "name": "Multifunktionaler Kochlöffel 304 Edelstahl, 5-in-1 Löffel für das Schöpfen, Mahlen, Filtern, Pressen und Öffnen von Flaschen, Küchengeräte für den Haushalt, Cam",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 9.65,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/41g1g7dWpZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9e22c37f5ab32b96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:58:49+02:00"
+    },
+    {
+      "id": 162659,
+      "name": "TOM TAILOR Kinder Mädchen Sweatjacke",
+      "category": "mode",
+      "price": 18.99,
+      "priceBefore": 29.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31mIGyS8UpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/baefb36084202795?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:58:44+02:00"
+    },
+    {
+      "id": 312679,
+      "name": "YASHE 21-teiliges Kochgeschirrset, Induktion, ungiftig, PTFE- und PFAS-frei | Zwei abnehmbare Griffe und quadratische Grillpfanne; Kochgeschirrkörper ohne Griff",
+      "category": "elektronik",
+      "price": 75.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41SBQtOtwTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b6a62fd17bcd133?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:58:44+02:00"
+    },
+    {
+      "id": 42120,
+      "name": "Tommy Hilfiger Herren Rucksack Repreve mit Laptopfach, Beige (Sandalwood Brown), Einheitsgröße",
+      "category": "mode",
+      "price": 29.84,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/313gVAq+GhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/883a76421bb19a8c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:58:44+02:00"
+    },
     {
       "id": 312676,
       "name": "Eichhorn Spiel- und Lauflernwagen, 36 Teile, ab 12 Monaten | Birkenholz, 39 x 25 x 44 cm, Montage in 15 Minuten, Stapel- und Greifspiel",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/33e5b197d243ee6d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:27:29+02:00"
-    },
-    {
-      "id": 312562,
-      "name": "Tommy Hilfiger Damen Jeans Hose Slim Mid Waist, Schwarz (Black), 26W/32L",
-      "category": "mode",
-      "price": 44.16,
-      "priceBefore": 99.9,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31qx1g4Dv2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f56b1789643d4587?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:27:24+02:00"
-    },
-    {
-      "id": 294768,
-      "name": "BOSS Westart 10234591 02",
-      "category": "mode",
-      "price": 39.03,
-      "priceBefore": 119.95,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31flCw0FUIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6546934198c3671?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:26:59+02:00"
-    },
-    {
-      "id": 305733,
-      "name": "SWEATSHIRT",
-      "category": "mode",
-      "price": 60.55,
-      "priceBefore": 139.95,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/31B2rZUIMDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42167876f8d40142?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:26:34+02:00"
-    },
-    {
-      "id": 108972,
-      "name": "Bosch Akku-Staubsauger Unlimited 7, BSS711W, Weiß | Kabelloser Handstaubsauger, Beutellos, Wechselakku, Knickrohr, Hygiene-Filter, XXL-Polsterdüse, LED-Beleucht",
-      "category": "haushalt",
-      "price": 295.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/4163cdJzZYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f68e9f06ec812575?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:25:54+02:00"
-    },
-    {
-      "id": 717,
-      "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
-      "category": "haushalt",
-      "price": 119.99,
-      "priceBefore": 249.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41yD4QAlXNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:23:19+02:00"
-    },
-    {
-      "id": 312557,
-      "name": "Maeau Badeanzug Dreiteilig Mädchen 12 13 Jahre Bademode Bikini Kinder Mädchen 150 Zweiteiliger Badeanzug Bedruckt Blumen Floral Badebekleidung 3 teiler Hawaii B",
-      "category": "mode",
-      "price": 9.6,
-      "priceBefore": 13.98,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41OVj8ZUfQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3e6c0c6017007b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:22:34+02:00"
     }
   ]
 }
