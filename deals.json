@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T18:12:23.352789+00:00",
+  "updated_at": "2026-12-27T18:14:22.741976+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312348,
+      "name": "Bodyguard für Panzerglas für Google Pixel 8 5G, 2+2 Stück Hartglasfolie | Ultra-HD, Anti-Kratzer, 9H Härtegrad, 2.5D Kante, Hüllenfreundlich, Anti-Schock, Anti-",
+      "category": "elektronik",
+      "price": 7.69,
+      "priceBefore": 11.98,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41goobrfmCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0763093287805fee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:14:14+02:00"
+    },
+    {
+      "id": 300032,
+      "name": "Calvin Klein Damen Vulcanized Sneaker Flatform Low aus Leder, Schwarz (Black/Bright White), 38",
+      "category": "mode",
+      "price": 47.95,
+      "priceBefore": 99.9,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/21kxpT1X0KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d1ae755a0d1445f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:13:59+02:00"
+    },
+    {
+      "id": 310983,
+      "name": "728 Hr Wide Leg Finder Keeper Clean Hem",
+      "category": "mode",
+      "price": 40.67,
+      "priceBefore": 83.95,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/31eeWIdRq+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/69d8a30ada3ba188?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:13:34+02:00"
+    },
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 1.91,
+      "priceBefore": 2.39,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:13:34+02:00"
+    },
     {
       "id": 299690,
       "name": "WGOE 5.0 Verbesserter Heizlüfter Energiesparend, Elektrische Heizung, 1800W | 90% höhere Heizleistung–Branchenführer, 2s Sofortheizung & geräuscharm, Heizlüfter",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/4159104f3a5a4fd7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:07:14+02:00"
-    },
-    {
-      "id": 312228,
-      "name": "IOTXY Koralle Samt Teppich für Kinder - 150 x 150 cm Silbergrau Samtmatte | Krabbelteppich Baby, Spielmatte, Krabbeldecke für Kinderzimmer und Wohnzimmer,",
-      "category": "haushalt",
-      "price": 119.99,
-      "priceBefore": 149.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41gIKZQ7dpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7230c302ca8a4ca2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:07:09+02:00"
-    },
-    {
-      "id": 3790,
-      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Black/White, L",
-      "category": "sonstiges",
-      "price": 12.49,
-      "priceBefore": 20.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/21aa55vLtvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc685ed60e31fa94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:06:59+02:00"
-    },
-    {
-      "id": 18520,
-      "name": "LEGO Minecraft Das Skelett 21594 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Mob Figur, Diamanthelm, Bogen, Pfeil & Grasbasis, Deko, Gaming-Geschenk, 502 Teile",
-      "category": "spielzeug",
-      "price": 31.26,
-      "priceBefore": 44.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51VsARXNnTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97e0415bf7e8172c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:06:24+02:00"
-    },
-    {
-      "id": 312225,
-      "name": "Simple Joys by Carter's Baby Mädchen 6-Pack Short-Sleeve Bodysuit Body, Rosa/Schwarz/Weiß, Frühchen (6er Pack)",
-      "category": "mode",
-      "price": 13.89,
-      "priceBefore": 21.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51yKmrKWoYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/622c1c8593c61dba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:06:19+02:00"
     }
   ]
 }
