@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:32:21.919904+00:00",
+  "updated_at": "2026-12-27T22:34:23.633441+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312727,
+      "name": "ONLY ONLSEDONA Light Coat OTW NOOS | Langarm, Midi, Casual, Bei max. 30 grad waschen",
+      "category": "mode",
+      "price": 28.74,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31o9pS+4ZeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1cc73357451233d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:33:59+02:00"
+    },
+    {
+      "id": 312726,
+      "name": "Billabong Podium - Truckerkappe - Männer - One Size - Schwarz",
+      "category": "sonstiges",
+      "price": 14.95,
+      "priceBefore": 25.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31ZW8U11OPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5d1e8f395f86b98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:33:54+02:00"
+    },
+    {
+      "id": 312725,
+      "name": "deuter Waldfuchs 10 Kinderrucksack",
+      "category": "sonstiges",
+      "price": 34.0,
+      "priceBefore": 50.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41XfmUOg7zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7845cc0b0b68d19?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:33:44+02:00"
+    },
     {
       "id": 302437,
       "name": "Columbia Watch Cap Beanie | Warme Strickmütze für winterlichen Komfort; Farbe: Stone Green, Collegiate Navy Marled; Größe: O/S",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/6d38a76ae99afab1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:59:24+02:00"
-    },
-    {
-      "id": 312607,
-      "name": "Amazon Essentials Damen Leichter, wasserabweisender, verstaubarer Puffermantel mit Kapuze, Schwarz, S",
-      "category": "mode",
-      "price": 21.05,
-      "priceBefore": 26.89,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41OTLow81yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/425b004fb667b6e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:58:34+02:00"
-    },
-    {
-      "id": 42612,
-      "name": "UGREEN 2.4G Maus kabellos mit 4000 DPI Wireless Mouse mit USB Empfänger | Ergonomisches Design, 18 Monate Akkulaufzeit, Funkmaus kompatibel mit Laptop Computer ",
-      "category": "elektronik",
-      "price": 7.99,
-      "priceBefore": 11.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31PS3hSClrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26c838094f263893?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:56:19+02:00"
-    },
-    {
-      "id": 246873,
-      "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e02ab133c63b279?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:56:19+02:00"
     }
   ]
 }
