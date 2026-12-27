@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T02:36:22.989445+00:00",
+  "updated_at": "2026-12-27T02:38:24.855530+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310983,
+      "name": "728 Hr Wide Leg Finder Keeper Clean Hem",
+      "category": "mode",
+      "price": 43.73,
+      "priceBefore": 83.95,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31eeWIdRq+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/69d8a30ada3ba188?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:38:24+02:00"
+    },
+    {
+      "id": 310982,
+      "name": "Superfit Weiblich VENTI Rosa 5500",
+      "category": "mode",
+      "price": 20.45,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21M936mZIZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f2a81d73dc3434a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:38:19+02:00"
+    },
+    {
+      "id": 310981,
+      "name": "Tommy Hilfiger Damen Ballerinas mit Monogramm-Prägung, Schwarz (Black), 40",
+      "category": "mode",
+      "price": 45.28,
+      "priceBefore": 67.19,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31HZ5fF4JgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06033f856e8a4f30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:37:44+02:00"
+    },
+    {
+      "id": 121694,
+      "name": "HUAWEI Watch FIT 4 Pro Smartwatch, GPS, Fitness Tracker mit EKG, Grün | Schlaf-Monitoring, 3000 Nits Display, Saphirglas, Bis zu 10 Tage Akkulaufzeit, 5ATM, für",
+      "category": "elektronik",
+      "price": 172.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/517dUa+xl-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/03d94642ffc32ab7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:37:24+02:00"
+    },
     {
       "id": 246227,
       "name": "fischer Red-Box DuoPower + Schraube, Sortimentsbox, 280-teilig mit Schrauben & DuoPower Dübeln in verschiedenen Größen, vorsortiertes Set für zahlreiche Baustof",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/84bc997a488ab8be?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:27:59+02:00"
-    },
-    {
-      "id": 310863,
-      "name": "Boyzn 7er Pack Sport Tshirts Herren T-Shirt Schwarz Kurzarm Funktionsshirt Sport Shirt Schnelltrocknend Atmungsaktiv Sportshirt Sommer Gym Workout Running Shirt",
-      "category": "mode",
-      "price": 31.57,
-      "priceBefore": 45.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31BLw-yaeAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1734a529b6d9f04f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:54+02:00"
-    },
-    {
-      "id": 310862,
-      "name": "Yeelight LED Tischlampe Kabellos, Akku Nachttischlampe Touch Bluetooth | Nachtlicht wit 74+ Szenen, RGBWW, Dimmbar, 1800-6500K, Musik-Sync, Lab und DIY, 6,5 Std",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 69.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41HtOb0oHdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/291a32214cc310f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:39+02:00"
-    },
-    {
-      "id": 310861,
-      "name": "Levi's Herren XX Chino Standard II Hose, Mineral Black Shady Gd Ccu B, 34W / 32L",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 54.17,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/31Gt24BzkfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/121897d2987fbfed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:09+02:00"
-    },
-    {
-      "id": 310860,
-      "name": "TC Electronic IRON CURTAIN NOISE GATE Ultraschnelles und effizientes Noise Gate mit 2-Knopf-Schnittstelle",
-      "category": "medien",
-      "price": 22.0,
-      "priceBefore": 32.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41Gm-UxXbNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8b3018d4930f37a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:04+02:00"
     }
   ]
 }
