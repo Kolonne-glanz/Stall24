@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:18:21.508155+00:00",
+  "updated_at": "2026-12-27T22:20:39.406598+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312709,
+      "name": "CRAFTYMELODY 5 Stück Hufeisen Anhänger Messing Zirkonia Anhänger Mit 18 Karat Vergoldeten Hufeisen Anhängern In U Form Zur Schmuckherstellung",
+      "category": "mode",
+      "price": 3.29,
+      "priceBefore": 23.98,
+      "discount": 86,
+      "image": "https://m.media-amazon.com/images/I/41Q5iFtUZuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f6f0d349b828caab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:20:29+02:00"
+    },
+    {
+      "id": 312708,
+      "name": "Alpha Industries Herren MA-1 D-Tec Sleeve Embroidery Slim Bomber Jacket",
+      "category": "mode",
+      "price": 156.0,
+      "priceBefore": 240.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/411hOcj96HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/480ad9fa9db5c059?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:19:14+02:00"
+    },
+    {
+      "id": 312707,
+      "name": "Smart Tech 40FZ01K Fernseher 40 Zoll Smart TV Tizen Full HD Auflösung HDR | HDR10 | 3X HDMI | 2X USB | WLAN & Bluetooth | Frameless Design | Hotelmodus | Triple",
+      "category": "elektronik",
+      "price": 182.25,
+      "priceBefore": 229.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/416jlZ8YMeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f2d102e0a9343f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:19:04+02:00"
+    },
     {
       "id": 291879,
       "name": "LG 27UP85ZK-W 27 Zoll 4K UHD IPS Monitor, DisplayHDR 400, 95% DCI-P3, 1x USB-C (90W), 2X HDMI 2.0, 1x DisplayPort 1.4, Weiß",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/6042704d7e8f14df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:44:19+02:00"
-    },
-    {
-      "id": 298428,
-      "name": "Levi's Herren 559™ Relaxed Strt Pants,559 Relaxed Strt Beyond THE Sky, 29W / 32L",
-      "category": "mode",
-      "price": 17.85,
-      "priceBefore": 90.0,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/31+Ksuwc2mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/578fd5173447c6ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:42:59+02:00"
-    },
-    {
-      "id": 312588,
-      "name": "Inslogic Vorgetrocknetes PA6/66 Nylon Filament 1,75 mm, Schwarz, 1 kg | Polyamid PA6/66, Leicht Druckbares Nylon, Hohe Festigkeit & Verschleißfest, Wenig Verzug",
-      "category": "haushalt",
-      "price": 20.0,
-      "priceBefore": 48.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41Y1aDPQqQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d419ba4e4e9c92d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:41:34+02:00"
-    },
-    {
-      "id": 312587,
-      "name": "TOCOL für iPhone 15 Pro Max für Panzerglas 6,7 Zoll, Einfache Montage | Blasenfrei Folie, 9H Stoßfest Kratzfest Displayschutz Glas, Anti-Fingerabdruck HD Klar S",
-      "category": "elektronik",
-      "price": 8.49,
-      "priceBefore": 12.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/51zCVzVvjGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2cf58a1e66d3dc0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:40:44+02:00"
     }
   ]
 }
