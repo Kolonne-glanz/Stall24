@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:14:22.483283+00:00",
+  "updated_at": "2026-12-27T08:16:20.062423+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311262,
+      "name": "adidas Herren Entrada 26 Sweatshirt, Black/White, M",
+      "category": "sonstiges",
+      "price": 25.83,
+      "priceBefore": 45.0,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31Y8jNDehBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf0c2685cf4a7166?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:15:14+02:00"
+    },
+    {
+      "id": 264033,
+      "name": "ECtury Weihnachtsgeschenke für Kinder, Glitzerstifte, Geschenke für Mädchen | 12 Filzstifte Outline Zauberstifte, Basteln Mädchen, Geschenk Mädchen 4-12 Jahre, ",
+      "category": "haushalt",
+      "price": 6.95,
+      "priceBefore": 10.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/61jlOJzcUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09da70cad8011026?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:15:04+02:00"
+    },
+    {
+      "id": 193583,
+      "name": "adidas Unisex Kinder Hoops Classic J Shoes, FTWR White/Core Black/Team Victory Red, 38 EU",
+      "category": "mode",
+      "price": 21.11,
+      "priceBefore": 40.0,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/21BWTsR-C1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/adf307b4338f7d28?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:14:24+02:00"
+    },
     {
       "id": 311120,
       "name": "kodinsiivous 6 Paare Socken Damen Herren Tennissocken Sportsocken Leoparden | Streifen Baumwolle Socks 39-42 Tennis Sport Socken für Damen Frauen",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:08:34+02:00"
-    },
-    {
-      "id": 2969,
-      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
-      "category": "haushalt",
-      "price": 48.34,
-      "priceBefore": 53.46,
-      "discount": 10,
-      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:08:24+02:00"
-    },
-    {
-      "id": 311141,
-      "name": "JACK & JONES Jcobasic Softshell Hood Noos Pls - Plus Size",
-      "category": "mode",
-      "price": 34.9,
-      "priceBefore": 69.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31u4virnPJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bdb85dcfdabbf660?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:07:39+02:00"
-    },
-    {
-      "id": 13224,
-      "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Frauen, Auto Zubehör Innenraum Organizer Camp",
-      "category": "elektronik",
-      "price": 15.33,
-      "priceBefore": 23.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41sBM8KA+SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/41513ff05fb0ff78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:07:34+02:00"
     }
   ]
 }
