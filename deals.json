@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:52:24.203686+00:00",
+  "updated_at": "2026-12-27T02:54:21.917284+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 297360,
+      "name": "Split Fiction PS5 | Disc | Deutsch",
+      "category": "medien",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/510ZD+reRtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83e1faf04767a531?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:52:54+02:00"
+    },
     {
       "id": 310988,
       "name": "Seidensticker Herren Business Hemd - Shaped Fit - Bügelfrei - Kent Kragen - Langarm - 100% Baumwolle",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/4810b781ee21d9e0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:36:55+02:00"
-    },
-    {
-      "id": 169741,
-      "name": "Victorinox Frühstücksmesser Set, 6-teilig, 11cm Wellenschliff, Farbig Grün | Ideales Gemüsemesser Set für Obst und Gemüse, Brot, Tomaten, scharfe Edelstahlkling",
-      "category": "haushalt",
-      "price": 26.6,
-      "priceBefore": 35.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41zKslYtJ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/01fc42b93ec8808a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:30:44+02:00"
     }
   ]
 }
