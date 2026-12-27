@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T09:36:37.208092+00:00",
+  "updated_at": "2026-12-27T09:38:23.439074+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 59737,
+      "name": "Dyson Spot+Scrub™ AI Roboterstaubsauger, Selbstentleerung, Nasswalze | Grüner Lichtstrahl für Fleckensichtbarkeit, HD-Kamera mit KI-Erkennung, Heißwasser-Walzen",
+      "category": "haushalt",
+      "price": 549.0,
+      "priceBefore": 0.0,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41j42QWmJLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44a5f63e737c0764?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:38:19+02:00"
+    },
+    {
+      "id": 152141,
+      "name": "CLIF BAR Crunchy Peanut Butter Pflanzlicher Energieriegel, 12 x 68 g | mit 11 g Pflanzlichem Protein, für Laufen, Marathontraining, Radsport und Ausdauersport",
+      "category": "drogerie",
+      "price": 12.82,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41lMur-rtwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf030c05ec2c5fc1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:38:19+02:00"
+    },
+    {
+      "id": 8115,
+      "name": "FELIX Soup Tender Strips, Geschmacksvielfalt, 48er Pack (8 x 6 x 48g) | Katzensuppe, Für ausgewachsene Katzen, Zarte Streifen in Brühe, Unterstützt die Flüssigk",
+      "category": "sonstiges",
+      "price": 1.72,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41dw2pPvpnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52961a23492271ab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:37:54+02:00"
+    },
+    {
+      "id": 241688,
+      "name": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer mit Geräuschunterdrückung, IPX4, bis zu 30 Stunden Akkulaufzeit mit Ladecase, kompatibel mit Apple und",
+      "category": "elektronik",
+      "price": 109.0,
+      "priceBefore": 144.89,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/21XfNVmxegL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c785bbabf714d135?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:37:34+02:00"
+    },
+    {
+      "id": 311424,
+      "name": "DDHTSAL 3-in-1 Evaporative Luftentfeuchter mit Wäschetrockner & Luftreiniger, 16L/24h, 4L Tank, Abflussschlauch, Funktioniert auch bei -15°C, 60㎡ Abdeckung für ",
+      "category": "werkzeug",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41mpmZ1CmML._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa379bd6e3da43b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:37:24+02:00"
+    },
+    {
+      "id": 311423,
+      "name": "GIBBON SlackBoard Plus - 2-in-1 Slackline Balance Board für Erwachsene - Workout-Ausrüstung für Home-Gym-Training - Slack-Board aus Holz, Balance-Trainer - Steh",
+      "category": "sonstiges",
+      "price": 149.99,
+      "priceBefore": 259.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41Hk8BMNVVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2527da39ee7700f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:37:09+02:00"
+    },
+    {
+      "id": 311422,
+      "name": "GIBBON SlackBoard, Balance Board für Kinder & Erwachsene, Slackline Balance | Balancetrainer aus Holz, Trainingsgerät, Heim-Fitness-Training, Stehpult-Übung, Yo",
+      "category": "sonstiges",
+      "price": 149.99,
+      "priceBefore": 259.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41f6aNt2BlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/951791bb825d74ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:37:04+02:00"
+    },
+    {
+      "id": 3713,
+      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
+      "category": "spielzeug",
+      "price": 122.73,
+      "priceBefore": 159.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:36:49+02:00"
+    },
     {
       "id": 311420,
       "name": "ComDomus Heizlüfter Energiesparend Klein, PTC Keramik mit Fernbedienung, Thermostat, 70° Oszillation, 12 Std. Timer, 34 dB Leiser, Überhitzungs- & Kippschutz, f",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/96c259140bd18450?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:36:59+02:00"
-    },
-    {
-      "id": 311308,
-      "name": "Vila Vipapaya L/S Bomber Jacket - Noos",
-      "category": "mode",
-      "price": 30.58,
-      "priceBefore": 44.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31Rc0UbRUbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b674d51d97dbe14c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:36:54+02:00"
-    },
-    {
-      "id": 5650,
-      "name": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten Farben, mit Kreissäge-Spielzeug, Werkzeug und Stempel, kreatives für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 10.99,
-      "priceBefore": 21.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41PXUI9WESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7f39d11c21701443?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:36:49+02:00"
-    },
-    {
-      "id": 310417,
-      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
-      "category": "mode",
-      "price": 4.49,
-      "priceBefore": 7.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:36:49+02:00"
-    },
-    {
-      "id": 153605,
-      "name": "Sommerurlaub Must Have, Tages Deal, Parka Damen Übergangsjacke Schwarz Frauen Wollknopf Winter Plus Mantel Cushions Jacke Mit Kapuze Lose Größe Jacke Für Frauen",
-      "category": "mode",
-      "price": 16.96,
-      "priceBefore": 34.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/51ZyqgOIzIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa19c033300ed445?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:35:29+02:00"
-    },
-    {
-      "id": 292488,
-      "name": "Pokémon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 110.0,
-      "priceBefore": 125.0,
-      "discount": 12,
-      "image": "https://m.media-amazon.com/images/I/51IJPx8mbOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d4c4f44c795bdcb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:35:24+02:00"
-    },
-    {
-      "id": 183586,
-      "name": "Helly Hansen Herren Milford Jacket, Marineblau, XL",
-      "category": "sonstiges",
-      "price": 73.92,
-      "priceBefore": 99.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d95b55c67bebee5b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:35:19+02:00"
-    },
-    {
-      "id": 289410,
-      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
-      "category": "drogerie",
-      "price": 20.02,
-      "priceBefore": 54.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:34:34+02:00"
-    },
-    {
-      "id": 270241,
-      "name": "AUVON Tablettenbox 7 Tage Morgens Abends, einseitig öffnend, gut bedienbar | Tragbare Medikamentenbox Pillendose für Medikamente, Vitamine, Fischöl, Nahrungserg",
-      "category": "drogerie",
-      "price": 6.95,
-      "priceBefore": 10.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41kbpflbKzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d374ef0d972a9781?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:33:49+02:00"
     }
   ]
 }
