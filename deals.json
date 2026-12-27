@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T00:10:39.085120+00:00",
+  "updated_at": "2026-12-27T00:12:22.213402+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310909,
+      "name": "DiMarzio HSS Verkabelung für Stratocaster E-Gitarre | Verlötetes, einbaufertiges Set mit Potis, Buchse, Kondensatoren, Schalter (GW2113)",
+      "category": "medien",
+      "price": 100.69,
+      "priceBefore": 149.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/5154cNQuCrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37a130a2be251089?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:12:19+02:00"
+    },
+    {
+      "id": 310908,
+      "name": "Brennenstuhl LED Strahler JARO 7060 / LED-Leuchte 50W für außen | LED-Außenstrahler zur Wandmontage, LED-Fluter 5800lm aus Aluminium, IP65",
+      "category": "haushalt",
+      "price": 26.28,
+      "priceBefore": 39.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/51iKjH3tMJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7d5e20567a58ce4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:12:09+02:00"
+    },
+    {
+      "id": 310906,
+      "name": "Marc OߴPolo Damen Daunenjacke, Braun, 44 | mit Kapuze, Regular Fit",
+      "category": "mode",
+      "price": 235.29,
+      "priceBefore": 399.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31673smK2oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6af18eb39bb8a949?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:11:04+02:00"
+    },
+    {
+      "id": 310907,
+      "name": "Deconovo Ösengardinen Licht Blockieren Dekoschals Thermogardinen Dicke Thermovorhänge Vorhänge Verdunklung Vorhänge Fenster, 180x140 cm(HöhexBreite), Taupe, 2er",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 18.98,
+      "discount": 16,
+      "image": "https://m.media-amazon.com/images/I/51ZZrWcv2sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02f7c4d869be2238?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:11:04+02:00"
+    },
     {
       "id": 291425,
       "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/34d3e0fce41d61d5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:47:09+02:00"
-    },
-    {
-      "id": 301814,
-      "name": "Calvin Klein Herren Gürtel Mono Plaque aus Leder, Schwarz (Black/Pewter), 115 cm",
-      "category": "mode",
-      "price": 21.11,
-      "priceBefore": 33.82,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31-fqp4KGaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d47f7fa0f413f72d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:46:59+02:00"
-    },
-    {
-      "id": 259715,
-      "name": "Blumtal Thermobecher 350 ml - Kaffeebecher to go aus Edelstahl - auslaufsicherer Isolierbecher kalt/heiß - Mug mit 360° Trinköffnung - Thermosbecher + Quick-Pre",
-      "category": "haushalt",
-      "price": 10.99,
-      "priceBefore": 18.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41pxGoi1DHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/828faa96a253f477?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:46:39+02:00"
-    },
-    {
-      "id": 158518,
-      "name": "OOONO Co-Driver NO2 Plus Aluminium – Optimierter Co-Driver fürs Auto Warnt vor Tempo-Kontrollen und Gefahrenstellen – Wiederaufladbar – LED-Anzeige – CarPlay & ",
-      "category": "elektronik",
-      "price": 49.0,
-      "priceBefore": 84.95,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31pA5q2HMJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c39532df6aa6e9fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:45:59+02:00"
-    },
-    {
-      "id": 181091,
-      "name": "Ansmann 4X Alkaline Batterien Mono D LR20 1,5V - Langlebige D-Zellen | Auslaufsichere Mono-Batterien Fuer Radio, Wecker, Taschenlampe und Spielzeug - gepruefte ",
-      "category": "elektronik",
-      "price": 4.99,
-      "priceBefore": 7.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41I59pC-JWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1378bd1caef5fd6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:45:54+02:00"
     }
   ]
 }
