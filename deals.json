@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T22:24:34.198844+00:00",
+  "updated_at": "2026-12-27T22:26:24.470492+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312715,
+      "name": "killtec Herren Outdoorparka mit abzippbarer Kapuze KOW 85 MN PRK, L | Funktionsparka, verschweißte Nähte, wasserdicht, winddicht, Brusttasche",
+      "category": "sonstiges",
+      "price": 119.9,
+      "priceBefore": 199.95,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31gww6y9S5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3bb2f41ca22a8ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:24:59+02:00"
+    },
     {
       "id": 309235,
       "name": "VOMI Solar Wandleuchte Außen mit Bewegungsmelder, 8W Faltbar Dimmbar, IP65 | LED Solarlampen Wasserdicht Superhelle Solarleuchten Einstellbare Farbtemperatur He",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/e378ad63bd8fa25e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:49:54+02:00"
-    },
-    {
-      "id": 312595,
-      "name": "adidas Unisex Baby Grand Court 3.0 Infants Shoes, FTWR White/Core Black/FTWR White, 27 EU",
-      "category": "mode",
-      "price": 20.58,
-      "priceBefore": 33.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/216DWcjzCHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1531aade0f8bd508?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:49:39+02:00"
     }
   ]
 }
