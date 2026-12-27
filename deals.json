@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T23:50:40.347867+00:00",
+  "updated_at": "2026-12-27T23:52:23.291600+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312842,
+      "name": "Sanilo WC Sitz mit Absenkautomatik & Quick-Release aus Holz, Dahlien | Toilettendeckel mit Soft-Close & Schnellverschluss, per Knopfdruck abnehmbar, einfache Mo",
+      "category": "werkzeug",
+      "price": 42.45,
+      "priceBefore": 59.99,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/512snIefuAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3414b1f03ad75f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:52:19+02:00"
+    },
+    {
+      "id": 312841,
+      "name": "VCELINK Seitenschneider klein, Präzisions-Seitenschneider, Blau, 1 Stück | Geeignet für 3D-Druck, feine Metalle, Kabelbinder, PCB, Schmuck & Electronics – kompa",
+      "category": "werkzeug",
+      "price": 5.51,
+      "priceBefore": 7.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31USgUHufXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba7af60b57d13d55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:52:14+02:00"
+    },
+    {
+      "id": 312840,
+      "name": "Rabano magisches Schreiblernheft | Schreiben lernen ab 5 | 4er Set | Magische Tinte, 3D-Spurrillen, 4 Hefte + Stift mit Griffhilfe, für Rechts- & Linkshänder, a",
+      "category": "haushalt",
+      "price": 24.99,
+      "priceBefore": 34.9,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/515e3CKEDpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7efc2bc84bb574d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:51:34+02:00"
+    },
+    {
+      "id": 294863,
+      "name": "eSUN ASA+ Filament 1.75mm, Grau,1KG | Wetterfestes 3D Drucker Filament für Funktionsbauteile im Außenbereich, 1KG (2.2 LBS) pro Spule 3D Druck Filament",
+      "category": "elektronik",
+      "price": 17.84,
+      "priceBefore": 25.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41g13IOBTaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d4d1d89428f8b372?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:51:29+02:00"
+    },
+    {
+      "id": 312839,
+      "name": "BOSS Passerford 10280967 01",
+      "category": "mode",
+      "price": 25.6,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/316icwctbiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5cbd9377fb82586?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:51:29+02:00"
+    },
+    {
+      "id": 51722,
+      "name": "PONY DANCE Verdunklungsvorhänge mit Ösen Thermo Gardinen Kälteschutz | 2er Set H175 x B140 cm, Grau, Vorhang Blickdicht, Kurz, Sichtschutz, UV-Schutz, für Schla",
+      "category": "haushalt",
+      "price": 11.01,
+      "priceBefore": 17.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41X50Oy67pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b87321753d2f011?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:51:09+02:00"
+    },
+    {
+      "id": 288532,
+      "name": "Anker 240W USB C auf USB C Kabel, PowerLine III Flow [2 Stück 1,8m] | PD 3.0 Ladekabel USB C für iPhone 18 Pro Max/iPhone Air/17/16 Serie, Samsung Galaxy S26/S2",
+      "category": "elektronik",
+      "price": 17.08,
+      "priceBefore": 29.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/3189+dV-TnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13858bae5b11744c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:50:44+02:00"
+    },
+    {
+      "id": 49297,
+      "name": "Linkind 13.5W Super Hell E27 LED Lampe, ersetzt 100 Watt, 5000K Tageslichtweiß A60 LED Birne 1560LM, 220° Abstrahlwinkel, Nicht Dimmbar, 6 Stück",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 19.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31kGjMZAcwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f07fd1847e64ea6c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:50:44+02:00"
+    },
     {
       "id": 126613,
       "name": "JACK & JONES JJEORGANIC Basic Tee SS O-Neck 3PK MP",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/c4ef6e121581897e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:30:59+02:00"
-    },
-    {
-      "id": 41051,
-      "name": "ONLY Damen Onlwauw Life Mid Skinny Bj114-3 Noos Hose, Medium Blue, M 30L EU | Skinny Fit, Casual, Bei max. 40 grad waschen",
-      "category": "mode",
-      "price": 21.99,
-      "priceBefore": 34.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31AY7r1ttXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2248fcbe3ebba0cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:30:49+02:00"
-    },
-    {
-      "id": 312721,
-      "name": "Eastpak Out of Office Rucksack 27L (44 x 29,5 x 22 cm), Laptopfach 13–15 Zoll, wasserabweisender Schul- & Arbeitsrucksack, robuster Tagesrucksack mit gepolstert",
-      "category": "mode",
-      "price": 27.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41k6X1Zna2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3394895c46284d03?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:29:29+02:00"
-    },
-    {
-      "id": 312719,
-      "name": "Tommy Jeans Herren 2er Pack Tank Tops Rib mit Rundhalsausschnitt, Schwarz (Black/Black), S",
-      "category": "mode",
-      "price": 13.04,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31oaeq3YOPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d352ae51a1ddb47d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:29:29+02:00"
-    },
-    {
-      "id": 250609,
-      "name": "EASTPAK Out of Office Rucksack 27L Wasserabweisend Laptopfach Tagesrucksack",
-      "category": "mode",
-      "price": 27.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41GlWudcaSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b1f66c4a83c266c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:29:29+02:00"
-    },
-    {
-      "id": 312718,
-      "name": "Tommy Jeans Damen Tote Bag Tasche mit Magnetverschluss, Schwarz (Black), Einheitsgröße",
-      "category": "mode",
-      "price": 56.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xFggOI+qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc037b1d344bf059?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:27:59+02:00"
-    },
-    {
-      "id": 290468,
-      "name": "Ficerd 3er-Pack Damen-T-Shirts mit Halben Ärmeln und Stehkragen, Tunika-Tops mit Halben Ärmeln, Lässige Sommer-Basic-T-Shirts(L,Schwarz, Weiß, Hellgrau)",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41QVbyfBieL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2c67dcd0202952b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:27:54+02:00"
-    },
-    {
-      "id": 312716,
-      "name": "Soult Salt Lore Körperpeeling, Totes-Meersalz, natürliche Öle, Shea 350 g | Salz aus dem Toten Meer, Sheabutter, erfrischend und revitalisierend, luxuriöses Pee",
-      "category": "drogerie",
-      "price": 17.93,
-      "priceBefore": 28.73,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31yjQSh0crL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b75e33196c22c09?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:27:09+02:00"
-    },
-    {
-      "id": 312715,
-      "name": "killtec Herren Outdoorparka mit abzippbarer Kapuze KOW 85 MN PRK, L | Funktionsparka, verschweißte Nähte, wasserdicht, winddicht, Brusttasche",
-      "category": "sonstiges",
-      "price": 119.9,
-      "priceBefore": 199.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31gww6y9S5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3bb2f41ca22a8ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:24:59+02:00"
     }
   ]
 }
