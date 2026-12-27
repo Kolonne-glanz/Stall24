@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:10:55.560455+00:00",
+  "updated_at": "2026-12-27T03:12:21.409625+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 263101,
+      "name": "Shadowhawk Taschenlampe Led Aufladbar 1000000LM Extrem Hell – 2 Stück | COB Seitenlicht, 2 Schalter, Ein-Knopf Ein und Aus, 7 Modi, 145 g, für Camping, Wandern,",
+      "category": "haushalt",
+      "price": 16.95,
+      "priceBefore": 25.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/519gxdccsnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11721ac35ac0da32?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:11:09+02:00"
+    },
     {
       "id": 294865,
       "name": "Corsair PCIe 5.x 180° 12V-2x6 GPU Power Bridge - Für NVIDIA® GeForce RTX™ 40 und 50 Series Grafikkarten - Optimiertes Kabelmanagement - Stil A - Weiß",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d3fc6e7c7b30121f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:41:14+02:00"
-    },
-    {
-      "id": 310873,
-      "name": "TOM TAILOR Denim Damen Jona Extra Skinny Jeans 10113 - Clean Mid Stone Blue Denim 26W / 34L",
-      "category": "mode",
-      "price": 41.99,
-      "priceBefore": 59.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41o4Okc6OiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1881a5ede3cf7c16?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:40:59+02:00"
     }
   ]
 }
