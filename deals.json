@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T03:00:56.751174+00:00",
+  "updated_at": "2026-12-27T03:02:33.808088+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310991,
+      "name": "Collistar LIFT HD+ Liftender & Glättender Korrekturstift, Waterproof, Lifting-Effekt, Anti-Augenringe, Anti-Tränensäcke, ohne Silikone & Duftstoffe, 0 Avorio, 4",
+      "category": "drogerie",
+      "price": 7.99,
+      "priceBefore": 28.0,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/217N4bDc9HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/82e9954a2946f6cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:02:24+02:00"
+    },
+    {
+      "id": 3713,
+      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
+      "category": "spielzeug",
+      "price": 122.73,
+      "priceBefore": 159.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:01:39+02:00"
+    },
     {
       "id": 297360,
       "name": "Split Fiction PS5 | Disc | Deutsch",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1b5857ac75f184fd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:38:24+02:00"
-    },
-    {
-      "id": 268120,
-      "name": "UGREEN FineTrack Slim Duo 2S Tracker Karte kabellose Laden (iOS & Android) | Zurücklassen-Erinnerung in Echtzeit – kostenlos, ohne ABO, ohne Zusatz-App. Passt i",
-      "category": "elektronik",
-      "price": 17.99,
-      "priceBefore": 27.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31BFtOb0scL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d04738972b7fe475?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:37:44+02:00"
-    },
-    {
-      "id": 310870,
-      "name": "KIVY Thermobecher 350 ml - 6h Heiß | 24h Kalt - Spülmaschinenfest -BPA-Frei | Auslaufsicher - Für Kaffee, Tee & Iced Coffee - Coffee to go Becher - Thermotasse ",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/418SsmwhovL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4810b781ee21d9e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:36:55+02:00"
     }
   ]
 }
