@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T15:48:36.594129+00:00",
+  "updated_at": "2026-12-27T15:50:40.236761+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 262822,
+      "name": "OEHLBACH NF Sub Cinch Subwoofer-Kabel OFC 3m Schwarz | Für Aktiv-Subwoofer & AV-Receiver | 2-fach geschirmt, störungsfrei | 24 Karat vergoldete Stecker",
+      "category": "elektronik",
+      "price": 21.99,
+      "priceBefore": 40.49,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/313VGWwnFVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/616046dfde410014?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:50:19+02:00"
+    },
+    {
+      "id": 312080,
+      "name": "Marc Jacobs Ledertasche in mittlerer Größe, Einheitsgröße",
+      "category": "mode",
+      "price": 341.0,
+      "priceBefore": 550.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/315GzsZ2EbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c6d1675e195f2148?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:50:19+02:00"
+    },
+    {
+      "id": 312078,
+      "name": "Superfit Weiblich HUSKY1 Blau/Rosa 8020",
+      "category": "mode",
+      "price": 42.0,
+      "priceBefore": 74.95,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31kbldmpLDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93e142d3ad694a12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:49:54+02:00"
+    },
+    {
+      "id": 143998,
+      "name": "GXTrust Helox Gaming Maus USB, Ultraleicht 65g, Schwarz | Einstellbare DPI (200-6400), Optischer Sensor, 6 Programmierbare Tasten, RGB-Beleuchtung, Gaming PC MM",
+      "category": "elektronik",
+      "price": 7.9,
+      "priceBefore": 14.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/61C3JgwkEdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/649c01951a260a31?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:49:39+02:00"
+    },
+    {
+      "id": 312076,
+      "name": "Crocs Classic Clog, Blitzblau, Kinder, EU 36-37 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu reinigen; Cro",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 39.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41Ed5yluitL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e64e0eb22ac70d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:49:29+02:00"
+    },
+    {
+      "id": 162080,
+      "name": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/414uXIUeK0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9c7a547a7815c4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:48:59+02:00"
+    },
     {
       "id": 18796,
       "name": "Meguiar's Ultimate Wash & Wax Anywhere - Trockenwäsche & Wachsspray - Autoreinigung - Autowaschen ohne Wasser - Glatte Schutzschicht - Kratzfreie Formel für meh",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/eea3e43c3c8ab98b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:41:49+02:00"
-    },
-    {
-      "id": 311960,
-      "name": "Street One Studio Damen Wide Leg Hose in Crinkle Crash Struktur",
-      "category": "mode",
-      "price": 48.0,
-      "priceBefore": 59.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31O4rSdug0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f0ac0c8c014a8c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:41:44+02:00"
-    },
-    {
-      "id": 311959,
-      "name": "Street One MEN Herren Slim Leg Jeans im Regular Fit",
-      "category": "mode",
-      "price": 56.0,
-      "priceBefore": 69.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/317irQSCLHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c41b4de504956d79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:41:19+02:00"
-    },
-    {
-      "id": 311958,
-      "name": "Canon RF-S 55-210mm F5-7.1 is STM Sport & Action Teleobjektiv, is | 88-336mm Vollformat-Äquivalent; STM-Autofokusmotor für präzise Nachführung; bis zu 4,5 Blend",
-      "category": "elektronik",
-      "price": 299.0,
-      "priceBefore": 373.42,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41jZJ38x+0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0274dd70d2165c69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:40:39+02:00"
-    },
-    {
-      "id": 311957,
-      "name": "Canon RF-S 10-18mm F4.5-6.3 is STM Ultraweitwinkel-Objektiv, APS-C | Ultraweitwinkel für Landschaft und Architektur; 10-18mm F4.5-6.3, 16-29mm Vollformat-Äquiva",
-      "category": "elektronik",
-      "price": 259.99,
-      "priceBefore": 324.74,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31ACakzc8nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c2b5aa922c479ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:40:19+02:00"
-    },
-    {
-      "id": 311956,
-      "name": "Marc OߴPolo Damen Steppweste, Rosa, 44 | mit Stehkragen, Slim Fit",
-      "category": "mode",
-      "price": 119.74,
-      "priceBefore": 149.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41ihBGlNZXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/155a9fa363895b65?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:38:59+02:00"
-    },
-    {
-      "id": 311955,
-      "name": "Canon RF 28mm F2.8 STM Vollformat-Objektiv, kompakt & leicht, 120g | Vollformat 28mm Festbrennweite, f/2,8 bis f/22 Blende, STM Autofokus-Motor; kompakt 120 g, ",
-      "category": "elektronik",
-      "price": 275.0,
-      "priceBefore": 369.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/316PMOma0kL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c292e6c7038bc925?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:38:54+02:00"
     }
   ]
 }
