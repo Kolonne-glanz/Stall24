@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T05:44:23.036774+00:00",
+  "updated_at": "2026-12-27T05:46:34.766638+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 307461,
+      "name": "Andrea Conti 0021017 Damen Low Top Sneaker",
+      "category": "mode",
+      "price": 15.96,
+      "priceBefore": 79.95,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/315YEbcd9jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eceb245f762887e5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:45:34+02:00"
+    },
     {
       "id": 5978,
       "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/4e32f3b2c6814249?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T02:24:29+02:00"
-    },
-    {
-      "id": 81476,
-      "name": "Lenovo Folio-Hülle für Idea Tab (Polyurethan + Polycarbonat, Stoßschutz, integrierter Stifthalter, wandelbarer Ständer) - Mondgrau",
-      "category": "elektronik",
-      "price": 15.0,
-      "priceBefore": 20.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/21Ua9XedeUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4766fa280ddc0a16?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T02:24:14+02:00"
     }
   ]
 }
