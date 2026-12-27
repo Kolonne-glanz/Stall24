@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:58:22.877416+00:00",
+  "updated_at": "2026-12-27T05:01:13.808971+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 268052,
+      "name": "Only & Sons NOS Onsmark Slim Gw 0209 Pant Noos",
+      "category": "mode",
+      "price": 25.51,
+      "priceBefore": 39.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/21X0iF2wXtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abbdfacb37e4e474?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:01:09+02:00"
+    },
     {
       "id": 311035,
       "name": "Tommy Hilfiger Herren Jeans Hose Harlem Marcus Grey Mid Waist, Grau (Marcus Grey), 34W/36L",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c12a5e166aa29e56?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:21:04+02:00"
-    },
-    {
-      "id": 310916,
-      "name": "Calvin Klein Herren Runner Sneaker Retro Lace zum Schnüren, Mehrfarbig (Taupe Smog/White/Adrenaline Rush), 43",
-      "category": "mode",
-      "price": 22.37,
-      "priceBefore": 30.68,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31JHC3fb3xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f320547d09817bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:16:34+02:00"
     }
   ]
 }
