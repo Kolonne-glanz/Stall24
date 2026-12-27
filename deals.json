@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T07:16:23.617222+00:00",
+  "updated_at": "2026-12-27T07:18:23.542520+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 290669,
+      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
+      "category": "elektronik",
+      "price": 299.99,
+      "priceBefore": 699.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:18:04+02:00"
+    },
     {
       "id": 290202,
       "name": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und Nero | Abnehmbarer Deckel, LED Beleuchtung und Classic Design, Boden aus Edelstahl und Schnel",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/49dce13be2b29323?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:08:19+02:00"
-    },
-    {
-      "id": 293161,
-      "name": "Ilse Jacobsen - Jacke - ART06 - Damen | Regenmantel, Steppjacke, Übergangsjacke",
-      "category": "mode",
-      "price": 79.99,
-      "priceBefore": 199.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31wl2oKv9KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d35659d3a7dc68e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:05:24+02:00"
     }
   ]
 }
