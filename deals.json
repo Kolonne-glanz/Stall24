@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:12:23.330554+00:00",
+  "updated_at": "2026-12-27T20:14:23.103190+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312547,
+      "name": "adidas Damen Essentials 3-Stripes High Waisted Biker Tights, Black/White, M",
+      "category": "sonstiges",
+      "price": 14.9,
+      "priceBefore": 25.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31JRHu29lbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4cfae9517f28f482?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:14:19+02:00"
+    },
+    {
+      "id": 312546,
+      "name": "Ekouaer Nachthemd Damen Langarm Schlafshirt Nachtwäsche Kurz Blau-1 L | Kurz Nachtwäsche, Knie-lang, Lockere Passform, Atmungsaktives, Winter Weiches Schlafklei",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41vG5jgKkeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0e117ac4ba4f88c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:12:54+02:00"
+    },
     {
       "id": 271853,
       "name": "Rieker Damen Y0700-01 Stiefel / 01 Gr. 38",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/b418bf6eb741cdc7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:50:39+02:00"
-    },
-    {
-      "id": 35664,
-      "name": "Fisher-Price Babys Erste Bausteine | Babyspielzeug ab 6 Monate, 9 Monate | Steckspiel ab 1 Jahr | Motorikspielzeug ab 6 Monate | Baby-Sortierspiel mit Sortierbo",
-      "category": "spielzeug",
-      "price": 10.99,
-      "priceBefore": 15.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/418SFuRx1VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3964fad0ef55e892?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:50:34+02:00"
-    },
-    {
-      "id": 312427,
-      "name": "deuter AC Lite 16 Wanderrucksack",
-      "category": "sonstiges",
-      "price": 78.44,
-      "priceBefore": 100.0,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41Elp0BoIHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/674a41d6dd2bfd22?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:50:34+02:00"
     }
   ]
 }
