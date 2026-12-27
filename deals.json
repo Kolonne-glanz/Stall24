@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T23:18:22.761316+00:00",
+  "updated_at": "2026-12-27T23:20:36.378455+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312787,
+      "name": "Unicook Grillabdeckung Wetterfest, 152 x 58 x 107 cm | Wasserdicht, UV-beständig, Kältebeständig, mit Mesh-Luftöffnungen",
+      "category": "garten",
+      "price": 31.19,
+      "priceBefore": 38.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31kqvx2sA0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/04d5b9b03c642f02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:20:34+02:00"
+    },
+    {
+      "id": 106094,
+      "name": "Tefal Blendforce Essential Standmixer, 450 Watt, 2 Geschwindigkeitsstufen | Pulsmodus, Ice-Crush Funktion, 1,85 Liter Kapazität, Luftkühlsystem, inkl. Zerkleine",
+      "category": "haushalt",
+      "price": 29.9,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/311pLxSfdcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df3a50c58b1bb535?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:20:29+02:00"
+    },
+    {
+      "id": 312785,
+      "name": "Heizlüfter Energiesparend 2000W, PTC Keramik Heizlüfter, Schwarz | ECO Energiesparender Heizlüfter,30 dB Heizlüfter Leise mit 24h Timer,90°Oszillation,Kipp und ",
+      "category": "elektronik",
+      "price": 48.44,
+      "priceBefore": 59.99,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/410BqcV+vcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8a2296b4726e203?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:20:04+02:00"
+    },
+    {
+      "id": 312784,
+      "name": "FUNWHOLE Western Station Building Blocks Set with LED Light, 1974 Pieces Building Blocks Train Station Old West Model Train Toy Clamping Blocks for Adults and T",
+      "category": "spielzeug",
+      "price": 87.99,
+      "priceBefore": 109.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51AoRBGZO1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/37654fb71be24602?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:19:49+02:00"
+    },
+    {
+      "id": 298137,
+      "name": "L'Oréal Paris Telescopic Lift Mascara, Langanhaltendes Lifting bis zu 36 Stunden, Sichtbar mehr Wimpernlänge, Kein Verklumpen, kein Verschmieren & kein Krümeln,",
+      "category": "drogerie",
+      "price": 7.05,
+      "priceBefore": 14.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/31BlONW5NNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b4b0119f2edf592?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:19:39+02:00"
+    },
+    {
+      "id": 312782,
+      "name": "Lumibricks Schäferhütte Alpenhof Klemmbausteine Set, 2265 Teile Bergmodell mit LED Beleuchtung & 3D Hintergrund, Interaktive Schaffarm mit 4 Minifiguren für Erw",
+      "category": "spielzeug",
+      "price": 93.79,
+      "priceBefore": 133.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51Eh5f4ONFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bf597a4a11878f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:19:09+02:00"
+    },
+    {
+      "id": 312781,
+      "name": "Disney Prinzessin Jumbo Schloss Magnetbausteine 172-teiliges Spielset S1 (Verpackung kann variieren)",
+      "category": "spielzeug",
+      "price": 76.49,
+      "priceBefore": 119.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/511-iqZSnWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf92640023ddb321?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:18:54+02:00"
+    },
     {
       "id": 144282,
       "name": "Rieker Damen Slip-On Sneaker 45913, Frauen Halbschuhe, Grün ,40 EU | Entdecken Sie den Rieker Damen Halbschuh Slipper: Komfortabel, modisch und schockabsorbiere",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/a98e54783a6a4536?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:47:14+02:00"
-    },
-    {
-      "id": 312667,
-      "name": "Brandit Lord Canterbury Jacket, Farbe: black, Größe: L | Übergangsvariante, Farbe: black, Größen: S bis 5XL",
-      "category": "mode",
-      "price": 30.44,
-      "priceBefore": 49.9,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/311K+Z3c+xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f2909a0f04cd1c1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:45:59+02:00"
-    },
-    {
-      "id": 187877,
-      "name": "Logitech C920 HD PRO Webcam, Full-HD 1080p, 78° Sichtfeld, Autofokus, Klarer Stereo-Sound, Belichtungskorrektur, USB-Anschluss, Für Skype, FaceTime, Hangouts, e",
-      "category": "elektronik",
-      "price": 59.9,
-      "priceBefore": 94.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41BDRjuWuvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffb23d480b6ded4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:43:44+02:00"
-    },
-    {
-      "id": 305688,
-      "name": "BOSS SW_Hoodie 10280170 01",
-      "category": "mode",
-      "price": 43.59,
-      "priceBefore": 139.95,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ebcf29f11a6a6aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:42:14+02:00"
-    },
-    {
-      "id": 59856,
-      "name": "Tefal KO6931 Sense Wasserkocher, 1,5 L Kapazität, Digitalanzeige, 5 Temperaturstufen, 360°-Sockel, Wasserstandsanzeige, herausnehmbarer Kalkfilter, 30 Minuten W",
-      "category": "haushalt",
-      "price": 49.05,
-      "priceBefore": 54.99,
-      "discount": 11,
-      "image": "https://m.media-amazon.com/images/I/315QKKt+RDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ffd70cb1fecfa79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:40:49+02:00"
-    },
-    {
-      "id": 280204,
-      "name": "ECCO Herren OFFROAD YUCATAN Schwarz Mole 44",
-      "category": "mode",
-      "price": 54.95,
-      "priceBefore": 120.0,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31b1VPGioPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/41b276a1eadfff90?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:39:59+02:00"
-    },
-    {
-      "id": 304445,
-      "name": "GLOAM 40M Eisregen Lichterkette Außen, LED Lichtervorhang Aussen mit APP und Fernbedienung, Musik Sync, Timer, wasserdicht Weihnachtsbeleuchtung Außen für Party",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51S5dYkxvuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a173264c15838ec9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:39:09+02:00"
-    },
-    {
-      "id": 312661,
-      "name": "Hombli LED-Lichtstreifen RGBIC, dimmbar, innen & außen, Netzteil, 24 V, 5 m | App-Steuerung, Lichtsteuerung, Für drinnen und draußen, Intensive RGB-Beleuchtung,",
-      "category": "haushalt",
-      "price": 49.95,
-      "priceBefore": 99.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41jmHh0oWCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4cd83f6ab0c67eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:38:59+02:00"
     }
   ]
 }
