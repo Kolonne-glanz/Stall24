@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:52:24.816004+00:00",
+  "updated_at": "2026-12-27T20:54:22.554550+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312601,
+      "name": "Mentos Kaugummi Always White Pfefferminz, 8 XL-Dosen, zuckerfrei | Chewing Gum Dragees ohne Zucker mit Pfefferminz-Geschmack für strahlendes Lächeln, Großpackun",
+      "category": "lebensmittel",
+      "price": 22.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51pRPGfEO3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8bbfc69465ee2cb7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:53:19+02:00"
+    },
+    {
+      "id": 312600,
+      "name": "Govee RGBWIC Light Bars, 38cm LED TV Hintergrundbeleuchtung für TV, PC | Smart LED TV Backlights, Kompatibel mit Matter, Alexa und Google Assistant, 580 lm, 57*",
+      "category": "haushalt",
+      "price": 55.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41MNCO-ZG1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd7260ce3fc57a74?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:53:19+02:00"
+    },
     {
       "id": 28452,
       "name": "PUMA Unisex ST Runner v4 SD Sneaker, Dusky Gray-Alpine Snow-Black, 44 EU | Wildleder, Fersenclip und SoftFoam+ Einlegesohle, etwas erhöhte Zwischensohle für Ret",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5c77e636bea2f0db?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:27:59+02:00"
-    },
-    {
-      "id": 312480,
-      "name": "hummel Herren hmlAuthentic Shorts, Grau, XXXL",
-      "category": "sonstiges",
-      "price": 9.98,
-      "priceBefore": 24.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31GqCNxzEKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/011cf1d22faf645e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:27:49+02:00"
-    },
-    {
-      "id": 169891,
-      "name": "Milka Choco Brownie, 150 g (13er-Pack) | Mini-Kuchen mit extra großen Schokoladenstückchen",
-      "category": "lebensmittel",
-      "price": 21.86,
-      "priceBefore": 37.57,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41TyuDBfF9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e72bc418be003cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:26:24+02:00"
     }
   ]
 }
