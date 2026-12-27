@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:34:25.619162+00:00",
+  "updated_at": "2026-12-27T21:36:22.882375+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 99581,
+      "name": "Lily's Kitchen Mit natürlichen Zutaten hergestellt, Dosen-Nassfutter Hundesenior-Rezeptur mit Truthahn 6 x 400g",
+      "category": "sonstiges",
+      "price": 18.73,
+      "priceBefore": 23.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/61YDhGabLqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49d20605cc9a1df3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:36:19+02:00"
+    },
+    {
+      "id": 312657,
+      "name": "Elfcam® - 15m Weißes Glasfaserkabel LC/APC auf LC/APC Stecker, Kompatibel mit Deutscher Telekom, Simplex 9/125μm Patchkabel, Lichtwellenleiter LSZH, LWL,15Meter",
+      "category": "elektronik",
+      "price": 11.77,
+      "priceBefore": 14.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/314rY+GPi6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b78563b5c9fc486a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:34:44+02:00"
+    },
     {
       "id": 312656,
       "name": "Oase EcoFlow 150 Aquarium-Innenfilter – kompakter, regelbarer Filter mit EasyClean-Mechanismus, Medienkammer und Sauerstoffanreicherung – für Aquarien bis 150 L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/a3f7e26bc77dfef1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:07:14+02:00"
-    },
-    {
-      "id": 69647,
-      "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41IWqsUke+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7dc00504c2e2b8b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:06:04+02:00"
-    },
-    {
-      "id": 139663,
-      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
-      "category": "sonstiges",
-      "price": 10.01,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:06:04+02:00"
     }
   ]
 }
