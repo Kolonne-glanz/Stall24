@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:48:22.817010+00:00",
+  "updated_at": "2026-12-27T21:50:38.316859+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 277960,
+      "name": "MARCO TOZZI Damen Stiefel mit Blockabsatz Elegant, Schwarz (BLACK), 38 EU",
+      "category": "mode",
+      "price": 41.93,
+      "priceBefore": 79.95,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/21SZZgceHrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b50e28e5cb93f27?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:50:29+02:00"
+    },
     {
       "id": 312669,
       "name": "RÖSLE Edelstahl 18/10 Topf-Set 4-tlg., mit Glasdeckel und Schüttrand | 3 Universaltöpfe, 1 Stielkasserolle, Edelstahl 18/10, induktions- und spülmaschinengeeign",
@@ -1428,18 +1440,6 @@
       "discount": 59,
       "image": "https://m.media-amazon.com/images/I/31COyFfWdwL._SL500_.jpg",
       "url": "https://s.pirat.deals/9f5f4211fd202c56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:18:49+02:00"
-    },
-    {
-      "id": 26,
-      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
-      "category": "werkzeug",
-      "price": 17.96,
-      "priceBefore": 22.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:18:49+02:00"
     }
