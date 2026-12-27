@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:28:24.063603+00:00",
+  "updated_at": "2026-12-27T15:30:52.143613+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 48071,
+      "name": "effect Energy Drink COCONUT BLUEBERRY - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, tropisch-frischer Kokosnuss-Bl",
+      "category": "lebensmittel",
+      "price": 16.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51SsYQfxe-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/80aac3f53bdb3f42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:30:49+02:00"
+    },
+    {
+      "id": 166826,
+      "name": "Swarovski Una Angelic Armband, Rund, Weiss, Rhodiniert",
+      "category": "mode",
+      "price": 105.49,
+      "priceBefore": 179.0,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31Z8O4+A0bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9ab9efec2c1d2d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:30:14+02:00"
+    },
+    {
+      "id": 58020,
+      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
+      "category": "spielzeug",
+      "price": 4.0,
+      "priceBefore": 19.99,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:30:04+02:00"
+    },
+    {
+      "id": 312034,
+      "name": "CMP - Damen-Sweatshirt, Weiß, L | Kurzer Reißverschluss zur Belüftung, Flache Nähte",
+      "category": "sonstiges",
+      "price": 23.9,
+      "priceBefore": 35.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/3174cBnYdRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06248b2086f4d08e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:28:39+02:00"
+    },
     {
       "id": 305053,
       "name": "EWITTTI Pflanzenlampe LED Wachstumslichter für Zimmerpflanzen, Grow lampe,242 LEDs mit 4/8/12-Stunden-Timer,200W äquivalente höhenverstellbare Wachstumslichter ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/33668c687cddfa68?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:21:59+02:00"
-    },
-    {
-      "id": 285,
-      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 319.0,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:21:49+02:00"
-    },
-    {
-      "id": 311917,
-      "name": "Fjällräven Rucksack Freizeitrucksack mit Laptopfach Skule 20 Backpack Dusty Rose altrosa",
-      "category": "sonstiges",
-      "price": 70.99,
-      "priceBefore": 109.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/412j-pqp+SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b898b08a0b8acdec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:21:49+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:21:49+02:00"
-    },
-    {
-      "id": 311914,
-      "name": "Marvmys Morgenmantel Damen Lang Leicht Bademantel Baumwolle Kimono | Leichter Baumwoll Stretch Jersey V-Ausschnitt & Individueller Bindegürtel Platzsparend für ",
-      "category": "mode",
-      "price": 14.94,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31Sb607lSrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a842a0821064fb14?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:20:54+02:00"
     }
   ]
 }
