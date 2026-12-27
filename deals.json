@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T15:12:25.568734+00:00",
+  "updated_at": "2026-12-27T15:14:32.904963+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310573,
+      "name": "Biotherm Biocorps Body Scrub, Körperpeeling für jeden Hauttyp, 200ml | Erneuerndes Körperpeeling gegen rauhe Haut, bekämpft effektiv Stumpfheit und Rauheit der ",
+      "category": "drogerie",
+      "price": 20.5,
+      "priceBefore": 35.0,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31sTZuA9e7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/73fe480004a5ebee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:14:19+02:00"
+    },
     {
       "id": 293711,
       "name": "ARTDECO Art Couture Nail Lacquer | Lila- und Blautöne, Langanhaltender schnelltrocknender Nagellack",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:11:29+02:00"
-    },
-    {
-      "id": 306149,
-      "name": "Calvin Klein Low Top",
-      "category": "mode",
-      "price": 32.12,
-      "priceBefore": 119.9,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/3121OMppeLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9614b08534891c71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:11:24+02:00"
     }
   ]
 }
