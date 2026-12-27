@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T06:54:21.887316+00:00",
+  "updated_at": "2026-12-27T06:56:20.987640+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 104679,
+      "name": "PUMA Damen Ess Logo Hoodie Tr Sweatshirt, Black, L",
+      "category": "sonstiges",
+      "price": 16.4,
+      "priceBefore": 49.95,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31g6tp-4y1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/01076b50013d4b8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:56:19+02:00"
+    },
     {
       "id": 311122,
       "name": "YONGFOTO 117x183cm Cartoon Muster Verdunkelungsvorhänge Astronaut Rakete Sterne Kosmische Galaxie Planeten Sonnensystem für Wohnzimmer Kinderzimmer Fenstervorhä",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/faef11cefd87cca8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:30:09+02:00"
-    },
-    {
-      "id": 311002,
-      "name": "Cecotec Akkuschrauber mit 2 Akkus 16V und 2000mAh PowerForce 1620 Easy Hand. 2 Geschwindigkeitsstufen bis 1500 U/min, Drehmoment von 38Nm, einstellbar in 25+1 S",
-      "category": "werkzeug",
-      "price": 25.71,
-      "priceBefore": 32.22,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41gPfW33j+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5653da856f071d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:26:49+02:00"
     }
   ]
 }
