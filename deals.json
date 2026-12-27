@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T13:48:22.406180+00:00",
+  "updated_at": "2026-12-27T13:50:45.075930+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311854,
+      "name": "LETOUR Nordlicht Projektor Aurora Lampe Ozean Polarlicht Stimmungslicht | 16 RGB Colors 4 Timer USB Aufladen Nachtlicht Sternenprojektor Zimmer Deko Teenie Mädc",
+      "category": "haushalt",
+      "price": 27.19,
+      "priceBefore": 33.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51ro+AeRYuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4278be2040002ed1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:50:34+02:00"
+    },
+    {
+      "id": 102365,
+      "name": "PHILIPS Head Shaver Pro Series 7000 – elektrischer Glatzenrasierer für Herren und Frauen, flexibler 360grad-Scherkopf und ComfortCut-Klingen, gründliche Rasur, ",
+      "category": "drogerie",
+      "price": 66.9,
+      "priceBefore": 99.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41aaJDRRXYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/053c49ffcee33473?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:50:29+02:00"
+    },
+    {
+      "id": 311852,
+      "name": "Meross Bluetooth Thermometer Hygrometer 1er Set, Matter via Hub MSH450P | 6-in-1, IP66, ±0,2 °C, ±2%RH, -20~60℃, 100dB Alarmfunktion, für Innen-und Außenbereich",
+      "category": "werkzeug",
+      "price": 39.99,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41kyAYbwqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/808dbbd89bef4d8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:50:04+02:00"
+    },
+    {
+      "id": 131488,
+      "name": "Sony WF-C510 Kabellose Kopfhörer | In-Ear-Kopfhörer Bluetooth, Multipoint-Verbindung, Umgebungsgeräusche, IPX4, 22 Std., Akku, iOS & Android, Schwarz",
+      "category": "elektronik",
+      "price": 33.99,
+      "priceBefore": 59.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31SmSx-uOcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0c8d0b3b7395803d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:49:39+02:00"
+    },
+    {
+      "id": 311850,
+      "name": "Ring Videotürklingel 4K Pro, Netzstecker (neueste Gen.) und Chime (3. Gen.) | Videotürklingel-Kamera, Retinal 4K, 10x-Zoom, 30 Tage Gratiszeitraum für Ring-Abon",
+      "category": "elektronik",
+      "price": 169.99,
+      "priceBefore": 284.98,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41pZGWWC72L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f993a1f55070caf6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:49:09+02:00"
+    },
+    {
+      "id": 311849,
+      "name": "PLAYMOBIL| City Action | SWAT-Multi-Terrain-Quad | Verwandelbares SEK Speedboot | Spielzeug für Kinder ab 5 Jahren | 71147",
+      "category": "spielzeug",
+      "price": 11.5,
+      "priceBefore": 22.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51eOhSEr1tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f847c30f8fcd377?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:48:54+02:00"
+    },
+    {
+      "id": 217870,
+      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 12.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:48:49+02:00"
+    },
+    {
+      "id": 297749,
+      "name": "Tommy Hilfiger Low Top",
+      "category": "mode",
+      "price": 48.99,
+      "priceBefore": 109.9,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/31EXQgAbvlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c1f9a959d970459?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:48:29+02:00"
+    },
     {
       "id": 167508,
       "name": "Amazfit Balance 2 Smartwatch 47mm, 1.5''AMOLED Sapphire Glass, Dualband-GPS | Offline-Karten, 21 Tage Akkulaufzeit, 180+ Sportmodi, HYROX & Golfmodus, Herzfrequ",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/378f8e0574674346?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:18:54+02:00"
-    },
-    {
-      "id": 250221,
-      "name": "Superfit Jungen Husky1 Gore-tex 1-006045 Stiefel, Blau Hellblau 8010, 22 EU",
-      "category": "mode",
-      "price": 44.25,
-      "priceBefore": 69.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31KJ3a7wwdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f5a2669ff8a255fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:17:29+02:00"
-    },
-    {
-      "id": 311733,
-      "name": "Android Tablet 10 Zoll Gemini AI, 30GB RAM+128GB ROM(2TB TF), 1280*800 HD Display, Octa Core Gaming Tablets, 8000mAh, 5G/2.4G WLAN, Widevine L1, 5+8MP/GMS, Tabl",
-      "category": "elektronik",
-      "price": 119.99,
-      "priceBefore": 249.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/51IUZ5OBMzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2833c84592547bad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:16:44+02:00"
-    },
-    {
-      "id": 311155,
-      "name": "adidas Men's Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts 3 Assorted919_4Am015 L",
-      "category": "mode",
-      "price": 15.35,
-      "priceBefore": 24.81,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31Ap+H20HOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be0fdbb51d04ec86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:16:39+02:00"
-    },
-    {
-      "id": 311731,
-      "name": "Amazon Essentials Damen Regular-Fit-T-Shirt 3/4-Ärmeln V-Ausschnitt, Weiß, M",
-      "category": "mode",
-      "price": 4.67,
-      "priceBefore": 7.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41YGVy6kGLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a30d7d0bc447b965?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:15:54+02:00"
-    },
-    {
-      "id": 311730,
-      "name": "Power Finder 4G Langzeit GPS Tracker für Fahrzeuge, inkl Magnet-Befestigung | Ortung für Oldtimer - bis zu 90 Tage ohne Aufladen - Standortverlauf - Sicherer Be",
-      "category": "elektronik",
-      "price": 48.99,
-      "priceBefore": 99.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51Y0lOFFpnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2ebbe7205b9234e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:12:49+02:00"
-    },
-    {
-      "id": 311729,
-      "name": "Blink Outdoor 2K+ Kamera, 4er-Pack mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, ",
-      "category": "elektronik",
-      "price": 107.99,
-      "priceBefore": 379.98,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/115X9r20FaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0688faf77042a258?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:12:14+02:00"
-    },
-    {
-      "id": 238660,
-      "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
-      "category": "spielzeug",
-      "price": 20.79,
-      "priceBefore": 32.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51vZLmsEGPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:12:09+02:00"
-    },
-    {
-      "id": 311727,
-      "name": "Pokémon PKW4937 Fukano Battle Spinner Pack | Battle Spinner mit Superball-Launcher",
-      "category": "spielzeug",
-      "price": 15.9,
-      "priceBefore": 23.13,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51ti8hF3MTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d3c35ba69f66332?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:12:04+02:00"
     }
   ]
 }
