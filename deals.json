@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T11:38:24.153641+00:00",
+  "updated_at": "2026-12-27T11:40:39.640310+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 301999,
+      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:39:54+02:00"
+    },
     {
       "id": 311673,
       "name": "Gresonic 400er LED 10m+10m Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß Blink-Modi Dim",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:34:39+02:00"
-    },
-    {
-      "id": 311554,
-      "name": "TaroKitc 1200ml Weihnachts-Thermobecher mit Griff und Strohhalm, Dreiwandige Vakuumisolierung Weihnachts Trinkflasche, Passend für Auto-Getränkehalter, Auslaufs",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 20.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/51kgilYgTKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c474736ada306ad3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:33:14+02:00"
     }
   ]
 }
