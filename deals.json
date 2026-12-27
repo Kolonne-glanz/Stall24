@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T05:16:22.168719+00:00",
+  "updated_at": "2026-12-27T05:18:23.358639+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292586,
+      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 79.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/efed7647a71add88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:18:14+02:00"
+    },
+    {
+      "id": 311047,
+      "name": "i-Clyner Akku Staubsauger Kabellos 50 KPa/60 Min,Kabelloser Akkusauger mit Anti-Tangle-Bürste & LED-Display,Selbststehend,Wandladestation, für Tierhaare,Teppich",
+      "category": "haushalt",
+      "price": 89.98,
+      "priceBefore": 209.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41tS95Gp0ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfcecc5e37bbdcf7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:17:34+02:00"
+    },
+    {
+      "id": 299472,
+      "name": "Velway Buffettisch Gartentisch Klappbar 180x75cm Wetterfest Klapptisch | Schneller Einsatz, Kunststoff, Stabil Tisch mit Tragegriff, 6-8 Personen, Garten Terras",
+      "category": "haushalt",
+      "price": 37.99,
+      "priceBefore": 59.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41DWwMuPZxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d49751835c4ef2a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:17:14+02:00"
+    },
     {
       "id": 311045,
       "name": "alfi SKYLINE Isolierkanne 1,00 l, 12 h heiß, rosewood mat | 24h kalt, Hartglaseinsatz, Edelstahlkörper, Thermoskanne für Kaffee & Tee, Drucktaste für Einhandbed",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/452bd5faab91bcf2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:43:49+02:00"
-    },
-    {
-      "id": 310927,
-      "name": "YAAMOO Gummistiefel Kinder Gefüttert aus Naturkautschuk, Gefütterte Regenstiefel Wasserdicht & Rutschfest, Kinder Gummistiefel mit Dinosaurier-Motiv für Jungen ",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 34.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31zftzoxY1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c70f013461ae4b20?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:43:19+02:00"
-    },
-    {
-      "id": 310928,
-      "name": "RockDove Damen Hausschuhe Memory Foam, 39 EU, Castaño | Mokassin-Design, Warm gefüttert, Vegan, Gummi-Laufsohle, Pantoffeln für Damen, Ideal für Haus und Büro",
-      "category": "mode",
-      "price": 19.54,
-      "priceBefore": 29.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/413HARg2VuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/05dd55b6a2b206d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:43:19+02:00"
-    },
-    {
-      "id": 310926,
-      "name": "Bulova Super Seville 98B462 Herren Quarzuhr, Blau/Mehrfarbig 37 mm | Edelstahlgehäuse, Edelstahlarmband, wasserdicht bis 3 bar, Datumsanzeige",
-      "category": "mode",
-      "price": 453.0,
-      "priceBefore": 699.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41ubVViCdhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d83cbe819f5f8245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:42:54+02:00"
     }
   ]
 }
