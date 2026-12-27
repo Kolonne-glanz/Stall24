@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T07:06:24.165733+00:00",
+  "updated_at": "2026-12-27T07:08:20.434214+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311141,
+      "name": "JACK & JONES Jcobasic Softshell Hood Noos Pls - Plus Size",
+      "category": "mode",
+      "price": 34.9,
+      "priceBefore": 69.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31u4virnPJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bdb85dcfdabbf660?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:07:39+02:00"
+    },
+    {
+      "id": 13224,
+      "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Frauen, Auto Zubehör Innenraum Organizer Camp",
+      "category": "elektronik",
+      "price": 15.33,
+      "priceBefore": 23.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41sBM8KA+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41513ff05fb0ff78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:07:34+02:00"
+    },
+    {
+      "id": 136486,
+      "name": "Topfinel Kissenbezug 40x40 creme Kordsamt 2er Set gestreiftes Muster Kissenbezüge Kissenhülle Dekokissen Sofakissen Couchkissen Dekokissen Zierkissenbezug Deko ",
+      "category": "haushalt",
+      "price": 7.58,
+      "priceBefore": 12.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/51CcCH+ZhAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ea19ce6127747a8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:06:54+02:00"
+    },
     {
       "id": 311138,
       "name": "Ribcage Flare H2'26 Belindas Light",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/8ae817ceb4335eb8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T05:24:04+02:00"
-    },
-    {
-      "id": 154851,
-      "name": "TeQsli 9-Zonen Taschenfederkernmatratze 90x200 cm H3, Öko-Tex & CertiPUR | 25 cm Höhe, Orthopädische & ergonomische Matratze, Gel Memory Schaum, Lindert Druck &",
-      "category": "haushalt",
-      "price": 89.99,
-      "priceBefore": 109.99,
-      "discount": 18,
-      "image": "https://m.media-amazon.com/images/I/413PRIpuL4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/76d7f556070e7665?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:21:04+02:00"
-    },
-    {
-      "id": 302720,
-      "name": "Dr. Oetker Vitalis Weniger süß Knusper Pur Knuspermüsli - 5er Pack je 600g | Knusper Müsli mit Vollkorn-Haferflocken, Honig und Weizenkeimen, 30% weniger Zucker",
-      "category": "lebensmittel",
-      "price": 15.0,
-      "priceBefore": 19.95,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41P14LcTmSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4f5bcb7bde56572?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:13:09+02:00"
-    },
-    {
-      "id": 214212,
-      "name": "ECOVACS X11S OMNICYCLONE Saugroboter mit Wischfunktion, 30,000 Pa | ausfahrbarer Wischmopp, Ultraschnelles Laden,xmaximale Kletterhöhe 4 cm, PureCyclone 2.0 Aut",
-      "category": "haushalt",
-      "price": 599.0,
-      "priceBefore": 999.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/416rCzNyCeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e26646cf2c8ed4a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:10:39+02:00"
     }
   ]
 }
