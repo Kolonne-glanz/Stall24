@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:06:20.372993+00:00",
+  "updated_at": "2026-12-27T04:08:23.321832+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311017,
+      "name": "BenQ MOBIUZ EX271QZ 27 Zoll Gaming Monitor, QD-OLED der 3. Generation, 500Hz, 0,03 ms, HDMI 2.1, USB-C, VESA DisplayHDR True Black 500, MOBIUZ-Farboptimierung, ",
+      "category": "elektronik",
+      "price": 676.97,
+      "priceBefore": 899.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41x+hoQSckL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3449535f0fdae4e4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:08:19+02:00"
+    },
     {
       "id": 311016,
       "name": "KRÜGER Chai Latte Weiße Schokolade & Pistazie, 250g (10x 25g Sachets) | Instant-Pulver für Teegetränk | aromatisiert mit Pistazien-Aroma",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/470c8f8595d6af50?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:57:09+02:00"
-    },
-    {
-      "id": 310897,
-      "name": "PowerWerk 3mm Edelstahl Mähroboter Spikes für Modell Worx S/M Traktionsverbesserung für Roboter-Rasenmäher Edelstahlschrauben Zubehör Off-Wheel-Räder, Silber",
-      "category": "garten",
-      "price": 18.31,
-      "priceBefore": 24.9,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41F+BdaqwAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac20ab95feeb2ef3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:54:14+02:00"
     }
   ]
 }
