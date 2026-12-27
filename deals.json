@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T10:02:21.948755+00:00",
+  "updated_at": "2026-12-27T10:04:23.090790+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 272829,
+      "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
+      "category": "haushalt",
+      "price": 125.0,
+      "priceBefore": 189.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41D0OHQQNvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9e46c768ed91f9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:03:49+02:00"
+    },
+    {
+      "id": 300481,
+      "name": "Protect Shield Box passend für alle Pokemon 36 Booster Displays - Storage Box bietet eine sichere Lagerung der Produkte",
+      "category": "haushalt",
+      "price": 18.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NzDn9upcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ee041e2b66158fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:03:49+02:00"
+    },
+    {
+      "id": 311485,
+      "name": "Milka Mini Cookies, 110 g (8er-Pack) | Alpenmilch-Schokoladenkekse mit zarten Schokoladenstückchen",
+      "category": "lebensmittel",
+      "price": 14.66,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41zB14I90CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38f36594958d06b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:03:04+02:00"
+    },
     {
       "id": 311484,
       "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:08:19+02:00"
-    },
-    {
-      "id": 311367,
-      "name": "Hama TV Wandhalterung, starr, extra flach, 32-65 Zoll, bis 30kg | TV Wandhalterung schwarz, VESA 50x50 bis VESA 400x400, mit Fischer-Dübeln",
-      "category": "elektronik",
-      "price": 15.99,
-      "priceBefore": 23.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/314FUEPSUgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f657002ed0f9360?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:08:14+02:00"
-    },
-    {
-      "id": 125510,
-      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 15.99,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:06:54+02:00"
-    },
-    {
-      "id": 303923,
-      "name": "Landwirtschafts-Simulator 25,1 PS5-Blu-ray Disc (Highlands Fishing Edition): Für PlayStation 5",
-      "category": "medien",
-      "price": 32.99,
-      "priceBefore": 64.99,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/51FBAnR9VWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/feab80111dbac302?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:05:19+02:00"
     }
   ]
 }
