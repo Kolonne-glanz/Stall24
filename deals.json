@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T03:26:21.675849+00:00",
+  "updated_at": "2026-12-27T03:28:22.942807+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311002,
+      "name": "Cecotec Akkuschrauber mit 2 Akkus 16V und 2000mAh PowerForce 1620 Easy Hand. 2 Geschwindigkeitsstufen bis 1500 U/min, Drehmoment von 38Nm, einstellbar in 25+1 S",
+      "category": "werkzeug",
+      "price": 25.71,
+      "priceBefore": 32.22,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41gPfW33j+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5653da856f071d6f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:26:49+02:00"
+    },
+    {
+      "id": 311001,
+      "name": "MARCO TOZZI Damen Stiefeletten mit Lederanteil Blockabsatz, Schwarz (Black), 41 EU",
+      "category": "mode",
+      "price": 31.54,
+      "priceBefore": 79.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/31vAtjzqM-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/89ce3ddf26b37ccc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:26:44+02:00"
+    },
+    {
+      "id": 74834,
+      "name": "Samsung SSD 990, Interne M.2 NVMe SSD Festplatte, 2TB, PCIe 4.0 x4 | Datenspeicher, NVMe 2.0, Bis zu 7.250/6.450 MB/s Lese-/Schreibgeschwindigkeit, Für Arbeit, ",
+      "category": "elektronik",
+      "price": 391.85,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31YO67hrAiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:26:34+02:00"
+    },
+    {
+      "id": 292460,
+      "name": "Samsung 990 EVO NVMe M.2 SSD 2 TB, PCIe 4.0 x4 / PCIe 5.0 x2, NVMe 2.0 (2280), 5.000 MB/s Lesen, 3.200 MB/s Schreiben, Interne SSD für Gaming und Grafikbearbeit",
+      "category": "elektronik",
+      "price": 319.37,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31ZaloLv5FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55cc8099bad4039b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:26:24+02:00"
+    },
     {
       "id": 190367,
       "name": "LEGO DC Batman vs. Superman: Batmobil 76331 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Superhelden Modellbau mit Minifigur, goldene Münze, Modellauto, Geschenk,",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/3fcab9808919e436?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:43:24+02:00"
-    },
-    {
-      "id": 310883,
-      "name": "ECCO Damen OFFROAD YUCATAN Schwarz/Mole 39 | ECCO FLUIDFORM™ Technologie für langanhaltende Dämpfung und Flexibilität",
-      "category": "mode",
-      "price": 76.26,
-      "priceBefore": 120.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41cXIMyF8yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb53182aef33c2c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:43:24+02:00"
-    },
-    {
-      "id": 310881,
-      "name": "FREEHILL Heizweste Herren - arbeitstauglich bis -30°C, Schwarz XL | 6 Heizzonen, 2-Zonen-Regelung, 13h+ Laufzeit, Überhitzungsschutz, winddicht",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 109.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31dk3uqGW9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3fb28ccb340fed5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:43:04+02:00"
-    },
-    {
-      "id": 209956,
-      "name": "Rowenta Premiss 2.0, Personenwaage, gut ablesbar, BS1803 | Hohe Tragkraft, Automatisches Ein- und Ausschalten, Flaches Format für platzsparende Aufbewahrung, Fa",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31Oc2XA2DBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/047fffae54299c79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:42:54+02:00"
-    },
-    {
-      "id": 278380,
-      "name": "LEGO Liebesbote Tweety 40824 | Bausatz ab 12 Jahren, Modellbau zu Looney Tunes mit Zubehör, Blumenstrauß, Amor-Bogen & Wolkenständer, Geschenk, 412 Teile",
-      "category": "spielzeug",
-      "price": 17.49,
-      "priceBefore": 34.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/413m7IIUJZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8ae7d7605702e52?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:42:24+02:00"
     }
   ]
 }
