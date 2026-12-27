@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T14:52:23.750960+00:00",
+  "updated_at": "2026-12-27T14:54:42.685404+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 286334,
+      "name": "Zwillingsherz 100% Kaschmir Umschlag-Mütze mit Herz-Patch – Strickmütze – Hochwertige Wintermütze One Size – Weiche & warme Beanie für Damen – Premium Qualität ",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 74.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41BU1TU3x8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fad624504ed5061f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:52:44+02:00"
+    },
     {
       "id": 311347,
       "name": "WLAN Verstärker, 300Mbit/s WLAN Repeater, 4 Antennen WiFi Range Extender WiFi Booster mit Repeater/Router/Access Point Modus",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/b57fa23cfbab67e8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:54:09+02:00"
-    },
-    {
-      "id": 179523,
-      "name": "nutella biscuits - knuspriger Keks mit cremigem nutella Herz, 304 g | Als Adventskalender-Füllung, knuspriger Keks mit einem cremigen Herz aus nutella Haselnuss",
-      "category": "lebensmittel",
-      "price": 2.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/410DuZ+V1jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b84d775619f05b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:54:04+02:00"
     }
   ]
 }
