@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T18:20:37.929618+00:00",
+  "updated_at": "2026-12-27T18:22:22.076843+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312370,
+      "name": "HIXZAP Z9Pro Fensterputzrobote mit 4 Sprühdüsen - Automatischer (Weiß) | Fensterputzroboter 3200Pa Stark Saugkraft,6 Reinigungsmodi mit intelligenter Wegplanung",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 159.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/414xfka0cjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a2834fd8af8916a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:14+02:00"
+    },
+    {
+      "id": 304095,
+      "name": "Motul 100950 DOT 5.1 Brake Fluid 0,5L",
+      "category": "auto",
+      "price": 10.24,
+      "priceBefore": 13.2,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31MsUwaGjgS._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc61d2b28aa89145?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:21:34+02:00"
+    },
+    {
+      "id": 312368,
+      "name": "PureCozy Teppich Wohnzimmer 160x230cm Grau Kurzflor Weich Waschbarer rutschfest Fellteppich Flauschiger Teppiche Kinderzimmer Bettvorleger Schlafzimmer Carpet",
+      "category": "haushalt",
+      "price": 26.4,
+      "priceBefore": 39.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/51h+AnEWcKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91942eae75b81cf2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:21:09+02:00"
+    },
+    {
+      "id": 93,
+      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:21:04+02:00"
+    },
+    {
+      "id": 146878,
+      "name": "Fossil Damenuhr Carlie Mini, Quarzwerk, 28mm Rose Gold Edelstahlgehäuse mit Lederarmband, ES4699",
+      "category": "mode",
+      "price": 70.99,
+      "priceBefore": 109.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31yDYOYC9tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/74fe880012d5a02d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:59+02:00"
+    },
+    {
+      "id": 284875,
+      "name": "Seeberger Mikrowellen-Popcorn karamell mit Sonnenblumenöl (24 x 90 g)",
+      "category": "lebensmittel",
+      "price": 21.23,
+      "priceBefore": 28.56,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51u82e8MZZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1edca22426f48e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:59+02:00"
+    },
+    {
+      "id": 312366,
+      "name": "sockenkauf24 Diabetikersocken ohne Gummi & ohne Naht 97% Baumwolle (6 Paar) Diabetiker Socken mit Komfortbund für Damen & Herren 39606 WP (Schwarz 35-38)",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 24.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41PtxiavsCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0447d451517029da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:59+02:00"
+    },
+    {
+      "id": 312363,
+      "name": "Amazon Echo Dot Max (neueste Generation) + OSRAM Alexa-Steckdose",
+      "category": "elektronik",
+      "price": 74.41,
+      "priceBefore": 147.98,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31nMyuSJPLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9daf7c78cea0a457?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:20:49+02:00"
+    },
     {
       "id": 86126,
       "name": "deuter Schmusebär Kinderrucksack (8 L)",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/9b1e18c4634e15dd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:21:19+02:00"
-    },
-    {
-      "id": 305850,
-      "name": "Skechers Herren Slade Caster Slip-InTurnschuhe, Black Knitted Mesh / Synthetic, 47.5 EU",
-      "category": "mode",
-      "price": 48.31,
-      "priceBefore": 84.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41SBTUPNZtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9ac3972134d180e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:21:14+02:00"
-    },
-    {
-      "id": 622,
-      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
-      "category": "elektronik",
-      "price": 198.0,
-      "priceBefore": 249.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:20:24+02:00"
-    },
-    {
-      "id": 312248,
-      "name": "PURITO SEOUL Wonder Releaf Centella Daily Sun Lotion SPF50+ PA++++ (60 ml)",
-      "category": "drogerie",
-      "price": 10.32,
-      "priceBefore": 19.93,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31RYsu8JtGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aee7f6bdc3ccd536?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:20:04+02:00"
-    },
-    {
-      "id": 310432,
-      "name": "Ravensburger Kinderspiel Bluey Memory - Spiele-Klassiker ab 3 Jahre | Spiel für 2-8 Spieler, 32 Karten-Paare, Merkspiel für Bluey Fans, Geschenk für Jungen und ",
-      "category": "spielzeug",
-      "price": 11.37,
-      "priceBefore": 17.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51psImDaq2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ef7be722f11f5c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:18:54+02:00"
-    },
-    {
-      "id": 201832,
-      "name": "NAME IT Boy Jeans Slim Fit Sweat | Jeans",
-      "category": "mode",
-      "price": 17.1,
-      "priceBefore": 29.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41UAyS4o2GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a8aea07072f6530?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:17:29+02:00"
-    },
-    {
-      "id": 280924,
-      "name": "Toviluna bürostuhl ergonomisch mit 6D Armlehnen Lordosenstütze",
-      "category": "haushalt",
-      "price": 165.99,
-      "priceBefore": 259.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31FJdIQhvhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b875b8a279d1a41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:17:19+02:00"
-    },
-    {
-      "id": 79206,
-      "name": "Levoit Luftbefeuchter Schlafzimmer, Nachtlicht, Aroma Diffusor, Warmweiß | Kaltnebel, Top-Fill Humidifier, oberer Befüllung, Auto Shut-off, Raumbefeuchter für B",
-      "category": "haushalt",
-      "price": 35.99,
-      "priceBefore": 60.29,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41ibjMA7uuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc357100c002f650?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:16:39+02:00"
-    },
-    {
-      "id": 312243,
-      "name": "Reis RLCJPAWA Schutzhandschuhe, Beige-Helle Farbe, 10 Größe, 12 Stück",
-      "category": "elektronik",
-      "price": 6.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51561bEoFBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c314df755b476669?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:15:44+02:00"
     }
   ]
 }
