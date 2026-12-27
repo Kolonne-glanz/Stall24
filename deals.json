@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T05:20:45.866025+00:00",
+  "updated_at": "2026-12-27T05:22:21.433860+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295894,
+      "name": "Tommy Jeans Men Jeans Scanton Slim JeansDM0DM23655 Denim (Denim Dark), 32W / 34L",
+      "category": "mode",
+      "price": 21.83,
+      "priceBefore": 29.93,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41hskEwzjgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/035abc55a6970f4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:21:59+02:00"
+    },
+    {
+      "id": 311052,
+      "name": "GEOX Junior Boy J FLEXYPER PLUS BOY ANKLE BOOTS BLACK/MILITARY 31_EU",
+      "category": "mode",
+      "price": 40.53,
+      "priceBefore": 59.43,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/415JIynznvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aac7701771f0201f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:21:19+02:00"
+    },
+    {
+      "id": 311051,
+      "name": "TrendiMax Damen Langarmshirt Rundhals Stretch Pullover Langarm Oberteile Hemd Tshirts Casual Basic Tops, Dunkelkaffee, S",
+      "category": "mode",
+      "price": 12.21,
+      "priceBefore": 14.36,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41htvDPEAwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59c8ea635968c1bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:21:09+02:00"
+    },
     {
       "id": 310091,
       "name": "SHEBA Selection Portionsbeutel Lachs in Sauce 28 x 85g",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/18411df795806768?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:56:39+02:00"
-    },
-    {
-      "id": 310933,
-      "name": "upHere ARGB Grafikkarten Halter GPU Aerospace 5V 3Pin Aluminium Grafikkarten Halterung（GH03ARGB）",
-      "category": "elektronik",
-      "price": 15.99,
-      "priceBefore": 180.14,
-      "discount": 91,
-      "image": "https://m.media-amazon.com/images/I/31NyYEEjhmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb4ccf0f2f32eb5e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:54:54+02:00"
-    },
-    {
-      "id": 304922,
-      "name": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 PC Memory | 288-Pin UDIMM DRAM Desktop Arbeitsspeicher, unterstützt Intel XMP 3.0/AMD EXPO, CL38-48-48-",
-      "category": "elektronik",
-      "price": 569.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31nipi3H5JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/63fef392db5d6bae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:48:19+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:47:24+02:00"
     }
   ]
 }
