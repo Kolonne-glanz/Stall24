@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T00:20:39.475067+00:00",
+  "updated_at": "2026-12-27T00:22:22.430013+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310917,
+      "name": "RYOBI HEPA Ersatzfilter für RSV18 / RSV18X-0 / RSV18BL - RAVACHF",
+      "category": "werkzeug",
+      "price": 11.75,
+      "priceBefore": 19.98,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41noE-nHq5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c12a5e166aa29e56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:21:04+02:00"
+    },
     {
       "id": 310916,
       "name": "Calvin Klein Herren Runner Sneaker Retro Lace zum Schnüren, Mehrfarbig (Taupe Smog/White/Adrenaline Rush), 43",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/5ff0e6504d9cb634?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:56:24+02:00"
-    },
-    {
-      "id": 4189,
-      "name": "Soundcore by Anker Boom 2 Outdoor-Lautsprecher, 80W, Subwoofer, BassUp 2.0 | 24h Akku, IPX7 Wasserdicht & Schwimmt, LED-Licht, EQ, BT 6.0, Mobiler Bluetooth-Spe",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 129.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/516jbfiIV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c418214fa75ceb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:56:14+02:00"
     }
   ]
 }
