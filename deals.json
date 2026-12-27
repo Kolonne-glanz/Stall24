@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T10:08:25.246291+00:00",
+  "updated_at": "2026-12-27T10:10:37.853556+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 24101,
+      "name": "Mattel Games UNO Flex Kartenspiel, ab 7 Jahren, 2–10 Spieler | Klassisches Spielprinzip, spezielle Flex-Karten sorgen für Abwechslung, für Kinder, Jugendliche u",
+      "category": "spielzeug",
+      "price": 5.99,
+      "priceBefore": 12.99,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/416lKzzrwuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/94e22466bd9b5f7d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:10:34+02:00"
+    },
+    {
+      "id": 182996,
+      "name": "Peasur Warmweiß Solarlampen für außen mit bewegungsmelder [3 Stück], 168 Led Strahler mit Bewegungsmelder Außen 3 Modi, IP65 Wasserdichte Bewegungsmelder Aussen",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 26.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41RTDp9MLcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba72f5f150dd3822?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:09:54+02:00"
+    },
+    {
+      "id": 305022,
+      "name": "South to East 2 Stück Außen Wasserhahn Frostsicher Abdeckung Schwarz | 22×16CM Verdickte Wasserhahn Abdeckung, Kältebeständige Thermoschutz Frostschutz, Gartenw",
+      "category": "werkzeug",
+      "price": 5.0,
+      "priceBefore": 9.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/419FkUgg1KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e7a24b30c78a7e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:09:14+02:00"
+    },
+    {
+      "id": 303407,
+      "name": "Amazon Echo Show 5 (neueste Generation), Anthrazit | Kompakter smarter Touchscreen, Klarer Klang, Videoanrufe, Smart-Home-Steuerung, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 64.99,
+      "priceBefore": 119.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31UG1+yJQUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47c2213bcfce27ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:09:04+02:00"
+    },
+    {
+      "id": 183795,
+      "name": "INKEE PAW PATROL Badebombe Kinder mit Überraschung - 80g Badekugel | Pflegender Badezusatz mit Cola Duft & Mandelöl, 1 von 6 Stempeln, Dermatest Sehr Gut, ohne ",
+      "category": "drogerie",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51E3rrH4ccL._SL500_.jpg",
+      "url": "https://s.pirat.deals/25f0452a8d000347?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:09:04+02:00"
+    },
+    {
+      "id": 311493,
+      "name": "HDMI 2.1 Kabel 8K 2m, Ultra High Speed HDMI Kabel 48Gbps, 8K@60Hz 4K@120Hz Gaming HDMI Kabel mit HDR10, eARC, VRR, ALLM und HDCP 2.3 für PS5 PS4 Xbox TV Monitor",
+      "category": "elektronik",
+      "price": 8.99,
+      "priceBefore": 54.93,
+      "discount": 84,
+      "image": "https://m.media-amazon.com/images/I/51pd-ddh1-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/80a507389647199f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:08:39+02:00"
+    },
     {
       "id": 311492,
       "name": "Lichterkette Außen, 14M 360er LED Lichterkette Eisregen Außen mit Timer, Weihnachtsbeleuchtung Außen, Lichterkette Außen Strom Wasserdicht mit 8 Modi Memory-Fun",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/152db4ea16bb8631?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:12:54+02:00"
-    },
-    {
-      "id": 270955,
-      "name": "Miracase für iPhone 17 Hülle mit Magsafe TOP MIL, Schwarz | [TOP Militärschutz & Magnetkraft] Stoßfest Kratzfest mit Samtiger Haptik Extrem Langlebig Handyhülle",
-      "category": "elektronik",
-      "price": 16.95,
-      "priceBefore": 19.98,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41PyykFU6+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3973e1d24008a1d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:11:29+02:00"
-    },
-    {
-      "id": 311377,
-      "name": "Lego 30710 Technic Kompaktlader, Baustelle, bewegliche Schaufel",
-      "category": "spielzeug",
-      "price": 4.65,
-      "priceBefore": 7.25,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/4130d4yBOkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aef1495f66a20bbb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:11:19+02:00"
-    },
-    {
-      "id": 311179,
-      "name": "PAW PATROL: Der Dino Film Dino Abenteuer Figuren 6er-Pack, ab 3 Jahre | Set aus Ryder, Dino Timmy, Rex, Marshall, Chase, Skye | Bewegliche Arme, Beine, Köpfe | ",
-      "category": "spielzeug",
-      "price": 13.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/4142Z1T1HeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:11:19+02:00"
-    },
-    {
-      "id": 59710,
-      "name": "Musikbox Bluetooth Groß mit 2 Mikrofonen, tragbarer 3-in-1 Bluetooth Lautsprecher, Partybox Bluetooth mit Licht, Party-Lautsprecher Outdoor Indoor, Außen-Lautsp",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41po3nxSFJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad3270dc15135136?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:10:44+02:00"
-    },
-    {
-      "id": 311374,
-      "name": "Gritin Leselampe Buch Klemme, Aufladbare Buchlampe Augenschonend Leselicht | 3 Farbtemperaturen & Stufenlos Dimmbar, Winkel Eintsellbar Klemmleuchte für Buchlie",
-      "category": "haushalt",
-      "price": 5.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41gcCF3o70L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5177f7500f3bb427?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:09:54+02:00"
-    },
-    {
-      "id": 199493,
-      "name": "PUMA Herren Ess Logo Tee T-Shirt, Puma Black Fl, L",
-      "category": "sonstiges",
-      "price": 14.95,
-      "priceBefore": 24.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/311FWxoDeiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1de4ae806137f9fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:09:44+02:00"
     }
   ]
 }
