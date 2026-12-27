@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T13:52:24.774971+00:00",
+  "updated_at": "2026-12-27T13:54:22.163384+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311863,
+      "name": "Weihnachtskissenbezüge 50x50cm 2er Set Bauernhaus Weihnachtsdeko Sofa | Kurzplüsch-Polyester, verdeckter Reißverschluss, einseitiger Druck für Couch, Heim Weihn",
+      "category": "haushalt",
+      "price": 3.59,
+      "priceBefore": 16.99,
+      "discount": 79,
+      "image": "https://m.media-amazon.com/images/I/519hO0SmhrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b57fa23cfbab67e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:54:09+02:00"
+    },
+    {
+      "id": 179523,
+      "name": "nutella biscuits - knuspriger Keks mit cremigem nutella Herz, 304 g | Als Adventskalender-Füllung, knuspriger Keks mit einem cremigen Herz aus nutella Haselnuss",
+      "category": "lebensmittel",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/410DuZ+V1jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b84d775619f05b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:54:04+02:00"
+    },
+    {
+      "id": 311861,
+      "name": "Braun Rasierer Herren Elektrisch Series 9 PRO+, 9617psi, Silber | Elektrorasierer, Trimmer mit 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. Reiseetui, Lade",
+      "category": "drogerie",
+      "price": 273.99,
+      "priceBefore": 351.46,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41VLSU8zFfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d8c6129559666c53?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:53:54+02:00"
+    },
+    {
+      "id": 302894,
+      "name": "Fussmassagegerät, 3-in-1 Fußmassagegerät für Schmerzlinderung & Durchblutung, Wiederaufladbar Knöchel & Ferse Massage 2er Pack mit Wärme, Anthrazit,Universelle ",
+      "category": "drogerie",
+      "price": 4.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41zGGkxahVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/84896f1acbebce7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:53:34+02:00"
+    },
+    {
+      "id": 5466,
+      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
+      "category": "elektronik",
+      "price": 9.33,
+      "priceBefore": 10.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:52:39+02:00"
+    },
+    {
+      "id": 311256,
+      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
+      "category": "garten",
+      "price": 24.99,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:52:34+02:00"
+    },
     {
       "id": 62600,
       "name": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 52-B1200si, Blau | Kabelloser Elektrorasierer, Trimmer mit 50 Min. Akku, Wasserdicht, Made in Germany,",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/8117e45af9f2c49a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:23:24+02:00"
-    },
-    {
-      "id": 311743,
-      "name": "Bodyprotect leichte Daunendecke, Sommerdecke 100% neuen Daunen (60%) & Federn (40%), Kassettendecke, Bettdecke 100% Baumwolle (Daunenbatist), Downpass, Nomite, ",
-      "category": "haushalt",
-      "price": 42.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21kUN2vge7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/db01403b93c63619?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:23:19+02:00"
-    },
-    {
-      "id": 311742,
-      "name": "DOWNFOCUS Daunendecke 200x200cm Daunen Bettdecke - Warm Winterdecke 90% Daunen und 10% Federn Füllung, Federbettdecke with Öko-Tex, RDS, Waschbar Steppdecke Wei",
-      "category": "haushalt",
-      "price": 85.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41+oScXS2ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32299fdc054eab69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:22:19+02:00"
-    },
-    {
-      "id": 311147,
-      "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
-      "category": "haushalt",
-      "price": 115.98,
-      "priceBefore": 189.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41m9scGrw1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9777c31809a7eca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:21:49+02:00"
-    },
-    {
-      "id": 311740,
-      "name": "Calvin Klein Herren Casual Rollschnalle 40 mm LV04D7098G Gürtel, Braun (CK Kastanienbraun/Antiksilber), 95",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 49.9,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41WqqY+tG5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/055e687f0d62b8c1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:21:19+02:00"
-    },
-    {
-      "id": 38277,
-      "name": "BOSS TShirtRN 3P Classic 10267939 0",
-      "category": "mode",
-      "price": 22.47,
-      "priceBefore": 44.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21QY4CkX67L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a536697730502974?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:20:29+02:00"
-    },
-    {
-      "id": 228296,
-      "name": "Prophete URBANICER 3.0 Urban Kompakt-E-Bike 20\", Grün | AEG 250W Mittelmotor,70 Nm, 110 km Reichweite, 7-Gang, Hydraulische Scheibenbremsen, Prophete LED-Beleuc",
-      "category": "sonstiges",
-      "price": 0.0,
-      "priceBefore": 0.0,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/31JlHy53ilL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d15d3b509cbfc61e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:20:29+02:00"
     }
   ]
 }
