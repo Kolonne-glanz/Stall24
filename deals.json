@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T00:54:21.184757+00:00",
+  "updated_at": "2026-12-27T00:56:22.872339+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310933,
+      "name": "upHere ARGB Grafikkarten Halter GPU Aerospace 5V 3Pin Aluminium Grafikkarten Halterung（GH03ARGB）",
+      "category": "elektronik",
+      "price": 15.99,
+      "priceBefore": 180.14,
+      "discount": 91,
+      "image": "https://m.media-amazon.com/images/I/31NyYEEjhmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb4ccf0f2f32eb5e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:54:54+02:00"
+    },
     {
       "id": 304922,
       "name": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 PC Memory | 288-Pin UDIMM DRAM Desktop Arbeitsspeicher, unterstützt Intel XMP 3.0/AMD EXPO, CL38-48-48-",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/41deb076fad947cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:06:49+02:00"
-    },
-    {
-      "id": 253122,
-      "name": "JAKO Polyesterjacke One Kinder, schwarz, 152 | Recyceltes Material, Stehkragen, Durchgehender Reißverschluss, Seitentaschen, Rippbündchen, Brustlogo, Schulterde",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 34.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31RLk8mValL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32468c4e70ee3b6a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:06:14+02:00"
     }
   ]
 }
