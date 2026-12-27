@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T23:32:24.056709+00:00",
+  "updated_at": "2026-12-27T23:34:20.892985+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312800,
+      "name": "BRIMAX 15m LED Lichterkette Außen mit 15+1x S14 2W 2700K Warmweiß | AC 220-240V, IP44 Wasserdicht, für Garten Party Hochzeit Camping Balkon Outdoor",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51LofT+XymL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c27fa470109c6063?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:33:59+02:00"
+    },
+    {
+      "id": 312799,
+      "name": "COOLIFE 2-TLG Kofferset, L+XL, leicht Reisekoffer mit TSA, ABS-Hartschale | 3 cm erweiterbar(nur XL), leise 360° Rollen, Teleskopgriff, YKK-Reißverschlüsse, sto",
+      "category": "mode",
+      "price": 97.97,
+      "priceBefore": 124.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41ohnzbHZvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8b887c8d2005519?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:33:44+02:00"
+    },
+    {
+      "id": 312798,
+      "name": "vighep Aussenlampe mit Bewegungsmelder-10000 mAh Akku Außenlampe mit Fernbedienung, 3 Modi/3000-6500K/Dimmbar, IP65 Wasserdichte LED Wandleuchte für Haustür,Gar",
+      "category": "haushalt",
+      "price": 30.98,
+      "priceBefore": 39.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/419ngKxmNSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d909b061a3523eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:33:24+02:00"
+    },
+    {
+      "id": 312797,
+      "name": "MAMMOTION YUKA Mini 500 Mähroboter ohne Begrenzungskabel | Empf. 500 m², NetRTK+Vision Rasenmäher Roboter, KI Smarte Hindernisvermeidung Rasenroboter, App-Steue",
+      "category": "garten",
+      "price": 549.0,
+      "priceBefore": 999.0,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/311ov1dadGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db689adf1ed2dd60?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:32:44+02:00"
+    },
+    {
+      "id": 294008,
+      "name": "MAXSUN NVIDIA GeForce GT 710 2GB Silent Grafikkarte (Passiv 0dB Kühlung, Low Profile DVI, VGA, HDMI)",
+      "category": "elektronik",
+      "price": 73.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41+kiWJSuiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/20593fb703298c3c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:32:34+02:00"
+    },
+    {
+      "id": 124648,
+      "name": "Gritin Schlafmaske für Seitenschläfer Damen & Herren 3D Bequem Schlafbrille | Hautfreundlich Lichtblockierend, Ergonomische Augenmaske mit Verstellbar Gummiband",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31Q0-JN-V4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ec9291dfef0ca43f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:32:29+02:00"
+    },
     {
       "id": 312794,
       "name": "Rieker Herren 11359 Slipper Blau 40",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/caee78364beb0d7e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:00:54+02:00"
-    },
-    {
-      "id": 312680,
-      "name": "Multifunktionaler Kochlöffel 304 Edelstahl, 5-in-1 Löffel für das Schöpfen, Mahlen, Filtern, Pressen und Öffnen von Flaschen, Küchengeräte für den Haushalt, Cam",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 9.65,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/41g1g7dWpZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e22c37f5ab32b96?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:58:49+02:00"
-    },
-    {
-      "id": 162659,
-      "name": "TOM TAILOR Kinder Mädchen Sweatjacke",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31mIGyS8UpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/baefb36084202795?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:58:44+02:00"
-    },
-    {
-      "id": 312679,
-      "name": "YASHE 21-teiliges Kochgeschirrset, Induktion, ungiftig, PTFE- und PFAS-frei | Zwei abnehmbare Griffe und quadratische Grillpfanne; Kochgeschirrkörper ohne Griff",
-      "category": "elektronik",
-      "price": 75.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41SBQtOtwTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b6a62fd17bcd133?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:58:44+02:00"
-    },
-    {
-      "id": 42120,
-      "name": "Tommy Hilfiger Herren Rucksack Repreve mit Laptopfach, Beige (Sandalwood Brown), Einheitsgröße",
-      "category": "mode",
-      "price": 29.84,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/313gVAq+GhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/883a76421bb19a8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:58:44+02:00"
-    },
-    {
-      "id": 312676,
-      "name": "Eichhorn Spiel- und Lauflernwagen, 36 Teile, ab 12 Monaten | Birkenholz, 39 x 25 x 44 cm, Montage in 15 Minuten, Stapel- und Greifspiel",
-      "category": "spielzeug",
-      "price": 15.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41oGzwHadoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a499536636eb278?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:57:14+02:00"
-    },
-    {
-      "id": 312675,
-      "name": "Fisher-Price Coffee-To-Go-Set aus Holz | 15-teiliges Holzspielset, Tassen und Lebensmittel, Rollenspiel für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 11.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41-JQs9lstL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2d2367dcebc3d1e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:56:29+02:00"
     }
   ]
 }
