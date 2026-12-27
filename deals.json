@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:26:24.244226+00:00",
+  "updated_at": "2026-12-27T13:28:36.573849+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 190665,
+      "name": "Yankee Candle Duftkerze im Glas (groß) | Lavender Vanilla | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
+      "category": "haushalt",
+      "price": 22.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51J-Uw8i4UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/819bf14633bd142d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:27:49+02:00"
+    },
+    {
+      "id": 308259,
+      "name": "Crocs Peanuts Classic Clog, Mehrfarbig, Kleinkind, EU 22-23 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu r",
+      "category": "mode",
+      "price": 19.8,
+      "priceBefore": 49.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31k0OfjJz7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d825d72cd5d443e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:27:09+02:00"
+    },
+    {
+      "id": 291428,
+      "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 79.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51SE+1TZ6EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bec1fddce748532?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:26:34+02:00"
+    },
     {
       "id": 153799,
       "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/f4252f0c48dfc9e9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:59:14+02:00"
-    },
-    {
-      "id": 311705,
-      "name": "Tommy Hilfiger Damen Schlüsselanhänger Charms Script mit Branding, Rot (Primary Red), Einheitsgröße",
-      "category": "mode",
-      "price": 15.89,
-      "priceBefore": 27.5,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31OI42ZKZNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8bffc21012f37629?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:58:19+02:00"
-    },
-    {
-      "id": 311704,
-      "name": "Hama Universalfernbedienung für Philips TVs (Infrarot, lernfähig, leuchtende Tasten, smarte Taste, Easy Mode Funktion, ergonomische Haupttasten, 10m Reichweite)",
-      "category": "elektronik",
-      "price": 10.29,
-      "priceBefore": 19.99,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31baxKk69nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/53f79485dada8e3f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:57:49+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 11.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:57:49+02:00"
     }
   ]
 }
