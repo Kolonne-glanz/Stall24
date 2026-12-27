@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:20:39.862943+00:00",
+  "updated_at": "2026-12-27T04:22:22.998629+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 154851,
+      "name": "TeQsli 9-Zonen Taschenfederkernmatratze 90x200 cm H3, Öko-Tex & CertiPUR | 25 cm Höhe, Orthopädische & ergonomische Matratze, Gel Memory Schaum, Lindert Druck &",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 109.99,
+      "discount": 18,
+      "image": "https://m.media-amazon.com/images/I/413PRIpuL4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/76d7f556070e7665?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:21:04+02:00"
+    },
     {
       "id": 302720,
       "name": "Dr. Oetker Vitalis Weniger süß Knusper Pur Knuspermüsli - 5er Pack je 600g | Knusper Müsli mit Vollkorn-Haferflocken, Honig und Weizenkeimen, 30% weniger Zucker",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/48e622c809064e14?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:02:24+02:00"
-    },
-    {
-      "id": 77388,
-      "name": "NewLift LC421XL LC-421XLVAL Tintenpatronen Kompatibel für Brother LC421XL 421XL für Brother DCP-J1050DW MFC-J1010DW DCP-J1140DW Patronen(Schwarz, Cyan, Magenta,",
-      "category": "haushalt",
-      "price": 13.5,
-      "priceBefore": 15.89,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/51myJAcY3hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/870dc9ee301d1fdf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:00:54+02:00"
     }
   ]
 }
