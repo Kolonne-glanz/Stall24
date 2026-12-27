@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T06:46:22.745798+00:00",
+  "updated_at": "2026-12-27T06:48:22.842227+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 250696,
+      "name": "MYATOTO Wireless CarPlay Android Auto Adapter, 2GB+16GB AI Box Für Autos mit Kabel-CarPlay, Integrierte Video-Apps (YouTube/Netflix), DriveChat AI, Dual-WiFi, Y",
+      "category": "elektronik",
+      "price": 39.84,
+      "priceBefore": 88.99,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/41-FK3JZ3ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:47:19+02:00"
+    },
+    {
+      "id": 293194,
+      "name": "Lindt Schokolade | LINDOR Weihnachtsmann Mütze, 175g, Weihnachten, Geschenk | Weihnachtsschokolade, Santa Mütze, gefüllt mit Mini Kugeln aus Vollmilch Schokolad",
+      "category": "lebensmittel",
+      "price": 7.0,
+      "priceBefore": 14.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/31Xwr3lcTrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a63e91139d399b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:46:44+02:00"
+    },
+    {
+      "id": 131620,
+      "name": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Re",
+      "category": "sonstiges",
+      "price": 499.99,
+      "priceBefore": 889.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75481f0b4e870a5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:46:24+02:00"
+    },
     {
       "id": 311115,
       "name": "Ever Clean Extrastarkes klumpendes Katzenstreu, 10 Liter, duftstofffrei, parfümfrei, Einheitsgröße, EEVC012",
@@ -284,8 +320,8 @@
       "name": "ACASIS M.2 NVMe & SATA SSD Gehäuse, 10Gbps Aluminium Festplattengehäuse | Werkzeuglos 10Gbps Aluminium Gehäuse für M.2 SSD 2230/2242/2260/2280 mit USB 3.2，Unter",
       "category": "elektronik",
       "price": 39.99,
-      "priceBefore": 450.52,
-      "discount": 91,
+      "priceBefore": 0.0,
+      "discount": 0,
       "image": "https://m.media-amazon.com/images/I/41AnScqRG9L._SL500_.jpg",
       "url": "https://s.pirat.deals/09557a4fb4629bd9?tag=pirate-deals-21",
       "source": "piratedeals.de",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/22de4f0f03e06fdb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:25:39+02:00"
-    },
-    {
-      "id": 310997,
-      "name": "LEGO Marvel Loki vs. Team Iron Man 11211 | Spielzeug ab 4 Jahren für Jungen und Mädchen, mit Auto, Mech Figur, 4 Minifiguren, Flugzeug, Geschenk für Kinder, 204",
-      "category": "spielzeug",
-      "price": 34.99,
-      "priceBefore": 49.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51W2193HvWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ddb040e2dbc4d9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:25:24+02:00"
-    },
-    {
-      "id": 148332,
-      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
-      "category": "sonstiges",
-      "price": 35.99,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:24:54+02:00"
-    },
-    {
-      "id": 249958,
-      "name": "DELTAHUB Carpio 2.0 - Rechtshänder Linkshänder für Maus, Karpaltunnel Support, Reduziert Überstreckung, Schmerzlinderung, Gegen Ermüdung, Leichtes Gleiten, PC, ",
-      "category": "haushalt",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31BS6A9Wv7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ea44eb0917751d75?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:20:59+02:00"
     }
   ]
 }
