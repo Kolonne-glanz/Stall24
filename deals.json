@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T19:46:28.804356+00:00",
+  "updated_at": "2026-12-27T19:47:41.888612+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312508,
+      "name": "St.Tropez Self Tan Instant Glow, Light/Medium Shade, Smudge-Proof Body Makeup, Vegan, Natural & Cruelty Free, 100ml",
+      "category": "drogerie",
+      "price": 25.63,
+      "priceBefore": 61.56,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31r5HdgL3zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a71ef9ac059bc1b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:47:19+02:00"
+    },
+    {
+      "id": 21004,
+      "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
+      "category": "haushalt",
+      "price": 111.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41AINGe9PKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29e124b6d5b1cb37?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:46:44+02:00"
+    },
     {
       "id": 6009,
       "name": "Amazon Fire TV Stick HD (neueste Generation) | Starte Streaming mit schnellem HD, Mühelose Einrichtung, Free- und Live-TV, Finde Serien schneller mit Alexa+",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/ada2998d31ece466?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:33:04+02:00"
-    },
-    {
-      "id": 269065,
-      "name": "Cecotec Raclette mit elektrischem Grill für 2 Personen Raclette Cheese&Grill 3200 Pocket. 320W, Edelstahl-Finish, Antihaft-Grillplatte, inklusive 2 Pfännchen un",
-      "category": "haushalt",
-      "price": 19.76,
-      "priceBefore": 32.37,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/415uzU9VU-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/540a6c7cda45386b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:31:34+02:00"
-    },
-    {
-      "id": 312387,
-      "name": "NICI Kuscheltier Hase 20cm - braun - 62676 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Gesche",
-      "category": "spielzeug",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/3130CReIKNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be0afc428052693d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:30:54+02:00"
     }
   ]
 }
