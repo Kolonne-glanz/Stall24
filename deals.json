@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:58:20.802072+00:00",
+  "updated_at": "2026-12-27T02:01:16.294148+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 20051,
+      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
+      "category": "sonstiges",
+      "price": 43.99,
+      "priceBefore": 89.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:58:34+02:00"
+    },
     {
       "id": 172129,
       "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/bf80aa56b9903bb2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:21:04+02:00"
-    },
-    {
-      "id": 306465,
-      "name": "Blink Outdoor 4 Kamera mit Batterie-Erweiterungspack, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Verlängerte Batterielaufzeit, Zwei-Wege-Audio, Nac",
-      "category": "elektronik",
-      "price": 33.99,
-      "priceBefore": 104.98,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/21QD9QGPSKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dddc1c2a80b03d47?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:20:49+02:00"
     }
   ]
 }
