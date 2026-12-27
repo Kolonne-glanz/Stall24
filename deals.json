@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T17:06:23.576518+00:00",
+  "updated_at": "2026-12-27T17:08:23.750700+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312232,
+      "name": "deuter Race Air 14+3 Fahrradrucksack",
+      "category": "sonstiges",
+      "price": 91.63,
+      "priceBefore": 115.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41L2xSXC0TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/592c7a186ceaf4f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:07:44+02:00"
+    },
+    {
+      "id": 312231,
+      "name": "GUESS Damen FATEMA2 Sneaker, Beige/braun, 40 EU",
+      "category": "mode",
+      "price": 52.25,
+      "priceBefore": 105.0,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31tb14jwaaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc329bfd6d840002?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:07:39+02:00"
+    },
+    {
+      "id": 129331,
+      "name": "Castrol EDGE 0W-30 Motoröl, 5L",
+      "category": "auto",
+      "price": 61.49,
+      "priceBefore": 77.29,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41r+WBNhVlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/233b8e16765247b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:07:24+02:00"
+    },
+    {
+      "id": 312229,
+      "name": "Tetra Pond Variety Sticks - Fischfutter, 7 L Beutel | Fischfutter-Mix für Teichfische aus drei verschiedenen Sticks | für die Gesundheit",
+      "category": "sonstiges",
+      "price": 20.11,
+      "priceBefore": 27.69,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/51++IcRtXSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4159104f3a5a4fd7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:07:14+02:00"
+    },
+    {
+      "id": 312228,
+      "name": "IOTXY Koralle Samt Teppich für Kinder - 150 x 150 cm Silbergrau Samtmatte | Krabbelteppich Baby, Spielmatte, Krabbeldecke für Kinderzimmer und Wohnzimmer,",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 149.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41gIKZQ7dpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7230c302ca8a4ca2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:07:09+02:00"
+    },
+    {
+      "id": 3790,
+      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Black/White, L",
+      "category": "sonstiges",
+      "price": 12.49,
+      "priceBefore": 20.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/21aa55vLtvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc685ed60e31fa94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:06:59+02:00"
+    },
+    {
+      "id": 18520,
+      "name": "LEGO Minecraft Das Skelett 21594 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Mob Figur, Diamanthelm, Bogen, Pfeil & Grasbasis, Deko, Gaming-Geschenk, 502 Teile",
+      "category": "spielzeug",
+      "price": 31.26,
+      "priceBefore": 44.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51VsARXNnTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97e0415bf7e8172c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:06:24+02:00"
+    },
     {
       "id": 312225,
       "name": "Simple Joys by Carter's Baby Mädchen 6-Pack Short-Sleeve Bodysuit Body, Rosa/Schwarz/Weiß, Frühchen (6er Pack)",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/1e6aedce20d3a4ec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:03:14+02:00"
-    },
-    {
-      "id": 312113,
-      "name": "Samsung Galaxy Watch9 AI Smartwatch 44mm, Minimalistisches Design, Silver | Snapdragon Wear Elite, Bluetooth, 390 mAh Akku, Schlaf-/Gesundheits-Coach, 3 Jahre H",
-      "category": "elektronik",
-      "price": 216.48,
-      "priceBefore": 439.0,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/417M293Ky+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/20412594a030b638?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:03:14+02:00"
-    },
-    {
-      "id": 165663,
-      "name": "Google Pixel Watch 5 (45 mm) - Smartwatch - Black Case/Obsidian Band, Wi-Fi | Mit gewölbtem Display, umfassendem Gesundheits- und Fitness-Tracking und Unterstüt",
-      "category": "elektronik",
-      "price": 320.19,
-      "priceBefore": 449.0,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31Awa3d9qQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ace0afb68352773?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:02:44+02:00"
-    },
-    {
-      "id": 290707,
-      "name": "Tom Tailor Damen Puffer-Jacke mit Kapuze",
-      "category": "mode",
-      "price": 65.99,
-      "priceBefore": 119.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41aDv82JuvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb274758e6a51f73?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:01:39+02:00"
-    },
-    {
-      "id": 312109,
-      "name": "Aidotop Damen Bikini Set Triangel Badeanzug Strand Ties Zweiteiliger Bademode Bikinihose（17Pink,S）",
-      "category": "mode",
-      "price": 18.57,
-      "priceBefore": 21.67,
-      "discount": 14,
-      "image": "https://m.media-amazon.com/images/I/41pLlJK9TEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef9944b5136f717f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:01:19+02:00"
-    },
-    {
-      "id": 312107,
-      "name": "Rieker Herren U2200 Sneaker Low Blau 41",
-      "category": "mode",
-      "price": 23.54,
-      "priceBefore": 79.95,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/31eRUgjNp-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d927b4104953661?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:00:59+02:00"
-    },
-    {
-      "id": 312108,
-      "name": "DJ·Wang Ergonomischer Gaming Stuhl, Sofa-Komfort Schreibtischstuhl mit Taschenfederkern, 135° Liegefunktion & Fußstütze, PU-Leder PC Bürostuhl bis 150kg, Schwar",
-      "category": "haushalt",
-      "price": 79.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41iHqBhZryL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a790997f98fe1cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:00:59+02:00"
-    },
-    {
-      "id": 236386,
-      "name": "Ring Akku-Videotürklingel 2K Plus (neueste Gen.) | Battery Video Doorbell 2K Plus, Kabellose Türklingel-Kamera, Retinal 2K, 6x-Zoom, Schnellwechsel-Akkupack",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 179.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21vtpC8e71L._SL500_.jpg",
-      "url": "https://s.pirat.deals/24ac02ad4dfc69a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:00:49+02:00"
     }
   ]
 }
