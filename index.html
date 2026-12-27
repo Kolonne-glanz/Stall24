@@ -916,7 +916,6 @@
     let pendingUpdatedAt = "";
     let hasLoadedOnce = false;
     let pollingIntervalId = null;
-    let visibilityDelayTimer = null;
 
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
@@ -1342,7 +1341,10 @@
       try {
         const res = await fetch(`deals.json?t=${Date.now()}&r=${Math.random().toString(36).slice(2)}`, {
           cache: "no-store",
-          headers: { "Cache-Control": "no-cache" }
+          headers: {
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache"
+          }
         });
         if (!res.ok) return;
         const data = await res.json();
@@ -1389,36 +1391,18 @@
       }
     }
 
-    const isMobileDevice = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
-    const MOBILE_BANNER_DELAY_MS = 30 * 1000;
-
-    function scheduleLiveDealsPolling() {
-      const startPolling = () => {
-        if (pollingIntervalId) clearInterval(pollingIntervalId);
-        loadLiveDeals();
-        pollingIntervalId = setInterval(loadLiveDeals, AUTO_REFRESH_MS);
-      };
-
+    function startLiveDealsSync() {
+      if (pollingIntervalId) clearInterval(pollingIntervalId);
       loadState();
       loadLiveDeals();
-
-      if (isMobileDevice) {
-        setTimeout(startPolling, MOBILE_BANNER_DELAY_MS);
-      } else {
-        pollingIntervalId = setInterval(loadLiveDeals, AUTO_REFRESH_MS);
-      }
+      pollingIntervalId = setInterval(loadLiveDeals, AUTO_REFRESH_MS);
     }
 
-    scheduleLiveDealsPolling();
+    startLiveDealsSync();
 
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") {
-        if (visibilityDelayTimer) clearTimeout(visibilityDelayTimer);
-        if (isMobileDevice) {
-          visibilityDelayTimer = setTimeout(loadLiveDeals, MOBILE_BANNER_DELAY_MS);
-        } else {
-          loadLiveDeals();
-        }
+        loadLiveDeals();
       }
     });
     window.addEventListener("online", loadLiveDeals);
