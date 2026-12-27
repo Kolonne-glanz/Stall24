@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T14:14:22.635019+00:00",
+  "updated_at": "2026-12-27T14:16:22.693199+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311902,
+      "name": "12 Stück Weihnachten Gesichtsmasken Pflege Set mit 4 Weihnachtskarten | Feuchtigkeitsmaske Gesicht, Intensive Feuchtigkeit, Lindert Spannungsgefühle, Weihnachts",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/61d3HPNWW6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/96f9ec18c0464dd0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:15:59+02:00"
+    },
+    {
+      "id": 172129,
+      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
+      "category": "lebensmittel",
+      "price": 29.73,
+      "priceBefore": 47.84,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:15:59+02:00"
+    },
     {
       "id": 246291,
       "name": "Haarschneidemaschine Profi, Haarschneider USB C-Ladung Trimmer Herren LED Anzeige, IPX6 Wasserdichte Präzisionstrimmer,<65 dB,Profi Barber Set für Herren zu Hau",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:48:49+02:00"
-    },
-    {
-      "id": 311781,
-      "name": "COMOOKA Rentier Geweih Haarreif Weihnachten mit Ohren für Reh Kostüm | Rentier Haarreif Weihnachten & Halloween, Geweih Haarreif mit Ohren, Rentier Kopfschmuck ",
-      "category": "spielzeug",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41SKNbmg7eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f919a3b0482961e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:47:24+02:00"
-    },
-    {
-      "id": 71844,
-      "name": "Kärcher Hochdruckreiniger K 2 Premium FJ Home | Druck: max. 110 bar, Fördermenge: 360 l/h, Flächenleistung: 20 m²/h, inkl. HD-Pistole, Dreckfräser & Schaumdüse",
-      "category": "werkzeug",
-      "price": 107.62,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41AFzKTsAoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f1bd5d2a1c1da4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:46:34+02:00"
     }
   ]
 }
