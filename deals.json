@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T04:54:25.669282+00:00",
+  "updated_at": "2026-12-27T04:56:22.808794+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311035,
+      "name": "Tommy Hilfiger Herren Jeans Hose Harlem Marcus Grey Mid Waist, Grau (Marcus Grey), 34W/36L",
+      "category": "mode",
+      "price": 26.53,
+      "priceBefore": 57.86,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/3148ORQzfbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/79f6d7f3376565c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:55:34+02:00"
+    },
+    {
+      "id": 311034,
+      "name": "Calvin Klein Solid Pique Polo LS Lvcktjb15b S/S, Schwarz (Pvh Schwarz), 14 Jahre Kinder und Jugendliche",
+      "category": "mode",
+      "price": 29.07,
+      "priceBefore": 38.4,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31j+gicjoxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9cc130cc54463e01?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:54:39+02:00"
+    },
     {
       "id": 311033,
       "name": "Petrebels Kratzbaum XXL Bengal 199 cm hoch, Design Maine Coon Kratzbaum für große Katzen, Farbe Schwarz",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5f320547d09817bc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:16:34+02:00"
-    },
-    {
-      "id": 305690,
-      "name": "Levi's Herren 557™ Western Straight Pants,557 Western Straight Rocky Rinse, 32W / 32L",
-      "category": "mode",
-      "price": 36.51,
-      "priceBefore": 100.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31LOjCjzRWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7516811de5a4a9f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:16:14+02:00"
-    },
-    {
-      "id": 310914,
-      "name": "Superfit Weiblich Dash Weiß/Rosa 1000",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 79.95,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/21ta9KdXgGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f43efbc7580a88b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:15:24+02:00"
     }
   ]
 }
