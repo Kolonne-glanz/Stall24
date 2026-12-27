@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T15:46:25.895509+00:00",
+  "updated_at": "2026-12-27T15:48:36.594129+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 18796,
+      "name": "Meguiar's Ultimate Wash & Wax Anywhere - Trockenwäsche & Wachsspray - Autoreinigung - Autowaschen ohne Wasser - Glatte Schutzschicht - Kratzfreie Formel für meh",
+      "category": "auto",
+      "price": 15.35,
+      "priceBefore": 23.9,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31egtbZbsFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0da49e711896cc07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:48:09+02:00"
+    },
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 2.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:47:34+02:00"
+    },
+    {
+      "id": 87091,
+      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
+      "category": "lebensmittel",
+      "price": 11.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:47:34+02:00"
+    },
+    {
+      "id": 312071,
+      "name": "Jack and Jones Jjebasic Polo Ss Noos ,Black Detail:SLIM FIT,L | Slim Fit, Einfarbig, Kurzarm, Casual, Bei max. 40°C waschen",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21kQbKZBd8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc4cfb8091279d20?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:47:19+02:00"
+    },
+    {
+      "id": 311757,
+      "name": "Automatische Selbstreinigende Katzentoilette mit App-Steuerung, 10 Sicherheitssensoren, Großes Volumen, App-Steuerung & LED-Display, Effektive Geruchs- & Geräus",
+      "category": "sonstiges",
+      "price": 129.99,
+      "priceBefore": 299.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41V4ZT-4IkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abe2be0ce9563733?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:46:39+02:00"
+    },
+    {
+      "id": 312069,
+      "name": "BEZEND Taschenkalender 2027 Klein [auf Deutsch] ca. A6 17 x 12 cm | 12-Monate Kalender (Jan - Dez 2027), 1 Woche 2 Seiten, PU-Leder Hardcover, 100 GSM Papier, R",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 7.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31XBnNSmEqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e25190c25aee17f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:46:29+02:00"
+    },
     {
       "id": 11780,
       "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c292e6c7038bc925?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:38:54+02:00"
-    },
-    {
-      "id": 311954,
-      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, XL",
-      "category": "mode",
-      "price": 28.91,
-      "priceBefore": 99.9,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5614e7f7eee78a5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:38:24+02:00"
-    },
-    {
-      "id": 160231,
-      "name": "Rowenta Silence Steam Pro Dampfbügelstation, 2800 W, Dauerdampfmenge 150 g/Min, extra Dampfstoß 620 g/min, Eco-Funktion, 1300 ml abnehmbarer Wassertank, Schwarz",
-      "category": "haushalt",
-      "price": 299.99,
-      "priceBefore": 459.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/410XtgpDEkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02e95e2027913930?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:37:44+02:00"
-    },
-    {
-      "id": 311953,
-      "name": "OM SYSTEM Tough TG-7 Outdoor Kamera Wasserdicht & Stoßfest F2.0 Rot | 4K Videoüberwachung, 12MP CMOS, 4X Zoom, Makro-Modus, Bluetooth, WLAN, Nachfolger für Olym",
-      "category": "elektronik",
-      "price": 399.0,
-      "priceBefore": 549.0,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41PgaCN0vJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d4016215eb84920?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:37:44+02:00"
-    },
-    {
-      "id": 311951,
-      "name": "Winterjacke Damen Warm mit Kapuze, Mittlere Puffer Jacke Damen Winter | Wasserabweisend & winddicht, Kapuze Abnehmbar, Große Taschen mit Samtfutter, Pflegeleich",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31-APVJ87zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/145fca8e72035493?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:37:39+02:00"
-    },
-    {
-      "id": 20051,
-      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
-      "category": "sonstiges",
-      "price": 43.99,
-      "priceBefore": 89.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:37:34+02:00"
-    },
-    {
-      "id": 298056,
-      "name": "Canon RF 85mm F2 Macro is STM Porträtobjektiv mit Bildstabilisator | Leichtes 500-g-Objektiv für Makro-Aufnahmen mit 0,5-facher Vergrößerung; 5-Stufen-Bildstabi",
-      "category": "elektronik",
-      "price": 499.99,
-      "priceBefore": 699.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/21tLbzjQSIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/222d63d36edb50fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:37:19+02:00"
     }
   ]
 }
