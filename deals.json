@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T14:56:35.745597+00:00",
+  "updated_at": "2026-12-27T14:58:21.330480+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 249205,
+      "name": "Cecotec Akkuschrauber PowerGyro 3500 Angle Set, 4 V, 6 Nm, 1500 mAh, LED | 90°-Winkelaufsatz, 200 U/min, 1/4-Zoll-Bithalter 6,35 mm Sechskant, 10 Bits, Koffer, ",
+      "category": "werkzeug",
+      "price": 15.99,
+      "priceBefore": 30.29,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41xsQ+jEYVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/de1b9b5d1d5b375b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:57:14+02:00"
+    },
+    {
+      "id": 2697,
+      "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 144.98,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/21R+BxjzfUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f33c5c209c0b0772?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:57:04+02:00"
+    },
+    {
+      "id": 310002,
+      "name": "OTraki Duschvorhang 120x200cm, Duschvorhang Durchsichtig Antischimmel Waschbar Eva Badewannenvorhang für Badezimmer Familie mit 8 Ringen",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 14.68,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41QlgF9bvlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a578a45148f07478?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:57:04+02:00"
+    },
     {
       "id": 104430,
       "name": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech | PFAS-freie Keramikbeschichtung, Automatische Luftstrom-Regulierung, 2630W, Eissilber",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/c64b05bfc3275bb0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:01:39+02:00"
-    },
-    {
-      "id": 311869,
-      "name": "COOSPO H6M Herzfrequenzmesser Pulsgurt Brustgurt Bluetooth ANT+ Konnektivität, Herzfrequenz Sensor IP67 Wasserdichter, Kompatibel mit Wahoo, Elite HRV, Rouvy, a",
-      "category": "sonstiges",
-      "price": 24.64,
-      "priceBefore": 28.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/3166-Li9-8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a93570cccbf88e86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:00:59+02:00"
-    },
-    {
-      "id": 311868,
-      "name": "Tommy Hilfiger Herren Poloshirt 1985 Regular Mw0mw17770 S/S, Huntsman Green, S",
-      "category": "mode",
-      "price": 41.12,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xRYj42YfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7729174172bd2fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:00:49+02:00"
-    },
-    {
-      "id": 266798,
-      "name": "Vlazom Damen Schlafanzug Flanell Langarm Wärmer Pyjama Set Winter Hausanzug Lang Zweiteiliger Schlafanzug(S,Weinrot)",
-      "category": "mode",
-      "price": 23.39,
-      "priceBefore": 35.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31wkrEybg9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9471a9b5e0109ab1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:59:29+02:00"
     }
   ]
 }
