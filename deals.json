@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:06:26.279712+00:00",
+  "updated_at": "2026-12-27T20:08:21.251401+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312540,
+      "name": "Procter & Gamble AZ 3D White Ultra White Dentifricio 3 Benefici in 1 75ml",
+      "category": "drogerie",
+      "price": 5.5,
+      "priceBefore": 20.48,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/51G8Fs9CWRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2fa8050f93516865?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:07:34+02:00"
+    },
+    {
+      "id": 312539,
+      "name": "DIGITUS LAN Kabel Cat 6 – 1.0m – 1 Gbit/s – 1 Stück – ungeschirmt U-UTP – Slim AWG 32/7 – PoE+ – LSZH – 250 MHz – RJ45 Netzwerkkabel Patchkabel Ethernetkabel – ",
+      "category": "elektronik",
+      "price": 1.79,
+      "priceBefore": 4.99,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/310nGUNlNZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3f7e26bc77dfef1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:07:14+02:00"
+    },
     {
       "id": 69647,
       "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/0ddbd5f7e0b40709?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:48:04+02:00"
-    },
-    {
-      "id": 312420,
-      "name": "adidas Damen Ripstream Team Thin Straps V-Back Swimwear, Black, 28W",
-      "category": "sonstiges",
-      "price": 22.49,
-      "priceBefore": 35.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/21lMn+ZXxcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c4434a1ed385b78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:46:34+02:00"
-    },
-    {
-      "id": 312419,
-      "name": "Einhell VDE 20-tlg. Schraubendreher-Set | Schraubendrehergriff | Wechselklingen | SL / PH / PZ / T | Phasenprüfer | Schaltschrankschlüssel | inkl. Tasche",
-      "category": "werkzeug",
-      "price": 39.4,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41gLVgYseGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9932b15d24969c25?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:45:04+02:00"
     }
   ]
 }
