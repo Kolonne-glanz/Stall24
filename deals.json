@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T10:16:21.542547+00:00",
+  "updated_at": "2026-12-27T10:18:20.263204+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 15340,
+      "name": "hummel hmlLOGO Set",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 29.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31bSXmsrgFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2e94452a15b8f6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:18:14+02:00"
+    },
+    {
+      "id": 309235,
+      "name": "VOMI Solar Wandleuchte Außen mit Bewegungsmelder, 8W Faltbar Dimmbar, IP65 | LED Solarlampen Wasserdicht Superhelle Solarleuchten Einstellbare Farbtemperatur He",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41Mcdxp08mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97402daf90fc6354?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:18:04+02:00"
+    },
+    {
+      "id": 311156,
+      "name": "hummel Herren hmlAuthentic Shorts, Schwarz, L",
+      "category": "sonstiges",
+      "price": 9.98,
+      "priceBefore": 24.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/319PIzn1XwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e783b742bf4f0d0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:17:19+02:00"
+    },
+    {
+      "id": 311256,
+      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
+      "category": "garten",
+      "price": 24.99,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:16:34+02:00"
+    },
     {
       "id": 221229,
       "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/decf2a1c966e012e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:22:49+02:00"
-    },
-    {
-      "id": 311395,
-      "name": "BIOMENTA Brennnessel Weinlaub Rosskastanie Komplex | 125 Kapseln | Mit 650 mg Pflanzenextrakt pro Kapsel | Nahrungsergänzungsmittel | Vegan & Ohne Magnesiumstea",
-      "category": "drogerie",
-      "price": 20.69,
-      "priceBefore": 24.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/412M59O2-BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97de0c33e6f9c0db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:22:34+02:00"
-    },
-    {
-      "id": 311394,
-      "name": "Monopoly Deal No Mercy Kartenspiel - Die Monopoly Deal Edition ohne Erbarmen - Unterhaltsame Familienspiele für Kinder, Jugendliche und Erwachsene - 2-5 Spieler",
-      "category": "spielzeug",
-      "price": 6.99,
-      "priceBefore": 10.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41NDdomJ1ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de5b25efd4877ad8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:21:49+02:00"
-    },
-    {
-      "id": 311393,
-      "name": "EA SPORTS MVP Bundle (College Football 27 Deluxe Edition & Madden NFL 27 Deluxe Edition) PCWin | Download Code EA App | Deutsch Deluxe | PC Code - EA App",
-      "category": "medien",
-      "price": 69.99,
-      "priceBefore": 149.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/51stYXuoLEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/024855519f507b6c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:21:34+02:00"
-    },
-    {
-      "id": 311392,
-      "name": "One Piece TCG: Die Stärksten Krieger der Welt Booster Box (OP-17) – 24 Packungen",
-      "category": "spielzeug",
-      "price": 265.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51NUQ17X96L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f9b66abf4be0e17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:21:29+02:00"
     }
   ]
 }
