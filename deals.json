@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T18:26:24.260405+00:00",
+  "updated_at": "2026-12-27T18:28:23.444747+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 221125,
+      "name": "NIVEA MEN Sensitive Care Hautpflege-Geschenkset, 3 Produkte | Mit Black & White Deo, Sensitive Duschgel, Sensitive Gesichtspflege Creme LSF 15, Weihnachtsgesche",
+      "category": "drogerie",
+      "price": 10.11,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51SdQ2PRPrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd31546f2950cb32?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:27:49+02:00"
+    },
+    {
+      "id": 291220,
+      "name": "50GSM Saumband zum Aufbügeln Bügelband Nähzubehör (64M x 20MM, Weiß) | 50GSM | waschfest | mit detaillierten anleitungen | 64 meter super value pack | starker h",
+      "category": "elektronik",
+      "price": 5.94,
+      "priceBefore": 8.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41bIQ1mAr6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3716eb1ec9314db?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:27:14+02:00"
+    },
+    {
+      "id": 312383,
+      "name": "Calvin Klein Small Chest Inst. Logo Reg Cn Lv1cktjb10 Andere Sweatshirts, Rosa (Mangano Calcita), 4 Jahre, Unisex, Erwachsene",
+      "category": "mode",
+      "price": 12.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31kGvYvasKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/496c24fcb3dc08c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:26:34+02:00"
+    },
     {
       "id": 266128,
       "name": "Barbie Bubble Sparkle Meerjungfrau-Puppe mit Farbsträhnen im Haar | mit Seifenblasen-Funktion und -Flüssigkeit, Tablett und Bürste, langes Blondes Haar, JLW56",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/8b7720cc4d1c8cb1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:24:04+02:00"
-    },
-    {
-      "id": 312265,
-      "name": "Tosima W5 Pro 6400 Pa Fensterputzroboter – Fensterroboter & Fensterreiniger-Roboter mit Doppel-Ultraschall-Sprühsystem, Fernbedienung, 20 Mikrofasertücher, auto",
-      "category": "haushalt",
-      "price": 149.99,
-      "priceBefore": 189.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41aqJZ+RYBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81f594d042c5a990?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:23:49+02:00"
-    },
-    {
-      "id": 312264,
-      "name": "Dove Men+Care Deo-Spray Antitranspirant Advanced Invisible Dry 150 ml | Deodorant mit 72 Stunden Schutz gegen Körpergeruch und Achselnässe",
-      "category": "drogerie",
-      "price": 2.29,
-      "priceBefore": 3.49,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31kzVH4SoaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/392a8f6e7a2a8c16?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:23:29+02:00"
-    },
-    {
-      "id": 312263,
-      "name": "Enesco Willow Tree Creche Figurine | Bauen Sie eine Grundlage für Ihre Krippentradition",
-      "category": "haushalt",
-      "price": 131.83,
-      "priceBefore": 187.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/314bjtUqzvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02f863756bc639d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:23:29+02:00"
     }
   ]
 }
