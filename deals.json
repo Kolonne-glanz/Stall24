@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T15:32:37.483663+00:00",
+  "updated_at": "2026-12-27T15:34:26.443112+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 282199,
+      "name": "SEVERIN Mikrowelle Solo, zum Auftauen und Erhitzen, Mikrowellengerät mit Drehteller für gleichmäßige Wärmeverteilung 17 L, 600 W, Weiß/Edelstahl, MW 7883",
+      "category": "haushalt",
+      "price": 51.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qhoAZAvvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75c4edcc9ec748c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:33:04+02:00"
+    },
     {
       "id": 312041,
       "name": "JACK & JONES Jjepaulos Tee Ss Crew Neck Noos",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/64eb867b6a18819b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:24:24+02:00"
-    },
-    {
-      "id": 311922,
-      "name": "Ermanno Firenze Unisex Treasure Handbag, Sand",
-      "category": "mode",
-      "price": 35.76,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Slk-fsUPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa4b9b60314a2d3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:23:59+02:00"
     }
   ]
 }
