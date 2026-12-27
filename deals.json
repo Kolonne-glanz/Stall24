@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T11:34:23.394781+00:00",
+  "updated_at": "2026-12-27T11:36:22.464850+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311671,
+      "name": "coocazoo Schulrucksack Porter, „Cherry Blossom”, rosa, ergonomischer & anpassbarer Tornister, höhen- & größenverstellbar, mit Brustgurt & Hüftgurt, ab der 3. Kl",
+      "category": "mode",
+      "price": 91.98,
+      "priceBefore": 159.0,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41lrDYAW69L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8de3158677988088?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:36:09+02:00"
+    },
+    {
+      "id": 311670,
+      "name": "JPRBLACARDIFF Shirt L/S PS NOOS",
+      "category": "mode",
+      "price": 24.99,
+      "priceBefore": 44.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31p9VegdMnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0353ba0c800c1835?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:35:24+02:00"
+    },
+    {
+      "id": 311669,
+      "name": "VSafety Schild mit Aufschrift auf Englisch „Fire Exit“ und einem Pfeil nach rechts, Querformat, 300 x 100 mm, selbstklebendes Vinyl",
+      "category": "elektronik",
+      "price": 3.48,
+      "priceBefore": 4.92,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31raY723-JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13a6dd35d35e1a9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:34:59+02:00"
+    },
+    {
+      "id": 289006,
+      "name": "45W Power Bank, 20000mAh Powerbank für iPhone mit 2 integriertem Kabel | 45W Powerbank Schnellladung Externe Handyakkus,Flugzeug Geeignet,Reise Gadgets für iPho",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 107.1,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/31jyYtD3M2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:34:34+02:00"
+    },
     {
       "id": 311667,
       "name": "UMAY Laufband für Zuhause mit Steigung | Laufbänder 12KM/H, Treadmill for Home mit 3,0-PS-Motor und LED-Anzeige, Max Belastung 160KG",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/1427bc5efbd230b0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:32:24+02:00"
-    },
-    {
-      "id": 309429,
-      "name": "Barbie Dreamland Cabrio in Pink mit tollen Details | Fahrzeug für 2 Puppen, realistische Details, ab 3 Jahren, HBT92",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 23.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41Df0X3OAaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9e1a5431ac25b03?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:32:19+02:00"
-    },
-    {
-      "id": 311551,
-      "name": "Wilkinson Sword Classic Herren Rasierer mit 5 Rasierklingen 1 St",
-      "category": "drogerie",
-      "price": 3.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/413lwx8KQmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/57d44fba5a201962?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:32:19+02:00"
-    },
-    {
-      "id": 311549,
-      "name": "TERESA'S COLLECTIONS Weihnachten Deko,Gartendeko für Draußen,48cm Metall Weihnachtswichtel für Weihnachtsdeko Innen,Weihnachtsdeko Aussen mit Roter Santa Tomte ",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 22.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/41edhys90CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a0d86c249467b8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:32:14+02:00"
-    },
-    {
-      "id": 210909,
-      "name": "Ätherische Öle Set 18 x 10 ml, Teebaum, Lavendel, Eukalyptus, Weihrauch, Zitronengras, Rosmarin, Orange, Minze, Zitrone, Bergamotte, Ylang-Ylang, Grapefruit, Ka",
-      "category": "drogerie",
-      "price": 14.98,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/51Kwh41ecQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/446cd84cab3fb766?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:31:54+02:00"
     }
   ]
 }
