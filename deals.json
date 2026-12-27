@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:40:50.891574+00:00",
+  "updated_at": "2026-12-27T14:42:33.814631+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 275857,
+      "name": "Tragbare Elektrische Kaffeemühle mit Mahlwerk, 1,7X Schnellere Mahlleistung mit 90 Externen Einstellmöglichkeiten, Keramikmahlwerk & 1800mAh Akku, Tragbar für R",
+      "category": "haushalt",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31FvmGL5YQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/71be174c0a6736ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:42:04+02:00"
+    },
+    {
+      "id": 311961,
+      "name": "Street One Studio Damen Mid Waist Wide Leg Hose im Casual Fit",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 59.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31iQ5w1o7GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eea3e43c3c8ab98b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:41:49+02:00"
+    },
+    {
+      "id": 311960,
+      "name": "Street One Studio Damen Wide Leg Hose in Crinkle Crash Struktur",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 59.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31O4rSdug0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f0ac0c8c014a8c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:41:44+02:00"
+    },
+    {
+      "id": 311959,
+      "name": "Street One MEN Herren Slim Leg Jeans im Regular Fit",
+      "category": "mode",
+      "price": 56.0,
+      "priceBefore": 69.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/317irQSCLHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c41b4de504956d79?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:41:19+02:00"
+    },
     {
       "id": 311958,
       "name": "Canon RF-S 55-210mm F5-7.1 is STM Sport & Action Teleobjektiv, is | 88-336mm Vollformat-Äquivalent; STM-Autofokusmotor für präzise Nachführung; bis zu 4,5 Blend",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/31eee798b8cd1844?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:41:29+02:00"
-    },
-    {
-      "id": 7159,
-      "name": "Amazon Echo Show 15 (neueste Generation), 15,6-Zoll-Full-HD-Smart-Display | Familien-Organisationszentrale, Integriertes Fire TV, Alexa-Sprachfernbedienung, Kra",
-      "category": "elektronik",
-      "price": 219.99,
-      "priceBefore": 379.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/21W9uJYR2hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f284519bcfdb103?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:41:24+02:00"
-    },
-    {
-      "id": 74946,
-      "name": "adidas Unisex Baseball Lightweights Metal Hat, Black, M-L",
-      "category": "sonstiges",
-      "price": 10.8,
-      "priceBefore": 18.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/3132qBHpSUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6dbe6321fc001c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:39:44+02:00"
-    },
-    {
-      "id": 14416,
-      "name": "Calvin Klein Herren 3er Pack Boxershorts Briefs Boxer Brief Stretch, Schwarz (Black W Black Wb), L",
-      "category": "mode",
-      "price": 28.04,
-      "priceBefore": 44.9,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a11ef07eea38aa7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:37:59+02:00"
-    },
-    {
-      "id": 311839,
-      "name": "Inkbird Fleischthermometer kabellos, Grillthermometer mit APP, 4 Sonden | Wi‑Fi 2.4G und Bluetooth 5.4 Signal 91 m, ±1 °C präzise, IPX67 wasserdicht, Backofenth",
-      "category": "elektronik",
-      "price": 119.99,
-      "priceBefore": 199.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41wbEX532tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c73495e0c3371f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:37:39+02:00"
     }
   ]
 }
