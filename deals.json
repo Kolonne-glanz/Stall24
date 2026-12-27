@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T01:36:37.714272+00:00",
+  "updated_at": "2026-12-27T01:40:37.279479+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 220798,
+      "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
+      "category": "haushalt",
+      "price": 399.98,
+      "priceBefore": 689.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80c8965483fed152?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:40:19+02:00"
+    },
+    {
+      "id": 304967,
+      "name": "JACQUELINE de YONG Jdygeggo Life Belt Pant JRS Noos",
+      "category": "mode",
+      "price": 18.33,
+      "priceBefore": 34.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/21IOngDhh2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7351ff73861f3b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:38:24+02:00"
+    },
     {
       "id": 310954,
       "name": "Blackview PlayPop 8 Spielekonsole für Fernseher, Spielkonsolen für Kinder | 176°-Ultraweitwinkel-Kamera, Bewegungsspiele ab 3 Jahre, Eltern-Kind-Interaktion, Ge",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/60055dce42ab1830?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:18:24+02:00"
-    },
-    {
-      "id": 114738,
-      "name": "Chino Hose Herren Slim Fit Power Stretch. Business Herrenhose Classic Style. Anzughose Stretch - Weiß. Größe: 48",
-      "category": "mode",
-      "price": 49.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31cC3uFB29L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9d84dc4fb99e31e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:18:04+02:00"
-    },
-    {
-      "id": 310835,
-      "name": "Joma Herren Sport T-Shirt, 6XS - 3XL - Leicht und Atmungsaktiv, Optimal zum Laufen und Für das Fitnessstudio - Combi",
-      "category": "sonstiges",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31uBr42TSkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e9f3092a0deee1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:17:19+02:00"
     }
   ]
 }
