@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:58:23.299656+00:00",
+  "updated_at": "2026-12-27T13:00:55.248546+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311374,
+      "name": "Gritin Leselampe Buch Klemme, Aufladbare Buchlampe Augenschonend Leselicht | 3 Farbtemperaturen & Stufenlos Dimmbar, Winkel Eintsellbar Klemmleuchte für Buchlie",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 8.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41gcCF3o70L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5177f7500f3bb427?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:00:54+02:00"
+    },
+    {
+      "id": 311700,
+      "name": "Calvin Klein Jungen 2-Pack Monogram Top Ss Lvcktji19b Set, Black (Brightwhite/Pvhblack), 6 Jahre",
+      "category": "mode",
+      "price": 12.09,
+      "priceBefore": 27.9,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31FFitdzQkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9ef44c1090b2c07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:00:49+02:00"
+    },
+    {
+      "id": 311792,
+      "name": "killtec Mädchen Outdoorjacke mit Kapuze KOW 195 GRLS JCKT, 140 | Funktionsjacke, verschweißte Nähte, wasserdicht, atmungsaktiv, Wasserdampfdurchlässigkeit 800 g",
+      "category": "sonstiges",
+      "price": 46.79,
+      "priceBefore": 89.95,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/319Mqrq-0fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c4f4d60f2c318bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:00:09+02:00"
+    },
     {
       "id": 310194,
       "name": "Shadowhawk 500000LM 3 Stück Taschenlampe LED Aufladbar Extrem Hell 1200 m | LCD-Ladeanzeige, USB-C, 3 Modi, 3 Sek. halten zum Ausschalten, Zoom, IP67, Aluminium",
@@ -1096,18 +1132,6 @@
       "updated": "2026-12-27T12:57:04+02:00"
     },
     {
-      "id": 311700,
-      "name": "Calvin Klein Jungen 2-Pack Monogram Top Ss Lvcktji19b Set, Black (Brightwhite/Pvhblack), 6 Jahre",
-      "category": "mode",
-      "price": 13.43,
-      "priceBefore": 35.98,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31FFitdzQkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9ef44c1090b2c07?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:56:29+02:00"
-    },
-    {
       "id": 311699,
       "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
       "category": "mode",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:39:54+02:00"
-    },
-    {
-      "id": 311673,
-      "name": "Gresonic 400er LED 10m+10m Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß Blink-Modi Dim",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31cqacP0-mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aafa5a53fb37506d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:36:54+02:00"
-    },
-    {
-      "id": 311214,
-      "name": "Rosen Augenpads gegen Augenringe 30 Paare mit Niacinamid und Hyaluron | Geeignet für empfindliche Haut einfach 15 bis 20 Minuten einwirken lassen",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 9.49,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/51NOOzDrV7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:36:49+02:00"
     }
   ]
 }
