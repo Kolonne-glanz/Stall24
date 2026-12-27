@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:20:53.929253+00:00",
+  "updated_at": "2026-12-27T20:22:25.087934+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 209614,
+      "name": "PUMA Unisex ST Runner v2 Full L Sneaker, Black-Black-White, 45 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Sch",
+      "category": "mode",
+      "price": 30.95,
+      "priceBefore": 59.95,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31XyyNT81fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/725e0817b2b37722?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:21:09+02:00"
+    },
     {
       "id": 312555,
       "name": "naspaluro Ergonomischer Bürostuhl mit Atmungsaktiver Netzbespannung, Schreibtischstuhl mit Verstellbarer Armlehnen, Kopfstütze, Lordosenstütze, Höhenverstellung",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/eb7f4989d6e37248?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:53:24+02:00"
-    },
-    {
-      "id": 286626,
-      "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 25.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/51u6UGNa7eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:53:19+02:00"
     }
   ]
 }
