@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T00:26:22.345062+00:00",
+  "updated_at": "2026-12-27T00:28:31.946864+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 43839,
+      "name": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero",
+      "category": "haushalt",
+      "price": 549.0,
+      "priceBefore": 0.0,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8033c830ef249aa3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:27:34+02:00"
+    },
     {
       "id": 9185,
       "name": "X-Sense Smarter Rauchmelder WLAN mit Sprachausgabe und 17 Standorten, Feuermelder, Rauchmelder vernetzt, 33 mm, SBS50 Basisstation erforderlich, XS0B-MR, 1 Stüc",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/2e54de29f4eea732?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:56:39+02:00"
-    },
-    {
-      "id": 310800,
-      "name": "LIEBESKIND Berlin Schultertaschen Farrah",
-      "category": "mode",
-      "price": 169.32,
-      "priceBefore": 249.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31yeuFt57ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c20856362ce83ef1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:56:34+02:00"
     }
   ]
 }
