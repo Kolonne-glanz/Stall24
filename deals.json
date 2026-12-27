@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T13:44:21.838833+00:00",
+  "updated_at": "2026-12-27T13:46:41.546524+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311844,
+      "name": "adidas Herren Entrada 26 Sweatshirt, Team Power Red 2/White, M",
+      "category": "sonstiges",
+      "price": 31.21,
+      "priceBefore": 45.0,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41fXsIyMfiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e2c0aae437ab5a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:45:49+02:00"
+    },
     {
       "id": 311843,
       "name": "HoYLluDLL 120W Soundbar für TV Geräte mit Subwoofer, 2.1CH Surround Sound | 2026 Neu 2-in-1 Split Lautsprecher für Fernseher, 3 EQ Modi & Deep Bass&VoiceMX, 5,9",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d2a2ed47ac0c5c54?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:10:44+02:00"
-    },
-    {
-      "id": 311724,
-      "name": "3er-Pack 25W USB C Schnellladegerät für iPhone 16/15/14/13/12/11 SE | USB C Ladegerät, USB C Adapter, PD 3.0 USB C stecker Netzteil (Ohne Ladekabel)",
-      "category": "elektronik",
-      "price": 10.37,
-      "priceBefore": 15.56,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31DH-b6ju4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3c0cdda3b190a0d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:10:39+02:00"
     }
   ]
 }
