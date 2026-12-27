@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:44:23.097069+00:00",
+  "updated_at": "2026-12-27T22:46:24.130613+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 301617,
+      "name": "FILA Damen Superbubble Wmn Sneaker, Affogat, 37 EU",
+      "category": "mode",
+      "price": 55.95,
+      "priceBefore": 80.0,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/21yG1hnzQgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4464bc9bf7f635d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:46:24+02:00"
+    },
+    {
+      "id": 237115,
+      "name": "ECOVACS T90S PRO Omni Saugroboter mit Wischfunktion, 40.000 Pa,Blast | T90 Upgrade, OZMO Roller 3.0, TruEdge 3.0 Kantenreinigung, ZeroTangle 4.0, Schnellladen m",
+      "category": "haushalt",
+      "price": 549.0,
+      "priceBefore": 799.0,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/349b2414a66a47d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:45:54+02:00"
+    },
+    {
+      "id": 312737,
+      "name": "NAME IT Nmfvix 2P Ls Top",
+      "category": "mode",
+      "price": 10.39,
+      "priceBefore": 21.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/31jBoSaDq4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/92f08c2de1911555?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:45:14+02:00"
+    },
     {
       "id": 312736,
       "name": "Clarks Herren Shacre Stiefel, Beeswax, 41 EU",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/13ff97bbc6311fc9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:08:24+02:00"
-    },
-    {
-      "id": 291655,
-      "name": "Wolf RS-EN lose Aktions-Gartenschere",
-      "category": "garten",
-      "price": 8.52,
-      "priceBefore": 12.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31GQRKL3F2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d8ba380143fbf93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:07:44+02:00"
-    },
-    {
-      "id": 60215,
-      "name": "FALARY Herren Slip Baumwolle Unterhosen Männer 6er Pack Schwarz | 100% Baumwolle, Stabiler Halt und angenehme Passform, 3D-Schritt mit viel Platz, weich und hau",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 49.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/415n7iylWkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af5b6ea6b4ae58cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:06:59+02:00"
-    },
-    {
-      "id": 303456,
-      "name": "Utopia Bedding Wasserdichter Matratzenbezug aus Viskose – Atmungsaktiver Matratzenschoner mit Reißverschluss, Oeko-TEX Zertifiziert",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 10.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41WxxduQL7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/21d91a820310edca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:06:49+02:00"
     }
   ]
 }
