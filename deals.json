@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T17:12:24.068278+00:00",
+  "updated_at": "2026-12-27T17:14:21.941562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 269736,
+      "name": "Jako - J-MS Nick EV",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 34.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/416omkzjmgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a1434768a37c5f67?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:13:44+02:00"
+    },
+    {
+      "id": 305553,
+      "name": "Walking Pad, 12 HIIT Programes Laufband für Zuhause mit 9% Steigung | Leises Laufband 1-10KM/H 2.5HP Bürstenloser Motor, Doppelter Stoßdämpfung Bis 150kg, LED-A",
+      "category": "sonstiges",
+      "price": 159.98,
+      "priceBefore": 259.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41mbrgokNVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10c2a63835400221?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:13:34+02:00"
+    },
+    {
+      "id": 312239,
+      "name": "KOSMOS EXIT - Das Spiel: Das geheime Labor | Level: Fortgeschrittene, EXIT Game für 1 bis 4 Spieler ab 12 Jahre, Escape Room Spiel für zu Hause, Rätsel für Erwa",
+      "category": "spielzeug",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51e1ULS9TkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd44b97c9d3fb924?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:12:49+02:00"
+    },
+    {
+      "id": 312238,
+      "name": "Armani - ARMANI CODE FEMME edp vaporizador 50 ml",
+      "category": "drogerie",
+      "price": 80.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qxTRr+FML._SL500_.jpg",
+      "url": "https://s.pirat.deals/facf41f9945174c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:12:39+02:00"
+    },
     {
       "id": 268638,
       "name": "TOCOL für iPhone 13 Hülle, Kompatibel mit MagSafe, Alpengrün | Vollständiger Kameraschutz Handyhülle, Eingebauter Magnetring Case, Militärschutz Stoßfest Kratzf",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/6ab507b7d5e2b9b1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:05:44+02:00"
-    },
-    {
-      "id": 312121,
-      "name": "deuter Futura Pro 36 Wanderrucksack",
-      "category": "sonstiges",
-      "price": 104.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41YPQUmc-fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c748636f2e6089b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:24+02:00"
-    },
-    {
-      "id": 312120,
-      "name": "GORGECRAFT Haarkette Mit Goldenen Pailletten Boho Quasten Mehrlagige Haarkette Für Die Braut Böhmischer Festival Kopfschmuck Für Damen Hochzeit Festival Stirnsc",
-      "category": "haushalt",
-      "price": 3.59,
-      "priceBefore": 21.19,
-      "discount": 83,
-      "image": "https://m.media-amazon.com/images/I/415gUdz2csL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8518807aee8c2d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:19+02:00"
-    },
-    {
-      "id": 311891,
-      "name": "Rosenerde Plantop 45 Liter NEU Blumenerde Rosen-Erde Gärtnerqualität aus Bayern!",
-      "category": "garten",
-      "price": 8.39,
-      "priceBefore": 14.84,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41ffo7HVUVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/523002d72e704d41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:19+02:00"
-    },
-    {
-      "id": 293236,
-      "name": "CYBEX Gold Kindersitz Pallas G3 i-Size, Magic Black | Ab ca. 15 Monate bis ca. 12 Jahre, 76 bis 150 cm, ca. 9 bis 50 kg, neigungsverstellbare Kopfstütze, integr",
-      "category": "baby",
-      "price": 170.99,
-      "priceBefore": 259.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/317YXvoRVBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06fb90d06a562334?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:05:14+02:00"
     }
   ]
 }
