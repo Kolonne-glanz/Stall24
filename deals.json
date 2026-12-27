@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T22:10:36.451191+00:00",
+  "updated_at": "2026-12-27T22:12:22.120145+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 215190,
+      "name": "Jack Wolfskin ICELAND 3IN1 JKT K",
+      "category": "sonstiges",
+      "price": 48.71,
+      "priceBefore": 71.87,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31vrztQQKvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5a0f8320caed637?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:11:29+02:00"
+    },
+    {
+      "id": 312699,
+      "name": "Xiaomi TV F Pro 50 (127 cm), 4K UHD QLED, Smart TV, Fire OS8, MEMC | Triple Tuner DVB-C/S/S2/T/T2, HDR10.60Hz with 120Hz Game Boost Mode, Voice Control with Ale",
+      "category": "elektronik",
+      "price": 333.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41PtKqeY-+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5da3263a9c9f224?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:11:29+02:00"
+    },
+    {
+      "id": 197808,
+      "name": "Skechers Herren Uno Stand On Air Sneaker, Schwarz Durabuck/Besatz, 42 EU",
+      "category": "mode",
+      "price": 63.96,
+      "priceBefore": 89.95,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31ib8r+tm+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/356c682577f4803c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:10:54+02:00"
+    },
+    {
+      "id": 209534,
+      "name": "VTech Baby 3-in-1 Rollende Entdecker-Trommel, 9-36 Monate",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41X7PeQh3zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9662c1a28e2c0494?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:10:44+02:00"
+    },
     {
       "id": 312695,
       "name": "Das fünfte Element [Blu-ray]",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/d9c9f3b623b9c2f5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:35:04+02:00"
-    },
-    {
-      "id": 106115,
-      "name": "Skechers Mädchen Uno Lite Lovely Luv Sneaker, Black Synthetic Multi Trim, 39 EU",
-      "category": "mode",
-      "price": 40.99,
-      "priceBefore": 64.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41e9mBwi9lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/265a9f0f12a97b99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:35:04+02:00"
-    },
-    {
-      "id": 312577,
-      "name": "Skechers Damen Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Mauve Knit/Jersey/Trim, 41 EU",
-      "category": "mode",
-      "price": 36.68,
-      "priceBefore": 99.95,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/417+bPiGkBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26e8d9b035665738?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:34:14+02:00"
-    },
-    {
-      "id": 312578,
-      "name": "Skechers Herren Ultra Flex 3.0 Smooth Step Schlüpfen, Black Knit/Red Trim,39.5",
-      "category": "mode",
-      "price": 39.34,
-      "priceBefore": 99.95,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/4132e+fGRML._SL500_.jpg",
-      "url": "https://s.pirat.deals/42564bce1ecd980a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:34:14+02:00"
-    },
-    {
-      "id": 312576,
-      "name": "Vmdoffy Ls V-Neck Cardigan Noos | Cardigan",
-      "category": "mode",
-      "price": 13.18,
-      "priceBefore": 29.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31lKeiFTdSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ad3150dc0c05a87?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:33:59+02:00"
     }
   ]
 }
