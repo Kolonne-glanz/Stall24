@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T11:10:37.298122+00:00",
+  "updated_at": "2026-12-27T11:12:31.156954+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 307360,
+      "name": "VERO MODA Vmcoco L/S Bomber Noos | Recyceltes Material | Regulär geschnitten Fit | Rundhals | unifarben | wärmend | Reißverschluss | casual-Style",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/21qyf0U62TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11a670ef12a36049?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:12:09+02:00"
+    },
+    {
+      "id": 311298,
+      "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
+      "category": "spielzeug",
+      "price": 12.49,
+      "priceBefore": 21.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51++DpcSyiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/487cc5511340e2e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:12:09+02:00"
+    },
+    {
+      "id": 311633,
+      "name": "Handmaster Plus Handtrainer Fingertrainer Unterarmtrainer, leicht, BLAU",
+      "category": "sonstiges",
+      "price": 9.69,
+      "priceBefore": 25.9,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/3179800dTaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2667fbd16846119b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:11:24+02:00"
+    },
+    {
+      "id": 4252,
+      "name": "DICTAC Spiegelschrank Bad mit Beleuchtung, Steckdose und Lichtschalter Badschrank mit Beleuchtung und Spiegel,Badezimmer Spiegelschrank mit 3 Türen, Hängeschran",
+      "category": "haushalt",
+      "price": 79.23,
+      "priceBefore": 104.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41e2tQgRbuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49442ef6bdb808ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:11:09+02:00"
+    },
+    {
+      "id": 69308,
+      "name": "GOOLOO GP4000 4000A Starthilfe Powerbank für Alle Benziner & bis 10L Diesel | Supersafe Powerbank Starthilfe mit USB-Schnellladung, LED & Starthilfekabel, Tragb",
+      "category": "auto",
+      "price": 84.99,
+      "priceBefore": 99.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41NLolmWBML._SL500_.jpg",
+      "url": "https://s.pirat.deals/899b2ef5d521327b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:11:04+02:00"
+    },
     {
       "id": 311630,
       "name": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT WHEAT NUBUCK",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/7ed68594cd8fbb2a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:18:49+02:00"
-    },
-    {
-      "id": 15340,
-      "name": "hummel hmlLOGO Set",
-      "category": "sonstiges",
-      "price": 18.99,
-      "priceBefore": 29.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31bSXmsrgFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2e94452a15b8f6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:18:14+02:00"
-    },
-    {
-      "id": 309235,
-      "name": "VOMI Solar Wandleuchte Außen mit Bewegungsmelder, 8W Faltbar Dimmbar, IP65 | LED Solarlampen Wasserdicht Superhelle Solarleuchten Einstellbare Farbtemperatur He",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 24.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41Mcdxp08mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97402daf90fc6354?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:18:04+02:00"
-    },
-    {
-      "id": 311156,
-      "name": "hummel Herren hmlAuthentic Shorts, Schwarz, L",
-      "category": "sonstiges",
-      "price": 9.98,
-      "priceBefore": 24.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/319PIzn1XwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e783b742bf4f0d0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:17:19+02:00"
-    },
-    {
-      "id": 311256,
-      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
-      "category": "garten",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:16:34+02:00"
-    },
-    {
-      "id": 221229,
-      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
-      "category": "drogerie",
-      "price": 21.5,
-      "priceBefore": 64.0,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52f64145ba72ff85?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:15:54+02:00"
     }
   ]
 }
