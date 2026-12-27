@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T14:00:58.510180+00:00",
+  "updated_at": "2026-12-27T14:02:25.346258+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 167799,
+      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
+      "category": "lebensmittel",
+      "price": 14.99,
+      "priceBefore": 26.75,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:02:19+02:00"
+    },
+    {
+      "id": 33110,
+      "name": "Wella Professionals INVIGO NUTRI ENRICH Shampoo (500ml) | Feuchtigkeitsspendendes Tiefenreinigungsshampoo für strapaziertes Haar – Intensivpflege",
+      "category": "drogerie",
+      "price": 11.25,
+      "priceBefore": 23.2,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41qA0NHkCOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c64b05bfc3275bb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:01:39+02:00"
+    },
     {
       "id": 311869,
       "name": "COOSPO H6M Herzfrequenzmesser Pulsgurt Brustgurt Bluetooth ANT+ Konnektivität, Herzfrequenz Sensor IP67 Wasserdichter, Kompatibel mit Wahoo, Elite HRV, Rouvy, a",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/2c90a2a161612f47?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:29:29+02:00"
-    },
-    {
-      "id": 14145,
-      "name": "Bosch Küchenmaschine Serie 4, 1000W, 3,9L Edelstahlschüssel, MUM58710, rot | extra starker Motor, 7 Geschwindigkeitsstufen, Knethaken mit Schlag und Rührbesen, ",
-      "category": "haushalt",
-      "price": 172.0,
-      "priceBefore": 329.0,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41lu7TWv2bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4a87405249cc94f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:29:19+02:00"
-    },
-    {
-      "id": 311750,
-      "name": "Crewhpo Damen Langarmshirt mit V-Ausschnitt Daumenlöchern und Stretch | Weicher Griff, Elastisches Material, Raglanärmel, Daumenlöcher, Figurbetonte Passform, A",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 19.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41WOt8JAxCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/048b721bde77b83a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:28:44+02:00"
     }
   ]
 }
