@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T16:02:24.296215+00:00",
+  "updated_at": "2026-12-27T16:04:23.016936+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312115,
+      "name": "JACK & JONES Herren Jjebasic Knit crew hals Noos Pullover, Dark Grey Melange, M EU",
+      "category": "mode",
+      "price": 18.59,
+      "priceBefore": 29.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/418uQt+cSrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f996861967a28032?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:03:54+02:00"
+    },
+    {
+      "id": 311909,
+      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
+      "category": "sonstiges",
+      "price": 8.99,
+      "priceBefore": 29.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:03:49+02:00"
+    },
+    {
+      "id": 308929,
+      "name": "Moroccanoil Regenerierendes Shampoo",
+      "category": "drogerie",
+      "price": 11.13,
+      "priceBefore": 29.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/31eh3LArqUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e6aedce20d3a4ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:03:14+02:00"
+    },
+    {
+      "id": 312113,
+      "name": "Samsung Galaxy Watch9 AI Smartwatch 44mm, Minimalistisches Design, Silver | Snapdragon Wear Elite, Bluetooth, 390 mAh Akku, Schlaf-/Gesundheits-Coach, 3 Jahre H",
+      "category": "elektronik",
+      "price": 216.48,
+      "priceBefore": 439.0,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/417M293Ky+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/20412594a030b638?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:03:14+02:00"
+    },
+    {
+      "id": 165663,
+      "name": "Google Pixel Watch 5 (45 mm) - Smartwatch - Black Case/Obsidian Band, Wi-Fi | Mit gewölbtem Display, umfassendem Gesundheits- und Fitness-Tracking und Unterstüt",
+      "category": "elektronik",
+      "price": 320.19,
+      "priceBefore": 449.0,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31Awa3d9qQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ace0afb68352773?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:02:44+02:00"
+    },
     {
       "id": 290707,
       "name": "Tom Tailor Damen Puffer-Jacke mit Kapuze",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/2663f54548589334?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:03:34+02:00"
-    },
-    {
-      "id": 311995,
-      "name": "Zenacasa Schmutzfangmatte Innen, Fußmatte 40x60 cm Türmatte Mikrofaser | Beige · Teppich Eingangsbereich Innen · Rutschfester TPR-Rücken · Weiche Polyester-Mikr",
-      "category": "haushalt",
-      "price": 12.74,
-      "priceBefore": 22.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/51cGtZ9rmTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3b33fbfac72a968?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:03:14+02:00"
-    },
-    {
-      "id": 238660,
-      "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
-      "category": "spielzeug",
-      "price": 20.79,
-      "priceBefore": 32.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51vZLmsEGPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:02:24+02:00"
-    },
-    {
-      "id": 28811,
-      "name": "LTB Jeans Damen Molly Jeans, Dia Wash, 34W / 36L",
-      "category": "mode",
-      "price": 27.77,
-      "priceBefore": 69.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31waEbkKzhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00ddb300f1be1951?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:01:49+02:00"
-    },
-    {
-      "id": 310596,
-      "name": "Chicco Eco+ Laufrad - Green Hopper, Fahrrad für Kinder von 18 Monaten bis 3 Jahren (bis zu 25 kg), Laufrad ohne Pedale, Ergonomischer Lenker und Sattel, Anti-Pa",
-      "category": "spielzeug",
-      "price": 20.2,
-      "priceBefore": 35.5,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41LJdt7lrEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3dbd768d56745ca8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:01:44+02:00"
-    },
-    {
-      "id": 143978,
-      "name": "ARTDECO Perfect Teint Foundation | Langanhaltende, Flüssige, Ölfreie Foundation mit Natürlich Mattem Finish, 20 ml",
-      "category": "drogerie",
-      "price": 11.02,
-      "priceBefore": 21.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31zmoj-U0QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:01:34+02:00"
     }
   ]
 }
