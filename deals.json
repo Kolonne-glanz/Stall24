@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T11:52:24.251324+00:00",
+  "updated_at": "2026-12-27T11:54:23.703850+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305897,
+      "name": "Calvin Klein Men Eu 350Terry Monogram Jogger Lv04Rd241G Sweatpants, Blue (Estate Blue), L",
+      "category": "mode",
+      "price": 20.84,
+      "priceBefore": 79.9,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/31MrUznPmRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0c6dc0bef5de2c6e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:54:14+02:00"
+    },
+    {
+      "id": 24319,
+      "name": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PC/PS5 | Schwarz, PS4/PlayStation/Mobil, Bluetooth, 50-mm-Treiber, 80-Std.-Akku, Noise-Cancel",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 109.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41NDA4nTVRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d8e4fd35e41e464?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:53:39+02:00"
+    },
+    {
+      "id": 311692,
+      "name": "LIEBESKIND Berlin Damen-Collier Edelstahl (gold)",
+      "category": "mode",
+      "price": 36.47,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31Zg9YJ-+DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b1747a94a62dcd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:53:19+02:00"
+    },
+    {
+      "id": 311691,
+      "name": "2027 Neu Smartwatch Herren mit EKG/Blutdruck/Schlaf/BMI/Emotion/Stimmung | 1,43\"AMOLED Rund Gesundheitsuhr mit 24h Herzfrequenz SPO2 Harnsäure,Bluetooth-Anrufe ",
+      "category": "elektronik",
+      "price": 56.99,
+      "priceBefore": 99.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/518MIPpHulL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44f1efce41d34db0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:52:44+02:00"
+    },
     {
       "id": 311176,
       "name": "LORENZ | Snack-Hits | 8 x 280 g | Knabbermischung",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/4611eeb558394fec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:49:34+02:00"
-    },
-    {
-      "id": 212392,
-      "name": "Schmidt Spiele 59480 Thomas Kinkade, Disney, Rapunzel, 1000 Teile Puzzle, single, Meerkleurig",
-      "category": "spielzeug",
-      "price": 9.45,
-      "priceBefore": 15.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/51cNbhKrIcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67fd75512d42bcf6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:48:14+02:00"
-    },
-    {
-      "id": 182861,
-      "name": "Under Armour Herren HeatGear Compression Shirt Schwarz M | Kompression | Feuchtigkeitsregulierend | Pflegeleicht | Schnelltrocknend | Elastisch | gedrucktes Log",
-      "category": "sonstiges",
-      "price": 22.95,
-      "priceBefore": 35.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31TdRiyTojL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ecf65c1f081ff28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:48:14+02:00"
-    },
-    {
-      "id": 248285,
-      "name": "PLAYMOBIL | Cars | Magnum, P.I. Ferrari 308 GTS Quattrovalvole | Famous Cars | Supersportwagen | Sammlerstück für Autofans | Spielzeug für Sammler und Kinder ab",
-      "category": "spielzeug",
-      "price": 39.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51mtXa+aXWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f34616ba4d0afd7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:46:34+02:00"
-    },
-    {
-      "id": 302550,
-      "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
-      "category": "elektronik",
-      "price": 27.99,
-      "priceBefore": 109.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/41YYbHWqdEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:45:49+02:00"
     }
   ]
 }
