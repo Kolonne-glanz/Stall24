@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T15:56:23.491476+00:00",
+  "updated_at": "2026-12-27T15:58:27.048295+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 7464,
+      "name": "fischer Meister-Box Wohnraum, 160-teiliges Dübel- und Schraubenset, 6-8 mm Durchmesser, 30-50 mm Länge, für Heimwerker und Profis, universeller Einsatz für unbe",
+      "category": "werkzeug",
+      "price": 11.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41yAWecqRbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bca3de1196f67254?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:57:49+02:00"
+    },
+    {
+      "id": 312101,
+      "name": "BERGERLIN Chalcedon Halskette weiss - weisse Kette - Silber - M-L | Facettierte Naturstein Perlenkette: bunte Halskette Damen & Herren, echte Edelsteine – vom d",
+      "category": "mode",
+      "price": 33.99,
+      "priceBefore": 49.0,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31nmjoYND0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f1d7ae8ed6b4411?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:57:24+02:00"
+    },
+    {
+      "id": 305312,
+      "name": "Skechers Damen UNO Metallic Love Sneaker, Weiß & Mehrfarbig Metallic-Herzmuster Durabuck, 41 EU",
+      "category": "mode",
+      "price": 45.45,
+      "priceBefore": 109.95,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41LKEFbVXiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bfec95debb58d2ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:57:14+02:00"
+    },
     {
       "id": 312099,
       "name": "NAME IT Nmflinlas Ls Top Box",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/9878e7fa2e7766f5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:55:34+02:00"
-    },
-    {
-      "id": 286334,
-      "name": "Zwillingsherz 100% Kaschmir Umschlag-Mütze mit Herz-Patch – Strickmütze – Hochwertige Wintermütze One Size – Weiche & warme Beanie für Damen – Premium Qualität ",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 74.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41BU1TU3x8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fad624504ed5061f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:52:44+02:00"
-    },
-    {
-      "id": 311347,
-      "name": "WLAN Verstärker, 300Mbit/s WLAN Repeater, 4 Antennen WiFi Range Extender WiFi Booster mit Repeater/Router/Access Point Modus",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31GR7jAB3KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ca2c190621294eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:51:49+02:00"
-    },
-    {
-      "id": 311980,
-      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Grau (Snow Heather), XS",
-      "category": "mode",
-      "price": 20.84,
-      "priceBefore": 49.9,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41l0QzFT2EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc3daa87fb288a37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:51:24+02:00"
     }
   ]
 }
