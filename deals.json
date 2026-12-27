@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:54:22.682771+00:00",
+  "updated_at": "2026-12-27T12:56:23.198853+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311789,
+      "name": "Matratzen Topper 140x200cm H3/H4, 7,5 cm Matratzentopper 140x200 mit Gel-Viscoschaum & Komfortschaum, 2-in-1 Härtegrad, 7-Zonen Topper für Boxspringbett, Schlaf",
+      "category": "haushalt",
+      "price": 99.71,
+      "priceBefore": 145.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41nDOjCuCEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f16f5723182e111?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:54:49+02:00"
+    },
+    {
+      "id": 159082,
+      "name": "Amazon Fire TV Stick 4K (neueste Generation) | Einfaches 4K-Streaming, Mühelose Einrichtung, Fire TV-Fernbedienung, Free- und Live-TV, Finde Serien schneller mi",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31h1p-LTT0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2eb2582ecf741c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:54:49+02:00"
+    },
     {
       "id": 311788,
       "name": "monTEK Schwenkbare Fahrrad Wandhalterung bis 35 kg | Kein Hochheben nötig, einfaches Ein- und Aushängen, schnelle Montage und mehr Platz in Garage, Keller oder ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/8de3158677988088?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:36:09+02:00"
-    },
-    {
-      "id": 311670,
-      "name": "JPRBLACARDIFF Shirt L/S PS NOOS",
-      "category": "mode",
-      "price": 24.99,
-      "priceBefore": 44.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31p9VegdMnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0353ba0c800c1835?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:35:24+02:00"
-    },
-    {
-      "id": 311669,
-      "name": "VSafety Schild mit Aufschrift auf Englisch „Fire Exit“ und einem Pfeil nach rechts, Querformat, 300 x 100 mm, selbstklebendes Vinyl",
-      "category": "elektronik",
-      "price": 3.48,
-      "priceBefore": 4.92,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31raY723-JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13a6dd35d35e1a9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:34:59+02:00"
     }
   ]
 }
