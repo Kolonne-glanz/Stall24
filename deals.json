@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:50:52.731416+00:00",
+  "updated_at": "2026-12-27T01:52:22.101624+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310958,
+      "name": "VINATO Elektrischer Mini Zerkleinerer für Fleisch, Zwiebeln & Gemüse | Elektrischer Gemüse-Zerkleinerer, 200 W, 2 Klingen, 350 ml, Ein-Knopf-Bedienung, zerlegba",
+      "category": "haushalt",
+      "price": 20.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/4129IA6XP0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/79d1f2bb2505f0e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:51:09+02:00"
+    },
     {
       "id": 310957,
       "name": "Canon XA60 Professionelle 4K Videokamera, 20x optischer Zoom, CMOS Sensor | Professionelle Videoproduktion; 4K UHD 25p Aufnahme, 20fach optischer Zoom, Hybrid-A",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/fe18a9d111545020?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:18:54+02:00"
-    },
-    {
-      "id": 304770,
-      "name": "JACK & JONES Jjearchive Twill Overshirt Ls Noos",
-      "category": "mode",
-      "price": 19.44,
-      "priceBefore": 39.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/31NsFQPqaiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6c131419b4e1072?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:18:29+02:00"
     }
   ]
 }
