@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:06:21.668700+00:00",
+  "updated_at": "2026-12-27T01:08:24.541398+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 131237,
+      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
+      "category": "haushalt",
+      "price": 99.98,
+      "priceBefore": 179.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:08:14+02:00"
+    },
     {
       "id": 146281,
       "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f12bbaab544fae75?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:12:09+02:00"
-    },
-    {
-      "id": 310825,
-      "name": "Lorsaberus RGB Duell-Lichtschwert Erwachsene Metallgriff Bewegungssteuerung | Smooth Swing, 12 RGB-Farben, 16 Sound-Fonts, 36-Zoll-Klinge, Geburtstage, Hallowee",
-      "category": "spielzeug",
-      "price": 109.99,
-      "priceBefore": 149.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31gwLQ5hmwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9dfff7feb5c167ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:04+02:00"
     }
   ]
 }
