@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T10:42:22.487129+00:00",
+  "updated_at": "2026-12-27T10:46:21.790585+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 302550,
+      "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
+      "category": "elektronik",
+      "price": 27.99,
+      "priceBefore": 109.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/41YYbHWqdEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:45:49+02:00"
+    },
+    {
+      "id": 311571,
+      "name": "Under Armour Herren Edge SUEDE Shoes Schwarz 42.5 | Freizeitschuhe",
+      "category": "mode",
+      "price": 34.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31JetE7w9HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ffa04aa5aaf6bb6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:45:49+02:00"
+    },
+    {
+      "id": 307096,
+      "name": "BOSS Jersey Trousers",
+      "category": "mode",
+      "price": 31.19,
+      "priceBefore": 139.95,
+      "discount": 78,
+      "image": "https://m.media-amazon.com/images/I/31zdolWKhkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a7701a559d26e85?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:45:19+02:00"
+    },
+    {
+      "id": 66997,
+      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
+      "category": "spielzeug",
+      "price": 10.49,
+      "priceBefore": 19.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:45:09+02:00"
+    },
+    {
+      "id": 311147,
+      "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
+      "category": "haushalt",
+      "price": 115.98,
+      "priceBefore": 189.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41m9scGrw1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9777c31809a7eca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:44:24+02:00"
+    },
+    {
+      "id": 132160,
+      "name": "Brandit Pure Slim Fit Pants, Farbe: Black, Größe: L",
+      "category": "mode",
+      "price": 33.19,
+      "priceBefore": 69.9,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/31cD1OO8DML._SL500_.jpg",
+      "url": "https://s.pirat.deals/55204bc56627302d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:43:44+02:00"
+    },
+    {
+      "id": 309437,
+      "name": "BOSS Rippstrick-mütze Aus Schurwolle Mit Logo-Applikation",
+      "category": "mode",
+      "price": 37.95,
+      "priceBefore": 65.0,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31y+ZKawE1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb2f3a902e780d6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:42:54+02:00"
+    },
     {
       "id": 289918,
       "name": "Vintage Beleuchtete Weihnachtsbaum Figur, 2 Stück Weihnachtsdeko Vintage | Vintage Deko, Festliche Feiertagsdekoration mit Leuchtende LEDs, Nostalgische Winter-",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/a2d12b7314384761?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:45:14+02:00"
-    },
-    {
-      "id": 311451,
-      "name": "Acer MSC100 Micro SD Karte 64GB, UHS-I U3 V30 A1 C10 Speicherkarte, Lesegeschwindigkeit bis zu 100 MB/s, 4K-UHD-Videoaufzeichnung für Dashcam/Überwachungskamera",
-      "category": "elektronik",
-      "price": 13.99,
-      "priceBefore": 19.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31TVETPsGXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8c37469ca682ff3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:45:04+02:00"
-    },
-    {
-      "id": 311450,
-      "name": "UNOLD 68520 BACKMEISTER Big White für bis zu 1.500g Brot, mit 15 Programmen für glutenfreies Brot, Timerfunktion, Waremhaltefunktion, LCD Display, weiß",
-      "category": "haushalt",
-      "price": 101.3,
-      "priceBefore": 149.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31ON7HF8sgS._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f420808f9369913?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:44:29+02:00"
-    },
-    {
-      "id": 311449,
-      "name": "USB C Ladegerät,65W Schnellladegerät, 6-Port USB C Mehrfachstecker mit 3 USB-C & 3 USB-A Ports, Schnellladegerät Netzteil Power Adapter Für iPhone 17/16/15/14/1",
-      "category": "elektronik",
-      "price": 11.39,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31VLBjzkOwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a37e8c785a94f91a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:44:19+02:00"
-    },
-    {
-      "id": 311448,
-      "name": "UNICRAFTALE 2 Stück in 2 Stilen Marine Anker Münze Inspirierende Herausforderungsmünze Matrosencredo Herausforderungsmünzen Nautische Souvenir Anreizauszeichnun",
-      "category": "spielzeug",
-      "price": 5.79,
-      "priceBefore": 21.98,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/51dw6pzQAuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2b8ae595d108366?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:43:44+02:00"
-    },
-    {
-      "id": 249136,
-      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), L",
-      "category": "mode",
-      "price": 141.04,
-      "priceBefore": 299.9,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e9daf5a40ab0aae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:43:44+02:00"
-    },
-    {
-      "id": 297868,
-      "name": "Rieker Damen Stiefel Z4773-01 schwarz Gr. 42",
-      "category": "mode",
-      "price": 59.59,
-      "priceBefore": 89.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/412n9t83WEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b14547d05309829?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:43:44+02:00"
-    },
-    {
-      "id": 23377,
-      "name": "Jack & Jones Herren Jjethan Tee Crew Neck 3pk Mp Noos T Shirt, Schwarz, XXL EU",
-      "category": "mode",
-      "price": 13.36,
-      "priceBefore": 34.99,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/31PWgEG8UbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd397a932034930a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:42:34+02:00"
     }
   ]
 }
