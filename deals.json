@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:20:37.247720+00:00",
+  "updated_at": "2026-12-27T03:22:22.915202+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 249958,
+      "name": "DELTAHUB Carpio 2.0 - Rechtshänder Linkshänder für Maus, Karpaltunnel Support, Reduziert Überstreckung, Schmerzlinderung, Gegen Ermüdung, Leichtes Gleiten, PC, ",
+      "category": "haushalt",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31BS6A9Wv7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea44eb0917751d75?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:20:59+02:00"
+    },
     {
       "id": 310994,
       "name": "ABRRLO Hundepullover Weihnachten,Warm Weihnachtspullover Hund Katze mit Rentier Weihnachtsmann Muster,Elastisch Strickpullover für Kleine Mittelgroße Hunde,Fest",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/93fb8618a8fe8eef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:41:44+02:00"
-    },
-    {
-      "id": 310875,
-      "name": "COOFANDY Herren Poloshirt Slim Fit Langarm Strickpullover Beige XL | Winter,Warm,Business,Freizeit,Golf,Urlaub",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 16.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41pV2llMlTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9784d563c736591e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:41:24+02:00"
     }
   ]
 }
