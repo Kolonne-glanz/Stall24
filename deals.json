@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T07:22:27.637847+00:00",
+  "updated_at": "2026-12-27T07:24:23.219283+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 297411,
+      "name": "BATTLEFIELD 6 GOTY EDITION | Xbox Series X|S - Download Code",
+      "category": "medien",
+      "price": 54.99,
+      "priceBefore": 109.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41JNYpNygvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c791dc60a1b6140?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:24:14+02:00"
+    },
+    {
+      "id": 311171,
+      "name": "AFERIY P010 800 W Solargenerator mit 100 W Solarpanel, 512 Wh LiFePO4-Akku | 1,5 Std. Schnellladung, Tragbare Powerstation mit USV < 10 ms, 8 Ausgängen, BMS, fü",
+      "category": "werkzeug",
+      "price": 390.0,
+      "priceBefore": 499.0,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51dH6QwyJkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0d26a21d39aacf86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:24:14+02:00"
+    },
+    {
+      "id": 131549,
+      "name": "Apple AirPods 5 Kabellose In Ear Kopfhörer | Bluetooth Kopfhörer, Aktive Geräuschunterdrückung, Personalisiertes 3D Audio, Live Übersetzung, USB C Ladecase, H2 ",
+      "category": "elektronik",
+      "price": 129.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21a0Axklq-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d09dbdb8c1cf900?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:24:14+02:00"
+    },
+    {
+      "id": 311168,
+      "name": "Forest PAL 2,5 g # 16 Pastell Grün",
+      "category": "sonstiges",
+      "price": 6.16,
+      "priceBefore": 43.12,
+      "discount": 86,
+      "image": "https://m.media-amazon.com/images/I/41Lv-MPZULL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22c8f177f65a7431?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:23:24+02:00"
+    },
+    {
+      "id": 192607,
+      "name": "Selfie Stick & Handy Stativ bis 170cm 3-in-1 für Smartphone | mit Bluetooth-Fernauslöser, leichtes Handystativ für Reise und Alltag",
+      "category": "elektronik",
+      "price": 7.99,
+      "priceBefore": 19.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41NaG-NTqRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/424fc88174887df3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:23:19+02:00"
+    },
     {
       "id": 310413,
       "name": "Mega Bloks First Builders Große Bausteintasche für Kleinkinder, Pink | 60 bunte Teile, kreatives freies Spiel, Aufbewahrung, Pink, Kleinkinder ab 1 Jahr, DCH54",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/59c8ea635968c1bf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:21:09+02:00"
-    },
-    {
-      "id": 310091,
-      "name": "SHEBA Selection Portionsbeutel Lachs in Sauce 28 x 85g",
-      "category": "sonstiges",
-      "price": 9.45,
-      "priceBefore": 23.79,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41uql3eI4mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b17cbbfec63102c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:20:19+02:00"
-    },
-    {
-      "id": 311049,
-      "name": "Purple Dragon Outdoor Survival Messer,D2 Stahl Klinge,Schwarz G10 Ringgriff | Feststehendes Messer Full-Tang mit Kydex Scheide für Camping, Wandern, Angeln, Bus",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/410e8q2GRIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd54ec9c19958a88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:18:29+02:00"
-    },
-    {
-      "id": 292586,
-      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 79.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efed7647a71add88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:18:14+02:00"
-    },
-    {
-      "id": 311047,
-      "name": "i-Clyner Akku Staubsauger Kabellos 50 KPa/60 Min,Kabelloser Akkusauger mit Anti-Tangle-Bürste & LED-Display,Selbststehend,Wandladestation, für Tierhaare,Teppich",
-      "category": "haushalt",
-      "price": 89.98,
-      "priceBefore": 209.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41tS95Gp0ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfcecc5e37bbdcf7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:17:34+02:00"
-    },
-    {
-      "id": 299472,
-      "name": "Velway Buffettisch Gartentisch Klappbar 180x75cm Wetterfest Klapptisch | Schneller Einsatz, Kunststoff, Stabil Tisch mit Tragegriff, 6-8 Personen, Garten Terras",
-      "category": "haushalt",
-      "price": 37.99,
-      "priceBefore": 59.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41DWwMuPZxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d49751835c4ef2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:17:14+02:00"
     }
   ]
 }
