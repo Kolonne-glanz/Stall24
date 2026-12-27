@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T23:04:29.923742+00:00",
+  "updated_at": "2026-12-27T23:06:28.406164+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 260158,
+      "name": "NICI 45717 NICI Hauschuhe Walross Walbo Wabbel Gr. 38-41 – Plüsch-Hauschuhe rutschfest – Warme Kuscheltier Hausschuhe Winter für Jungen und Mädchen – Tier-Schuh",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/513IhlWV1OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/53094fee577c1353?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:04:54+02:00"
+    },
     {
       "id": 312765,
       "name": "Superfit Mädchen Bonny 0-800283 Hausschuhe, Blau Pink 8800, 34 EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/1c86279012fa31b8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:29:29+02:00"
-    },
-    {
-      "id": 295143,
-      "name": "Tefal Ingenio Black Stone 3-teiliges Pfannenset abnehmbarer Griff, 24/28 cm, stapelbar, platzsparend, Pfannenset Induktion mit Antihaftversiegelung, einfache Ha",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 82.52,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/31xD-L5d3YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d5de0678c6fe8ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:28:19+02:00"
     }
   ]
 }
