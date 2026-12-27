@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:36:24.293834+00:00",
+  "updated_at": "2026-12-27T12:38:29.062250+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311766,
+      "name": "Sternenhimmel Auto Ladegerät 4 in 1 Autoladegerät Sternenhimmel Projektor Auto Handy Ladegerät Einziehbares Auto Ladegerät USB C Schnellladegerät Auto Zubehör (",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51gACh6r0CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a4bab23c55f0993e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:38:25+02:00"
+    },
+    {
+      "id": 240314,
+      "name": "Boyfield Weihnachtsdeko Fenster, 2 Stück Weihnachtsbeleuchtung Innen mit Saugnäpfe & Timer, Fensterdeko Weihnachten Batterie für Weihnachten Deko Party Innen",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 8.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51GoHC2stUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06f342df53a7e837?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:38:25+02:00"
+    },
     {
       "id": 311764,
       "name": "Pro Breeze 2500W Ölradiator mit 11 Heizrippen und Rollen | Schnelle, gleichmäßige Wärme mit 3 Heizstufen und praktischem Tragegriff für flexiblen Einsatz",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/497ebec9e3bab088?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:21:04+02:00"
-    },
-    {
-      "id": 311646,
-      "name": "NordicTrack T Series 5 Laufband, einzigartige Größe, Schwarz",
-      "category": "sonstiges",
-      "price": 551.31,
-      "priceBefore": 799.0,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31lHcwoHCDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a199a63e1a855cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:20:34+02:00"
-    },
-    {
-      "id": 309526,
-      "name": "Für ein paar Dollar mehr - Ungeschnittene Fassung [Blu-ray]",
-      "category": "medien",
-      "price": 8.07,
-      "priceBefore": 11.53,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51Y0F4N9f-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/014c5c76df5aaec0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:20:19+02:00"
     }
   ]
 }
