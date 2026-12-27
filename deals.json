@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T09:56:24.837606+00:00",
+  "updated_at": "2026-12-27T09:58:23.175134+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 847,
+      "name": "Effeet Sneaker Socken Herren Damen 10 Paar, Atmungsaktive Baumwolle Sportsocken, Kurz Halbsocken Laufsocken Schwarz 39-42",
+      "category": "mode",
+      "price": 10.43,
+      "priceBefore": 32.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/41RBY7UWjSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00c8ed28a53d0f0f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:57:54+02:00"
+    },
+    {
+      "id": 5978,
+      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
+      "category": "haushalt",
+      "price": 104.99,
+      "priceBefore": 149.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:57:49+02:00"
+    },
+    {
+      "id": 311479,
+      "name": "Samsung Kühl-Gefrier-Kombination, Kühlschrank mit Gefrierfach, 203 cm, 390 l Gesamtvolumen, 114 l Gefrierteil, AI Energy Mode, Flaschenregal, Premium Black Stee",
+      "category": "haushalt",
+      "price": 550.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21i-KZAf2mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab28d715de24f757?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:57:49+02:00"
+    },
     {
       "id": 289410,
       "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/41a0c90d97e7d539?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:04:04+02:00"
-    },
-    {
-      "id": 311360,
-      "name": "ONLY Female Steppjacke ONLTAHIA Steppjacke | Langarm, Occasionwear, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 28.03,
-      "priceBefore": 44.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31ztx4tgRKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4663e32273749062?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:03:54+02:00"
-    },
-    {
-      "id": 240895,
-      "name": "WISO Steuer 2027 Amazon Exklusiv (für Steuerjahr 2026) Für Windows, Mac, Smartphones und Tablets | 2027 | Aktivierungscode per Email",
-      "category": "medien",
-      "price": 27.99,
-      "priceBefore": 49.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41wkxsOxsZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70e6259e0e2d5f3b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:03:49+02:00"
-    },
-    {
-      "id": 104133,
-      "name": "Beko FSE1074N Tischgefrierschrank/abnehmbare Arbeitsplatte - unterbaufähig/ 37 dB",
-      "category": "haushalt",
-      "price": 223.81,
-      "priceBefore": 339.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/11ok1Z+LyXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/55aea7efd464ebb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:03:29+02:00"
     }
   ]
 }
