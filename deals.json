@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T17:38:23.823020+00:00",
+  "updated_at": "2026-12-27T17:40:41.721418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 284649,
+      "name": "Fun House Peppa Pig Kindersitz, faltbar, Höhe 47 x B 54 x T 42 cm, Polyester, Rot",
+      "category": "haushalt",
+      "price": 17.24,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/418DuiuKjOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e86007c7fb1f494?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:39:59+02:00"
+    },
     {
       "id": 312275,
       "name": "Sterntaler Mütze mit Ohrenklappen und Bindebändern, Alter: ab 0-2 Monate, Größe: 37, Blau (Marine)",
@@ -1428,18 +1440,6 @@
       "discount": 53,
       "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
       "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:24:49+02:00"
-    },
-    {
-      "id": 312156,
-      "name": "YiYa Aufbewahrungstasche für Tannenbaum Aufbewahrungstasche（Rot） | Künstlicher Weihnachtsbaum Tannenbaum Tasche Wasserdichte Weihnachtsbaum-Aufbewahrungstasche",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41vwZ4GzY2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac1dc0bdd94be8de?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:24:49+02:00"
     }
