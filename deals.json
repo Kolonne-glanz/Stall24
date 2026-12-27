@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:58:28.675159+00:00",
+  "updated_at": "2026-12-27T14:00:58.510180+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311869,
+      "name": "COOSPO H6M Herzfrequenzmesser Pulsgurt Brustgurt Bluetooth ANT+ Konnektivität, Herzfrequenz Sensor IP67 Wasserdichter, Kompatibel mit Wahoo, Elite HRV, Rouvy, a",
+      "category": "sonstiges",
+      "price": 24.64,
+      "priceBefore": 28.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/3166-Li9-8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a93570cccbf88e86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:00:59+02:00"
+    },
+    {
+      "id": 311868,
+      "name": "Tommy Hilfiger Herren Poloshirt 1985 Regular Mw0mw17770 S/S, Huntsman Green, S",
+      "category": "mode",
+      "price": 41.12,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31xRYj42YfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7729174172bd2fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:00:49+02:00"
+    },
+    {
+      "id": 266798,
+      "name": "Vlazom Damen Schlafanzug Flanell Langarm Wärmer Pyjama Set Winter Hausanzug Lang Zweiteiliger Schlafanzug(S,Weinrot)",
+      "category": "mode",
+      "price": 23.39,
+      "priceBefore": 35.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31wkrEybg9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9471a9b5e0109ab1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:59:29+02:00"
+    },
     {
       "id": 311866,
       "name": "TP-Link, grau/weiß, TL-WR840N",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/048b721bde77b83a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T13:28:44+02:00"
-    },
-    {
-      "id": 311749,
-      "name": "Remington Multi- Haarschneidemaschine Profi [Nasenhaartrimmer, Ohrenhaartrimmer, Augenbrauenrasierer, Barttrimmer] Trimmer inkl. Aufsteckkamm+Detail&Barttrimmer",
-      "category": "drogerie",
-      "price": 23.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31-9QCYF5sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2418936d31b9bf00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:27:49+02:00"
-    },
-    {
-      "id": 308114,
-      "name": "2027 Neueste Tablet Kinder 9-Zoll Android 16, Tablet Kinder ab 3-14 Jahre, 32GB+TF 2TB, WiFi 6, BT 5.0, 5000mAh Akku, 1340x800 pixels, Widevine L1, Kindersicher",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 169.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51BbUk4iFHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75a336c5ef4f7372?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:26:24+02:00"
-    },
-    {
-      "id": 205261,
-      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T13:25:49+02:00"
     }
   ]
 }
