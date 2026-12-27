@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T10:06:23.432001+00:00",
+  "updated_at": "2026-12-27T10:08:25.246291+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311492,
+      "name": "Lichterkette Außen, 14M 360er LED Lichterkette Eisregen Außen mit Timer, Weihnachtsbeleuchtung Außen, Lichterkette Außen Strom Wasserdicht mit 8 Modi Memory-Fun",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 22.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51BNUax-2ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa5d9dd02c0b92a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:07:39+02:00"
+    },
+    {
+      "id": 311491,
+      "name": "HMTOPE Orthopädisches Hundebett Mittelgroße Hunde Waschbar, 91x64x15cm | Komfort Hundesofa mit Egg-Crate Schaumstoff, Vierseitiges Nackenrolle Kissen, rutschfes",
+      "category": "sonstiges",
+      "price": 28.79,
+      "priceBefore": 35.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31+90ucTFLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1a41d3a575835a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:07:09+02:00"
+    },
+    {
+      "id": 311490,
+      "name": "FRTEC Dragon Ball Switch 24 Games Case - Hart - Mehrfarbig - Nintendo Switch",
+      "category": "medien",
+      "price": 5.99,
+      "priceBefore": 6.29,
+      "discount": 5,
+      "image": "https://m.media-amazon.com/images/I/31gE+E5v9CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a28885fa7abf410b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:07:04+02:00"
+    },
+    {
+      "id": 311489,
+      "name": "BOSS WOMEN C_Cafrina 10281298 01 Rust/Copper 222 42",
+      "category": "mode",
+      "price": 256.64,
+      "priceBefore": 349.0,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/31MeNSm4LjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ef93f38c8237e9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:06:24+02:00"
+    },
     {
       "id": 60810,
       "name": "Braun Rasierer Herren Elektrisch Series 6, 62-G1200si, Grau | Kabelloser Elektrorasierer, Barttrimmer, 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. 1 Präzi",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/1de4ae806137f9fd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:09:44+02:00"
-    },
-    {
-      "id": 300657,
-      "name": "Ninja BlendBoss Mixer mit tragbarem Becher, Sand DB351EUSD1 | Mixgerät mit abnehmbarem Reisebecher, 3 voreingestellte Auto-Modi",
-      "category": "haushalt",
-      "price": 89.9,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31lHYwQi+UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a418b7b7ada94636?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:09:14+02:00"
-    },
-    {
-      "id": 290491,
-      "name": "ELDEN RING - Standard Edition [PlayStation 5] + PSN Guthaben | 20 EUR | deutsches Konto | PS5/PS4 Download Code",
-      "category": "medien",
-      "price": 44.99,
-      "priceBefore": 59.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41ASVmMPZ6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f649a70ad8e3e57?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:08:59+02:00"
-    },
-    {
-      "id": 311370,
-      "name": "LOVEVOOK Laptop Rucksack Damen, 15,6 Zoll Schulrucksack Teenager Mädchen Schultasche Wasserdicht Travel Backpack Women Uni School Bag Fashion City Tagesrucksack",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 42.99,
-      "discount": 77,
-      "image": "https://m.media-amazon.com/images/I/41Egu1wxvtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87920bb7b3c005f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:08:54+02:00"
-    },
-    {
-      "id": 309604,
-      "name": "G-STAR 3301 Skinny Jeans",
-      "category": "mode",
-      "price": 32.5,
-      "priceBefore": 130.0,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/31onq83Q8LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/443132ab08d8036a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:08:24+02:00"
     }
   ]
 }
