@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T15:42:21.751882+00:00",
+  "updated_at": "2026-12-27T15:44:23.380750+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 261583,
+      "name": "Friptspyg Yogahose Damen Gerade Hose Stretch High Waist Freizeithose | Gerade Yogahose Mit Taschen,Für Bewegung Und Freizeit,Weiches Material, Atmungsaktiv Und ",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 25.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/314RotquqaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/539185adce8bffd6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:44:14+02:00"
+    },
+    {
+      "id": 312063,
+      "name": "Lmrbelec Smart Tracker Tags für Android & iOS, Funktioniert mit Apple Find My & Google's Find Hub, Schlüsselfinder Tracking Tag für Gepäck, Brieftasche, Fahrrad",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 18.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/412FawbOLUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e107b6b95556226?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:42:54+02:00"
+    },
     {
       "id": 152269,
       "name": "Russell Hobbs Reiskocher 1,2l inkl. Dampfgarer -Einsatz mit Aroma-Klappdeckel (Warmhaltefunktion, antihaftbeschichteter Gartopf, Reislöffel & Messbecher, Edelst",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/4c2363f04ef4a9ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:36:19+02:00"
-    },
-    {
-      "id": 228965,
-      "name": "Fixwal Glasvasen für Blumen, 36 Stück, Knospenvasen, Tafelaufsätze, Mini-Vasen, Vorteilspack, rustikale Hochzeitsdekoration, Vintage-Look, Heimtischdekoration, ",
-      "category": "haushalt",
-      "price": 34.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51vT0dWMolL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f771aadfa1c40f40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:36:14+02:00"
-    },
-    {
-      "id": 295120,
-      "name": "The Outer Worlds 2 – Premium Edition –PlayStation 5 [Disc + Code in der Spieleverpackung]",
-      "category": "medien",
-      "price": 48.37,
-      "priceBefore": 99.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/51x3-xAgSnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/671754bb54d1a74e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:35:39+02:00"
     }
   ]
 }
