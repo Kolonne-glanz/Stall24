@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T20:01:00.531288+00:00",
+  "updated_at": "2026-12-27T20:02:23.156219+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312078,
+      "name": "Superfit Weiblich HUSKY1 Blau/Rosa 8020",
+      "category": "mode",
+      "price": 42.2,
+      "priceBefore": 74.95,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31kbldmpLDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93e142d3ad694a12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:01:34+02:00"
+    },
     {
       "id": 312529,
       "name": "Haribo Goldbären Dose 450g (in der Bärendose)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:39:04+02:00"
-    },
-    {
-      "id": 312410,
-      "name": "Yaheetech Bürostuhl Schreibtischstuhl ohne Armlehne Drehstuhl mit Rollen | Schreibtischstuhl ergonomischer Bürosessel, Höhenverstellbar Polsterstuhl mit Wippfun",
-      "category": "haushalt",
-      "price": 55.97,
-      "priceBefore": 69.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41wP5++ZndL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7170e085a69810ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:38:34+02:00"
     }
   ]
 }
