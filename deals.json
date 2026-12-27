@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T00:58:24.059092+00:00",
+  "updated_at": "2026-12-27T01:00:58.410497+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 146281,
+      "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
+      "category": "elektronik",
+      "price": 8.49,
+      "priceBefore": 18.98,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/51nQfFpYlJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83119be2b5bc9811?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:00:49+02:00"
+    },
+    {
+      "id": 310943,
+      "name": "TidyBliss Gummibesen mit Stiel 140 cm, Besen Gummiborsten Tierhaare, SilikonBesen Innen mit Abzieher zum Entfernen, Mikrofasertücher von Tiere Katzen Hunde Haar",
+      "category": "haushalt",
+      "price": 16.58,
+      "priceBefore": 21.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41pgsckh2QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4252c0620055a6e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:00:29+02:00"
+    },
+    {
+      "id": 310942,
+      "name": "SANMEIHO Nakiri Messer 18cm Japanisches Gemüsemesser Küchenmesser | 5 Lagen Clad-Stahl mit 10Cr15MoV Kern, Ergonomischer Pakkaholz-Griff, Scharfe Klinge für Per",
+      "category": "elektronik",
+      "price": 31.57,
+      "priceBefore": 49.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/415GzLgKsNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800445e7284107a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:59:34+02:00"
+    },
+    {
+      "id": 303572,
+      "name": "Vacsora Akku Staubsauger kabellos mit Wischfunktion 70KPa/680W/80Min | Akku Staubsauger mit Wischfunktion,Abnehmbarer Akku,Faltbar Flexology,Freistehend,Saugkra",
+      "category": "haushalt",
+      "price": 149.99,
+      "priceBefore": 269.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41bhh2py7IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/111a0edd7f470966?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:58:59+02:00"
+    },
+    {
+      "id": 310940,
+      "name": "Neighbour’s Friend® Pink Eiskugelform XL 3er Set – Stylische patentierte Eiswürfelform für Cocktails, Infused Water & Iced Coffee – 18 große runde Eiswürfel Pla",
+      "category": "haushalt",
+      "price": 31.06,
+      "priceBefore": 42.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51v9jmHQ5bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e06bc4706c0fdda6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:58:54+02:00"
+    },
+    {
+      "id": 304939,
+      "name": "OSRAM LED-Lampe Filament A60 Kolbenform E27 7W 806lm IP20 | LED Base Classic A 60 Filament, LED Lamps, klar, 60 mm dia, 10000 h, 5-Pack",
+      "category": "haushalt",
+      "price": 9.49,
+      "priceBefore": 12.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/31eoPO70-iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd255379c8b94ca5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:58:34+02:00"
+    },
+    {
+      "id": 263252,
+      "name": "Osram LED Base Classic B Lampe, in Kerzenform mit E14-Sockel, nicht dimmbar, Ersetzt 40 Watt, Filementstil Klar, Warmweiß - 2700 Kelvin, 3 Stück (1er Pack)",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 11.39,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31e4sWi2W-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7177fcdfca46053?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:58:29+02:00"
+    },
     {
       "id": 310937,
       "name": "BAUBECK Sägeblatt 305x30 3mm Zuschnitt in Holz & Alu, 48 Zähne für Kappägen, wie Metabo KGS 305 M, Bosch GCM 12 GDL/SDE kompatibel, Kreissägeblatt 305, Kappsäge",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/9dfff7feb5c167ba?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:12:04+02:00"
-    },
-    {
-      "id": 14399,
-      "name": "Snocks Herren & Damen Sneaker Socken (6x Paar) Lange Haltbarkeit Dank Bester Qualität 6x Weiß, 39 - 42",
-      "category": "mode",
-      "price": 22.49,
-      "priceBefore": 29.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/316rTJShlEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66ac9cccc654d993?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:04+02:00"
-    },
-    {
-      "id": 184793,
-      "name": "BONTEC TV Wandhalterung 17-86 Zoll, bis zu 75 kg, 30 mm Wandabstand | Neigbare TV Halterung inklusive Wasserwaage und Kabelbindern, einfache Installation, max. ",
-      "category": "elektronik",
-      "price": 18.77,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41QN3dDgqGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e1817a853495b510?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:04+02:00"
-    },
-    {
-      "id": 310822,
-      "name": "RYOBI 18 V ONE+ Akku-Universalstreuer OSS1800, ohne Akku & Ladegerät",
-      "category": "werkzeug",
-      "price": 63.03,
-      "priceBefore": 84.29,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31fh-++bYZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/486e88ffb65d3827?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:11:29+02:00"
-    },
-    {
-      "id": 310821,
-      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Trip",
-      "category": "mode",
-      "price": 41.52,
-      "priceBefore": 75.0,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31+2J0SIdoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e50ed4d6fa7baa13?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:10:54+02:00"
-    },
-    {
-      "id": 26,
-      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
-      "category": "werkzeug",
-      "price": 17.96,
-      "priceBefore": 22.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:10:39+02:00"
-    },
-    {
-      "id": 310819,
-      "name": "FISCHER Erwachsene Urban Fahrradhelm, LANO weiß, L/XL 58-61",
-      "category": "sonstiges",
-      "price": 22.75,
-      "priceBefore": 32.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41DDMIpADdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c09aaf58a44ba02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:10:24+02:00"
-    },
-    {
-      "id": 310818,
-      "name": "Barbie in the Nutcracker Puppen | Überraschende Tutu-Verwandlung, Ombre-Tutu, Herz-Medaillonkette und Zauberstab, JLW54",
-      "category": "spielzeug",
-      "price": 25.92,
-      "priceBefore": 34.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/31yubrdYNkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/154c05f2e101f7b8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:10:14+02:00"
     }
   ]
 }
