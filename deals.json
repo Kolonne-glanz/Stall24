@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T14:38:21.973822+00:00",
+  "updated_at": "2026-12-27T14:40:50.891574+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311958,
+      "name": "Canon RF-S 55-210mm F5-7.1 is STM Sport & Action Teleobjektiv, is | 88-336mm Vollformat-Äquivalent; STM-Autofokusmotor für präzise Nachführung; bis zu 4,5 Blend",
+      "category": "elektronik",
+      "price": 299.0,
+      "priceBefore": 373.42,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41jZJ38x+0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0274dd70d2165c69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:40:39+02:00"
+    },
+    {
+      "id": 311957,
+      "name": "Canon RF-S 10-18mm F4.5-6.3 is STM Ultraweitwinkel-Objektiv, APS-C | Ultraweitwinkel für Landschaft und Architektur; 10-18mm F4.5-6.3, 16-29mm Vollformat-Äquiva",
+      "category": "elektronik",
+      "price": 259.99,
+      "priceBefore": 324.74,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31ACakzc8nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c2b5aa922c479ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:40:19+02:00"
+    },
+    {
+      "id": 311956,
+      "name": "Marc OߴPolo Damen Steppweste, Rosa, 44 | mit Stehkragen, Slim Fit",
+      "category": "mode",
+      "price": 119.74,
+      "priceBefore": 149.95,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41ihBGlNZXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/155a9fa363895b65?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:38:59+02:00"
+    },
+    {
+      "id": 311955,
+      "name": "Canon RF 28mm F2.8 STM Vollformat-Objektiv, kompakt & leicht, 120g | Vollformat 28mm Festbrennweite, f/2,8 bis f/22 Blende, STM Autofokus-Motor; kompakt 120 g, ",
+      "category": "elektronik",
+      "price": 275.0,
+      "priceBefore": 369.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/316PMOma0kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c292e6c7038bc925?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:38:54+02:00"
+    },
+    {
+      "id": 311954,
+      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, XL",
+      "category": "mode",
+      "price": 28.91,
+      "priceBefore": 99.9,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5614e7f7eee78a5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:38:24+02:00"
+    },
     {
       "id": 160231,
       "name": "Rowenta Silence Steam Pro Dampfbügelstation, 2800 W, Dauerdampfmenge 150 g/Min, extra Dampfstoß 620 g/min, Eco-Funktion, 1300 ml abnehmbarer Wassertank, Schwarz",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/0c73495e0c3371f5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:37:39+02:00"
-    },
-    {
-      "id": 311838,
-      "name": "kurzgesagt Habit Journal | Gewohnheitstracker (Englische Ausgabe) | Journal für Gewohnheiten, Routinen, Selbstreflexion | Habit Tracker basiert auf wissenschaft",
-      "category": "haushalt",
-      "price": 22.0,
-      "priceBefore": 28.9,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41Peo-AQa3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/799da7f23396592e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:36:34+02:00"
-    },
-    {
-      "id": 311837,
-      "name": "SHEBA Adult Selection Huhn Katzennassfutter in Sauce 22 x 85 g | 100% hochwertige Zutaten, Huhn, Nahrung für Erwachsene Katzen, Hauptfutter, ohne künstliche Kon",
-      "category": "sonstiges",
-      "price": 9.9,
-      "priceBefore": 14.0,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41IavvLmUaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/95837ac19b85f802?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:35:29+02:00"
-    },
-    {
-      "id": 311836,
-      "name": "Crocs Peanuts Classic Clog, Mehrfarbig, Kleinkind, EU 19-20 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu r",
-      "category": "mode",
-      "price": 17.92,
-      "priceBefore": 49.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/31k0OfjJz7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7f56bc0650fee5ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:35:19+02:00"
-    },
-    {
-      "id": 311835,
-      "name": "Welsauber Nasssauger Polsterreiniger Gerät, Waschsauger und Teppichreiniger | Kompakter Textilreiniger mit 1,8 L Wassertank und 18 kPa Saugkraft für Teppiche, P",
-      "category": "haushalt",
-      "price": 61.74,
-      "priceBefore": 99.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41iJb+DLB7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2604abf0650af56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:34:49+02:00"
-    },
-    {
-      "id": 101743,
-      "name": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und",
-      "category": "haushalt",
-      "price": 169.99,
-      "priceBefore": 249.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41Wcq4-9FnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa2da7d0f00e48db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:32:29+02:00"
     }
   ]
 }
