@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T06:42:22.170092+00:00",
+  "updated_at": "2026-12-27T06:44:22.480121+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311112,
+      "name": "Bosch Professional 12V System Akku Schlagbohrschrauber GSB 12V-35 (Drehmoment hart/weich 20/35 Nm, inkl. 2x 3.0Ah Akku, Ladegerät GAL 12V-40, L-BOXX)",
+      "category": "werkzeug",
+      "price": 189.99,
+      "priceBefore": 323.62,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41AB2ITHG2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d7c156ec1ae78424?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:43:24+02:00"
+    },
     {
       "id": 6768,
       "name": "Ninja Double Stack XL Heißluftfritteuse, 9,5 L, 6-in-1, Schwarz/Kupfer | 2 vertikale Schubladen, 4 Kochstufen, 2 Einschübe, platzsparendes Design, 8 Portionen, ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/cbed0ab7566c60ca?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:06:49+02:00"
-    },
-    {
-      "id": 310991,
-      "name": "Collistar LIFT HD+ Liftender & Glättender Korrekturstift, Waterproof, Lifting-Effekt, Anti-Augenringe, Anti-Tränensäcke, ohne Silikone & Duftstoffe, 0 Avorio, 4",
-      "category": "drogerie",
-      "price": 7.99,
-      "priceBefore": 28.0,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/217N4bDc9HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82e9954a2946f6cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:02:24+02:00"
     }
   ]
 }
