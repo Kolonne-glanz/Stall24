@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T10:50:40.113463+00:00",
+  "updated_at": "2026-12-27T10:52:23.244431+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 34829,
+      "name": "SHOKZ OpenRun Knochenschall Kopfhörer, IP67 Wasserdicht, Schwarz | 8 Std. Akku, IP67, Noise-Cancelling-Mikrofon, USB-C, Open-Ear Sport Kopfhörer, mit Sport-Stir",
+      "category": "elektronik",
+      "price": 99.0,
+      "priceBefore": 139.0,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/21BQRRdaWdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d14fe8241149b90c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:50:49+02:00"
+    },
     {
       "id": 311576,
       "name": "Cecotec Inselhaube Bolero Flux CCT 1806900 Inox A++, 180 cm, 689,5 m³/h | 689,5 m³/h, DC-Motor, Touch-Panel, 3 Stufen + 2 Booster, Wärmesensor, Air Cleaning, di",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/a9d3cbb4867c432e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:49:34+02:00"
-    },
-    {
-      "id": 87091,
-      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
-      "category": "lebensmittel",
-      "price": 11.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:49:04+02:00"
     }
   ]
 }
