@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T20:18:21.830372+00:00",
+  "updated_at": "2026-12-27T20:20:53.929253+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312555,
+      "name": "naspaluro Ergonomischer Bürostuhl mit Atmungsaktiver Netzbespannung, Schreibtischstuhl mit Verstellbarer Armlehnen, Kopfstütze, Lordosenstütze, Höhenverstellung",
+      "category": "haushalt",
+      "price": 67.98,
+      "priceBefore": 69.98,
+      "discount": 3,
+      "image": "https://m.media-amazon.com/images/I/41R3pqBuGqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3cd463013449b2c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:20:44+02:00"
+    },
+    {
+      "id": 282389,
+      "name": "Calvin Klein Herren Übergangsjacke Padded Nylon mit Kapuze, Schwarz (Black), L",
+      "category": "mode",
+      "price": 42.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/317H5U7SHoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45210f06f58bd8bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:20:09+02:00"
+    },
+    {
+      "id": 312553,
+      "name": "Emporio Armani Men's Pattern Mix Long Pajamas Blue L",
+      "category": "mode",
+      "price": 59.26,
+      "priceBefore": 90.28,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/312pmIo1RrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/28e6784633ebafee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:19:54+02:00"
+    },
+    {
+      "id": 312552,
+      "name": "Schiesser Herren Schlafhose lang Web - Mix + Relax - Cotton",
+      "category": "mode",
+      "price": 29.97,
+      "priceBefore": 49.95,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41NgJIR82BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb39ffa7550b306b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:19:04+02:00"
+    },
+    {
+      "id": 218568,
+      "name": "Only & Sons Herren Onshall Coat OTW, Black, L",
+      "category": "mode",
+      "price": 20.28,
+      "priceBefore": 49.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/31COyFfWdwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f5f4211fd202c56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:18:49+02:00"
+    },
+    {
+      "id": 26,
+      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
+      "category": "werkzeug",
+      "price": 17.96,
+      "priceBefore": 22.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:18:49+02:00"
+    },
     {
       "id": 267309,
       "name": "Inateck Hülle mit Tastatur für iPad 11(A16)/10. Gen, Ultraleicht 427g | Kompatibel mit iPad Air 11\" M4 2026/M3/M2, Air 5/4, Pro 11\", mit Stiftfach, AirTap, Grau",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:53:19+02:00"
-    },
-    {
-      "id": 312435,
-      "name": "CABAIA Rucksack Damen Adventurer Fortaleza 18L - Wasserabweisend | Laptopfach 13\" · Handgepäck · Weite Öffnung · MOLLE-System · Individualisierbar · Peta vegan ",
-      "category": "mode",
-      "price": 62.0,
-      "priceBefore": 89.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41wftZyfRSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa9abad5631c56a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:52:44+02:00"
-    },
-    {
-      "id": 312434,
-      "name": "Etseinri 10K 8K 4K HDMI 2.1 Kabel 1M Zertifiziert Ultra High Speed 2 Stück | HDMI-Kabel 48 Gbit/s 4K bei 240/165/144/120/60 Hz 0.01 ms eARC VRR HDR10+ Fernseher",
-      "category": "elektronik",
-      "price": 15.19,
-      "priceBefore": 26.44,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51maSLRC6aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/436933f96ef93fb1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:52:04+02:00"
-    },
-    {
-      "id": 312433,
-      "name": "Oirlv Cremeweiß Holz Uhrenbox Uhrenständer 13x9,5cm | Box mit Kissen – schützt Uhren & Armbänder. Ideal für Reise & Zuhause",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 28.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41Wmn9GTFNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/716a1a94756c9062?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:51:54+02:00"
-    },
-    {
-      "id": 286872,
-      "name": "The Body Source Himalaya Salzlampe (3-5 kg) mit Dimmerschalterlicht aus der Salt Range Pakistan auf einem Holzständer - Nachtlicht inkl.10W Glühbirnen und Gesch",
-      "category": "haushalt",
-      "price": 23.74,
-      "priceBefore": 42.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/51SZqLyWJaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a71923ca785660ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:51:49+02:00"
-    },
-    {
-      "id": 88875,
-      "name": "bugatti-Herren-Sneaker-341-AWS01, Black, 41",
-      "category": "mode",
-      "price": 75.84,
-      "priceBefore": 89.95,
-      "discount": 16,
-      "image": "https://m.media-amazon.com/images/I/31H5LvBJIWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2beb551d00aa1972?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:51:19+02:00"
-    },
-    {
-      "id": 274104,
-      "name": "Everyday Womens Waterproof Jacket Navy M",
-      "category": "sonstiges",
-      "price": 24.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31faA6Gz+aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:51:14+02:00"
     }
   ]
 }
