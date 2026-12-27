@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T10:10:37.853556+00:00",
+  "updated_at": "2026-12-27T10:12:24.638188+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291335,
+      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
+      "category": "spielzeug",
+      "price": 34.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:12:04+02:00"
+    },
+    {
+      "id": 276930,
+      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox",
+      "category": "mode",
+      "price": 27.68,
+      "priceBefore": 75.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/caee78364beb0d7e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:11:34+02:00"
+    },
+    {
+      "id": 73609,
+      "name": "TOM TAILOR Elin Damen Umhängetasche Crossbody Bag Mittelgroß Schwarz",
+      "category": "mode",
+      "price": 35.87,
+      "priceBefore": 55.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41XYYkQfKpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d851a66df1298990?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:11:29+02:00"
+    },
+    {
+      "id": 311500,
+      "name": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz, Taubengrau Mikro Wildleder, 44.5 EU",
+      "category": "mode",
+      "price": 29.47,
+      "priceBefore": 34.4,
+      "discount": 14,
+      "image": "https://m.media-amazon.com/images/I/31Y9K1LS6TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5e185efe7fde79a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:10:54+02:00"
+    },
+    {
+      "id": 311499,
+      "name": "Freelander Nakiri Messer, Geschenk für Männer und Frauen | Profi Gemüsemesser mit Holzgriff, Japanisches Damastmuster Kochmesser für präzises Schneiden, Hacken ",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 26.59,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41MGZsDzdNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2403d91da0541504?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:10:44+02:00"
+    },
     {
       "id": 24101,
       "name": "Mattel Games UNO Flex Kartenspiel, ab 7 Jahren, 2–10 Spieler | Klassisches Spielprinzip, spezielle Flex-Karten sorgen für Abwechslung, für Kinder, Jugendliche u",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:15:49+02:00"
-    },
-    {
-      "id": 221229,
-      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
-      "category": "drogerie",
-      "price": 21.5,
-      "priceBefore": 64.0,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52f64145ba72ff85?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:15:49+02:00"
-    },
-    {
-      "id": 279191,
-      "name": "animonda vom Feinsten Senior Katzenfutter nass Nassfutter mit Rind (32x 100g), Katzenfutter ab 7 Jahren, ohne Getreide ohne Zucker, mit frischen, fleischigen Zu",
-      "category": "sonstiges",
-      "price": 14.09,
-      "priceBefore": 28.48,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51sqv7ljA-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d890233db33f45f7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:15:14+02:00"
-    },
-    {
-      "id": 138136,
-      "name": "LIEBESKIND Berlin Damen-Handketten Edelstahl (gold)",
-      "category": "mode",
-      "price": 36.99,
-      "priceBefore": 69.9,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/31+SSZlaiuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1676527cce0fbfa0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:15:04+02:00"
-    },
-    {
-      "id": 268620,
-      "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose ergonomische RGB-Gaming-Maus - optischer 35K DPI Sensor (4-Wege-Scrollrad, 13 anpassbare ",
-      "category": "elektronik",
-      "price": 96.43,
-      "priceBefore": 179.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/41jBG39ApyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d81e4568714c3524?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:13:44+02:00"
-    },
-    {
-      "id": 311379,
-      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 3.000 U/min, AKC200NH, Nordic Home K",
-      "category": "haushalt",
-      "price": 12.99,
-      "priceBefore": 20.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31bz56q89dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/152db4ea16bb8631?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:12:54+02:00"
     }
   ]
 }
