@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T22:34:23.633441+00:00",
+  "updated_at": "2026-12-27T22:36:23.171739+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312731,
+      "name": "Dnenellr Heizdecke XXL 200 x 180 cm, 6 Heizstufen, Abschaltautomatik | Elektrische Wärmedecke für Bett und Sofa, 1–10-Stunden-Timer, Überhitzungsschutz, Waschba",
+      "category": "drogerie",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41YqqXgFQRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58ab35ffb90bb57c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:36:09+02:00"
+    },
+    {
+      "id": 312730,
+      "name": "YUNZII X98 QMK/VIA Kabellose Mechanisch Gaming Tastatur(Purple,Snow Switch) | BT5.0/USB-C/2,4 GHz,1800 Layout mit Nummernblock,Transparent Tastatur, Vorgeschmie",
+      "category": "elektronik",
+      "price": 87.99,
+      "priceBefore": 109.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41wTzFDyRUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/65907cff967310ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:34:54+02:00"
+    },
+    {
+      "id": 312728,
+      "name": "fischer Red-Box DuoPower, Sortimentsbox mit 280 DuoPower Dübeln (30 Stk. 5 x 25, 140 Stk. 6 x 30, 80 Stk. 8 x 40, 30 Stk. 10 x 50), vorsortiertes Dübel-Set für ",
+      "category": "werkzeug",
+      "price": 25.89,
+      "priceBefore": 32.39,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51iJGuYqohL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab988e76b21797fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:34:49+02:00"
+    },
+    {
+      "id": 312729,
+      "name": "Pallit Hubwagen Five-R 2500 kg Stahl Gabellänge 1150 mm Gummiräder | Handhubwagen für Europaletten – Palettenhubwagen mit PU-Lenkrädern, vollständig montiert, f",
+      "category": "haushalt",
+      "price": 349.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41sjz1pg56L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd81501de9a65856?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:34:49+02:00"
+    },
     {
       "id": 312727,
       "name": "ONLY ONLSEDONA Light Coat OTW NOOS | Langarm, Midi, Casual, Bei max. 30 grad waschen",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/c491b96407afae88?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:03:04+02:00"
-    },
-    {
-      "id": 312611,
-      "name": "LEGO Ninjago Der Drache des Lebens 71859 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Drachenfigur, Mini-Mech, 8 Minifiguren & Schwerter, Ninja Geschenk, 1050 Tei",
-      "category": "spielzeug",
-      "price": 66.99,
-      "priceBefore": 99.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/517-cD4cWOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0507f4c5de10028?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:02:34+02:00"
-    },
-    {
-      "id": 312610,
-      "name": "Fisherman's Friend ohne Zucker extra stark, 24er Pack (24 x 25 g Beutel) | Menthol-Bonbons ohne Zucker & vegan, Mints mit Eukalyptus-Geschmack, 24er Großpackung",
-      "category": "lebensmittel",
-      "price": 22.71,
-      "priceBefore": 28.56,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/4137eOGCbeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d774de160b4d889e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:00:59+02:00"
-    },
-    {
-      "id": 312609,
-      "name": "QUEENWEN WLAN Steckdose 16A Smart WiFi Steckdose mit Stromzähler | Smart Steckdosen mit Zeitschaltuhr Smart Plug mit Sprachsteuerung, Kompatibel mit Tuya APP Sm",
-      "category": "elektronik",
-      "price": 8.99,
-      "priceBefore": 13.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41+GJY5BssL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd0c9256d4e4a96f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:00:09+02:00"
-    },
-    {
-      "id": 312608,
-      "name": "adidas Herren Entrada 26 Track Sweatshirt, Black/White, XXL",
-      "category": "sonstiges",
-      "price": 24.99,
-      "priceBefore": 40.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31pIG+4B6-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d38a76ae99afab1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:59:24+02:00"
     }
   ]
 }
