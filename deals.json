@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T23:12:26.392380+00:00",
+  "updated_at": "2026-12-27T23:14:23.365093+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312775,
+      "name": "Tommy Hilfiger Herren Hemd Linen Essential Gingham Regular Fit, Türkis (Crushed Mint/Check), XXL",
+      "category": "mode",
+      "price": 19.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/318IuxmiMWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11c8ec9afe6721de?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:13:39+02:00"
+    },
+    {
+      "id": 312774,
+      "name": "EMEMA Kissenbezug 45x45 Kordsamt Salbeigrün Serie Sofakissen 4er Set | Dekokissen Kissenbezüge Kord Kissenhülle Zierkissenbezug Dekorative Cord Kissen Weiche fü",
+      "category": "haushalt",
+      "price": 16.61,
+      "priceBefore": 24.49,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/412FOdGX0gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75b58b682f8ef2f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:12:54+02:00"
+    },
     {
       "id": 312773,
       "name": "Wella Professionals OIL REFLECTIONS Light Hair Oil (100ml) | Haaröl mit Kamillenöl und Weißtee-Extrakt, Anti Frizz Haarpflege - Für ein glänzendes Finish",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/79826569be098364?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:34:19+02:00"
-    },
-    {
-      "id": 205389,
-      "name": "Eastpak Tranverz L Koffer 121L Groß Weichschale Rollen Reisegepäck | TSA Schloss",
-      "category": "mode",
-      "price": 122.0,
-      "priceBefore": 205.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21pCHjSvqTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e4df89d4e77f40b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:34:14+02:00"
-    },
-    {
-      "id": 302598,
-      "name": "IBF Schreibtisch Schwarz Computer Desk PC Tisch Gaming Bürotisch 140 cm | Büro Homeoffice Arbeitszimmer Schreibtisch Computertisch Bürotisch klein aus Holz Eich",
-      "category": "haushalt",
-      "price": 111.99,
-      "priceBefore": 139.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41vg-KASO9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/52566cddd8df7d90?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:33:44+02:00"
     }
   ]
 }
