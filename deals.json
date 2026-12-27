@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T18:44:31.391571+00:00",
+  "updated_at": "2026-12-27T18:46:33.028440+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312419,
+      "name": "Einhell VDE 20-tlg. Schraubendreher-Set | Schraubendrehergriff | Wechselklingen | SL / PH / PZ / T | Phasenprüfer | Schaltschrankschlüssel | inkl. Tasche",
+      "category": "werkzeug",
+      "price": 39.4,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41gLVgYseGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9932b15d24969c25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:45:04+02:00"
+    },
     {
       "id": 169221,
       "name": "MORE Zerup, Peach Iced Tea, 4 x 65 ml, für bis zu 32 l Fertiggetränk | Zuckerfreier Sirup mit u.a. echten Fruchtextrakten, vegan, zero Kalorien - made in German",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8f670d18e716a60d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:54:14+02:00"
-    },
-    {
-      "id": 302022,
-      "name": "Hisense WD3S8043BW3 Waschtrockner, ConnectLife, 16 Programme 8 Kg, waschen 5Kg trocknen, 54 Liter 1400 Umin, Dampffunktion, JetWash, Anti-Allergie Program, Auto",
-      "category": "haushalt",
-      "price": 398.05,
-      "priceBefore": 529.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41bvr8qZOKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:54:09+02:00"
     }
   ]
 }
