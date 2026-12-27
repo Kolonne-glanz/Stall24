@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T09:16:22.175841+00:00",
+  "updated_at": "2026-12-27T09:18:23.511654+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311387,
+      "name": "JosiCat Sterilised Classic | 10kg | Katzenfutter trocken mit Geflügel | Premium Trockenfutter mit Reis für kastrierte erwachsene Katzen | wenig Fett & viel Prot",
+      "category": "sonstiges",
+      "price": 27.54,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31OfdMOQKIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/28c8c937581db26c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:17:44+02:00"
+    },
+    {
+      "id": 308273,
+      "name": "Offene Ohr Kabellose Ohrhörer, Sport Bluetooth mit Echtzeitübersetzung | Kopfhörer mit 80 Stunden Akkulaufzeit, LED-Akkuanzeige, Geräuschunterdrückung, klarer S",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 169.99,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/41dLSEsJYnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5fc040754f04b27a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:17:29+02:00"
+    },
+    {
+      "id": 311385,
+      "name": "Bear Mountain Kirschholz-Pellets für Smoker, Grill und Grill, 18 kg Beutel | Funktioniert in allen Pellet-Grills, reines 100 % Hartholz, keine Füllstoffe oder Ö",
+      "category": "haushalt",
+      "price": 26.39,
+      "priceBefore": 32.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41rjk7FetRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5a9b4bbedecc7eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:16:39+02:00"
+    },
     {
       "id": 311384,
       "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/b6839aac07d39833?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:18:49+02:00"
-    },
-    {
-      "id": 32482,
-      "name": "Metroid Prime 4: Beyond - [Nintendo Switch]",
-      "category": "medien",
-      "price": 22.28,
-      "priceBefore": 59.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/51i3QHtWlqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66f7040226921139?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:18:14+02:00"
-    },
-    {
-      "id": 6629,
-      "name": "LISTERINE Advanced White Mundspülung milder Geschmack, 6 x 500 ml | Mundwasser zur Entfernung hartnäckiger Zahnverfärbungen, weißere Zähne in nur 1 Woche, bekäm",
-      "category": "drogerie",
-      "price": 16.92,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41kGe1+aiRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/51d71586a29cce91?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:18:04+02:00"
-    },
-    {
-      "id": 2446,
-      "name": "Amazon Echo Spot, Weiß (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 79.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/415995dePML._SL500_.jpg",
-      "url": "https://s.pirat.deals/0cb3f4a8ab7c3837?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:18:04+02:00"
     }
   ]
 }
