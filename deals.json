@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:50:38.276349+00:00",
+  "updated_at": "2026-12-27T17:52:24.304096+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 289136,
+      "name": "Russell Hobbs Wasserkocher Glas, Mit BRITA MAXTRA+ Filter, 2200 Watt | LED-Beleuchtung, Elektronische Kartuschenwechselanzeige, Automatische Deckelöffnung, Verd",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 73.89,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41aInbxPoLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf495e53524e151e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:51:59+02:00"
+    },
+    {
+      "id": 306643,
+      "name": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS free | 100% Vegetarian a",
+      "category": "drogerie",
+      "price": 5.47,
+      "priceBefore": 9.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/413Z-aWpJUS._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:51:49+02:00"
+    },
+    {
+      "id": 312296,
+      "name": "JACK & JONES JJEGLOBE Knit Crew Neck NOOS | Regular Fit, Einfarbig, Langarm, Casual, Bei max. 40°C im schongang waschen",
+      "category": "mode",
+      "price": 27.95,
+      "priceBefore": 39.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41Dripv7B8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/28b9b6bbc0d5a9e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:51:14+02:00"
+    },
     {
       "id": 312295,
       "name": "NAME IT Nkfrunica Ss Tunic",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3ba3387021ad0fd9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:39:34+02:00"
-    },
-    {
-      "id": 282348,
-      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
-      "category": "elektronik",
-      "price": 31.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:39:04+02:00"
-    },
-    {
-      "id": 71891,
-      "name": "Samsung Crystal U7099H 4K 75 Zoll (189 cm), UHD Fernseher, Smart TV, 2026 | Crystal Prozessor 4K, HDR10+, Vision AI Companion, Gaming Hub, Metal Stream Design, ",
-      "category": "elektronik",
-      "price": 559.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41LmjNE-PML._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d448fe34c3c7511?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:36:59+02:00"
-    },
-    {
-      "id": 224249,
-      "name": "Krups KH442D Control Line Premium Toaster, Edelstahl, 2 kurze Schlitze für 2 Scheiben, Brötchenaufsatz, 6 Bräunungsgrade, 850 W, 23.6 x 32.4 x 20.2 cm, Silber/ ",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 61.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41tCvSvh6KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e30d5bb4111350e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:36:09+02:00"
     }
   ]
 }
