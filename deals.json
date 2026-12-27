@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:22:21.634030+00:00",
+  "updated_at": "2026-12-27T06:24:21.726765+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311092,
+      "name": "ACASIS M.2 NVMe & SATA SSD Gehäuse, 10Gbps Aluminium Festplattengehäuse | Werkzeuglos 10Gbps Aluminium Gehäuse für M.2 SSD 2230/2242/2260/2280 mit USB 3.2，Unter",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 450.52,
+      "discount": 91,
+      "image": "https://m.media-amazon.com/images/I/41AnScqRG9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/09557a4fb4629bd9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:23:24+02:00"
+    },
+    {
+      "id": 307426,
+      "name": "LK für iPhone 17 Pro Max/iPhone 18 Pro Max Panzerglas | Staubfreie 1-Schritt-Montage, HD, blasenfrei, kratzfest, bruchsicher, kompatibel mit Hülle Handyanhänge",
+      "category": "elektronik",
+      "price": 3.99,
+      "priceBefore": 8.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/51O6Uk+n7ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e246c4f5f048f54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:22:34+02:00"
+    },
     {
       "id": 86474,
       "name": "RAVIAD USB C Ladegerät 2er-Pack 20W Schnellladegerät mit 60W USB C Kabel 2M | Handy Schnellladekabel USB C Ladegerät Netzteil für iPhone 18 Pro Max 17 16 16e 15",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/9a9c315e4923a269?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:22:24+02:00"
-    },
-    {
-      "id": 310971,
-      "name": "557 Western Straight Howdy Partner",
-      "category": "mode",
-      "price": 61.54,
-      "priceBefore": 100.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31BXj-uTauL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fc91c2373559dad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:21:24+02:00"
-    },
-    {
-      "id": 310970,
-      "name": "Tommy Hilfiger Herren Derby Schuhe Ultralight aus Leder, Schwarz (Black), 42",
-      "category": "mode",
-      "price": 48.0,
-      "priceBefore": 59.88,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31KU+zAOMuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6d671fb065dafac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:17:44+02:00"
     }
   ]
 }
