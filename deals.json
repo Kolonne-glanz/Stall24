@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:22:23.619627+00:00",
+  "updated_at": "2026-12-27T14:24:23.965415+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311923,
+      "name": "YONGFOTO 117x183cm Cartoon Wolken Vorhänge Für Kinderzimmer, Traumhaft Flauschig Babyblau Wolke Modern Minimalistisch Verdunkelung Gardinen Mit Öse Für Kinderkr",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 40.98,
+      "discount": 83,
+      "image": "https://m.media-amazon.com/images/I/41Y4fj7+ijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/64eb867b6a18819b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:24:24+02:00"
+    },
+    {
+      "id": 311922,
+      "name": "Ermanno Firenze Unisex Treasure Handbag, Sand",
+      "category": "mode",
+      "price": 35.76,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Slk-fsUPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa4b9b60314a2d3a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:23:59+02:00"
+    },
+    {
+      "id": 311921,
+      "name": "G-STAR Men's Dakota Regular Straight Jeans, Blue, 36 W/34 L",
+      "category": "mode",
+      "price": 38.14,
+      "priceBefore": 52.32,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/31UBWl9OoZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3445104b197ab68d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:23:44+02:00"
+    },
+    {
+      "id": 311920,
+      "name": "Kabellose Bluetooth Kopfhörer Over Ear, 45 dB Hybrid Active Noise Cancelling, bis zu 120 Stunden Akkulaufzeit, 6 ENC-Mikrofone, Hi-Res Audio, Transparenzmodus, ",
+      "category": "elektronik",
+      "price": 119.99,
+      "priceBefore": 250.0,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41F6y5t3+eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3a2f3a4c9e0bf17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:22:39+02:00"
+    },
     {
       "id": 307296,
       "name": "3M Trennscheibe Cubitron3 125x1mm für Inox/Stahl, Präzisionskorn, gerade Form",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:06:09+02:00"
-    },
-    {
-      "id": 235655,
-      "name": "Coca-Cola Classic - prickelndes Erfrischungsgetränk mit unverwechselbarem Coke-Geschmack - koffeinhaltiger Softdrink in Einweg Dosen (6 x 330 ml) (Packung mit 2",
-      "category": "lebensmittel",
-      "price": 6.0,
-      "priceBefore": 19.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/41DoqXBVOFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d5d7059991c65508?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:06:04+02:00"
-    },
-    {
-      "id": 22818,
-      "name": "LISEN 54W Zigarettenanzünder USB C, PD&QC3.0 Auto Ladegerät KFZ | 12V USB Adapter Auto Zigarettenanzünder Steckdose 24V für iPhone 18 Pro Max Air, Galaxy S26Ult",
-      "category": "elektronik",
-      "price": 4.92,
-      "priceBefore": 8.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31dX0YOTsSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62f5170a9947a57e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:06:04+02:00"
-    },
-    {
-      "id": 5137,
-      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:03:49+02:00"
-    },
-    {
-      "id": 311799,
-      "name": "Morph Aufblasbares Alien Kostüm Kinder, Faschingskostüme Kinder Junge | Aufblasanzug mit Ventilator, Grünes Alien-Design, Bläst in 60 Sekunden auf, Perfekt für ",
-      "category": "spielzeug",
-      "price": 39.99,
-      "priceBefore": 54.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/31tUknRvERL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18a9d09cbf1e6213?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:03:19+02:00"
     }
   ]
 }
