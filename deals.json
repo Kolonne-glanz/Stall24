@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T10:18:20.263204+00:00",
+  "updated_at": "2026-12-27T10:20:37.125391+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311522,
+      "name": "Puma First Flip, Unisex-Erwachsene Zehentrenner, Weiß (white-gray violet 04), 43 EU (9 Erwachsene UK)",
+      "category": "mode",
+      "price": 6.17,
+      "priceBefore": 17.95,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/419j6r4CW3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d94a5a0ec434840?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:20:34+02:00"
+    },
+    {
+      "id": 8125,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 30.72,
+      "priceBefore": 60.0,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:19:39+02:00"
+    },
+    {
+      "id": 311520,
+      "name": "Miracle Balm 1 Stück – Beruhigende Pflege für Gelenke & Muskeln – Mit natürlichen Pflanzenextrakten – Leichte Textur nicht fettend – Für Rücken, Hände, Beine & ",
+      "category": "drogerie",
+      "price": 1.99,
+      "priceBefore": 9.99,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/51-4ZADyUIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2238943d49f87747?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:19:34+02:00"
+    },
+    {
+      "id": 311519,
+      "name": "Garnier Ambre Solaire Super UV-Stick SPF50+ für das Gesicht, empfindliche | Kakaobutter, Kakaobutter, Vitamin E, unsichtbar, nicht fettend, getestet für empfind",
+      "category": "drogerie",
+      "price": 4.22,
+      "priceBefore": 11.4,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31fPnNv534L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f03c7dfdc30e36b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:19:34+02:00"
+    },
+    {
+      "id": 292630,
+      "name": "Pokemon Gem Pack Vol. 7 Booster Display CHN - 18 Packs, 72 Holo-Karten | CBB7C, 18 chinesische Booster à 4 Holo-Karten, insgesamt 72 holografische Karten, Simpl",
+      "category": "spielzeug",
+      "price": 45.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/417E5xi5MNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d6e1fd0dc6378d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:19:34+02:00"
+    },
+    {
+      "id": 302177,
+      "name": "Philips Water ADD913/10 Sprudelwasserbereiter CO2-Zylinder, Edelstahl",
+      "category": "haushalt",
+      "price": 21.16,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31ysMPF-W-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0a1b5d2383c9744?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:19:24+02:00"
+    },
+    {
+      "id": 279610,
+      "name": "Pegasus Spiele Dorfromantik – Das Brettspiel, Spiel des Jahres 2023",
+      "category": "spielzeug",
+      "price": 20.23,
+      "priceBefore": 24.99,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51-4M5tAfrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7ed68594cd8fbb2a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:18:49+02:00"
+    },
     {
       "id": 15340,
       "name": "hummel hmlLOGO Set",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/4787b6db65d4ffad?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:24:14+02:00"
-    },
-    {
-      "id": 311402,
-      "name": "Dokotoo Jeans Damen High Waist Wide Leg Jeanshose Stretch Denim Hose Flared Damenjeans mit Fransen Saum, schwarz, 29W / 30L",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31lzbVwhUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d00489a99cf24a9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:09+02:00"
-    },
-    {
-      "id": 262096,
-      "name": "ETOOLAB Metalldetektor Kinder, Hochpräziser Metalldetektor Set LCD-Display | Verstellbar 61–102 cm, Schaufel, Rechen, Tasche & 9V-Batterie – für Schatzsuche am ",
-      "category": "garten",
-      "price": 21.84,
-      "priceBefore": 36.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41X-vn4s3ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/edd366b26c35f8fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:04+02:00"
-    },
-    {
-      "id": 311401,
-      "name": "Ripord Herren Zehentrenner Flip Flops Sandalen Sandstrand 41-46 EU",
-      "category": "mode",
-      "price": 20.79,
-      "priceBefore": 25.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31F73Hp+B+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/78243e274836d77e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:24:04+02:00"
-    },
-    {
-      "id": 311399,
-      "name": "LEGO City Weichen 60238 | Spielzeug ab 5 Jahren für Jungen und Mädchen, Spielzeug Set, Erweiterungsset, 6 Elemente, Geschenk für Kinder, 8 Teile",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/51iKQf0D27L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8fad40a46dcefaae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:23:39+02:00"
-    },
-    {
-      "id": 189721,
-      "name": "ARTDECO Intensive Nail Care Stick, Nagelpflegestift mit Jojobaöl, 4,5 ml | Pflege für brüchige Nägel & Nagelhaut, mit Vitamin E & Mandelöl, zieht schnell ein oh",
-      "category": "drogerie",
-      "price": 7.54,
-      "priceBefore": 11.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31fd5LsasxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75651a09625ab2af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:23:19+02:00"
-    },
-    {
-      "id": 311397,
-      "name": "Calvin Klein Herren Ess Slide Cvym0ym01393Slides, Black, 43 1/3 EU",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 39.9,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/21aF95m-JHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a5ed9ba3dffc301?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:22:59+02:00"
-    },
-    {
-      "id": 311396,
-      "name": "LEGO DC The Batman: Batmobil 76332 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Superhelden Modellbau zum Sammeln mit Minifigur, goldene Münze, Geschenk, 330 Teil",
-      "category": "spielzeug",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51tTX4l0ddL._SL500_.jpg",
-      "url": "https://s.pirat.deals/decf2a1c966e012e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:22:49+02:00"
     }
   ]
 }
