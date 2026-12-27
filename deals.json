@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T21:40:40.211183+00:00",
+  "updated_at": "2026-12-27T21:42:25.727208+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305688,
+      "name": "BOSS SW_Hoodie 10280170 01",
+      "category": "mode",
+      "price": 43.59,
+      "priceBefore": 139.95,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ebcf29f11a6a6aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:42:14+02:00"
+    },
+    {
+      "id": 59856,
+      "name": "Tefal KO6931 Sense Wasserkocher, 1,5 L Kapazität, Digitalanzeige, 5 Temperaturstufen, 360°-Sockel, Wasserstandsanzeige, herausnehmbarer Kalkfilter, 30 Minuten W",
+      "category": "haushalt",
+      "price": 49.05,
+      "priceBefore": 54.99,
+      "discount": 11,
+      "image": "https://m.media-amazon.com/images/I/315QKKt+RDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7ffd70cb1fecfa79?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:40:49+02:00"
+    },
     {
       "id": 280204,
       "name": "ECCO Herren OFFROAD YUCATAN Schwarz Mole 44",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c0e117ac4ba4f88c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:12:54+02:00"
-    },
-    {
-      "id": 271853,
-      "name": "Rieker Damen Y0700-01 Stiefel / 01 Gr. 38",
-      "category": "mode",
-      "price": 39.01,
-      "priceBefore": 74.95,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41kv2OLqdUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be47d874a4f6b61a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:11:29+02:00"
-    },
-    {
-      "id": 292497,
-      "name": "Grand Theft Auto VI Standard Edition | Xbox Series X|S - Download Code",
-      "category": "medien",
-      "price": 79.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51MvKBce3DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ffa4c1d93542830?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:11:09+02:00"
     }
   ]
 }
