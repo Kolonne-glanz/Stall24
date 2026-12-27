@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T07:01:06.516621+00:00",
+  "updated_at": "2026-12-27T07:02:23.389453+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309885,
+      "name": "schleich BAYALA | Magischer Pfau 70794 | ab 5 Jahren | 18 x 30 x 17 cm | detailgetreue Figur mit beweglichen, transparenten Flügeln & Magnet | tolles Geschenk f",
+      "category": "spielzeug",
+      "price": 14.0,
+      "priceBefore": 24.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41YVpuwYs2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/eadc1b2b162f44cb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:02:24+02:00"
+    },
+    {
+      "id": 292509,
+      "name": "Protect Shield Box passend für alle Pokemon Top Trainer Boxen/Elite Trainer Boxen - Storage Box bietet eine sichere Lagerung der Produkte",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Rc5dfoVUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18e19a8d03ca89da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:02:19+02:00"
+    },
+    {
+      "id": 292510,
+      "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
+      "category": "spielzeug",
+      "price": 119.0,
+      "priceBefore": 146.7,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51r7x9vYYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91be9afee92c4107?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:02:14+02:00"
+    },
+    {
+      "id": 311128,
+      "name": "Abeillo Schuhspikes Anti Rutsch Schuhspikes, Silikon EIS Schnee Griffe, Edelstahl Schuh Spikes, Schuhspikes, Schuhkrallen, Steigeisen, Schuh Spikes für Schuhe W",
+      "category": "sonstiges",
+      "price": 7.99,
+      "priceBefore": 23.67,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/51DoIQbVpXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f20ffd848df2b09b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:01:44+02:00"
+    },
+    {
+      "id": 160769,
+      "name": "Cecotec Saugroboter mit Wischfunktion Conga M10 Advance Aqua Pro, 3000 Pa | 2000-mAh-Akku, Gyroskop-Navigation, 150 Minuten Laufzeit, 8 cm flaches Design, App-S",
+      "category": "haushalt",
+      "price": 68.99,
+      "priceBefore": 112.65,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/51T1YzeHYrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac4e0510886fada0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:01:24+02:00"
+    },
+    {
+      "id": 311126,
+      "name": "Nagelfräser für Gelnägel - 12 in 1 Elektrische Nagelfeile - Maniküre set elektrisch 20000 U/min, 5 Gear Electric Nail Drill, Fräser Nägel für Naturnägel, Acryln",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 12.79,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41bcmeyIKGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38b8cfe94cb49455?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:01:19+02:00"
+    },
+    {
+      "id": 80179,
+      "name": "PUMA SOFTRIDE Cosmic LT SLIPTECH Sneaker, Unisex, Weiß/Schwarz, 6.5 UK",
+      "category": "mode",
+      "price": 28.44,
+      "priceBefore": 54.95,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/318KYiiESxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5521ff804ca8a35b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:01:19+02:00"
+    },
     {
       "id": 156954,
       "name": "Seeberger Gefriergetrocknete Erdbeeren (1 x 15 g)",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:41:19+02:00"
-    },
-    {
-      "id": 311010,
-      "name": "Adidas Unisex Front Court Shoes, FTWR White/Silver met./FTWR White, 36 EU",
-      "category": "mode",
-      "price": 31.06,
-      "priceBefore": 41.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/21GVa2h5AHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6da89a5bb3d31dea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:14+02:00"
-    },
-    {
-      "id": 162571,
-      "name": "Skechers Herren Summits High Range Slip-Ins, White Mesh, 46 EU",
-      "category": "mode",
-      "price": 75.94,
-      "priceBefore": 84.95,
-      "discount": 11,
-      "image": "https://m.media-amazon.com/images/I/31Nk0FUI6hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd03e9c2df6f5b26?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:14+02:00"
-    },
-    {
-      "id": 311008,
-      "name": "Sorel Damen Explorer Joan Wp Mode-Stiefel, Moonstone Sea Salt, 36.5 EU",
-      "category": "mode",
-      "price": 53.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31-yEHZ346L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b29f35180db1370e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:09+02:00"
-    },
-    {
-      "id": 311007,
-      "name": "SANDISK 256 GB Ultra Dual Drive, USB-C & USB-A, bis zu 150MB/s Lesen | USB Flash-Laufwerk, versenkbare Anschlüsse, für Smartphones, Tablets & Computer, automati",
-      "category": "elektronik",
-      "price": 44.43,
-      "priceBefore": 55.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/21b8CQH30yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db8fa26d23eace17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:38:49+02:00"
-    },
-    {
-      "id": 105133,
-      "name": "Deerma DEM-VX96W Kabelloser Nass- und Trockensauger mit Selbstreinigung, 150W, Ideal für Haustiere und Hartböden, Space-grau",
-      "category": "haushalt",
-      "price": 69.76,
-      "priceBefore": 86.94,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31q9mm4LMJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83c1751ff2d45a12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:38:44+02:00"
-    },
-    {
-      "id": 311005,
-      "name": "Roninkier Teebeutel Aufbewahrung Organizer mit 5 verstellbaren Trennwänden | Transparente Kunststoff Box für Getränkepulver, Tee, Kaffeekapseln und Snacks, Küch",
-      "category": "haushalt",
-      "price": 12.79,
-      "priceBefore": 15.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/419sOC5+edL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9080ae08ac128285?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:38:39+02:00"
-    },
-    {
-      "id": 160028,
-      "name": "PHILIPS Kaffeevollautomat LatteGo 3300 Serie, Chrom, 6 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, SilentBrew, Farb-Touch-Display",
-      "category": "haushalt",
-      "price": 341.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41ZYlPNs7JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a98cf7ad18b87bb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:31:14+02:00"
     }
   ]
 }
