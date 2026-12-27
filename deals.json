@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T20:34:22.322818+00:00",
+  "updated_at": "2026-12-27T20:36:23.049524+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312582,
+      "name": "Skechers Baby - Mädchen My Dreamers Lil Mermaid Turnschuhe, Blue Sparkle Mesh Multi Trim, 21 EU",
+      "category": "mode",
+      "price": 33.68,
+      "priceBefore": 49.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41pCGbzO+2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ccdc56c437669e6f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:36:34+02:00"
+    },
+    {
+      "id": 303385,
+      "name": "HexClad Hybrid-Topfset 6-teilig – Töpfe 1,8/2,8/7,5 l mit Deckel | Edelstahl, Antihaftbeschichtung, Stay-Cool-Griff, alle Herdarten inkl. Induktion, ofenfest bi",
+      "category": "haushalt",
+      "price": 319.0,
+      "priceBefore": 459.0,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31y3U803rCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7541d5535cb86361?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:36:29+02:00"
+    },
+    {
+      "id": 199481,
+      "name": "Skechers Damen Uno Spread The Love Sneaker, White Durabuck W Multi Color Heart Print/Mesh, 41 EU",
+      "category": "mode",
+      "price": 44.99,
+      "priceBefore": 99.95,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/41uJzGN2utL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d9c9f3b623b9c2f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:35:04+02:00"
+    },
+    {
+      "id": 106115,
+      "name": "Skechers Mädchen Uno Lite Lovely Luv Sneaker, Black Synthetic Multi Trim, 39 EU",
+      "category": "mode",
+      "price": 40.99,
+      "priceBefore": 64.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41e9mBwi9lL._SL500_.jpg",
+      "url": "https://s.pirat.deals/265a9f0f12a97b99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:35:04+02:00"
+    },
     {
       "id": 312577,
       "name": "Skechers Damen Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Mauve Knit/Jersey/Trim, 41 EU",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:18:49+02:00"
-    },
-    {
-      "id": 79206,
-      "name": "Levoit Luftbefeuchter Schlafzimmer, Nachtlicht, Aroma Diffusor, Warmweiß | Kaltnebel, Top-Fill Humidifier, oberer Befüllung, Auto Shut-off, Raumbefeuchter für B",
-      "category": "haushalt",
-      "price": 35.99,
-      "priceBefore": 60.29,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41ibjMA7uuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc357100c002f650?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:18:04+02:00"
-    },
-    {
-      "id": 312460,
-      "name": "ONLY Onlmalika Life Jacket Otw | Langarm, Kurz, Occasionwear, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 35.88,
-      "priceBefore": 59.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31ddInOB9aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0a9dcf741cde7b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:16:39+02:00"
-    },
-    {
-      "id": 290852,
-      "name": "1500 ANSI & Mini Beamer 4K XuanPad Projektor with WiFi Bluetooth | 1080P FHD Unterstützt, Heimkino Video Projector Kompatibel Mit Tv Stick/HDMI/USB/AV/Laptop/iP",
-      "category": "elektronik",
-      "price": 49.99,
-      "priceBefore": 82.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41e9AQVnekL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ea71b6e712eea67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:13:39+02:00"
-    },
-    {
-      "id": 309388,
-      "name": "Calvin Klein Damen Cupsole Sneaker Chunky Laceup aus Leder, Beige (Light Cashew/Lapis Blue/Marshmallow), 37",
-      "category": "mode",
-      "price": 33.51,
-      "priceBefore": 129.9,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/21lZLzdfqhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2314e504a14ee634?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:13:04+02:00"
     }
   ]
 }
