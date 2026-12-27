@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T09:18:23.511654+00:00",
+  "updated_at": "2026-12-27T09:20:53.156800+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 304820,
+      "name": "Amazfit Active 2 Smartwatch 44mm, NFC Zahlung, AI, Sprachsteuerung | GPS & Kostenloses Kartenmaterial, 10 Tage Akku, Fitness Tracker mit 160+ Sportmodi, 5 ATM w",
+      "category": "sonstiges",
+      "price": 110.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41KwC6z5KVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/023f300759032334?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:19:39+02:00"
+    },
+    {
+      "id": 309491,
+      "name": "Android Tablet 17 mit GMS,Gemini AI,Widevine L1, 10-Zoll-Tablet mit Octa-Core,6000 mAh,5G/2,4 GHz WLAN 6, ,BT 5.1,2MP+8MP,30GB RAM+64GB ROM (TF/2 TB), Touchscre",
+      "category": "elektronik",
+      "price": 109.99,
+      "priceBefore": 249.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/51aOf649okL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc532fd65d4869af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:18:49+02:00"
+    },
     {
       "id": 311387,
       "name": "JosiCat Sterilised Classic | 10kg | Katzenfutter trocken mit Geflügel | Premium Trockenfutter mit Reis für kastrierte erwachsene Katzen | wenig Fett & viel Prot",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5463abe6c3656130?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:19:04+02:00"
-    },
-    {
-      "id": 297744,
-      "name": "Amazon Echo Show 5 Kids (neueste Generation), Weltraum-Design | Kindgerechte Alexa, Kompakter smarter Touchscreen, Klarer Klang, 1 Jahr Kids+ enthalten",
-      "category": "elektronik",
-      "price": 64.99,
-      "priceBefore": 129.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41h17kb+NyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5bb6cc618e816fae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:18:49+02:00"
-    },
-    {
-      "id": 297327,
-      "name": "ETOOLAB Metalldetektor Kinder, Hochpräziser Metalldetektor Set LCD-Display | Verstellbar 61–102 cm, Schaufel, Rechen, Tasche & 9V-Batterie – für Schatzsuche am ",
-      "category": "garten",
-      "price": 21.84,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Ojv7bd0DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6839aac07d39833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:18:49+02:00"
     }
   ]
 }
