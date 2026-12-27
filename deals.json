@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:34:21.992120+00:00",
+  "updated_at": "2026-12-27T17:36:23.350143+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312275,
+      "name": "Sterntaler Mütze mit Ohrenklappen und Bindebändern, Alter: ab 0-2 Monate, Größe: 37, Blau (Marine)",
+      "category": "mode",
+      "price": 9.54,
+      "priceBefore": 14.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41g+ahN11CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9d380bff7837054?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:36:14+02:00"
+    },
+    {
+      "id": 157101,
+      "name": "Eisentabletten hochdosiert 180x mit 40 mg Eisen + Vitamin C (40 mg) aus Hagebutten - EISEN + Vitamin C FORTE mit bioverfügbarem Eisenbisglycinat - laborgeprüft ",
+      "category": "drogerie",
+      "price": 7.95,
+      "priceBefore": 12.95,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41VuEkhX2EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d29d160c30e84a9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:34:39+02:00"
+    },
+    {
+      "id": 717,
+      "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 249.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41yD4QAlXNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:34:24+02:00"
+    },
     {
       "id": 312272,
       "name": "BOSS Polo",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ac1dc0bdd94be8de?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:24:49+02:00"
-    },
-    {
-      "id": 183012,
-      "name": "ZENACROSS Sporthandtuch Fitnessstudio aus Mikrofaser, Reißverschluss Tasche und Magnet | Gym Handtuch Kompakt, rutschfest & Schnelltrocknend | Fitness Handtuch ",
-      "category": "sonstiges",
-      "price": 13.99,
-      "priceBefore": 22.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41mHw-M-GwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4057a2d4ef81672?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:23:29+02:00"
-    },
-    {
-      "id": 312154,
-      "name": "Kiexung LED-Kerzen flammenlose mit Fernbedienung und Timer, 3er-Set,Orange | Stumpenkerzen mit Lichterkette, batteriebetrieben, aus Acryl, für Wohnzimmer-, Weih",
-      "category": "haushalt",
-      "price": 12.87,
-      "priceBefore": 22.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41JVpKdqjvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de8b82421bee7454?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:21:19+02:00"
-    },
-    {
-      "id": 312153,
-      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Violett (Lacey Lilac), L",
-      "category": "mode",
-      "price": 26.63,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41G7h4FdheL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9a9e5756b8f8e00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:21:04+02:00"
     }
   ]
 }
