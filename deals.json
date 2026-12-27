@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:18:23.724899+00:00",
+  "updated_at": "2026-12-27T08:20:36.450468+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 2038,
+      "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 79.98,
+      "priceBefore": 239.98,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31dwv1-wIHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cae584a25d034ee9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:20:29+02:00"
+    },
+    {
+      "id": 311270,
+      "name": "Vojo Tour Texapore Low M",
+      "category": "mode",
+      "price": 55.97,
+      "priceBefore": 139.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31oRlVEx+7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5463abe6c3656130?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:19:04+02:00"
+    },
+    {
+      "id": 297744,
+      "name": "Amazon Echo Show 5 Kids (neueste Generation), Weltraum-Design | Kindgerechte Alexa, Kompakter smarter Touchscreen, Klarer Klang, 1 Jahr Kids+ enthalten",
+      "category": "elektronik",
+      "price": 64.99,
+      "priceBefore": 129.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41h17kb+NyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5bb6cc618e816fae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:18:49+02:00"
+    },
+    {
+      "id": 297327,
+      "name": "ETOOLAB Metalldetektor Kinder, Hochpräziser Metalldetektor Set LCD-Display | Verstellbar 61–102 cm, Schaufel, Rechen, Tasche & 9V-Batterie – für Schatzsuche am ",
+      "category": "garten",
+      "price": 21.84,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Ojv7bd0DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6839aac07d39833?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:18:49+02:00"
+    },
     {
       "id": 32482,
       "name": "Metroid Prime 4: Beyond - [Nintendo Switch]",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/ce1b2dd2e8b99ae6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:11:54+02:00"
-    },
-    {
-      "id": 311151,
-      "name": "Tosima X1 Fensterputzroboter – Fensterroboter mit Doppeldüsen & Ultraschall-Wasserzerstäubung, 85-ml-Wassertank mit Sichtfenster, Extra Starke Haftung automatis",
-      "category": "haushalt",
-      "price": 109.99,
-      "priceBefore": 139.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41NPh2vwpcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bbafaaae96e8178c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:54+02:00"
-    },
-    {
-      "id": 311150,
-      "name": "Skechers Damen Flex Appeal 5.0 New PathSneaker, Schwarzes Netzgewebe mit grauem Rand, 5 UK Wide",
-      "category": "mode",
-      "price": 29.82,
-      "priceBefore": 74.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31AxGTX97AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f5d77f29e86013d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:49+02:00"
-    },
-    {
-      "id": 310417,
-      "name": "2 Stück Sommerhut Damen Sonnenhut mit Breiter Krempe für Reisen, Wandern | Sonnenhüte für Damen, Sonnenschutz Kopf Damen UV Schutz Hut, Sonnenschutz Hut für Uni",
-      "category": "mode",
-      "price": 4.49,
-      "priceBefore": 7.49,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41AhU8bLN2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/69f9d705e8d4f51b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:34+02:00"
-    },
-    {
-      "id": 311148,
-      "name": "Triumph Damen BH Amourette 300 W X, mit Bügel, ohne Polsterung, Verstellbare Träger, 75D, Schwarz",
-      "category": "mode",
-      "price": 21.51,
-      "priceBefore": 54.0,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41iwSMi1SkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aac937bee29bb030?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:11:09+02:00"
     }
   ]
 }
