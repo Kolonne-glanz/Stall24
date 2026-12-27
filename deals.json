@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T09:06:21.929178+00:00",
+  "updated_at": "2026-12-27T09:08:21.881918+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 6182,
+      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 23.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:08:19+02:00"
+    },
+    {
+      "id": 311367,
+      "name": "Hama TV Wandhalterung, starr, extra flach, 32-65 Zoll, bis 30kg | TV Wandhalterung schwarz, VESA 50x50 bis VESA 400x400, mit Fischer-Dübeln",
+      "category": "elektronik",
+      "price": 15.99,
+      "priceBefore": 23.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/314FUEPSUgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f657002ed0f9360?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:08:14+02:00"
+    },
+    {
+      "id": 125510,
+      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 15.99,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:06:54+02:00"
+    },
     {
       "id": 303923,
       "name": "Landwirtschafts-Simulator 25,1 PS5-Blu-ray Disc (Highlands Fishing Edition): Für PlayStation 5",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4259f26f83c7df43?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:09:09+02:00"
-    },
-    {
-      "id": 271884,
-      "name": "Relaxdays Tischbowling, Mini Bowlingbahn, Set mit 10 Pins, Natur | Geschicklichkeitsspiel, Erwachsene & Kinder ab 3 J.",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 29.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41EnjpK+eVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ad6d7c0ae0a71f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:09:04+02:00"
-    },
-    {
-      "id": 247116,
-      "name": "Ninja FrostVault isolierte Kühlbox mit Rollen, bis 97 Dosen, Wolkenweiß | Integrierte Dry-Zone-Schublade für Lagerung bei Kühlschranktemperatur, hält EIS tagela",
-      "category": "garten",
-      "price": 158.99,
-      "priceBefore": 219.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41zJfptb2iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a21ae70f0a21af28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:08:19+02:00"
-    },
-    {
-      "id": 253976,
-      "name": "Stanley 1913 Aerolight Transit Thermobecher 0.6L - Hält 6 Stunden Heiß - Spülmaschinenfest - Kaffeebecher To Go Auslaufsicher - Kompatibel Mit Gängigen Pkw-Getr",
-      "category": "sonstiges",
-      "price": 22.0,
-      "priceBefore": 44.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21tRZraPGAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/936cc7107c716d99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:07:44+02:00"
     }
   ]
 }
