@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:22:23.554927+00:00",
+  "updated_at": "2026-12-27T21:24:23.768323+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312639,
+      "name": "Hanna Nikole Damen Bikini,Badeanzug Bauchweg Push Up Bademode Textured Bikini-Oberteil Und High Waist Bikinis Hose Bescheidene Schwimmanzug Curvy Strandmode Gli",
+      "category": "mode",
+      "price": 18.99,
+      "priceBefore": 42.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/61OvU7otKVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ca02499067db27b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:22:39+02:00"
+    },
     {
       "id": 312638,
       "name": "4smile Weihnachtsbaum künstlich, 220 cm – Nordmanntanne | Premium Tannenbaum mit naturgetreuen PE-Spitzen und dichtem Nadelkleid – 10 Jahre Garantie, Holzstände",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/704b88940cd1d230?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:53:24+02:00"
-    },
-    {
-      "id": 311396,
-      "name": "LEGO DC The Batman: Batmobil 76332 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Superhelden Modellbau zum Sammeln mit Minifigur, goldene Münze, Geschenk, 330 Teil",
-      "category": "spielzeug",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51tTX4l0ddL._SL500_.jpg",
-      "url": "https://s.pirat.deals/decf2a1c966e012e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:52:44+02:00"
     }
   ]
 }
