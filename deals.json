@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T16:42:25.289860+00:00",
+  "updated_at": "2026-12-27T16:44:23.796333+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312186,
+      "name": "TOM TAILOR Damen Strickpullover aus Baumwolle",
+      "category": "mode",
+      "price": 15.49,
+      "priceBefore": 39.99,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/41ur+JgJbJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3c72b98b4b8e337a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:44:24+02:00"
+    },
+    {
+      "id": 298201,
+      "name": "Nothing Ear (3a) Noise-Cancelling-Buds, 45 dB Hybrid ANC Hi-Res Audio Weiß | 12-mm-Treiber und kräftigerem Bass, 6 Mikrofone für klare Anrufe und Aufnahmen, Dua",
+      "category": "elektronik",
+      "price": 63.2,
+      "priceBefore": 99.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41mYNxDS1HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/344291bd5ba58883?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:42:49+02:00"
+    },
     {
       "id": 312184,
       "name": "adidas Herren Essentials Linear Single Jersey Shirt, Dark Blue/White, XL",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/09840deb41359eb2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:45:54+02:00"
-    },
-    {
-      "id": 311256,
-      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
-      "category": "garten",
-      "price": 24.99,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:45:54+02:00"
-    },
-    {
-      "id": 212572,
-      "name": "Viproud Fieberthermometer, kontaktloses Stirnthermometer für Familie, sofortige Messung, Schwarz",
-      "category": "elektronik",
-      "price": 15.99,
-      "priceBefore": 25.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31G1nj0jTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2738946ddc463637?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:45:04+02:00"
     }
   ]
 }
