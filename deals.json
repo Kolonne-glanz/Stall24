@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T15:04:24.280083+00:00",
+  "updated_at": "2026-12-27T15:06:23.500779+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312002,
+      "name": "STAR WARS Zero Company Deluxe Edition | PC Code - EA App",
+      "category": "medien",
+      "price": 37.49,
+      "priceBefore": 59.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51nEwJ9gE-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b2f019c16b5bc4b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:05:29+02:00"
+    },
+    {
+      "id": 312001,
+      "name": "Dickie Toys Volvo DHL Truck FH16 (35 cm) - Spielzeug LKW mit Gabelstapler, Licht & Sound - Großes Kinder LKW Spielzeug ab 3 Jahre, Post-Transporter inkl. Batter",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 17.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41AHokrVEPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27ee17d7229707b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:05:24+02:00"
+    },
+    {
+      "id": 308737,
+      "name": "SANODESK Höhenverstellbarer Schreibtisch elektrisch 110x54 cm | mit einteiliger Tischplatte, kompakter Computertisch für Homeoffice, ergonomischer Sitz-Steh-Sch",
+      "category": "haushalt",
+      "price": 64.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41lmSFRxkhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fa70550ac65d1af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:05:24+02:00"
+    },
+    {
+      "id": 152984,
+      "name": "PlayStation®VR2",
+      "category": "medien",
+      "price": 350.74,
+      "priceBefore": 465.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/21OHB0hYO7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9536cf98382ea77b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:04:54+02:00"
+    },
+    {
+      "id": 311998,
+      "name": "Calvin Klein Herren Gürtel Casual Pin Buckle 3,5 cm Geflochten, Schwarz (Black/Matte Gunmetal), 125 cm (Packung mit 2)",
+      "category": "mode",
+      "price": 44.02,
+      "priceBefore": 119.8,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41k01eceDeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91a8a5d05fef8d39?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:04:34+02:00"
+    },
+    {
+      "id": 311997,
+      "name": "ROBOTIME Halloween Karussell Musikbox, 3D Holzpuzzle mit Licht und Sound | Modellbausatz für Erwachsene,Dunkelmärchen-Deko, Halloween-Wohndekoration & Feiertags",
+      "category": "spielzeug",
+      "price": 38.99,
+      "priceBefore": 64.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51zrilw+d5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/344c1c588eafd3f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:04:34+02:00"
+    },
     {
       "id": 311996,
       "name": "SUPERDANT Unterglasur Transferpapier Keramik Abziehbilder für Töpferei | Einfache Anwendung,Reißfestes Stabil Papier,Schwarze Farbe,4 Stück,52×37cm,Großformat F",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/e72444bebb5fe7a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:06:44+02:00"
-    },
-    {
-      "id": 311769,
-      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
-      "category": "haushalt",
-      "price": 12.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
-      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:06:09+02:00"
-    },
-    {
-      "id": 311881,
-      "name": "StarTech VESA Halterung für Mini-PC/NUC/Thin Client (DOCK-NUC-VESA-MOUNT) | Adapterplatte, VESA 75x75 und 100x100 kompatibel, Für Dockingstationen, Diebstahlsch",
-      "category": "elektronik",
-      "price": 15.44,
-      "priceBefore": 21.41,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/21urdIXpZqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c6a5572db421ca4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:05:44+02:00"
-    },
-    {
-      "id": 301999,
-      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 28.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:05:39+02:00"
-    },
-    {
-      "id": 311879,
-      "name": "Fjällräven Herren Bergtagen GTX Pro Jacke, Black, XS",
-      "category": "sonstiges",
-      "price": 521.28,
-      "priceBefore": 899.95,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31r6jE4JkZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcc8c57020a94f80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:05:29+02:00"
-    },
-    {
-      "id": 311878,
-      "name": "Fjällräven Damen Bergtagen GTX Pro Jacke, Black, L",
-      "category": "sonstiges",
-      "price": 545.68,
-      "priceBefore": 899.95,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41Hs2xktApL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ebd24c601e32cb2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:04:24+02:00"
-    },
-    {
-      "id": 296044,
-      "name": "Ring Akku-Videotürklingel Plus 1536p und Schnellwechsel-Akkupack",
-      "category": "elektronik",
-      "price": 99.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21xYP45nFCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/271c8ebbe170d2da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:03:59+02:00"
     }
   ]
 }
