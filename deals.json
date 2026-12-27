@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T23:34:20.892985+00:00",
+  "updated_at": "2026-12-27T23:36:22.787947+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312803,
+      "name": "Indicode Herren Veneto Baumwoll-Leinenhose Lt Grey, XL | Leichte und Bequeme Herrenhose für Urlaub und Freizeit, Stoffhose, Freizeithose, Chinohose, Strandhose,",
+      "category": "mode",
+      "price": 37.99,
+      "priceBefore": 59.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31HoEZeTQrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93ee180074d43051?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:35:29+02:00"
+    },
+    {
+      "id": 312802,
+      "name": "BOSS TS_Structure Logo 10274735 01",
+      "category": "mode",
+      "price": 21.0,
+      "priceBefore": 69.95,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/2146nUOwD+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a402a9c8b8fa8954?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:34:54+02:00"
+    },
+    {
+      "id": 312801,
+      "name": "UniqueMe für iPhone 18 Pro Max Kameraschutz - 3 Stück, Burgund | Vollständige Abdeckung Kameraschutz für iPhone 18 Pro Max Kamera Schutz, 9H Härte Ultra-Klar, B",
+      "category": "elektronik",
+      "price": 5.69,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51L1J4wSlqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7fcc464c65929375?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:34:34+02:00"
+    },
     {
       "id": 312800,
       "name": "BRIMAX 15m LED Lichterkette Außen mit 15+1x S14 2W 2700K Warmweiß | AC 220-240V, IP44 Wasserdicht, für Garten Party Hochzeit Camping Balkon Outdoor",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/72b8859ed40a045b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:01:49+02:00"
-    },
-    {
-      "id": 222590,
-      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
-      "category": "drogerie",
-      "price": 9.84,
-      "priceBefore": 17.01,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:01:44+02:00"
-    },
-    {
-      "id": 304878,
-      "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
-      "category": "mode",
-      "price": 15.5,
-      "priceBefore": 49.9,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31cyryQGEKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df23d8e5e7e094ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:00:59+02:00"
-    },
-    {
-      "id": 276930,
-      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox",
-      "category": "mode",
-      "price": 27.68,
-      "priceBefore": 75.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31NNe97yQXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/caee78364beb0d7e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:00:54+02:00"
     }
   ]
 }
