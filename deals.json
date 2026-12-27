@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T16:22:24.505020+00:00",
+  "updated_at": "2026-12-27T16:24:26.506894+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 183012,
+      "name": "ZENACROSS Sporthandtuch Fitnessstudio aus Mikrofaser, Reißverschluss Tasche und Magnet | Gym Handtuch Kompakt, rutschfest & Schnelltrocknend | Fitness Handtuch ",
+      "category": "sonstiges",
+      "price": 13.99,
+      "priceBefore": 22.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41mHw-M-GwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4057a2d4ef81672?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:23:29+02:00"
+    },
     {
       "id": 312154,
       "name": "Kiexung LED-Kerzen flammenlose mit Fernbedienung und Timer, 3er-Set,Orange | Stumpenkerzen mit Lichterkette, batteriebetrieben, aus Acryl, für Wohnzimmer-, Weih",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f9ab9efec2c1d2d9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:30:14+02:00"
-    },
-    {
-      "id": 58020,
-      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
-      "category": "spielzeug",
-      "price": 4.0,
-      "priceBefore": 19.99,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:30:04+02:00"
     }
   ]
 }
