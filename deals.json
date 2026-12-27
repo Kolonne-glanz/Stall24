@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T00:06:22.383527+00:00",
+  "updated_at": "2026-12-27T00:08:23.340521+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291425,
+      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 89.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:07:59+02:00"
+    },
+    {
+      "id": 291419,
+      "name": "Logitech G G522 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset, Full-Band-Mikrofon, Tri-Connect (Lightspeed, Bluetooth, USB A auf C), LIGHTS",
+      "category": "elektronik",
+      "price": 185.92,
+      "priceBefore": 239.98,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41SNm43xAwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8a9c7d24331a8da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:07:54+02:00"
+    },
+    {
+      "id": 291418,
+      "name": "One Piece Card Game - 3er Mystery Booster Pack Set & BBTT Toploader | japanische Boosterpacks 3 unterschiedliche Packungen",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51raHuGsROL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d4fc755dbcc0460?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:06:59+02:00"
+    },
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:06:49+02:00"
+    },
     {
       "id": 310901,
       "name": "RS Trade Künstlicher Weihnachtsbaum 19001 Spessarttanne Classic 120 cm mit Metallständer aus PVC, grüner Christbaum, Kunsttannenbaum, Tannenbaum, Kunstbaum, sch",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/a1378bd1caef5fd6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:45:54+02:00"
-    },
-    {
-      "id": 310785,
-      "name": "G-STAR RAW Herren Revend FWD Skinny Jeans, Blau (Faded Blue Pool D20071-D440-G121), 29W / 34L",
-      "category": "mode",
-      "price": 27.0,
-      "priceBefore": 60.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/41wbXLKW8cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfa8ee2f73de1db6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:45:44+02:00"
-    },
-    {
-      "id": 65298,
-      "name": "VTech Baby's Riesenrad - Babyspielzeug mit Musik & Funktionen",
-      "category": "spielzeug",
-      "price": 13.52,
-      "priceBefore": 19.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41OSpnGzheL._SL500_.jpg",
-      "url": "https://s.pirat.deals/913cabca0c84cff1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:42:49+02:00"
-    },
-    {
-      "id": 157022,
-      "name": "Ravensburger Paw Patrol Lotti Karotti - Kinderspiel ab 4 Jahre | Spiel für 2-4 Spieler, Spiele-Klassiker mit den Serienhelden aus PAW Patrol, Geschenk für Junge",
-      "category": "spielzeug",
-      "price": 26.39,
-      "priceBefore": 32.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51phkC8+E-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e1c96a1e10aa97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:42:29+02:00"
-    },
-    {
-      "id": 310782,
-      "name": "MEGELIN EMS-Toning-Shorts, Tiefenmuskelaktivierung zur Wiederherstellung der Hüft- und Beckenfunktion für Frauen zu Hause, sichtbare Ergebnisse in 2–4 Wochen, s",
-      "category": "mode",
-      "price": 207.0,
-      "priceBefore": 259.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/410hFMfXgnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af465fa74fd876dd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:41:54+02:00"
     }
   ]
 }
