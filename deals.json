@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T17:32:36.910584+00:00",
+  "updated_at": "2026-12-27T17:34:21.992120+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312272,
+      "name": "BOSS Polo",
+      "category": "mode",
+      "price": 45.03,
+      "priceBefore": 99.95,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/21uPhT17YvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/afe7a93b1cd2820f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:33:59+02:00"
+    },
+    {
+      "id": 312271,
+      "name": "Wimpern Fächer Volumen Wimpern 10D 0.07 D Curl 13-16mm Mixed 1000pcs Wimpern Extensions Promade Russian Volume Wimpern Vorgefertigte Wimpernverlängerung für Sch",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 28.98,
+      "discount": 86,
+      "image": "https://m.media-amazon.com/images/I/51XtPY+xz0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5bd59f4c6d076721?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:33:14+02:00"
+    },
     {
       "id": 310415,
       "name": "JACK & JONES Herren Jpstmarco Jjbowie Noos Hose, Marine, 33W / 32L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d9a9e5756b8f8e00?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:21:04+02:00"
-    },
-    {
-      "id": 293447,
-      "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
-      "category": "werkzeug",
-      "price": 16.35,
-      "priceBefore": 29.9,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1df5e4a473cbe9c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:20:59+02:00"
-    },
-    {
-      "id": 94772,
-      "name": "adidas Unisex Tiro Duffle Bag Medium Duffel_Bag, Black/White, One Size",
-      "category": "sonstiges",
-      "price": 25.66,
-      "priceBefore": 38.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31mVDecWhrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36f8c19454b1f5eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:20:24+02:00"
     }
   ]
 }
