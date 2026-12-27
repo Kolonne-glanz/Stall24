@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T18:32:24.197319+00:00",
+  "updated_at": "2026-12-27T18:34:26.030090+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312392,
+      "name": "Clinique All About Clean™ Rinse-Off Foaming Cleanser | Creme-Mousse Gesichtsreiniger zum sanften Entfernen von Make-up | Schaumreiniger für gründliche Reinigung",
+      "category": "drogerie",
+      "price": 16.33,
+      "priceBefore": 36.5,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/21q4BiEAIRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/422d1759bbd12816?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:34:24+02:00"
+    },
+    {
+      "id": 312391,
+      "name": "Tommy Jeans Damen Jeans Hose Nora Skinny Fit, Blau (Denim Dark), 29W/28L",
+      "category": "mode",
+      "price": 37.42,
+      "priceBefore": 109.9,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31YTv0oHLdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80297d3b4289c772?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:33:54+02:00"
+    },
+    {
+      "id": 312390,
+      "name": "Allthemen Herren Anzug 3-Teilig Herrenanzug Slim Fit Business Anzüge Modern Sakko Weste Hose für Hochzeit Schwarz XXL",
+      "category": "mode",
+      "price": 59.99,
+      "priceBefore": 109.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/315lSvkqi8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f435721890b9ccb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:33:14+02:00"
+    },
+    {
+      "id": 312389,
+      "name": "TechniSat TECHNICONTROL Fernbedienung (passend zu ISIO-Digitalreceivern und ISIO-TV-Geräten von TechniSat) schwarz",
+      "category": "elektronik",
+      "price": 23.0,
+      "priceBefore": 39.0,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41Zi64gdGoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ada2998d31ece466?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:33:04+02:00"
+    },
     {
       "id": 269065,
       "name": "Cecotec Raclette mit elektrischem Grill für 2 Personen Raclette Cheese&Grill 3200 Pocket. 320W, Edelstahl-Finish, Antihaft-Grillplatte, inklusive 2 Pfännchen un",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:34:24+02:00"
-    },
-    {
-      "id": 312272,
-      "name": "BOSS Polo",
-      "category": "mode",
-      "price": 45.03,
-      "priceBefore": 99.95,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/21uPhT17YvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afe7a93b1cd2820f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:33:59+02:00"
-    },
-    {
-      "id": 312271,
-      "name": "Wimpern Fächer Volumen Wimpern 10D 0.07 D Curl 13-16mm Mixed 1000pcs Wimpern Extensions Promade Russian Volume Wimpern Vorgefertigte Wimpernverlängerung für Sch",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 28.98,
-      "discount": 86,
-      "image": "https://m.media-amazon.com/images/I/51XtPY+xz0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5bd59f4c6d076721?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:33:14+02:00"
-    },
-    {
-      "id": 310415,
-      "name": "JACK & JONES Herren Jpstmarco Jjbowie Noos Hose, Marine, 33W / 32L",
-      "category": "mode",
-      "price": 21.99,
-      "priceBefore": 39.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31QIv48LELL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0327d6c06d5d1964?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:30:49+02:00"
-    },
-    {
-      "id": 267314,
-      "name": "Puma ST RUNNER V2 NL Unisex Sneaker , Schwarz, 46 EU",
-      "category": "mode",
-      "price": 32.17,
-      "priceBefore": 54.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31S+52wsDCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7adb16f0c2a0a1e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:29:24+02:00"
     }
   ]
 }
