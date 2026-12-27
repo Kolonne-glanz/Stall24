@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T13:18:22.777228+00:00",
+  "updated_at": "2026-12-27T13:20:37.970229+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309700,
+      "name": "Fußmassagegerät für Knöchel, 8 Modi, 30 EMS-Stufen, 3 Wärmestufen | Fußgelenkmassagegerät mit Fernbedienung und weichem Stoff zur Linderung von Fußermüdung für ",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41QTe7vCWiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ae54502d086ad08c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:20:29+02:00"
+    },
+    {
+      "id": 311815,
+      "name": "adidas Herren Essentials Small Logo Chelsea Shorts, Black/White, M",
+      "category": "sonstiges",
+      "price": 17.7,
+      "priceBefore": 28.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31TsJuDo3sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/089975055a751cb8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:19:39+02:00"
+    },
+    {
+      "id": 311814,
+      "name": "TOSY Magnet Fidget Spinner Mini – 8 Bausteine, 100+ Formen, 3-in-1 Fidgetspielzeug, 2x2-Puzzle- & Infinity-Würfel, STEM-Geschenk zu Weihnachten & Geburtstag für",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51JPeI-24+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d08558a9159f6fe8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:19:34+02:00"
+    },
     {
       "id": 311813,
       "name": "Tamiya 24281 1:24 Subaru Impreza WRC Monte Carlo 2005 - Modellbau, Plastik Bausatz, Hobby, Basteln, Kleben, Modellbausatz, Modell, Plastikmodellbau, Gold",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/47ac2068929a2c29?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:54:49+02:00"
-    },
-    {
-      "id": 305897,
-      "name": "Calvin Klein Men Eu 350Terry Monogram Jogger Lv04Rd241G Sweatpants, Blue (Estate Blue), L",
-      "category": "mode",
-      "price": 20.84,
-      "priceBefore": 79.9,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/31MrUznPmRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c6dc0bef5de2c6e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:54:14+02:00"
-    },
-    {
-      "id": 24319,
-      "name": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PC/PS5 | Schwarz, PS4/PlayStation/Mobil, Bluetooth, 50-mm-Treiber, 80-Std.-Akku, Noise-Cancel",
-      "category": "medien",
-      "price": 69.99,
-      "priceBefore": 109.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41NDA4nTVRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d8e4fd35e41e464?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:53:39+02:00"
-    },
-    {
-      "id": 311692,
-      "name": "LIEBESKIND Berlin Damen-Collier Edelstahl (gold)",
-      "category": "mode",
-      "price": 36.47,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Zg9YJ-+DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b1747a94a62dcd5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:53:19+02:00"
     }
   ]
 }
