@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T17:56:23.381887+00:00",
+  "updated_at": "2026-12-27T17:58:20.828081+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 296986,
+      "name": "Mini Weihnachtsbaum Kleiner Weihnachtsbaum mit Beleuchtung LED Tisch Weihnachtsbaum klein künstlich geschmückt für Weihnachten Deko 40cm (Rot)",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51JM8w95sYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07f6bf7c1c1af3b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:56:29+02:00"
+    },
+    {
+      "id": 37380,
+      "name": "MIULEE 2er Set Kissenbezug 50x50 cm Kord Kissenhülle Sofakissen Beige | Dekorative Kissenbezug Couchkissen Dekokissen Zierkissenbezug Deko Kissenhülle mit Verst",
+      "category": "haushalt",
+      "price": 10.7,
+      "priceBefore": 15.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51UTYN1HHhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f0ee0a4d460f014?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:56:29+02:00"
+    },
     {
       "id": 298819,
       "name": "Calvin Klein Unisex Mini Badge Cn LV1CKTJB11 Andere Sweatshirts, Grün (Dusty Olive), 12 Jahre",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/07cbf62ead14cf3f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:46:44+02:00"
-    },
-    {
-      "id": 303407,
-      "name": "Amazon Echo Show 5 (neueste Generation), Anthrazit | Kompakter smarter Touchscreen, Klarer Klang, Videoanrufe, Smart-Home-Steuerung, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 64.99,
-      "priceBefore": 119.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31UG1+yJQUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/47c2213bcfce27ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:46:34+02:00"
-    },
-    {
-      "id": 267109,
-      "name": "Glangeh Ganzmetall Ultradünne handyhalterung Auto Magnet, [95 LBS starker Vakuum- und Gel-Saugnapf] autohalterung magsafe mit Metallring, 360° verstellbar kfz A",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 15.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51TDfSow4mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed57626e4e523d8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:45:14+02:00"
     }
   ]
 }
