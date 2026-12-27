@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T03:24:36.969750+00:00",
+  "updated_at": "2026-12-27T03:26:21.675849+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 190367,
+      "name": "LEGO DC Batman vs. Superman: Batmobil 76331 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Superhelden Modellbau mit Minifigur, goldene Münze, Modellauto, Geschenk,",
+      "category": "spielzeug",
+      "price": 22.99,
+      "priceBefore": 29.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/51vtYRSOhNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22de4f0f03e06fdb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:25:39+02:00"
+    },
+    {
+      "id": 310997,
+      "name": "LEGO Marvel Loki vs. Team Iron Man 11211 | Spielzeug ab 4 Jahren für Jungen und Mädchen, mit Auto, Mech Figur, 4 Minifiguren, Flugzeug, Geschenk für Kinder, 204",
+      "category": "spielzeug",
+      "price": 34.99,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51W2193HvWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ddb040e2dbc4d9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:25:24+02:00"
+    },
+    {
+      "id": 148332,
+      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:24:54+02:00"
+    },
     {
       "id": 249958,
       "name": "DELTAHUB Carpio 2.0 - Rechtshänder Linkshänder für Maus, Karpaltunnel Support, Reduziert Überstreckung, Schmerzlinderung, Gegen Ermüdung, Leichtes Gleiten, PC, ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/a8ae7d7605702e52?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:42:24+02:00"
-    },
-    {
-      "id": 310878,
-      "name": "Altra Herren Lone Peak 9 Traillaufschuhe, Gray Blue, 46.5 EU",
-      "category": "mode",
-      "price": 77.0,
-      "priceBefore": 140.0,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31+-MlRdIuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d3f525eac419782?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:42:04+02:00"
-    },
-    {
-      "id": 125197,
-      "name": "LEGO Speed Champions F1 ACADEMY Rennwagen 77258 | Spielzeug ab 10 Jahren für Mädchen & Jungen, Modellauto, Formel 1 Rennfahrerin Minifigur, Geschenk für Kinder,",
-      "category": "spielzeug",
-      "price": 16.0,
-      "priceBefore": 27.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51afU3ZrWAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d365152d61c019dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:41:49+02:00"
-    },
-    {
-      "id": 310876,
-      "name": "Panama Jack Panama 03 Herren Kalt gefüttert Classics Kurzschaft Stiefel & Stiefeletten, Gelb (Vintage), 40 EU",
-      "category": "mode",
-      "price": 84.45,
-      "priceBefore": 169.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41p6ZI3l7tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93fb8618a8fe8eef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:41:44+02:00"
     }
   ]
 }
