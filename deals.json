@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:12:25.552853+00:00",
+  "updated_at": "2026-12-27T04:14:21.762660+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 302720,
+      "name": "Dr. Oetker Vitalis Weniger süß Knusper Pur Knuspermüsli - 5er Pack je 600g | Knusper Müsli mit Vollkorn-Haferflocken, Honig und Weizenkeimen, 30% weniger Zucker",
+      "category": "lebensmittel",
+      "price": 15.0,
+      "priceBefore": 19.95,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41P14LcTmSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4f5bcb7bde56572?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:13:09+02:00"
+    },
     {
       "id": 214212,
       "name": "ECOVACS X11S OMNICYCLONE Saugroboter mit Wischfunktion, 30,000 Pa | ausfahrbarer Wischmopp, Ultraschnelles Laden,xmaximale Kletterhöhe 4 cm, PureCyclone 2.0 Aut",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/870dc9ee301d1fdf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:00:54+02:00"
-    },
-    {
-      "id": 310899,
-      "name": "NAME IT Nmfarra Paw SWE Dress Bru Cplg",
-      "category": "mode",
-      "price": 22.32,
-      "priceBefore": 33.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31vpqC8nHGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a1d5148ec126685?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:57:54+02:00"
     }
   ]
 }
