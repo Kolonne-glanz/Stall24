@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T02:38:24.855530+00:00",
+  "updated_at": "2026-12-27T02:40:36.248510+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310985,
+      "name": "BOSS TS_Structure Logo 10274735 01",
+      "category": "mode",
+      "price": 27.21,
+      "priceBefore": 69.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/21rZo9Tz0BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91c93a12129554fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:38:29+02:00"
+    },
+    {
+      "id": 220677,
+      "name": "LEGO Wednesday Nevermore Academy 76788 | Spielzeug ab 10 Jahren, Mädchen & Jungen, mit 3 Figuren inkl. Wednesday Addams, Enid Sinclair & Zubehör, Geschenk, 890 ",
+      "category": "spielzeug",
+      "price": 48.99,
+      "priceBefore": 69.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/51hZyZGLGvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9621ff9b9c165666?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:38:29+02:00"
+    },
     {
       "id": 310983,
       "name": "728 Hr Wide Leg Finder Keeper Clean Hem",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/d938367c4c0fd845?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:28:19+02:00"
-    },
-    {
-      "id": 310865,
-      "name": "Trunk",
-      "category": "mode",
-      "price": 31.48,
-      "priceBefore": 39.9,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41Ai3KLn-bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5390ceb0c5e0acce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:28:09+02:00"
-    },
-    {
-      "id": 227407,
-      "name": "SIBAYS Trinkbrunnen für Katze - 3.5L Katzenbrunnen mit 25dB Ultraleise Pumpe & LED-Fenster - Trinkbrunnen für Hunde mit 2 Aktivkohlefilter, BPA-frei Katzentrink",
-      "category": "haushalt",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51SbU30j9hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/84bc997a488ab8be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:27:59+02:00"
     }
   ]
 }
