@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T15:20:38.296967+00:00",
+  "updated_at": "2026-12-27T15:22:22.100913+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 46126,
+      "name": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und Smartphone-Halterung, IP54, Bl",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 59.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31M1MpdSE9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0e5b7a98298b36e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:21:59+02:00"
+    },
+    {
+      "id": 96472,
+      "name": "Gillette Venus Pro Smooth Sensitive Rasierklingen, 10 Ersatzklingen, Türkis | Damenrasierer, Klingen für Nassrasierer Damen für Empfindliche Haut",
+      "category": "drogerie",
+      "price": 26.9,
+      "priceBefore": 42.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41m3TEfogYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8916c9248ceccc9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:21:14+02:00"
+    },
+    {
+      "id": 312024,
+      "name": "HOOBRO Barhocker 2er Set, 74 cm, Rundsitz, Naturfarben und Weiß | Barhocker-Set mit Rundsitz, Eisenrahmen, Ringfußstütze und verstellbaren Füßen für Küche und H",
+      "category": "haushalt",
+      "price": 45.98,
+      "priceBefore": 59.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/31i-QxJIdqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b8f82857500babe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:21:09+02:00"
+    },
+    {
+      "id": 312023,
+      "name": "Champion Harry Potter x Jungen Kapuzenpullover dunkelgrün, M",
+      "category": "mode",
+      "price": 32.18,
+      "priceBefore": 39.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/312RI5Hu2kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ba6cc42a0f99621?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:21:04+02:00"
+    },
+    {
+      "id": 312022,
+      "name": "15er Set DONILU Mähroboter Messer Klingen – Titanbeschichtung – kompatibel mit Segway Navimow, Gardena, Husqvarna Automower u.v.m. – langlebige Ersatzklingen fü",
+      "category": "garten",
+      "price": 14.99,
+      "priceBefore": 21.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41JjlxJ5MjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6fbd58470818d5a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:20:54+02:00"
+    },
     {
       "id": 205200,
       "name": "femometer Fieberthermometer für Babys, Kinder und Erwachsene, kontaktloses Stirnthermometer Infrarot Thermometer mit sofortiger genauer Ablesung, Fieberalarm (w",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/f0f2b12d596536b8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:18:49+02:00"
-    },
-    {
-      "id": 311906,
-      "name": "Fjällräven Damen Bergtagen GTX Pro Jacke, Flame Orange, L",
-      "category": "sonstiges",
-      "price": 504.18,
-      "priceBefore": 899.95,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41aIZEnGMmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26fd8fe489d8450d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:18:24+02:00"
-    },
-    {
-      "id": 281292,
-      "name": "Masters of the Universe Chronicles He-Man Actionfigur 2026 Film | MOTU 16,5 cm Sammlerfigur, 30 Gelenkpunkte, Nick Galitzine-Look, filmgetreu, JKJ26",
-      "category": "spielzeug",
-      "price": 20.79,
-      "priceBefore": 32.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41NXWaJf-9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/318bad4ab976ae9e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:18:04+02:00"
-    },
-    {
-      "id": 311904,
-      "name": "JACK & JONES Jpstmarco Bowie Sa Black Noos",
-      "category": "mode",
-      "price": 19.9,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21KR7I-ZVaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f362095bac8ded7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:17:24+02:00"
-    },
-    {
-      "id": 250696,
-      "name": "MYATOTO Wireless CarPlay Android Auto Adapter, 2GB+16GB AI Box Für Autos mit Kabel-CarPlay, Integrierte Video-Apps (YouTube/Netflix), DriveChat AI, Dual-WiFi, Y",
-      "category": "elektronik",
-      "price": 39.84,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41-FK3JZ3ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:16:44+02:00"
-    },
-    {
-      "id": 311902,
-      "name": "12 Stück Weihnachten Gesichtsmasken Pflege Set mit 4 Weihnachtskarten | Feuchtigkeitsmaske Gesicht, Intensive Feuchtigkeit, Lindert Spannungsgefühle, Weihnachts",
-      "category": "drogerie",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/61d3HPNWW6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/96f9ec18c0464dd0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:15:59+02:00"
     }
   ]
 }
