@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T18:02:42.596009+00:00",
+  "updated_at": "2026-12-27T18:04:22.719605+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 75503,
+      "name": "Effeet Bambus Sneaker Socken Damen 6/12 Paar, Atmungsaktive Gepolsterte Sportsocken Laufsocken, Anti Schweiß Kurze Socken Damen 39-42 35-38 Bunt, Geschenke für ",
+      "category": "mode",
+      "price": 12.99,
+      "priceBefore": 24.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/41oGKxHrq8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/abd5c73a86d13cb8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:04:19+02:00"
+    },
+    {
+      "id": 3713,
+      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
+      "category": "spielzeug",
+      "price": 122.73,
+      "priceBefore": 159.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:04:14+02:00"
+    },
     {
       "id": 312311,
       "name": "Nero Formatwandler | Converter Software | Video: MP4, MPEG, VOB, DAT | Audio: MP3, WAV, FLAC, MP2 | Windows 11 / 10 / 8 / 7 | 1 Gerät | Unlimitierte Lizenz | Ak",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e14d3d8c46ad44c7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:49:04+02:00"
-    },
-    {
-      "id": 312193,
-      "name": "valeaf Weihnachtsbaum Anzucht Set I tolle Geschenk-Idee, Wichtelgeschenke Weihnachten, Nikolausgeschenke und Garten Geschenke I Weihnachtsbaum aus der Dose (Nor",
-      "category": "garten",
-      "price": 6.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51WF+kfDR-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a442118f6a0838a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:48:49+02:00"
-    },
-    {
-      "id": 307750,
-      "name": "NOTODD Laptop 14 Zoll Core i3 8GB RAM 256GB SSD Win 11 Pro Silver-3 | 5000mAh Notebook 1920x1080 5G WiFi Deutscher Tastaturschutz und kabellose Maus",
-      "category": "elektronik",
-      "price": 249.99,
-      "priceBefore": 999.0,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/51Dt31PK71L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0668c729386be2f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:47:24+02:00"
     }
   ]
 }
