@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T03:06:29.812882+00:00",
+  "updated_at": "2026-12-27T03:08:22.076484+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 294865,
+      "name": "Corsair PCIe 5.x 180° 12V-2x6 GPU Power Bridge - Für NVIDIA® GeForce RTX™ 40 und 50 Series Grafikkarten - Optimiertes Kabelmanagement - Stil A - Weiß",
+      "category": "elektronik",
+      "price": 21.79,
+      "priceBefore": 265.88,
+      "discount": 92,
+      "image": "https://m.media-amazon.com/images/I/31F62gIHHwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cbed0ab7566c60ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:06:49+02:00"
+    },
     {
       "id": 310991,
       "name": "Collistar LIFT HD+ Liftender & Glättender Korrekturstift, Waterproof, Lifting-Effekt, Anti-Augenringe, Anti-Tränensäcke, ohne Silikone & Duftstoffe, 0 Avorio, 4",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/1881a5ede3cf7c16?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:40:59+02:00"
-    },
-    {
-      "id": 227768,
-      "name": "TRUE NATURE Vitamin A – Retinol (10.000 I.E.) – 365 Tabletten (3.000 µg) | hochdosierte Vit A Kapseln Alternative- Direkt verwertbare Form – Vegan, ohne Zusätze",
-      "category": "drogerie",
-      "price": 12.99,
-      "priceBefore": 19.97,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41YOHHu6emL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b5857ac75f184fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:38:24+02:00"
     }
   ]
 }
