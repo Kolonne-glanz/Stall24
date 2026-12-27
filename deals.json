@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T20:16:21.479944+00:00",
+  "updated_at": "2026-12-27T20:18:21.830372+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 267309,
+      "name": "Inateck Hülle mit Tastatur für iPad 11(A16)/10. Gen, Ultraleicht 427g | Kompatibel mit iPad Air 11\" M4 2026/M3/M2, Air 5/4, Pro 11\", mit Stiftfach, AirTap, Grau",
+      "category": "elektronik",
+      "price": 28.46,
+      "priceBefore": 42.68,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41Z+j8Rd1DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e9476c19a85eff0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:17:24+02:00"
+    },
+    {
+      "id": 131237,
+      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
+      "category": "haushalt",
+      "price": 99.98,
+      "priceBefore": 179.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:16:34+02:00"
+    },
     {
       "id": 312547,
       "name": "adidas Damen Essentials 3-Stripes High Waisted Biker Tights, Black/White, M",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:51:14+02:00"
-    },
-    {
-      "id": 312429,
-      "name": "K2 Skates Jungen Schlittschuhe Raider Ice, green - orange, 25G0110.1.1.S",
-      "category": "sonstiges",
-      "price": 74.0,
-      "priceBefore": 95.0,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41YZhrlEAJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d05bdf51425dd37d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:50:54+02:00"
-    },
-    {
-      "id": 312428,
-      "name": "Cecotec Espressomaschine Cafelizzia Fast Pro, 1350 W, Thermoblock | ForceAroma - Technologie mit 20 Bars, Verstellbare Dampfdüse, Doppelter Auslauf, Tassenwärme",
-      "category": "haushalt",
-      "price": 67.99,
-      "priceBefore": 89.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31g29jnJIFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b418bf6eb741cdc7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:50:39+02:00"
     }
   ]
 }
