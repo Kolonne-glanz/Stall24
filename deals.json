@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T19:58:35.364230+00:00",
+  "updated_at": "2026-12-27T20:01:00.531288+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312529,
+      "name": "Haribo Goldbären Dose 450g (in der Bärendose)",
+      "category": "drogerie",
+      "price": 4.59,
+      "priceBefore": 8.93,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/51N8GheE7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93fd9c3dd667b096?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:00:54+02:00"
+    },
+    {
+      "id": 21280,
+      "name": "BERING Damen Uhr Quarz Movement - Classic Collection mit Edelstahl und Saphirglas 12927-000",
+      "category": "mode",
+      "price": 52.52,
+      "priceBefore": 119.0,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41chHQOXRrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e3fc033b25a20ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:00:24+02:00"
+    },
+    {
+      "id": 302417,
+      "name": "Calvin Klein Damen Cupsole Sneaker Lace-Up aus Leder, Schwarz (Black/Bright White), 39",
+      "category": "mode",
+      "price": 38.26,
+      "priceBefore": 46.94,
+      "discount": 18,
+      "image": "https://m.media-amazon.com/images/I/31py2ho8iBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ca64ca3f3143652?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:00:19+02:00"
+    },
+    {
+      "id": 312526,
+      "name": "GROHE Lineare, Waschtischarmatur, Zugstangen-Ablauf, 16cm hoch | Ideal für kleine Waschtische, inkl. Keramikkartusche, einfache Montage (edelstahl, 32109DC1)",
+      "category": "werkzeug",
+      "price": 154.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/316D4h4s6fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/621ac56bd9526004?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:00:04+02:00"
+    },
+    {
+      "id": 218289,
+      "name": "MAGCOMSEN Herren Tanktop T-Shirt Ohne Ärmel Sport Shirt Atmungsaktiv Muskelshirt Herren Leicht Fitness Unterhemd Schnell Trockend Stretch Funktionsshirts für Bo",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 18.98,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/418dDkk1lhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dd7dbe660807783?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:59:29+02:00"
+    },
     {
       "id": 306852,
       "name": "Air Tracker Tags 4er-Pack (Nur iOS), Bluetooth Tracker Kompatibel mit „Wo ist?“, 100dB Alarm, Schlüsselfinder für Schlüssel, Koffer, Austauschbare Batterie & 2 ",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/7170e085a69810ad?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:38:34+02:00"
-    },
-    {
-      "id": 312409,
-      "name": "CHINLY Bluetooth 10 W RGBW Twinkle LED Fiber Optic Star Deckenleuchten-Kit APP/Fernbedienung 550 St¨¹ck*0,75 mm*4 m f¨¹r Zuhause/Auto",
-      "category": "haushalt",
-      "price": 148.79,
-      "priceBefore": 185.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51QMKkIifDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32628b0ca26ebad2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:38:34+02:00"
-    },
-    {
-      "id": 73754,
-      "name": "LEGO City Traktor 60498 | Spielzeug ab 6 Jahren, Jungen & Mädchen, Bauernhof Fahrzeug Modellbau mit Bauern Minifigur, Geburtstagsgeschenk, 204 Teile",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/51avXqe+o6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a3a8b9d52ffb436?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:38:24+02:00"
-    },
-    {
-      "id": 312406,
-      "name": "HexClad Hybrid-Topf mit Deckel 2 l – Kochtopf für alle Herdarten | Antihaftbeschichtung, Wabenstruktur, Glasdeckel, Stieltopf & Suppentopf, ofen- & spülmaschine",
-      "category": "haushalt",
-      "price": 109.0,
-      "priceBefore": 166.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31R8nOfSKeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7799c06f3714317e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:38:14+02:00"
-    },
-    {
-      "id": 312407,
-      "name": "Lonnky 7-in-1 Solarpanel-Verlängerungskabel mit Anderson, XT60, DC7909, DC6530, DC35135, DC5521, DC8020, kompatibel mit Solarpanels, Powerstations & Generatoren",
-      "category": "elektronik",
-      "price": 16.98,
-      "priceBefore": 23.85,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41zmn9lNt5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/685e21d3314f7d7a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:38:14+02:00"
-    },
-    {
-      "id": 300688,
-      "name": "Novilla Matratzen Topper 140x200 cm, Gel Memory Foam, 5cm Höhe, Oeko-TEx | atmungsaktives Material, feuchtigkeitsabsorbierende, wärmeleitende Fasern; rutschfest",
-      "category": "haushalt",
-      "price": 51.99,
-      "priceBefore": 69.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/31HbPPWaalL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8356f3c2cc25fa63?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:37:54+02:00"
     }
   ]
 }
