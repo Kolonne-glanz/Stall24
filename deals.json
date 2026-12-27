@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T12:26:36.660086+00:00",
+  "updated_at": "2026-12-27T12:28:23.310705+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311749,
+      "name": "Remington Multi- Haarschneidemaschine Profi [Nasenhaartrimmer, Ohrenhaartrimmer, Augenbrauenrasierer, Barttrimmer] Trimmer inkl. Aufsteckkamm+Detail&Barttrimmer",
+      "category": "drogerie",
+      "price": 23.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31-9QCYF5sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2418936d31b9bf00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:27:49+02:00"
+    },
     {
       "id": 308114,
       "name": "2027 Neueste Tablet Kinder 9-Zoll Android 16, Tablet Kinder ab 3-14 Jahre, 32GB+TF 2TB, WiFi 6, BT 5.0, 5000mAh Akku, 1340x800 pixels, Widevine L1, Kindersicher",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/cde1380a3df1ba49?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:09:09+02:00"
-    },
-    {
-      "id": 311629,
-      "name": "AMZCHEF Automatischer Slow Juicer, Entsafter mit 165 mm XL-Einfüllöffnung | 2,5 L Behälter, 250-Watt-Vollkupfermotor, Kaltpress-Entsafter für Obst und Gemüse mi",
-      "category": "elektronik",
-      "price": 110.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41DMGg1gLXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ecc36ff22c0d9d26?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:09:04+02:00"
     }
   ]
 }
