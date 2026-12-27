@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T22:04:20.740800+00:00",
+  "updated_at": "2026-12-27T22:06:30.723468+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 241718,
+      "name": "PUMA Herren Teamgoal 23 Casuals Tee T-shirt, Puma Black, XL EU",
+      "category": "sonstiges",
+      "price": 11.67,
+      "priceBefore": 21.95,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/21RwQs1gRkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/269f737a9a1c7718?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:06:09+02:00"
+    },
     {
       "id": 312689,
       "name": "JACK & JONES Boy Steppjacke Steppjacke Junior 12238853 ,Magical Forest ,M",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/de9103ebfcf503fe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:30:49+02:00"
-    },
-    {
-      "id": 299520,
-      "name": "DOCTOR BABOR Body Protector SPF 30 | Feuchtigkeitsspendende Körperlotion mit Lichtschutzfaktor, schnell einziehend, mit Vitamin E, 1 x 150 ml",
-      "category": "drogerie",
-      "price": 14.79,
-      "priceBefore": 49.9,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/31EzxL4t2IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09d5417a1b261e55?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:29:54+02:00"
     }
   ]
 }
