@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T16:14:23.506719+00:00",
+  "updated_at": "2026-12-27T16:16:22.837697+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310435,
+      "name": "Gibson Home Zen Buffet Porzellan-Geschirr-Set, Service für 6 Personen (30 Stück), Weiß (Coupe)",
+      "category": "haushalt",
+      "price": 54.74,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31lVN63V3pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4106b5fbf8868479?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:15:54+02:00"
+    },
+    {
+      "id": 171758,
+      "name": "Calvin Klein Low Rise Trunk",
+      "category": "mode",
+      "price": 27.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41MXrX-N2eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/469cf47a92af3e52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:15:49+02:00"
+    },
+    {
+      "id": 312144,
+      "name": "Crocs Swiftwater Sandale, Schwarz, Damen, EU 38-39 | Leichte Croslite-Sandale; sicherer, verstellbarer Sitz; wasserfreundlich; gepolstertes Fußbett; ganztägiger",
+      "category": "mode",
+      "price": 26.71,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31qoTq+v7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23fb777f71c45c8b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:14:24+02:00"
+    },
     {
       "id": 312143,
       "name": "Manfrotto Befree Live Carbon Reisestativ Twist (Drehverschluss) mit Fluid-Video Kopf inkl. Tasche, für DSLR, spiegellose Kameras, Videokamera, Videozubehör, Tra",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/0737988dbe5814b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:22:34+02:00"
-    },
-    {
-      "id": 46126,
-      "name": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und Smartphone-Halterung, IP54, Bl",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 59.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31M1MpdSE9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0e5b7a98298b36e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:21:59+02:00"
-    },
-    {
-      "id": 96472,
-      "name": "Gillette Venus Pro Smooth Sensitive Rasierklingen, 10 Ersatzklingen, Türkis | Damenrasierer, Klingen für Nassrasierer Damen für Empfindliche Haut",
-      "category": "drogerie",
-      "price": 26.9,
-      "priceBefore": 42.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41m3TEfogYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8916c9248ceccc9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:21:14+02:00"
-    },
-    {
-      "id": 312024,
-      "name": "HOOBRO Barhocker 2er Set, 74 cm, Rundsitz, Naturfarben und Weiß | Barhocker-Set mit Rundsitz, Eisenrahmen, Ringfußstütze und verstellbaren Füßen für Küche und H",
-      "category": "haushalt",
-      "price": 45.98,
-      "priceBefore": 59.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31i-QxJIdqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b8f82857500babe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:21:09+02:00"
     }
   ]
 }
