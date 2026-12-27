@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T22:48:21.546088+00:00",
+  "updated_at": "2026-12-27T22:50:37.761980+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308959,
+      "name": "ALLJOY Heizkissen,Ultraweich Wärmekissen für Nacken Rücken Schulter 60x30CM | Heizkissen mit Abschaltautomatik, Heizkissen Mit Schnellheizung, Maschinen Waschba",
+      "category": "drogerie",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41ZJTOIasAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddb841708e2f629?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:50:34+02:00"
+    },
+    {
+      "id": 199357,
+      "name": "STABILO - Premium-Filzstift - Pen 68 | 30er Rollerset",
+      "category": "haushalt",
+      "price": 23.31,
+      "priceBefore": 34.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/61iLOFrUMVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d241e04b53065727?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:49:29+02:00"
+    },
+    {
+      "id": 312752,
+      "name": "Garmin Lenkerhalterung Edge-Aero Familie, 010-11251-15",
+      "category": "sonstiges",
+      "price": 27.99,
+      "priceBefore": 39.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41JBFd7ytiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8771f8c0f1da3c5d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:49:29+02:00"
+    },
+    {
+      "id": 260229,
+      "name": "Calvin Klein Kinder Unisex Rucksack Solid Monologo mit Außentasche, Beige (Humus), Einheitsgröße",
+      "category": "sonstiges",
+      "price": 28.82,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/410wzwNiZ4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/60360a7199fb2517?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:49:04+02:00"
+    },
+    {
+      "id": 203735,
+      "name": "Opti-Free Replenish Kontaktlinsen-Pflegemittel | 2 x 300 ml | Reinigung, Pflege und Desinfektion von weichen Kontaktlinsen mit TearGlyde Technologie für kontinu",
+      "category": "drogerie",
+      "price": 14.93,
+      "priceBefore": 22.3,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51lxQMx411L._SL500_.jpg",
+      "url": "https://s.pirat.deals/176ae59af88f03ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:48:54+02:00"
+    },
+    {
+      "id": 312747,
+      "name": "Superfit Mädchen Breeze Leicht Gefütterte Gore-tex Grün/Rosa 7010 Lauflernschuh, Grün Rosa 7010, 24 EU",
+      "category": "mode",
+      "price": 48.92,
+      "priceBefore": 84.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31QjTYVPiZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5885a1942c1b923?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:48:29+02:00"
+    },
+    {
+      "id": 312748,
+      "name": "Cricut Klinge für verstärkten Stoff + Gehäuse",
+      "category": "haushalt",
+      "price": 21.59,
+      "priceBefore": 35.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31BXqy1xN7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f543dcfd580c0c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:48:29+02:00"
+    },
+    {
+      "id": 312746,
+      "name": "CAMPER Baby-Jungen Runner Four Kids Sneaker, Black, 25 EU",
+      "category": "mode",
+      "price": 55.95,
+      "priceBefore": 89.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31fupEV0X7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/52743bf1f6950dd9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:48:24+02:00"
+    },
     {
       "id": 290700,
       "name": "Amazfit Active Max Smartwatch 48mm, 25 Tage Akku, Offline-Karten, NFC, GPS | 1,5\" AMOLED-Display, 4GB Speicher, 170+ Sportmodi, 5 ATM Wasserschutz, Herzfrequenz",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/9053ff2c6415bf50?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:18:09+02:00"
-    },
-    {
-      "id": 312633,
-      "name": "Pepe Jeans Herren Straight Cash Fs Ecru Jeans, Blau (Denim-), 28 W/32 L",
-      "category": "mode",
-      "price": 21.02,
-      "priceBefore": 89.0,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/21o272QXQ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d94f34a3e19e61e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:17:24+02:00"
-    },
-    {
-      "id": 312632,
-      "name": "STABILO - Textmarker - swing cool NatureCOLORS | 6er Pack",
-      "category": "haushalt",
-      "price": 8.09,
-      "priceBefore": 12.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41EEdmflC3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2e963ac32721dd3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:16:44+02:00"
-    },
-    {
-      "id": 312631,
-      "name": "Play-Doh Marvel Spider-Man Netz-Action Set, 2 Spielfiguren und vielen Knetformen, 4 Dosen Modelliermasse in passenden Farben, kreatives für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 11.49,
-      "priceBefore": 19.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/51wZSmgm8fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dea11220faa4dc25?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:16:34+02:00"
-    },
-    {
-      "id": 312630,
-      "name": "mumbi 10m Basteldraht 1mm, Schmuckdraht Aludraht Dekodraht Aluminiumdraht rostfreier Draht in Lindgrün",
-      "category": "haushalt",
-      "price": 2.39,
-      "priceBefore": 4.76,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41waY1GjmnS._SL500_.jpg",
-      "url": "https://s.pirat.deals/c20e6c22d13c26fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:15:59+02:00"
-    },
-    {
-      "id": 308138,
-      "name": "JACK & JONES JJEMULTI BODYWARMER COLLAR NOOS | Regular Fit, Colour Blocking, Ohne Ärmel, Normal, Casual, Bei max. 30°C im schongang waschen",
-      "category": "mode",
-      "price": 23.26,
-      "priceBefore": 49.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31ZzHnVVg9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a6388635ff87484?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:15:54+02:00"
-    },
-    {
-      "id": 312628,
-      "name": "OLYMPIA LCD 1110 Taschenrechner – 10-stelliger Solar Rechner mit Batterie – Dual Power Taschenrechner mit Prozent-, Wurzel- & Speicherfunktion – Kompakter Rechn",
-      "category": "haushalt",
-      "price": 5.99,
-      "priceBefore": 8.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41yBrpZAM0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a1397da4c6c806b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:12:59+02:00"
-    },
-    {
-      "id": 312627,
-      "name": "Meta Glasses, Fury AI Glasses, Schwarz, Gläser: Braun mit Farbverlauf | Quadratisch, 12-MP-Kamera, Video in 3K, 6 Mikrofone, Unisex, Standard, anpassbar, Brille",
-      "category": "medien",
-      "price": 199.0,
-      "priceBefore": 309.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31c5-1CqISL._SL500_.jpg",
-      "url": "https://s.pirat.deals/375c53fcad4a1664?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:12:49+02:00"
-    },
-    {
-      "id": 312626,
-      "name": "Raclette Set für 8 Personen - Grill oval - Crepes Funktion - Tischgrill inkl. Pfännchen & Schaber mit Grillplatte - (RUND)",
-      "category": "haushalt",
-      "price": 39.95,
-      "priceBefore": 59.42,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51N+0495tRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e5bbb0af1005cab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:12:09+02:00"
     }
   ]
 }
