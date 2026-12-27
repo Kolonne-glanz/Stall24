@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T20:32:21.890004+00:00",
+  "updated_at": "2026-12-27T20:34:22.322818+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312577,
+      "name": "Skechers Damen Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Mauve Knit/Jersey/Trim, 41 EU",
+      "category": "mode",
+      "price": 36.68,
+      "priceBefore": 99.95,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/417+bPiGkBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26e8d9b035665738?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:34:14+02:00"
+    },
+    {
+      "id": 312578,
+      "name": "Skechers Herren Ultra Flex 3.0 Smooth Step Schlüpfen, Black Knit/Red Trim,39.5",
+      "category": "mode",
+      "price": 39.34,
+      "priceBefore": 99.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/4132e+fGRML._SL500_.jpg",
+      "url": "https://s.pirat.deals/42564bce1ecd980a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:34:14+02:00"
+    },
+    {
+      "id": 312576,
+      "name": "Vmdoffy Ls V-Neck Cardigan Noos | Cardigan",
+      "category": "mode",
+      "price": 13.18,
+      "priceBefore": 29.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31lKeiFTdSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ad3150dc0c05a87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:33:59+02:00"
+    },
     {
       "id": 306161,
       "name": "JACK & JONES Jpstmarco Bowie Noos",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/2314e504a14ee634?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:13:04+02:00"
-    },
-    {
-      "id": 39478,
-      "name": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 2 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Lase",
-      "category": "drogerie",
-      "price": 329.99,
-      "priceBefore": 609.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/411CSAjUwtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc4a49264b4317f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:12:59+02:00"
-    },
-    {
-      "id": 304878,
-      "name": "Calvin Klein Herren S/S V Neck 3Pk Lv00Nb4186 S/S T-Shirt, Schwarz W/Weiß EMB/Goji Berry W/RI, L",
-      "category": "mode",
-      "price": 15.0,
-      "priceBefore": 49.9,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/31cyryQGEKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df23d8e5e7e094ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:11:19+02:00"
-    },
-    {
-      "id": 312455,
-      "name": "Blutdruckmessgerät Oberarm mit verstellbarer Manschette (22-42cm) | LCD-Digitalanzeige Ein Knopf Bedienung 2 Benutzermodi mit 2×99 Speicherplätzen & duale Strom",
-      "category": "drogerie",
-      "price": 17.98,
-      "priceBefore": 19.98,
-      "discount": 10,
-      "image": "https://m.media-amazon.com/images/I/41lai5-gM-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcda38f983417785?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:11:09+02:00"
     }
   ]
 }
