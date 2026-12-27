@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T08:44:21.215673+00:00",
+  "updated_at": "2026-12-27T08:46:21.553907+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 146281,
+      "name": "DURACELL AAA Wiederaufladbare Batterie (4 Stück) 1.2V, 900 mAh NiMH | Vorgeladen - langlebige wiederaufladbare AAA-Batterie - ideal für z.B. Gaming-Controller -",
+      "category": "elektronik",
+      "price": 8.49,
+      "priceBefore": 18.99,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/51nQfFpYlJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83119be2b5bc9811?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:45:49+02:00"
+    },
+    {
+      "id": 301278,
+      "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 69.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/512c25icCfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:45:49+02:00"
+    },
+    {
+      "id": 209956,
+      "name": "Rowenta Premiss 2.0, Personenwaage, gut ablesbar, BS1803 | Hohe Tragkraft, Automatisches Ein- und Ausschalten, Flaches Format für platzsparende Aufbewahrung, Fa",
+      "category": "drogerie",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31Oc2XA2DBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/047fffae54299c79?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:45:49+02:00"
+    },
+    {
+      "id": 271753,
+      "name": "Rattenfalle Elektrisch 8000V, Elektrisch Mausefalle Große Einzug Für Garage | Elektrischer Mausfänger 11,5*25,5 cm, Automatische Tür, Effektive Elektronische Sc",
+      "category": "garten",
+      "price": 32.99,
+      "priceBefore": 39.99,
+      "discount": 18,
+      "image": "https://m.media-amazon.com/images/I/51rtmNXn-AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7ae222cea79efe90?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:45:24+02:00"
+    },
     {
       "id": 311322,
       "name": "580 Blätter Haftnotizen, Transparent Sticky Notes Haftstreifen Seitenmarker | Haftnotizen Klebezettel Klein, Durchsichtige Seitenmarker Selbstklebend, Haftmarke",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/dd62d982a5ff62a5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:47:59+02:00"
-    },
-    {
-      "id": 96472,
-      "name": "Gillette Venus Pro Smooth Sensitive Rasierklingen, 10 Ersatzklingen, Türkis | Damenrasierer, Klingen für Nassrasierer Damen für Empfindliche Haut",
-      "category": "drogerie",
-      "price": 25.55,
-      "priceBefore": 42.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41m3TEfogYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8916c9248ceccc9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:47:34+02:00"
-    },
-    {
-      "id": 311206,
-      "name": "Clementoni Super-Edukit 7 in 1 Paw Patrol - Umfangreiche Spielesammlung für Vorschulkinder ab 3 Jahren - Inkl. 3 Puzzles, Würfelpuzzle, 2 Assoziationsspielen & ",
-      "category": "spielzeug",
-      "price": 17.24,
-      "priceBefore": 24.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/513U1sfPj8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b8e06c244ca695ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:47:34+02:00"
-    },
-    {
-      "id": 198529,
-      "name": "Killtec Jungen Lynge Bys Jckt Funktionsjacke Mit Kapuze Und Schneefang, Royal, 140 EU",
-      "category": "sonstiges",
-      "price": 54.61,
-      "priceBefore": 89.95,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41y2ZvnsvsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c5f87a9cf172238e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:47:04+02:00"
-    },
-    {
-      "id": 311203,
-      "name": "Purple Dragon Kleine Hundeschere Fellschere Gerade mit Professionelle graue | Blendschutzbeschichtung und Schalldämpfer, Sicherer Rundkopf, Straight Scissors",
-      "category": "werkzeug",
-      "price": 5.0,
-      "priceBefore": 11.13,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31wRjxligxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93eb6ea7161cd574?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:46:44+02:00"
     }
   ]
 }
