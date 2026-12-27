@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T09:20:53.156800+00:00",
+  "updated_at": "2026-12-27T09:22:21.381563+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311394,
+      "name": "Monopoly Deal No Mercy Kartenspiel - Die Monopoly Deal Edition ohne Erbarmen - Unterhaltsame Familienspiele für Kinder, Jugendliche und Erwachsene - 2-5 Spieler",
+      "category": "spielzeug",
+      "price": 6.99,
+      "priceBefore": 10.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41NDdomJ1ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/de5b25efd4877ad8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:21:49+02:00"
+    },
+    {
+      "id": 311393,
+      "name": "EA SPORTS MVP Bundle (College Football 27 Deluxe Edition & Madden NFL 27 Deluxe Edition) PCWin | Download Code EA App | Deutsch Deluxe | PC Code - EA App",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 149.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/51stYXuoLEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/024855519f507b6c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:21:34+02:00"
+    },
+    {
+      "id": 311392,
+      "name": "One Piece TCG: Die Stärksten Krieger der Welt Booster Box (OP-17) – 24 Packungen",
+      "category": "spielzeug",
+      "price": 265.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NUQ17X96L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f9b66abf4be0e17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:21:29+02:00"
+    },
+    {
+      "id": 68679,
+      "name": "ProtoArc EM11 NL Kabellos Ergonomische Vertikale Maus, Aufladbar, Schwarz | mit 3 Gerät (2*Bluetooth5.0+USB), für Kleine bis Mittelgroße Hände, für Computer, iP",
+      "category": "elektronik",
+      "price": 25.99,
+      "priceBefore": 29.99,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/31nX2BAXZzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5a7fd7f542cc928?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:21:09+02:00"
+    },
+    {
+      "id": 311390,
+      "name": "NEXT Mädchen Stretch-Jerseyhose im Bootcut, 2er-Pack | Schwarz, 9 Jahre, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tro",
+      "category": "mode",
+      "price": 12.0,
+      "priceBefore": 35.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31FRzPgEYwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c44917985e3fa33?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:21:04+02:00"
+    },
     {
       "id": 304820,
       "name": "Amazfit Active 2 Smartwatch 44mm, NFC Zahlung, AI, Sprachsteuerung | GPS & Kostenloses Kartenmaterial, 10 Tage Akku, Fitness Tracker mit 160+ Sportmodi, 5 ATM w",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/32ef1f1a62435f29?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:21:49+02:00"
-    },
-    {
-      "id": 282348,
-      "name": "Disney Stitch-Ständer für Amazon Echo Dot (neueste Generation)",
-      "category": "elektronik",
-      "price": 31.99,
-      "priceBefore": 39.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41kTgMcSdFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ad4f65177c65c71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:21:24+02:00"
-    },
-    {
-      "id": 311273,
-      "name": "Helly Hansen Damen W Aden Jacke, Marineblau, 2XL",
-      "category": "sonstiges",
-      "price": 57.95,
-      "priceBefore": 103.95,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/315viYdrnHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/31507f7effea93ab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:21:04+02:00"
-    },
-    {
-      "id": 295915,
-      "name": "adidas Unisex COPA Pure III League Firm Ground/Multi Ground Football Boots, Core Black/Cloud White/Lucid Lemon, 44 2/3 EU",
-      "category": "mode",
-      "price": 42.47,
-      "priceBefore": 85.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31OUZwA1uzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6dd673b534c8d42e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:20:49+02:00"
-    },
-    {
-      "id": 2038,
-      "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 79.98,
-      "priceBefore": 239.98,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31dwv1-wIHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cae584a25d034ee9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:20:29+02:00"
-    },
-    {
-      "id": 311270,
-      "name": "Vojo Tour Texapore Low M",
-      "category": "mode",
-      "price": 55.97,
-      "priceBefore": 139.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31oRlVEx+7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5463abe6c3656130?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:19:04+02:00"
     }
   ]
 }
