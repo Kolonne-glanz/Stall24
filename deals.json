@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T09:08:21.881918+00:00",
+  "updated_at": "2026-12-27T09:10:36.847110+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311374,
+      "name": "Gritin Leselampe Buch Klemme, Aufladbare Buchlampe Augenschonend Leselicht | 3 Farbtemperaturen & Stufenlos Dimmbar, Winkel Eintsellbar Klemmleuchte für Buchlie",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41gcCF3o70L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5177f7500f3bb427?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:09:54+02:00"
+    },
+    {
+      "id": 199493,
+      "name": "PUMA Herren Ess Logo Tee T-Shirt, Puma Black Fl, L",
+      "category": "sonstiges",
+      "price": 14.95,
+      "priceBefore": 24.95,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/311FWxoDeiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1de4ae806137f9fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:09:44+02:00"
+    },
+    {
+      "id": 300657,
+      "name": "Ninja BlendBoss Mixer mit tragbarem Becher, Sand DB351EUSD1 | Mixgerät mit abnehmbarem Reisebecher, 3 voreingestellte Auto-Modi",
+      "category": "haushalt",
+      "price": 89.9,
+      "priceBefore": 129.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31lHYwQi+UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a418b7b7ada94636?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:09:14+02:00"
+    },
+    {
+      "id": 290491,
+      "name": "ELDEN RING - Standard Edition [PlayStation 5] + PSN Guthaben | 20 EUR | deutsches Konto | PS5/PS4 Download Code",
+      "category": "medien",
+      "price": 44.99,
+      "priceBefore": 59.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41ASVmMPZ6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f649a70ad8e3e57?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:08:59+02:00"
+    },
+    {
+      "id": 311370,
+      "name": "LOVEVOOK Laptop Rucksack Damen, 15,6 Zoll Schulrucksack Teenager Mädchen Schultasche Wasserdicht Travel Backpack Women Uni School Bag Fashion City Tagesrucksack",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 42.99,
+      "discount": 77,
+      "image": "https://m.media-amazon.com/images/I/41Egu1wxvtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87920bb7b3c005f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:08:54+02:00"
+    },
+    {
+      "id": 309604,
+      "name": "G-STAR 3301 Skinny Jeans",
+      "category": "mode",
+      "price": 32.5,
+      "priceBefore": 130.0,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/31onq83Q8LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/443132ab08d8036a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:08:24+02:00"
+    },
     {
       "id": 6182,
       "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:12:04+02:00"
-    },
-    {
-      "id": 311254,
-      "name": "Litherday Schlafanzug Herren Lang Baumwolle Winter Pyjama Set Langarm | Nachtwäsche Herren mit Langarm Oberteil und Karierter Schlafanzughose Hausanzug Sleepwea",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 30.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31FUoWwMs+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/98a84f0bcaf389a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:11:29+02:00"
-    },
-    {
-      "id": 311253,
-      "name": "Healthrelife Shiatsu Massagegerät Nackenmassagegerät (Beige) | Schulter Rücken mit Wärmefunktion, Massagegerät für Nacken, Rücken, Schulter, Beine, Füße",
-      "category": "drogerie",
-      "price": 59.0,
-      "priceBefore": 89.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/417Vf17ZXsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e15d353c5878cc6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:11:14+02:00"
-    },
-    {
-      "id": 93917,
-      "name": "Snailax Fußmassagegerät mit Wärme und Vibration | Elektrisches Massagegerät mit Fernbedienung, ideal für die Fußmassage, Geschenk",
-      "category": "drogerie",
-      "price": 64.58,
-      "priceBefore": 89.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41JsMigR+RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d22e005818646d91?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:10:54+02:00"
-    },
-    {
-      "id": 311251,
-      "name": "OCTOPATH TRAVELER [Switch 2]",
-      "category": "medien",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51BKk30j2dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3f4440c90a4c25e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:10:39+02:00"
-    },
-    {
-      "id": 311250,
-      "name": "TARAINYA Chino Hose Herren Anzughose Baggy Wide Leg Stoffhose | Flexibler Stretchbund mit Gürtelschlaufen,Plissee,Weites Bein Lässig,Casual Streetwear,Die Vier ",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.98,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31xzA7HSsCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3390b3487a4b59d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:09:14+02:00"
-    },
-    {
-      "id": 304955,
-      "name": "Novilla Matratzentopper 180x200, 7.5cm Höhe Matratzenauflage mit Schaumstoff für Boxspringbett Wohnwagen Schlafsofa Matratzenschoner Bezug Waschbar Oeko-TEX",
-      "category": "haushalt",
-      "price": 43.34,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41H+QWduWEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4259f26f83c7df43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:09:09+02:00"
     }
   ]
 }
