@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T19:02:23.700941+00:00",
+  "updated_at": "2026-12-27T19:04:23.786464+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 70674,
+      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:03:54+02:00"
+    },
+    {
+      "id": 302077,
+      "name": "Turtle Beach Recon 70 Multiplattform-Headset mit Kabel, Nintendo Switch 2 | Schwarz/Weiß, Switch Lite/OLED, Flip-to-Mute-Mikrofon, 40-mm-Lautsprecher, leicht, w",
+      "category": "medien",
+      "price": 18.99,
+      "priceBefore": 34.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31eKlnu1voL._SL500_.jpg",
+      "url": "https://s.pirat.deals/728c6b2e25e62a77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:03:29+02:00"
+    },
+    {
+      "id": 298385,
+      "name": "EA SPORTS FC 27 Ultimate Edition | XBOX Series X|S and XBOX One - Download Code",
+      "category": "medien",
+      "price": 43.99,
+      "priceBefore": 109.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/415GGS7crSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6c0068e02d51aed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:03:04+02:00"
+    },
     {
       "id": 185087,
       "name": "Tamaris Damen Boots Textil, schwarz, 40 EU | 1-25372-41 – Reißverschluss, TOUCH-IT Fußbett, Blockabsatz 5 cm, ANTIslide Funktion",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3103542bc577175a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:07:04+02:00"
-    },
-    {
-      "id": 280095,
-      "name": "TP-Link Archer MR200 Cat4 + AC750 Mbps Dualband 4G LTE WLAN Router (150 Mbit/s im Download, simultanes 300 /s 2,4GHz + 433 /s 5GHz, frei konfigurierbarer LAN/WA",
-      "category": "elektronik",
-      "price": 64.0,
-      "priceBefore": 99.9,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31+VvNSXDML._SL500_.jpg",
-      "url": "https://s.pirat.deals/30aef8e1705a676b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:06:14+02:00"
-    },
-    {
-      "id": 312324,
-      "name": "Fjällräven Herren Fleecejacke Buck, Dark Olive, XL, 81328-633",
-      "category": "sonstiges",
-      "price": 111.99,
-      "priceBefore": 169.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41H92mLab3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d1aa8146d1783af3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:06:14+02:00"
-    },
-    {
-      "id": 212244,
-      "name": "Helly Hansen Herren Coastal 3.0 Parka, Marineblau, M",
-      "category": "sonstiges",
-      "price": 141.12,
-      "priceBefore": 280.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31Po6o3NLvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc2f8d9cc267d4df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:06:09+02:00"
     }
   ]
 }
