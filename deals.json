@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T12:56:23.198853+00:00",
+  "updated_at": "2026-12-27T12:58:23.299656+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310194,
+      "name": "Shadowhawk 500000LM 3 Stück Taschenlampe LED Aufladbar Extrem Hell 1200 m | LCD-Ladeanzeige, USB-C, 3 Modi, 3 Sek. halten zum Ausschalten, Zoom, IP67, Aluminium",
+      "category": "haushalt",
+      "price": 31.98,
+      "priceBefore": 47.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51ESs6m9euL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9ccb176f1708682?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:57:59+02:00"
+    },
     {
       "id": 311789,
       "name": "Matratzen Topper 140x200cm H3/H4, 7,5 cm Matratzentopper 140x200 mit Gel-Viscoschaum & Komfortschaum, 2-in-1 Härtegrad, 7-Zonen Topper für Boxspringbett, Schlaf",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:36:49+02:00"
-    },
-    {
-      "id": 311671,
-      "name": "coocazoo Schulrucksack Porter, „Cherry Blossom”, rosa, ergonomischer & anpassbarer Tornister, höhen- & größenverstellbar, mit Brustgurt & Hüftgurt, ab der 3. Kl",
-      "category": "mode",
-      "price": 91.98,
-      "priceBefore": 159.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41lrDYAW69L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8de3158677988088?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:36:09+02:00"
     }
   ]
 }
