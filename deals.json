@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:04:24.604422+00:00",
+  "updated_at": "2026-12-27T12:06:22.844254+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 275951,
+      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
+      "category": "baby",
+      "price": 136.48,
+      "priceBefore": 299.0,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:06:04+02:00"
+    },
+    {
+      "id": 311716,
+      "name": "GUESS HWSA6995280TPG VIKKY TOTE Women TAUPE LOGO Size One Size",
+      "category": "mode",
+      "price": 45.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41o1mrIBWVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d2fbdb6d92f1b8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:05:49+02:00"
+    },
+    {
+      "id": 282033,
+      "name": "Deconovo Vorhang Transparent Gardinen Transparent Ösenvorhang Weiß | 2er Set, H180 x B140 cm,gardinen Weiss halbtransparent, Vorhang durchsichtig, Schlafzimmer ",
+      "category": "haushalt",
+      "price": 13.2,
+      "priceBefore": 22.49,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41Z-U3fd99L._SL500_.jpg",
+      "url": "https://s.pirat.deals/617e766af09c0ef9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:05:29+02:00"
+    },
     {
       "id": 311714,
       "name": "Tom Tailor Mädchen Langarmshirt mit Wendepailletten",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:02:19+02:00"
-    },
-    {
-      "id": 311596,
-      "name": "Air Tracker Tag 2 Pack mit Leuchtmodi,Schlüsselfinder Kompatibel mit Apple Wo ist? App (nur iOS),Smart Tag for Nachtwanderungen,Camping,Laufen,Wandern,Radfahren",
-      "category": "elektronik",
-      "price": 12.99,
-      "priceBefore": 49.99,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/41XESxjO2oL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80cd756f36bda567?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:01:34+02:00"
-    },
-    {
-      "id": 311597,
-      "name": "Tesori d'Oriente EDT Byzantium | Schwarze Rose & Labdanum | 100 ml | Aromatisches Eau de Toilette für Körper & Sinne.",
-      "category": "drogerie",
-      "price": 5.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41TPXGkBtML._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe6df2be3685dbe9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:01:34+02:00"
-    },
-    {
-      "id": 311595,
-      "name": "X-Sense Tragbarer Kohlenmonoxidmelder mit LCD, XC0N-SR, 1 Stück | Für Wohnmobile geeignet; austauschbare Batterien; mit CO-Spitzenwertspeicher",
-      "category": "werkzeug",
-      "price": 17.84,
-      "priceBefore": 20.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/31yTOK9Zi3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/01a92aca0f0947bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:01:09+02:00"
     }
   ]
 }
