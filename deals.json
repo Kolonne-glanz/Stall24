@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T08:12:21.610210+00:00",
+  "updated_at": "2026-12-27T08:14:22.483283+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311120,
+      "name": "kodinsiivous 6 Paare Socken Damen Herren Tennissocken Sportsocken Leoparden | Streifen Baumwolle Socks 39-42 Tennis Sport Socken für Damen Frauen",
+      "category": "mode",
+      "price": 3.99,
+      "priceBefore": 6.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41i+gtqlzuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba0c635ecd1d720f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:14:19+02:00"
+    },
+    {
+      "id": 311258,
+      "name": "Missleep Nackenstützkissen, ergonomisches Kissen, Schmetterlingskissen, Zwei Höhen für Seiten-, Rücken- und Bauchschläfer, Memory Foam Kissen mit Kühlbezug, Wei",
+      "category": "haushalt",
+      "price": 41.79,
+      "priceBefore": 69.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41QNoiVelRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/afb27080f264c808?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:12:54+02:00"
+    },
+    {
+      "id": 311257,
+      "name": "Michael Kors Premium Damen Goldfarbenes Messing Armband, MKJ8598710",
+      "category": "mode",
+      "price": 68.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/317rhWiyQ9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/322bed963ca62c0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:12:49+02:00"
+    },
     {
       "id": 311256,
       "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/41513ff05fb0ff78?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:07:34+02:00"
-    },
-    {
-      "id": 136486,
-      "name": "Topfinel Kissenbezug 40x40 creme Kordsamt 2er Set gestreiftes Muster Kissenbezüge Kissenhülle Dekokissen Sofakissen Couchkissen Dekokissen Zierkissenbezug Deko ",
-      "category": "haushalt",
-      "price": 7.58,
-      "priceBefore": 12.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/51CcCH+ZhAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ea19ce6127747a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:06:54+02:00"
-    },
-    {
-      "id": 311138,
-      "name": "Ribcage Flare H2'26 Belindas Light",
-      "category": "mode",
-      "price": 54.42,
-      "priceBefore": 130.0,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/313ZrWO9HSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/775136cdf84addf7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:06:19+02:00"
-    },
-    {
-      "id": 309549,
-      "name": "Pokémon-Sammelkartenspiel: Schwert und Schild 9: Strahlende Sterne – 3er Booster Display, Kartenspiel, ab Alter 6, für 2 Spieler, 10 Minuten Spielzeit",
-      "category": "spielzeug",
-      "price": 52.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51dtJckT+vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1435d53c0ca89c34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:04:59+02:00"
     }
   ]
 }
