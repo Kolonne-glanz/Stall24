@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T02:26:21.799050+00:00",
+  "updated_at": "2026-12-27T02:28:32.803685+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310978,
+      "name": "Clarks Damen Mykah Izzy Stiefel, Dark Tan Suede, 40 EU",
+      "category": "mode",
+      "price": 49.95,
+      "priceBefore": 99.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31j6dchsgmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6a8252b841e0f20?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:26:54+02:00"
+    },
+    {
+      "id": 295417,
+      "name": "Calvin Klein Damen Chunky Cupsole Lace-up LTH Met Yw0yw01948 Low-Top, Weiß, helles Weiß, Silber, 38 EU",
+      "category": "mode",
+      "price": 34.24,
+      "priceBefore": 129.9,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/21vtHh4p9LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4804dfd659a5ebf3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:26:39+02:00"
+    },
     {
       "id": 298505,
       "name": "726 Patch Pocket Leaving Late",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/140322e395b7fe09?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:27:04+02:00"
-    },
-    {
-      "id": 306731,
-      "name": "Merrell Herren Moab 3 Mid GTX Wanderschuhe, Beluga, 45 EU | Wanderschuhe",
-      "category": "mode",
-      "price": 100.24,
-      "priceBefore": 175.0,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41J0v0JtdlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/006d956a46c6a270?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:26:34+02:00"
-    },
-    {
-      "id": 310857,
-      "name": "Cecotec Föhn mit Diffusor DryGlam Waves i-Sensor Pro, 1600 W | 110.000 U/min, Infrarot und Plasma mit 1 Billion Ionen, 6 Trockenmodi, Touchsensor und 6 Aufsätze",
-      "category": "drogerie",
-      "price": 166.99,
-      "priceBefore": 259.0,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41bpN3mHVUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c07fcd9ae976192?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:26:29+02:00"
     }
   ]
 }
