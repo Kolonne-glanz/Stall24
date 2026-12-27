@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-26T23:58:23.383396+00:00",
+  "updated_at": "2026-12-27T00:01:04.836179+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 77388,
+      "name": "NewLift LC421XL LC-421XLVAL Tintenpatronen Kompatibel für Brother LC421XL 421XL für Brother DCP-J1050DW MFC-J1010DW DCP-J1140DW Patronen(Schwarz, Cyan, Magenta,",
+      "category": "haushalt",
+      "price": 13.5,
+      "priceBefore": 15.89,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/51myJAcY3hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/870dc9ee301d1fdf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T01:00:54+02:00"
+    },
     {
       "id": 310899,
       "name": "NAME IT Nmfarra Paw SWE Dress Bru Cplg",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d7f1197289088259?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-26T23:41:49+02:00"
-    },
-    {
-      "id": 310780,
-      "name": "HexClad Hybrid Pfannenset 7-teilig mit Deckeln & Wok – Edelstahl | Wabenstruktur, Antihaftbeschichtung, Pfannen 20/25/30 cm + Wok, alle Herdarten inkl. Induktio",
-      "category": "haushalt",
-      "price": 369.0,
-      "priceBefore": 529.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51ULeXQ0tbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/019b1a0751435991?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-26T23:41:39+02:00"
     }
   ]
 }
