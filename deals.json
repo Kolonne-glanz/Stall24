@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T22:42:22.656235+00:00",
+  "updated_at": "2026-12-27T22:44:23.097069+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312736,
+      "name": "Clarks Herren Shacre Stiefel, Beeswax, 41 EU",
+      "category": "mode",
+      "price": 57.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31wkgjtwqjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/599564a4730bdabe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:43:04+02:00"
+    },
     {
       "id": 312735,
       "name": "Tatonka Sitzmatte Alu Seat Mat 50 x 180 cm - Faltbare Sitzunterlage mit Aluminium-Oberfläche für warme Sitzgelegenheiten beim Wandern, Trekking, Camping oder Sp",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/21d91a820310edca?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:06:49+02:00"
-    },
-    {
-      "id": 312616,
-      "name": "WOLTU WPC Terrassenfliesen Holzoptik 30x30cm, Grau (22 Stück / 2 m²) | Wetterfest & UV-beständig, schneller Aufbau per Klick, ideal für Terrasse und Balkon, pfl",
-      "category": "elektronik",
-      "price": 63.07,
-      "priceBefore": 82.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/412S2N+EcwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3c6d77aa7da8718?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:03:59+02:00"
     }
   ]
 }
