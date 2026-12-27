@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T22:58:24.174801+00:00",
+  "updated_at": "2026-12-27T23:01:07.017066+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312761,
+      "name": "adidas Unisex Kinder Grand Court 00S Children Shoes, Collegiate Green/Off White/Gum, 35 EU",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 45.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31lCbRJ6BdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2cb5d00f63747b86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:00:54+02:00"
+    },
+    {
+      "id": 114301,
+      "name": "Skechers Burns- Agoura Herren Turnschuhe, Black, 45 EU",
+      "category": "mode",
+      "price": 48.66,
+      "priceBefore": 54.99,
+      "discount": 12,
+      "image": "https://m.media-amazon.com/images/I/41ba65k3LXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1aa5e4abf6d425e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:00:54+02:00"
+    },
+    {
+      "id": 312759,
+      "name": "ESPRIT Damen Hose 032ee1b350, 690/Light Pink, 30W / 34L",
+      "category": "mode",
+      "price": 5.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31xFsUNzY1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/67aabec046949306?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:00:14+02:00"
+    },
+    {
+      "id": 312758,
+      "name": "Amazon Essentials Damen Tanga-Unterwäsche Baumwolle, 6er Pack, Schwarz, 42",
+      "category": "mode",
+      "price": 6.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31qLVPjHstL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2bdf06c1fdface23?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:00:14+02:00"
+    },
+    {
+      "id": 312757,
+      "name": "s.Oliver Damen Overall – Regular Fit, V-Ausschnitt, Interlockjersey",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31VxOVwsP6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ad2bea935c48f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:58:49+02:00"
+    },
     {
       "id": 312756,
       "name": "Emporio Armani Men's Pattern Mix Short Pajamas Red M",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/209e03c36c692074?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:27:04+02:00"
-    },
-    {
-      "id": 312641,
-      "name": "NBNBANI LS Body NOOS",
-      "category": "mode",
-      "price": 8.01,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41WCxPDMw8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7d9a66ea506def5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:26:24+02:00"
-    },
-    {
-      "id": 96048,
-      "name": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - [Nintendo Switch 2 - Key Card]",
-      "category": "medien",
-      "price": 23.99,
-      "priceBefore": 59.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/51m2vJeLDcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13351ba38897c278?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:25:49+02:00"
-    },
-    {
-      "id": 312639,
-      "name": "Hanna Nikole Damen Bikini,Badeanzug Bauchweg Push Up Bademode Textured Bikini-Oberteil Und High Waist Bikinis Hose Bescheidene Schwimmanzug Curvy Strandmode Gli",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 42.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/61OvU7otKVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ca02499067db27b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:22:39+02:00"
-    },
-    {
-      "id": 312638,
-      "name": "4smile Weihnachtsbaum künstlich, 220 cm – Nordmanntanne | Premium Tannenbaum mit naturgetreuen PE-Spitzen und dichtem Nadelkleid – 10 Jahre Garantie, Holzstände",
-      "category": "haushalt",
-      "price": 84.76,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51j0KTNR-3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a651d007867f284?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:20:59+02:00"
-    },
-    {
-      "id": 312637,
-      "name": "150cm Trampolin für Kinder, 5-in-1 Kleinkind Trampolin Innen & Außen mit Verstellbarer Gymnastikstange und Spielzeug, Geschenk für Jungen und Mädchen 3–8 Jahre ",
-      "category": "sonstiges",
-      "price": 79.99,
-      "priceBefore": 119.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51B+7P6u4vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3436780fc8bdb9a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:20:29+02:00"
     }
   ]
 }
