@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T11:56:23.657358+00:00",
+  "updated_at": "2026-12-27T11:58:22.835048+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311705,
+      "name": "Tommy Hilfiger Damen Schlüsselanhänger Charms Script mit Branding, Rot (Primary Red), Einheitsgröße",
+      "category": "mode",
+      "price": 15.89,
+      "priceBefore": 27.5,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31OI42ZKZNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8bffc21012f37629?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:58:19+02:00"
+    },
+    {
+      "id": 311704,
+      "name": "Hama Universalfernbedienung für Philips TVs (Infrarot, lernfähig, leuchtende Tasten, smarte Taste, Easy Mode Funktion, ergonomische Haupttasten, 10m Reichweite)",
+      "category": "elektronik",
+      "price": 10.29,
+      "priceBefore": 19.99,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31baxKk69nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/53f79485dada8e3f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:57:49+02:00"
+    },
+    {
+      "id": 138563,
+      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
+      "category": "lebensmittel",
+      "price": 11.69,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:57:49+02:00"
+    },
+    {
+      "id": 311702,
+      "name": "Grogife Thermosflasche 500ml Geschenke für Männer Jäger Weihnachtsgeschenke | Lustige Jagd Geschenk für Jäger, Weihnachten Geburtstagsgeschenk für Papa Vater Eh",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41S7Vli+d1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e72444bebb5fe7a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:57:09+02:00"
+    },
+    {
+      "id": 6018,
+      "name": "Ninja UltraCrush Mixer, 1,9 l, 3 Geschwindigkeitsstufen, Schwarz | Manueller Impulsmodus, Fassungsvermögen für Flüssigkeiten, für Smoothies, Dips, Soßen und meh",
+      "category": "haushalt",
+      "price": 79.99,
+      "priceBefore": 119.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41vWtOE41WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86533ba519dc6c2a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:57:04+02:00"
+    },
+    {
+      "id": 311700,
+      "name": "Calvin Klein Jungen 2-Pack Monogram Top Ss Lvcktji19b Set, Black (Brightwhite/Pvhblack), 6 Jahre",
+      "category": "mode",
+      "price": 13.43,
+      "priceBefore": 35.98,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31FFitdzQkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9ef44c1090b2c07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:56:29+02:00"
+    },
     {
       "id": 311699,
       "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:56:19+02:00"
-    },
-    {
-      "id": 307457,
-      "name": "Sorel Little Whitney II Plus Puffy Wasserdichte Unisex Kinder-Stiefel",
-      "category": "mode",
-      "price": 34.67,
-      "priceBefore": 52.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31YseY43u+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/31ad99f55b6f9f6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:55:19+02:00"
-    },
-    {
-      "id": 225532,
-      "name": "JDY Damen JDYGEGGO New Long Pant JRS NOOS weite Hose, Schwarz, XL/30 | Weiter Beinschnitt fit, Lang, Casual, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 13.2,
-      "priceBefore": 29.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/21dhbVElMcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2f24dc1f3c8cd41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:54:54+02:00"
-    },
-    {
-      "id": 311583,
-      "name": "DENKRIESEN Tatort Meer Weihnachten in Gefahr | Krimispiel ab 14 Jahren | Wiederverwendbarer Weihnachtsfall mit spannenden Beweismitteln und kniffligen Rätseln –",
-      "category": "spielzeug",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51cec-g8kmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/938859fcb27d1081?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:54:49+02:00"
-    },
-    {
-      "id": 311582,
-      "name": "LIEBESKIND Berlin Armband (roségold)",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 69.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41N+yyslk3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4dd5dab707482e19?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:54:09+02:00"
-    },
-    {
-      "id": 190487,
-      "name": "CHIVALZ 6L Luftbefeuchter Schlafzimmer, 26dB Leise, 50h Laufzeit, Weiß | Top-Fill Luftbefeuchter mit 360° Düse, Aroma Diffusor & Nachtlicht, für Schlafzimmer, 1",
-      "category": "werkzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41xOf2Yxg2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa604bb8f92f1df2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:54:04+02:00"
-    },
-    {
-      "id": 311580,
-      "name": "Skechers Snoop One Og Damen-Sneaker aus Leder, Schwarzes Segeltuch, violetter Rand, 38.5 EU",
-      "category": "mode",
-      "price": 24.83,
-      "priceBefore": 30.66,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/316+5vpb2RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b38edf21cd657e54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:53:34+02:00"
     }
   ]
 }
