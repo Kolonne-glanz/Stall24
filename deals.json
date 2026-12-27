@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T18:48:36.091452+00:00",
+  "updated_at": "2026-12-27T18:50:44.466000+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312428,
+      "name": "Cecotec Espressomaschine Cafelizzia Fast Pro, 1350 W, Thermoblock | ForceAroma - Technologie mit 20 Bars, Verstellbare Dampfdüse, Doppelter Auslauf, Tassenwärme",
+      "category": "haushalt",
+      "price": 67.99,
+      "priceBefore": 89.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31g29jnJIFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b418bf6eb741cdc7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:39+02:00"
+    },
+    {
+      "id": 35664,
+      "name": "Fisher-Price Babys Erste Bausteine | Babyspielzeug ab 6 Monate, 9 Monate | Steckspiel ab 1 Jahr | Motorikspielzeug ab 6 Monate | Baby-Sortierspiel mit Sortierbo",
+      "category": "spielzeug",
+      "price": 10.99,
+      "priceBefore": 15.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/418SFuRx1VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3964fad0ef55e892?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:34+02:00"
+    },
+    {
+      "id": 312427,
+      "name": "deuter AC Lite 16 Wanderrucksack",
+      "category": "sonstiges",
+      "price": 78.44,
+      "priceBefore": 100.0,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41Elp0BoIHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/674a41d6dd2bfd22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:34+02:00"
+    },
+    {
+      "id": 296318,
+      "name": "Applaws 100% natürliches Thunfischfilet Nassfutter in Brühe für ausgewachsene Katzen - 24 x 70g Dosen",
+      "category": "sonstiges",
+      "price": 22.49,
+      "priceBefore": 31.51,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41Me1kyg4nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b079e7f799ab522e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:14+02:00"
+    },
+    {
+      "id": 312425,
+      "name": "WENKO Feuchtigkeitskiller mit 5 kg Granulatblock, Raumentfeuchter, fasst bis zu 8 l Feuchtigkeit, laborgeprüft, nachfüllbar, reduziert Schimmel & Gerüche, 29 x ",
+      "category": "werkzeug",
+      "price": 116.16,
+      "priceBefore": 149.97,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/31S366RJgVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/377b4a0431e05919?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:50:14+02:00"
+    },
+    {
+      "id": 310366,
+      "name": "SOLODOTO Profi Gartenschere– schärfer, Japanischer SK5-Kohlenstoffstahl, Bypass-Schneide, 25 mm Schnittdurchmesser, für trockenes, frisches Holz, Profi Rosensch",
+      "category": "werkzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51YZG05trlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87762189b208145e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:49:34+02:00"
+    },
+    {
+      "id": 312422,
+      "name": "K&N Tauschluftfilter passgenau | kompatibel mit Suzuki Jimny 1.5 2018- (33-3151)",
+      "category": "auto",
+      "price": 55.95,
+      "priceBefore": 89.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51nDY5M+s-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/691bf938ce97b7dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:49:24+02:00"
+    },
     {
       "id": 288254,
       "name": "Kerzen Weihnachtsgeschenke für Frauen Männer,Duftkerze Weihnachten 9 Stück | 270Std,870g,Weihnachtskerzen 100% Natürliches Sojawachs,Wichtel Geschenke,Kleine We",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/aa4b95bc81eccff9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:59:29+02:00"
-    },
-    {
-      "id": 296986,
-      "name": "Mini Weihnachtsbaum Kleiner Weihnachtsbaum mit Beleuchtung LED Tisch Weihnachtsbaum klein künstlich geschmückt für Weihnachten Deko 40cm (Rot)",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51JM8w95sYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07f6bf7c1c1af3b5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:56:29+02:00"
-    },
-    {
-      "id": 37380,
-      "name": "MIULEE 2er Set Kissenbezug 50x50 cm Kord Kissenhülle Sofakissen Beige | Dekorative Kissenbezug Couchkissen Dekokissen Zierkissenbezug Deko Kissenhülle mit Verst",
-      "category": "haushalt",
-      "price": 10.7,
-      "priceBefore": 15.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51UTYN1HHhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f0ee0a4d460f014?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:56:29+02:00"
-    },
-    {
-      "id": 298819,
-      "name": "Calvin Klein Unisex Mini Badge Cn LV1CKTJB11 Andere Sweatshirts, Grün (Dusty Olive), 12 Jahre",
-      "category": "mode",
-      "price": 30.54,
-      "priceBefore": 38.36,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31lARE3n3qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdac602d88c7a22e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:55:49+02:00"
-    },
-    {
-      "id": 11780,
-      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
-      "category": "mode",
-      "price": 25.45,
-      "priceBefore": 44.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:55:34+02:00"
-    },
-    {
-      "id": 298150,
-      "name": "F1 25 Standard Edition XBOX Series X | Deutsch",
-      "category": "medien",
-      "price": 26.58,
-      "priceBefore": 32.94,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/51MdvufHgiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b534e55742d5cd2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:55:34+02:00"
-    },
-    {
-      "id": 312303,
-      "name": "725 High Rise Bootcut Good Find",
-      "category": "mode",
-      "price": 27.42,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31jnRy8qY+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fe9a39e830e871a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:55:24+02:00"
-    },
-    {
-      "id": 115477,
-      "name": "Vtopmart 5Pack 975ml Meal Prep Boxen | Glasbehälter mit Deckel, Frischhaltedosen Glas mit Deckel für Mikrowelle, Ofen, Gefrierschrank und SpüLmaschine",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.88,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/513+B+M4S7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bb50b52677299fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:54:49+02:00"
     }
   ]
 }
