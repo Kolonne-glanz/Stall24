@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T11:14:21.341313+00:00",
+  "updated_at": "2026-12-27T11:16:22.870058+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311638,
+      "name": "Calvin Klein Men Ss Classic Monogram Tee 2Pk Lv04Rd001G Tees, Multi (Bright White/Breezy Blue), L",
+      "category": "mode",
+      "price": 27.45,
+      "priceBefore": 59.9,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31c8sEQnhzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f96209e822baabbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:16:49+02:00"
+    },
+    {
+      "id": 151960,
+      "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
+      "category": "drogerie",
+      "price": 184.0,
+      "priceBefore": 399.99,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41n2dev8bNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:16:34+02:00"
+    },
+    {
+      "id": 215049,
+      "name": "Vitabay Vitamin D3 Depot 20.000 I.E. – 120 vegane Tabletten aus Flechten | 1 Tablette alle 20 Tage (entspricht 1.000 I.E. bzw. 25 µg täglich) – laborgeprüft",
+      "category": "drogerie",
+      "price": 9.71,
+      "priceBefore": 16.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/414EZhMt-0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/11078c8e7e333bdc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:14:39+02:00"
+    },
     {
       "id": 307360,
       "name": "VERO MODA Vmcoco L/S Bomber Noos | Recyceltes Material | Regulär geschnitten Fit | Rundhals | unifarben | wärmend | Reißverschluss | casual-Style",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/f03c7dfdc30e36b1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:19:34+02:00"
-    },
-    {
-      "id": 292630,
-      "name": "Pokemon Gem Pack Vol. 7 Booster Display CHN - 18 Packs, 72 Holo-Karten | CBB7C, 18 chinesische Booster à 4 Holo-Karten, insgesamt 72 holografische Karten, Simpl",
-      "category": "spielzeug",
-      "price": 45.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/417E5xi5MNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d6e1fd0dc6378d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:19:34+02:00"
-    },
-    {
-      "id": 302177,
-      "name": "Philips Water ADD913/10 Sprudelwasserbereiter CO2-Zylinder, Edelstahl",
-      "category": "haushalt",
-      "price": 21.16,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31ysMPF-W-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0a1b5d2383c9744?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:19:24+02:00"
-    },
-    {
-      "id": 279610,
-      "name": "Pegasus Spiele Dorfromantik – Das Brettspiel, Spiel des Jahres 2023",
-      "category": "spielzeug",
-      "price": 20.23,
-      "priceBefore": 24.99,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/51-4M5tAfrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ed68594cd8fbb2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:18:49+02:00"
     }
   ]
 }
