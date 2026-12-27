@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:08:23.750700+00:00",
+  "updated_at": "2026-12-27T17:10:37.489849+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312235,
+      "name": "Polar Grit X2 Pro Titan Outdoor-GPS-Uhr mit Saphirglas | Offline-Karten, Elixir Biosensorik, Dual-Frequenz-GPS, Robustes Design",
+      "category": "sonstiges",
+      "price": 482.99,
+      "priceBefore": 869.9,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41BtscIL6SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/03c629032261f65f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:10:34+02:00"
+    },
+    {
+      "id": 263824,
+      "name": "Russell Hobbs Dampfbügeleisen, 3100W, 210g Extra-Dampfstoß, Blau | Keramik-Quarzsohle für sanftes Gleiten, Selbstreinigung und Sprühfunktion, Antikalk und Tropf",
+      "category": "haushalt",
+      "price": 36.83,
+      "priceBefore": 79.99,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/41PcXTH6alL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b5e0988a9dfb753?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:09:09+02:00"
+    },
+    {
+      "id": 312234,
+      "name": "DANISH ENDURANCE Merino Schlauchschal Multifunktionstuch Dunkles Marineblau | Multifunktionales Bandana, Atmungsaktive & Geruchshemmende Doppellage für Skifahre",
+      "category": "mode",
+      "price": 19.95,
+      "priceBefore": 29.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31NcTDTfJeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/60ffa6a774f3d032?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:09:09+02:00"
+    },
     {
       "id": 312232,
       "name": "deuter Race Air 14+3 Fahrradrucksack",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:04:34+02:00"
-    },
-    {
-      "id": 312115,
-      "name": "JACK & JONES Herren Jjebasic Knit crew hals Noos Pullover, Dark Grey Melange, M EU",
-      "category": "mode",
-      "price": 18.59,
-      "priceBefore": 29.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/418uQt+cSrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f996861967a28032?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:03:54+02:00"
-    },
-    {
-      "id": 311909,
-      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
-      "category": "sonstiges",
-      "price": 8.99,
-      "priceBefore": 29.9,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:03:49+02:00"
-    },
-    {
-      "id": 308929,
-      "name": "Moroccanoil Regenerierendes Shampoo",
-      "category": "drogerie",
-      "price": 11.13,
-      "priceBefore": 29.0,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/31eh3LArqUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e6aedce20d3a4ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:03:14+02:00"
     }
   ]
 }
