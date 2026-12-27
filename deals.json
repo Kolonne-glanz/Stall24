@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T22:12:22.120145+00:00",
+  "updated_at": "2026-12-27T22:14:23.160739+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 194847,
+      "name": "Razer Naga V2 HyperSpeed - Ergonomische Kabellose MMO Gaming Maus (19 Programmierbaren Tasten, Wireless 2,4 GHz, Bluetooth, Bis zu 250 Stunden, Focus Pro 30K Op",
+      "category": "elektronik",
+      "price": 73.31,
+      "priceBefore": 109.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31P7BwazpiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75b86f658b01b2eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:13:44+02:00"
+    },
+    {
+      "id": 274791,
+      "name": "CMP - Damen-Sweatshirt, Weiß, S",
+      "category": "sonstiges",
+      "price": 17.1,
+      "priceBefore": 29.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31wRJwD5bbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/661b3f12c492f939?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:12:59+02:00"
+    },
     {
       "id": 215190,
       "name": "Jack Wolfskin ICELAND 3IN1 JKT K",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/ccdc56c437669e6f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:36:34+02:00"
-    },
-    {
-      "id": 303385,
-      "name": "HexClad Hybrid-Topfset 6-teilig – Töpfe 1,8/2,8/7,5 l mit Deckel | Edelstahl, Antihaftbeschichtung, Stay-Cool-Griff, alle Herdarten inkl. Induktion, ofenfest bi",
-      "category": "haushalt",
-      "price": 319.0,
-      "priceBefore": 459.0,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31y3U803rCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7541d5535cb86361?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:36:29+02:00"
-    },
-    {
-      "id": 199481,
-      "name": "Skechers Damen Uno Spread The Love Sneaker, White Durabuck W Multi Color Heart Print/Mesh, 41 EU",
-      "category": "mode",
-      "price": 44.99,
-      "priceBefore": 99.95,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/41uJzGN2utL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9c9f3b623b9c2f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:35:04+02:00"
     }
   ]
 }
