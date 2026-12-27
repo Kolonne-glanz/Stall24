@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:40:40.792655+00:00",
+  "updated_at": "2026-12-27T22:42:22.656235+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312735,
+      "name": "Tatonka Sitzmatte Alu Seat Mat 50 x 180 cm - Faltbare Sitzunterlage mit Aluminium-Oberfläche für warme Sitzgelegenheiten beim Wandern, Trekking, Camping oder Sp",
+      "category": "sonstiges",
+      "price": 10.49,
+      "priceBefore": 16.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31r9K7lDh5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ab19514cbc8043e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:42:14+02:00"
+    },
+    {
+      "id": 451,
+      "name": "EMSA Clip & Close Frischhaltedose, rechteckig, 0,55 L, Aufbewahrungsbox, 100 Prozent dicht, spülmaschinen-, gefrier-, mikrowellenfest, Transparent, Blau, Made i",
+      "category": "haushalt",
+      "price": 2.99,
+      "priceBefore": 5.09,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31UUzVxZOWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ae1ced75ffe349c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:40:59+02:00"
+    },
+    {
+      "id": 310288,
+      "name": "Tommy Hilfiger Herren 3P Ss V-Neck Tee UM0UM03865 S/S T-Shirt, Gelb (Weiß/Weiß/Weiß), M",
+      "category": "mode",
+      "price": 23.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31xmd2-7wvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc0e3b01101b5c02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:40:44+02:00"
+    },
     {
       "id": 312732,
       "name": "s.Oliver Collier Edelstahl für Herren, Halsschmuck, Silber, Kommt in Schmuck Geschenk Box",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/c3c6d77aa7da8718?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:03:59+02:00"
-    },
-    {
-      "id": 285148,
-      "name": "Puma Damen 4keeps Bra Sport-BHS, Puma Black-Big White Cat, M EU",
-      "category": "sonstiges",
-      "price": 16.99,
-      "priceBefore": 29.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31Mtj4d7R2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9b769be6ab20707?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:03:54+02:00"
-    },
-    {
-      "id": 312614,
-      "name": "Halti Doppelführleine für Hunde | Größe Klein, Schwarz, 2m | 7 Funktionen, die Sie beim Training lhres Hundes und beim Gassi gehen unterstützen, Hundeleine für ",
-      "category": "sonstiges",
-      "price": 10.61,
-      "priceBefore": 15.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41NytHvGyjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2fe896d104b35c7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:03:14+02:00"
-    },
-    {
-      "id": 143505,
-      "name": "[2026 Neu] Wenoker leises Magnet-Rudergerät für Zuhause – 32 Stufen | 160kg LCD-Monitor, Exklusive APP, Tablet-Halter. Ideal für Cardio-Training, Ganzkörpertrai",
-      "category": "sonstiges",
-      "price": 189.99,
-      "priceBefore": 299.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51CDjhnvwOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44220d3c8ebee1a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:03:04+02:00"
     }
   ]
 }
