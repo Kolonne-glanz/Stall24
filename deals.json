@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T18:22:22.076843+00:00",
+  "updated_at": "2026-12-27T18:24:22.715925+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312377,
+      "name": "Sone Smart One ZigBee Bewegungsmelder Mini Tuya Home Assistant | 33x27mm, 120° erfassung, gateway nötig, klebemontage, innenbereich",
+      "category": "werkzeug",
+      "price": 15.89,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41oD3v+texL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4034bf8ff635dca6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:23:19+02:00"
+    },
+    {
+      "id": 291016,
+      "name": "Lefant M210 Omni Saugroboter mit Wischfunktion, Roller Complete, 20.000 Pa | Anti-Verwicklung, Frischwasser-Rollenmopp, Auto-Wash-Basis, 800-ml-Staubbehälter, 8",
+      "category": "elektronik",
+      "price": 169.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41gKtg6Uz-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e8d133a4daee44b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:23:14+02:00"
+    },
+    {
+      "id": 312375,
+      "name": "Zedelmaier Deckenlampe LED Deckenleuchte rund Leinen hellbeige 38cm E27/40W | lampenschirm für Wohnzimmer,Schlafzimmer,Flur,Kinderzimmer,Küche,Schlafzimmerlampe",
+      "category": "haushalt",
+      "price": 28.01,
+      "priceBefore": 35.95,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/21G2hxMpkWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22e9af798eca366b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:59+02:00"
+    },
+    {
+      "id": 312374,
+      "name": "HIXZAP Z9 Pro Fensterputzroboter mit 4 Sprühdüsen für hohe Fenster, Starke Saugkraft Fensterreiniger Roboter für Innen & Außen, Starke Saugkraft, Intelligente R",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 189.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41p+2P1WQkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d2c076575f8822f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:49+02:00"
+    },
+    {
+      "id": 100464,
+      "name": "Peppa Pig Peppas großes Familienauto Spielset, Rot",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 24.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/411tqGustzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e283182d79618a13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:39+02:00"
+    },
+    {
+      "id": 312372,
+      "name": "Alberts 604691 Maschendraht-Geflecht | verschiedene Längen und Höhen - wahlweise in verschiedenen Farben | anthrazit | Höhe 125 cm | Länge 25 m",
+      "category": "werkzeug",
+      "price": 71.99,
+      "priceBefore": 119.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51GjpU8NF2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d0cc3ba593e3a41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:34+02:00"
+    },
+    {
+      "id": 312371,
+      "name": "MALACASA Keramik Hundenapf – 1140 ml Futternapf für mittelgroße Hunde & Katzen – 3,5 Tassen, M Größe – Spülmaschinenfest – 1er Set",
+      "category": "sonstiges",
+      "price": 18.04,
+      "priceBefore": 23.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/315SJdXBIZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1fb3a2d824df5235?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:22:24+02:00"
+    },
     {
       "id": 312370,
       "name": "HIXZAP Z9Pro Fensterputzrobote mit 4 Sprühdüsen - Automatischer (Weiß) | Fensterputzroboter 3200Pa Stark Saugkraft,6 Reinigungsmodi mit intelligenter Wegplanung",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/c122eb6ba457bfa3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:22:34+02:00"
-    },
-    {
-      "id": 302926,
-      "name": "Lepro Stirnlampe LED Wiederaufladbar, USB C Kopflampe mit 6 Modi & Rotlicht | 2000 Lux Superhell Kopflampe Stirnlampe, 6 Modi & Rotlicht, IPX4 Wasserdicht Stirn",
-      "category": "haushalt",
-      "price": 9.95,
-      "priceBefore": 14.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/415x3x3XPsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/823d2a8e8528d61e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:34+02:00"
-    },
-    {
-      "id": 312256,
-      "name": "K-Swiss Herren Arvee 1.5 Sneaker, WHT/NVY/GRYVLT/Split, 45 EU",
-      "category": "mode",
-      "price": 62.11,
-      "priceBefore": 99.95,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31AHD7EVtAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9effa5d72e42683e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:29+02:00"
-    },
-    {
-      "id": 312255,
-      "name": "adidas Unisex Kinder Terrex Ax4R Mid Rain.Rdy Hiking Traxion Kids Shoes, Cblack/Grefou/Greysix, 38 2/3 EU",
-      "category": "mode",
-      "price": 55.25,
-      "priceBefore": 85.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/3169m0eGP3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce2af424b1580759?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:29+02:00"
-    },
-    {
-      "id": 288582,
-      "name": "EMS Fußmassagegerät, Elektrische Fußmassageräte, 3D Fussmassagegerät mit Display, 6 Massagemodi, 15 Intensitätsstufen, 15-Minuten-Timer, Kabellose Fernbedienung",
-      "category": "drogerie",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41iH0PgdBSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6158eefc37d2507?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:19+02:00"
-    },
-    {
-      "id": 312253,
-      "name": "STABILO - Pastellkreidestift - CarbOthello | ARTY+, 60er Metalletui",
-      "category": "haushalt",
-      "price": 91.62,
-      "priceBefore": 159.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/61rhChs2gbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0abadf3d8e7f0281?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:14+02:00"
-    },
-    {
-      "id": 312252,
-      "name": "PLAYMOBIL | My Life | Orthopädie | Liebevolle Behandlung von Patient:innen | Zu über 80 % aus recycelten und biobasierten Materialien | Detailreiches Spielzeug ",
-      "category": "spielzeug",
-      "price": 15.79,
-      "priceBefore": 24.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51gHgKjoaCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2d53de3d97e9df3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:22:04+02:00"
-    },
-    {
-      "id": 312251,
-      "name": "Schott NYC Herren Lc1259 Jacke, Schwarz (Black 90), XXL",
-      "category": "mode",
-      "price": 533.95,
-      "priceBefore": 979.95,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/3154DqbmbwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b1e18c4634e15dd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:21:19+02:00"
     }
   ]
 }
