@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:14:21.660724+00:00",
+  "updated_at": "2026-12-27T12:16:43.674334+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311733,
+      "name": "Android Tablet 10 Zoll Gemini AI, 30GB RAM+128GB ROM(2TB TF), 1280*800 HD Display, Octa Core Gaming Tablets, 8000mAh, 5G/2.4G WLAN, Widevine L1, 5+8MP/GMS, Tabl",
+      "category": "elektronik",
+      "price": 119.99,
+      "priceBefore": 249.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/51IUZ5OBMzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2833c84592547bad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:16:44+02:00"
+    },
+    {
+      "id": 311155,
+      "name": "adidas Men's Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts 3 Assorted919_4Am015 L",
+      "category": "mode",
+      "price": 15.35,
+      "priceBefore": 24.81,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31Ap+H20HOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be0fdbb51d04ec86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:16:39+02:00"
+    },
+    {
+      "id": 311731,
+      "name": "Amazon Essentials Damen Regular-Fit-T-Shirt 3/4-Ärmeln V-Ausschnitt, Weiß, M",
+      "category": "mode",
+      "price": 4.67,
+      "priceBefore": 7.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41YGVy6kGLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a30d7d0bc447b965?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:15:54+02:00"
+    },
     {
       "id": 311730,
       "name": "Power Finder 4G Langzeit GPS Tracker für Fahrzeuge, inkl Magnet-Befestigung | Ortung für Oldtimer - bis zu 90 Tage ohne Aufladen - Standortverlauf - Sicherer Be",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/9722c6eaf2b87302?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:04:49+02:00"
-    },
-    {
-      "id": 157412,
-      "name": "Momoshe Unterhosen Damen 5er Pack Baumwolle High Waist Unterwäsche Frauen | Hoher Bund mit angenehmem Halt, volle Gesäßabdeckung, elastische Beinöffnungen, dopp",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 25.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/318RmxqvRpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c893079da602499?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:39+02:00"
-    },
-    {
-      "id": 309604,
-      "name": "G-STAR 3301 Skinny Jeans",
-      "category": "mode",
-      "price": 32.5,
-      "priceBefore": 130.0,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/31onq83Q8LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/443132ab08d8036a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:34+02:00"
-    },
-    {
-      "id": 311610,
-      "name": "Glitzershirt,Pailletten Oberteile Damen Bluse Glitzer Silvester Outfit | Elegant Silvester Damenbluse Glitzershirt Casual Langarm Oberteile Festliche Party Tuni",
-      "category": "mode",
-      "price": 9.49,
-      "priceBefore": 18.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41rT4KGLODL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1f8b50eee23b364?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:29+02:00"
     }
   ]
 }
