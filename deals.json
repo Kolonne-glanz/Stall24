@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:46:23.673836+00:00",
+  "updated_at": "2026-12-27T12:48:32.069577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311781,
+      "name": "COMOOKA Rentier Geweih Haarreif Weihnachten mit Ohren für Reh Kostüm | Rentier Haarreif Weihnachten & Halloween, Geweih Haarreif mit Ohren, Rentier Kopfschmuck ",
+      "category": "spielzeug",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41SKNbmg7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f919a3b0482961e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:47:24+02:00"
+    },
+    {
+      "id": 71844,
+      "name": "Kärcher Hochdruckreiniger K 2 Premium FJ Home | Druck: max. 110 bar, Fördermenge: 360 l/h, Flächenleistung: 20 m²/h, inkl. HD-Pistole, Dreckfräser & Schaumdüse",
+      "category": "werkzeug",
+      "price": 107.62,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41AFzKTsAoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f1bd5d2a1c1da4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:46:34+02:00"
+    },
     {
       "id": 306737,
       "name": "ROBUD Kinder Holzspielküche aus Massivholz, grün, ab 3 Jahren | Mit Geschirr, Töpfen und Gewürzen, fröhliche Farben, regt Rollenspiel und Fantasie an, Geschenki",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c9ba263c0206af00?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:30:54+02:00"
-    },
-    {
-      "id": 286442,
-      "name": "YOUTHUP Herren Wanderschuhe Wasserdicht Leicht Trekkingschuhe | Stützender Knöchelschutz rutschfest Wanderstiefel Atmungsaktiv Mesh Outdoorschuhe Trekking Campi",
-      "category": "mode",
-      "price": 26.5,
-      "priceBefore": 59.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41kLkabwbRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4533f4996094352b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:28:39+02:00"
-    },
-    {
-      "id": 311659,
-      "name": "Sterntaler Halstuch aus Teddyflausch, gefüttert, mit Klettverschluss - Unisex Accessoires für Babys & Kleinkinder - warm, weich und bequem - ecru, Gr. 2",
-      "category": "mode",
-      "price": 6.54,
-      "priceBefore": 11.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/11lbs1I2FHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4beab63a7b7b0145?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:27:59+02:00"
     }
   ]
 }
