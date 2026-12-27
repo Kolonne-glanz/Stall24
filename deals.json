@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T03:40:39.236053+00:00",
+  "updated_at": "2026-12-27T03:42:22.143724+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311013,
+      "name": "OPUS Shirtbluse Damen Honey Butter, 40",
+      "category": "mode",
+      "price": 15.98,
+      "priceBefore": 49.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/31Apfrm144L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6df74d728a228c08?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:54+02:00"
+    },
+    {
+      "id": 311012,
+      "name": "Sorel Big Kids CARIBOU WP wasserdichte Winterstiefel",
+      "category": "mode",
+      "price": 73.95,
+      "priceBefore": 104.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41a0gFLINiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fcff6b8a172f4dae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:19+02:00"
+    },
+    {
+      "id": 6182,
+      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 23.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:19+02:00"
+    },
+    {
+      "id": 311010,
+      "name": "Adidas Unisex Front Court Shoes, FTWR White/Silver met./FTWR White, 36 EU",
+      "category": "mode",
+      "price": 31.06,
+      "priceBefore": 41.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/21GVa2h5AHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6da89a5bb3d31dea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:14+02:00"
+    },
+    {
+      "id": 162571,
+      "name": "Skechers Herren Summits High Range Slip-Ins, White Mesh, 46 EU",
+      "category": "mode",
+      "price": 75.94,
+      "priceBefore": 84.95,
+      "discount": 11,
+      "image": "https://m.media-amazon.com/images/I/31Nk0FUI6hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd03e9c2df6f5b26?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:14+02:00"
+    },
+    {
+      "id": 311008,
+      "name": "Sorel Damen Explorer Joan Wp Mode-Stiefel, Moonstone Sea Salt, 36.5 EU",
+      "category": "mode",
+      "price": 53.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31-yEHZ346L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b29f35180db1370e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T04:41:09+02:00"
+    },
     {
       "id": 311007,
       "name": "SANDISK 256 GB Ultra Dual Drive, USB-C & USB-A, bis zu 150MB/s Lesen | USB Flash-Laufwerk, versenkbare Anschlüsse, für Smartphones, Tablets & Computer, automati",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/a56b3ea5f241513e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:51:14+02:00"
-    },
-    {
-      "id": 213235,
-      "name": "25W Qi2 Wireless Charger, Kabelloses Ladegerät, Induktive Ladestation | Kompatibel mit Mag-Safe für iPhone 18 17 16 Duo 17e 16e 15 14 13 12 Pro Max, Pixel 10 11",
-      "category": "elektronik",
-      "price": 19.96,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31C2jJ91VPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fb5b7e7601b6df32?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:51:14+02:00"
-    },
-    {
-      "id": 310892,
-      "name": "Wera 950 PKL/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, 9-teilig, 05022087001",
-      "category": "werkzeug",
-      "price": 18.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31vzF2z6hWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16cc68219a3c28ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:50:54+02:00"
-    },
-    {
-      "id": 310891,
-      "name": "GIGABYTE B840M D2H Mainboard – AMD Ryzen 9000 CPUs, 5+2+2 Phasen VRM, bis zu 7600 MHz DDR5, 1xPCIe 4.0 + 1xPCIe 3.0 M.2, 2.5GbE LAN, USB 3.2 Gen 1",
-      "category": "elektronik",
-      "price": 64.47,
-      "priceBefore": 84.63,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/51j8l3wP63L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa2f5aaf61b99278?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:49:44+02:00"
-    },
-    {
-      "id": 302682,
-      "name": "Spear & Jackson 4550DF Edelstahl-Grabegabel mit Hartholz-Y-Griff | 4 spiegelpolierte Edelstahlzinken, einteiliger Hartholzstiel, zum Umgraben & Bodenlockern, Tr",
-      "category": "garten",
-      "price": 22.65,
-      "priceBefore": 30.03,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31mzrH7YyyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e11b9bb29ce11127?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:47:59+02:00"
-    },
-    {
-      "id": 160727,
-      "name": "eufyCam C35, Überwachungskamera Außen, Solarpanel-kompatibel, ohne Abo | Farbnachtsicht, IP67 wetterfest, Lokaler Speicher, Magnetische Halterung, Schwarz",
-      "category": "elektronik",
-      "price": 63.89,
-      "priceBefore": 99.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31EWIa-oFWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5041d4a94634ce3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:44:24+02:00"
-    },
-    {
-      "id": 310889,
-      "name": "KOSMOS Entdecker-Teleskop, Starter-Set für Einsteiger und Kinder ab 8 Jahre | 2 Okulare für 20-fache od. 100-fache Vergrößerung, tragbares Reise-Teleskop, Exper",
-      "category": "spielzeug",
-      "price": 38.95,
-      "priceBefore": 49.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/511iKfcX+VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b23625db01bcf69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:44:24+02:00"
     }
   ]
 }
