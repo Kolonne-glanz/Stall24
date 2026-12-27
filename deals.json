@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T10:04:23.090790+00:00",
+  "updated_at": "2026-12-27T10:06:23.432001+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 60810,
+      "name": "Braun Rasierer Herren Elektrisch Series 6, 62-G1200si, Grau | Kabelloser Elektrorasierer, Barttrimmer, 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. 1 Präzi",
+      "category": "drogerie",
+      "price": 89.99,
+      "priceBefore": 214.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41mQHdbV4SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/073e9fb74ffc8195?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:04:34+02:00"
+    },
     {
       "id": 272829,
       "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/443132ab08d8036a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:08:24+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:08:19+02:00"
     }
   ]
 }
