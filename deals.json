@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T15:16:32.373638+00:00",
+  "updated_at": "2026-12-27T15:18:29.722489+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305863,
+      "name": "Milka Milka Mini Stars, Kekse mit weißer Schokolade, 185 g (16er-Pack) | Knusprige Milka Mini Stars, Kekse mit zarter weißer Schokolade für süßen Genuss zum Tei",
+      "category": "lebensmittel",
+      "price": 23.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41c2GXfdSNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97a13f01a32e763d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:18:04+02:00"
+    },
+    {
+      "id": 198266,
+      "name": "OSRAM LED Base PIN 30 300° Warmweiß 2700 K 2,6 W 320 lm",
+      "category": "haushalt",
+      "price": 11.74,
+      "priceBefore": 24.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41co39S+V3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e482646f10352848?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:16:34+02:00"
+    },
+    {
+      "id": 172619,
+      "name": "Mattel Games UNO Flip Extreme, ab 7 Jahren, 2-6 Spieler | Doppelseitiges Kartenspiel für Kinder, Erwachsene und Familien – kombiniert UNO Flip und UNO Extreme J",
+      "category": "spielzeug",
+      "price": 24.49,
+      "priceBefore": 35.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/51g6WaEdxgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7bec59a2cf5b0b7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:16:34+02:00"
+    },
     {
       "id": 20392,
       "name": "Tommy Hilfiger Jewelry Armband für Herren aus Edelstahl - 2790245",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3f27bb2d9c3c18a8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:14:24+02:00"
-    },
-    {
-      "id": 55287,
-      "name": "L'Oréal Men Expert XXL 5in1 Duschgel und Shampoo für Männer, Duschbad zur Reinigung von Körper, Haar und Gesicht, Herren Körperpflege für langanhaltende Frische",
-      "category": "drogerie",
-      "price": 4.42,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41IuEiH-3rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eeee6cee9bd3c38a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:14:19+02:00"
-    },
-    {
-      "id": 255186,
-      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 159.98,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/21qrdbuIVlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce1aed552b8ab34e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:12:59+02:00"
-    },
-    {
-      "id": 247594,
-      "name": "Amazon Echo Spot, Schwarz + Ring Intercom Audio, Mach deine Gegensprechanlage intelligenter",
-      "category": "elektronik",
-      "price": 64.99,
-      "priceBefore": 199.98,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/31HVQCAruYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a47acc3fb0b2e92?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:12:49+02:00"
     }
   ]
 }
