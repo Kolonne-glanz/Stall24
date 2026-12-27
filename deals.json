@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T14:24:23.965415+00:00",
+  "updated_at": "2026-12-27T14:26:23.446666+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 265688,
+      "name": "TAN REN Heavy Duty Machete mit Scheide, Full Tang Jagdmesser, Survival | Full Tang Jagdmesser mit feststehender Klinge und Holzgriff; Heavy Duty Machete mit Sch",
+      "category": "haushalt",
+      "price": 15.83,
+      "priceBefore": 36.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41fdAMYLZUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/12ff991f1b98480f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:24:59+02:00"
+    },
     {
       "id": 311923,
       "name": "YONGFOTO 117x183cm Cartoon Wolken Vorhänge Für Kinderzimmer, Traumhaft Flauschig Babyblau Wolke Modern Minimalistisch Verdunkelung Gardinen Mit Öse Für Kinderkr",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/aff03a28244a2f68?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:06:59+02:00"
-    },
-    {
-      "id": 311384,
-      "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
-      "category": "haushalt",
-      "price": 7.8,
-      "priceBefore": 25.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/511Eb3XsbzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:06:09+02:00"
     }
   ]
 }
