@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T12:06:22.844254+00:00",
+  "updated_at": "2026-12-27T12:08:24.647857+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311720,
+      "name": "Blink Outdoor 2K+ Kamera, 4er-Pack mit Kabel-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nac",
+      "category": "elektronik",
+      "price": 107.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21+dFtQdwqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37a8865d92f9a417?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:08:19+02:00"
+    },
+    {
+      "id": 311719,
+      "name": "ONLY ONLALVILDA LIFE WRAP COAT OTW",
+      "category": "mode",
+      "price": 45.99,
+      "priceBefore": 69.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31mP2wzQcKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c595c99a79198d2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:07:44+02:00"
+    },
+    {
+      "id": 304861,
+      "name": "Superfit Jungen Rush HELLGRÜN/ORANGE 7500",
+      "category": "mode",
+      "price": 27.05,
+      "priceBefore": 79.95,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/21mK6X8520L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3df8a725412c3ece?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:07:39+02:00"
+    },
     {
       "id": 275951,
       "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/27147e8fe0757360?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:03:04+02:00"
-    },
-    {
-      "id": 211425,
-      "name": "Cecotec Elektrogrill Rock'nGrill Smart, 2000W Leistung, Einstellsystem für Zeit und Temperatur, 180º Öffnung, Herausnehmbare spülmaschinenfeste Platten, Fettauf",
-      "category": "haushalt",
-      "price": 78.08,
-      "priceBefore": 116.98,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/419xokBOrHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33d444d0a08cc054?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:03:04+02:00"
-    },
-    {
-      "id": 102,
-      "name": "WMF Touch Küchenschere 21 cm, Haushaltsschere mit Sägeschliff, Schere Küche, Cromargan Edelstahl, Softgriff, schwarz",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31wd8ia6bRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3c2d9a363054d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:02:29+02:00"
-    },
-    {
-      "id": 622,
-      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
-      "category": "elektronik",
-      "price": 198.0,
-      "priceBefore": 249.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:02:19+02:00"
     }
   ]
 }
