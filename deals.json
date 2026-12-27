@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:46:25.022185+00:00",
+  "updated_at": "2026-12-27T14:48:37.496146+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311973,
+      "name": "Newshows Strickkleid Damen Winter Herbst Langarm Herbstkleid Winterkleid Elegant Rollkragen Hochzeit Kleid Braun,M",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 36.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31+qrpUzPzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a2174470594da71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:48:14+02:00"
+    },
+    {
+      "id": 311972,
+      "name": "Drohne mit 4K UHD Kamera, 4,5″ LCD Bildschirm auf der Fernbedienung, Drohne mit Bildschirm, FPV Live Bürstenlosem Motor, Erwachsene und Anfänger, Faltbarer RC Q",
+      "category": "auto",
+      "price": 69.99,
+      "priceBefore": 199.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41fPIjuAzgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97cd462204ed161e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:48:04+02:00"
+    },
+    {
+      "id": 83485,
+      "name": "by Amazon Classic Toilettenpapier, 3-lagig, 20 Rollen (1 Packung mit 20), 200 Blatt pro Rolle, FSC-zertifiziert",
+      "category": "drogerie",
+      "price": 7.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31E7JmGN7XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aeb9bc58959ed89e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:48:04+02:00"
+    },
+    {
+      "id": 59710,
+      "name": "Musikbox Bluetooth Groß mit 2 Mikrofonen, tragbarer 3-in-1 Bluetooth Lautsprecher, Partybox Bluetooth mit Licht, Party-Lautsprecher Outdoor Indoor, Außen-Lautsp",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 69.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41po3nxSFJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad3270dc15135136?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:46:34+02:00"
+    },
     {
       "id": 293315,
       "name": "JACK & JONES Male Slim Fit Jeans Glenn ICON JJ 357 50SPS 3436Blue Denim,Blue Denim,34W / 36L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/4278be2040002ed1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:50:34+02:00"
-    },
-    {
-      "id": 102365,
-      "name": "PHILIPS Head Shaver Pro Series 7000 – elektrischer Glatzenrasierer für Herren und Frauen, flexibler 360grad-Scherkopf und ComfortCut-Klingen, gründliche Rasur, ",
-      "category": "drogerie",
-      "price": 66.9,
-      "priceBefore": 99.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41aaJDRRXYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/053c49ffcee33473?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:50:29+02:00"
-    },
-    {
-      "id": 311852,
-      "name": "Meross Bluetooth Thermometer Hygrometer 1er Set, Matter via Hub MSH450P | 6-in-1, IP66, ±0,2 °C, ±2%RH, -20~60℃, 100dB Alarmfunktion, für Innen-und Außenbereich",
-      "category": "werkzeug",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41kyAYbwqBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/808dbbd89bef4d8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:50:04+02:00"
-    },
-    {
-      "id": 131488,
-      "name": "Sony WF-C510 Kabellose Kopfhörer | In-Ear-Kopfhörer Bluetooth, Multipoint-Verbindung, Umgebungsgeräusche, IPX4, 22 Std., Akku, iOS & Android, Schwarz",
-      "category": "elektronik",
-      "price": 33.99,
-      "priceBefore": 59.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31SmSx-uOcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c8d0b3b7395803d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:49:39+02:00"
-    },
-    {
-      "id": 311850,
-      "name": "Ring Videotürklingel 4K Pro, Netzstecker (neueste Gen.) und Chime (3. Gen.) | Videotürklingel-Kamera, Retinal 4K, 10x-Zoom, 30 Tage Gratiszeitraum für Ring-Abon",
-      "category": "elektronik",
-      "price": 169.99,
-      "priceBefore": 284.98,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41pZGWWC72L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f993a1f55070caf6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:49:09+02:00"
     }
   ]
 }
