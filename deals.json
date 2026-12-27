@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T07:58:22.016810+00:00",
+  "updated_at": "2026-12-27T08:00:57.053899+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292943,
+      "name": "BOSS Herren Trunk 3p Co/EL Boxershorts, Black 001, XXL EU",
+      "category": "mode",
+      "price": 29.9,
+      "priceBefore": 44.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/21uXbnHQlsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58d6a369fa21626d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:00:39+02:00"
+    },
+    {
+      "id": 11780,
+      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
+      "category": "mode",
+      "price": 25.45,
+      "priceBefore": 44.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:00:09+02:00"
+    },
+    {
+      "id": 262096,
+      "name": "ETOOLAB Metalldetektor Kinder, Hochpräziser Metalldetektor Set LCD-Display | Verstellbar 61–102 cm, Schaufel, Rechen, Tasche & 9V-Batterie – für Schatzsuche am ",
+      "category": "garten",
+      "price": 21.84,
+      "priceBefore": 49.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/41X-vn4s3ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edd366b26c35f8fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:59:29+02:00"
+    },
+    {
+      "id": 17247,
+      "name": "INIU Wireless Charger, 15W Schnelles Induktive Ladestation mit LED | Schlaffreundliche Adaptive Beleuchtung, Exklusiver Temp°Guard, Kabelloses Ladegerät für iPh",
+      "category": "elektronik",
+      "price": 13.96,
+      "priceBefore": 19.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41Ryx20NwkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/540cfc0b38407ff1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:59:19+02:00"
+    },
     {
       "id": 311228,
       "name": "Ganado Damen BH Tiefem V-Ausschnitt Nahtloser BH Ohne Bügel Push Up BHS Bralette Soft Bequem BHS Bügellos Bustier (Weiß, M)",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/73ad52e97122d1e6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:44:24+02:00"
-    },
-    {
-      "id": 311112,
-      "name": "Bosch Professional 12V System Akku Schlagbohrschrauber GSB 12V-35 (Drehmoment hart/weich 20/35 Nm, inkl. 2x 3.0Ah Akku, Ladegerät GAL 12V-40, L-BOXX)",
-      "category": "werkzeug",
-      "price": 189.99,
-      "priceBefore": 323.62,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41AB2ITHG2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d7c156ec1ae78424?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:43:24+02:00"
-    },
-    {
-      "id": 6768,
-      "name": "Ninja Double Stack XL Heißluftfritteuse, 9,5 L, 6-in-1, Schwarz/Kupfer | 2 vertikale Schubladen, 4 Kochstufen, 2 Einschübe, platzsparendes Design, 8 Portionen, ",
-      "category": "haushalt",
-      "price": 169.99,
-      "priceBefore": 269.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41d-kzAYLTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dbfa540059ca4ebf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:41:19+02:00"
-    },
-    {
-      "id": 311110,
-      "name": "PUMA Herren Liga Baselayer Tee Ls Warm Shirt, Puma Red, L EU",
-      "category": "sonstiges",
-      "price": 21.99,
-      "priceBefore": 49.95,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/41uXNqcP6VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e27d5ebeb929da88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:41:04+02:00"
-    },
-    {
-      "id": 311109,
-      "name": "YouShow Sneaker Socken Herren Damen 10 Paar Grau Kurzsocken 39-42 | 81% Baumwolle, OEKO-TEX 100, sicherer Sitz ohne Verrutschen, verstärkte Spitze und Ferse, fe",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 32.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/41Qao9N3MZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/51a587d299637c4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:40:34+02:00"
     }
   ]
 }
