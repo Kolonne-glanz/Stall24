@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T16:20:38.480476+00:00",
+  "updated_at": "2026-12-27T16:22:24.505020+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312154,
+      "name": "Kiexung LED-Kerzen flammenlose mit Fernbedienung und Timer, 3er-Set,Orange | Stumpenkerzen mit Lichterkette, batteriebetrieben, aus Acryl, für Wohnzimmer-, Weih",
+      "category": "haushalt",
+      "price": 12.87,
+      "priceBefore": 22.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41JVpKdqjvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/de8b82421bee7454?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:21:19+02:00"
+    },
+    {
+      "id": 312153,
+      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Violett (Lacey Lilac), L",
+      "category": "mode",
+      "price": 26.63,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41G7h4FdheL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d9a9e5756b8f8e00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:21:04+02:00"
+    },
+    {
+      "id": 293447,
+      "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
+      "category": "werkzeug",
+      "price": 16.35,
+      "priceBefore": 29.9,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1df5e4a473cbe9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:20:59+02:00"
+    },
     {
       "id": 94772,
       "name": "adidas Unisex Tiro Duffle Bag Medium Duffel_Bag, Black/White, One Size",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:30:04+02:00"
-    },
-    {
-      "id": 312034,
-      "name": "CMP - Damen-Sweatshirt, Weiß, L | Kurzer Reißverschluss zur Belüftung, Flache Nähte",
-      "category": "sonstiges",
-      "price": 23.9,
-      "priceBefore": 35.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/3174cBnYdRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06248b2086f4d08e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:28:39+02:00"
-    },
-    {
-      "id": 305053,
-      "name": "EWITTTI Pflanzenlampe LED Wachstumslichter für Zimmerpflanzen, Grow lampe,242 LEDs mit 4/8/12-Stunden-Timer,200W äquivalente höhenverstellbare Wachstumslichter ",
-      "category": "garten",
-      "price": 29.98,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51-qT7htNfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bffbf524310219a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:28:19+02:00"
-    },
-    {
-      "id": 312032,
-      "name": "PULIOU Thermo Fahrradhandschuhe Herren & Damen, Warme Winterhandschuhe, Touchscreen-Fähig, Winddicht & rutschfest, Sporthandschuhe für Radfahren, Laufen, Wander",
-      "category": "sonstiges",
-      "price": 10.92,
-      "priceBefore": 29.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41FQ7N5TK2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/597bb81b16967aeb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:27:49+02:00"
     }
   ]
 }
