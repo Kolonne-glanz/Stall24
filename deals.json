@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T18:42:28.933021+00:00",
+  "updated_at": "2026-12-27T18:44:31.391571+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 169221,
+      "name": "MORE Zerup, Peach Iced Tea, 4 x 65 ml, für bis zu 32 l Fertiggetränk | Zuckerfreier Sirup mit u.a. echten Fruchtextrakten, vegan, zero Kalorien - made in German",
+      "category": "lebensmittel",
+      "price": 18.56,
+      "priceBefore": 22.99,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51SN4AiTS8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fb6606a8af4a1d5e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:44:24+02:00"
+    },
+    {
+      "id": 309137,
+      "name": "LED Kabellos Tischlampe mit 3 Farbmodi und RGB Farben [Energieklasse A] | IP54 Wasserdicht Touch Dimmbar aufladbar tischlampe mit 7 Modi Stufenlos für Restauran",
+      "category": "haushalt",
+      "price": 9.01,
+      "priceBefore": 21.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41UCXw7hXIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/526d011a22aa4412?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:43:39+02:00"
+    },
     {
       "id": 168806,
       "name": "LEGO Pokémon Bisaflor, Glurak und Turtok 72153 | Bausatz für Erwachsene, 3D Modellbau mit 3 Anime Figuren, DIY Schreibtisch oder Regal Deko, Gaming Geschenk, 68",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:54:09+02:00"
-    },
-    {
-      "id": 289136,
-      "name": "Russell Hobbs Wasserkocher Glas, Mit BRITA MAXTRA+ Filter, 2200 Watt | LED-Beleuchtung, Elektronische Kartuschenwechselanzeige, Automatische Deckelöffnung, Verd",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 73.89,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41aInbxPoLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf495e53524e151e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:51:59+02:00"
-    },
-    {
-      "id": 306643,
-      "name": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS free | 100% Vegetarian a",
-      "category": "drogerie",
-      "price": 5.47,
-      "priceBefore": 9.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/413Z-aWpJUS._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:51:49+02:00"
     }
   ]
 }
