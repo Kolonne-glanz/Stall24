@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T15:24:22.362433+00:00",
+  "updated_at": "2026-12-27T15:26:24.160624+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 181784,
+      "name": "Victorinox Swiss Classic Gemüsemesser & Sparschäler Set, Schwarz | Vielseitiges Küchen-Set für Obst und Gemüse, Rüstmesser mit spitzer Klinge und Pendelklinge a",
+      "category": "haushalt",
+      "price": 7.91,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31mbM1H1J1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0fea7512a6f87c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:26:19+02:00"
+    },
     {
       "id": 231781,
       "name": "LEGO Weihnachtsgesteck 40743 | Spielzeug ab 12 Jahren, Mädchen & Jungen, DIY Tischdeko und Kerzenständer mit Beeren, Sternen, Laub, Weihnachten, 433 Teile",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/1603270d1d77a1f3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:19:39+02:00"
-    },
-    {
-      "id": 311909,
-      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
-      "category": "sonstiges",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:18:59+02:00"
     }
   ]
 }
