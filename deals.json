@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:36:22.880511+00:00",
+  "updated_at": "2026-12-27T05:38:22.558798+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 93,
+      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:38:19+02:00"
+    },
+    {
+      "id": 94267,
+      "name": "Logitech MK270 Kabelloses Set mit Tastatur und Maus für Windows | 2,4 GHz kabellos, Kompakte Maus, 8 Sondertasten, 2 Jahre Batterielaufzeit, Für PC, Laptop, Deu",
+      "category": "elektronik",
+      "price": 18.29,
+      "priceBefore": 29.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/31MpQTsgnML._SL500_.jpg",
+      "url": "https://s.pirat.deals/a65f65b3a31637a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:36:49+02:00"
+    },
     {
       "id": 295155,
       "name": "SHOKZ OpenMove Open-Ear-Knochenleitungs-Kopfhörer, leicht 29g, Grau | Open-Ear Kopfhörer, Bluetooth 5.1, 6 Std. Akku, schweißfest IP55, Umgebung hören, klarer S",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/800445e7284107a6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:59:34+02:00"
-    },
-    {
-      "id": 303572,
-      "name": "Vacsora Akku Staubsauger kabellos mit Wischfunktion 70KPa/680W/80Min | Akku Staubsauger mit Wischfunktion,Abnehmbarer Akku,Faltbar Flexology,Freistehend,Saugkra",
-      "category": "haushalt",
-      "price": 149.99,
-      "priceBefore": 269.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41bhh2py7IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/111a0edd7f470966?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:58:59+02:00"
-    },
-    {
-      "id": 310940,
-      "name": "Neighbour’s Friend® Pink Eiskugelform XL 3er Set – Stylische patentierte Eiswürfelform für Cocktails, Infused Water & Iced Coffee – 18 große runde Eiswürfel Pla",
-      "category": "haushalt",
-      "price": 31.06,
-      "priceBefore": 42.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/51v9jmHQ5bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e06bc4706c0fdda6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:58:54+02:00"
     }
   ]
 }
