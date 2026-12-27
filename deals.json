@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T16:32:37.083747+00:00",
+  "updated_at": "2026-12-27T16:34:38.079952+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 87045,
+      "name": "DJI Osmo 360 Standard Combo, 360 Grad Kamera | 1-Zoll 360° Aufnahmen, Natives 8K 360° Video, Action-Kamera, 4K/120fps & 170° Boost Video, 120MP 360° Foto",
+      "category": "elektronik",
+      "price": 299.0,
+      "priceBefore": 479.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41tASVmrOgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5830605cc9c62f6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:33:44+02:00"
+    },
+    {
+      "id": 312168,
+      "name": "Calvin Klein Damen-Gürtel, runde CK-Schnalle, 30 mm, glatt, LV04F7074G, Braun (Delicioso/Antik-Hellgold), 70",
+      "category": "mode",
+      "price": 16.51,
+      "priceBefore": 59.9,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/21WtdPqCNxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f6c6b927ba81ccdc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:33:34+02:00"
+    },
+    {
+      "id": 312167,
+      "name": "Dampfreiniger Handgerät - Handdampfreinige mit 1,6L Tank für Haushalt &Auto | 15s Aufheizzeit & 3 Dampfstufen and 14 Zubehörteile, Tragbarer Steam Cleaner für K",
+      "category": "haushalt",
+      "price": 69.99,
+      "priceBefore": 99.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/417+Ep8tAeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1968a6c0170160f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T17:33:04+02:00"
+    },
     {
       "id": 181784,
       "name": "Victorinox Swiss Classic Gemüsemesser & Sparschäler Set, Schwarz | Vielseitiges Küchen-Set für Obst und Gemüse, Rüstmesser mit spitzer Klinge und Pendelklinge a",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1b9785fa0d739c27?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T16:36:49+02:00"
-    },
-    {
-      "id": 297630,
-      "name": "edding 750 Glanzlackmarker - weiß, gold, silber (metallic) - 3er Set Lackmarker - Rundspitze 2-4 mm - Lackstift für Glas, Stein, Holz, Kunststoff und Papier - w",
-      "category": "haushalt",
-      "price": 4.75,
-      "priceBefore": 9.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/415yjteyD9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8062b72c98502d56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:36:14+02:00"
-    },
-    {
-      "id": 312049,
-      "name": "Auffangschale Waschmaschine für Restwasser – Flusensieb Filter Ablaufschale | Sauberes Entleeren ohne Pfützen",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 13.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/21vZFFxderL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12f7868dd1f2f5b8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:36:14+02:00"
-    },
-    {
-      "id": 301882,
-      "name": "Klarstein Mikrowelle mit Grill, 800 Watt Mikrowelle Klein, Schwarz, Kleine 20 Liter mit Auftau- und Pizzafunktion, Drehteller, Platzsparend, Einfach zu Bedienen",
-      "category": "haushalt",
-      "price": 103.55,
-      "priceBefore": 134.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41VxTnV50RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14007ac8f179bdb5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T16:36:14+02:00"
     }
   ]
 }
