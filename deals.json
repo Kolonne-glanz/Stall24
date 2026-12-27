@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T23:10:39.400710+00:00",
+  "updated_at": "2026-12-27T23:12:26.392380+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312773,
+      "name": "Wella Professionals OIL REFLECTIONS Light Hair Oil (100ml) | Haaröl mit Kamillenöl und Weißtee-Extrakt, Anti Frizz Haarpflege - Für ein glänzendes Finish",
+      "category": "drogerie",
+      "price": 13.13,
+      "priceBefore": 34.55,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/31ZKGO4OQuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0433ea84ace747dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:12:14+02:00"
+    },
+    {
+      "id": 203231,
+      "name": "One-Piece Handheld Switch Controller, Wireless für Nintendo Switch/OLED mit Joystick ohne Totzonen, Verbessertem Griff, Programmierbar, Turbo Pro",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51raQ1aYrtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/571425fc027025bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:11:14+02:00"
+    },
+    {
+      "id": 291947,
+      "name": "Arshiner Mädchen Pullover Rollkragen Winter Warm 9-10 Jahre Dunkelrot | Bequem Basic Strickpullover, Weihnachten Einfarbig Strickpulli, Schule Freizeit Sweater,",
+      "category": "mode",
+      "price": 20.94,
+      "priceBefore": 32.12,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41KsJw+PL0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/774b6a3b07251f1e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:10:44+02:00"
+    },
     {
       "id": 306194,
       "name": "Braun Epilierer Damen Silk·épil 7, Ladyshaver, 7-011, Silber | Breitem Kopf für Eine Einfache Haarentfernung, Nass Und Trocken, Langanhaltend Glatte Haut, Wasse",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/52566cddd8df7d90?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T22:33:44+02:00"
-    },
-    {
-      "id": 307879,
-      "name": "3 Stück Baseballkappe für Herren Damen Verstellbar Baseball Cap | Cotton Verstellbar Leicht & Atmungsaktiv Unisex Basecap Sonnenhut Sportkappe für Outdoor Sport",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 12.14,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41hiv-5Cw3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9def5fe3222d1983?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:33:14+02:00"
-    },
-    {
-      "id": 312653,
-      "name": "Jack Wolfskin PS Trail Low M",
-      "category": "mode",
-      "price": 57.78,
-      "priceBefore": 100.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31VQC+osOML._SL500_.jpg",
-      "url": "https://s.pirat.deals/df1ed6772787c274?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:33:14+02:00"
-    },
-    {
-      "id": 312652,
-      "name": "BOSS Cap",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 55.0,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/216Q5QYxQrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed8752f3f27e35c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T22:33:14+02:00"
     }
   ]
 }
