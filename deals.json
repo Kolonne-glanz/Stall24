@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T12:12:35.415178+00:00",
+  "updated_at": "2026-12-27T12:14:21.660724+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311730,
+      "name": "Power Finder 4G Langzeit GPS Tracker für Fahrzeuge, inkl Magnet-Befestigung | Ortung für Oldtimer - bis zu 90 Tage ohne Aufladen - Standortverlauf - Sicherer Be",
+      "category": "elektronik",
+      "price": 48.99,
+      "priceBefore": 99.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/51Y0lOFFpnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f2ebbe7205b9234e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T13:12:49+02:00"
+    },
     {
       "id": 311729,
       "name": "Blink Outdoor 2K+ Kamera, 4er-Pack mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f1f8b50eee23b364?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:04:29+02:00"
-    },
-    {
-      "id": 174160,
-      "name": "LG 85NU8E0B3LA Nano 4K UHD TV, 85 Zoll, α7 Gen9 4K AI Prozessor, webOS 26, 60Hz, VRR bis zu 60Hz, Modelljahr 2026, Energieklasse E",
-      "category": "elektronik",
-      "price": 757.16,
-      "priceBefore": 0.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41VboQ0RunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/443026dc45e45bf3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:04:19+02:00"
     }
   ]
 }
