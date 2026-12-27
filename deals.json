@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:10:40.863776+00:00",
+  "updated_at": "2026-12-27T15:12:25.568734+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 293711,
+      "name": "ARTDECO Art Couture Nail Lacquer | Lila- und Blautöne, Langanhaltender schnelltrocknender Nagellack",
+      "category": "drogerie",
+      "price": 5.3,
+      "priceBefore": 8.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41JojUtTkEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07b4c8bf7d78905f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:12:14+02:00"
+    },
+    {
+      "id": 311207,
+      "name": "Mattel KPop Demon Hunters 10 cm Sammelfigur (Modelle können variieren) | Beliebte Charaktere mit Zubehör und Karte, Verpackung im Snack-Design, inspiriert vom F",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41NNKDjpLBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd62d982a5ff62a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:12:09+02:00"
+    },
+    {
+      "id": 161720,
+      "name": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Hand Warmers Wandern Gadgets Jagd Zubehör ",
+      "category": "sonstiges",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31eLi7I40iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad490d3a2193be82?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:11:19+02:00"
+    },
+    {
+      "id": 307023,
+      "name": "JETech 9H+ Front Schutzfolie für iPhone Duo, 3 Stück | Gehärtete Glas Displayschutzfolie, Einfache Installation, Hohe Klarheit, Kratzfest, Anti-Fingerabdruck",
+      "category": "elektronik",
+      "price": 7.59,
+      "priceBefore": 12.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41DH9Y6PVOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5aea16f3506b01e5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:10:59+02:00"
+    },
     {
       "id": 312010,
       "name": "BOSS Tee Collar 10279542 01",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9614b08534891c71?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:11:24+02:00"
-    },
-    {
-      "id": 311894,
-      "name": "adidas Herren Park St 2.0 Shoes, Core White/Grey Five/Collegiate Green, 38 2/3 EU",
-      "category": "mode",
-      "price": 24.38,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21I5M8DfpCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/960ed1834b0bb4c1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:11:19+02:00"
-    },
-    {
-      "id": 311893,
-      "name": "Guess GJ G06 MOM",
-      "category": "mode",
-      "price": 31.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41QySyl85RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7f92af3cdad83e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:10:39+02:00"
-    },
-    {
-      "id": 87091,
-      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
-      "category": "lebensmittel",
-      "price": 12.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:09:59+02:00"
-    },
-    {
-      "id": 311891,
-      "name": "Rosenerde Plantop 45 Liter NEU Blumenerde Rosen-Erde Gärtnerqualität aus Bayern!",
-      "category": "garten",
-      "price": 8.39,
-      "priceBefore": 14.84,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41ffo7HVUVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/523002d72e704d41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:09:09+02:00"
     }
   ]
 }
