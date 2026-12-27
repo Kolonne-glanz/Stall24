@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T21:50:38.316859+00:00",
+  "updated_at": "2026-12-27T21:52:38.385037+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312671,
+      "name": "5X Ø 8 cm Kunststoff Kugeln Acryl Kugel Weihnachten - Glasklar Transparent mit Öse für Weihnachten zum Aufhängen - aus Acryl Weihnachtskugel & Kunststoffkugel a",
+      "category": "haushalt",
+      "price": 5.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41IEBjIyjEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b77e1c23979214ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:50:44+02:00"
+    },
     {
       "id": 277960,
       "name": "MARCO TOZZI Damen Stiefel mit Blockabsatz Elegant, Schwarz (BLACK), 38 EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/eb39ffa7550b306b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:19:04+02:00"
-    },
-    {
-      "id": 218568,
-      "name": "Only & Sons Herren Onshall Coat OTW, Black, L",
-      "category": "mode",
-      "price": 20.28,
-      "priceBefore": 49.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31COyFfWdwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f5f4211fd202c56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:18:49+02:00"
     }
   ]
 }
