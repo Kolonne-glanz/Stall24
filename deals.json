@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T10:12:24.638188+00:00",
+  "updated_at": "2026-12-27T10:14:21.449349+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311504,
+      "name": "LIKARTO® Montessori Lernposter A4, 12 Poster, Grundlagen 1, Buchstaben | Extra dickes Papier, beidseitig laminiert, Kinderzimmer, Kindergarten, Buchstaben lerne",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 16.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/61r5SLIowvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc9f85ae1bca30fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:12:44+02:00"
+    },
+    {
+      "id": 311505,
+      "name": "Cecotec Lötstation CecoRaptor Perfect Solder 360 Advance. 4 V 1.500 mAh, Leistung 8 W, Temperatur 450°C, Heizzeit 20 Sekunden, automatische Abschaltung nach 10 ",
+      "category": "werkzeug",
+      "price": 13.99,
+      "priceBefore": 19.9,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41338vNuSNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3664b387f8fde653?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:12:44+02:00"
+    },
     {
       "id": 291335,
       "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/5fc040754f04b27a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:17:29+02:00"
-    },
-    {
-      "id": 311385,
-      "name": "Bear Mountain Kirschholz-Pellets für Smoker, Grill und Grill, 18 kg Beutel | Funktioniert in allen Pellet-Grills, reines 100 % Hartholz, keine Füllstoffe oder Ö",
-      "category": "haushalt",
-      "price": 26.39,
-      "priceBefore": 32.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41rjk7FetRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f5a9b4bbedecc7eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:16:39+02:00"
-    },
-    {
-      "id": 311384,
-      "name": "Auniq Weihnacht Schneekugel Laterne mit Musik, 30cm Groß Schneelaterne Automatischer Schneefall Straßenbeleuchtung Weihnachten Wasser glitzernde Verschneiter Gl",
-      "category": "haushalt",
-      "price": 7.8,
-      "priceBefore": 25.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/511Eb3XsbzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/219e0a4e8ee606fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:15:49+02:00"
     }
   ]
 }
