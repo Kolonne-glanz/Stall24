@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T07:28:22.556508+00:00",
+  "updated_at": "2026-12-27T07:30:49.106921+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311178,
+      "name": "Calvin Klein Unisex Small Chest Inst. Logo Reg Cn LV1CKTJB10 Other Sweatshirts, PINK (Mangano Calcite), 6 Jahre",
+      "category": "mode",
+      "price": 16.68,
+      "priceBefore": 54.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31kGvYvasKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/da4bcfc3f5a6db18?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:30:09+02:00"
+    },
+    {
+      "id": 311179,
+      "name": "PAW PATROL: Der Dino Film Dino Abenteuer Figuren 6er-Pack, ab 3 Jahre | Set aus Ryder, Dino Timmy, Rex, Marshall, Chase, Skye | Bewegliche Arme, Beine, Köpfe | ",
+      "category": "spielzeug",
+      "price": 13.97,
+      "priceBefore": 24.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/4142Z1T1HeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdf88498d491694a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:30:09+02:00"
+    },
+    {
+      "id": 311177,
+      "name": "Street One Strukturpullover Striking Coral Mel. 42",
+      "category": "mode",
+      "price": 25.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31ggcIAnOZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b27cbf2794b2ff6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:30:04+02:00"
+    },
+    {
+      "id": 311176,
+      "name": "LORENZ | Snack-Hits | 8 x 280 g | Knabbermischung",
+      "category": "lebensmittel",
+      "price": 17.76,
+      "priceBefore": 27.61,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/511phExsluL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e293d3003bccb5f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:29:29+02:00"
+    },
+    {
+      "id": 5466,
+      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
+      "category": "elektronik",
+      "price": 9.33,
+      "priceBefore": 10.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:29:19+02:00"
+    },
+    {
+      "id": 311174,
+      "name": "ESS Small No. 1 Logo Tee (s) Loden Green",
+      "category": "sonstiges",
+      "price": 9.72,
+      "priceBefore": 21.75,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/31DsCGzdNSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffd9e44f6e110d42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:28:34+02:00"
+    },
     {
       "id": 285,
       "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/66ad02e2d705133c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T06:34:44+02:00"
-    },
-    {
-      "id": 240993,
-      "name": "Rieker N3271 Damen - Sneaker blau Kombi, 42 EU",
-      "category": "mode",
-      "price": 49.94,
-      "priceBefore": 69.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31b0-Be27IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f5e3851ce70bec1c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:30:49+02:00"
-    },
-    {
-      "id": 311057,
-      "name": "Hummel HUMBH Slimmer Stadil Leather Low Jr Black 32 32",
-      "category": "mode",
-      "price": 30.34,
-      "priceBefore": 69.95,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/21Av+pMSnOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dbed4522084075da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:28:44+02:00"
-    },
-    {
-      "id": 219150,
-      "name": "Cecotec Italienischer Kaffeekocher Cumbia Mokclassic 600 Black, 300 Ml | Aus Aluminium mit Einer Kapazität 6 Tassen Kaffee, Geeignet für Alle Arten von Kochfeld",
-      "category": "haushalt",
-      "price": 10.99,
-      "priceBefore": 26.69,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41rA4g8LcVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f24f25198ef1e93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:25:34+02:00"
-    },
-    {
-      "id": 311056,
-      "name": "BIBS Supreme Schnuller, 6-18 Monate, 2er-Pack, Woodchuck/Blush | Symmetrischer Sauger | Naturkautschuklatex | Größe 2 | BPA-frei | Hergestellt in Dänemark | Hoh",
-      "category": "baby",
-      "price": 8.76,
-      "priceBefore": 14.33,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41hThWOdGZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a58c5506d1e6d45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:25:34+02:00"
-    },
-    {
-      "id": 311054,
-      "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
-      "category": "sonstiges",
-      "price": 46.95,
-      "priceBefore": 149.95,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31M5LpYMvuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44cfce5755ad4df6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:24:14+02:00"
-    },
-    {
-      "id": 295894,
-      "name": "Tommy Jeans Men Jeans Scanton Slim JeansDM0DM23655 Denim (Denim Dark), 32W / 34L",
-      "category": "mode",
-      "price": 21.83,
-      "priceBefore": 29.93,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41hskEwzjgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/035abc55a6970f4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T06:21:59+02:00"
     }
   ]
 }
