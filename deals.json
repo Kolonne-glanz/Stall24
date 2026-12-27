@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T01:12:21.195293+00:00",
+  "updated_at": "2026-12-27T01:14:31.783825+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310950,
+      "name": "tectake® Streuwagen, Streugerät mit 25 Liter Volumen, Wagen vielseitig einsetzbar für Salz, Splitt, Dünger & Saatgut, Rasensamen, als Düngerstreuer, Streusand W",
+      "category": "garten",
+      "price": 38.89,
+      "priceBefore": 49.79,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41el0-ThyHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f189d3ffaaa9fdad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:13:59+02:00"
+    },
+    {
+      "id": 302260,
+      "name": "Helly Hansen Herren Herren Jacke Dubliner Insulated Jacke, Navy, M, 53117",
+      "category": "sonstiges",
+      "price": 78.91,
+      "priceBefore": 170.0,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31vwPI1v31L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e28df6681ee5982?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:13:09+02:00"
+    },
+    {
+      "id": 310948,
+      "name": "HOMEDANT House Premium-Schwerlastregal Kellerregal Lagerregal Haushaltsregal Küchenregal Garagenregal 40 x 90 x 180cm Regal mit Laminat-MDF-Böden verstellbare A",
+      "category": "haushalt",
+      "price": 115.18,
+      "priceBefore": 143.98,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41LHnc2-yjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0137c541e299767?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:12:59+02:00"
+    },
     {
       "id": 310947,
       "name": "Julius Zöllner Babyschlafsack gefüttert Musselin 2,5 TOG Gr. 62/68 | 100% Baumwollmusselin | Oeko-TEX Standard 100 | grün",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4a75e85fc6a190a8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:12:39+02:00"
-    },
-    {
-      "id": 294805,
-      "name": "Sodastream drink mix Zitrone ohne Zucker – zuckerfreier Sirup für gesprudeltes & stilles Wasser, 4er Pack (4 x 440 ml), mit Vitamine & Mineralstoff, ergibt bis ",
-      "category": "lebensmittel",
-      "price": 15.63,
-      "priceBefore": 21.49,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41l1xUWqXdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/caaaba80487a3a1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:24+02:00"
-    },
-    {
-      "id": 310828,
-      "name": "Yofidra Upgrade Turbo Gebläse Akku, 3 Gang Laubbläser Akku 300m/s,blau | Bürstenloses Laubbläser Akku, mit 2 3000mAh Akkus, 4 Düsen, Leise Handgebläs für Garten",
-      "category": "garten",
-      "price": 64.99,
-      "priceBefore": 89.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41BqRD+N62L._SL500_.jpg",
-      "url": "https://s.pirat.deals/69db120baeeef29c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:19+02:00"
-    },
-    {
-      "id": 310829,
-      "name": "Snocks Retro Socken aus Baumwolle, 4 Paar, Streifen-Design | Lifestyle Socken im Streifen Design, lange Tennissocken Damen & Herren, hohe Sportsocken, Gr. 43-46",
-      "category": "mode",
-      "price": 22.49,
-      "priceBefore": 29.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41BBAtMdfKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c17fde621101b80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:12:19+02:00"
     }
   ]
 }
