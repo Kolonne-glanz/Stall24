@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:30:51.036465+00:00",
+  "updated_at": "2026-12-27T14:32:33.055450+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 301186,
+      "name": "Lico Marvin Herren Fitnessschuhe, Anthrazit Schwarz Lemon, 36 EU",
+      "category": "mode",
+      "price": 10.74,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31JCiqcU+aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b47b7a35c29d7d5a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:32:29+02:00"
+    },
+    {
+      "id": 305784,
+      "name": "GIGABYTE GeForce GTX 1650 D6 OC 4G (rev. 4.0) Grafikkarte, 4 GB GDDR6 128-bit, GV-N1656OC-4GD G40 Grafikkarte",
+      "category": "elektronik",
+      "price": 853.26,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41bNCEMJoiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40df809478e48a8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:31:54+02:00"
+    },
+    {
+      "id": 311934,
+      "name": "adidas Unisex Kinder Initiation J Shoes, Grey Three/Grey Five/Grey Two, 36 EU",
+      "category": "mode",
+      "price": 20.69,
+      "priceBefore": 60.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/312lCz2RfbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5649ec8ac010ea5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:31:39+02:00"
+    },
+    {
+      "id": 33391,
+      "name": "JACK & JONES JJEBASIC Sweat Crew Neck NOOS",
+      "category": "mode",
+      "price": 19.5,
+      "priceBefore": 29.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31CfAiA61VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9355dba7614cc0f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:30:54+02:00"
+    },
     {
       "id": 309363,
       "name": "MAGCOMSEN Sweatshirt Herren Thermo Pullover Winter Fleecepullover Rundhals | Langarm Sweatshirt, dünnes Fleecefutter, Warmer Arbeitspullover für Freizeit, Allta",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/bb9fd0a3f1347587?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:21:14+02:00"
-    },
-    {
-      "id": 309700,
-      "name": "Fußmassagegerät für Knöchel, 8 Modi, 30 EMS-Stufen, 3 Wärmestufen | Fußgelenkmassagegerät mit Fernbedienung und weichem Stoff zur Linderung von Fußermüdung für ",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41QTe7vCWiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae54502d086ad08c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:20:29+02:00"
-    },
-    {
-      "id": 311815,
-      "name": "adidas Herren Essentials Small Logo Chelsea Shorts, Black/White, M",
-      "category": "sonstiges",
-      "price": 17.7,
-      "priceBefore": 28.0,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31TsJuDo3sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/089975055a751cb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:19:39+02:00"
-    },
-    {
-      "id": 311814,
-      "name": "TOSY Magnet Fidget Spinner Mini – 8 Bausteine, 100+ Formen, 3-in-1 Fidgetspielzeug, 2x2-Puzzle- & Infinity-Würfel, STEM-Geschenk zu Weihnachten & Geburtstag für",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51JPeI-24+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d08558a9159f6fe8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:19:34+02:00"
-    },
-    {
-      "id": 311813,
-      "name": "Tamiya 24281 1:24 Subaru Impreza WRC Monte Carlo 2005 - Modellbau, Plastik Bausatz, Hobby, Basteln, Kleben, Modellbausatz, Modell, Plastikmodellbau, Gold",
-      "category": "spielzeug",
-      "price": 25.47,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51MVRcYs-iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ccf2e685c265d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:18:04+02:00"
     }
   ]
 }
