@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T11:54:23.703850+00:00",
+  "updated_at": "2026-12-27T11:56:23.657358+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311699,
+      "name": "Calvin Klein Mädchen 2-Pack Slim Monologo T-Shirt Lvcktja28g Set, White (Palepeach/Brightwhite), 12 Jahre",
+      "category": "mode",
+      "price": 13.21,
+      "priceBefore": 35.98,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/21oS4uJV8rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22b42f4284bcde95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:56:04+02:00"
+    },
+    {
+      "id": 190007,
+      "name": "B.K.Licht - Stehlampe Vintage mit Fußtaster, Lampenschirm aus Stoff, schwenkbar, Leselampe, Deko Wohnzimmer, Lampe, Deckenfluter, Bogenlampe, Standleuchte, Indu",
+      "category": "haushalt",
+      "price": 48.17,
+      "priceBefore": 79.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31S74JlsG7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fb6e05ea00b32dc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:55:44+02:00"
+    },
+    {
+      "id": 311697,
+      "name": "TOM TAILOR Herren Basic T-Shirt mit V-Ausschnitt",
+      "category": "mode",
+      "price": 6.32,
+      "priceBefore": 15.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31gA0FOU1ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6711f376af48d63a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:54:59+02:00"
+    },
+    {
+      "id": 265625,
+      "name": "Anybear Stabmixer 1100W, Kupfermotor & Edelstahlgehäuse | Vollkupfermotor, Edelstahlgehäuse, Anti-Kratz-Klinge, 15 Stufen & Turbo. Ideal Für Smoothies, Suppen &",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 99.0,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41GZu7cf84L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c03873276e114f68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:54:54+02:00"
+    },
+    {
+      "id": 291410,
+      "name": "Creality PETG Filament Nachfüllfilament für 3D-Drucker, 1 kg 1,75 mm (2,2 lb) Refilament für wiederverwendbare Spule von Bambu Lab, Maßgenauigkeit ±0,03 mm, PET",
+      "category": "haushalt",
+      "price": 11.04,
+      "priceBefore": 15.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51TjfDpkAGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47ac2068929a2c29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:54:49+02:00"
+    },
     {
       "id": 305897,
       "name": "Calvin Klein Men Eu 350Terry Monogram Jogger Lv04Rd241G Sweatpants, Blue (Estate Blue), L",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/b38edf21cd657e54?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:53:34+02:00"
-    },
-    {
-      "id": 311579,
-      "name": "PINSPARK Golfrock Damen 19 Zoll mit 4 Taschen Hohe Taille UPF50+ Tennisrock | Sportrock Damen mit Innenhose und 4 praktischen Taschen, weiches, elastisches Mate",
-      "category": "mode",
-      "price": 21.59,
-      "priceBefore": 26.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31lnE4+rSyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c37da4bbb8e05216?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:52:54+02:00"
-    },
-    {
-      "id": 311578,
-      "name": "Marc O'Polo Phia 21 | aus Leder, elegant",
-      "category": "mode",
-      "price": 79.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21XGpnUQooL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36a41839cc015cee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:52:49+02:00"
-    },
-    {
-      "id": 34829,
-      "name": "SHOKZ OpenRun Knochenschall Kopfhörer, IP67 Wasserdicht, Schwarz | 8 Std. Akku, IP67, Noise-Cancelling-Mikrofon, USB-C, Open-Ear Sport Kopfhörer, mit Sport-Stir",
-      "category": "elektronik",
-      "price": 99.0,
-      "priceBefore": 139.0,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/21BQRRdaWdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d14fe8241149b90c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:50:49+02:00"
-    },
-    {
-      "id": 311576,
-      "name": "Cecotec Inselhaube Bolero Flux CCT 1806900 Inox A++, 180 cm, 689,5 m³/h | 689,5 m³/h, DC-Motor, Touch-Panel, 3 Stufen + 2 Booster, Wärmesensor, Air Cleaning, di",
-      "category": "haushalt",
-      "price": 738.99,
-      "priceBefore": 969.0,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/316uZ7FReNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ed7bc543bbce16f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:50:39+02:00"
-    },
-    {
-      "id": 211551,
-      "name": "Bosch IXO 8 Akkuschrauber - inkl. Bitsatz, Winkel-/Exzentervorsatz und Box, Battery Powered, Akkubetrieben, Grün",
-      "category": "werkzeug",
-      "price": 50.51,
-      "priceBefore": 79.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41Ux8l3qXxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4611eeb558394fec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:49:34+02:00"
     }
   ]
 }
