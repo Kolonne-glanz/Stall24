@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T18:14:22.741976+00:00",
+  "updated_at": "2026-12-27T18:16:24.584067+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312354,
+      "name": "Schiesser Herren 3 Pack Boxershorts enganliegend mit längerem Bein - 95/5 | Multipack - Baumwolle",
+      "category": "mode",
+      "price": 21.73,
+      "priceBefore": 33.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31auMKFIP0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bdad45332521f336?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:15:59+02:00"
+    },
+    {
+      "id": 62903,
+      "name": "Power Bank 26800mAh, USB C Powerbank Schnellladen mit 2 integrierte Kabel | 22,5W Tragbares Ladegerät, 3 Anschlüsse & 2 Kabel, Externer Akku Kompatibel mit iPho",
+      "category": "elektronik",
+      "price": 22.74,
+      "priceBefore": 36.75,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41ylolVKirL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52d79dcd072e6d39?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:15:49+02:00"
+    },
+    {
+      "id": 297433,
+      "name": "BEWOS Besteck Set für12 Personen - 60 Teilig Essbesteck Set inkl. Messer, Gabel, Löffel, Besteck Edelstahl Spiegelpoliert, Spülmaschinenfest",
+      "category": "haushalt",
+      "price": 36.54,
+      "priceBefore": 49.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/414pho5SZWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f7fd803d7e7ec4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:15:39+02:00"
+    },
+    {
+      "id": 295135,
+      "name": "Adidas Unisex F50 League Football Boots Multi Ground, Cloud White/solar red/Lucid Blue, 46 EU",
+      "category": "mode",
+      "price": 28.92,
+      "priceBefore": 38.92,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/416DkIMMMrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e14ca574b8c067e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:15:14+02:00"
+    },
+    {
+      "id": 312350,
+      "name": "Reebok Nano X5 Edge Unisex Trainingsschuhe, Leichte Sportschuhe Sneaker für Crossfit Fitness & Training",
+      "category": "mode",
+      "price": 68.89,
+      "priceBefore": 150.0,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31taD736K5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4bbdc3326ff2afe0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:15:09+02:00"
+    },
+    {
+      "id": 312349,
+      "name": "Calvin Klein Herren Cupsole Sneaker mit Logo, Mehrfarbig (Chateau/Burnt Sienna), 41",
+      "category": "mode",
+      "price": 22.08,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31I5QDtNNCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/82fdf83045e663dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:14:29+02:00"
+    },
     {
       "id": 312348,
       "name": "Bodyguard für Panzerglas für Google Pixel 8 5G, 2+2 Stück Hartglasfolie | Ultra-HD, Anti-Kratzer, 9H Härtegrad, 2.5D Kante, Hüllenfreundlich, Anti-Schock, Anti-",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/03c629032261f65f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:10:34+02:00"
-    },
-    {
-      "id": 263824,
-      "name": "Russell Hobbs Dampfbügeleisen, 3100W, 210g Extra-Dampfstoß, Blau | Keramik-Quarzsohle für sanftes Gleiten, Selbstreinigung und Sprühfunktion, Antikalk und Tropf",
-      "category": "haushalt",
-      "price": 36.83,
-      "priceBefore": 79.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41PcXTH6alL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b5e0988a9dfb753?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:09:09+02:00"
-    },
-    {
-      "id": 312234,
-      "name": "DANISH ENDURANCE Merino Schlauchschal Multifunktionstuch Dunkles Marineblau | Multifunktionales Bandana, Atmungsaktive & Geruchshemmende Doppellage für Skifahre",
-      "category": "mode",
-      "price": 19.95,
-      "priceBefore": 29.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31NcTDTfJeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/60ffa6a774f3d032?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:09:09+02:00"
-    },
-    {
-      "id": 312232,
-      "name": "deuter Race Air 14+3 Fahrradrucksack",
-      "category": "sonstiges",
-      "price": 91.63,
-      "priceBefore": 115.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41L2xSXC0TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/592c7a186ceaf4f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:07:44+02:00"
-    },
-    {
-      "id": 312231,
-      "name": "GUESS Damen FATEMA2 Sneaker, Beige/braun, 40 EU",
-      "category": "mode",
-      "price": 52.25,
-      "priceBefore": 105.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31tb14jwaaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc329bfd6d840002?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:07:39+02:00"
-    },
-    {
-      "id": 129331,
-      "name": "Castrol EDGE 0W-30 Motoröl, 5L",
-      "category": "auto",
-      "price": 61.49,
-      "priceBefore": 77.29,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41r+WBNhVlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/233b8e16765247b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:07:24+02:00"
-    },
-    {
-      "id": 312229,
-      "name": "Tetra Pond Variety Sticks - Fischfutter, 7 L Beutel | Fischfutter-Mix für Teichfische aus drei verschiedenen Sticks | für die Gesundheit",
-      "category": "sonstiges",
-      "price": 20.11,
-      "priceBefore": 27.69,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/51++IcRtXSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4159104f3a5a4fd7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:07:14+02:00"
     }
   ]
 }
