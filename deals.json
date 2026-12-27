@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T23:56:24.099576+00:00",
+  "updated_at": "2026-12-27T23:58:23.520653+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312846,
+      "name": "Screamer Day One Edition (PlayStation 5)",
+      "category": "medien",
+      "price": 15.99,
+      "priceBefore": 39.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/519rLUQ91KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe274ec2152c70bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:57:39+02:00"
+    },
+    {
+      "id": 312845,
+      "name": "KAIWEETS Metalldetektor, 2026 Neu Metallsuchgerät mit einteiliger integrierter Teleskopstange, schneller Aufbau, präzise Ortung, für Erwachsene, Pinpointer, IP6",
+      "category": "garten",
+      "price": 69.99,
+      "priceBefore": 129.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/51MeaG2ZeXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f55e59952e16fe3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T00:57:34+02:00"
+    },
     {
       "id": 280610,
       "name": "TARAINYA Texture Henley Sweatshirt Herren Baumwolle Pullover Langarmshirt | 3 Tasten,Regular fit,Herbst und Winter,leicht elastisch,gerippte bündchen Kragen und",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1cc73357451233d4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:33:59+02:00"
-    },
-    {
-      "id": 312726,
-      "name": "Billabong Podium - Truckerkappe - Männer - One Size - Schwarz",
-      "category": "sonstiges",
-      "price": 14.95,
-      "priceBefore": 25.95,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31ZW8U11OPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5d1e8f395f86b98?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:33:54+02:00"
-    },
-    {
-      "id": 312725,
-      "name": "deuter Waldfuchs 10 Kinderrucksack",
-      "category": "sonstiges",
-      "price": 34.0,
-      "priceBefore": 50.0,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41XfmUOg7zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7845cc0b0b68d19?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:33:44+02:00"
     }
   ]
 }
