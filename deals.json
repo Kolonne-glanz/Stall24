@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:30:47.362414+00:00",
+  "updated_at": "2026-12-27T06:32:28.766631+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309949,
+      "name": "EMSA CLIP & CLOSE 0,7 l, Edelstahl-Frischhaltedose N1150200 | Auslaufsicher, Mikrowellengeeignet, Spülmaschinengeeignet",
+      "category": "haushalt",
+      "price": 13.95,
+      "priceBefore": 26.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31IZtOfT0sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f53a6fbf5995f689?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:32:19+02:00"
+    },
+    {
+      "id": 311098,
+      "name": "GNRSPTY Poloshirt Herren Kurzarm Polohemd Giraffe Stickerei Einfarbig T-Shirt M-3XL,Grün,L",
+      "category": "mode",
+      "price": 24.58,
+      "priceBefore": 25.88,
+      "discount": 5,
+      "image": "https://m.media-amazon.com/images/I/31vB4BDsGZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80cff4992dbbe1fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T07:31:09+02:00"
+    },
     {
       "id": 292776,
       "name": "MAMA Geschenk – Holz-Servierbrett, Untersetzer, Edelstahl-Löffel, Schlüsselanhänger & Grußkarte | Liebevolles Muttergeschenk, Muttertagsgeschenk, Geburtstagsges",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1c6adc27c1a4f122?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T03:31:14+02:00"
-    },
-    {
-      "id": 310978,
-      "name": "Clarks Damen Mykah Izzy Stiefel, Dark Tan Suede, 40 EU",
-      "category": "mode",
-      "price": 49.95,
-      "priceBefore": 99.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31j6dchsgmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d6a8252b841e0f20?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:26:54+02:00"
-    },
-    {
-      "id": 295417,
-      "name": "Calvin Klein Damen Chunky Cupsole Lace-up LTH Met Yw0yw01948 Low-Top, Weiß, helles Weiß, Silber, 38 EU",
-      "category": "mode",
-      "price": 34.24,
-      "priceBefore": 129.9,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/21vtHh4p9LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4804dfd659a5ebf3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T03:26:39+02:00"
     }
   ]
 }
