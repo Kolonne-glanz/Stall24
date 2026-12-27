@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T10:38:23.166167+00:00",
+  "updated_at": "2026-12-27T10:40:35.903820+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 28718,
+      "name": "Kryptonite Evolution Standard Bügelschloss, Sicherheitslevel 8/10, Fahrrad | Gehärteter Stahl, Vinylbeschichtung, Flexframe-Halterung, für Fahrräder, E-Bikes, S",
+      "category": "sonstiges",
+      "price": 46.17,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41uciA+N9YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96457064cabd82f6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:39:49+02:00"
+    },
+    {
+      "id": 311207,
+      "name": "Mattel KPop Demon Hunters 10 cm Sammelfigur (Modelle können variieren) | Beliebte Charaktere mit Zubehör und Karte, Verpackung im Snack-Design, inspiriert vom F",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41NNKDjpLBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd62d982a5ff62a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:39:04+02:00"
+    },
+    {
+      "id": 311560,
+      "name": "VAUDE Moab Tech II MTB Schuhe – Khaki – Gr. 39 | MTB Schuhe Flat Pedal mit BOA® Fit System – Mountainbike Schuhe mit SUPtraction-Sohle – 410g – ideal für Enduro",
+      "category": "elektronik",
+      "price": 119.0,
+      "priceBefore": 170.0,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/21efJ6h37PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ff986c9d8191192?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:38:49+02:00"
+    },
+    {
+      "id": 311559,
+      "name": "COOFANDY Herren Shorts Kurze Hosen Herren Cargo Baumwolle Olivgrün 5XL | 97% Baumwolle, Schwerer Baumwollköper, Kurze Cargohose Herren, Sommer Shorts Männer, El",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 29.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41-C8z0vZkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d911c21a0ef59b6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:38:34+02:00"
+    },
     {
       "id": 112348,
       "name": "LEGO Fortnite Schlachtenbus 77073 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Fahrzeug-Bauset zum Videospiel mit Minifiguren, Gamer Geschenk, 954 Teile",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/5db71cb10630b20a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:41:59+02:00"
-    },
-    {
-      "id": 311442,
-      "name": "YOSH Handyhalterung Auto mit Ladefunktion für Magsafe, 15W Magnetladegerät | [Schnelles & stabiles Laden], Metall-Doppelhaken für Lüftungsschlitze, 360° drehbar",
-      "category": "elektronik",
-      "price": 16.98,
-      "priceBefore": 19.98,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41ZczjVQXXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e7e4abc115ce856?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:41:04+02:00"
-    },
-    {
-      "id": 255874,
-      "name": "SIEGENTHAL Herren Bademantel 100% Baumwolle mit Kapuze - Dunkelgrau M-L | Samtweiches Frottee-Velours – saugfähig, angenehm warm und ideal als Morgenmantel für ",
-      "category": "mode",
-      "price": 39.98,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31uuaMa3DbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2cad5ceb9ce0d243?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:40:39+02:00"
-    },
-    {
-      "id": 309649,
-      "name": "Gleeso Kinder Tablet 10 Zoll Tablets für Kinder Kindersicherung mit Stift | 24GB+64GB/1TB TF, Tablets für Kinder 3-12 Jahre, Kindersicherung, 6000mAh, WiFi 6, B",
-      "category": "elektronik",
-      "price": 89.98,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41OuNTXeJLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a09bcba81023889a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:40:34+02:00"
-    },
-    {
-      "id": 309949,
-      "name": "EMSA CLIP & CLOSE 0,7 l, Edelstahl-Frischhaltedose N1150200 | Auslaufsicher, Mikrowellengeeignet, Spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 13.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31IZtOfT0sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f53a6fbf5995f689?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:40:34+02:00"
     }
   ]
 }
