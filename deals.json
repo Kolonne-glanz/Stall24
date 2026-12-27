@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T09:48:21.231042+00:00",
+  "updated_at": "2026-12-27T09:50:36.010672+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 20051,
+      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
+      "category": "sonstiges",
+      "price": 43.99,
+      "priceBefore": 89.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:50:19+02:00"
+    },
+    {
+      "id": 311458,
+      "name": "Pepsi Cola Original, 24x0,33l – koffeinhaltige Cola in der Dose | Pepsi Cola Original als Dosen Getränk für Party und Vorrat, ideal gekühlt genießen. Verpackung",
+      "category": "lebensmittel",
+      "price": 12.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41bpDN1hjJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9d3cbb4867c432e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:49:34+02:00"
+    },
+    {
+      "id": 87091,
+      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
+      "category": "lebensmittel",
+      "price": 11.24,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:49:04+02:00"
+    },
+    {
+      "id": 311456,
+      "name": "adidas Unisex Kinder Predator League Firm Ground Football Boots Kids Shoes, Core Black/FTWR White/Lucid Red, 32 EU",
+      "category": "mode",
+      "price": 35.45,
+      "priceBefore": 70.0,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31GfLugjH2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f3dcbcfbe9fe59ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:48:54+02:00"
+    },
+    {
+      "id": 129317,
+      "name": "Ozongenerator 168,000mg/h Ozongerät - 2-In-1 Ozon Luftreiniger,240-Minuten-Timer,Mit Temperatur- und Feuchtigkeitsanzeige,Ozonisator Industrieller O3 für Auto W",
+      "category": "werkzeug",
+      "price": 42.99,
+      "priceBefore": 79.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/41+H--TfO9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ae9978cfd25cd857?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:48:49+02:00"
+    },
     {
       "id": 211425,
       "name": "Cecotec Elektrogrill Rock'nGrill Smart, 2000W Leistung, Einstellsystem für Zeit und Temperatur, 180º Öffnung, Herausnehmbare spülmaschinenfeste Platten, Fettauf",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/9ca26a31fa8f71af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:55:34+02:00"
-    },
-    {
-      "id": 311339,
-      "name": "INDIA GATE Premium Basmati Reis – Feiner, aromatischer Langkornreis aus Indien, feines Langkorn (1 x 5 kg)",
-      "category": "lebensmittel",
-      "price": 15.19,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51blFI12O8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e88aeea916961ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:54:49+02:00"
-    },
-    {
-      "id": 290669,
-      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
-      "category": "elektronik",
-      "price": 299.99,
-      "priceBefore": 699.99,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:54:09+02:00"
-    },
-    {
-      "id": 172044,
-      "name": "BEDSURE Daunendecke 135x200 Ganzjahresdecke Federbettdecke - 4 Jahreszeiten | Warmes Weihnachtsgeschenke, 70% Federn & 30% Daunen, Oeko-TEX Zertifiziert, Hypoal",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 79.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51ExeAQUMmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a8d1309c65bf239?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:54:04+02:00"
-    },
-    {
-      "id": 311214,
-      "name": "Rosen Augenpads gegen Augenringe 30 Paare mit Niacinamid und Hyaluron | Geeignet für empfindliche Haut einfach 15 bis 20 Minuten einwirken lassen",
-      "category": "drogerie",
-      "price": 6.64,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51NOOzDrV7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:52:34+02:00"
-    },
-    {
-      "id": 311335,
-      "name": "Schraubstock 100mm mit Amboss 360° drehbar | Werkbank Schraubstock, geschmiedeter Stahl mit Mikrozahnung, 4 Zoll Backenbreite, robuste Drehbasis, für Metallbear",
-      "category": "werkzeug",
-      "price": 22.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41qPj3wS9EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e9905e8fd300872?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:52:04+02:00"
     }
   ]
 }
