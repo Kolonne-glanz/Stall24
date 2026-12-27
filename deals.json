@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T21:18:25.263409+00:00",
+  "updated_at": "2026-12-27T21:20:37.682210+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312637,
+      "name": "150cm Trampolin für Kinder, 5-in-1 Kleinkind Trampolin Innen & Außen mit Verstellbarer Gymnastikstange und Spielzeug, Geschenk für Jungen und Mädchen 3–8 Jahre ",
+      "category": "sonstiges",
+      "price": 79.99,
+      "priceBefore": 119.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51B+7P6u4vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3436780fc8bdb9a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:20:29+02:00"
+    },
+    {
+      "id": 2769,
+      "name": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindern",
+      "category": "haushalt",
+      "price": 329.99,
+      "priceBefore": 599.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87da10d91b91c2da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:20:19+02:00"
+    },
+    {
+      "id": 312635,
+      "name": "OCTOPATH TRAVELER II [Nintendo Switch]",
+      "category": "medien",
+      "price": 37.99,
+      "priceBefore": 59.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51htrjP1FLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89793950ae60e418?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T22:18:54+02:00"
+    },
     {
       "id": 245192,
       "name": "Logitech F310 kabelgebundenes Gamepad | Controller, Konsolen-Layout, 4 Tasten D-Pad, XInput/DirectInput, Griffflächen, 1,8 m Kabel, PC - Blau/Grau",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e522a472b0c4171c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:52:34+02:00"
-    },
-    {
-      "id": 291459,
-      "name": "Vichy Capital Soleil Bräunungsintensivierendes Sonnenspray LSF 30, 200 ml | Für empfindliche Haut, bis zu 1 Monat längere Bräune, mit Beta-Carotin & Vitamin E, ",
-      "category": "drogerie",
-      "price": 16.55,
-      "priceBefore": 25.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31T0f3ihppL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f55ffd867d350d34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:51:54+02:00"
-    },
-    {
-      "id": 1233,
-      "name": "Effeet Bambus Sneaker Socken Damen 6/12 Paar, Atmungsaktive Gepolsterte Sportsocken Laufsocken, Anti Schweiß Kurze Socken Damen 39-42 35-38 Bunt, Geschenke für ",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 24.99,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41bfQJUCmqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7b4d972b6ace79a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:51:19+02:00"
-    },
-    {
-      "id": 312515,
-      "name": "Fruit of the Loom Herren Trainingshose Premium 70/30 (XL) (Grau)",
-      "category": "mode",
-      "price": 12.72,
-      "priceBefore": 18.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41qBFGj+RXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3834953f6fc94782?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:51:14+02:00"
     }
   ]
 }
