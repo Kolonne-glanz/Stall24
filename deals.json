@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T11:36:22.464850+00:00",
+  "updated_at": "2026-12-27T11:38:24.153641+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311673,
+      "name": "Gresonic 400er LED 10m+10m Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß Blink-Modi Dim",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31cqacP0-mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aafa5a53fb37506d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:36:54+02:00"
+    },
+    {
+      "id": 311214,
+      "name": "Rosen Augenpads gegen Augenringe 30 Paare mit Niacinamid und Hyaluron | Geeignet für empfindliche Haut einfach 15 bis 20 Minuten einwirken lassen",
+      "category": "drogerie",
+      "price": 6.99,
+      "priceBefore": 9.49,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51NOOzDrV7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b03c4ad35e159fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:36:49+02:00"
+    },
     {
       "id": 311671,
       "name": "coocazoo Schulrucksack Porter, „Cherry Blossom”, rosa, ergonomischer & anpassbarer Tornister, höhen- & größenverstellbar, mit Brustgurt & Hüftgurt, ab der 3. Kl",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/c474736ada306ad3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:33:14+02:00"
-    },
-    {
-      "id": 303691,
-      "name": "Bauknecht DBHVA 62F LM K Dunstabzugshaube",
-      "category": "haushalt",
-      "price": 87.39,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21xN8dXIAZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7d8029e88b7afdd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:32:49+02:00"
-    },
-    {
-      "id": 311552,
-      "name": "QUARKZMAN Uhren Schnellwechsel Federsteg Set 24 Stück 18mm Breite 1,8mm ⌀ | Uhrenstifte Edelstahl Uhrpins Ersatzband Verbindungspins Bügel für Uhrband Bänder Uh",
-      "category": "mode",
-      "price": 4.79,
-      "priceBefore": 5.52,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/41gxAsKD4aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1427bc5efbd230b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:32:24+02:00"
     }
   ]
 }
