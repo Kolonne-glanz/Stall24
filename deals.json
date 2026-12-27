@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T18:16:24.584067+00:00",
+  "updated_at": "2026-12-27T18:18:23.650250+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312356,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Schwarz (Black/Bright White), 39",
+      "category": "mode",
+      "price": 20.95,
+      "priceBefore": 79.9,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/41bEyY4aOeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2ee82df21060928?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:17:19+02:00"
+    },
+    {
+      "id": 312355,
+      "name": "BAUBECK Sägeblatt 165x20 inkl. 16mm Reduzierring - Multi Material Feinschnitt - Kreissägeblatt 165x20 für Holz, Aluminium, Metall uvm. - Sägeblatt 165 - Kreissä",
+      "category": "werkzeug",
+      "price": 26.0,
+      "priceBefore": 39.9,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/51OvCNtU3xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e2bb9a2b09752ff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T19:16:54+02:00"
+    },
     {
       "id": 312354,
       "name": "Schiesser Herren 3 Pack Boxershorts enganliegend mit längerem Bein - 95/5 | Multipack - Baumwolle",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/8a0e7e3003a6d9fd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T18:10:54+02:00"
-    },
-    {
-      "id": 205302,
-      "name": "Tangle Teezer Große Ultimate Detangler Haarbürste – Nasses & Trockenes Haar – Entwirrungsbürste für Dickes, Lockiges & Langes Haar – Zweistufige Borsten Reduzie",
-      "category": "drogerie",
-      "price": 11.87,
-      "priceBefore": 19.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/412VIuSxSiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73c8076bf95b8124?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:10:39+02:00"
-    },
-    {
-      "id": 312235,
-      "name": "Polar Grit X2 Pro Titan Outdoor-GPS-Uhr mit Saphirglas | Offline-Karten, Elixir Biosensorik, Dual-Frequenz-GPS, Robustes Design",
-      "category": "sonstiges",
-      "price": 482.99,
-      "priceBefore": 869.9,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41BtscIL6SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/03c629032261f65f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T18:10:34+02:00"
     }
   ]
 }
