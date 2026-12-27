@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T14:54:42.685404+00:00",
+  "updated_at": "2026-12-27T14:56:35.745597+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 104430,
+      "name": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech | PFAS-freie Keramikbeschichtung, Automatische Luftstrom-Regulierung, 2630W, Eissilber",
+      "category": "haushalt",
+      "price": 259.99,
+      "priceBefore": 401.29,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41toPsNm3YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd51418eac8e5bbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:56:29+02:00"
+    },
+    {
+      "id": 286409,
+      "name": "Tommy Hilfiger Damen Handtasche Daily Crossover Verstellbarer Tragegurt, Blau (Space Blue), Einheitsgröße",
+      "category": "mode",
+      "price": 46.37,
+      "priceBefore": 56.56,
+      "discount": 18,
+      "image": "https://m.media-amazon.com/images/I/41lZze8zZOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83d395f131e3c8e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:56:24+02:00"
+    },
+    {
+      "id": 311984,
+      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted918_4Am014 XL | Bequeme Unterwäsche",
+      "category": "mode",
+      "price": 17.02,
+      "priceBefore": 36.95,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31pESJv2zqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ee0f81c617a7c68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:55:44+02:00"
+    },
+    {
+      "id": 69475,
+      "name": "Proraso Aftershave Balsam Rote Linie",
+      "category": "drogerie",
+      "price": 6.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41AjUnteH5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9878e7fa2e7766f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:55:34+02:00"
+    },
     {
       "id": 286334,
       "name": "Zwillingsherz 100% Kaschmir Umschlag-Mütze mit Herz-Patch – Strickmütze – Hochwertige Wintermütze One Size – Weiche & warme Beanie für Damen – Premium Qualität ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9471a9b5e0109ab1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:59:29+02:00"
-    },
-    {
-      "id": 311866,
-      "name": "TP-Link, grau/weiß, TL-WR840N",
-      "category": "elektronik",
-      "price": 10.33,
-      "priceBefore": 12.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31Zgn2yX0ZS._SL500_.jpg",
-      "url": "https://s.pirat.deals/a05a751eba4f25e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:57:24+02:00"
-    },
-    {
-      "id": 282199,
-      "name": "SEVERIN Mikrowelle Solo, zum Auftauen und Erhitzen, Mikrowellengerät mit Drehteller für gleichmäßige Wärmeverteilung 17 L, 600 W, Weiß/Edelstahl, MW 7883",
-      "category": "haushalt",
-      "price": 51.99,
-      "priceBefore": 89.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31qhoAZAvvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75c4edcc9ec748c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:57:09+02:00"
-    },
-    {
-      "id": 311864,
-      "name": "heekpek Weihnachts T Shirt Damen Lustig Tshirt Weihnachten Baumwolle Rundhalsausschnitt Kurzarm T-Shirt Freizeit Bedruckte Weihnachts Oberteil, Grün Schneeflock",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 14.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41nFWLsTxRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/730a5f38b14cf713?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:56:24+02:00"
-    },
-    {
-      "id": 311863,
-      "name": "Weihnachtskissenbezüge 50x50cm 2er Set Bauernhaus Weihnachtsdeko Sofa | Kurzplüsch-Polyester, verdeckter Reißverschluss, einseitiger Druck für Couch, Heim Weihn",
-      "category": "haushalt",
-      "price": 3.59,
-      "priceBefore": 16.99,
-      "discount": 79,
-      "image": "https://m.media-amazon.com/images/I/519hO0SmhrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b57fa23cfbab67e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:54:09+02:00"
     }
   ]
 }
