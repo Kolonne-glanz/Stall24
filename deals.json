@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T20:04:22.462312+00:00",
+  "updated_at": "2026-12-27T20:06:26.279712+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 69647,
+      "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
+      "category": "drogerie",
+      "price": 29.99,
+      "priceBefore": 44.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41IWqsUke+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc00504c2e2b8b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:06:04+02:00"
+    },
+    {
+      "id": 139663,
+      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
+      "category": "sonstiges",
+      "price": 10.01,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:06:04+02:00"
+    },
+    {
+      "id": 312536,
+      "name": "Adidas Unisex-Adult Running Climacool Vest M",
+      "category": "sonstiges",
+      "price": 47.99,
+      "priceBefore": 75.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41CF-BLfQEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/718999ed4f137501?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:05:29+02:00"
+    },
+    {
+      "id": 298198,
+      "name": "Elizabeth Arden Eight Hour Cream Nourishing Lippenbalsam LSF 20 14,8 ml | Lippenbalsam mit LSF 20, Sheabutter und Vitaminen, pflegt trockene Lippen und spendet ",
+      "category": "drogerie",
+      "price": 14.54,
+      "priceBefore": 26.0,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31BkKH+s18L._SL500_.jpg",
+      "url": "https://s.pirat.deals/787211df1fab96a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:04:44+02:00"
+    },
     {
       "id": 312534,
       "name": "Michelin Hochdruckreiniger MPX22EHDS mit Double Speed System (2200 W, 160 bar, 460 l/h)",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/9932b15d24969c25?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:45:04+02:00"
-    },
-    {
-      "id": 169221,
-      "name": "MORE Zerup, Peach Iced Tea, 4 x 65 ml, für bis zu 32 l Fertiggetränk | Zuckerfreier Sirup mit u.a. echten Fruchtextrakten, vegan, zero Kalorien - made in German",
-      "category": "lebensmittel",
-      "price": 18.56,
-      "priceBefore": 22.99,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/51SN4AiTS8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fb6606a8af4a1d5e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:44:24+02:00"
-    },
-    {
-      "id": 309137,
-      "name": "LED Kabellos Tischlampe mit 3 Farbmodi und RGB Farben [Energieklasse A] | IP54 Wasserdicht Touch Dimmbar aufladbar tischlampe mit 7 Modi Stufenlos für Restauran",
-      "category": "haushalt",
-      "price": 9.01,
-      "priceBefore": 21.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41UCXw7hXIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/526d011a22aa4412?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:43:39+02:00"
-    },
-    {
-      "id": 168806,
-      "name": "LEGO Pokémon Bisaflor, Glurak und Turtok 72153 | Bausatz für Erwachsene, 3D Modellbau mit 3 Anime Figuren, DIY Schreibtisch oder Regal Deko, Gaming Geschenk, 68",
-      "category": "spielzeug",
-      "price": 494.92,
-      "priceBefore": 649.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/518zys2WcjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37b26dfae7e91c69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:42:14+02:00"
-    },
-    {
-      "id": 258555,
-      "name": "camel active 409501-6K27 | Weiche hochwertige Strickjacke aus reiner Wolle im bequemen Fit für Freizeit und Alltag",
-      "category": "mode",
-      "price": 95.59,
-      "priceBefore": 149.95,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/31XDToJpFXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/142a787ed2080c87?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:41:24+02:00"
     }
   ]
 }
