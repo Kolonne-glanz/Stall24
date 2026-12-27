@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T22:22:24.272947+00:00",
+  "updated_at": "2026-12-27T22:24:34.198844+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309235,
+      "name": "VOMI Solar Wandleuchte Außen mit Bewegungsmelder, 8W Faltbar Dimmbar, IP65 | LED Solarlampen Wasserdicht Superhelle Solarleuchten Einstellbare Farbtemperatur He",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41Mcdxp08mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97402daf90fc6354?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:22:49+02:00"
+    },
+    {
+      "id": 225759,
+      "name": "PULIOU Merino Socken Thermosocken Herren Damen Wandersocken Dicke Merinowolle Outdoor Trekkingsocken Anti-Blasen Arbeitssocken Wintersocken,3 Paar,Schwarz-3Pack",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 33.33,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41-CYoVUK7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b8c5dcbc2a3bfae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:22:39+02:00"
+    },
+    {
+      "id": 32427,
+      "name": "Dreo Energiesparender Heizlüfter, 34 dB Leiser 1500W Elektrischer PTC Keramik, Thermostat, Überhitzungs- & Kippschutz, 12 Std. Timer, Elektroheizung für Räume S",
+      "category": "werkzeug",
+      "price": 42.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/419LOTmgtqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e06828cba605112?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T23:22:34+02:00"
+    },
     {
       "id": 312711,
       "name": "LEGO Technic Ford Mustang GT Auto aus der Tuning-Werkstatt 42236 | Spielzeug ab 10 Jahren, Jungen & Mädchen, anpassbares Spielzeugauto mit Lenkung & 8-Zylinder-",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/1531aade0f8bd508?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T21:49:39+02:00"
-    },
-    {
-      "id": 312594,
-      "name": "315 Shaping Boot Cash Out Bfr T3",
-      "category": "mode",
-      "price": 37.0,
-      "priceBefore": 45.71,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/313Wxrf5+eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26bd69e0ebab1b7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:49:34+02:00"
-    },
-    {
-      "id": 312593,
-      "name": "Geox JUNIOR J SANDAL LIGHTFLOPPY PISTACHIO 38_EU",
-      "category": "mode",
-      "price": 23.66,
-      "priceBefore": 32.95,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/31z5UcjBUGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b24c1557409e9d9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:49:24+02:00"
-    },
-    {
-      "id": 282851,
-      "name": "KITBEZN Handstaubsauger Akku, 28000Pa Autostaubsauger Kabellos Satrk | Upgrade mit LED-Akkustandsdisplay, 7800-mAh-Akku schnellladbar, 4-in-1 Akku Staubsauger p",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41dvQiafo1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ab625f4082ca10f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T21:46:39+02:00"
     }
   ]
 }
