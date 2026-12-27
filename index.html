@@ -314,10 +314,6 @@
       border-radius: 12px;
       background: var(--input-bg);
       border: 1px solid var(--border);
-      margin-bottom: 10px;
-    }
-
-    .toggle-row:last-of-type {
       margin-bottom: 18px;
     }
 
@@ -673,17 +669,6 @@
         </label>
       </div>
 
-      <div class="toggle-row">
-        <div class="toggle-text">
-          <strong>Nur Angebote / Deals</strong>
-          <span>Nutzt Amazons Deal-Filter (ideal für .de)</span>
-        </div>
-        <label class="switch">
-          <input id="dealsOnly" type="checkbox" checked />
-          <span class="switch-slider"></span>
-        </label>
-      </div>
-
       <button type="submit" class="btn-primary">Bei Amazon suchen</button>
       <button type="button" id="dealsBtn" class="btn-primary btn-deals">
         Auf Angebote-Seite (/deals) filtern
@@ -719,7 +704,6 @@
       maxPrice: document.getElementById("maxPrice"),
       sort: document.getElementById("sort"),
       prime: document.getElementById("prime"),
-      dealsOnly: document.getElementById("dealsOnly"),
       dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
       copyDealsBtn: document.getElementById("copyDealsBtn"),
@@ -791,7 +775,7 @@
       });
     });
 
-    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime", "dealsOnly"];
+    const fieldIds = ["keyword", "category", "domain", "minDiscount", "maxDiscount", "minPrice", "maxPrice", "sort", "prime"];
 
     function saveState() {
       fieldIds.forEach(id => {
@@ -860,7 +844,6 @@
       }
 
       const rh = [];
-      if (els.dealsOnly.checked) rh.push("p_n_deal_type:26902994031");
       if (els.prime.checked) rh.push("p_85:2470955031");
 
       let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value) * 100) : "";
@@ -982,7 +965,6 @@
       els.maxPrice.value = "";
       els.sort.value = "price-asc-rank";
       els.prime.checked = false;
-      els.dealsOnly.checked = true;
       updateSliderUI();
       saveState();
       showToast("Zurückgesetzt");
