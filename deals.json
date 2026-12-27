@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T10:34:21.702400+00:00",
+  "updated_at": "2026-12-27T10:36:22.072234+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 143978,
+      "name": "ARTDECO Perfect Teint Foundation | Langanhaltende, Flüssige, Ölfreie Foundation mit Natürlich Mattem Finish, 20 ml",
+      "category": "drogerie",
+      "price": 11.12,
+      "priceBefore": 21.95,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31zmoj-U0QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T11:34:39+02:00"
+    },
     {
       "id": 311554,
       "name": "TaroKitc 1200ml Weihnachts-Thermobecher mit Griff und Strohhalm, Dreiwandige Vakuumisolierung Weihnachts Trinkflasche, Passend für Auto-Getränkehalter, Auslaufs",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/52c88638d061bb37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:39:54+02:00"
-    },
-    {
-      "id": 309697,
-      "name": "Lomffy Dampfreiniger Handgerät mit Touchscreen, Handdampfreiniger mit 3 Modi & 12-Teiligem Zubehör & Sicherheitssperre, 400ML Wassertank Tragbarer Steam Cleaner",
-      "category": "haushalt",
-      "price": 24.64,
-      "priceBefore": 55.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/51Mr9IWmH2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:39:49+02:00"
     }
   ]
 }
