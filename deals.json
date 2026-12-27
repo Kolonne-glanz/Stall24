@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T02:16:20.832064+00:00",
+  "updated_at": "2026-12-27T02:18:21.532079+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310970,
+      "name": "Tommy Hilfiger Herren Derby Schuhe Ultralight aus Leder, Schwarz (Black), 42",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 59.88,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31KU+zAOMuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f6d671fb065dafac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:17:44+02:00"
+    },
+    {
+      "id": 304459,
+      "name": "BOSS Men Passenger 10256683 01 Open Green 370 XXXL",
+      "category": "mode",
+      "price": 35.94,
+      "priceBefore": 89.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/21dDj6ih4kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0251373016512325?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T03:17:29+02:00"
+    },
     {
       "id": 306312,
       "name": "BOSS Men Paddy 10241663 01 Dark Pink 654 L",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/bce15064171fd2da?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:24:59+02:00"
-    },
-    {
-      "id": 192901,
-      "name": "Brandit Bronx Winterjacke Schwarz M | Brusttaschen mit Klettverschluss, Seitentaschen mit Druckknöpfen, Ärmeltasche, verstellbare Kapuze, Alltagskleidung",
-      "category": "mode",
-      "price": 48.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Kmdtzvm7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/12159ffb16e74b4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:24:49+02:00"
-    },
-    {
-      "id": 102501,
-      "name": "LIQUI MOLY Top Tec 4200 5W-30 | 1 L | Motoröl | Art.-Nr.: 3706 | Freigaben: BMW LL04, MB 229.31/.51/.52, Porsche C30, VW 504/507",
-      "category": "auto",
-      "price": 18.96,
-      "priceBefore": 27.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/51e4CFWOE3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/19cb6e5545f27abf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:24:10+02:00"
     }
   ]
 }
