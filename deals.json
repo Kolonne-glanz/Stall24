@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T17:48:21.869824+00:00",
+  "updated_at": "2026-12-27T17:50:38.276349+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312295,
+      "name": "NAME IT Nkfrunica Ss Tunic",
+      "category": "mode",
+      "price": 29.95,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51r36CJm61L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9b4297a55b6768b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:50:29+02:00"
+    },
+    {
+      "id": 5650,
+      "name": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten Farben, mit Kreissäge-Spielzeug, Werkzeug und Stempel, kreatives für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 10.99,
+      "priceBefore": 21.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41PXUI9WESL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f39d11c21701443?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:49:34+02:00"
+    },
+    {
+      "id": 311909,
+      "name": "PUMA Unisex – 53518 Erwachsene TR Bottle Sportstyle Wasserflasche, Black, OSFA (Packung mit 2)",
+      "category": "sonstiges",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51n15j9eRkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/638e1b527c378516?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:48:49+02:00"
+    },
     {
       "id": 312292,
       "name": "Blopens Schablonen Set F",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e30d5bb4111350e5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:36:09+02:00"
-    },
-    {
-      "id": 312175,
-      "name": "dreame Mega Pro 409 L Kühlschrank mit SpaceBoost Mega-Kapazität, schlankem Design, schneller und gleichmäßiger Kühlung, FreshFlex Multi-Modus-Zone, AeroFresh Re",
-      "category": "haushalt",
-      "price": 399.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21R-8We+vgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d05f471c664d85a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:36:04+02:00"
-    },
-    {
-      "id": 312174,
-      "name": "DWDVBL 40cm Deckenventilator Mit Beleuchtung 48W 220V Dimmbare Deckenleuchte Mit Fernbedienung Und APP 6 Geschwindigkeiten Lampe Mit Ventilator Timer Schlafzimm",
-      "category": "haushalt",
-      "price": 62.99,
-      "priceBefore": 89.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/51Fcc46K6RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f22a640ce3d10ebc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:35:49+02:00"
-    },
-    {
-      "id": 235182,
-      "name": "benuta Basic Kunstfell-Teppich Furry - Taupe 160x230 cm - Weicher Wohnzimmerteppich - Anti-Rutsch-Rückseite - Waschbar - Für Fußbodenheizung geeignet",
-      "category": "haushalt",
-      "price": 64.4,
-      "priceBefore": 159.0,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/4189-rRJoJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0663c8d771ab86e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:35:19+02:00"
     }
   ]
 }
