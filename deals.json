@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T04:10:37.316918+00:00",
+  "updated_at": "2026-12-27T04:12:25.552853+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 214212,
+      "name": "ECOVACS X11S OMNICYCLONE Saugroboter mit Wischfunktion, 30,000 Pa | ausfahrbarer Wischmopp, Ultraschnelles Laden,xmaximale Kletterhöhe 4 cm, PureCyclone 2.0 Aut",
+      "category": "haushalt",
+      "price": 599.0,
+      "priceBefore": 999.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/416rCzNyCeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e26646cf2c8ed4a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T05:10:39+02:00"
+    },
     {
       "id": 311017,
       "name": "BenQ MOBIUZ EX271QZ 27 Zoll Gaming Monitor, QD-OLED der 3. Generation, 500Hz, 0,03 ms, HDMI 2.1, USB-C, VESA DisplayHDR True Black 500, MOBIUZ-Farboptimierung, ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/0a1d5148ec126685?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:57:54+02:00"
-    },
-    {
-      "id": 310898,
-      "name": "ONLY Damen Skinny Fit Jeans ONLCoral Superlow 2732Dark Blue Denim,27W / 32L | Skinny Fit, Casual, Bei max. 40 grad waschen",
-      "category": "mode",
-      "price": 26.91,
-      "priceBefore": 39.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31iL3ecVbnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/470c8f8595d6af50?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:57:09+02:00"
     }
   ]
 }
