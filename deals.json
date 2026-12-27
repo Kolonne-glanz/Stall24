@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T19:50:38.901139+00:00",
+  "updated_at": "2026-12-27T19:52:23.526700+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291459,
+      "name": "Vichy Capital Soleil Bräunungsintensivierendes Sonnenspray LSF 30, 200 ml | Für empfindliche Haut, bis zu 1 Monat längere Bräune, mit Beta-Carotin & Vitamin E, ",
+      "category": "drogerie",
+      "price": 16.55,
+      "priceBefore": 25.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31T0f3ihppL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f55ffd867d350d34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:51:54+02:00"
+    },
+    {
+      "id": 1233,
+      "name": "Effeet Bambus Sneaker Socken Damen 6/12 Paar, Atmungsaktive Gepolsterte Sportsocken Laufsocken, Anti Schweiß Kurze Socken Damen 39-42 35-38 Bunt, Geschenke für ",
+      "category": "mode",
+      "price": 12.99,
+      "priceBefore": 24.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/41bfQJUCmqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7b4d972b6ace79a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:51:19+02:00"
+    },
+    {
+      "id": 312515,
+      "name": "Fruit of the Loom Herren Trainingshose Premium 70/30 (XL) (Grau)",
+      "category": "mode",
+      "price": 12.72,
+      "priceBefore": 18.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41qBFGj+RXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3834953f6fc94782?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:51:14+02:00"
+    },
+    {
+      "id": 95469,
+      "name": "hummel, hmlLOGO SET KIDS, TRUE BLUE, 152",
+      "category": "sonstiges",
+      "price": 12.83,
+      "priceBefore": 27.95,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/31XmAEJO4WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/813c7ebc815aa4ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:51:04+02:00"
+    },
     {
       "id": 312513,
       "name": "Jifenkla Slipper Damen, Warme Hausschuhe mit Plüschfutter, Dicke Sohle | Pantoffeln Damen Winter, Rutschfeste Struktursohle, 36–41 EU, für Drinnen & Draußen, Be",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/0a5a7d79a84a7367?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:36:09+02:00"
-    },
-    {
-      "id": 312397,
-      "name": "RÖSLE Schüssel konisch, Hochwertige Edelstahlschüssel zur Zubereitung und Aufbewahrung von Speisen, Gastronomiegröße, Großmengen, Edelstahl 18/10, spülmaschinen",
-      "category": "haushalt",
-      "price": 33.29,
-      "priceBefore": 49.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31mxIpQz6aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9bbac0ceffb0714b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:35:39+02:00"
-    },
-    {
-      "id": 312396,
-      "name": "Gant Herren Reg Archive Shield Hoodie Kapuzenpullover, Evening Blue, L EU",
-      "category": "mode",
-      "price": 77.86,
-      "priceBefore": 140.0,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31LDgj68rfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9819c7f7b8e1e13f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:35:14+02:00"
-    },
-    {
-      "id": 176894,
-      "name": "Philips Hue Smart LED A60 Lampen, E27, 4er Pack | White & Color Ambiance Licht, 16 Mio. Farben, 810 lm, 6 W, Dimmbar, App- und Sprachsteuerung, Smart Home",
-      "category": "haushalt",
-      "price": 134.89,
-      "priceBefore": 199.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41l9U2GMndL._SL500_.jpg",
-      "url": "https://s.pirat.deals/58800f908442a286?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:35:09+02:00"
-    },
-    {
-      "id": 303784,
-      "name": "Superfit Mädchen FUSSBETTPANTOFFEL Hausschuhe, SCHWARZ/SILBER 0100",
-      "category": "mode",
-      "price": 18.57,
-      "priceBefore": 33.95,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31rH4z6zBlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23f51cb4cc7accb1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:34:44+02:00"
     }
   ]
 }
