@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T07:08:20.434214+00:00",
+  "updated_at": "2026-12-27T07:10:37.264845+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311147,
+      "name": "HIXZAP X1 Pro Fensterputzroboter 7200Pa Starke Saugkraft (Weiß) | Vakuumadsorption, für Hochhaus, Bad,Doppelsprühfunktion, Randerkennung, intelligente Navigatio",
+      "category": "haushalt",
+      "price": 115.98,
+      "priceBefore": 189.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41m9scGrw1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9777c31809a7eca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:10:29+02:00"
+    },
+    {
+      "id": 311146,
+      "name": "FALKE Damen Kniestrümpfe Sensitive Berlin W KH Wolle Baumwolle mit Komfortbund 1 Paar, Blau (Dark Navy 6370) neu, 39-42",
+      "category": "mode",
+      "price": 16.38,
+      "priceBefore": 26.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31VhWIvIuRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/663d6552b723e24d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:09:09+02:00"
+    },
+    {
+      "id": 113333,
+      "name": "Simba Disney Lilo und Stitch, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 17.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/410ucZqW4ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:09:04+02:00"
+    },
+    {
+      "id": 26,
+      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
+      "category": "werkzeug",
+      "price": 17.96,
+      "priceBefore": 22.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:09:04+02:00"
+    },
+    {
+      "id": 305229,
+      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, L",
+      "category": "mode",
+      "price": 33.27,
+      "priceBefore": 99.9,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:08:34+02:00"
+    },
+    {
+      "id": 2969,
+      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
+      "category": "haushalt",
+      "price": 48.34,
+      "priceBefore": 53.46,
+      "discount": 10,
+      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:08:24+02:00"
+    },
     {
       "id": 311141,
       "name": "JACK & JONES Jcobasic Softshell Hood Noos Pls - Plus Size",
@@ -760,18 +832,6 @@
       "updated": "2026-12-27T07:00:59+02:00"
     },
     {
-      "id": 113333,
-      "name": "Simba Disney Lilo und Stitch, Plüschtier 25cm, Kuscheltier, Plüschfigur, kuschelweich, ab den ersten Lebensmonaten geeignet",
-      "category": "spielzeug",
-      "price": 11.99,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/410ucZqW4ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33ccccf2e1b65002?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:00:49+02:00"
-    },
-    {
       "id": 311077,
       "name": "TenhCreek Baby Neujahrsoutfit, 2Pcs Rentier Strampler Neugeborenes | Neugeborenes rotes Neujahrskostüm Junge Mädchen, Hoodie-Strampler und gestreifte Hose, fest",
       "category": "spielzeug",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/fe4623eb791d495b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T05:40:04+02:00"
-    },
-    {
-      "id": 311025,
-      "name": "Street One Damen High Waist Bootcut Jeans im Slim Fit",
-      "category": "mode",
-      "price": 42.0,
-      "priceBefore": 59.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31jkeNRZUdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfaf58f931850af2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:39:24+02:00"
-    },
-    {
-      "id": 311024,
-      "name": "Lee Men's Legendary Athletic Tapered Leg Jean, Neptune, 31W x 34L",
-      "category": "mode",
-      "price": 49.86,
-      "priceBefore": 105.09,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/312CLfZ8ErL._SL500_.jpg",
-      "url": "https://s.pirat.deals/755362030abee4fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:33:49+02:00"
-    },
-    {
-      "id": 311023,
-      "name": "Utopia Bedding Bettdecke Ohne Bezug 140x200 cm, Winterbettdecke, Weiß | 370 GSM Bettdecke weichem Polyester, Kassettensteppung und Oeko-TEX® Standard 100 Zertif",
-      "category": "haushalt",
-      "price": 23.09,
-      "priceBefore": 38.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41KyWD+xfKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f8e4ce9c2ab6af1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:31:09+02:00"
-    },
-    {
-      "id": 248029,
-      "name": "LEGO Harry Potter Stein der Weisen – Sammleredition 76466 | Bausatz für Erwachsene, Modellbau mit Miniatur Filmszenen, Hedwig Eulenfigur & 3 Minifiguren, Gesche",
-      "category": "spielzeug",
-      "price": 126.89,
-      "priceBefore": 159.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/51D956WPBjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/541ded5ad3991512?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:24:19+02:00"
-    },
-    {
-      "id": 293623,
-      "name": "Sony BRAVIA, KD-32W800, 32 Zoll Fernseher, LED, 2K HDR, Android TV, Smart TV",
-      "category": "elektronik",
-      "price": 232.42,
-      "priceBefore": 449.0,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41FXPSjhbbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ae817ceb4335eb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T05:24:04+02:00"
     }
   ]
 }
