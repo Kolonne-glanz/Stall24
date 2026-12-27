@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T07:02:23.389453+00:00",
+  "updated_at": "2026-12-27T07:04:36.390076+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309816,
+      "name": "Helly Hansen Herren Milford Jacket, Marineblau, L",
+      "category": "sonstiges",
+      "price": 47.28,
+      "priceBefore": 91.4,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e7633485cd44cb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:04:34+02:00"
+    },
+    {
+      "id": 292630,
+      "name": "Pokemon Gem Pack Vol. 7 Booster Display CHN - 18 Packs, 72 Holo-Karten | CBB7C, 18 chinesische Booster à 4 Holo-Karten, insgesamt 72 holografische Karten, Simpl",
+      "category": "spielzeug",
+      "price": 45.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/417E5xi5MNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d6e1fd0dc6378d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:04:34+02:00"
+    },
+    {
+      "id": 291335,
+      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
+      "category": "spielzeug",
+      "price": 33.89,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:04:04+02:00"
+    },
+    {
+      "id": 292488,
+      "name": "Pokémon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
+      "category": "spielzeug",
+      "price": 115.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51IJPx8mbOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d4c4f44c795bdcb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:03:24+02:00"
+    },
+    {
+      "id": 300481,
+      "name": "Protect Shield Box passend für alle Pokemon 36 Booster Displays - Storage Box bietet eine sichere Lagerung der Produkte",
+      "category": "haushalt",
+      "price": 18.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NzDn9upcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ee041e2b66158fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:03:04+02:00"
+    },
     {
       "id": 309885,
       "name": "schleich BAYALA | Magischer Pfau 70794 | ab 5 Jahren | 18 x 30 x 17 cm | detailgetreue Figur mit beweglichen, transparenten Flügeln & Magnet | tolles Geschenk f",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/a717d7bb2d53ada3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T04:51:14+02:00"
-    },
-    {
-      "id": 311014,
-      "name": "TOM TAILOR Damen T-Shirt",
-      "category": "mode",
-      "price": 9.66,
-      "priceBefore": 25.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31JlupsTr6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4330860e0f4c63ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:42:39+02:00"
-    },
-    {
-      "id": 311015,
-      "name": "Superfit Weiblich Cooper Lila/Pink 8500",
-      "category": "mode",
-      "price": 22.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21xGAs7RyfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/51d7fa79f3c2148c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:42:39+02:00"
-    },
-    {
-      "id": 311013,
-      "name": "OPUS Shirtbluse Damen Honey Butter, 40",
-      "category": "mode",
-      "price": 15.98,
-      "priceBefore": 49.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/31Apfrm144L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6df74d728a228c08?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:54+02:00"
-    },
-    {
-      "id": 311012,
-      "name": "Sorel Big Kids CARIBOU WP wasserdichte Winterstiefel",
-      "category": "mode",
-      "price": 73.95,
-      "priceBefore": 104.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41a0gFLINiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcff6b8a172f4dae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:19+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T04:41:19+02:00"
     }
   ]
 }
