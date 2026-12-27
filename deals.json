@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-27T14:36:23.426810+00:00",
+  "updated_at": "2026-12-27T14:38:21.973822+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 160231,
+      "name": "Rowenta Silence Steam Pro Dampfbügelstation, 2800 W, Dauerdampfmenge 150 g/Min, extra Dampfstoß 620 g/min, Eco-Funktion, 1300 ml abnehmbarer Wassertank, Schwarz",
+      "category": "haushalt",
+      "price": 299.99,
+      "priceBefore": 459.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/410XtgpDEkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02e95e2027913930?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:37:44+02:00"
+    },
+    {
+      "id": 311953,
+      "name": "OM SYSTEM Tough TG-7 Outdoor Kamera Wasserdicht & Stoßfest F2.0 Rot | 4K Videoüberwachung, 12MP CMOS, 4X Zoom, Makro-Modus, Bluetooth, WLAN, Nachfolger für Olym",
+      "category": "elektronik",
+      "price": 399.0,
+      "priceBefore": 549.0,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41PgaCN0vJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d4016215eb84920?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:37:44+02:00"
+    },
+    {
+      "id": 311951,
+      "name": "Winterjacke Damen Warm mit Kapuze, Mittlere Puffer Jacke Damen Winter | Wasserabweisend & winddicht, Kapuze Abnehmbar, Große Taschen mit Samtfutter, Pflegeleich",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31-APVJ87zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/145fca8e72035493?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:37:39+02:00"
+    },
+    {
+      "id": 20051,
+      "name": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vi",
+      "category": "sonstiges",
+      "price": 43.99,
+      "priceBefore": 89.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ac60dbee08e6907?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:37:34+02:00"
+    },
+    {
+      "id": 298056,
+      "name": "Canon RF 85mm F2 Macro is STM Porträtobjektiv mit Bildstabilisator | Leichtes 500-g-Objektiv für Makro-Aufnahmen mit 0,5-facher Vergrößerung; 5-Stufen-Bildstabi",
+      "category": "elektronik",
+      "price": 499.99,
+      "priceBefore": 699.0,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/21tLbzjQSIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/222d63d36edb50fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:37:19+02:00"
+    },
+    {
+      "id": 125510,
+      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 15.99,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:36:54+02:00"
+    },
+    {
+      "id": 311947,
+      "name": "Smartwatch für Damen, 4,95 cm (1,95 Zoll), Bluetooth, Smartwatch, Sport, Aktivitätsarmband, Pulsmesser, Schlafüberwachung, Digital, Fitness-Tracker, Schrittzähl",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 75.53,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/51iLZu4S5fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2660021012b1c66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:36:49+02:00"
+    },
+    {
+      "id": 311946,
+      "name": "LEGO Star Wars SMART Play Bundle: Luke’s Red Five X-Wing All-In-One Set 75423 & Millennium Falcon Compatible Set 75426 - Interactive Toys - Gifts for 9+ Year Ol",
+      "category": "spielzeug",
+      "price": 133.16,
+      "priceBefore": 189.98,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41YjdLEyjfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29d6ae1799f2546b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T15:36:39+02:00"
+    },
     {
       "id": 311945,
       "name": "LEGO Star Wars SMART Play Bundle: Luke’s Red Five X-Wing All-In-One Set 75423 & Mos Eisley Cantina Compatible Set 75425 - Interactive Toys - Gifts for 8+ Year O",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/aa2da7d0f00e48db?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T14:32:29+02:00"
-    },
-    {
-      "id": 261807,
-      "name": "INTETURE Akku Staubsauger Kabellos 600W 50KPa, Akkustaubsauger mit 65 Min Laufzeit, Selbststehender Stabstaubsauger mit Wandhalterung & Ladefunktion, Touchscree",
-      "category": "haushalt",
-      "price": 67.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41gKM9ydqiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a718a3ca70f98d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:32:24+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 11.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:32:19+02:00"
-    },
-    {
-      "id": 275857,
-      "name": "Tragbare Elektrische Kaffeemühle mit Mahlwerk, 1,7X Schnellere Mahlleistung mit 90 Externen Einstellmöglichkeiten, Keramikmahlwerk & 1800mAh Akku, Tragbar für R",
-      "category": "haushalt",
-      "price": 14.99,
-      "priceBefore": 44.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31FvmGL5YQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/71be174c0a6736ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:31:39+02:00"
-    },
-    {
-      "id": 311831,
-      "name": "Autsel Herren Skijacke Wasserdicht Winddicht Kapuze Warm Fleece Skifahren | Atmungsaktive Winterbekleidung mit Thermofutter & Sturmkapuze für Wintersport & Schn",
-      "category": "mode",
-      "price": 53.29,
-      "priceBefore": 81.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41Nf0JEU0IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd46a9d86249121a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:31:39+02:00"
-    },
-    {
-      "id": 311829,
-      "name": "Tommy Hilfiger Mädchen Tommy Script Printed Sweatshirt Kg0kg09572 Pullover Sweatshirt (1er Pack), Blau (Sky Blue), 12 Jahre",
-      "category": "mode",
-      "price": 17.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/418XQJicy3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a894a516e25b2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:31:34+02:00"
-    },
-    {
-      "id": 311828,
-      "name": "Echo Show 5 (3. Gen.) | Anthrazit + Amazon Basics EU-Smart Plug, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
-      "category": "elektronik",
-      "price": 75.98,
-      "priceBefore": 130.97,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31rs4KEYuFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/380a6a3ffce815b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:31:14+02:00"
-    },
-    {
-      "id": 287623,
-      "name": "s.Oliver Herren Sakko – Slim Fit, Woll-Optik, voll gefüttert",
-      "category": "mode",
-      "price": 87.85,
-      "priceBefore": 139.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31u59dDPdzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e786e3f81e1a8b8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:30:09+02:00"
-    },
-    {
-      "id": 311826,
-      "name": "Dntorx 2 Stück Snackbox mit Fächern Edelstahl, 3 Fächer Lunchbox 600ML Auslaufsicher Brotdose mit Fächern, Bento Box mit Deckel Meal Prep Boxen für Kinder, Erwa",
-      "category": "haushalt",
-      "price": 9.64,
-      "priceBefore": 15.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41JR3OZEQrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91e367513c0b27a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T14:28:44+02:00"
     }
   ]
 }
