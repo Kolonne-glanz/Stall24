@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T17:26:22.226624+00:00",
+  "updated_at": "2026-12-27T17:28:23.821675+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312268,
+      "name": "Walking Pad Laufband für Zuhause - Klappbare Laufbänder Treadmill for Home Mini Laufpad 6 km/H Exercise Machines Klein Leise Tretmühle für Büro Bauchmuskelgürte",
+      "category": "sonstiges",
+      "price": 119.99,
+      "priceBefore": 199.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41LFTBbvKAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3e726cb6761ad6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:26:29+02:00"
+    },
     {
       "id": 312267,
       "name": "Klarstein Victoria Dunstabzugshaube - 60 cm Abzugshaube Küche, 336 m³/h Luftstrom, A++ Energieeffizienz, Touch-Bedienfeld, LED-Dunstabzugshaube, Leise 52 dB, Cr",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/12cf0ba4aa776c70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:17:19+02:00"
-    },
-    {
-      "id": 244912,
-      "name": "JACK & JONES Mens JJEBASIC Sweat Crew Neck NOOS PS Sweatshirt, Navy Blazer, EU4XL US2XL/",
-      "category": "mode",
-      "price": 24.45,
-      "priceBefore": 39.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/31F8PzA2HCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bcce9124374c6aeb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:16:44+02:00"
     }
   ]
 }
