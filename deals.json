@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T13:12:25.945973+00:00",
+  "updated_at": "2026-12-27T13:14:23.839640+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 231237,
+      "name": "Braun Silk·expert Pro 5, IPL Geräte Haarentfernung, PL5220, Weiß/Gold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui Und ",
+      "category": "drogerie",
+      "price": 389.0,
+      "priceBefore": 590.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41tVP7FGW+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/847142b2d9cc3d9b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:12:59+02:00"
+    },
+    {
+      "id": 311807,
+      "name": "JP 1880, Herren, Große Größen, Sakko Zeus FLEXNAMIC®",
+      "category": "mode",
+      "price": 57.88,
+      "priceBefore": 199.99,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/31uvUyT52IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8cdf1051c3cecbf5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T14:12:54+02:00"
+    },
     {
       "id": 311806,
       "name": "COSLUS C42 kabelloser Nagelfräser mit Präziser 35000U/min Rosa Boxiß | Professionelle Maniküre und Pediküre, wiederaufladbar für Heimstudio und Reisen, für Anfä",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/57b9935511412b03?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T12:50:24+02:00"
-    },
-    {
-      "id": 467,
-      "name": "BABOR Hydra Plus Ampullen (7 x 2 ml) | Vegane Gesichtspflege mit Hyaluronsäure, Sacchariden & ProVitamin B5 – für einen multidimensionalen Feuchtigkeits-Boost",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 24.9,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/91-GDSfbJeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe33b2ef4b7f7507?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:48:59+02:00"
-    },
-    {
-      "id": 311685,
-      "name": "Calvin Klein Braletteg80G800744 Bralette für Mädchen, Schwarz, 12–14 Jahre, 2 Stück",
-      "category": "mode",
-      "price": 23.89,
-      "priceBefore": 31.9,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41mZUUSyRPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d6b2d20e495932ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T12:48:39+02:00"
     }
   ]
 }
