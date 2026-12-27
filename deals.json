@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T19:18:23.027573+00:00",
+  "updated_at": "2026-12-27T19:20:36.982081+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 191986,
+      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr mit Alexa/Telefonfunktion | 120+ Sportmodi Fitness Tracker mit Herzfrequenz/Schlafmonitor/Schrittzähler/Stress, IP6",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51uhcb7rq8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d28b8cdb995b127?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:20:29+02:00"
+    },
+    {
+      "id": 145903,
+      "name": "LEGO Creator 3in1 Graue Katze 31163 | Spielzeug ab 8 Jahren für Mädchen und Jungen, Tierfigur umbaubar in Taube oder Hund, kreatives Geburtstagsgeschenk, 407 Te",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 24.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/518+b1oJW4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ca26a31fa8f71af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:20:29+02:00"
+    },
+    {
+      "id": 312463,
+      "name": "BRIO World Hängebrücke - Spielzeug ab 3 Jahre | BRIO Holzeisenbahn-Zubehör, Kleinkindspielzeug, Geschenk für Jungen und Mädchen",
+      "category": "spielzeug",
+      "price": 26.14,
+      "priceBefore": 35.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/51Yz4IMSp4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/24e862479d9b8a6e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:19:24+02:00"
+    },
+    {
+      "id": 310352,
+      "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
+      "category": "mode",
+      "price": 19.96,
+      "priceBefore": 49.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31UNU9LE-DS._SL500_.jpg",
+      "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:18:49+02:00"
+    },
     {
       "id": 79206,
       "name": "Levoit Luftbefeuchter Schlafzimmer, Nachtlicht, Aroma Diffusor, Warmweiß | Kaltnebel, Top-Fill Humidifier, oberer Befüllung, Auto Shut-off, Raumbefeuchter für B",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/69d8a30ada3ba188?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:13:34+02:00"
-    },
-    {
-      "id": 302345,
-      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
-      "category": "drogerie",
-      "price": 1.91,
-      "priceBefore": 2.39,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:13:34+02:00"
-    },
-    {
-      "id": 299690,
-      "name": "WGOE 5.0 Verbesserter Heizlüfter Energiesparend, Elektrische Heizung, 1800W | 90% höhere Heizleistung–Branchenführer, 2s Sofortheizung & geräuscharm, Heizlüfter",
-      "category": "werkzeug",
-      "price": 19.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41TvKC-QAZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a607945ad874e2f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:12:04+02:00"
-    },
-    {
-      "id": 5978,
-      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
-      "category": "haushalt",
-      "price": 104.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:11:19+02:00"
-    },
-    {
-      "id": 305330,
-      "name": "Superfit Jungen Trace HELLGRÜN/SCHWARZ 7500",
-      "category": "mode",
-      "price": 21.42,
-      "priceBefore": 36.4,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/21NY13524zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f904e1575e23ae4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:10:54+02:00"
     }
   ]
 }
