@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T17:28:23.821675+00:00",
+  "updated_at": "2026-12-27T17:30:53.458871+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310415,
+      "name": "JACK & JONES Herren Jpstmarco Jjbowie Noos Hose, Marine, 33W / 32L",
+      "category": "mode",
+      "price": 21.99,
+      "priceBefore": 39.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31QIv48LELL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0327d6c06d5d1964?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:30:49+02:00"
+    },
+    {
+      "id": 267314,
+      "name": "Puma ST RUNNER V2 NL Unisex Sneaker , Schwarz, 46 EU",
+      "category": "mode",
+      "price": 32.17,
+      "priceBefore": 54.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31S+52wsDCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7adb16f0c2a0a1e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T18:29:24+02:00"
+    },
     {
       "id": 312268,
       "name": "Walking Pad Laufband für Zuhause - Klappbare Laufbänder Treadmill for Home Mini Laufpad 6 km/H Exercise Machines Klein Leise Tretmühle für Büro Bauchmuskelgürte",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/36f8c19454b1f5eb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T17:20:24+02:00"
-    },
-    {
-      "id": 282389,
-      "name": "Calvin Klein Herren Übergangsjacke Padded Nylon mit Kapuze, Schwarz (Black), L",
-      "category": "mode",
-      "price": 42.96,
-      "priceBefore": 100.76,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/317H5U7SHoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/45210f06f58bd8bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:18:49+02:00"
-    },
-    {
-      "id": 254087,
-      "name": "Only Women's Onlroyal High Waist Skinny Fit - 1 Medium Blue Denim M / 30L",
-      "category": "mode",
-      "price": 9.56,
-      "priceBefore": 22.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31UB7bd1GsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12cf0ba4aa776c70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T17:17:19+02:00"
     }
   ]
 }
