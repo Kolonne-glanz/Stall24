@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T05:01:13.808971+00:00",
+  "updated_at": "2026-12-27T05:02:32.666694+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 4425,
+      "name": "Blink Outdoor 2K+ Kamera mit Mini 2K+ Innenkamera inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht, Bewegu",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 144.98,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/21c8WI8lBDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5cbc79ebc816df66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:02:24+02:00"
+    },
+    {
+      "id": 311037,
+      "name": "Salter Kompakte digitale Personenwaage 150 kg, Glasplattform | Gut lesbares LCD-Display, misst kg/st/lb, 30 x 25 cm Plattform, schlankes Design, schwarze Oberfl",
+      "category": "drogerie",
+      "price": 21.9,
+      "priceBefore": 36.05,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/317TSq+oTVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f4551ac216f055b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T06:02:19+02:00"
+    },
     {
       "id": 268052,
       "name": "Only & Sons NOS Onsmark Slim Gw 0209 Pant Noos",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/bb3414dc7be329b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T01:26:19+02:00"
-    },
-    {
-      "id": 310918,
-      "name": "Calvin Klein Damen 3er Pack Slips Bikini Form Baumwolle mit Stretch, Mehrfarbig (Black/White/Grey Heather), 3XL",
-      "category": "mode",
-      "price": 32.67,
-      "priceBefore": 44.9,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41aWfglhawL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6289039eb918c4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:25:09+02:00"
-    },
-    {
-      "id": 310917,
-      "name": "RYOBI HEPA Ersatzfilter für RSV18 / RSV18X-0 / RSV18BL - RAVACHF",
-      "category": "werkzeug",
-      "price": 11.75,
-      "priceBefore": 19.98,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/41noE-nHq5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c12a5e166aa29e56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T01:21:04+02:00"
     }
   ]
 }
