@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kolonne_glanz.twa",
+      "sha256_cert_fingerprints": [
+        "1B:4B:A7:52:5F:89:94:81:5C:FB:A2:8C:2D:B4:8E:07:1B:F4:17:72:F5:DA:3E:4E:5E:04:88:92:41:7E:EA:01"
+      ]
+    }
+  }
+]
