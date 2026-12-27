@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-27T07:54:22.572467+00:00",
+  "updated_at": "2026-12-27T07:56:23.498158+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 206556,
+      "name": "Gaiatop Handwärmer Elektrisch 2er-Pack Taschenwärmer Wiederverwendbar Braun | Elektrische Handwärmer Aufladbar, Süße Geschenke Wichtelgeschenk Für Frauen Männer",
+      "category": "sonstiges",
+      "price": 17.99,
+      "priceBefore": 25.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41Edph-QNKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abcfff3391dfd941?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:56:19+02:00"
+    },
+    {
+      "id": 311225,
+      "name": "waterproof lid- light blue WONDSIGHIN Tracheostomie-Duschabdeckung 3 Stück, Wasserdichte Halsabdeckung für Laryngektomie-Patienten, Atmungsaktiv & Verstellbar f",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/418w45O00CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7d8317a400cfcec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:55:59+02:00"
+    },
+    {
+      "id": 299431,
+      "name": "Calvin Klein Boy's Slim Andrew Wash LVCKTJC19B Other Jeans, Denim (Andrew Wash), 14 Jahre",
+      "category": "mode",
+      "price": 18.41,
+      "priceBefore": 24.15,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41+7AUfo6LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca26b1d6c51c8004?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:55:29+02:00"
+    },
+    {
+      "id": 298444,
+      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
+      "category": "drogerie",
+      "price": 19.38,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:55:19+02:00"
+    },
+    {
+      "id": 311222,
+      "name": "10er LED Kerzen Teelichter Wiederaufladbar mit Ladestation Fernbedienung | Dimmbar Teelichter mit 4 Lichtmodi und Timer, 2.5 Std. Ladezeit, 60-160 Std. Laufzeit",
+      "category": "haushalt",
+      "price": 29.99,
+      "priceBefore": 35.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/51E+JtNHTIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0066cf0f5a266496?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:54:49+02:00"
+    },
+    {
+      "id": 311221,
+      "name": "Calvin Klein Herren Jeans Hose Skinny Tide Jean High Waist, Blau (High Tide), 31W/34L",
+      "category": "mode",
+      "price": 19.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41fohDYduQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ba2aa8ebb4d6459?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T08:54:34+02:00"
+    },
     {
       "id": 311220,
       "name": "Nike FZ5593-002 Field General Herren Black/White-Gum Light Brown EU 37.5",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/65938e3238d69b97?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T07:39:14+02:00"
-    },
-    {
-      "id": 179654,
-      "name": "tonies Hörfigur für Toniebox, Book, Astrid Lindgren: Die schönsten Geschichten von Pippi Langstrumpf, Michel, Madita, UVM, Hörspiel für Kinder ab 5 Jahren, Spie",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 14.89,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41behaBx7cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/289e3b6ab92a4bf5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:38:49+02:00"
-    },
-    {
-      "id": 215410,
-      "name": "Huhn mit Pastinaken, Löwenzahn und Kamille 400g/getreidefrei",
-      "category": "sonstiges",
-      "price": 14.74,
-      "priceBefore": 40.0,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/4162usRBz3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5db71cb10630b20a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:38:39+02:00"
-    },
-    {
-      "id": 14147,
-      "name": "Hisense 75E7DS PRO Fernseher 75 Zoll, 4K UHD QLED, Smart TV, Hi-Concerto, 144Hz Game Mode, QLED Colour, Dolby Vision Atmos, Filmmaker, Audio, DTS Virtual, X, Fr",
-      "category": "elektronik",
-      "price": 613.33,
-      "priceBefore": 849.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41jfytRYR6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/68ccac2cffe6c6ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:38:09+02:00"
-    },
-    {
-      "id": 311104,
-      "name": "adidas Herren Tabela 23 Jersey Shirt, Team Light Blue/White, XS",
-      "category": "sonstiges",
-      "price": 19.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/216GGIGaxfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80efdf828f9f1245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:38:09+02:00"
-    },
-    {
-      "id": 311102,
-      "name": "District Front gr Relaxed r t ss",
-      "category": "mode",
-      "price": 27.96,
-      "priceBefore": 39.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31F+ELQ8+6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2475b9537a9f3beb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:35:09+02:00"
-    },
-    {
-      "id": 190487,
-      "name": "CHIVALZ 6L Luftbefeuchter Schlafzimmer, 26dB Leise, 50h Laufzeit, Weiß | Top-Fill Luftbefeuchter mit 360° Düse, Aroma Diffusor & Nachtlicht, für Schlafzimmer, 1",
-      "category": "werkzeug",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41xOf2Yxg2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa604bb8f92f1df2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T07:34:29+02:00"
     }
   ]
 }
