@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-27T09:52:20.947692+00:00",
+  "updated_at": "2026-12-27T09:54:23.932858+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 99885,
+      "name": "EASINE D90 Akku Nass Trockensauger Selbstreinigung Saugwischer | Wischsauger Kabellos, Leicht, Dual-Tank-Design, Smart-LED-Display mit Sprachausgabe, für Böden,",
+      "category": "haushalt",
+      "price": 149.0,
+      "priceBefore": 199.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31kKZg7NXLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb21a9c5353b8bf9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:09+02:00"
+    },
+    {
+      "id": 293951,
+      "name": "Calvin Klein Low Top",
+      "category": "mode",
+      "price": 28.18,
+      "priceBefore": 99.9,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/31MlQDZoNkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36abf98c9ef4dc59?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:04+02:00"
+    },
+    {
+      "id": 309338,
+      "name": "Gesichtsmaske 102 Stück, Tuchmasken Set mit 17 Typen, Geschenk für Frauen | Feuchtigkeitsspendende Gesichtsmasken mit 17 Frucht & Pflanzenextrakten, Geschenk fü",
+      "category": "drogerie",
+      "price": 17.09,
+      "priceBefore": 29.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51IpCTwHlAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:54:04+02:00"
+    },
+    {
+      "id": 387,
+      "name": "Oral-B iO Series 5 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Reise-Etui, Electric Toothbrush mit 5 Putzmodi für Zahnpflege",
+      "category": "drogerie",
+      "price": 134.31,
+      "priceBefore": 199.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51g5bukuxqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29f4c02605748ef3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:53:24+02:00"
+    },
+    {
+      "id": 269672,
+      "name": "Risiko - Das Strategiespiel, Brettspiel für die ganze Familie, spannendes Gesellschaftsspiel, für Kinder & Erwachsene, der Klassiker beim Spieleabend",
+      "category": "spielzeug",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/517T8gTdFuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75ddefe5f08adbab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:53:19+02:00"
+    },
+    {
+      "id": 311466,
+      "name": "SEA-Gull Herren-Armbanduhr mit Automatikwerk und Sekundenzeiger,819.97.6161 | Bauhaus-Uhr für Herren, 40 mm, Lederarmband, wasserdicht bis 50 m, Synthetisches S",
+      "category": "mode",
+      "price": 171.95,
+      "priceBefore": 238.0,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41S7nRgFVyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/565cb17305f0ed38?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:52:49+02:00"
+    },
+    {
+      "id": 4605,
+      "name": "Ultenic U20 Mopper Staubsauger mit Wischfunktion, 60KPa 60 Mins Akku Staubsauger Kabellos mit abnehmbarem Tank, 65cm Flexibles Biegegelenk, Anti-Tangle, 7 Schic",
+      "category": "elektronik",
+      "price": 129.99,
+      "priceBefore": 189.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41whGCE-f8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e5570de6b276bf5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:52:39+02:00"
+    },
     {
       "id": 311464,
       "name": "Givi – telaietto POSTERIORE Monorack Yamaha RM04 35,6 cm",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/051cb8826916c209?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T10:01:54+02:00"
-    },
-    {
-      "id": 199414,
-      "name": "Mattel Games UNO House Rules Kartenspiel, ab 7 Jahren, 2-10 Spieler | Neue Regeln erfinden mit Add-a-Rule- und Game Changer-Karten für Kinder, Teens und Spielea",
-      "category": "spielzeug",
-      "price": 5.34,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51QYzObkyRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/374ad15e15fcf183?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:01:34+02:00"
-    },
-    {
-      "id": 311350,
-      "name": "TN2420 TN-2420 Kompatibel für Brother MFC L2710DW Toner TN 2420 TN2410 | Kompatibel für MFC-L2710DW HL-L2350DW MFC-L2710DN HL-L2310D DCP-L2530DW MFC-L2750DW DCP",
-      "category": "elektronik",
-      "price": 25.03,
-      "priceBefore": 31.59,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/51++LnTF1yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aeddd5199889636e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:01:09+02:00"
-    },
-    {
-      "id": 100155,
-      "name": "Corsair K65 PRO Mini RGB 65% Optisch Mechanische Gaming Tastatur - Schwarz | QWERTZ DE, OPX Schalter, PBT Double-Shot Keycaps, iCUE Kompatibel, PC, PS5, PS4, Xb",
-      "category": "elektronik",
-      "price": 93.0,
-      "priceBefore": 149.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41skRePm+ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b41f81a53cc0cd4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:00:54+02:00"
-    },
-    {
-      "id": 191753,
-      "name": "Nivea HYALURON CELLular FILLER Anti-Age Augenpflege, 15 ml",
-      "category": "drogerie",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41GaIpJAzcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/257f14eaf675da91?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:00:49+02:00"
-    },
-    {
-      "id": 311347,
-      "name": "WLAN Verstärker, 300Mbit/s WLAN Repeater, 4 Antennen WiFi Range Extender WiFi Booster mit Repeater/Router/Access Point Modus",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 17.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/31GR7jAB3KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ca2c190621294eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T10:00:39+02:00"
-    },
-    {
-      "id": 311346,
-      "name": "ipuro FUNCTIONALS Lavender Raumduft 150ml - Beruhigender Lavendel Duft & Vanille Duft für entspannte Abende - Lufterfrischer für die Wohnung - Lavendel Öl zur S",
-      "category": "drogerie",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31bGBajlaML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5b94ce530725cec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:59:19+02:00"
-    },
-    {
-      "id": 310522,
-      "name": "GLETSCHEREIS kühlen und erfrischenden Geschmack, 200 g",
-      "category": "lebensmittel",
-      "price": 0.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/A1q2IH3oaLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9362bb69daa9d245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:59:19+02:00"
     }
   ]
 }
