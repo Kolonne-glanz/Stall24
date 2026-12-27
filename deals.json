@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T09:12:24.055638+00:00",
+  "updated_at": "2026-12-27T09:14:38.117142+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 268620,
+      "name": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose ergonomische RGB-Gaming-Maus - optischer 35K DPI Sensor (4-Wege-Scrollrad, 13 anpassbare ",
+      "category": "elektronik",
+      "price": 96.43,
+      "priceBefore": 179.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/41jBG39ApyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d81e4568714c3524?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:13:44+02:00"
+    },
+    {
+      "id": 311379,
+      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 3.000 U/min, AKC200NH, Nordic Home K",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 20.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31bz56q89dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/152db4ea16bb8631?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T10:12:54+02:00"
+    },
     {
       "id": 270955,
       "name": "Miracase für iPhone 17 Hülle mit Magsafe TOP MIL, Schwarz | [TOP Militärschutz & Magnetkraft] Stoßfest Kratzfest mit Samtiger Haptik Extrem Langlebig Handyhülle",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/09da70cad8011026?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T09:15:04+02:00"
-    },
-    {
-      "id": 193583,
-      "name": "adidas Unisex Kinder Hoops Classic J Shoes, FTWR White/Core Black/Team Victory Red, 38 EU",
-      "category": "mode",
-      "price": 21.11,
-      "priceBefore": 40.0,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/21BWTsR-C1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/adf307b4338f7d28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:14:24+02:00"
-    },
-    {
-      "id": 311120,
-      "name": "kodinsiivous 6 Paare Socken Damen Herren Tennissocken Sportsocken Leoparden | Streifen Baumwolle Socks 39-42 Tennis Sport Socken für Damen Frauen",
-      "category": "mode",
-      "price": 3.99,
-      "priceBefore": 6.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41i+gtqlzuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba0c635ecd1d720f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T09:14:19+02:00"
     }
   ]
 }
