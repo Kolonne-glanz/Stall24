@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T08:10:43.965699+00:00",
+  "updated_at": "2026-12-27T08:12:21.610210+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311256,
+      "name": "WINAVIN Schneeschieber,Schneeschaufel Groß mit Metallstiel,4 Teiliges Abnehmbares Ergonomische Design,Profi Eiskratzer für Winterdienst,Hof,Einfahrt & Gehweg",
+      "category": "garten",
+      "price": 24.99,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41r9IaXvRoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a063c378c2da044c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:12:14+02:00"
+    },
+    {
+      "id": 217870,
+      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:12:04+02:00"
+    },
+    {
+      "id": 311254,
+      "name": "Litherday Schlafanzug Herren Lang Baumwolle Winter Pyjama Set Langarm | Nachtwäsche Herren mit Langarm Oberteil und Karierter Schlafanzughose Hausanzug Sleepwea",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 30.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31FUoWwMs+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/98a84f0bcaf389a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:11:29+02:00"
+    },
+    {
+      "id": 311253,
+      "name": "Healthrelife Shiatsu Massagegerät Nackenmassagegerät (Beige) | Schulter Rücken mit Wärmefunktion, Massagegerät für Nacken, Rücken, Schulter, Beine, Füße",
+      "category": "drogerie",
+      "price": 59.0,
+      "priceBefore": 89.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/417Vf17ZXsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e15d353c5878cc6f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:11:14+02:00"
+    },
+    {
+      "id": 93917,
+      "name": "Snailax Fußmassagegerät mit Wärme und Vibration | Elektrisches Massagegerät mit Fernbedienung, ideal für die Fußmassage, Geschenk",
+      "category": "drogerie",
+      "price": 64.58,
+      "priceBefore": 89.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41JsMigR+RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d22e005818646d91?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T09:10:54+02:00"
+    },
     {
       "id": 311251,
       "name": "OCTOPATH TRAVELER [Switch 2]",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/1435d53c0ca89c34?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T08:04:59+02:00"
-    },
-    {
-      "id": 309816,
-      "name": "Helly Hansen Herren Milford Jacket, Marineblau, L",
-      "category": "sonstiges",
-      "price": 47.28,
-      "priceBefore": 91.4,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31dU7FIncSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e7633485cd44cb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:04:34+02:00"
-    },
-    {
-      "id": 292630,
-      "name": "Pokemon Gem Pack Vol. 7 Booster Display CHN - 18 Packs, 72 Holo-Karten | CBB7C, 18 chinesische Booster à 4 Holo-Karten, insgesamt 72 holografische Karten, Simpl",
-      "category": "spielzeug",
-      "price": 45.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/417E5xi5MNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d6e1fd0dc6378d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:04:34+02:00"
-    },
-    {
-      "id": 291335,
-      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
-      "category": "spielzeug",
-      "price": 33.89,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:04:04+02:00"
-    },
-    {
-      "id": 292488,
-      "name": "Pokémon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 115.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51IJPx8mbOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d4c4f44c795bdcb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:03:24+02:00"
-    },
-    {
-      "id": 300481,
-      "name": "Protect Shield Box passend für alle Pokemon 36 Booster Displays - Storage Box bietet eine sichere Lagerung der Produkte",
-      "category": "haushalt",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51NzDn9upcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ee041e2b66158fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T08:03:04+02:00"
     }
   ]
 }
