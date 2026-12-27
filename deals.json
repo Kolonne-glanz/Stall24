@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:56:41.376576+00:00",
+  "updated_at": "2026-12-27T01:58:20.802072+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 172129,
+      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
+      "category": "lebensmittel",
+      "price": 29.73,
+      "priceBefore": 47.84,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T02:58:14+02:00"
+    },
     {
       "id": 310958,
       "name": "VINATO Elektrischer Mini Zerkleinerer für Fleisch, Zwiebeln & Gemüse | Elektrischer Gemüse-Zerkleinerer, 200 W, 2 Klingen, 350 ml, Ein-Knopf-Bedienung, zerlegba",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/dddc1c2a80b03d47?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T00:20:49+02:00"
-    },
-    {
-      "id": 71354,
-      "name": "PUMA Herren Hose, Puma Black, L",
-      "category": "sonstiges",
-      "price": 24.3,
-      "priceBefore": 44.95,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31RCoB+I-WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe18a9d111545020?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T00:18:54+02:00"
     }
   ]
 }
