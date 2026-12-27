@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-27T20:38:24.095089+00:00",
+  "updated_at": "2026-12-27T20:40:50.985518+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312587,
+      "name": "TOCOL für iPhone 15 Pro Max für Panzerglas 6,7 Zoll, Einfache Montage | Blasenfrei Folie, 9H Stoßfest Kratzfest Displayschutz Glas, Anti-Fingerabdruck HD Klar S",
+      "category": "elektronik",
+      "price": 8.49,
+      "priceBefore": 12.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/51zCVzVvjGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2cf58a1e66d3dc0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:40:44+02:00"
+    },
+    {
+      "id": 241179,
+      "name": "adidas Herren Entrada 26 Sweatshirt, White/Black, L",
+      "category": "sonstiges",
+      "price": 30.49,
+      "priceBefore": 45.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/21jZA9DAvmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/457bf7f0ff0af582?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:39:09+02:00"
+    },
+    {
+      "id": 312585,
+      "name": "Beyblade X Clip & Rip Starter mit rechtsdrehendem Takara Tomy Angriffs-Typ Kreisel, Battle-Kreisel Spielzeug, ab 8 Jahren",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51f0bOJ8lGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7da26ea669fd9f5b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T21:38:29+02:00"
+    },
     {
       "id": 12139,
       "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/168ef436385f75d1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T20:20:59+02:00"
-    },
-    {
-      "id": 312466,
-      "name": "GRIME 2 - Definitive Edition PS5",
-      "category": "medien",
-      "price": 30.76,
-      "priceBefore": 39.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41HHhh32XCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07be975184ae8b54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:20:59+02:00"
-    },
-    {
-      "id": 191986,
-      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr mit Alexa/Telefonfunktion | 120+ Sportmodi Fitness Tracker mit Herzfrequenz/Schlafmonitor/Schrittzähler/Stress, IP6",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51uhcb7rq8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d28b8cdb995b127?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:20:29+02:00"
-    },
-    {
-      "id": 145903,
-      "name": "LEGO Creator 3in1 Graue Katze 31163 | Spielzeug ab 8 Jahren für Mädchen und Jungen, Tierfigur umbaubar in Taube oder Hund, kreatives Geburtstagsgeschenk, 407 Te",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/518+b1oJW4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ca26a31fa8f71af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T20:20:29+02:00"
     }
   ]
 }
