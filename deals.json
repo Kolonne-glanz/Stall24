@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T15:01:00.480773+00:00",
+  "updated_at": "2026-12-27T15:02:24.049375+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 238660,
+      "name": "Mattel Brick Shop Masters of the Universe Battle of Castle Grayskull | Bauset, 867 Teile & 16 Figuren, He-Man, Skeletor, Sammler & Jugendliche 13+, JMB32",
+      "category": "spielzeug",
+      "price": 20.79,
+      "priceBefore": 32.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51vZLmsEGPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/795a6f663e5462e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:02:24+02:00"
+    },
+    {
+      "id": 28811,
+      "name": "LTB Jeans Damen Molly Jeans, Dia Wash, 34W / 36L",
+      "category": "mode",
+      "price": 27.77,
+      "priceBefore": 69.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31waEbkKzhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00ddb300f1be1951?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:01:49+02:00"
+    },
+    {
+      "id": 310596,
+      "name": "Chicco Eco+ Laufrad - Green Hopper, Fahrrad für Kinder von 18 Monaten bis 3 Jahren (bis zu 25 kg), Laufrad ohne Pedale, Ergonomischer Lenker und Sattel, Anti-Pa",
+      "category": "spielzeug",
+      "price": 20.2,
+      "priceBefore": 35.5,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41LJdt7lrEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3dbd768d56745ca8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:01:44+02:00"
+    },
+    {
+      "id": 143978,
+      "name": "ARTDECO Perfect Teint Foundation | Langanhaltende, Flüssige, Ölfreie Foundation mit Natürlich Mattem Finish, 20 ml",
+      "category": "drogerie",
+      "price": 11.02,
+      "priceBefore": 21.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31zmoj-U0QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T16:01:34+02:00"
+    },
     {
       "id": 290642,
       "name": "BOSS Tempesto",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/dcd4cd1eedfd20e6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T15:03:14+02:00"
-    },
-    {
-      "id": 253976,
-      "name": "Stanley 1913 Aerolight Transit Thermobecher 0.6L - Hält 6 Stunden Heiß - Spülmaschinenfest - Kaffeebecher To Go Auslaufsicher - Kompatibel Mit Gängigen Pkw-Getr",
-      "category": "sonstiges",
-      "price": 22.0,
-      "priceBefore": 44.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/21tRZraPGAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/936cc7107c716d99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:03:09+02:00"
-    },
-    {
-      "id": 311872,
-      "name": "Winterschuhe Kinder für Jungen und Mädchen Rutschfest Wanderschuhe Kinder | Komfortable warme Outdoor-Kinderschuhe, ideal für die Schule, Wandertouren und Outdo",
-      "category": "mode",
-      "price": 29.98,
-      "priceBefore": 59.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41GzWycl1vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e781ad34d2a47c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:02:29+02:00"
-    },
-    {
-      "id": 311171,
-      "name": "AFERIY P010 800 W Solargenerator mit 100 W Solarpanel, 512 Wh LiFePO4-Akku | 1,5 Std. Schnellladung, Tragbare Powerstation mit USV < 10 ms, 8 Ausgängen, BMS, fü",
-      "category": "werkzeug",
-      "price": 390.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51dH6QwyJkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d26a21d39aacf86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:02:29+02:00"
-    },
-    {
-      "id": 167799,
-      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
-      "category": "lebensmittel",
-      "price": 14.99,
-      "priceBefore": 26.75,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T15:02:19+02:00"
     }
   ]
 }
