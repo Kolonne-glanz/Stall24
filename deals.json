@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T11:40:39.640310+00:00",
+  "updated_at": "2026-12-27T11:42:21.278161+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311675,
+      "name": "THOMAS SABO Damen Charm-Anhänger Hase Charm Club 925 Sterling Silber 0819-007-12",
+      "category": "mode",
+      "price": 53.1,
+      "priceBefore": 59.0,
+      "discount": 10,
+      "image": "https://m.media-amazon.com/images/I/41VJTF6W6DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38fc8144fb718ef6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T12:40:54+02:00"
+    },
     {
       "id": 301999,
       "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/de4f4bfba2ceebdb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T11:36:39+02:00"
-    },
-    {
-      "id": 143978,
-      "name": "ARTDECO Perfect Teint Foundation | Langanhaltende, Flüssige, Ölfreie Foundation mit Natürlich Mattem Finish, 20 ml",
-      "category": "drogerie",
-      "price": 11.12,
-      "priceBefore": 21.95,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31zmoj-U0QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/adb73599e47b259f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T11:34:39+02:00"
     }
   ]
 }
