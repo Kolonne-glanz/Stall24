@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-27T19:08:23.467656+00:00",
+  "updated_at": "2026-12-27T19:10:37.028416+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 286409,
+      "name": "Tommy Hilfiger Damen Handtasche Daily Crossover Verstellbarer Tragegurt, Blau (Space Blue), Einheitsgröße",
+      "category": "mode",
+      "price": 45.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41lZze8zZOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83d395f131e3c8e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:10:34+02:00"
+    },
+    {
+      "id": 312452,
+      "name": "Schiesser Herren 2PACK Long-Shorts - 95/5 Multipacks",
+      "category": "mode",
+      "price": 11.63,
+      "priceBefore": 16.9,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31D8ZXWJvCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3abb6c32c4aceca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:09:29+02:00"
+    },
+    {
+      "id": 312451,
+      "name": "Nike W Nike Structure 26 Running Shoes",
+      "category": "mode",
+      "price": 54.86,
+      "priceBefore": 139.99,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/41pMYZMxWzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f53d19ad81516fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:08:54+02:00"
+    },
+    {
+      "id": 301253,
+      "name": "Marc Jacobs THE Snapshot Bag",
+      "category": "mode",
+      "price": 182.22,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31iVYlrlaiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e589feb766b88a70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-27T20:08:44+02:00"
+    },
     {
       "id": 312449,
       "name": "Apple MFi Zertifiziert Dünne Geldbörsen-Tracker-Karte (nur iOS), Kompatibel mit Apple Find My, Unterstützt Kabelloses Laden, bis zu 10 Jahr Akkulaufzeit, für Wa",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/f704bd2ca02fae1f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T19:08:29+02:00"
-    },
-    {
-      "id": 42382,
-      "name": "Rockstar Energy Drink Mocktail Piña Colada Zero Sugar, 12x330ml – 0,0% | Rockstar Mocktail Piña Colada Zero Sugar als alkoholfreier Mocktail für Partys. Verpack",
-      "category": "lebensmittel",
-      "price": 9.7,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51nqPwsHR7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf2b972b448d0fd0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:08:19+02:00"
-    },
-    {
-      "id": 312332,
-      "name": "Salewa PUEZ ALTAVIA PL HD JKT M, M, faded green",
-      "category": "sonstiges",
-      "price": 87.0,
-      "priceBefore": 120.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41EkIUcmDRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e846b505eb6aed6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:49+02:00"
-    },
-    {
-      "id": 148332,
-      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
-      "category": "sonstiges",
-      "price": 35.99,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:39+02:00"
-    },
-    {
-      "id": 312330,
-      "name": "Philips Rasierer i9000 Prestige, Nass- und Trockenrasierer für Herren mit integriertem Trimmer, dunkelgrau, Drucksensor, Reinigungsstation, Ladestation und Reis",
-      "category": "drogerie",
-      "price": 229.99,
-      "priceBefore": 329.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41VkpwMR-UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c148b02a76555d06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T19:07:19+02:00"
     }
   ]
 }
