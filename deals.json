@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:38:23.212615+00:00",
+  "updated_at": "2026-12-28T04:40:35.470833+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 293447,
+      "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
+      "category": "werkzeug",
+      "price": 14.74,
+      "priceBefore": 29.9,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1df5e4a473cbe9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:38:39+02:00"
+    },
     {
       "id": 313117,
       "name": "Tommy Jeans Herren Windbreaker Jacke Chicago Packable mit Kapuze, Grau (Washed Black), S",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f8d7f621203d6b92?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:53:44+02:00"
-    },
-    {
-      "id": 301507,
-      "name": "MAGCOMSEN Sweatshirt Herren Thermo Pullover Winter Fleecepullover Rundhals | Langarm Sweatshirt, dünnes Fleecefutter, Warmer Arbeitspullover für Freizeit, Allta",
-      "category": "mode",
-      "price": 14.98,
-      "priceBefore": 40.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/31LGn9ooOBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b503e853be7703e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:53:14+02:00"
     }
   ]
 }
