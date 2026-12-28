@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T21:48:24.174292+00:00",
+  "updated_at": "2026-12-28T21:50:42.356496+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 158197,
+      "name": "AXEVMEN Thermo Winterhandschuhe Herren Damen,Touchscreen | wasserdichte Warme Fahrradhandschuhe, Plüschfutter, Winddicht & rutschfest für SKI, Outdoor, Laufen W",
+      "category": "sonstiges",
+      "price": 7.99,
+      "priceBefore": 17.99,
+      "discount": 56,
+      "coupon": "KSX3BKIZ",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41evQpW8miL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7d40a5e3c32005d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:50:39+02:00"
+    },
+    {
+      "id": 73553,
+      "name": "Wassermarmorierungsfarbe für Kinder – Bastelsets für Mädchen und Jungen | Ideale Geschenke für Kinder, Geschenkideen für Mädchen im Alter von 6 7 8 9 10 11 ",
+      "category": "werkzeug",
+      "price": 6.87,
+      "priceBefore": 14.99,
+      "discount": 54,
+      "coupon": "TICMA1WP",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/519Md7bK6-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d38e7d7973f9183d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:50:24+02:00"
+    },
+    {
+      "id": 17761,
+      "name": "Elgato Wave Mic Arm Low Profile Weiß, Mikrofon-Boomarm | Sitzt unterhalb der Schulterlinie, 360°-Drehung, magnetische Kabelkanäle, Vollmetall, voll einstellbar",
+      "category": "elektronik",
+      "price": 69.99,
+      "priceBefore": 99.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21mPXSB5jKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f07207c8e0f7d210?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:50:04+02:00"
+    },
+    {
+      "id": 305721,
+      "name": "Fiskars X-Series X28 Spaltaxt mit M-Klinge, Länge 71 cm, 1,84 kg | Für Holzscheite mit 20-30 cm Durchmesser, Doppelt gehärtete Stahlklinge/FiberComp-Stiel, Schw",
+      "category": "garten",
+      "price": 61.99,
+      "priceBefore": 90.14,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41WieZNKrUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d55fc73f3ee383a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:49:14+02:00"
+    },
     {
       "id": 315397,
       "name": "NAME IT Jungen Nmmryan Slim SWE 2472-th Noos Jeanshose, Dark Blue Denim, 98 EU",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/dbcceba56d6058b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:50:54+02:00"
-    },
-    {
-      "id": 315145,
-      "name": "bella 4 Scheiben Toaster mit Automatischer Abschaltung, Extra Breite Schlitze und Abnehmbare Krümelschublade Sowie Abbruch, Auftau- und Aufwärmfunktion, Edelsta",
-      "category": "haushalt",
-      "price": 22.99,
-      "priceBefore": 34.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41WBvr6hRlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85ae11dbc4529e9c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:50:29+02:00"
-    },
-    {
-      "id": 315144,
-      "name": "WOLFANG Überwachungskamera Innen 2K, WLAN Kamera Innen mit 360° PTZ, Auto-Tracking & Nachtsicht, Hundekamera mit 2-Wege-Audio, Kompatibel mit Alexa & Google Hom",
-      "category": "werkzeug",
-      "price": 59.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rZL76DEEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82fe2c4c6a566c9e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:50:24+02:00"
-    },
-    {
-      "id": 210143,
-      "name": "Mattel Disney Princess Ultimate Princess 13er-Set Modepuppen | 13 bewegliche Modepuppen mit glitzernder Kleidung und Zubehör, inspiriert von Disney-Filmen, JFC4",
-      "category": "spielzeug",
-      "price": 115.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41AlWfHXE5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/db1fe6312f41dc73?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:48:49+02:00"
-    },
-    {
-      "id": 306890,
-      "name": "Philips Sonicare 4100 – elektrische Sonicare Zahnbürste für Erwachsene mit 1 x Philips W2 Optimal White Bürstenkopf in Schwarz, schlankem Reiseetui und USB-Lade",
-      "category": "drogerie",
-      "price": 41.0,
-      "priceBefore": 49.99,
-      "discount": 18,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RZ2VtAUpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b4c48b6da0d3292?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:48:04+02:00"
     }
   ]
 }
