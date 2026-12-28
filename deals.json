@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-28T08:12:26.313762+00:00",
+  "updated_at": "2026-12-28T08:14:33.997322+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 264033,
+      "name": "ECtury Weihnachtsgeschenke für Kinder, Glitzerstifte, Geschenke für Mädchen | 12 Filzstifte Outline Zauberstifte, Basteln Mädchen, Geschenk Mädchen 4-12 Jahre, ",
+      "category": "haushalt",
+      "price": 6.95,
+      "priceBefore": 10.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/61jlOJzcUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09da70cad8011026?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:14:29+02:00"
+    },
+    {
+      "id": 281398,
+      "name": "TOM TAILOR Jungen Relaxed Fit Jeans",
+      "category": "mode",
+      "price": 19.69,
+      "priceBefore": 29.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31l3o0ff5ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5dfbdc8cf4bb2da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:14:24+02:00"
+    },
+    {
+      "id": 313496,
+      "name": "Lolalet 18 Slots 3 Ebenen Sonnenbrillen Aufbewahrung Sunglasses Organizer | Brillenkoffer mit transparentem Glasdeckel Display für mehrerer Brillen",
+      "category": "haushalt",
+      "price": 31.19,
+      "priceBefore": 38.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31er77MAEcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a4ede8ca9131e71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:59+02:00"
+    },
+    {
+      "id": 313495,
+      "name": "Anker Zolo 70W USB C Ladegerät, 4-Port-Netzteil mit ultraschnellen 70W | Schnell, kompakt & stabil, für iPhone 18/17/16/15 Serie, MacBook Air, iPad, Pixel, ohne",
+      "category": "elektronik",
+      "price": 38.99,
+      "priceBefore": 49.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/317mYTAy3VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9b98b3b9102a4fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:44+02:00"
+    },
+    {
+      "id": 313494,
+      "name": "PHIXERO P500 SSD 256GB 2,5 Zoll SATA III Interne Solid State Drive für PC Laptop, Bis zu 550 MB/s, 3D NAND Flash, Schneller Systemstart",
+      "category": "elektronik",
+      "price": 31.34,
+      "priceBefore": 39.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41vnlc0OU1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f697a76f0049c5b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:29+02:00"
+    },
+    {
+      "id": 313493,
+      "name": "Superfit Baby Mädchen GROOVY warm gefütterte Gore-Tex Stiefel, LILA/PINK 8500",
+      "category": "mode",
+      "price": 40.45,
+      "priceBefore": 99.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31y8PvPRc-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7b4822f04401336?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:14+02:00"
+    },
+    {
+      "id": 313492,
+      "name": "SUNNYFEEL Bollerwagen Faltbar 350L,Strandwagen mit Breite Reifen Bremsen | Extra Breite Transportwagen 250kg,Handwagen Strand mit 18x10 cm All-Terrain-Räder,für",
+      "category": "elektronik",
+      "price": 79.99,
+      "priceBefore": 104.49,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/51JeDpvBOpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/20db11144251b5e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:14+02:00"
+    },
+    {
+      "id": 313491,
+      "name": "HexClad Brotmesser 20 cm – japanische Damastklinge, Full Tang | Rostfreier Damaststahl, Full-Tang-Konstruktion, Griff aus Pakkaholz, extra scharf für Brot & Geb",
+      "category": "haushalt",
+      "price": 119.0,
+      "priceBefore": 149.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31QV8WopRKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ac2132a10b51d06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:13:04+02:00"
+    },
     {
       "id": 313490,
       "name": "ERGOMAKER Höhenverstellbarer Schreibtisch Gestell Elektrisch Weiß | Memory-Funktion & LED-Höhenanzeige,2-Fach-Teleskop 73cm-118cm,Tischgestell für Study Table G",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/b2d37b1ef881f629?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:29:14+02:00"
-    },
-    {
-      "id": 312141,
-      "name": "Kitsure Spielzeug-Organizer mit Metallrahmen, 6 Regalböden & 16 Boxen | Spielzeug nach Größe sortieren, Ordnung schaffen, für Kinderzimmer, Spielzimmer & Babyzi",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51kO4Ei519L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e4bbeb229226225?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:28:39+02:00"
-    },
-    {
-      "id": 313377,
-      "name": "Frameo WLAN Digitaler Bilderrahmen 10,1 Zoll, HD 1280 * 800 IPS Touchscreen Elektronischer FotoRahmen mit 32GB Speicher, Auto Drehung, Einfache Weitergabe von F",
-      "category": "elektronik",
-      "price": 64.56,
-      "priceBefore": 109.98,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/51hy21ZTWAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4b82c9214841103?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:28:34+02:00"
-    },
-    {
-      "id": 506,
-      "name": "Ring Akku-Videotürklingel Plus 1536p (Battery Video Doorbell Plus) | Kopf-bis-Fuß-Aufnahme, Selbstinstallation in 5 Minuten, Schnellwechsel-Akkupack, Privatsphä",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 149.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41pbVw2UmWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9aa0ad4abc3071a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:28:29+02:00"
-    },
-    {
-      "id": 287069,
-      "name": "Mugler Starlicious Eau Gourmande Spray für Damen Pistachio Praline | Pistazien- und Karamellakkord, Patschuli; fruchtig-holzig, warm und cremig, inspiriert von ",
-      "category": "drogerie",
-      "price": 23.28,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31NCTzu-n+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/30007f467623b5de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:27:49+02:00"
-    },
-    {
-      "id": 313374,
-      "name": "TUUHAW Tennissocken Herren 39-42 Sportsocken Herren 39-42 Weiß Wandersocken | Frotteesocken, Laufsocken mit Gepolstert, Lange Baumwollsocken, Atmungsaktive Netz",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 39.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/41Ueu9OUGcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ca121f8c1ae3b0f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:27:14+02:00"
-    },
-    {
-      "id": 189902,
-      "name": "ECOVACS T90S PRO Omni Black Care kit Saugroboter mit Wischfunktion 40.000Pa | OZMO Roller 3.0 Selbstreinigender, Blast, TruEdge 3.0 Kantenreinigung, ZeroTangle ",
-      "category": "haushalt",
-      "price": 498.99,
-      "priceBefore": 799.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41bE6VU8teL._SL500_.jpg",
-      "url": "https://s.pirat.deals/603ced0508c2c29d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:26:19+02:00"
-    },
-    {
-      "id": 313372,
-      "name": "Clevich LED Badspiegel mit Beleuchtung 120x60 cm, Rechteckiger Wandspiegel | Gehärtetes Sicherheitsglas, Touch dimmbar, 3 Lichtfarben Beschlagfrei, Memory-Funkt",
-      "category": "haushalt",
-      "price": 120.0,
-      "priceBefore": 162.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41oDHAPiucL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc807b48182837a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:26:19+02:00"
-    },
-    {
-      "id": 300785,
-      "name": "LACOR Eisen Pfanne, Gusseisen, Grau, 28 cm 63628 | PFOA-freie Antihaftbeschichtung; optimale Wärmeverteilung für gleichmäßiges und müheloses Kochen ohne Anhafte",
-      "category": "haushalt",
-      "price": 12.62,
-      "priceBefore": 22.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31sbRCoNOXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c24374b35142b0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:25:34+02:00"
     }
   ]
 }
