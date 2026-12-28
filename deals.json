@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:46:32.942260+00:00",
+  "updated_at": "2026-12-28T15:48:27.640124+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 224696,
+      "name": "Fisher-Price Soothe ‘n Snuggle Otter, Pink | Plüsch-Babyspielzeug, Atmungsbewegung und Lichter, tragbares Geräuschgerät, für Neugeborene ab 0+ Monaten",
+      "category": "spielzeug",
+      "price": 23.07,
+      "priceBefore": 29.99,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Pm6vCJ8jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/794f0a7d8795672c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:48:19+02:00"
+    },
     {
       "id": 314795,
       "name": "Jorontario Jacket Sn",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/83411be82da3fc09?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:05:29+02:00"
-    },
-    {
-      "id": 261242,
-      "name": "Kosmos Catan - Das Spiel Kompakt, Siedler von Catan als Reisespiel | Ideal für unterwegs, im praktischen Koffer, für 2-4 Personen ab 10 Jahren mit 2-Spieler-Var",
-      "category": "spielzeug",
-      "price": 22.99,
-      "priceBefore": 29.99,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411v2p2hJ5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6638487b2a07edb5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:05:24+02:00"
     }
   ]
 }
