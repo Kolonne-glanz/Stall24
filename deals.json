@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T20:28:23.260353+00:00",
+  "updated_at": "2026-12-28T20:30:55.601063+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293242,
+      "name": "CYBEX Gold Kindersitz Pallas G3 i-Size Plus, Stone Grey | Ab ca. 15 Monate bis ca. 12 Jahre, 76 bis 150 cm, ca. 9 bis 50 kg, neigungsverstellbare Kopfstütze, in",
+      "category": "baby",
+      "price": 195.0,
+      "priceBefore": 289.95,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pSjhXYNkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b66cdfa1e5d42c6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:30:44+02:00"
+    },
+    {
+      "id": 314147,
+      "name": "Uniexcosm Strickkleid Damen Winter Rollkragen Strickpullover Hellgrau M | Weicher Strick Rundhals Lang für Winter Büro Freizeit und gepflegte Alltagslooks",
+      "category": "mode",
+      "price": 18.04,
+      "priceBefore": 38.99,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31PDYm1ZRGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93f344fed41c7cbd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:30:04+02:00"
+    },
+    {
+      "id": 307770,
+      "name": "Calvin Klein Herren Runner Sneaker Retro Lace Up Pinch zum Schnüren, Braun (Bordeaux/Oyster/White/Desert Taupe), 45",
+      "category": "mode",
+      "price": 28.33,
+      "priceBefore": 34.98,
+      "discount": 19,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31EOh6PWUgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/69dd27bab7be3b59?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:29:34+02:00"
+    },
+    {
+      "id": 201048,
+      "name": "Tommy Hilfiger Damen Gürtel New Danny Belt Ledergürtel, Schwarz (Masters Black), 85 cm",
+      "category": "mode",
+      "price": 27.8,
+      "priceBefore": 49.9,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41E2Kb0HrqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22cca6526f80e112?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:29:19+02:00"
+    },
     {
       "id": 312627,
       "name": "Meta Glasses, Fury AI Glasses, Schwarz, Gläser: Braun mit Farbverlauf | Quadratisch, 12-MP-Kamera, Video in 3K, 6 Mikrofone, Unisex, Standard, anpassbar, Brille",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/81fdc946685d1a71?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:00:04+02:00"
-    },
-    {
-      "id": 235996,
-      "name": "TOMEEK Winterjacke Herren Winter Parka Warm Fleecejacke Winddicht Outdoorjacke Mantel Lang Gefüttert Steppjacke mit Abnehmbar Kapuze und Taschen Winterparka(Sch",
-      "category": "mode",
-      "price": 44.98,
-      "priceBefore": 69.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BMXKYRTpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/348bf35eb2ab33eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:59:24+02:00"
-    },
-    {
-      "id": 52199,
-      "name": "Dino Schlüpf-Ei für Kinder - 6er Pack Dinosaurier Spielzeug ab 3 jahre | Geburtstags und Ostern Geschenke für Mädchen und Jungen, Montessori Spielzeug, Mädcheng",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 16.99,
-      "discount": 53,
-      "coupon": "EZ3VRBFH",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51QiBiuxQcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/376da05c9b61d57b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:58:34+02:00"
-    },
-    {
-      "id": 150040,
-      "name": "UGREEN FineTrack G Tracker für Android (nur Android) mit USB C Aufladen | 4 Pack, Tracker Android für Gepäck/Koffer, Schlüsselfinder kompatibel mit Pixel 10/Gal",
-      "category": "elektronik",
-      "price": 25.99,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RNuZWv3BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5dbb3e7ddb89f1c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:57:54+02:00"
-    },
-    {
-      "id": 261790,
-      "name": "2027 Mini Beamer 4K-Unterstützung, integrierten Apps & Lautsprechern, Auto Keystone, Schnellfokus, 270°-Drehung, Tragbarer Projektor Unterstützung für Omnidirek",
-      "category": "elektronik",
-      "price": 56.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/5119gLZ8MvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/205d4c788ddcc535?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:57:49+02:00"
     }
   ]
 }
