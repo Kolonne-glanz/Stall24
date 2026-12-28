@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T07:46:24.528120+00:00",
+  "updated_at": "2026-12-28T07:48:22.144762+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 144854,
+      "name": "VACTechPro Akku Staubsauger kabellos F02 mit 35KPa Saugkraft | Kabelloser Staubsauger mit abnehmbarem Akku,bis zu 35min Laufzeit,6 in 1 Akkustaubsauger Tierhaar",
+      "category": "haushalt",
+      "price": 82.24,
+      "priceBefore": 139.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41+XWn82EgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa976d7e39b1fa00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:48:04+02:00"
+    },
+    {
+      "id": 195002,
+      "name": "Baollansa Wasserhahn Küche,vorfenster küchenarmatur klappbar，Hochdruck Kitchen Faucet 360°Drehbar Edelstahl Spültischarmatur Küchenspüle Armatur mit Brause Arma",
+      "category": "werkzeug",
+      "price": 35.14,
+      "priceBefore": 59.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31yxx+FNDKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/104a4b63f7bee262?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:47:24+02:00"
+    },
+    {
+      "id": 272829,
+      "name": "ROMMELSBACHER Raclette Grill RCC 1500 für 8 Personen, Parkdeck, 1500 W | 8 Pfännchen | Xylan Plus Antihaftbeschichtung | abnehmbare Grillplatte | stufenlose Tem",
+      "category": "haushalt",
+      "price": 125.0,
+      "priceBefore": 189.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41D0OHQQNvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9e46c768ed91f9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:47:24+02:00"
+    },
+    {
+      "id": 313427,
+      "name": "Pommes Körbchen Lebensmittelkörbe, 6 Stück Wiederverwendbar Oval Plastik Servierplatte Snackteller, für Pommes Frites Garnelen Zwiebelringen Obst Party Picknick",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 11.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51MvGFXb2bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13caa8de477f69d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:46:34+02:00"
+    },
+    {
+      "id": 313428,
+      "name": "Yuwnd 30 Pcs Silvester Glücksbringer Set, Kleine Glücksbringer Marienkäfer neujahr Klein für Neujahr Weihnachtsgeschenke",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51-UJWO5I2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed1989032ab4b1d2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:46:34+02:00"
+    },
     {
       "id": 93,
       "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
@@ -1370,66 +1430,6 @@
       "url": "https://s.pirat.deals/3d02fdc540efb0df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:00:14+02:00"
-    },
-    {
-      "id": 313311,
-      "name": "Damen XXL-Schal mit Leopardenmuster Oversized Deckenschal ﻿ ﻿ | Kuschelig warmer, dreifarbiger Poncho Schal für Herbst und Winter",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 15.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/41JZFfAecIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d15895729e96fdbd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:00:09+02:00"
-    },
-    {
-      "id": 313310,
-      "name": "TAYSHILEY Smartwatch Herren 1,4 Zoll AMOLED Display Sport Fitness Tracker Annehmen & Tätigen Anrufe, Herzfrequenz Schlafmonitor IP67 Wasserdicht Smartwatch für ",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 29.98,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/51QR6471bRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/05b833ad8cc7fca6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:58:54+02:00"
-    },
-    {
-      "id": 48900,
-      "name": "Logitech Brio 4K Webcam für PC & Streaming - Graphit | 4k Webcam für Mac, Autofocus, 5-Fach-Digitalzoom, Dual-Mikrofone mit Geräuschunterdrückung, Laptop Kamera",
-      "category": "elektronik",
-      "price": 108.2,
-      "priceBefore": 169.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/21JK5gzEnYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dc6471cbf57ff28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:58:34+02:00"
-    },
-    {
-      "id": 254637,
-      "name": "HOMRELEXA Matratze 90x200, Taschenfederkernmatratze mit 26 cm Höhe, H3 | Gel Memory Schaumstoff, 7-Zonen Orthopädische Matratze, Atmungsaktiv, Druckentlastend, ",
-      "category": "elektronik",
-      "price": 95.99,
-      "priceBefore": 179.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41qGKEJ4WoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13f4b17c36eb1dbb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:57:49+02:00"
-    },
-    {
-      "id": 313307,
-      "name": "NEXT Jungen Standard Schul-Poloshirts aus Baumwolle 98-176 | Weiß, 116, Echt cool, Echt bequem, Leger geschnitten, Haben einen Kragen, Polokragen, Kurzarm, Masc",
-      "category": "mode",
-      "price": 8.0,
-      "priceBefore": 27.0,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/21THkndaHTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/01ac153bbff6e93c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:57:04+02:00"
     }
   ]
 }
