@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T17:14:24.593959+00:00",
+  "updated_at": "2026-12-28T17:16:24.761865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314951,
+      "name": "Poolabdeckung Gewichte Wassersack, 12 Stück Pool Beschwerungssack, Pool-Wasserbeutel, Winter Pool Abdeckplane Beschwerungssack, Pool Wandtaschen, Schwimmbadabde",
+      "category": "garten",
+      "price": 3.99,
+      "priceBefore": 18.99,
+      "discount": 79,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41W9fkboh8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2b2a4d85f6263b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:15:54+02:00"
+    },
+    {
+      "id": 291655,
+      "name": "Wolf RS-EN lose Aktions-Gartenschere",
+      "category": "garten",
+      "price": 8.51,
+      "priceBefore": 12.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31GQRKL3F2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d8ba380143fbf93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:15:54+02:00"
+    },
+    {
+      "id": 98093,
+      "name": "LG 27LX6TDGA TV (27 Zoll) Lifestyle TV StanbyME 2 (QHD Touchscreen, 60Hz, Integrierter Akku, Streaming Apps) Beigefarben",
+      "category": "elektronik",
+      "price": 641.76,
+      "priceBefore": 838.16,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315JZ14uSfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11b8f0cb3b8d1843?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:14:54+02:00"
+    },
     {
       "id": 118732,
       "name": "BOSS The Scent Eau de Parfum Intense for Him 100 ml | Ambriert-fruchtiger Duft mit Maninka-Frucht und Amber, reichhaltiges, anziehendes, lang anhaltendes Eau de",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/1ee26f84ec9fbe77?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:09:09+02:00"
-    },
-    {
-      "id": 314700,
-      "name": "Ewige Rose im Glas mit LED Licht, Konservierte Blume Geschenke für Frauen | Ewige Blumen in Glaskuppel mit Massivholzsockel Rose Blume Geschenke für Frauen, Mam",
-      "category": "haushalt",
-      "price": 8.16,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Jb3M8iFaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e36cc542205907c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:09:04+02:00"
-    },
-    {
-      "id": 299690,
-      "name": "WGOE 5.0 Verbesserter Heizlüfter Energiesparend, Elektrische Heizung, 1800W | 90% höhere Heizleistung–Branchenführer, 2s Sofortheizung & geräuscharm, Heizlüfter",
-      "category": "werkzeug",
-      "price": 14.98,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41TvKC-QAZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a607945ad874e2f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:08:19+02:00"
-    },
-    {
-      "id": 314698,
-      "name": "VERO MODA Vmfrida 3/4 Regular Blazer Noos | Blazer",
-      "category": "mode",
-      "price": 31.99,
-      "priceBefore": 49.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/311OTNTHc4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8990ad815ec5b9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:07:54+02:00"
     }
   ]
 }
