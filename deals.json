@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T09:36:25.101834+00:00",
+  "updated_at": "2026-12-28T09:38:23.810297+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 264033,
+      "name": "ECtury Weihnachtsgeschenke für Kinder, Glitzerstifte, Geschenke für Mädchen | 12 Filzstifte Outline Zauberstifte, Basteln Mädchen, Geschenk Mädchen 4-12 Jahre, ",
+      "category": "haushalt",
+      "price": 6.95,
+      "priceBefore": 10.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/61jlOJzcUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09da70cad8011026?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:38:24+02:00"
+    },
+    {
+      "id": 313765,
+      "name": "PUMA Unisex teamADDITIONS Cap, Black | Bequemer Sitz auf dem Platz, schmale Passform, Klettverschluss zum Anpassen und Schirm mit Kontrastdetail",
+      "category": "sonstiges",
+      "price": 7.0,
+      "priceBefore": 17.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/3108H8GKAIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b21f64419ccd6bd2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:37:34+02:00"
+    },
+    {
+      "id": 275523,
+      "name": "Schott NYC Unisex Utah2 Jacke, Anthracite, S",
+      "category": "mode",
+      "price": 59.95,
+      "priceBefore": 137.9,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/41BSiukIwEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26fb7642e287b9ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:37:34+02:00"
+    },
+    {
+      "id": 313766,
+      "name": "NIKE Therma-FIT Park Jacket",
+      "category": "sonstiges",
+      "price": 42.0,
+      "priceBefore": 84.9,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/313taMW-K2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f992e021b0d5448d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:37:34+02:00"
+    },
+    {
+      "id": 313768,
+      "name": "Lubluelu Nasssauger Polsterreiniger Gerät 600 W 22 kPa Waschsauger Perlweiß | Tragbares Reinigungsgerät mit großem Wassertank, Selbstreinigungsfunktion und lang",
+      "category": "haushalt",
+      "price": 64.99,
+      "priceBefore": 99.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41kI4k+jdyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/31690f5189b7c78f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:37:34+02:00"
+    },
+    {
+      "id": 160711,
+      "name": "One for All Sony TV Fernbedienung - Funktioniert mit Allen Sony TV/Smart TV - die ideale TV-Ersatzfernbedienung - URC4912",
+      "category": "elektronik",
+      "price": 14.75,
+      "priceBefore": 21.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31dt-sj2r+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe94d9905a14bee5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:36:39+02:00"
+    },
     {
       "id": 313763,
       "name": "adidas Unisex Kinder Tiro 26 League Presentation Kids Coat, team navy blue 2/white, 15-16 Years",
@@ -1358,78 +1430,6 @@
       "url": "https://s.pirat.deals/84bd84cc29140b63?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:57:09+02:00"
-    },
-    {
-      "id": 30341,
-      "name": "HUGO Brody",
-      "category": "mode",
-      "price": 26.37,
-      "priceBefore": 99.95,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/3151PDFxcFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c6ab04a2bb41e59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:56:49+02:00"
-    },
-    {
-      "id": 313648,
-      "name": "Nike NKG PO Crew Cargo FT Pant Set",
-      "category": "sonstiges",
-      "price": 20.82,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41llS9SzPPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e781a0d1a3f24d53?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:56:24+02:00"
-    },
-    {
-      "id": 311310,
-      "name": "Jean & Len Silky & Rich Treatment Cardamom & Tonka, vegan, 75 ml | Reichhaltige Handcreme für weiche Hände, ohne Parabene & Silikone",
-      "category": "drogerie",
-      "price": 4.49,
-      "priceBefore": 6.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/310UwErSOvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f5071dd597d8e9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:55:34+02:00"
-    },
-    {
-      "id": 313646,
-      "name": "Odoland 65L Skischuhrucksack, Clamshell Stiefeltasche mit Rückenstütze | Gepolstertes Tragesystem, Aluminiumstreben, Skirucksack mit Helmtasche und Skischuhefac",
-      "category": "sonstiges",
-      "price": 37.49,
-      "priceBefore": 79.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41b7XsQvuhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2412a74c7ac416d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:55:29+02:00"
-    },
-    {
-      "id": 302524,
-      "name": "wonder Black Rice Probiotics Barrier Essence, 120 ml, Vegan | Milchiger Toner, Tiefenhydration, Glass Skin, Nicht komedogen, Leichte Textur, Hautbarriere, Ceram",
-      "category": "drogerie",
-      "price": 13.47,
-      "priceBefore": 27.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31kFQpsZqGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d4526184bc9ef7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:54:04+02:00"
-    },
-    {
-      "id": 313644,
-      "name": "BRAX Herren Jeans Cadiz U - Mid Waist - Regular Fit - Blau, Größe:42W / 32L, Farbe:81-7148 07953720-22 Atlantic SEA Used",
-      "category": "mode",
-      "price": 88.29,
-      "priceBefore": 109.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31ky44tfmhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/584c87f00689a133?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:59+02:00"
     }
   ]
 }
