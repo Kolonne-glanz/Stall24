@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T13:12:25.854232+00:00",
+  "updated_at": "2026-12-28T13:14:31.653548+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 57326,
+      "name": "UGREEN FineTrack S Tracker Kompatibel mit SmartThings (2 Pack) | Smarttag mit 550 Tagen Batterielaufzeit, 7 Tage Verlaufsverfolgung, Bluetooth Tracker für Galax",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41wkE7Nc07L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4566c565a579f741?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:14:24+02:00"
+    },
+    {
+      "id": 312962,
+      "name": "RINTI - Max-i-Mum Senior | Trockenfutter für ältere Hunde ab 8 Jahren mit 70% Fleisch & Innereien. Getreidefreies Alleinfutter mit ausgewogenem Protein-/Fett-Ve",
+      "category": "sonstiges",
+      "price": 38.65,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/411LZdNjH1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a127f6f5a5d9a829?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:13:34+02:00"
+    },
+    {
+      "id": 79266,
+      "name": "Logitech G G502 X Plus kabellose Gaming-Maus - Schwarz | 44K-Sensor, 13 Bedienelemente, Lightspeed Wireless, RGB, 130 Std. Akkulaufzeit, USB-C, kabellose Maus f",
+      "category": "elektronik",
+      "price": 92.33,
+      "priceBefore": 149.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Vl5r7CwCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9cc007b7e847a8d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:12:59+02:00"
+    },
+    {
+      "id": 314376,
+      "name": "Belkin Gaming Nintendo Switch 2 Tasche mit 10K Power Bank – Anthrazit | Abnehmbare Powerbank 10000mAh für die Switch 2, LCD-Anzeige, Schnellladen mit 20W, AirTa",
+      "category": "medien",
+      "price": 31.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ebuQuNw1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/436d4e564add688c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:12:49+02:00"
+    },
     {
       "id": 314375,
       "name": "Play-Doh 5010993981359 Kneten mit Bluey mit 11 Dosen, S",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/40176d6ab06e2ac9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:38:49+02:00"
-    },
-    {
-      "id": 190189,
-      "name": "Groß Rucksack Herren 50L,Arbeit Rucksack Laptop Rucksack Herren Schwarz | 17.3 Zoll Schulrucksack mit USB Ladeanschluss Business Reisen Notebook Tasche Rucksäck",
-      "category": "elektronik",
-      "price": 24.79,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Uiwn+sDVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/24cb536cfeb7b39d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:38:24+02:00"
-    },
-    {
-      "id": 293321,
-      "name": "ONLY Damen Onlroyal Haigh Waist Skinny Pim504 Jeans, Medium Blue Denim, XS 34L EU",
-      "category": "mode",
-      "price": 11.9,
-      "priceBefore": 29.95,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31UB7bd1GsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ee26f84ec9fbe77?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:38:19+02:00"
-    },
-    {
-      "id": 314127,
-      "name": "Fußwärmer Pads luftaktiviert - 8h warme Füße - 5, 10 oder 30 Paar",
-      "category": "sonstiges",
-      "price": 12.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61IpuW1R3bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cb760ba3dd1b167?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:38:19+02:00"
-    },
-    {
-      "id": 314125,
-      "name": "Cosphera Biotin Tabletten - 10.000 µg pro Tablette, vegan, 365 Stück | Vitamin B7 pur als D-Biotin (10.000 mcg), nur 2 Zutaten, 1 Tablette täglich, 1 Jahr, glut",
-      "category": "drogerie",
-      "price": 15.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/514ldyO7jlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f58c145a100b15a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:37:34+02:00"
     }
   ]
 }
