@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T14:42:24.861297+00:00",
+  "updated_at": "2026-12-28T14:44:27.470454+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314636,
+      "name": "Fruit of the Loom Herren T-Shirt Valueweight Langarm T, Farbe:weiß, Größe:L",
+      "category": "mode",
+      "price": 5.2,
+      "priceBefore": 7.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3132qHVgb-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d91f71906a4fe3e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:43:39+02:00"
+    },
+    {
+      "id": 285057,
+      "name": "Lifewit 2er-Set faltbare Wäschekörbe je 80L mit Griffen, Grau | Große selbststehende Wäscheboxen und Schmutzwäschebehälter mit verstärkten Tragegriffen für Schl",
+      "category": "haushalt",
+      "price": 12.98,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/511jk0CbDTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85ec829a269ab6d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:42:54+02:00"
+    },
     {
       "id": 314634,
       "name": "Evshine Damen Hausschuhe Winter Plüsch Memory-Schaum,Rosa,39/40EU | Weiche Bequeme Hausschuhe, Robuste Gummisohle, Maschinenwaschbar, Innen-und Außen",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/804bc24748bbb8fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:14:59+02:00"
-    },
-    {
-      "id": 57326,
-      "name": "UGREEN FineTrack S Tracker Kompatibel mit SmartThings (2 Pack) | Smarttag mit 550 Tagen Batterielaufzeit, 7 Tage Verlaufsverfolgung, Bluetooth Tracker für Galax",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41wkE7Nc07L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4566c565a579f741?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:14:24+02:00"
-    },
-    {
-      "id": 312962,
-      "name": "RINTI - Max-i-Mum Senior | Trockenfutter für ältere Hunde ab 8 Jahren mit 70% Fleisch & Innereien. Getreidefreies Alleinfutter mit ausgewogenem Protein-/Fett-Ve",
-      "category": "sonstiges",
-      "price": 38.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411LZdNjH1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a127f6f5a5d9a829?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:13:34+02:00"
     }
   ]
 }
