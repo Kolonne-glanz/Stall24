@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:04:22.743131+00:00",
+  "updated_at": "2026-12-28T04:06:25.646788+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313094,
+      "name": "gartendekoparadies.de 2 Katzen im Set Braun, Steinfigur, H. 17/11 cm, 13 kg, Frostsicher aus Steinguss für Außenbereich",
+      "category": "haushalt",
+      "price": 103.0,
+      "priceBefore": 129.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41f1tRe6N9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6356dc77fef0816b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:04:24+02:00"
+    },
     {
       "id": 304523,
       "name": "Street One Straight Leg Hose in Hose Papertouchware Pine Grove Green 34",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/6fc103b91df9980e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:35:04+02:00"
-    },
-    {
-      "id": 312974,
-      "name": "HUNTER Livingston Hundesofa | Strukturstoff, klassisches Design, Maße: 100 x 75 x 35 cm, Farbe: beige, Größe: L",
-      "category": "sonstiges",
-      "price": 159.0,
-      "priceBefore": 199.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41YWgDQZq6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa17e0bbc35dc804?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:33:19+02:00"
     }
   ]
 }
