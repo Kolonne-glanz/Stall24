@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T09:28:23.739266+00:00",
+  "updated_at": "2026-12-28T09:30:50.193689+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 301278,
+      "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
+      "category": "haushalt",
+      "price": 34.99,
+      "priceBefore": 69.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/512c25icCfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:30:49+02:00"
+    },
+    {
+      "id": 313751,
+      "name": "Tommy Jeans Herren Jeans Hose Austin Slim Fit, Blau (Denim Dark), 28W/32L",
+      "category": "mode",
+      "price": 19.8,
+      "priceBefore": 59.9,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/41q1n4+GyML._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1bd4e18e4c76972?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:30:04+02:00"
+    },
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 2.27,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:30:04+02:00"
+    },
+    {
+      "id": 313749,
+      "name": "Wiha Schraubendreher SoftFinish® electric PlusMinus/Pozidriv (30701) SL/PZ2 x 100 mm VDE geprüft, stückgeprüft, ergonomischer Griff für kraftvolles Drehen, Allr",
+      "category": "werkzeug",
+      "price": 10.24,
+      "priceBefore": 15.46,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/21OHpCRR8BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e0908af6a241017?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:29:29+02:00"
+    },
+    {
+      "id": 313748,
+      "name": "Tommy Hilfiger LIQUID COTTON ESSENTIAL REG POLO S/S Polo Herren, Blue (Monochrome Blue), M",
+      "category": "mode",
+      "price": 29.8,
+      "priceBefore": 47.79,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/316Hhz4bRDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1f5f82dc6ffca33?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:29:19+02:00"
+    },
+    {
+      "id": 313747,
+      "name": "JACK & JONES Male T-Shirt Einfarbig T-Shirt | T-shirt",
+      "category": "mode",
+      "price": 15.52,
+      "priceBefore": 37.99,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/21hEilJFMKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2e9fc3caca0cd3a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:28:34+02:00"
+    },
     {
       "id": 65823,
       "name": "DANISH ENDURANCE Merinowolle Mütze mit Fleece, Beanie, Grün, One size | Merinowolle Mütze mit Fleece, Warm & Stretchy mit weichem Innenfutter für kalte Winterta",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c8403f9110ca467f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:52:29+02:00"
-    },
-    {
-      "id": 313632,
-      "name": "DREAM PAIRS Gummistiefel Kinder Rutschfeste,Olive,30 | Sohle Leicht Einfach Verschleißfest Jungen Mädchen Regenschuhe Geeignet Für Regentage Outdoor-Aktivitäten",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31fwcbc3nQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/259362ea18fe9228?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:19+02:00"
-    },
-    {
-      "id": 313631,
-      "name": "Hoverboards for Children, 6.5 Inch Self-Balancing Hoverboard with Go-kart and LED Lights, Bluetooth Speaker, Gift for Children",
-      "category": "sonstiges",
-      "price": 166.79,
-      "priceBefore": 208.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51fYUV360bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68dcc0551a07ed2d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:14+02:00"
-    },
-    {
-      "id": 298148,
-      "name": "Calvin Klein Herren-T-Shirts, Mehrfarbig (Bright White/Olive Night), XL",
-      "category": "mode",
-      "price": 23.1,
-      "priceBefore": 59.9,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/31XDpWMcexL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32e22e7e30c04b34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:51:59+02:00"
-    },
-    {
-      "id": 7936,
-      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
-      "category": "sonstiges",
-      "price": 9.74,
-      "priceBefore": 16.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:51:54+02:00"
-    },
-    {
-      "id": 40243,
-      "name": "Anker Smart Ladegerät, Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17, iPad und MacBook, Displayanzeige",
-      "category": "elektronik",
-      "price": 25.98,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/313jyd-6ZCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be292997c7f23462?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:51:49+02:00"
-    },
-    {
-      "id": 313627,
-      "name": "LÄSSIG Geschirrset Porzellan Kindergeschirrset Teller Schüssel Tasse mit Silikonring rutschfest Kindergeschirr/Happy Fruits",
-      "category": "baby",
-      "price": 27.14,
-      "priceBefore": 33.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31Tu+D9oesL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcf9cdb876cc69d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:51:09+02:00"
     }
   ]
 }
