@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T09:46:24.870677+00:00",
+  "updated_at": "2026-12-28T09:48:23.419218+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 247,
   "deals": [
+    {
+      "id": 297636,
+      "name": "Amazon Echo Dot Kids (5. Gen.), Regenbogenwirbel | Kindgerechte Alexa, Smarter WLAN- und Bluetooth-Lautsprecher, Mit sattem Klang, 1 Jahr Kids+ enthalten",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 99.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31+W8N2Ee-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/586330fb7770e209?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:47:19+02:00"
+    },
     {
       "id": 313797,
       "name": "Eastpak BENCHMARK Single Federmäppchen",
@@ -2954,18 +2966,6 @@
       "url": "https://s.pirat.deals/12adec78453c8938?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:29:04+02:00"
-    },
-    {
-      "id": 313547,
-      "name": "Invicta Pro Diver Edelstahl Herren Automatikuhr - 44mm",
-      "category": "mode",
-      "price": 106.25,
-      "priceBefore": 135.97,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/416b46sWluL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f4db102c44185ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:54+02:00"
     }
   ]
 }
