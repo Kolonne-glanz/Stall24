@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T02:48:24.265773+00:00",
+  "updated_at": "2026-12-28T02:50:50.235467+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 109255,
+      "name": "KÄRCHER Hartbodenreiniger FC 7 Cordless Extra, kabelloser Bodenreiniger mit 4 rotierenden Mikrofaserwalzen, Akkulaufzeit: ca. 45 min, Flächenleistung pro Akkula",
+      "category": "haushalt",
+      "price": 335.48,
+      "priceBefore": 476.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31Z4wuzqF0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a24172ece815816f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:49:54+02:00"
+    },
+    {
+      "id": 299935,
+      "name": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth, interaktiver Boxtrainer für Reaktion und Rhythmus, wandmontiertes Boxpad, Smart Fitnessgerät für Heimtraining, für",
+      "category": "sonstiges",
+      "price": 39.99,
+      "priceBefore": 99.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/510pF5rk9FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3dec26a4d37cf601?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:49:39+02:00"
+    },
+    {
+      "id": 304565,
+      "name": "LÄSSIG Baby Mulltuch Spucktuch Puckdecke 3er Set Baumwolle 80 x 80 cm/Heavenly Soft Swaddle L Little Water Swan",
+      "category": "baby",
+      "price": 17.0,
+      "priceBefore": 26.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41kdkYLzM9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf8d0577a61c8940?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:49:09+02:00"
+    },
+    {
+      "id": 313046,
+      "name": "Enya Ukulele Sopran Nova U 21 Zoll Mini Kohlefaser | Wasserdicht Ukulele mit Ukulele Anfänger Set Inkl Ukulelen Konzert Koffer, Gurt, Kapodaster und Saiten (Sch",
+      "category": "medien",
+      "price": 51.99,
+      "priceBefore": 64.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31SsePLwB3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/78c26be53e177950?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:49:09+02:00"
+    },
+    {
+      "id": 313045,
+      "name": "Crocs Classic Mary Jane Clog, Kreideweiß, Kleinkind, EU 27-28 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu",
+      "category": "mode",
+      "price": 21.0,
+      "priceBefore": 44.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/318IYjgJy0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ec0266ae65fffb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:48:34+02:00"
+    },
     {
       "id": 294936,
       "name": "adidas Herren Trunk (3 Pack) - Active Micro Tech - Boxershorts 3 Assorted908_4Am025 XXL",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ea32741e48d7794a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:50:24+02:00"
-    },
-    {
-      "id": 312929,
-      "name": "Enesco Willow Tree Home Figurine",
-      "category": "haushalt",
-      "price": 39.11,
-      "priceBefore": 49.95,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/31v-PsRqcwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba4ad3d94bab9c24?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:50:09+02:00"
-    },
-    {
-      "id": 312927,
-      "name": "Skechers Herren Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Navy Knit/Trim, 43 EU",
-      "category": "mode",
-      "price": 59.23,
-      "priceBefore": 99.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31oHYcc3ESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d7d664a997fe791?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:50:04+02:00"
-    },
-    {
-      "id": 312928,
-      "name": "Einhell Professional Akku-Nagler FIXETTO 18/50 N | PXC | 18 V | 60 Schuss/min | 50 mm Nagellänge | Einzel-/Serienschuss | 500 Nägel | ohne Akku",
-      "category": "werkzeug",
-      "price": 141.39,
-      "priceBefore": 202.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41e4g+YLxxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd67ae43c4adee5b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:50:04+02:00"
-    },
-    {
-      "id": 312926,
-      "name": "Skechers Herren Elite Flex Hartnell Slip On Sneaker, Black Gray Mesh Trim, 41 EU",
-      "category": "mode",
-      "price": 48.82,
-      "priceBefore": 94.95,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/51XIcjPwcQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c78020a6165715eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:49:34+02:00"
-    },
-    {
-      "id": 312925,
-      "name": "Einhell Professional Akku-Bohrhammer TP-HD 18/26 Li BL-Solo | PXC | 18 V | Brushless | 2,6 J | SDS-plus | 26 mm Bohrleistung in Beton | 4 Funktionen | Koffer | ",
-      "category": "werkzeug",
-      "price": 147.43,
-      "priceBefore": 211.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41af6kEM4KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b975efff48c74ff9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:49:24+02:00"
     }
   ]
 }
