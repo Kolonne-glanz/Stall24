@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:01:03.392809+00:00",
+  "updated_at": "2026-12-28T22:02:44.145883+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 220089,
+      "name": "UGREEN Bluetooth 5.4 Adapter Flugzeug Bluetooth Transmitter Sender Airfly | 19 Std, Bluetooth Splitter für 2 Airpods oder Kopfhörer,Sender für 3,5mm AUX Klinke,",
+      "category": "elektronik",
+      "price": 16.98,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3174qInekzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac6905fe390cc379?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:02:29+02:00"
+    },
+    {
+      "id": 315410,
+      "name": "Rulefiss Bluetooth Kopfhörer Sport, 75Std Kopfhörer Kabellos Bluetooth 5.4 | HiFi Stereo Tiefer Bass Wireless Earbud, ENC Noise Cancelling, IP8 Wasserdicht USB-",
+      "category": "elektronik",
+      "price": 27.99,
+      "priceBefore": 39.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51mBe+i3ZFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36e54d66631c8b82?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:01:04+02:00"
+    },
     {
       "id": 315409,
       "name": "Beckmann & Rommerskirchen LEO Besteckset 60-tlg, für 12 Personen | Hochwertiges Edelstahl 18/0, hochglanzpoliert, spülmaschinenfest und mit zeitlosem, gradlinig",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/00ccc44f195231e3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:56:24+02:00"
-    },
-    {
-      "id": 315155,
-      "name": "Lyla Ring Belt Mocha Bisque",
-      "category": "mode",
-      "price": 24.0,
-      "priceBefore": 60.0,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41aLh-tNPmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f72cdb7c14580087?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:55:54+02:00"
-    },
-    {
-      "id": 282110,
-      "name": "CHERRY DW 3000, Kabelloses Tastatur-Maus-Set, Batteriebetrieben, Weiß-Grau | Deutsches Layout (QWERTZ), Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Fl",
-      "category": "elektronik",
-      "price": 23.95,
-      "priceBefore": 39.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312wkcfDSrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a20f0d01a50d004?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:54:49+02:00"
     }
   ]
 }
