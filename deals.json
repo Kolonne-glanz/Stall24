@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T02:16:38.770471+00:00",
+  "updated_at": "2026-12-28T02:18:22.587042+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313024,
+      "name": "Chef Works Herren Springfield Kochmantel Kochjacken, Weiß, X-Large",
+      "category": "mode",
+      "price": 40.02,
+      "priceBefore": 62.37,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/316btwAgs6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/db1d043fd27c8279?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:17:54+02:00"
+    },
+    {
+      "id": 313023,
+      "name": "s.Oliver Damen Kleid – Chiffon, ärmellos, Regular Fit",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 59.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31rSaKxRMIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/008a75f70b41b455?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:17:39+02:00"
+    },
+    {
+      "id": 313022,
+      "name": "adidas Herren Woven Boxer (2 Pack) - Active Woven - Boxershorts | Bequeme Unterwäsche",
+      "category": "mode",
+      "price": 18.48,
+      "priceBefore": 24.29,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31BQep2fo+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3d426c240e2f853?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:16:59+02:00"
+    },
+    {
+      "id": 294039,
+      "name": "camel active Damen 57TRS01-400360_36 Schoko 36 EU",
+      "category": "mode",
+      "price": 39.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31QgYtPnQXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc3752fcfc707e2d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:16:54+02:00"
+    },
     {
       "id": 313020,
       "name": "Nike Air Max SNDR Sneaker",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/d51b82bc146f588f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:35:49+02:00"
-    },
-    {
-      "id": 312904,
-      "name": "Superfit Jungen Vento Blau/Türkis 8000",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 64.95,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/31t5GVoittL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0647eb0b6de99b7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:35:39+02:00"
-    },
-    {
-      "id": 60348,
-      "name": "roborock Qrevo EdgeT Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | Dual Anti-Tangle-System, FlexiArm Technologie, 75℃ Heißwasser-Moppwäsche, Intelligente",
-      "category": "haushalt",
-      "price": 399.99,
-      "priceBefore": 699.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31BTkiPGeSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1721ec5e0e988b21?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:35:14+02:00"
-    },
-    {
-      "id": 312902,
-      "name": "Joseph Joseph Tota 90-Liter-Wäschesortierkorb mit Deckel, 2 herausnehmbare Wäschesäcke mit Griffen, Ecru Beige",
-      "category": "haushalt",
-      "price": 87.0,
-      "priceBefore": 129.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31l6A93VIRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5922c5a70b3b8cba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:34:54+02:00"
-    },
-    {
-      "id": 312901,
-      "name": "Orzbow Fußsack Kinderwagen Winter, Fußsack Buggy, Reißverschluss,Dunkelgrau | Fusssack Kinderwagen Baby Winter mit Wamres Korallen-Fleece, Anti-Rutschschutz & R",
-      "category": "baby",
-      "price": 39.92,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/410zJJyCfkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa93f9832fa3628a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:34:09+02:00"
     }
   ]
 }
