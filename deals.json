@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T08:02:32.437543+00:00",
+  "updated_at": "2026-12-28T08:04:22.722171+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 6715,
+      "name": "Amazon Echo Spot, Blau | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 44.99,
+      "priceBefore": 119.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31+cS9z74cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a356eba7db20c30f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:03:59+02:00"
+    },
+    {
+      "id": 83199,
+      "name": "Wavytalk Thermobürste Rundbürste Blowout Boost für trockenes Haar Volumen | Für Blowouts, Wellen & Pony-Styling, Ionentechnik senkt Haarschäden, 38 mm, 5 Temper",
+      "category": "drogerie",
+      "price": 42.73,
+      "priceBefore": 64.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31GYr4xV+8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2a2ddcbab4d2f99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:03:09+02:00"
+    },
+    {
+      "id": 307123,
+      "name": "Severin Bodenstaubsauger, kompakt & leicht, beutellos, 600 W, 18 kPA | WESSEL-Bodendüse für Parkett, Hartböden und Teppich, langes Kabel, Teleskoprohr, 500ml St",
+      "category": "haushalt",
+      "price": 36.89,
+      "priceBefore": 48.05,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/21RKvey7q6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a1738f6e7177cdc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:02:34+02:00"
+    },
     {
       "id": 313463,
       "name": "BOSS Men Passenger 10256683 01 Medium Blue 424 L",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/3b65a3903d76fd7b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:16:44+02:00"
-    },
-    {
-      "id": 292510,
-      "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 119.0,
-      "priceBefore": 146.7,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/51r7x9vYYAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91be9afee92c4107?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:16:24+02:00"
-    },
-    {
-      "id": 300481,
-      "name": "Protect Shield Box passend für alle Pokemon 36 Booster Displays - Storage Box bietet eine sichere Lagerung der Produkte",
-      "category": "haushalt",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51NzDn9upcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ee041e2b66158fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:16:24+02:00"
-    },
-    {
-      "id": 291335,
-      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
-      "category": "spielzeug",
-      "price": 33.89,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:16:19+02:00"
     }
   ]
 }
