@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T05:20:47.949976+00:00",
+  "updated_at": "2026-12-28T05:22:22.005391+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313162,
+      "name": "Dell Alienware AW2524HF 62,23 cm (24,5\")",
+      "category": "elektronik",
+      "price": 358.99,
+      "priceBefore": 537.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/21gt57dBkLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3cbf95fc11ca751?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:22:19+02:00"
+    },
+    {
+      "id": 313161,
+      "name": "Crocs Mickey Friends Minnie Clog, Mehrfarbig, Kinder, EU 33-34 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht z",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 59.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31qZfucOFyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e0c9167832b2d8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:22:09+02:00"
+    },
+    {
+      "id": 2969,
+      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
+      "category": "haushalt",
+      "price": 48.98,
+      "priceBefore": 53.46,
+      "discount": 8,
+      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:21:54+02:00"
+    },
+    {
+      "id": 229696,
+      "name": "Samsung Galaxy Watch Ultra2 Smartwatch, 47 mm, LTE, Titanium Gray | Fitnessuhr für Trail Running, Tauchen, Radfahren, 800mAh Akku, Schnellladen, 3 Jahre Herstel",
+      "category": "elektronik",
+      "price": 699.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41XSBWbnbWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b30b164d96e6f830?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:21:39+02:00"
+    },
+    {
+      "id": 313158,
+      "name": "Crocs Classic IAM Monster Truck Clog, Neon Ozean, Kleinkind, EU 19-20 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; l",
+      "category": "mode",
+      "price": 11.0,
+      "priceBefore": 44.99,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/41qHT6B2-YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eeb1f36c71d869e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:21:24+02:00"
+    },
+    {
+      "id": 298830,
+      "name": "SONOFF Smart Heizkörperthermostat TRVZB, Smart Heizungsthermostat mit App-Funktion, Zigbee Thermostat Benötigt Zigbee 3.0 Hub, kompatibel mit Amazon Alexa/Home ",
+      "category": "werkzeug",
+      "price": 19.95,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/216NJsArnkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14c6bf828c7433f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:20:54+02:00"
+    },
     {
       "id": 50203,
       "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/11c9fc822e0a13fe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:44:29+02:00"
-    },
-    {
-      "id": 313041,
-      "name": "Erima Damen T&F Wings leichtes Singlet (8282609) schwarz/weiß, 42",
-      "category": "sonstiges",
-      "price": 17.0,
-      "priceBefore": 34.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/21BkxT8uRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ee692d9877d9da3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:43:14+02:00"
-    },
-    {
-      "id": 313040,
-      "name": "Trigema Herren T-Shirt mit aufgesetzter Brusttasche Salbei XL",
-      "category": "mode",
-      "price": 19.0,
-      "priceBefore": 39.0,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/21TcjAzwxuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/962c9ab7e6476eb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:41:44+02:00"
-    },
-    {
-      "id": 313039,
-      "name": "PUMA Herren Boxershorts Unterwäsche 5er-Pack",
-      "category": "mode",
-      "price": 33.69,
-      "priceBefore": 44.9,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31388pI0DQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d6e63b4f1b625bfc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:41:29+02:00"
-    },
-    {
-      "id": 313038,
-      "name": "Motordrome Dachspoiler passgenau | kompatibel mit Mercedes Vito W447 2014- (mit Heckklappe) (PU)",
-      "category": "auto",
-      "price": 31.0,
-      "priceBefore": 40.91,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/416ctt735JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02f6bfc07181d21d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:40:34+02:00"
-    },
-    {
-      "id": 313037,
-      "name": "Legero Damen T4 RUN warm gefütterte Gore-Tex Stiefelette, SCHWARZ (SCHWARZ) 0100",
-      "category": "mode",
-      "price": 65.0,
-      "priceBefore": 170.0,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/31XkmejyksL._SL500_.jpg",
-      "url": "https://s.pirat.deals/252c1355e438d946?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:40:29+02:00"
-    },
-    {
-      "id": 313036,
-      "name": "adidas Unisex Kinder Grand Court 00S Kids Shoes, Wonder White/Core Black/FTWR White, 38 2/3 EU",
-      "category": "mode",
-      "price": 31.0,
-      "priceBefore": 50.0,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/31REDlPqiZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a742a0718cdd7978?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:34:29+02:00"
     }
   ]
 }
