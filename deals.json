@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T13:20:49.493842+00:00",
+  "updated_at": "2026-12-28T13:22:24.770252+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 544,
+      "name": "Blink Mini 2K+, Innenkamera mit Netzstecker | Smarte Überwachungskamera, Zwei-Wege-Audio, Nachtsicht, Bewegungserkennung, Alexa-kompatibel",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 44.99,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/214lBXY3kFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9a1230f0cc9f8c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:21:49+02:00"
+    },
+    {
+      "id": 314392,
+      "name": "GOKEN Hülle für Xiaomi Poco X8 Pro Max -PU Leder Klapp Handyhülle mit Kartenfach & Reißverschluss & Ständer Funktion, Stoßfeste Schutzhülle, Magnetverschluss - ",
+      "category": "elektronik",
+      "price": 4.99,
+      "priceBefore": 14.86,
+      "discount": 66,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51izp0MV-WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a8fd3992eeea0d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:21:34+02:00"
+    },
+    {
+      "id": 314391,
+      "name": "KROSER Handgepäck Koffer 55x40x20 - Leicht, Hartschale, Reisekoffer Trolley mit 4 Rädern & Integriertes TSA-Schloss, Robuster Trolley-Koffer mit USB-Anschluss, ",
+      "category": "mode",
+      "price": 46.19,
+      "priceBefore": 76.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31e+2FVqLJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b57952bb9ee9a1a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:21:14+02:00"
+    },
     {
       "id": 314390,
       "name": "Hundebürste Unterwolle mit Breiten Edelstahlzinken für Kurz- und Langhaar | Tierhaarbürste mit Ergonomischem Griff, für Katzen, Pferde und Kaninchen, ideal zur ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/538997744f993ae0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:47:09+02:00"
-    },
-    {
-      "id": 314141,
-      "name": "LOKITHOR J400 2000A Starthilfe Powerbank für 12V Fahrzeuge, Benzin 8,0L & Diesel 6,0L",
-      "category": "auto",
-      "price": 41.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "UFULBNWP",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411ACscG02L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb5d545eba23995c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:47:09+02:00"
-    },
-    {
-      "id": 314140,
-      "name": "Glitzer Oberteile Damen Silvester Outfit Mesh Tunika Blusen Festliche Shirt | Elegant Langarmshirt Casual Glitzeroberteil, Sexy Blusenshirt Party T-Shirt, Einfa",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "FLP7F0N8",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/413Ebb4RHmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cbed1f86ff55e6c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:46:59+02:00"
-    },
-    {
-      "id": 314139,
-      "name": "BOSS Akiro_S",
-      "category": "mode",
-      "price": 84.0,
-      "priceBefore": 139.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/213b9XX5NiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/60bbba63cc706fd2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:46:44+02:00"
     }
   ]
 }
