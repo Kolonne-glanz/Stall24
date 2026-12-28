@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T08:50:38.228739+00:00",
+  "updated_at": "2026-12-28T08:52:21.825050+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313632,
+      "name": "DREAM PAIRS Gummistiefel Kinder Rutschfeste,Olive,30 | Sohle Leicht Einfach Verschleißfest Jungen Mädchen Regenschuhe Geeignet Für Regentage Outdoor-Aktivitäten",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31fwcbc3nQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/259362ea18fe9228?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:52:19+02:00"
+    },
+    {
+      "id": 313631,
+      "name": "Hoverboards for Children, 6.5 Inch Self-Balancing Hoverboard with Go-kart and LED Lights, Bluetooth Speaker, Gift for Children",
+      "category": "sonstiges",
+      "price": 166.79,
+      "priceBefore": 208.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51fYUV360bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68dcc0551a07ed2d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:52:14+02:00"
+    },
+    {
+      "id": 298148,
+      "name": "Calvin Klein Herren-T-Shirts, Mehrfarbig (Bright White/Olive Night), XL",
+      "category": "mode",
+      "price": 23.1,
+      "priceBefore": 59.9,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/31XDpWMcexL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32e22e7e30c04b34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:51:59+02:00"
+    },
+    {
+      "id": 7936,
+      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 9.74,
+      "priceBefore": 16.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:51:54+02:00"
+    },
+    {
+      "id": 40243,
+      "name": "Anker Smart Ladegerät, Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17, iPad und MacBook, Displayanzeige",
+      "category": "elektronik",
+      "price": 25.98,
+      "priceBefore": 39.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/313jyd-6ZCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be292997c7f23462?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:51:49+02:00"
+    },
+    {
+      "id": 313627,
+      "name": "LÄSSIG Geschirrset Porzellan Kindergeschirrset Teller Schüssel Tasse mit Silikonring rutschfest Kindergeschirr/Happy Fruits",
+      "category": "baby",
+      "price": 27.14,
+      "priceBefore": 33.95,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31Tu+D9oesL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dcf9cdb876cc69d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:51:09+02:00"
+    },
+    {
+      "id": 313626,
+      "name": "bugatti Herren Jeans Modern Fit mit Stretch – Bequeme elastische Denim Hose für Alltag – Ganzjahresjeans mit hohem",
+      "category": "mode",
+      "price": 75.13,
+      "priceBefore": 99.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31XEGFb18YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a842d15a90998fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:50:44+02:00"
+    },
     {
       "id": 178858,
       "name": "FAMIVAC R10 Saugroboter mit Wischfunktion 3-in-1, 6000pa & 160mins Laufzeit | 7,6cm schlank, 50dB leise, Gyroskop-Navigation, saug und wischroboter, Alexa & App",
@@ -1346,90 +1430,6 @@
       "url": "https://s.pirat.deals/8f15a083a8a289e2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:21:49+02:00"
-    },
-    {
-      "id": 313512,
-      "name": "56 StüCk Augenpads Mit Aloe Vera, Feuchtigkeitsspendende Augenmaske | Augen Gel Pads, Gegen Dunkle Augenringe Und Schwellungen, Sanfte Pflege FüR Die Augenparti",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41yAYjavBcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/caab67ee3dc9014d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:21:04+02:00"
-    },
-    {
-      "id": 168806,
-      "name": "LEGO Pokémon Bisaflor, Glurak und Turtok 72153 | Bausatz für Erwachsene, 3D Modellbau mit 3 Anime Figuren, DIY Schreibtisch oder Regal Deko, Gaming Geschenk, 68",
-      "category": "spielzeug",
-      "price": 494.92,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/518zys2WcjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37b26dfae7e91c69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:21:04+02:00"
-    },
-    {
-      "id": 313510,
-      "name": "TOMEEM Elektrisches Salz und Pfeffermühlen Set, Edelstahl | 110-ml-Pfeffermühle, 5-stufige Einstellmöglichkeit für den Mahlgrad, mit LED-Beleuchtung, wiederaufl",
-      "category": "haushalt",
-      "price": 36.09,
-      "priceBefore": 48.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41ZMuQtRzxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26ffeeaeeccc1f37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:20:59+02:00"
-    },
-    {
-      "id": 252758,
-      "name": "adidas Unisex-Kinder Adilette Aqua K Badeschuhe, Schwarz (Black F35556), 36 EU",
-      "category": "mode",
-      "price": 11.8,
-      "priceBefore": 20.0,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae1abea2d53ebe9b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:19:44+02:00"
-    },
-    {
-      "id": 313508,
-      "name": "NEXT Jungen Sneaker mit 1 Riemen und elastischen Schnürsenkeln | Schwarz, 30.5, Standard Passform (F), für die Schule, Schnürung, Flacher Absatz, Sohle aus Synt",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 29.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31tzu+0gNbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e0d8de37d0faa68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:19:34+02:00"
-    },
-    {
-      "id": 313507,
-      "name": "JDY Damen Steppjacke JDYSkylar Padded gesteppter Parka mit Kapuze 15207784 Forest Night/Black M",
-      "category": "mode",
-      "price": 44.2,
-      "priceBefore": 79.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/315x+xKlvHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c311cbc01e6b81c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:19:34+02:00"
-    },
-    {
-      "id": 313506,
-      "name": "heekpek Winterjacke Jungen Warm Kinder Jacke Gefüttert Puffer mit Kapuze | Mädchen Winter Mantel, Winddicht & Wasserabweisend, Outdoor Kinderjacken mit Taschen,",
-      "category": "mode",
-      "price": 34.98,
-      "priceBefore": 53.98,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/417uJpCmVGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/55f672f8d5e0b28b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:18:54+02:00"
     }
   ]
 }
