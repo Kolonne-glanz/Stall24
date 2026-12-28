@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T23:06:24.591906+00:00",
+  "updated_at": "2026-12-28T23:08:30.245904+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315473,
+      "name": "Erima Herren Racing 2.0 Kurze Lauftight (8292313), schwarz, 3XL",
+      "category": "sonstiges",
+      "price": 27.06,
+      "priceBefore": 44.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qXIiBW7LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49f2588148efc3a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:08:29+02:00"
+    },
     {
       "id": 284514,
       "name": "Aseniza Schlafanzug Herren Lang Pyjama Baumwolle Winter Männer Grau,XL | Weicher Langarm Nachtwäsche Zweiteilige Pyjamas mit Langarmshirt und Schlafanzughose",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/f3a9e48d70fac56e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:36:04+02:00"
-    },
-    {
-      "id": 315220,
-      "name": "SFreeBo Baby Jungen Kleidung Winter Babykleidung Outfit Set Langarm Gestreiftes 3PCS Neugeborenes Babykleidung Jungen 62",
-      "category": "mode",
-      "price": 14.95,
-      "priceBefore": 21.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/319UtpLCi5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d530c101562ffd40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:35:29+02:00"
     }
   ]
 }
