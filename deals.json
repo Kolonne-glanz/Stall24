@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T09:42:25.203826+00:00",
+  "updated_at": "2026-12-28T09:44:22.397584+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 248,
   "deals": [
+    {
+      "id": 313794,
+      "name": "JACK & JONES Herren Jjeorganic Basic Tee O-Hals 3pk Mp T Shirt, Black/Pack:1black 1navy 1white, M EU",
+      "category": "mode",
+      "price": 15.09,
+      "priceBefore": 27.9,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/21V7h77PXoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10430c23044be66d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:44:19+02:00"
+    },
+    {
+      "id": 251306,
+      "name": "Wrangler - Jeans Herren - Authentic Straight Fit - Texas - Schwarz Overdye",
+      "category": "mode",
+      "price": 41.98,
+      "priceBefore": 89.95,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/318KeJnZmkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e44db46dae8da35f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:43:44+02:00"
+    },
+    {
+      "id": 137468,
+      "name": "Skechers Mädchen Uno Lite Lovely Luv Sneaker, White Synthetic H. Pink Trim, 27.5 EU",
+      "category": "mode",
+      "price": 23.9,
+      "priceBefore": 40.9,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31qGGX5cUtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf5108c3056b2e8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:43:34+02:00"
+    },
     {
       "id": 313758,
       "name": "Orthoexpert immun-boost - die Shots mit Vitamin und C Zink | Trinkfl 28 Stk | Abwehrkräfte gezielt unterstützen¹",
@@ -2942,42 +2978,6 @@
       "url": "https://s.pirat.deals/a2e6a19b36464da6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:28:39+02:00"
-    },
-    {
-      "id": 313543,
-      "name": "Thule Crossover 2 30l Laptop-rucksack | 30L, Black, Abmessungen des Laptop-Fachs: 38.5 x 26.5 x 3.1 cm",
-      "category": "mode",
-      "price": 191.95,
-      "priceBefore": 259.95,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41x0zK5qSoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a40b7fdf71294c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:14+02:00"
-    },
-    {
-      "id": 313542,
-      "name": "Philips Sonicare Series 7500 elektrische Zahnbürste - Next-Generation Sonicare Technologie, Drucksensor, 12 Putzeinstellungen, SmarTimer, 21 Tage Akkulaufzeit, ",
-      "category": "drogerie",
-      "price": 149.99,
-      "priceBefore": 189.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41Dn5puTVML._SL500_.jpg",
-      "url": "https://s.pirat.deals/16f7e923f26f6c16?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:09+02:00"
-    },
-    {
-      "id": 313292,
-      "name": "Eastpak BENCHMARK Single Federmäppchen",
-      "category": "mode",
-      "price": 7.0,
-      "priceBefore": 14.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/2191iWxVZGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3765cb63013382f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:27:59+02:00"
     }
   ]
 }
