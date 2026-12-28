@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T07:28:21.427053+00:00",
+  "updated_at": "2026-12-28T07:31:04.520365+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 138563,
+      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
+      "category": "lebensmittel",
+      "price": 11.69,
+      "priceBefore": 20.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:30:24+02:00"
+    },
+    {
+      "id": 302717,
+      "name": "Caffè Borbone Respresso Schwarze Kaffeemischung - 100 Kapseln Kompatibel mit Nespresso®*",
+      "category": "lebensmittel",
+      "price": 16.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41RMgBWghRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/35253ac505ec4c87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:30:24+02:00"
+    },
+    {
+      "id": 313380,
+      "name": "Tommy Hilfiger Damen Rucksack Elevated Nylon Backpack mit aufgedrucktem Logo, Schwarz (Black), Einheitsgröße",
+      "category": "mode",
+      "price": 43.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31gN8yBG76L._SL500_.jpg",
+      "url": "https://s.pirat.deals/848575bd0fc5a20c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:29:19+02:00"
+    },
+    {
+      "id": 285583,
+      "name": "Jacobs Kaffeekapseln Lungo Classico, 200 Kapseln, Nespresso* kompatibel",
+      "category": "lebensmittel",
+      "price": 51.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41zmwjEQGuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2d37b1ef881f629?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:29:14+02:00"
+    },
+    {
+      "id": 312141,
+      "name": "Kitsure Spielzeug-Organizer mit Metallrahmen, 6 Regalböden & 16 Boxen | Spielzeug nach Größe sortieren, Ordnung schaffen, für Kinderzimmer, Spielzimmer & Babyzi",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51kO4Ei519L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e4bbeb229226225?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:28:39+02:00"
+    },
+    {
+      "id": 313377,
+      "name": "Frameo WLAN Digitaler Bilderrahmen 10,1 Zoll, HD 1280 * 800 IPS Touchscreen Elektronischer FotoRahmen mit 32GB Speicher, Auto Drehung, Einfache Weitergabe von F",
+      "category": "elektronik",
+      "price": 64.56,
+      "priceBefore": 109.98,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/51hy21ZTWAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4b82c9214841103?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:28:34+02:00"
+    },
+    {
+      "id": 506,
+      "name": "Ring Akku-Videotürklingel Plus 1536p (Battery Video Doorbell Plus) | Kopf-bis-Fuß-Aufnahme, Selbstinstallation in 5 Minuten, Schnellwechsel-Akkupack, Privatsphä",
+      "category": "elektronik",
+      "price": 54.99,
+      "priceBefore": 149.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41pbVw2UmWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9aa0ad4abc3071a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:28:29+02:00"
+    },
     {
       "id": 287069,
       "name": "Mugler Starlicious Eau Gourmande Spray für Damen Pistachio Praline | Pistazien- und Karamellakkord, Patschuli; fruchtig-holzig, warm und cremig, inspiriert von ",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/2b8bdd3b72e6c9af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:30:54+02:00"
-    },
-    {
-      "id": 313262,
-      "name": "Tommy Hilfiger Damen Jeans Hose Rian Wide Leg, Blau (Rian), 28W/30L",
-      "category": "mode",
-      "price": 35.71,
-      "priceBefore": 51.42,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31pH9uew6PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d36479a16d313e6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:49+02:00"
-    },
-    {
-      "id": 313261,
-      "name": "Tamaris Pantolette Damen Vegan Flach grau,EU 38",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 59.95,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/21xWd3leKoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0b7b3c62937e688?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:39+02:00"
-    },
-    {
-      "id": 313260,
-      "name": "Under Armour Damen Rogue 6 Sneakers Schwarz 35.5 | Straßenlaufschuhe",
-      "category": "mode",
-      "price": 31.0,
-      "priceBefore": 85.0,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/313+803tpLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d0bbcb6d1442cc5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:09+02:00"
-    },
-    {
-      "id": 130158,
-      "name": "Reebok FLUXLITE II",
-      "category": "mode",
-      "price": 19.0,
-      "priceBefore": 25.55,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/418h7LGH3BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ebf86eb7e5de9878?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:09+02:00"
-    },
-    {
-      "id": 307750,
-      "name": "NOTODD Laptop 14 Zoll Core i3 8GB RAM 256GB SSD Win 11 Pro Silver-3 | 5000mAh Notebook 1920x1080 5G WiFi Deutscher Tastaturschutz und kabellose Maus",
-      "category": "elektronik",
-      "price": 249.99,
-      "priceBefore": 999.0,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/51Dt31PK71L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0668c729386be2f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:04+02:00"
-    },
-    {
-      "id": 313258,
-      "name": "Lancaster Self Tan Face Drops 15ml",
-      "category": "drogerie",
-      "price": 17.98,
-      "priceBefore": 36.0,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31uPL-eVJLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6db3abe13f3bd8d5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:04+02:00"
-    },
-    {
-      "id": 313256,
-      "name": "Tommy Hilfiger Herren Hoodie Tommy Logo mit Kapuze, Rot (Medium Red), L",
-      "category": "mode",
-      "price": 56.0,
-      "priceBefore": 119.9,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/41seSWXrgSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fafa2b20a9b1649a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:29:59+02:00"
     }
   ]
 }
