@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:14:21.922513+00:00",
+  "updated_at": "2026-12-28T00:16:26.021922+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312875,
+      "name": "BOSS SW_Placket Polo 10280170 01",
+      "category": "mode",
+      "price": 40.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/210wOe92jYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a8f3662f3c48793?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:16:09+02:00"
+    },
+    {
+      "id": 312874,
+      "name": "NYX Professional Makeup, Wonder Snatch Concealer, flüssig-cremige Formel, soft-mattes Finish, wasserfest, färbt nicht ab, spendet bis zu 24 Stunden Feuchtigkeit",
+      "category": "drogerie",
+      "price": 3.0,
+      "priceBefore": 8.21,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41uwXHCRNML._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa59e6bba98ff48a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:15:39+02:00"
+    },
     {
       "id": 312873,
       "name": "WoldoClean Fensterputzroboter Reiniger 5L - kompatibel mit Ecovacs Winbot | Reinigungslösung schaumarm streifenfrei, gebrauchsfertig, löst Fett und Fingerabdrüc",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/19190caac55a4416?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:53:44+02:00"
-    },
-    {
-      "id": 312755,
-      "name": "s.Oliver Damen Bluse – Cord, Regular Fit, Langarm, V-Ausschnitt",
-      "category": "mode",
-      "price": 23.38,
-      "priceBefore": 49.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31GWHSr8CWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae9cb2e428ecca8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:52:29+02:00"
-    },
-    {
-      "id": 306643,
-      "name": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS free | 100% Vegetarian a",
-      "category": "drogerie",
-      "price": 5.47,
-      "priceBefore": 9.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/413Z-aWpJUS._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:51:54+02:00"
     }
   ]
 }
