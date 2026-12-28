@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T01:20:37.931891+00:00",
+  "updated_at": "2026-12-28T01:22:22.286923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312962,
+      "name": "RINTI - Max-i-Mum Senior | Trockenfutter für ältere Hunde ab 8 Jahren mit 70% Fleisch & Innereien. Getreidefreies Alleinfutter mit ausgewogenem Protein-/Fett-Ve",
+      "category": "sonstiges",
+      "price": 38.65,
+      "priceBefore": 70.15,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/411LZdNjH1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a127f6f5a5d9a829?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:22:14+02:00"
+    },
+    {
+      "id": 312963,
+      "name": "adidas Unisex Kinder Grand Court 00S Kids Shoes, Core Black/Off White/Gum10, 36 EU",
+      "category": "mode",
+      "price": 33.99,
+      "priceBefore": 50.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31bsmlebv6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/615cdcc5b7886030?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:22:14+02:00"
+    },
+    {
+      "id": 245521,
+      "name": "Yaheetech Kurzhanteln 2er Hanteln Set 2x4 kg Hantelset PVC Gewichte Hantel | Dumbbells | Fitnessgerät für Zuhause | Dumbbell Set | für Workout/Fitness Training ",
+      "category": "sonstiges",
+      "price": 16.99,
+      "priceBefore": 23.99,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/51cGZr-Lh2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0095a2bc8a7d1e87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:22:04+02:00"
+    },
+    {
+      "id": 302022,
+      "name": "Hisense WD3S8043BW3 Waschtrockner, ConnectLife, 16 Programme 8 Kg, waschen 5Kg trocknen, 54 Liter 1400 Umin, Dampffunktion, JetWash, Anti-Allergie Program, Auto",
+      "category": "haushalt",
+      "price": 398.05,
+      "priceBefore": 529.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41bvr8qZOKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:21:04+02:00"
+    },
     {
       "id": 312959,
       "name": "ChlorBlu 2500W Dampfreiniger,6-Stufig Verstellbarer Dampfreiniger Handgerät | Handdampfreiniger mit 1,2L Wassertank,15s Heizung, Profi Hochdruck Steam Cleaner f",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/4adc448ecf529a9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:54:59+02:00"
-    },
-    {
-      "id": 312843,
-      "name": "PETG Filament 1.75mm, TINMORRY Rapid PETG-Eco 3D Druck Filament, Kompatibel mit Bambu Lab/Creality K1C / FLASHFORGE Adventurer 5M /Anycubic Kobra 3 / QIDI FDM 3",
-      "category": "haushalt",
-      "price": 11.98,
-      "priceBefore": 15.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41gRS0fksFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f756093bf797874?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:52:29+02:00"
-    },
-    {
-      "id": 312842,
-      "name": "Sanilo WC Sitz mit Absenkautomatik & Quick-Release aus Holz, Dahlien | Toilettendeckel mit Soft-Close & Schnellverschluss, per Knopfdruck abnehmbar, einfache Mo",
-      "category": "werkzeug",
-      "price": 42.45,
-      "priceBefore": 59.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/512snIefuAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3414b1f03ad75f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:52:19+02:00"
-    },
-    {
-      "id": 312841,
-      "name": "VCELINK Seitenschneider klein, Präzisions-Seitenschneider, Blau, 1 Stück | Geeignet für 3D-Druck, feine Metalle, Kabelbinder, PCB, Schmuck & Electronics – kompa",
-      "category": "werkzeug",
-      "price": 5.51,
-      "priceBefore": 7.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31USgUHufXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba7af60b57d13d55?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:52:14+02:00"
-    },
-    {
-      "id": 312840,
-      "name": "Rabano magisches Schreiblernheft | Schreiben lernen ab 5 | 4er Set | Magische Tinte, 3D-Spurrillen, 4 Hefte + Stift mit Griffhilfe, für Rechts- & Linkshänder, a",
-      "category": "haushalt",
-      "price": 24.99,
-      "priceBefore": 34.9,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/515e3CKEDpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7efc2bc84bb574d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:51:34+02:00"
     }
   ]
 }
