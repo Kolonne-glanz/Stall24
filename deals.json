@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T14:52:33.083150+00:00",
+  "updated_at": "2026-12-28T14:54:27.442001+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314654,
+      "name": "Amazon Echo Spot, Weiß + Ring Akku-Videotürklingel (Battery Video Doorbell) (neueste Gen.), Gesprenkeltes Grau",
+      "category": "elektronik",
+      "price": 84.99,
+      "priceBefore": 219.98,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qOQ1ENdHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/76b75d41dc4bb52c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:53:39+02:00"
+    },
+    {
+      "id": 312534,
+      "name": "Michelin Hochdruckreiniger MPX22EHDS mit Double Speed System (2200 W, 160 bar, 460 l/h)",
+      "category": "werkzeug",
+      "price": 66.1,
+      "priceBefore": 97.94,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3154lcvR5cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac5715890dc474e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:53:19+02:00"
+    },
+    {
+      "id": 287137,
+      "name": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan",
+      "category": "drogerie",
+      "price": 23.99,
+      "priceBefore": 51.75,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41EqGijyX+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d370d562c6b03bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:52:44+02:00"
+    },
     {
       "id": 167804,
       "name": "Milka Choco Wafer, 150 g (14er-Pack) | Waffelkeks mit feiner Kakaocrème-Füllung, umhüllt von Alpenmilch-Schokolade",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/2796f4b83e45f062?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:24:04+02:00"
-    },
-    {
-      "id": 314396,
-      "name": "PUMA Unisex ST Runner v2 Full L Sneaker, White-White, 47 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Schritt",
-      "category": "mode",
-      "price": 30.95,
-      "priceBefore": 59.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21qe9R0kyNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/add68364635a9db0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:23:24+02:00"
-    },
-    {
-      "id": 314395,
-      "name": "Richter Mädchen Clara Stiefel, Vulcano, 34 EU",
-      "category": "mode",
-      "price": 35.1,
-      "priceBefore": 59.75,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31aNVADUPQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/143baf84a61b420d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:23:24+02:00"
-    },
-    {
-      "id": 264103,
-      "name": "Severin Mini Raclette-Grill, 4 Personen, antihaftbeschichtete Grillplatte | Kleines Raclette, extra tiefe Pfännchen, kompakter Tischgrill, 600W Leistung, Black ",
-      "category": "haushalt",
-      "price": 31.98,
-      "priceBefore": 54.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41X+kLA13GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f8b047ca9050096?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:22:34+02:00"
     }
   ]
 }
