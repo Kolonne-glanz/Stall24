@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T08:32:23.602519+00:00",
+  "updated_at": "2026-12-28T08:34:23.323457+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 252700,
+      "name": "Lindt Schokolade | Napolitains in 6 Sorten, 1kg Beutel, Großpackung | Mini Täfelchen, Vollmilch Extra, Nuss, LINDOR, Cresta, Weisse Cresta, Crémant, zum Teilen ",
+      "category": "lebensmittel",
+      "price": 29.81,
+      "priceBefore": 43.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41t+TMNnemL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b80a0ba8d587d79?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:34:19+02:00"
+    },
+    {
+      "id": 313566,
+      "name": "adidas Herren Squadra 25 Cotton Polo Shirt, Black/White, 3XL",
+      "category": "sonstiges",
+      "price": 18.9,
+      "priceBefore": 30.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31cZU2q3+7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/12a2310e789b581f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:33:54+02:00"
+    },
     {
       "id": 313565,
       "name": "WIYETY Bento Lunchbox 4 Stück Brotdose mit Fächern mit 4 Gabel, Snackteller mit Fächern für Frühstück mit Transparentem Deckel für Verwendung in Küche, Picknick",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/521e20657593776f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:54:19+02:00"
-    },
-    {
-      "id": 68535,
-      "name": "OOONO P-DISC NO2 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit Zulassung vom KBA nach StVO - Elektrisch",
-      "category": "elektronik",
-      "price": 18.9,
-      "priceBefore": 34.95,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/414bejlaRbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b45f47cde25513da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:04+02:00"
-    },
-    {
-      "id": 81619,
-      "name": "Klarstein Mini Kühlschrank für Zimmer, 30L Mini-Kühlschrank für Getränke & Kosmetik, Kleine Minibar, Klein & Leise, Verstellbare Ablagen, Kleiner Skincare 5-15°",
-      "category": "haushalt",
-      "price": 127.34,
-      "priceBefore": 165.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31+-33A9UZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bdaaefc424c2407c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:59+02:00"
     }
   ]
 }
