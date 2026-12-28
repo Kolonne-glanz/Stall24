@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:44:29.778858+00:00",
+  "updated_at": "2026-12-28T18:46:28.900437+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 13180,
+      "name": "Govee Smart Glühbirne E27, WLAN LED Lampe RGBWW 800lm,dimmbare,2 Stück | Smart Bulb kompatibel mit Matter, Alexa und Google Assistant, 16 Millionen DIY-Farben,5",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 19.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41f72Gn9vKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/78c36a975f685dbf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:46:04+02:00"
+    },
+    {
+      "id": 315138,
+      "name": "Ficerd 3er-Pack Damen-Shirts mit Stehkragen, Kurzarm-Rollkragenoberteile, Schmal Geschnitten, Lässige Sommer-Basic-Shirts(Nebelblau, Rosa, Graugrün,M)",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 36.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qbbWxp3dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09af54f745cf0b4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:45:34+02:00"
+    },
+    {
+      "id": 286202,
+      "name": "Hasbro Beyblade X Victory Grip rechtsdrehendes Starter-Set",
+      "category": "spielzeug",
+      "price": 18.49,
+      "priceBefore": 29.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/318hdeU-MZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0dcfcc0f557cf90f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:45:04+02:00"
+    },
     {
       "id": 265913,
       "name": "StylSense Thermounterwäsche Herren Winter Lange Unterhosen Skiunterwäsche | Funktionsunterwäsche Thermohose Herren Set Warme Weich und Atmungsaktiv Thermo Ski U",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/550578eef9123629?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:39:59+02:00"
-    },
-    {
-      "id": 314014,
-      "name": "adidas Damen City Rain Parka Coat, olive strata, M",
-      "category": "sonstiges",
-      "price": 40.42,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31TKau1FpyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/24eba78a21cde0db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:39:49+02:00"
-    },
-    {
-      "id": 314886,
-      "name": "Digitale Küchenwaage, 0,1 g/10 kg, USB-C/AAA-Betrieb, große Wiegefläche | Bäckerprozent-Modus, TARA & HOLD, 10 Einheiten, PCS-Zählfunktion, beleuchtetes LCD für",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511BBNmcXTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93e1a714299724bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:39:09+02:00"
-    },
-    {
-      "id": 314399,
-      "name": "Jack Wolfskin AZURA PEAK DOWN COAT W RDS Daunenjacke Damen | Winddicht, wasserabweisend, atmungsaktiv, wärmend – Frauen Daunenmantel",
-      "category": "sonstiges",
-      "price": 99.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31yj4s8jwpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d160ff88755d057?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:39:04+02:00"
     }
   ]
 }
