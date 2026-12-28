@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:42:42.827502+00:00",
+  "updated_at": "2026-12-28T22:44:22.626678+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315453,
+      "name": "PUMA Kinder Trainingssjacke teamRISE Training Poly Jacket Jr 657393, Peacoat-Puma White, 152",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 34.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31QAp0APQwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e486ebf17ceb070a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:43:44+02:00"
+    },
     {
       "id": 182915,
       "name": "Elektrische Luftpumpe, Akku Fahrradpumpe, Tragbarer Reifenfüller mit Memory, 90s Schnellaufpumpen, Auto-Stopp, präzise Druckkontrolle, LED/SOS bei Pannen, 30 Mi",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/bb563b6386342033?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:22:19+02:00"
-    },
-    {
-      "id": 314968,
-      "name": "Ecover Apple Blossom und Mandel Duft Weichspüler, 750 ml",
-      "category": "drogerie",
-      "price": 6.41,
-      "priceBefore": 11.76,
-      "discount": 45,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31PTGMcycSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f6404abbf65562f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:21:49+02:00"
     }
   ]
 }
