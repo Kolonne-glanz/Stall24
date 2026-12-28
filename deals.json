@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:18:23.172498+00:00",
+  "updated_at": "2026-12-28T06:20:42.924649+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 10368,
+      "name": "DJI ROMO P Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Transparentes Design von Roboter und Ladestation, 25.000 Pa Saugkraft, Hinderniserkennung auf Dr",
+      "category": "haushalt",
+      "price": 573.12,
+      "priceBefore": 0.0,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/41E-KLWz7NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6821a6350e1eba8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:20:24+02:00"
+    },
     {
       "id": 300342,
       "name": "Tommy Hilfiger Herren Jeans Hose Madison Rio Blue Regular Fit, Blau (Rio Blue), 46W/32L",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/0b004bf0ff0d5dac?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:49:59+02:00"
-    },
-    {
-      "id": 313123,
-      "name": "TRKOY 45W Power Bank Klein 20000mAh Handyakkus mit Integriertem USB-C Kabel | LED-Digitalanzeige, Flugtauglich 35% Kleiner für Reisen, Externer Akku für iPhone ",
-      "category": "elektronik",
-      "price": 27.98,
-      "priceBefore": 126.99,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/31BwswK+NvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/392404954d5f5124?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:49:34+02:00"
     }
   ]
 }
