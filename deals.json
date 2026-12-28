@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T12:24:25.288681+00:00",
+  "updated_at": "2026-12-28T12:26:34.298319+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 3579,
+      "name": "Siddhe V-Ausschnitt Bluse 3/4 Ärmel Damen Oberteile Casual Tunika Tops Arbeit Hemd Longshirt Reißverschluss A-Linie T-Shirt Elegant Business Damenblusen Schwarz",
+      "category": "mode",
+      "price": 17.33,
+      "priceBefore": 28.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51k9xS46KiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ff5612c4c71036b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:26:24+02:00"
+    },
+    {
+      "id": 298137,
+      "name": "L'Oréal Paris Telescopic Lift Mascara, Langanhaltendes Lifting bis zu 36 Stunden, Sichtbar mehr Wimpernlänge, Kein Verklumpen, kein Verschmieren & kein Krümeln,",
+      "category": "drogerie",
+      "price": 6.03,
+      "priceBefore": 14.99,
+      "discount": 60,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BlONW5NNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b4b0119f2edf592?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:26:19+02:00"
+    },
+    {
+      "id": 230345,
+      "name": "Creality Ender PLA Filament 1,75mm, Mehrfarbig, 12kg Großspule, Maßgenauigkeit ±0,03mm, PLA Filament für 3D-Drucker, kompatibel mit FFF Druckern, hohe Druckqual",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51agtufeSyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/12c2f179a5d83bab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:25:04+02:00"
+    },
     {
       "id": 300749,
       "name": "GUESS Shopper Amorette 2 in 1 Tote Bag Beige",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/b9d3c8180cb9edce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:47:19+02:00"
-    },
-    {
-      "id": 314005,
-      "name": "MEANBEAUTY kopftücher für damen Quadratische Schals Satin halstuch 70cm | Haartücher in Seidenoptik Tüche Bandana 70x70cm Modetücher zum Haarewickeln, Schlafen ",
-      "category": "mode",
-      "price": 3.58,
-      "priceBefore": 5.12,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41eeN3hlVRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88872cc08c288675?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:47:19+02:00"
-    },
-    {
-      "id": 314003,
-      "name": "FLEXISPOT Monitor Halterung | Für 17–39-Zoll-Monitore, 3–12 kg Tragkraft, 360° drehbar, 48 cm Höhe, 60 cm Ausladung, 3-Schritte-Montage, Schwarz Pro",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 79.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Ke5bwHBaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6af1aa3534f6148?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:46:24+02:00"
-    },
-    {
-      "id": 314002,
-      "name": "Onlevida S/S Short Dress Wvn Noos | Normal geschnitten fit, Kurzarm, Mini, Casual, Bei max. 30 grad im schongang waschen",
-      "category": "mode",
-      "price": 14.37,
-      "priceBefore": 23.9,
-      "discount": 40,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51CbS4AqTvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16fae8a08510720d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:45:49+02:00"
     }
   ]
 }
