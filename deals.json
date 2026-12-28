@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T09:30:50.193689+00:00",
+  "updated_at": "2026-12-28T09:32:23.340092+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 301999,
+      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 28.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:32:19+02:00"
+    },
+    {
+      "id": 295181,
+      "name": "Liebeskind Berlin Armbanduhr LT-0156-MQ IP black",
+      "category": "mode",
+      "price": 49.76,
+      "priceBefore": 60.12,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/31+J-s34GDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08137a1cef24f2fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:31:49+02:00"
+    },
+    {
+      "id": 313755,
+      "name": "Aomig Hosenträger für Herren, Paillettenhosenträger | Extra Breit 2,5 Cm mit 3 Metall Clips, Einstellbar und Elastisch Einheitsgröße für Männer und Damen Unisex",
+      "category": "spielzeug",
+      "price": 4.99,
+      "priceBefore": 7.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41dE1smgOHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/534eb0633bc8244e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:31:44+02:00"
+    },
+    {
+      "id": 157448,
+      "name": "Rieker Damen W2200 Sneaker Low Rosa 39",
+      "category": "mode",
+      "price": 51.36,
+      "priceBefore": 79.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/21jt5y5yElL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af8e4dcb99c9c0bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:31:04+02:00"
+    },
+    {
+      "id": 313753,
+      "name": "Intex 'Family Pool' Planschbecken für Kinder 203x152x48cm (57180NP) | Bei 34 cm Füllhöhe ca. 540 l Wasser, integriertes Bodenventil für schnelle Entleerung, Rep",
+      "category": "garten",
+      "price": 20.73,
+      "priceBefore": 37.0,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/31aKJUopkVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/35473d704cea4f69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:30:59+02:00"
+    },
     {
       "id": 301278,
       "name": "Raclette Set für 8 Personen mit Pfännchen & Schaber - Rostfrei & Regulierbar mit Crêpes-Maker (Rund)",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ce0f8c5e688f9a42?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:53:19+02:00"
-    },
-    {
-      "id": 313637,
-      "name": "BoyKeep 2K 3MP WLAN Überwachungskamera Innen, 360° Indoor Kamera, Haustierkamera mit App, Baby Kamera mit Nachtsicht, 2,4/5 GHz WLAN, Bewegungserkennung, Zwei-W",
-      "category": "werkzeug",
-      "price": 21.99,
-      "priceBefore": 29.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41zl0XO1Z-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/58b1d52806176600?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:49+02:00"
-    },
-    {
-      "id": 32435,
-      "name": "Anker 140W USB C Ladegerät, Laptop Ladegerät, 4-Port Multi-Geräte Netzteil | Smart Display und Multi-Geräte Schnellladen mit Touch-Steuerung, für MacBook, iPhon",
-      "category": "elektronik",
-      "price": 67.44,
-      "priceBefore": 89.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41FtUA5pU0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/74ef3c011a8377ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:49+02:00"
-    },
-    {
-      "id": 313635,
-      "name": "Blink Outdoor 2K+ Kamera (neueste Gen.), 2er-Pack mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audi",
-      "category": "elektronik",
-      "price": 62.99,
-      "priceBefore": 179.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/21DXLRDQPbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8c3258cb4512398?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:39+02:00"
-    },
-    {
-      "id": 14912,
-      "name": "roba Kombi-Hochstuhl, Hochstuhl mit Essbrett wandelbar zu Tisch & Stuhl, Kinderhochstuhl Holz natur, Sitz gepolstert Folie ‚Little Stars‘ 7512F190",
-      "category": "baby",
-      "price": 47.8,
-      "priceBefore": 79.9,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31nV28TvvnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0fe15b021c96baa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:39+02:00"
-    },
-    {
-      "id": 313633,
-      "name": "marctronic LED Stehlampe Wohnzimmer Dimmbar, 18W 1800LM Sofa Leselampe mit Magnet-Fernbedienung, 4 Modi Stufenlos Dimmbar, Flexibler Schwanenhals, Schwarz",
-      "category": "haushalt",
-      "price": 37.99,
-      "priceBefore": 49.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41Hq-V37WBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8403f9110ca467f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:52:29+02:00"
     }
   ]
 }
