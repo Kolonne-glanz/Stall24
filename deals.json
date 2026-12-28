@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:01:22.876432+00:00",
+  "updated_at": "2026-12-28T16:02:26.390815+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 296677,
+      "name": "Ring Intercom Video (neueste Gen.) und Fire TV Stick 4K Plus | Upgrade für deine Gegensprechanlage",
+      "category": "elektronik",
+      "price": 72.99,
+      "priceBefore": 184.98,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21WVzjwMMlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3168d1f94dc7e796?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:01:34+02:00"
+    },
+    {
+      "id": 273361,
+      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
+      "category": "elektronik",
+      "price": 88.99,
+      "priceBefore": 129.0,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:01:34+02:00"
+    },
     {
       "id": 314138,
       "name": "Sth Big Seamless String Tanga Damen Nahtlose Unterwäsche Frauen Sport Slip | Tanga Damen Nahtlos,Unsichtbar Unterhosen,Baumwollzwickel Ohne Naht Slip,Scalloped ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/7afe4dc56c57578a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:16:24+02:00"
-    },
-    {
-      "id": 314569,
-      "name": "Yale Linus Smart Lock L2 Lite - Schwarz - 05/109100/MB - Schlüsselloser Zugang - Einfache Installation - Matter-kompatibel | Digitale Schlüssel - Echtzeitaktivi",
-      "category": "werkzeug",
-      "price": 97.81,
-      "priceBefore": 139.0,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31noMZSeu6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6b32951905947c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:16:19+02:00"
-    },
-    {
-      "id": 314568,
-      "name": "LEGO Disney Pixar Alien mit Pizza Planet Raketenfahrt 43307 | Spielzeug ab 9 Jahren für Mädchen & Jungen, Spielzeug-Raumschiff mit Alien Figur als DIY Deko, Ges",
-      "category": "spielzeug",
-      "price": 47.27,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51FzSBGjvmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4150b80183063b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:15:49+02:00"
     }
   ]
 }
