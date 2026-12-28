@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T16:54:26.200755+00:00",
+  "updated_at": "2026-12-28T16:56:25.025493+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314914,
+      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr & Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ Sportmodi, IP68",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 149.92,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41CI5sIkuDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8859aca5ff2fe15c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:56:19+02:00"
+    },
+    {
+      "id": 186298,
+      "name": "Karl Lagerfeld Jeans Damen Denim Double Mini Skirt Mittelblau Blockiert XS",
+      "category": "mode",
+      "price": 12.08,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Zws5R1HQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd96b6983113e08f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:54:59+02:00"
+    },
+    {
+      "id": 139663,
+      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
+      "category": "sonstiges",
+      "price": 10.25,
+      "priceBefore": 20.0,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:54:49+02:00"
+    },
     {
       "id": 147128,
       "name": "Biotherm Homme Aquapower Duschgel, Shower Gel & Shampoo | Belebendes Körper- und Haarpflege für Männer mit Life Plankton, für eine erfrischte und hydratisierte ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/3c3111cabc679500?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:57:24+02:00"
-    },
-    {
-      "id": 314663,
-      "name": "Paco Home Teppich Wohnzimmer Schlafzimmer Kurzflor Waschbar Einfarbiges Muster Flauschig Weich rutschfest Moderne Deko, Grösse:80x150 cm, Farbe:Creme",
-      "category": "haushalt",
-      "price": 12.53,
-      "priceBefore": 19.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51oLl+d2vfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18c5f457e99da2ee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:57:09+02:00"
-    },
-    {
-      "id": 314662,
-      "name": "Amazon Echo Show 8 (neueste Generation), brillantes 8,7-Zoll-Display + Verstellbarer Ständer von Amazon | Für Amazon Echo Show 8 und 11",
-      "category": "elektronik",
-      "price": 142.28,
-      "priceBefore": 259.98,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41T4-pX4BbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09823136e6fcabc9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:56:59+02:00"
-    },
-    {
-      "id": 306881,
-      "name": "OCTOPATH TRAVELER II [Switch 2]",
-      "category": "medien",
-      "price": 35.59,
-      "priceBefore": 59.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51mTYbViKPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8fb1a099d5e3274?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:56:29+02:00"
     }
   ]
 }
