@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:08:24.305163+00:00",
+  "updated_at": "2026-12-28T22:10:40.470812+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315418,
+      "name": "Sanabelle Meat Bites Frisches Rindfleisch 7 x 55 g Katzen-Leckerlis | Softe Leckerchen mit 86% Fleischanteil, getreidefreie Rezeptur, ohne Zuckerzusatz, Made in",
+      "category": "sonstiges",
+      "price": 7.82,
+      "priceBefore": 12.0,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41R95DrHUcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f457e377c0f625a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:09:49+02:00"
+    },
+    {
+      "id": 256447,
+      "name": "CMP Unisex Kinder Kid Jacket Rain Fix Hood Regenjacke, Bluesteel, 116 EU",
+      "category": "sonstiges",
+      "price": 19.99,
+      "priceBefore": 29.95,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rMYzNbayL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5a1952b81ee15ee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:08:29+02:00"
+    },
     {
       "id": 315416,
       "name": "Just for men for Men Schnurrbart und Bart Hellbraun Farbstoff, eliminiert Grau für ein dickeres und volleres Aussehen – M25",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6afa5b9c0d83b697?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:00:49+02:00"
-    },
-    {
-      "id": 315163,
-      "name": "OLYCRAFT Windspiel Glücksklee Windspiel Mit Vierblättrigen Blättern Trauer Windglocke Gedenk Hängende Windglocke Für Terrasse Garten Oder Terrasse – als Dekorat",
-      "category": "haushalt",
-      "price": 5.99,
-      "priceBefore": 35.89,
-      "discount": 83,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51zKjJOugcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5eacc903cad526e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:59:39+02:00"
-    },
-    {
-      "id": 150538,
-      "name": "VICSEED Handyhalterung Auto Magnet Lüftung für Magsafe Autohalterung [Starker Magnet mit 20 xN55] Magnetische KFZ Handy Halterung Kompatibel für iPhone 18 17 16",
-      "category": "elektronik",
-      "price": 23.32,
-      "priceBefore": 35.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51HRuWFECgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26794643764276d5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:59:29+02:00"
     }
   ]
 }
