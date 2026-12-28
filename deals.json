@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T11:16:24.312741+00:00",
+  "updated_at": "2026-12-28T11:18:25.141043+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314089,
+      "name": "Rieker Herren B2173 Slipper, Almond Fox Navy B2173 24, 45 EU",
+      "category": "mode",
+      "price": 26.04,
+      "priceBefore": 48.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314qbdp83PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/359b561411d00653?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:18:04+02:00"
+    },
+    {
+      "id": 314088,
+      "name": "s.Oliver Ohrringe 925 Sterling Silber/Edelstahl Damen, Ohrschmuck, Kommt in Schmuck Geschenk Box",
+      "category": "mode",
+      "price": 14.97,
+      "priceBefore": 41.9,
+      "discount": 64,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31x1Ucgf+qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f7ad11a4cbbe5ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:16:34+02:00"
+    },
     {
       "id": 191376,
       "name": "PONY DANCE Thermovorhang Kälteschutz Graue Blickdichte Vorhänge mit Ösen | 2er Set H245 x B140cm, Gardinen Abdunkelnd, für Wohnzimmer Schlafzimmer Guten Schlaf,",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/030c7190393017f1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:01:14+02:00"
-    },
-    {
-      "id": 313836,
-      "name": "NAME IT Mädchen Nmfvigga Capsl Dress F1 Noos, Pirouette, 122 cm",
-      "category": "mode",
-      "price": 4.39,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Dv8JVg7zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ac976f066c86da3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:00:49+02:00"
-    },
-    {
-      "id": 313835,
-      "name": "2026 Haartrockner, 160.000 U/min Hochgeschwindigkeits Ionen Föhn, Schnelles Trocknen, 200 Million Negativ Ionen Fön, 59dB geräuscharme Thermocontrol Haarföhn mi",
-      "category": "drogerie",
-      "price": 59.99,
-      "priceBefore": 148.88,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rk5S5352L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0070757c90fee0b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:00:04+02:00"
     }
   ]
 }
