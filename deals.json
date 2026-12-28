@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:12:30.746748+00:00",
+  "updated_at": "2026-12-28T02:14:23.446099+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313017,
+      "name": "Superfit Jungen Free Ride HELLGRÜN/SCHWARZ 7500",
+      "category": "mode",
+      "price": 33.0,
+      "priceBefore": 89.95,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/21QRrETD-uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0c24af798f83446?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:14:04+02:00"
+    },
     {
       "id": 268515,
       "name": "TXX LED Maske, Rot & Blau, 432 LED-Chips, 630/850/460 nm, 2×1000mAh | LED Gesichtsmaske, 5 Modi, Rotlicht Maske Gesicht, Magnetsteuerung, Timer 10/20/30 Min, Au",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f026229b2eb0da25?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:33:19+02:00"
-    },
-    {
-      "id": 7936,
-      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
-      "category": "sonstiges",
-      "price": 9.74,
-      "priceBefore": 16.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:33:09+02:00"
     }
   ]
 }
