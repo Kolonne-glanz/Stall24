@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:56:27.380995+00:00",
+  "updated_at": "2026-12-28T19:58:27.875594+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315252,
+      "name": "SOFPLATE 26 Stück Große Buchstabenperle Mit Großem Loch Große Alphabetperlen Silberfarbene AZ Großbuchstaben Anfangsbuchstaben Lose Zwischenstücke Für Schmuckhe",
+      "category": "haushalt",
+      "price": 8.89,
+      "priceBefore": 12.39,
+      "discount": 28,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41baBAJ6hmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e2deb6928abf60a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:58:09+02:00"
+    },
+    {
+      "id": 180712,
+      "name": "Psi Patrol: Plüschheld im Fahrzeug: Marshall",
+      "category": "spielzeug",
+      "price": 6.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51AWv-4+myL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dafd5b212ff5bc7c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:57:04+02:00"
+    },
     {
       "id": 109313,
       "name": "PUMA Unisex Epic Flip V3 Flip-Flops, Poised Pink-Berry, 42 EU | Reinschlüpfen und den Sommer spüren, leichtes Fußbett aus EVA und strukturierte Sohle für Strand",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d3554f7380f6adc6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:35:44+02:00"
-    },
-    {
-      "id": 311275,
-      "name": "Amazon Alexa-Sprachfernbedienung für Fire TV (4. Gen.) | Mit TV-Steuerungstasten, Kompatibles Fire TV-Gerät erforderlich",
-      "category": "elektronik",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314r0RGlpoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32ef1f1a62435f29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:35:19+02:00"
-    },
-    {
-      "id": 215145,
-      "name": "MediaRange USB-Stick USB 2.0 8GB Schwarz | mit Drehkappe | Plug & Play | für Windows, macOS & Linux",
-      "category": "elektronik",
-      "price": 3.95,
-      "priceBefore": 6.49,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41UBFr2mPIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/203817b4d58bfeaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:33:54+02:00"
     }
   ]
 }
