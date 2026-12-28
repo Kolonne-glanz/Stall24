@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:04:27.480487+00:00",
+  "updated_at": "2026-12-28T22:06:25.251483+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315412,
+      "name": "Beef Tallow Sonnencreme Gesicht, Zinkoxid Sonnencreme mit Feuchtigkeit, 50g | Sonnenschutzcreme mit Grass-Fed Tallow, Nicht Fettend Sonnenschutz, Beruhigend Tal",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 7.77,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dBDIj6thL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75c4bed23aadf367?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:05:29+02:00"
+    },
     {
       "id": 220089,
       "name": "UGREEN Bluetooth 5.4 Adapter Flugzeug Bluetooth Transmitter Sender Airfly | 19 Std, Bluetooth Splitter für 2 Airpods oder Kopfhörer,Sender für 3,5mm AUX Klinke,",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/099d0d7bc6497a22?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:57:04+02:00"
-    },
-    {
-      "id": 152287,
-      "name": "PUMA Damen Carina L Sneakers, Puma White-Puma White-Puma Silver, 40 EU | Perforiertes Leder und griffige Gummisohle, lässiger Look der kalifornischen 80er für j",
-      "category": "mode",
-      "price": 28.78,
-      "priceBefore": 64.95,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21jcwMB-DyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00ccc44f195231e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:56:24+02:00"
     }
   ]
 }
