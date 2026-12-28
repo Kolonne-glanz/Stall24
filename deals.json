@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T08:06:21.539939+00:00",
+  "updated_at": "2026-12-28T08:08:29.957960+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 388,
+      "name": "Ring Intercom Audio | Mach deine Gegensprechanlage intelligenter, Audio-Streaming, virtuelle Schlüssel und Fernzugriff, Zur Selbstinstallation",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 79.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/21Sn47ycXuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fd6952745c3a3c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:08:29+02:00"
+    },
+    {
+      "id": 32797,
+      "name": "KIVY Gewürzgläser mit Streueinsatz - 24x 120ml + 240 Etiketten - Luftdicht | Wasserfeste Etiketten - Luftdichte Gewürzgläser Eckig - Gewürzstreuer Glas - Spice ",
+      "category": "haushalt",
+      "price": 29.73,
+      "priceBefore": 49.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/51D+S09ajeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e592d27c3bbfc328?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:06:54+02:00"
+    },
     {
       "id": 313472,
       "name": "Aseniza Damen Schlafanzug Kurz Pyjama Shorty Set Baumwolle Sommer Kurzarm Top Schlafhose Sleepwear Nachtwäsche Hausanzug Brusttasche Navyblau XXL",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/7e48c4142055e64c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:20:29+02:00"
-    },
-    {
-      "id": 313354,
-      "name": "PRSTENLY Jugendweihe Geschenke Mädchen, 9OZ Lavendel Duftkerze | Geschenk Jugendweihe für Mädchen Schwester Tochter Nichte Nichte, Alles Gute zur Jugendweihe",
-      "category": "haushalt",
-      "price": 1.99,
-      "priceBefore": 9.99,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/41t3-B1wReL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6db089979a8bb77?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:20:19+02:00"
-    },
-    {
-      "id": 313352,
-      "name": "TDONE Unterhosen Damen Unterwäsche Nahtlos 6er Pack Frauen High Waist | Lasercut-Kanten ohne Naht, hoher Doppelbund, etikettenlos, für Alltag und Büro, Größen S",
-      "category": "mode",
-      "price": 4.02,
-      "priceBefore": 16.9,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/414vyIts8DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/77fe61a28d95fa12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:19:34+02:00"
     }
   ]
 }
