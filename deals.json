@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T20:52:51.540784+00:00",
+  "updated_at": "2026-12-28T20:54:27.174470+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 307053,
+      "name": "Calvin Klein Herren Jeans Hose Essential Black Slim Fit, Schwarz (Ck Essential Black), 40W/34L",
+      "category": "mode",
+      "price": 27.17,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31eGkNbZVoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c0c6ee98af31651?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:53:49+02:00"
+    },
     {
       "id": 83091,
       "name": "Rii Tastatur Kabelgebunden, PC Tastatur USB für Computer, Laptop, Mac, Windows, macOS, QWERTZ Deutsches Layout– Schwarz",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/d21846ee22c03c9f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:21:14+02:00"
-    },
-    {
-      "id": 315088,
-      "name": "Levi's Men's Graphic Crewneck Regular Fit Tee T-Shirt",
-      "category": "mode",
-      "price": 11.0,
-      "priceBefore": 17.47,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/316Vkj302SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9f15cef2952d6da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:21:04+02:00"
     }
   ]
 }
