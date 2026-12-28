@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:44:35.354728+00:00",
+  "updated_at": "2026-12-28T04:46:22.597549+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 2.27,
+      "priceBefore": 2.39,
+      "discount": 5,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:45:59+02:00"
+    },
     {
       "id": 313121,
       "name": "Rasierer Damen,3-In-1 Intimrasierer für Frauen,Gesichtshaarentferner,Damenrasierer Elektrisch Nass-Trockenrasierer Ipx7 Wasserdicht Trimmer Damen,für Bikinizone",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:00:49+02:00"
-    },
-    {
-      "id": 217524,
-      "name": "Axe 3-in-1 Duschgel & Shampoo Dark Temptation 250 ml | für ganztägige Frische, unwiderstehlichen Duft und eine angenehme Dusche dermatologisch getestet",
-      "category": "elektronik",
-      "price": 12.98,
-      "priceBefore": 19.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41GE4yr31JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3a98c3472e8fe0b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:00:09+02:00"
     }
   ]
 }
