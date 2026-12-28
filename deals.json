@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T23:28:42.114433+00:00",
+  "updated_at": "2026-12-28T23:30:54.648243+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298609,
+      "name": "TCL 55V6D 55 Zoll Fernseher, 4K Smart TV, Fire TV, Dolby Atmos, HDR10+ | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Alexa-kompatibel",
+      "category": "elektronik",
+      "price": 329.0,
+      "priceBefore": 499.0,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41RPUDxWpXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fd1e7f2602f130ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:30:54+02:00"
+    },
+    {
+      "id": 315507,
+      "name": "Superfit Mädchen FUSSBETTPANTOFFEL Schwarz 0010",
+      "category": "mode",
+      "price": 15.0,
+      "priceBefore": 35.95,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31fRTO1knXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eae912545b304d8b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:29:44+02:00"
+    },
+    {
+      "id": 315506,
+      "name": "Allthemen Herren Steppweste mit Kapuze Leicht Sportweste Winter Casual | Pufferweste Gefüttert, Daunenweste Freizeit, Outdoorweste Warm, Winterwesten Bequem, Di",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 38.99,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31yRzy6SPjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ff4bfc5a13830c6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:29:24+02:00"
+    },
+    {
+      "id": 315505,
+      "name": "Cecil Damen 3231653 Vanilla White XL",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 39.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31cBRnICRFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/013b5e1bcdbf2478?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:28:44+02:00"
+    },
     {
       "id": 315504,
       "name": "Superfit Baby Jungen - Schuhe HUSKY1 Boot, Modern, SCHWARZ/HELLBLAU 0000, 19",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/8ac976f066c86da3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:00:54+02:00"
-    },
-    {
-      "id": 315257,
-      "name": "SOFPLATE 300 Stück Holzwürfel 12mm Kleine Holzwürfel zum Basteln 12mm Holzwürfel Blanko Holzklötzchen zum Basteln Natürliche Bastelklötzchen Holzklötze zum Bast",
-      "category": "haushalt",
-      "price": 8.69,
-      "priceBefore": 16.25,
-      "discount": 47,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511XkuJlEmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8edc4fa6c0609301?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:59:39+02:00"
-    },
-    {
-      "id": 315256,
-      "name": "Snackles Serie 2 35 cm ZURU Kuschelig-weiches, beruhigendes, 35 cm großes Plüschspielzeug mit Snackmarken-Accessoire (Marty), Basink-Robbin Einhorn",
-      "category": "spielzeug",
-      "price": 12.14,
-      "priceBefore": 21.99,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Hu5WOpNHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33192c7022329ecf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:59:19+02:00"
-    },
-    {
-      "id": 315255,
-      "name": "Denash Tragbarer -Ventilator, Batteriebetriebener Baustellenventilator für PARKSIDE 20V TEAM, Bürstenloser Motor-Baustellenventilator mit USB-A- und -Anschlüsse",
-      "category": "werkzeug",
-      "price": 8.54,
-      "priceBefore": 41.34,
-      "discount": 79,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31QcNRTYv9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c78a75e91471187b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:58:44+02:00"
-    },
-    {
-      "id": 315254,
-      "name": "Vila Female Blazer VINICE 3/4-Arm | Blazer",
-      "category": "mode",
-      "price": 32.99,
-      "priceBefore": 49.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31xIKBT2XOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/507cfcfea960939f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:58:39+02:00"
     }
   ]
 }
