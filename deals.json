@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T14:06:30.255016+00:00",
+  "updated_at": "2026-12-28T14:08:39.298730+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314549,
+      "name": "UGREEN Dockingstation 3 Monitore für Windows, 2,5 GbE, ohne Netzteil | Netzteil Nicht enthalten, Nicht für Mac, 2,5 Gigabit Ethernet, 5X USB Ports, SD/TF",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/310WXHIkcVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67305fc81657b659?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:07:34+02:00"
+    },
+    {
+      "id": 314548,
+      "name": "Sonnengöttin Halo Stirnband,Sonne Kostüm Costume Accessories | Sonnengöttin Heiligenschein Kopfschmuck,Haarreif Sonne Halskette & Ohrringe für Karneval Frauen B",
+      "category": "spielzeug",
+      "price": 8.99,
+      "priceBefore": 50.93,
+      "discount": 82,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41odfUj1gXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81cb5d8d71a2a75f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:06:54+02:00"
+    },
+    {
+      "id": 314547,
+      "name": "KADAX Aufbewahrungsbox mit Deckel, 30 x 20 x 27 cm, Aufbewahrungskorb | Aufbewahrungsbehälter aus Kunststoff, Papierkorb mit Tragegriff, Kunststoffbox für Bad, ",
+      "category": "haushalt",
+      "price": 9.0,
+      "priceBefore": 15.99,
+      "discount": 44,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jbsiwMy2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3897c287eed1166d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:06:49+02:00"
+    },
     {
       "id": 314545,
       "name": "Razer Barracuda Pro - Kabelloses Gaming-Headset mit Hybrid ANC (THX Achromatic Audio Amplifier, Triforce 50mm Treiber, Integriertes Beamforming Noise-Cancelling",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/2543ad4578bc1f24?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T13:39:04+02:00"
-    },
-    {
-      "id": 314295,
-      "name": "HUGO BLUE2_Naolo",
-      "category": "mode",
-      "price": 15.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21JiD0GXPFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/356be2a37713d7df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:39:04+02:00"
-    },
-    {
-      "id": 314294,
-      "name": "OSRAM LED Base Classic A 100 2700 K 13 W 1521 lm | LED Base Classic A 100, LED Lamps, Weiß, 60 mm dia, 10000 h, 5-Pack",
-      "category": "haushalt",
-      "price": 7.2,
-      "priceBefore": 14.99,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Muzz05clL._SL500_.jpg",
-      "url": "https://s.pirat.deals/972469cc18adb744?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:37:59+02:00"
-    },
-    {
-      "id": 314293,
-      "name": "Petit Bateau Body bébé à col brodé et message en poitrine",
-      "category": "mode",
-      "price": 6.73,
-      "priceBefore": 20.24,
-      "discount": 67,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/215tM5UTeXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/547cb4841761ce5b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:37:39+02:00"
     }
   ]
 }
