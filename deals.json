@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T05:48:32.920076+00:00",
+  "updated_at": "2026-12-28T05:50:37.377324+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292996,
+      "name": "Ring Akku-Videotürklingel 2K (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 149.98,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/21cvTveVB+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a54014a464bc64cb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:49:39+02:00"
+    },
     {
       "id": 313192,
       "name": "Yaheetech Schreibtisch Computertisch auf Rollen 79 x 56 x 51cm Eiche Hell | Schreibtisch mit Schublade & Ablage für Ordnung, Stabiler PC-Tisch, fürs Homeoffice ",
@@ -1428,18 +1440,6 @@
       "discount": 40,
       "image": "https://m.media-amazon.com/images/I/41855KJA8VL._SL500_.jpg",
       "url": "https://s.pirat.deals/ceb6a61c8500bc3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:33:29+02:00"
-    },
-    {
-      "id": 313074,
-      "name": "Waterdrop Wasserfilter Kompatibel mit Smart, Smart+, 24233, Jura E8, E6 (2) | Kompatibel mit Jura Kaffeevollautomat, mit RFID Filterpatrone, Reduzieren PFAS, PF",
-      "category": "haushalt",
-      "price": 17.99,
-      "priceBefore": 23.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/310Bs-XhGoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c07978cd816e3718?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:33:29+02:00"
     }
