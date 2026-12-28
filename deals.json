@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:54:24.796044+00:00",
+  "updated_at": "2026-12-28T15:56:28.692858+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314808,
+      "name": "Luofanfei Samt Fleece Winter Bettwäsche 135x200 Rot Flauschig Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
+      "category": "haushalt",
+      "price": 9.9,
+      "priceBefore": 36.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51nIEZP6FvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5979f4858d41c910?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:55:29+02:00"
+    },
     {
       "id": 314807,
       "name": "Subtail 216 Stück Magnetische Bausteine Set für Kinder ab 3-9 Jahren | STEM Magnetspielzeug, Kreatives Magnetbausteine mit Aufbewahrung, Geschenk für Halloween,",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/6d32b2b4dce3f7ba?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:11:14+02:00"
-    },
-    {
-      "id": 229282,
-      "name": "NAME IT Ryan Straight Fit Jeans 10 Years | Jeans",
-      "category": "mode",
-      "price": 14.85,
-      "priceBefore": 32.99,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3194qKR2IcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e72aef52ce066f44?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:10:34+02:00"
     }
   ]
 }
