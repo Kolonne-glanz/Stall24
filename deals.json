@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T19:44:29.434828+00:00",
+  "updated_at": "2026-12-28T19:46:45.006402+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 32797,
+      "name": "KIVY Gewürzgläser mit Streueinsatz - 24x 120ml + 240 Etiketten - Luftdicht | Wasserfeste Etiketten - Luftdichte Gewürzgläser Eckig - Gewürzstreuer Glas - Spice ",
+      "category": "haushalt",
+      "price": 29.73,
+      "priceBefore": 49.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51D+S09ajeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e592d27c3bbfc328?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:46:39+02:00"
+    },
+    {
+      "id": 44181,
+      "name": "Kenwood Easy Chop CHP61.100WH Zerkleinerer, elektrischer Mini Universalzerkleinerer mit 2 Geschwindigkeitsstufen, 0,5 l Arbeitsbehälter, 500 Watt, Weiß",
+      "category": "haushalt",
+      "price": 22.49,
+      "priceBefore": 41.84,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sMvzQPUIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/503ecf26bee55566?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:45:59+02:00"
+    },
+    {
+      "id": 252428,
+      "name": "SMARTIES Multipack Rolle mit bunten Schokolinsen, 1er Pack (4 x 34g) | Kleine Rolle mit bunten SMARTIES Schokolinsen, ideal für Kindergeburtstage und zum Backen",
+      "category": "lebensmittel",
+      "price": 1.77,
+      "priceBefore": 1.86,
+      "discount": 5,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51dPtDmp5AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1e085ca0fefd09f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:45:04+02:00"
+    },
     {
       "id": 314748,
       "name": "kinder Mini Friends Knusperkeks, Schokoladen-Spezialität 122 g | Vollmilchschokolade mit knusprigem Keks & Milchfüllung, für Nikolausstiefel, Weihnachtsteller &",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/74d7b43f76cfef76?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:29:54+02:00"
-    },
-    {
-      "id": 55861,
-      "name": "432 Stück Pimple Patches Herz, Bunte Anti Pickel Patch Herz Hydrocolloid Akne Pflaster, Unsichtbare Acne Patch mit 10 Alkoholtupfern und Pinzette, für Gesicht, ",
-      "category": "drogerie",
-      "price": 5.99,
-      "priceBefore": 8.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/418tbttYRIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad788c7155366110?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:29:29+02:00"
-    },
-    {
-      "id": 148332,
-      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
-      "category": "sonstiges",
-      "price": 35.99,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:29:19+02:00"
-    },
-    {
-      "id": 11894,
-      "name": "Grand Theft Auto VI - PlayStation 5 (Code in der Box)",
-      "category": "medien",
-      "price": 78.94,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51v4bQip2IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e164c0dd75174919?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:29:19+02:00"
     }
   ]
 }
