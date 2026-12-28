@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T10:01:01.780373+00:00",
+  "updated_at": "2026-12-28T10:02:23.221205+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 245,
   "deals": [
+    {
+      "id": 313839,
+      "name": "Brütting Damen Circle Walkingschuhe, Braun Bordeaux Schwarz, 36 EU",
+      "category": "mode",
+      "price": 18.54,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41+OdYo4R8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e341413e7439f42c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:02:19+02:00"
+    },
+    {
+      "id": 183407,
+      "name": "D-Link DAP-1620 AC1300 Wi-Fi Range Extender (bis zu 1300 Mbit/s, Dualband, 1x 10/100/1000 Mbit/s, LED-Signalstärkeanzeige, Repeater- oder AP-Modus, WPS-Taste, D",
+      "category": "elektronik",
+      "price": 37.9,
+      "priceBefore": 44.0,
+      "discount": 14,
+      "image": "https://m.media-amazon.com/images/I/31V1Q5YcrvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f9d8029858f4e4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:01:29+02:00"
+    },
+    {
+      "id": 313837,
+      "name": "Bresdk BH Damen ohne Bügel Komfort Jelly Bra Seamless Mesh Weiß XL | Nahtloser BH ohne Bügel, T-Shirt BH, Tiefer V-Ausschnitt, Gepolsterte Cups, Verstellbare Tr",
+      "category": "mode",
+      "price": 6.37,
+      "priceBefore": 14.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41a7n93RdeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/030c7190393017f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:01:14+02:00"
+    },
     {
       "id": 313836,
       "name": "NAME IT Mädchen Nmfvigga Capsl Dress F1 Noos, Pirouette, 122 cm",
@@ -2906,42 +2942,6 @@
       "url": "https://s.pirat.deals/36ce8b76fb7059ab?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:40:44+02:00"
-    },
-    {
-      "id": 313589,
-      "name": "HOKO Kinderschreibtisch Set höhenverstellbar, Kinderstuhl für Kinderzimmer | 120x60 cm Arbeitsfläche mit neigbare Tischplatte, Kinderstuhl mit vielseitig verste",
-      "category": "haushalt",
-      "price": 524.99,
-      "priceBefore": 698.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31toklxUhRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28f683a7738c3029?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:44+02:00"
-    },
-    {
-      "id": 313587,
-      "name": "Bzavor LED Lichtervorhang Innen 2x2m,200 LED Lichterketten Vorhang mit Fernbedienung 8 Modi,Wasserdicht Lichtervorhang Innen Außen Deko für Schlafzimmer Zimmer ",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41swKYOc6+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/28524a842987812f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:34+02:00"
-    },
-    {
-      "id": 313586,
-      "name": "Xiaomi 15T Pro Smartphone ohne Vertrag, 12+512GB, 5500mAh Akku, 50MP Teleobjektiv, Schwarz | Android, 6,83'' 144Hz Augenschonendes Display, MediaTek Dimensity 9",
-      "category": "elektronik",
-      "price": 692.0,
-      "priceBefore": 899.9,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41uAkxIYhEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ebab1e678df8e708?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:19+02:00"
     }
   ]
 }
