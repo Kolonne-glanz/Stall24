@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:54:24.445637+00:00",
+  "updated_at": "2026-12-28T18:56:29.067626+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 152287,
+      "name": "PUMA Damen Carina L Sneakers, Puma White-Puma White-Puma Silver, 40 EU | Perforiertes Leder und griffige Gummisohle, lässiger Look der kalifornischen 80er für j",
+      "category": "mode",
+      "price": 28.78,
+      "priceBefore": 64.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21jcwMB-DyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00ccc44f195231e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:56:24+02:00"
+    },
+    {
+      "id": 315155,
+      "name": "Lyla Ring Belt Mocha Bisque",
+      "category": "mode",
+      "price": 24.0,
+      "priceBefore": 60.0,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41aLh-tNPmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f72cdb7c14580087?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:55:54+02:00"
+    },
+    {
+      "id": 282110,
+      "name": "CHERRY DW 3000, Kabelloses Tastatur-Maus-Set, Batteriebetrieben, Weiß-Grau | Deutsches Layout (QWERTZ), Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Fl",
+      "category": "elektronik",
+      "price": 23.95,
+      "priceBefore": 39.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312wkcfDSrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a20f0d01a50d004?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:54:49+02:00"
+    },
     {
       "id": 315153,
       "name": "Cevapro Fahrradhandschuhe Warme Winterhandschuhe Wasserdichte Touchscreenhandschuhe Winddichte Laufhandschuhe Rutschfeste, Schwarz, S",
@@ -3252,20 +3294,6 @@
       "updated": "2026-12-28T17:59:19+02:00"
     },
     {
-      "id": 282110,
-      "name": "CHERRY DW 3000, Kabelloses Tastatur-Maus-Set, Batteriebetrieben, Weiß-Grau | Deutsches Layout (QWERTZ), Wireless Verbindung über 2,4 GHz Funk mit USB-Dongle, Fl",
-      "category": "elektronik",
-      "price": 23.95,
-      "priceBefore": 39.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312wkcfDSrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a20f0d01a50d004?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:59:19+02:00"
-    },
-    {
       "id": 2038,
       "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
       "category": "elektronik",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/fbdf5c285b72b7dc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:49:54+02:00"
-    },
-    {
-      "id": 67164,
-      "name": "KPKUE 15.6\" Laptop Bildschirm Erweiterung, FHD Laptop Screen Extender, Laptop Erweiterung 2 Monitore,Triple Screen Laptop Monitor USB-C/USB-A Erweiterung für La",
-      "category": "elektronik",
-      "price": 231.47,
-      "priceBefore": 359.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41YiwdaQSJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aebeb2b9cebe8e10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:48:09+02:00"
-    },
-    {
-      "id": 134919,
-      "name": "Ozongenerator 160,000mg/g - 2-In-1 Ozon Luftreiniger,Ozongerät mit Temperatur- und Feuchtigkeitsanzeige,120-Minuten-Timer,Ozonisator Industrieller O3 für Auto W",
-      "category": "werkzeug",
-      "price": 35.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41OMoENrGwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a65bcf4d9455bbb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:48:04+02:00"
     }
   ]
 }
