@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T03:20:38.933955+00:00",
+  "updated_at": "2026-12-28T03:22:22.518467+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313066,
+      "name": "K-Bright 2 Stück LED wandleuchte aussen, 20 W 4000 K Außenleuchte Schwarz | 1560LM Aluminium Außenleuchte, IP54 wasserdichte LED Außenwandlampe, geeignet für Ko",
+      "category": "haushalt",
+      "price": 45.99,
+      "priceBefore": 79.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31GeIoBOnRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2df21a9ccd4a833?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:21:34+02:00"
+    },
+    {
+      "id": 313065,
+      "name": "Schiesser Jungen 5 Pack Boxershorts mit weichem Bündchen, Größe 140 bis 176 | Unterwäsche - 95/5 Baumwolle",
+      "category": "mode",
+      "price": 31.47,
+      "priceBefore": 44.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31rXR4ZWH-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/891feb76756ff54e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:21:24+02:00"
+    },
+    {
+      "id": 313064,
+      "name": "camel active Herren Schal aus einem Baumwoll-Kaschmir-Mix Nachtblau, menswear-OS",
+      "category": "mode",
+      "price": 35.0,
+      "priceBefore": 49.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/416Cdd1ghCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4aaf16ab02ed9fd0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:21:19+02:00"
+    },
+    {
+      "id": 11777,
+      "name": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Pr",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb73a00e9bfa0d22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:21:04+02:00"
+    },
+    {
+      "id": 292996,
+      "name": "Ring Akku-Videotürklingel 2K (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21cvTveVB+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a54014a464bc64cb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:20:44+02:00"
+    },
     {
       "id": 313061,
       "name": "Under Armour Mens Long-Sleeves Men's ColdGear® Armour Fitted Mock, Black, 1366066-001, 4XL",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/3a73c433f0151f64?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:09:29+02:00"
-    },
-    {
-      "id": 312946,
-      "name": "bugatti Herren-Stiefel Kaltfutter-321-AUB30, taupe, 41",
-      "category": "mode",
-      "price": 47.0,
-      "priceBefore": 99.95,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31wswv11hHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e108eb543aac0fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:09:19+02:00"
-    },
-    {
-      "id": 312945,
-      "name": "OSRAM SMART+ WiFi Orbis Saddie LED Deckenleuchte 500x500mm | SMART+ Wifi Orbis Saddie, Indoor Wall Lighting, Weiß, 30000 h, 1-Pack",
-      "category": "haushalt",
-      "price": 48.0,
-      "priceBefore": 159.95,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/21XlxJzBMpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9784616b2de6588a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:07:54+02:00"
-    },
-    {
-      "id": 292488,
-      "name": "Pokémon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-      "category": "spielzeug",
-      "price": 110.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51IJPx8mbOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d4c4f44c795bdcb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:04:44+02:00"
-    },
-    {
-      "id": 143771,
-      "name": "Cecil Washed-Look Hose Clear Khaki 31",
-      "category": "mode",
-      "price": 13.0,
-      "priceBefore": 59.99,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/31YxPNy5i5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac4250c7437366e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:02:39+02:00"
-    },
-    {
-      "id": 312942,
-      "name": "JP 1880 Herren große Größen Übergrößen Menswear L-8XL Poloshirt, Print Unterkragen, Piquee, 1/2",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 39.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/31Wy5fwvLGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e64fc2bc6e97496d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:02:19+02:00"
     }
   ]
 }
