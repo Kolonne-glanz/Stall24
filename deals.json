@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T08:56:21.822130+00:00",
+  "updated_at": "2026-12-28T08:58:23.789687+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 11777,
+      "name": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Pr",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb73a00e9bfa0d22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:57:54+02:00"
+    },
+    {
+      "id": 313654,
+      "name": "Nike Unisex – Erwachsene Nike Basketballs, Schwarz, 7 EU",
+      "category": "sonstiges",
+      "price": 18.49,
+      "priceBefore": 25.0,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41aBxm62cOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/396b510b2f018948?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:57:54+02:00"
+    },
+    {
+      "id": 313652,
+      "name": "Nike Herren I.S.P.A. Link Sneaker, Black/Limelight/Mauv, 38 EU",
+      "category": "mode",
+      "price": 59.89,
+      "priceBefore": 178.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/41aF-PN7i6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/828b3141b13a3c63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:57:39+02:00"
+    },
+    {
+      "id": 313651,
+      "name": "Vakedy Kabelgebundenes Gaming Headset mit Mikrofon für Xbox PS5 PS4 PC | 50mm Neodym-Treiber, klarer Stereo-Sound, Noise-Cancelling Mikrofon, RGB-Licht, Lautstä",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 33.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/413ab3pYTYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9995a3bf09f8e747?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:57:19+02:00"
+    },
+    {
+      "id": 313403,
+      "name": "BOSS SW_Hoodie 10280170 01",
+      "category": "mode",
+      "price": 37.87,
+      "priceBefore": 139.95,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/84bd84cc29140b63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:57:09+02:00"
+    },
+    {
+      "id": 30341,
+      "name": "HUGO Brody",
+      "category": "mode",
+      "price": 26.37,
+      "priceBefore": 99.95,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/3151PDFxcFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c6ab04a2bb41e59?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:56:49+02:00"
+    },
+    {
+      "id": 313648,
+      "name": "Nike NKG PO Crew Cargo FT Pant Set",
+      "category": "sonstiges",
+      "price": 20.82,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41llS9SzPPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e781a0d1a3f24d53?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:56:24+02:00"
+    },
     {
       "id": 311310,
       "name": "Jean & Len Silky & Rich Treatment Cardamom & Tonka, vegan, 75 ml | Reichhaltige Handcreme für weiche Hände, ohne Parabene & Silikone",
@@ -1346,90 +1430,6 @@
       "url": "https://s.pirat.deals/dc6d8789989563a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:27:19+02:00"
-    },
-    {
-      "id": 313534,
-      "name": "Dyson R2 Nurovi Wash+Dry Saugroboter mit Wischfunktion und Absaugstation | Saug- und Wischroboter mit Reuleaux-Dreieck-Pads wischt bis in die Ecken. 21.000 Pa T",
-      "category": "haushalt",
-      "price": 448.0,
-      "priceBefore": 849.0,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/31LoCVbP1TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78ab12c757b86ba2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:26:34+02:00"
-    },
-    {
-      "id": 313533,
-      "name": "Brennenstuhl Akku Taschenlampe LED LuxPremium TL 410 A, 400lm | Handlampe mit heller Osram-LED, bis zu 29h Leuchtdauer, 131m Leuchtweite, fremdkörper- und sprit",
-      "category": "haushalt",
-      "price": 16.72,
-      "priceBefore": 26.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/411u6IQiunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b01a7a5e72d66332?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:26:24+02:00"
-    },
-    {
-      "id": 94810,
-      "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (1M)",
-      "category": "elektronik",
-      "price": 5.99,
-      "priceBefore": 9.39,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/416X2DmqlVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/317c55f52dc55c56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:26:19+02:00"
-    },
-    {
-      "id": 313531,
-      "name": "OSRAM Highbay Blade lámpara de techo con alas, 60W, E27 | Highbay Blade E27, LED Lamps, Schwarz, 337.5 mm dia, 20000 h, 1-Pack",
-      "category": "haushalt",
-      "price": 16.0,
-      "priceBefore": 29.95,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41fK+rpk3pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6bf5b4e9233f25d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:26:04+02:00"
-    },
-    {
-      "id": 59648,
-      "name": "Withosent Vorratsdosen Luftdicht 24er Set, Aufbewahrungsbox Küche mit Deckel aus Plastik, Vorratsbehälter Behälter Organizer für Mehl Müsli Cornflakes, Mit Etik",
-      "category": "haushalt",
-      "price": 17.49,
-      "priceBefore": 34.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/61ViPKywfTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/076fab245f0004c6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:25:44+02:00"
-    },
-    {
-      "id": 2277,
-      "name": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9565, Titan | Bart Rasierer mit 52 Längen, Trimmer mit 180 Min. Akku, Wasserdicht, Inkl. 14 Barbe",
-      "category": "drogerie",
-      "price": 109.99,
-      "priceBefore": 199.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41HnKYUmT2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/327bae8615973e43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:24:59+02:00"
-    },
-    {
-      "id": 77712,
-      "name": "Victorinox 6x Frühstücksmesser 11 cm Wellenschliff, Tomatenmesser | Vielseitiges Brötchenmesser Set mit rundem Wellenschliff für Brot und Gemüse, ergonomischer ",
-      "category": "haushalt",
-      "price": 22.99,
-      "priceBefore": 35.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/416HNgZWsYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6595fcd18d2cab2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:24:54+02:00"
     }
   ]
 }
