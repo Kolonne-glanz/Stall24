@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:36:33.344068+00:00",
+  "updated_at": "2026-12-28T18:38:23.449697+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315114,
+      "name": "Gaming Headset Wireless mit Mikrofon für PS5 PS4 PC Handy, 100-Hr, Faltbar | Surround Sound, LED-Licht, 50mm-Treiber, 3D Audio, Niedriger Latenz(≤20ms), Zubehör",
+      "category": "medien",
+      "price": 29.99,
+      "priceBefore": 59.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41oufLIT+fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b76ba5c757ff1a5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:37:34+02:00"
+    },
+    {
+      "id": 315115,
+      "name": "Panasonic KX-TGU410EXB digitales schnurloses Telefon, Basisstation & 1 Mobilteil, LCD-Display, Favoriten-Taste, Taschenlampe, extra laut, hörgerätekompatibel, S",
+      "category": "elektronik",
+      "price": 38.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31v2ge2cDIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc234af8e1bbcf60?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:37:34+02:00"
+    },
+    {
+      "id": 273361,
+      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
+      "category": "elektronik",
+      "price": 88.99,
+      "priceBefore": 129.0,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:36:49+02:00"
+    },
     {
       "id": 315112,
       "name": "adidas Unisex Baby Adilette Estrap 2.0 Infants Sandal, Bliss Pink/Ftwr White/Bliss Pink, 21 EU",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/036cd858b579b4f0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:24:54+02:00"
-    },
-    {
-      "id": 57683,
-      "name": "Lenovo IdeaPad Slim 3 | Laptop | Ryzen 3 | 8GB | 512GB | 15.6\" Full HD Display | AMD Ryzen 3 30 | 512GB SSD | 8 GB RAM | AMD Radeon 610M Grafik | QWERTZ | Windo",
-      "category": "elektronik",
-      "price": 510.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JCkFO3sjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/055f5eee13d2a40c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:24:54+02:00"
-    },
-    {
-      "id": 314860,
-      "name": "adidas Unisex Adilette Aqua Slides Sandal, Dual Indigo/Dual Indigo/Dual Indigo, 38 EU",
-      "category": "mode",
-      "price": 11.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21bjIPXfwIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46da589805da4e3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:22:59+02:00"
-    },
-    {
-      "id": 314859,
-      "name": "ZBLZGP IEC320 C8 auf 2X C7 Y Splitter AC Stromkabel,IEC Abbildung 8 männlich auf 2 weiblich Power Splitter Kabel,1 in 2 Out AC Stromkabel,für Monitore Lautsprec",
-      "category": "elektronik",
-      "price": 9.44,
-      "priceBefore": 13.29,
-      "discount": 29,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31amBsao6IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9839924c6b52b41c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:22:49+02:00"
     }
   ]
 }
