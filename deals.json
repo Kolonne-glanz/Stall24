@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T07:18:26.565654+00:00",
+  "updated_at": "2026-12-28T07:20:38.024452+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313355,
+      "name": "adidas Unisex Kinder Essentials 3 Stripes Shirt, White/Black, 11-12 Years",
+      "category": "sonstiges",
+      "price": 9.0,
+      "priceBefore": 20.0,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/21+uLsekNUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e48c4142055e64c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:20:29+02:00"
+    },
+    {
+      "id": 313354,
+      "name": "PRSTENLY Jugendweihe Geschenke Mädchen, 9OZ Lavendel Duftkerze | Geschenk Jugendweihe für Mädchen Schwester Tochter Nichte Nichte, Alles Gute zur Jugendweihe",
+      "category": "haushalt",
+      "price": 1.99,
+      "priceBefore": 9.99,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/41t3-B1wReL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6db089979a8bb77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:20:19+02:00"
+    },
+    {
+      "id": 313352,
+      "name": "TDONE Unterhosen Damen Unterwäsche Nahtlos 6er Pack Frauen High Waist | Lasercut-Kanten ohne Naht, hoher Doppelbund, etikettenlos, für Alltag und Büro, Größen S",
+      "category": "mode",
+      "price": 4.02,
+      "priceBefore": 16.9,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/414vyIts8DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/77fe61a28d95fa12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:19:34+02:00"
+    },
+    {
+      "id": 8037,
+      "name": "Chupa Chups Zungenmaler Lutscher, Dose mit 100 Lollis in 3 Sorten | Praktische Dose mit 100 zungenfärbenden Lollys in den Sorten Cola, Kirsch, Orange, Lollipops",
+      "category": "lebensmittel",
+      "price": 12.81,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51yeKbcQd8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1a91e9e4e53665c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:19:34+02:00"
+    },
+    {
+      "id": 152217,
+      "name": "Beurer MG 10 Massageball mit Vibration, ergonomischer Form und tiefenwirksamer Oberflächenstruktur, für die gezielte Triggerpunkt-Massage von verspannten Muskel",
+      "category": "drogerie",
+      "price": 13.6,
+      "priceBefore": 20.49,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41bZ8GOfsyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9748d89031c14ab6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:18:54+02:00"
+    },
     {
       "id": 313350,
       "name": "Tommy Hilfiger Damen Tote Bag Tasche Modern mit Branding, Beige (Safari Canvas), Einheitsgröße",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/eaf98a1d5ef190e9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:15:04+02:00"
-    },
-    {
-      "id": 302345,
-      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
-      "category": "drogerie",
-      "price": 2.39,
-      "priceBefore": 6.49,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:14:19+02:00"
-    },
-    {
-      "id": 6367,
-      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
-      "category": "drogerie",
-      "price": 199.99,
-      "priceBefore": 409.99,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51RPSKOr05L._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd6741305f176390?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:13:34+02:00"
-    },
-    {
-      "id": 313233,
-      "name": "Sehawei Haute42 T16 Arcade Fighting Stick für PS4/Switch/PC/PS3 | Fighting Arcade Game Keyboard,Street Fight keypad, with Turbo Functions & Custom RGB",
-      "category": "medien",
-      "price": 69.99,
-      "priceBefore": 87.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41WdOMWYdiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/412248db20de189a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:13:14+02:00"
-    },
-    {
-      "id": 275951,
-      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
-      "category": "baby",
-      "price": 104.4,
-      "priceBefore": 299.0,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:12:49+02:00"
-    },
-    {
-      "id": 313231,
-      "name": "NEXT Jungen Kurzärmelige Slim Fit Hemden Baumwolle, 5er-Pack | Weiß, 116, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tr",
-      "category": "mode",
-      "price": 8.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21z4frCNmhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6375bdb88f2895c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:12:14+02:00"
     }
   ]
 }
