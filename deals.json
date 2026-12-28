@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:54:42.570503+00:00",
+  "updated_at": "2026-12-28T19:56:27.380995+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 109313,
+      "name": "PUMA Unisex Epic Flip V3 Flip-Flops, Poised Pink-Berry, 42 EU | Reinschlüpfen und den Sommer spüren, leichtes Fußbett aus EVA und strukturierte Sohle für Strand",
+      "category": "mode",
+      "price": 7.5,
+      "priceBefore": 17.95,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41i6zpxtjxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16897a88a0acbc12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:56:19+02:00"
+    },
+    {
+      "id": 68535,
+      "name": "OOONO P-DISC NO2 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit Zulassung vom KBA nach StVO - Elektrisch",
+      "category": "elektronik",
+      "price": 21.5,
+      "priceBefore": 34.95,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414bejlaRbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b45f47cde25513da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:56:19+02:00"
+    },
+    {
+      "id": 1652,
+      "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
+      "category": "drogerie",
+      "price": 9.95,
+      "priceBefore": 17.95,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LcEkVL5YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca9fd4ab3886a1a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:55:39+02:00"
+    },
+    {
+      "id": 285491,
+      "name": "AstroAI Digitaler Reifendruckprüfer 150 PSI | Präzise in 0,1-Schritten, Reifendruckmesser für Auto, Fahrrad & Motorrad, mit hintergrundbeleuchtetem LCD, AAA-Bat",
+      "category": "auto",
+      "price": 8.48,
+      "priceBefore": 12.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31OwtlDmaPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edaf4b1cd073605b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:54:54+02:00"
+    },
     {
       "id": 315246,
       "name": "PAMEILA Hausschuhe Damen Herren Pantoffeln Frauen Pantoletten Bequeme Slippers Unisex, Beige 38/39 EU",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/203817b4d58bfeaf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:33:54+02:00"
-    },
-    {
-      "id": 109331,
-      "name": "Hasbro Gaming Cluedo Brettspiel für Kinder ab 8 Jahren, neu gestaltetes Cluedo-Spiel für 2 bis 6 Spieler, Detektiv- und Rätselspiel, Mysteryspiel perfekt für di",
-      "category": "spielzeug",
-      "price": 20.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nlHHexcaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/513ae1f27f69bbc0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:33:49+02:00"
-    },
-    {
-      "id": 223822,
-      "name": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinig",
-      "category": "haushalt",
-      "price": 303.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DcWR0KzEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/53429421c92c1790?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:32:19+02:00"
-    },
-    {
-      "id": 314992,
-      "name": "s.Oliver Herren Schmuck – Bolde Halskette & Armband aus Edelstahl – Klassisch, Markant und Maskulin – Perfekte Geschenkidee",
-      "category": "mode",
-      "price": 51.98,
-      "priceBefore": 79.95,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41k59bQooxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4dba21ce900e51f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:31:39+02:00"
-    },
-    {
-      "id": 290226,
-      "name": "Oral-B Pro Cross Action Aufsteckbürsten für elektrische Zahnbürste, 8 Stück",
-      "category": "drogerie",
-      "price": 19.99,
-      "priceBefore": 24.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41tax-6PlhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68e84d3582fc2c7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:31:34+02:00"
     }
   ]
 }
