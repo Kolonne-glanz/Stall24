@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T07:42:27.515366+00:00",
+  "updated_at": "2026-12-28T07:44:23.506440+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313423,
+      "name": "Landora Kinder Badebekleidung, langärmliger Einteiler mit UV-Schutz 50+ und Oeko-Tex 100 Zertifizierung violett; Größe 74/80",
+      "category": "mode",
+      "price": 21.9,
+      "priceBefore": 32.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51o7GsI1O6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/915c7c03b9fe1737?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:43:44+02:00"
+    },
     {
       "id": 313422,
       "name": "EHEYCIGA Orthopädisches Hundebett Grosse Hunde XXL 120x74cm Waschbar, Grau | Hundekissen mit Egg-Crate-Schaumstoff, Abnehmbarer Bezug, rutschfeste Unterseite, F",
@@ -1418,18 +1430,6 @@
       "url": "https://s.pirat.deals/4b36cc41c09ce752?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:54:14+02:00"
-    },
-    {
-      "id": 305229,
-      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, L",
-      "category": "mode",
-      "price": 37.2,
-      "priceBefore": 99.9,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:54:04+02:00"
     }
   ]
 }
