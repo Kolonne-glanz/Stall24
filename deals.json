@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:14:26.462772+00:00",
+  "updated_at": "2026-12-28T21:16:52.227418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315367,
+      "name": "XUW 75 Zoll UHD 4K Smart TV, D-LED Hintergrundbeleuchtung Fernseher, randloses Design, HDMI USB DVB-T2/S2 RJ45 Schnittstelle, großer Bildschirm für Wohnzimmer, ",
+      "category": "elektronik",
+      "price": 399.99,
+      "priceBefore": 599.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41H4cFWI1CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06b88227957d6235?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:16:34+02:00"
+    },
+    {
+      "id": 315366,
+      "name": "Skechers Damen Glide-Step Vortex Avalin Turnschuhe, Natural, 37 EU",
+      "category": "mode",
+      "price": 38.99,
+      "priceBefore": 74.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31A8F7z09FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4389690d48c0937e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:14:29+02:00"
+    },
     {
       "id": 281261,
       "name": "GRAEF CH502 Elektrischer Zerkleinerer, Glasbehälter, 500 W, Edelstahlmesser | Vierflügeliges Edelstahlmesser, Einhand-Pulse-Bedienung, 1-Liter-Glasbehälter, Ide",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/b8e377bb0bbbf04f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:36:14+02:00"
-    },
-    {
-      "id": 285300,
-      "name": "XDQX Smartwatch Damen Herren ohne Display, 140+Sportmodi Fitness Tracker mit Pulsmesser Schlafmonitor Schrittzähler, 35 Tage Akkulaufzeit, IP68 Wasserdicht Spor",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 129.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+un7XaxVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a874d15f993fc421?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:33:49+02:00"
-    },
-    {
-      "id": 202001,
-      "name": "adidas Unisex Training Defender Duffle Bag Large Duffel_Bag, Black/White, One Size",
-      "category": "sonstiges",
-      "price": 28.99,
-      "priceBefore": 45.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31eSRYdGiSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7892274bab9e9aef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:33:14+02:00"
     }
   ]
 }
