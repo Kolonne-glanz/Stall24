@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T15:52:27.881127+00:00",
+  "updated_at": "2026-12-28T15:54:24.796044+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314807,
+      "name": "Subtail 216 Stück Magnetische Bausteine Set für Kinder ab 3-9 Jahren | STEM Magnetspielzeug, Kreatives Magnetbausteine mit Aufbewahrung, Geschenk für Halloween,",
+      "category": "spielzeug",
+      "price": 36.99,
+      "priceBefore": 69.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61ISe+d7xcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4eb7dad4827902ff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:54:04+02:00"
+    },
+    {
+      "id": 314806,
+      "name": "Majority Bowfell Axis Soundbar 140W 2.1 mit Subwoofer, Dolby Audio | Soundbar für tv Geräte, HDMI eARC, Bluetooth 5.3, 40cm Kompakt Wandmontage PC Sound Bar, EQ",
+      "category": "elektronik",
+      "price": 59.97,
+      "priceBefore": 99.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/310K9u4-7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/677320580a718123?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:53:29+02:00"
+    },
+    {
+      "id": 314805,
+      "name": "Gardena Classic Bewässerungssteuerung 6030 | Bodenfeuchtesensor, Bewässerungscomputer zur automatischen Bewässerung, großes Display, für bis zu 6 Ventile",
+      "category": "garten",
+      "price": 55.48,
+      "priceBefore": 109.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Bb-wdEuFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc7b3cab03089a42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:52:34+02:00"
+    },
     {
       "id": 34464,
       "name": "NATURTREU® Kulturen Komplex magensaftresistent & vegan - 23 Bakterienstämme | ohne Inulin - Komplex u.a. mit Lactobacillus & Bifidobakterien - 60 Kapseln",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/e72aef52ce066f44?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:10:34+02:00"
-    },
-    {
-      "id": 314554,
-      "name": "Philips Schnurloses Telefon D1602B/01 Duo - DECT Telefon 2 Stück - Haustelefon mit 1'6-Zoll-Display - Telefonbuch und Rufnummernerkennung - Reichweite 300 M - L",
-      "category": "elektronik",
-      "price": 41.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31vVn5pSGsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/077856014e217c2f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:10:34+02:00"
-    },
-    {
-      "id": 245192,
-      "name": "Logitech F310 kabelgebundenes Gamepad | Controller, Konsolen-Layout, 4 Tasten D-Pad, XInput/DirectInput, Griffflächen, 1,8 m Kabel, PC - Blau/Grau",
-      "category": "elektronik",
-      "price": 21.99,
-      "priceBefore": 34.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41M2a9KNaWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9053ff2c6415bf50?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:09:54+02:00"
-    },
-    {
-      "id": 73553,
-      "name": "Wassermarmorierungsfarbe für Kinder – Bastelsets für Mädchen und Jungen | Ideale Geschenke für Kinder, Geschenkideen für Mädchen im Alter von 6 7 8 9 10 11 ",
-      "category": "werkzeug",
-      "price": 6.99,
-      "priceBefore": 14.99,
-      "discount": 53,
-      "coupon": "eingeben",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/519Md7bK6-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d38e7d7973f9183d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:09:04+02:00"
     }
   ]
 }
