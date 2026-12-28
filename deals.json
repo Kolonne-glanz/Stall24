@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T20:36:27.766028+00:00",
+  "updated_at": "2026-12-28T20:38:24.631576+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 274104,
+      "name": "Everyday Womens Waterproof Jacket Navy M",
+      "category": "sonstiges",
+      "price": 24.61,
+      "priceBefore": 185.0,
+      "discount": 87,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31faA6Gz+aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16a23f5f4701de13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:37:39+02:00"
+    },
+    {
+      "id": 315319,
+      "name": "pewjury Decke mit Ärmeln und Kapuze, Schneeeule Decke mit Handschuhen, Tiermuster kuscheldecke flauschig, Kuschelige Flanell Geschenke Kuscheldecke für Frauen",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 29.99,
+      "discount": 80,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41RaGG29ceL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4187f84f3ea65028?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:37:34+02:00"
+    },
+    {
+      "id": 315318,
+      "name": "Calvin Klein Unisex Small Chest Inst. Logo Reg Cn LV1CKTJB10 Other Sweatshirts, PINK (Mangano Calcite), 12 Jahre",
+      "category": "mode",
+      "price": 23.47,
+      "priceBefore": 64.9,
+      "discount": 64,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31kGvYvasKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/500b03007923497d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:37:29+02:00"
+    },
+    {
+      "id": 315317,
+      "name": "Griffe GP5-S Rohloff/Nexus",
+      "category": "sonstiges",
+      "price": 36.05,
+      "priceBefore": 74.95,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414IIEeqMhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/98bea402c22e4dde?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:37:14+02:00"
+    },
     {
       "id": 309289,
       "name": "Calvin Klein Herren Ls Solid Oxford Klassisches Hemd Lv140em125 Andere Hemden (1er Pack), Grau (Dusted Fox), XL",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/88493a8bdd4e69ae?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:07:34+02:00"
-    },
-    {
-      "id": 125510,
-      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 15.99,
-      "discount": 13,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:06:49+02:00"
-    },
-    {
-      "id": 314840,
-      "name": "Philips Hue Discover Flutlicht, Schwarz | White and Colour Ambiance Licht, Smart-LED, 2.050 lm, IP44, Benötigt Hue Bridge, Smart Home",
-      "category": "haushalt",
-      "price": 119.35,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31FuUqBy6EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf44b781221c82f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:06:49+02:00"
-    },
-    {
-      "id": 315062,
-      "name": "Hot Wheels Racing Formel 1 Grid Start Set mit 2 Autos | F1-Playset mit Oracle Red Bull Racing und Visa Cash App Racing Bulls Teamfahrzeugen, Maßstab 1:64, JNN35",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 34.99,
-      "discount": 57,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Id-qZ+pyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7268de2c3dab6e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:06:09+02:00"
-    },
-    {
-      "id": 298062,
-      "name": "Philips Hue Secure Smart Home Kontaktsensor, Weiß | Für Türen und Fenster, Einfache Installation, Smart Home Security und Lichtsteuerung mit einer App, Hue Brid",
-      "category": "werkzeug",
-      "price": 24.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31mSUVlSb3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a2a00abda2646c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:06:04+02:00"
     }
   ]
 }
