@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T05:46:22.824006+00:00",
+  "updated_at": "2026-12-28T05:48:32.920076+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313192,
+      "name": "Yaheetech Schreibtisch Computertisch auf Rollen 79 x 56 x 51cm Eiche Hell | Schreibtisch mit Schublade & Ablage für Ordnung, Stabiler PC-Tisch, fürs Homeoffice ",
+      "category": "haushalt",
+      "price": 38.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31BalrKnzBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2456f8c4885eb3c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:46:54+02:00"
+    },
     {
       "id": 309145,
       "name": "Monopoly Brettspiel mit Aufbewahrungsfach und größeren Spielfiguren - Deutsche Fassung für Österreich",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c07978cd816e3718?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:33:29+02:00"
-    },
-    {
-      "id": 313072,
-      "name": "Permanent Dauerbackfolie für Thermomix TM7 zubehör, 28.5 X 21.5CM Antihaftbeschichtet Backunterlage Wiederverwendbares Premium-Backpapier, Hitzebeständig bis 25",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 5.93,
-      "discount": 16,
-      "image": "https://m.media-amazon.com/images/I/416YxbI891L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a5fe8c287862563?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:33:24+02:00"
     }
   ]
 }
