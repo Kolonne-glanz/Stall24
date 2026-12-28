@@ -1084,7 +1084,10 @@
           <span>Kontakt</span>
           <a class="settings-link" href="mailto:STALL24@mail.de">STALL24@mail.de</a>
         </div>
-        <p class="settings-note">
+        <div class="settings-actions">
+          <button type="button" id="settingsCheckUpdate" class="btn-secondary">Auf Update überprüfen</button>
+        </div>
+        <p class="settings-note" id="settingsUpdateStatus">
           Tipp: Der Hintergrund-Filter in der Android-App greift nach dem nächsten APK-Update.
         </p>
       </div>
@@ -1120,6 +1123,8 @@
       settingsVersion: document.getElementById("settingsVersion"),
       settingsTestPush: document.getElementById("settingsTestPush"),
       settingsRefreshDeals: document.getElementById("settingsRefreshDeals"),
+      settingsCheckUpdate: document.getElementById("settingsCheckUpdate"),
+      settingsUpdateStatus: document.getElementById("settingsUpdateStatus"),
       toast: document.getElementById("toast"),
       presets: document.querySelectorAll(".preset-btn"),
       liveDealsSection: document.getElementById("liveDealsSection"),
@@ -1135,6 +1140,8 @@
     const STORAGE_PREFIX = "stall24_";
     const MIN_DISCOUNT_KEY = STORAGE_PREFIX + "min_discount";
     const AFFILIATE_TAG = "stall24-21";
+    const UPDATE_MANIFEST_URL = "version.json";
+    const RELEASES_FALLBACK_URL = "https://github.com/kolonne-glanz/Stall24/releases/latest";
     const DEALS_DEPARTMENT_IDS = {
       computers: "340844031"
     };
@@ -1217,13 +1224,72 @@
       }
     }
 
+    function getCurrentAppVersion() {
+      if (window.AndroidBridge && typeof window.AndroidBridge.getAppVersion === "function") {
+        const v = String(window.AndroidBridge.getAppVersion() || "").trim();
+        if (v) return v;
+      }
+      return "1.0.1";
+    }
+
+    function compareVersions(a, b) {
+      const pa = String(a || "").split(".").map(n => parseInt(n, 10) || 0);
+      const pb = String(b || "").split(".").map(n => parseInt(n, 10) || 0);
+      const len = Math.max(pa.length, pb.length);
+      for (let i = 0; i < len; i++) {
+        const da = pa[i] || 0;
+        const db = pb[i] || 0;
+        if (da > db) return 1;
+        if (da < db) return -1;
+      }
+      return 0;
+    }
+
+    async function checkForAppUpdate() {
+      const currentVersion = getCurrentAppVersion();
+      els.settingsVersion.textContent = currentVersion;
+      els.settingsUpdateStatus.textContent = "Suche nach Update...";
+      els.settingsCheckUpdate.disabled = true;
+
+      try {
+        const res = await fetch(`${UPDATE_MANIFEST_URL}?t=${Date.now()}`, {
+          cache: "no-store"
+        });
+        if (!res.ok) {
+          els.settingsUpdateStatus.innerHTML =
+            `Keine <code>version.json</code> gefunden. <a class="settings-link" href="${escapeHtml(RELEASES_FALLBACK_URL)}" target="_blank" rel="noopener noreferrer">Releases öffnen</a>`;
+          showToast("Keine version.json gefunden");
+          return;
+        }
+        const info = await res.json();
+        const latestVersion = String(info?.version || "").trim();
+        const downloadUrl = sanitizeUrl(info?.apkUrl || info?.url || RELEASES_FALLBACK_URL) || RELEASES_FALLBACK_URL;
+
+        if (!latestVersion) {
+          els.settingsUpdateStatus.textContent = "Versionsinfo unvollständig.";
+          return;
+        }
+
+        if (compareVersions(latestVersion, currentVersion) > 0) {
+          els.settingsUpdateStatus.innerHTML =
+            `Update verfügbar: <strong>${escapeHtml(latestVersion)}</strong> (aktuell ${escapeHtml(currentVersion)}). <a class="settings-link" href="${escapeHtml(downloadUrl)}" target="_blank" rel="noopener noreferrer">Herunterladen</a>`;
+          showToast(`Update ${latestVersion} verfügbar`);
+        } else {
+          els.settingsUpdateStatus.textContent = `App ist aktuell (Version ${currentVersion}).`;
+          showToast("App ist aktuell");
+        }
+      } catch {
+        els.settingsUpdateStatus.innerHTML =
+          `Update-Check fehlgeschlagen. <a class="settings-link" href="${escapeHtml(RELEASES_FALLBACK_URL)}" target="_blank" rel="noopener noreferrer">Releases öffnen</a>`;
+        showToast("Update-Check fehlgeschlagen");
+      } finally {
+        els.settingsCheckUpdate.disabled = false;
+      }
+    }
+
     function syncSettingsInfo() {
       updateMinDiscountUI();
-      if (window.AndroidBridge && typeof window.AndroidBridge.getAppVersion === "function") {
-        els.settingsVersion.textContent = window.AndroidBridge.getAppVersion();
-      } else {
-        els.settingsVersion.textContent = "1.0.1";
-      }
+      els.settingsVersion.textContent = getCurrentAppVersion();
     }
 
     els.settingsToggle.addEventListener("click", () => {
@@ -1260,6 +1326,10 @@
     els.settingsRefreshDeals.addEventListener("click", () => {
       loadLiveDeals();
       showToast("Deals werden aktualisiert...");
+    });
+
+    els.settingsCheckUpdate.addEventListener("click", () => {
+      void checkForAppUpdate();
     });
 
     updateMinDiscountUI();
