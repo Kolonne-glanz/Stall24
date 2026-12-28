@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:10:39.724403+00:00",
+  "updated_at": "2026-12-28T17:12:24.917087+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 2446,
+      "name": "Amazon Echo Spot, Weiß (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 79.98,
+      "priceBefore": 239.98,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415995dePML._SL500_.jpg",
+      "url": "https://s.pirat.deals/0cb3f4a8ab7c3837?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:12:04+02:00"
+    },
+    {
+      "id": 142427,
+      "name": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x 1,5 Ah Akku & Ladegerät",
+      "category": "werkzeug",
+      "price": 74.99,
+      "priceBefore": 124.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41n9JYf6R0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3451ecaf004ca46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:11:24+02:00"
+    },
     {
       "id": 314945,
       "name": "FairyStyle Weihnachtsteppich 120x170 cm, Weihnachtsbaum Motiv, Rot | ca. 6mm Ultradünn, Waldtiere Weihnachten, Waschbarer Festtagsteppich Wohnzimmer, Wintertepp",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/8f68d9ebcaa6377a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:07:19+02:00"
-    },
-    {
-      "id": 243531,
-      "name": "Zelesta Royalbed Bettdecke 135x200 4 Jahreszeiten - Bettwäsche winterdecke und Sommer-Bettdecke warm Duvet - Waschbare, ohne Bezug - Anti-Allergene Steppdecke",
-      "category": "haushalt",
-      "price": 34.95,
-      "priceBefore": 69.95,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41T7P8WqD8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7095eb34d107cb46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:06:54+02:00"
-    },
-    {
-      "id": 297115,
-      "name": "G.I.G.A. DX Damen Winterjacke mit Kapuze/Funktionsjacke in Daunenoptik GW 12 WMN QLTD JCKT, 42",
-      "category": "sonstiges",
-      "price": 65.7,
-      "priceBefore": 149.95,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31b2SPlJQvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bd42d0110552354?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:06:09+02:00"
     }
   ]
 }
