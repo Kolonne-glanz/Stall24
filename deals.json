@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T00:58:25.171072+00:00",
+  "updated_at": "2026-12-28T01:02:24.435870+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312942,
+      "name": "JP 1880 Herren große Größen Übergrößen Menswear L-8XL Poloshirt, Print Unterkragen, Piquee, 1/2",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/31Wy5fwvLGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e64fc2bc6e97496d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:02:19+02:00"
+    },
+    {
+      "id": 312941,
+      "name": "Paulmann LED Einbauleuchte Nova Plus 3er-Set 2700K Alu gedreht",
+      "category": "haushalt",
+      "price": 67.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41yKi5xrj0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5392fc09948d5ec1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:01:59+02:00"
+    },
+    {
+      "id": 312940,
+      "name": "JACK & JONES Jorchamberi Typo Sweat Hood Jnr",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 44.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31MoofPuZ8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d9df4f79fb8656af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:01:24+02:00"
+    },
+    {
+      "id": 307024,
+      "name": "Jorcassis Rush Bomber Jacket | Regular Fit, Langarm, Kurz, Outdoor, Bei max. 40°C im schongang waschen",
+      "category": "mode",
+      "price": 15.0,
+      "priceBefore": 49.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/310ka9JfJIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0995d057c76f2bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:01:09+02:00"
+    },
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:00:49+02:00"
+    },
+    {
+      "id": 312937,
+      "name": "Low Top",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 129.9,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/21QRu2mnNgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f0dc4cb00cdc641?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:00:29+02:00"
+    },
+    {
+      "id": 312936,
+      "name": "Carlile Classic Poplin Shirt String Me A",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 45.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41-4y+Tw+2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/047d64b1efd8edf6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:59:54+02:00"
+    },
     {
       "id": 312935,
       "name": "4 Befestigungssets Motorabdeckung 2.0 HDI, Clips Halter Bolzen Kit Kompatibel mit Citroën Berlingo C4 C5 Xsara Xantia Peugeot 206 306 307 406 607 806 Expert, Er",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/a95345041194e28b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:45:59+02:00"
-    },
-    {
-      "id": 289443,
-      "name": "Frameo 10,1 Zoll WiFi Digitaler Bilderrahmen, 1280x800 HD IPS Touchscreen Foto Rahmen, 32GB Speicher, Automatische Rotation, Wandmontagefähig, Teilen Sie Fotos ",
-      "category": "elektronik",
-      "price": 59.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41OWmdbGybL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d55be10bb6313ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:45:54+02:00"
-    },
-    {
-      "id": 312821,
-      "name": "Calvin Klein Damen Low Top Sneaker Low Pro aus Wildleder, Schwarz (Black/Bright White), 39",
-      "category": "mode",
-      "price": 29.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31CrOJCjjyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b388474ce0277a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:45:04+02:00"
-    },
-    {
-      "id": 312820,
-      "name": "waterdrop Bestsellerset - 48 zuckerfreie Würfel - Geschmackspulver Wasser | Zuckerfreier Durstlöscher & Alternative zu Getränkesirup & Geschmackspulver, Flavour",
-      "category": "lebensmittel",
-      "price": 29.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51ED1TB0HXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3b7183ef397f4a2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:44:44+02:00"
-    },
-    {
-      "id": 312819,
-      "name": "BOSS Paddy Structure 10280616 01",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 99.95,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/11-gkSxKW8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/86d8ed669cbe5973?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:42:59+02:00"
-    },
-    {
-      "id": 6861,
-      "name": "roborock H60 Ultra Akku Staubsauger, 210AW Saugleistung, bis 90Min Laufzeit | kabelloser staubsauger mit 90° Flexibler Saugrohr, Staubsauger kabellos, Anti-Tang",
-      "category": "haushalt",
-      "price": 178.0,
-      "priceBefore": 349.99,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41SwCE2SqhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2302d2cdd4ec4445?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:42:59+02:00"
-    },
-    {
-      "id": 312817,
-      "name": "Calvin Klein Damen T-Shirt Kleid Monologo Mini, Schwarz (Black), S",
-      "category": "mode",
-      "price": 20.6,
-      "priceBefore": 69.9,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/31sZ2THDSIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7be5563dc2745747?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:42:09+02:00"
-    },
-    {
-      "id": 247720,
-      "name": "Hama Smartwatch 8900 mit GPS, Wasserschutz IP68, Telefonfunktion, AMOLED | Silber, Touch Display, Sprachsteuerung, Sportmodi, Schlaftracker, Herzfrequenzmessung",
-      "category": "mode",
-      "price": 64.99,
-      "priceBefore": 149.0,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31uXM0GSkQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b35495c11a344cb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:41:29+02:00"
     }
   ]
 }
