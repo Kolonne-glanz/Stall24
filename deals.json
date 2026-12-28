@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T05:34:23.167958+00:00",
+  "updated_at": "2026-12-28T05:36:22.558021+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313177,
+      "name": "Ziener Herren IDEALIST GWS Handschuhe, schwarz, 10",
+      "category": "sonstiges",
+      "price": 23.11,
+      "priceBefore": 45.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41+XHTSWmVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1429905d7a6459c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:36:14+02:00"
+    },
+    {
+      "id": 299217,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Mix mit Mesh, Schwarz (Black/Bright White), 46",
+      "category": "mode",
+      "price": 30.54,
+      "priceBefore": 99.9,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/31MBtpJF4jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ece0bd2bc6324015?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:36:09+02:00"
+    },
     {
       "id": 104145,
       "name": "natural elements Magnesium Komplex – 180 Kapseln – 400mg Magnesium pro Tag | Premium: Aus 5 hochwertigen Verbindungen – Laborgeprüft, vegan, hochdosiert",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/067179eac7a74215?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:07:49+02:00"
-    },
-    {
-      "id": 192051,
-      "name": "Enituo Handwärmer Wiederaufladbar 2er-Set, Handwärmer Elektrisch 6000 mAh mit 3 Stufen Heizung, Ultra Leicht & Dünn, USB Tragbarer Taschenwärmer für Frauen Männ",
-      "category": "sonstiges",
-      "price": 20.99,
-      "priceBefore": 29.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41oXFdRd18L._SL500_.jpg",
-      "url": "https://s.pirat.deals/37657d4bf85cfac4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:04:39+02:00"
-    },
-    {
-      "id": 313056,
-      "name": "OXO Steel Drehschäler aus Edelstahl | Scharfe Edelstahlklinge, komfortabler rutschfester Griff, spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 14.38,
-      "priceBefore": 19.61,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/21-OjfPGWBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7dd2f455f0223ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:04:34+02:00"
     }
   ]
 }
