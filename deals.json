@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T09:14:21.583220+00:00",
+  "updated_at": "2026-12-28T09:16:23.183241+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313706,
+      "name": "OutPro Herren Skijacke Winterjacke Warme FleecejackeWasserdicht Winddicht Funktions Baumwolljacke Winterjacke Outdoor WandernTibetisch schwarz,L",
+      "category": "mode",
+      "price": 53.99,
+      "priceBefore": 79.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31rkKKCz3LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/544aadd81beaf5a0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:15:59+02:00"
+    },
+    {
+      "id": 311278,
+      "name": "Amazon Fire TV Stick 4K Plus und 12-cm-HDMI-Verlängerungskabel",
+      "category": "elektronik",
+      "price": 46.63,
+      "priceBefore": 91.98,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/21f4gjbhfsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e482cf212820896?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:15:54+02:00"
+    },
+    {
+      "id": 266949,
+      "name": "PHILIPS Ambilight TV 55PUS8001/12 55 Zoll 4K LED Smart-TV | Pixel Precise Ultra HD, Titan OS, Dolby Atmos Sound",
+      "category": "elektronik",
+      "price": 332.21,
+      "priceBefore": 479.0,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51fTahVougL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3ba3ab8d4664e66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:14:44+02:00"
+    },
     {
       "id": 5906,
       "name": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with A",
@@ -1394,42 +1430,6 @@
       "url": "https://s.pirat.deals/28524a842987812f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:40:34+02:00"
-    },
-    {
-      "id": 313586,
-      "name": "Xiaomi 15T Pro Smartphone ohne Vertrag, 12+512GB, 5500mAh Akku, 50MP Teleobjektiv, Schwarz | Android, 6,83'' 144Hz Augenschonendes Display, MediaTek Dimensity 9",
-      "category": "elektronik",
-      "price": 692.0,
-      "priceBefore": 899.9,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41uAkxIYhEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ebab1e678df8e708?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:19+02:00"
-    },
-    {
-      "id": 4540,
-      "name": "Xiaomi Poco X8 Pro Max Smartphone 12GB+256GB, 8500mAh Akku, 50MP Hauptkamera, Schwarz",
-      "category": "elektronik",
-      "price": 449.0,
-      "priceBefore": 599.9,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41KGeb5l2jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37816ca13f06e414?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:04+02:00"
-    },
-    {
-      "id": 313584,
-      "name": "Google Pixel 11 - Obsidian, 256GB + Case mit Pixelsnap – Obsidian",
-      "category": "elektronik",
-      "price": 758.44,
-      "priceBefore": 0.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/31m07Y4JbZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9355a451d87ad8db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:39:59+02:00"
     }
   ]
 }
