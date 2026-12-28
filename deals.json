@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:52:26.577606+00:00",
+  "updated_at": "2026-12-28T19:54:42.570503+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315246,
+      "name": "PAMEILA Hausschuhe Damen Herren Pantoffeln Frauen Pantoletten Bequeme Slippers Unisex, Beige 38/39 EU",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 16.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31T1QT7I2OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10f8b1486f05552e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:54:09+02:00"
+    },
+    {
+      "id": 42390,
+      "name": "Soehnle Küchenwaage Page Compact 300, Haushaltswaage bis 5 kg (1-g-genau) | Lebensmittelwaage mit Tara-Funktion, LCD-Display, Sensor-Touch, extraflach, Abschalt",
+      "category": "drogerie",
+      "price": 10.99,
+      "priceBefore": 20.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31y-FbGdtbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/455b3fe9d933c2e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:54:04+02:00"
+    },
+    {
+      "id": 35175,
+      "name": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tin",
+      "category": "haushalt",
+      "price": 199.6,
+      "priceBefore": 359.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41e+FAeWR5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3cf1928f073bba11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:54:04+02:00"
+    },
+    {
+      "id": 222060,
+      "name": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI",
+      "category": "elektronik",
+      "price": 168.24,
+      "priceBefore": 279.9,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c122eb6ba457bfa3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:53:04+02:00"
+    },
     {
       "id": 315242,
       "name": "50x Kraftpapiertüten - EXTRA STARK - nachhaltige braune Beutel 20 x 13 cm - Kraftpapierbeutel als DIY Adventskalender - Ostern & Weihnachten & Advent - zum Befü",
@@ -1838,20 +1894,6 @@
       "updated": "2026-12-28T19:33:49+02:00"
     },
     {
-      "id": 35175,
-      "name": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tin",
-      "category": "haushalt",
-      "price": 199.6,
-      "priceBefore": 359.99,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41e+FAeWR5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3cf1928f073bba11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:33:14+02:00"
-    },
-    {
       "id": 202001,
       "name": "adidas Unisex Training Defender Duffle Bag Large Duffel_Bag, Black/White, One Size",
       "category": "sonstiges",
@@ -2846,20 +2888,6 @@
       "updated": "2026-12-28T18:54:49+02:00"
     },
     {
-      "id": 42390,
-      "name": "Soehnle Küchenwaage Page Compact 300, Haushaltswaage bis 5 kg (1-g-genau) | Lebensmittelwaage mit Tara-Funktion, LCD-Display, Sensor-Touch, extraflach, Abschalt",
-      "category": "drogerie",
-      "price": 10.99,
-      "priceBefore": 20.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31y-FbGdtbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/455b3fe9d933c2e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:54:14+02:00"
-    },
-    {
       "id": 195811,
       "name": "Oral-B iO Series 2 Elektrische Zahnbürste, Grün | Inkl. 1 Aufsteckbürste, Reise-Etui, GUT GETESTET von STIFTUNG WARENTEST, Electric Toothbrush mit 3 Putzmodi fü",
       "category": "drogerie",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/68e84d3582fc2c7f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:31:34+02:00"
-    },
-    {
-      "id": 314990,
-      "name": "Klighten 30W Außenlampe Außenwandleuchte,2PCS,3000K Warmweiß,Anthrazit | LED Außenleuchte Innen/Außen,IP67,Aussenlampe Up Down Licht,einstellbarer Abstrahlwinke",
-      "category": "haushalt",
-      "price": 84.14,
-      "priceBefore": 109.99,
-      "discount": 24,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31HemnR3lWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69f17bb08c8e9660?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:31:14+02:00"
-    },
-    {
-      "id": 314989,
-      "name": "Sony INZONE KBD-H75 Gaming-Tastatur – schnelle Auslösung, Magnetschalter, einstellbare Betätigung, 75% TKL, 8000 Hz Abtastrate, RGB, Gasket Mount, Aluminiumgehä",
-      "category": "elektronik",
-      "price": 204.0,
-      "priceBefore": 299.0,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31iLtO1HGaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5bce3f00cf68f0fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:30:54+02:00"
     }
   ]
 }
