@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:16:52.227418+00:00",
+  "updated_at": "2026-12-28T21:18:26.054121+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 27.36,
+      "priceBefore": 49.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:18:04+02:00"
+    },
+    {
+      "id": 315368,
+      "name": "Malinowe Koksmehl Kokosmehl natürliche Premiumqualität 3x500g",
+      "category": "lebensmittel",
+      "price": 5.58,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Ml76oU3GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f9b826347e9cc56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:17:54+02:00"
+    },
     {
       "id": 315367,
       "name": "XUW 75 Zoll UHD 4K Smart TV, D-LED Hintergrundbeleuchtung Fernseher, randloses Design, HDMI USB DVB-T2/S2 RJ45 Schnittstelle, großer Bildschirm für Wohnzimmer, ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/b76ba5c757ff1a5c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:37:34+02:00"
-    },
-    {
-      "id": 315115,
-      "name": "Panasonic KX-TGU410EXB digitales schnurloses Telefon, Basisstation & 1 Mobilteil, LCD-Display, Favoriten-Taste, Taschenlampe, extra laut, hörgerätekompatibel, S",
-      "category": "elektronik",
-      "price": 38.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31v2ge2cDIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc234af8e1bbcf60?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:37:34+02:00"
-    },
-    {
-      "id": 315112,
-      "name": "adidas Unisex Baby Adilette Estrap 2.0 Infants Sandal, Bliss Pink/Ftwr White/Bliss Pink, 21 EU",
-      "category": "mode",
-      "price": 13.9,
-      "priceBefore": 23.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21WeFnaNZ3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b8e377bb0bbbf04f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:36:14+02:00"
     }
   ]
 }
