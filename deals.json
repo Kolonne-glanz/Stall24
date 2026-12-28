@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T04:02:24.745274+00:00",
+  "updated_at": "2026-12-28T04:04:22.743131+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 304523,
+      "name": "Street One Straight Leg Hose in Hose Papertouchware Pine Grove Green 34",
+      "category": "mode",
+      "price": 15.0,
+      "priceBefore": 59.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/319nMLl0TPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b750f5f9f908d41b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:04:04+02:00"
+    },
+    {
+      "id": 300820,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Blau (Calvin Navy/Bright White), 46",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 79.9,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/41jaYtsXNlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7787c13f6c09df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:03:34+02:00"
+    },
+    {
+      "id": 300019,
+      "name": "ASUS ROG Strix 1000W Platinum Gaming Netzteil (Vollmodulares ATX Netzteil, GPU-First, 80 Plus Platin, Cybenetics Platinum Zertifizierung, GaN-MOSFET, ATX 3.1, P",
+      "category": "elektronik",
+      "price": 159.36,
+      "priceBefore": 249.9,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41RBnlYLu6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/30c679936a5ae086?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:03:04+02:00"
+    },
+    {
+      "id": 273262,
+      "name": "Smint 2 hours Peppermint, 12 Metall-Dosen mit je 50 Pfefferminz-Bonbons | Minz-Pastillen ohne Zucker, wiederverschließbare Dose, Mints für über 2 Stunden frisch",
+      "category": "lebensmittel",
+      "price": 17.87,
+      "priceBefore": 23.88,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41GrSpCuaVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fcda7c815069cc3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:02:59+02:00"
+    },
     {
       "id": 313089,
       "name": "Calvin Klein Damen-Bikini, 3 Stück, Lv00qd5207 Bikini, Schwarz/Grau meliert/Marmorschlange, Größe S, L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/fa17e0bbc35dc804?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:33:19+02:00"
-    },
-    {
-      "id": 312973,
-      "name": "Hazet 919-1 Schwenkbare Verlängerung, Innenvierkant 12,5 mm (1/2 Zoll) 45 mm Länge",
-      "category": "werkzeug",
-      "price": 13.49,
-      "priceBefore": 22.66,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/319M5X00PgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ebc8c5b4836e77b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:32:19+02:00"
-    },
-    {
-      "id": 300149,
-      "name": "iSinbox Smart Beamer 4K Heimkino mit Netflix, Outdoor Projektor mit 2x15W Dolby Audio, 360° Drehständer,Autofokus,6D Trapezkorrektur,1500 ANSI Projector Mobiler",
-      "category": "elektronik",
-      "price": 189.98,
-      "priceBefore": 299.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51jN5WL6JjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96026c61e5ff9a42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:29:34+02:00"
-    },
-    {
-      "id": 301444,
-      "name": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß | Kaffeemaschine mit Mahlwerk, Kaffeemühle mit zwei Bohnenbehältern, Milchaufschäumer, 12 Getränke-Voreinst",
-      "category": "haushalt",
-      "price": 321.93,
-      "priceBefore": 699.0,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41VsYk5-SbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ea411ddeb1d3ce9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:28:14+02:00"
-    },
-    {
-      "id": 306757,
-      "name": "Baesics Beanie Damen Braun mit Bordeaux Herz, Strickmütze mit Angoraanteil | Rippstrick mit Angoraanteil und gesticktem Herz, ohne Futter. Einheitsgröße, elasti",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 24.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/414fUzMyHPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5e75249755ace05?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:27:09+02:00"
     }
   ]
 }
