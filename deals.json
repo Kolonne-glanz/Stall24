@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:42:22.775473+00:00",
+  "updated_at": "2026-12-28T00:44:22.880738+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 209669,
+      "name": "Amazon Ember QLED-Serie mit Fire TV (neueste Gen.), 65-Zoll-4K-Smart-TV | 4K Ultra HD, HDR10+, Dolby Vision, Dolby Audio, Quad-Core-Prozessor, Finde Serien schn",
+      "category": "elektronik",
+      "price": 699.99,
+      "priceBefore": 0.0,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/31JiQ1mfqiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f0cb50044be2dde?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:42:44+02:00"
+    },
+    {
+      "id": 312917,
+      "name": "Calvin Klein Herren Runner Sneaker Light Eva Runn ESS Laceup Ny-Su Sportlich, Schwarz (Black/Bright White), 42",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 99.9,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/31eGdi5aSzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27d5615b62f6c47e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:42:34+02:00"
+    },
     {
       "id": 312916,
       "name": "EASTPAK Benchmark Federmäppchen, kompakt, mit Reißverschluss und großem Hauptfach, 6 x 20.5 x 7.5 cm, kariert, Blau",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e8b887c8d2005519?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:33:44+02:00"
-    },
-    {
-      "id": 312798,
-      "name": "vighep Aussenlampe mit Bewegungsmelder-10000 mAh Akku Außenlampe mit Fernbedienung, 3 Modi/3000-6500K/Dimmbar, IP65 Wasserdichte LED Wandleuchte für Haustür,Gar",
-      "category": "haushalt",
-      "price": 30.98,
-      "priceBefore": 39.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/419ngKxmNSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d909b061a3523eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:33:24+02:00"
-    },
-    {
-      "id": 312797,
-      "name": "MAMMOTION YUKA Mini 500 Mähroboter ohne Begrenzungskabel | Empf. 500 m², NetRTK+Vision Rasenmäher Roboter, KI Smarte Hindernisvermeidung Rasenroboter, App-Steue",
-      "category": "garten",
-      "price": 549.0,
-      "priceBefore": 999.0,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/311ov1dadGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db689adf1ed2dd60?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:32:44+02:00"
     }
   ]
 }
