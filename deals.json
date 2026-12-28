@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T23:23:23.491073+00:00",
+  "updated_at": "2026-12-28T23:24:33.115218+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315489,
+      "name": "FOXTRUDER Carbon Fiber PETG Filament 1.75 mm, Stärker Zähigkeit PETG CF 3D Drucker Filament, Passt für die meisten FDM 3D-Drucker, 1kg Spule, Schwarz",
+      "category": "haushalt",
+      "price": 14.99,
+      "priceBefore": 20.99,
+      "discount": 29,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41wAmYAo7zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88eb5f30b0d3e60d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:24:34+02:00"
+    },
+    {
+      "id": 315488,
+      "name": "PAUDIN 10‑teiliges Messerblock‑Set, CJ14C28N Stahl 63+HRC | 10‑teiliges Komplettset mit belüftetem Holzblock. 13°‑Schliff, rostbeständig, gute Balance, ideal fü",
+      "category": "haushalt",
+      "price": 189.98,
+      "priceBefore": 259.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/413RE3yWrRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c448170096d2567?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:23:59+02:00"
+    },
+    {
+      "id": 195182,
+      "name": "PAUDIN Messerblock-Set mit 10-tlg. Küchenmesser-Set, integriertem Messerschärfer & Naturholzgriffen, scharfes Messerset für Küche & Alltag, platzsparende Aufbew",
+      "category": "haushalt",
+      "price": 118.99,
+      "priceBefore": 199.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NLhBUuCtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83460ca7e245233f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:23:49+02:00"
+    },
     {
       "id": 315486,
       "name": "WOLF Garten WOLF-Garten - 2-schneidige Alu-Gartenschere »Professional« RR 5000 (Produktkarte); 7263007",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/a78537d642e23d3a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:48:14+02:00"
-    },
-    {
-      "id": 6878,
-      "name": "PUMA PUMA PHASE Backpack II, Unisex Klassische Rucksäcke, PUMA Black, OSFA - 091166",
-      "category": "sonstiges",
-      "price": 11.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31uTA5awdvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d65c0af4b167d3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:47:24+02:00"
-    },
-    {
-      "id": 32797,
-      "name": "KIVY Gewürzgläser mit Streueinsatz - 24x 120ml + 240 Etiketten - Luftdicht | Wasserfeste Etiketten - Luftdichte Gewürzgläser Eckig - Gewürzstreuer Glas - Spice ",
-      "category": "haushalt",
-      "price": 29.73,
-      "priceBefore": 49.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51D+S09ajeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e592d27c3bbfc328?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:46:39+02:00"
-    },
-    {
-      "id": 44181,
-      "name": "Kenwood Easy Chop CHP61.100WH Zerkleinerer, elektrischer Mini Universalzerkleinerer mit 2 Geschwindigkeitsstufen, 0,5 l Arbeitsbehälter, 500 Watt, Weiß",
-      "category": "haushalt",
-      "price": 22.49,
-      "priceBefore": 41.84,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sMvzQPUIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/503ecf26bee55566?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:45:59+02:00"
     }
   ]
 }
