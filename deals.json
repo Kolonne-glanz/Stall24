@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:40:39.082897+00:00",
+  "updated_at": "2026-12-28T17:42:24.431385+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 149466,
+      "name": "LIEBESKIND Berlin Armband",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 59.9,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pGv9k4bkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:41:49+02:00"
+    },
+    {
+      "id": 58690,
+      "name": "Red Bull Energy Drink Gletschereis-Himbeere Glacier Edition | beinhaltet Koffein, Taurin, B-Vitamine, Zucker und Wasser, 250 ml, 24-Pack",
+      "category": "lebensmittel",
+      "price": 24.45,
+      "priceBefore": 35.76,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51X7KDhKrJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c559241a9adda984?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:41:14+02:00"
+    },
     {
       "id": 286971,
       "name": "Snackles, Series 2, Lamb (Jelly Belly), Plush Toy, Cuddly Squishy Comfort Plush with License Snack Brand Accessory, Large (40 cm), Brown Box, (Lamb)",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/49c5463fe69eee45?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:30:04+02:00"
-    },
-    {
-      "id": 193542,
-      "name": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cobalt Haze), W30/L30",
-      "category": "mode",
-      "price": 36.16,
-      "priceBefore": 90.0,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31qLOMIfPfS._SL500_.jpg",
-      "url": "https://s.pirat.deals/21df7ece8a932882?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:29:29+02:00"
-    },
-    {
-      "id": 288407,
-      "name": "Tragbarer Energiesparender Heizlüfter, 1500W PTC-Keramik-Heizlüfter, Leiser Klein Elektrische Heizung mit Fernbedienung, 2 Modi, Timer, Überhitzungs- & Kippschu",
-      "category": "werkzeug",
-      "price": 17.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nlUbQk4wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/34cf60f36d5c34a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:29:29+02:00"
     }
   ]
 }
