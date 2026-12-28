@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T13:01:06.988803+00:00",
+  "updated_at": "2026-12-28T13:02:29.397986+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314357,
+      "name": "Tommy Hilfiger Herren T-Shirt Kurzarm Seasonal Stripe aus Baumwolle, Blau (White/Regal Blue Stripe), XXL",
+      "category": "mode",
+      "price": 11.2,
+      "priceBefore": 49.9,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AtEzJQnwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f165cffd1229bcb8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:01:44+02:00"
+    },
+    {
+      "id": 314356,
+      "name": "200 Stück Mini Christbaumkugeln, Weihnachtskugeln Kunststoff Christbaumkugeln, 10mm Mini Weihnachtskugeln, Glitzerkugeln Weihnachten, für Weihnachtsbaumschmuck,",
+      "category": "haushalt",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61kE0nCs3WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9af9621e72ce910?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:01:19+02:00"
+    },
     {
       "id": 289551,
       "name": "Ozongenerator 40000mg/h Ozongerät, Ozonisator Industrieller Luftreiniger | Ozongerät O3 mit 120 Min Timer Ozongerät bis zu 300㎡ O3 Ozonisator für Auto Garagen W",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/b72679de175363d3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:26:29+02:00"
-    },
-    {
-      "id": 314105,
-      "name": "Tilozs Winterjacke Mädchen Winterparka Outdoor Wintermantel Warme Parka Jacke mit Fellkapuze Baumwolle Jacke Dicke Steppjacke Glänzend Kapuzenjacke, Grün, 146-1",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31T0FopQfBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/936da4595fc46015?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:26:24+02:00"
-    },
-    {
-      "id": 66997,
-      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
-      "category": "spielzeug",
-      "price": 10.49,
-      "priceBefore": 19.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:24:14+02:00"
     }
   ]
 }
