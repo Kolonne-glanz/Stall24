@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T05:22:22.005391+00:00",
+  "updated_at": "2026-12-28T05:24:24.441288+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 269940,
+      "name": "Sanabelle Meat Bites Frisches Hühnchenfilet 7 x 55 g Katzen-Leckerlis | Leckereien für Katzen mit 90% Fleischanteil, getreidefreie Rezeptur, ohne Zuckerzusatz, ",
+      "category": "sonstiges",
+      "price": 8.0,
+      "priceBefore": 13.17,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41szEwK3TVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2852a85e2e9475b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:24:09+02:00"
+    },
+    {
+      "id": 313167,
+      "name": "Juskys Polsterbett Nizza 140x200 Beige mit Matratze & Lattenrost | Samtbezug, Chesterfield Steppung, Bett mit Stauraum, LED Beleuchtung, hohes Kopfteil, H3 Kalt",
+      "category": "haushalt",
+      "price": 379.99,
+      "priceBefore": 499.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41Hj4XIh4tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1724f3e8eb2be554?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:23:34+02:00"
+    },
+    {
+      "id": 313166,
+      "name": "LE CREUSET Aluminium-Antihaft Profitopf, Ø 16 cm, Für alle Herdarten inkl. Induktion geeignet, Anthrazit/Silber, 51108160010302",
+      "category": "haushalt",
+      "price": 133.0,
+      "priceBefore": 205.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/21Ps+Dnyi1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bdf43f1b095bc07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:23:24+02:00"
+    },
+    {
+      "id": 313165,
+      "name": "Juskys Polsterbett Nizza 140x200 Grau mit Matratze & Lattenrost | Samtbezug, Chesterfield Steppung, Bett mit Stauraum, LED Beleuchtung, hohes Kopfteil, H3 Kalts",
+      "category": "haushalt",
+      "price": 379.99,
+      "priceBefore": 499.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/411-o6PhbpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ed46e490accb7aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:23:24+02:00"
+    },
+    {
+      "id": 313164,
+      "name": "HIXZAP Fensterputzroboter mit Bidirektionaler Ultraschall-Wasserstrahl | Doppelhelix4800-6400Pa,Extern und Intern 85 ml Tank, Kantenerkennung, Gründliche Reinig",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 179.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/413XDnMxvYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18b04ea7bca5e2f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:22:54+02:00"
+    },
+    {
+      "id": 107390,
+      "name": "PLAYMOBIL Dollhouse 70210 Babyzimmer mit Babybett und Figuren, ab 4 Jahren",
+      "category": "elektronik",
+      "price": 13.86,
+      "priceBefore": 17.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/513U3mC9mVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/354f07f431927814?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:22:34+02:00"
+    },
     {
       "id": 313162,
       "name": "Dell Alienware AW2524HF 62,23 cm (24,5\")",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/3dec26a4d37cf601?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:49:39+02:00"
-    },
-    {
-      "id": 304565,
-      "name": "LÄSSIG Baby Mulltuch Spucktuch Puckdecke 3er Set Baumwolle 80 x 80 cm/Heavenly Soft Swaddle L Little Water Swan",
-      "category": "baby",
-      "price": 17.0,
-      "priceBefore": 26.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41kdkYLzM9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf8d0577a61c8940?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:49:09+02:00"
-    },
-    {
-      "id": 313046,
-      "name": "Enya Ukulele Sopran Nova U 21 Zoll Mini Kohlefaser | Wasserdicht Ukulele mit Ukulele Anfänger Set Inkl Ukulelen Konzert Koffer, Gurt, Kapodaster und Saiten (Sch",
-      "category": "medien",
-      "price": 51.99,
-      "priceBefore": 64.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31SsePLwB3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/78c26be53e177950?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:49:09+02:00"
-    },
-    {
-      "id": 313045,
-      "name": "Crocs Classic Mary Jane Clog, Kreideweiß, Kleinkind, EU 27-28 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 44.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/318IYjgJy0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ec0266ae65fffb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:48:34+02:00"
-    },
-    {
-      "id": 294936,
-      "name": "adidas Herren Trunk (3 Pack) - Active Micro Tech - Boxershorts 3 Assorted908_4Am025 XXL",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 34.95,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/31PDGJDyVGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfd9c9ba2fa50cb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:46:59+02:00"
-    },
-    {
-      "id": 313043,
-      "name": "JACK & JONES Jpstevan Bradley Sweat Pants",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 34.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/21MWtY1RhIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b008371f4c67dc7c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:45:34+02:00"
-    },
-    {
-      "id": 313042,
-      "name": "Bodum Canteen Gläser-Set (Doppelwandig, 0,1 liters) transparent, 6 Stück (1er Pack)",
-      "category": "haushalt",
-      "price": 16.07,
-      "priceBefore": 59.9,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/41jdz8rfQdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11c9fc822e0a13fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:44:29+02:00"
     }
   ]
 }
