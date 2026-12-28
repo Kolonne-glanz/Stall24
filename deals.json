@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T09:00:58.390005+00:00",
+  "updated_at": "2026-12-28T09:02:23.416319+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 292425,
+      "name": "Severin Elektro-Grill für Balkon mit Standfuß, Grillplatte und Haube, 2000W | Standgrill für draußen, Kugelgrill, schnelles Aufheizen, Electric Grill, Camping-G",
+      "category": "haushalt",
+      "price": 93.03,
+      "priceBefore": 169.9,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41CALKI025L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ae02ae9353040c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:24+02:00"
+    },
+    {
+      "id": 171398,
+      "name": "Anker Zolo 15W Magnetisches kabelloses Ladepad, Qi2-zertifiziert | MagSafe-kompatibel, für iPhone 18/17 / 16/15 / 14/13 / 12 Serie, AirPods. (Nicht für Pixel, o",
+      "category": "elektronik",
+      "price": 12.99,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/21R+mR5wmfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fe7fd18eaadb8e4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:24+02:00"
+    },
+    {
+      "id": 313671,
+      "name": "Neueste Generation STIEBEL ELTRON Boiler UFP 5 Trend mit thermostop-Funktion, sehr kompakt, Untertischboiler 5 Liter Niederdruck, mit Stecker 230V, 2 kW, Made i",
+      "category": "werkzeug",
+      "price": 75.95,
+      "priceBefore": 94.44,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31QQ15DOSCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c4518a87690dc5a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:19+02:00"
+    },
+    {
+      "id": 35175,
+      "name": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tin",
+      "category": "haushalt",
+      "price": 199.0,
+      "priceBefore": 359.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41e+FAeWR5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3cf1928f073bba11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:04+02:00"
+    },
+    {
+      "id": 313669,
+      "name": "killtec Damen Funktionsparka/Parka mit Kapuze KOW 165 WMN PRK, 38 | Winterjacke, wasserdicht, atmungsaktiv, winddicht, Teddy-Fleece innen, Taillenregulierung, 2",
+      "category": "sonstiges",
+      "price": 96.74,
+      "priceBefore": 179.95,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/31Fqj2INKCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2a8ea7c39de07045?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:01:49+02:00"
+    },
+    {
+      "id": 313668,
+      "name": "Schott Herren LC1259 Jacke, Braun (Cordovan 81), Medium",
+      "category": "mode",
+      "price": 486.34,
+      "priceBefore": 979.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31P1YeNvZ5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f5b44c19bc41bba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:01:44+02:00"
+    },
+    {
+      "id": 313667,
+      "name": "Tommy Jeans Women's Tjw Reg ESS Logo 1 Crew EXT DW0DW22829 Pullover Sweatshirt, White (Ecru), L",
+      "category": "mode",
+      "price": 45.54,
+      "priceBefore": 79.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31s3tR2Fb7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ec6e0c996ecee251?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:01:44+02:00"
+    },
     {
       "id": 313666,
       "name": "Acmeenjoy Eiswürfelmaschine Klein 12KG/24H, Selbstreinigend Ice Maker | Eiswürfelbereiter mit Griff/Eiswürfelkorb/Schaufel, 8 Eiswürfel in 6-8 Minuten, für Küch",
@@ -1346,90 +1430,6 @@
       "url": "https://s.pirat.deals/1fdd2bf7c671cc40?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:30:24+02:00"
-    },
-    {
-      "id": 212780,
-      "name": "NICI Set Schmusetuch und Beißring Hase Schutzengel 32 x 30 x 6,3 cm – Baby Geschenkset ab 0 + Monaten, Erstausstattung für Neugeborene, Mädchen & Jungen, 48678,",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 27.99,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/41xVd5wF0lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be0f70877ce01b59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:14+02:00"
-    },
-    {
-      "id": 313552,
-      "name": "DooYard Solar‑Starburst‑Gartenleuchten, schwingender Farbwechsel(4 Stück) | Wind‑Schwingeffekt, Vergrößertes Solarpanel, Wetterfeste Gartendeko, Einfache Instal",
-      "category": "haushalt",
-      "price": 19.68,
-      "priceBefore": 25.98,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/513P5bEttcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16c26a7d38690f99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:09+02:00"
-    },
-    {
-      "id": 16508,
-      "name": "Listerine Cool Mint Mild Mundspülung Alkoholfrei, 12 x 80 ml | Antibakterielles Mundwasser mit ätherischen Ölen, milder Minzgeschmack, ohne Alkohol, Ergänzung z",
-      "category": "drogerie",
-      "price": 8.8,
-      "priceBefore": 13.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41RgyVy5V5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/84f8c5eda967c3bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:29:24+02:00"
-    },
-    {
-      "id": 313550,
-      "name": "YS-Art Abstrakt Acrylbild auf Leinwand Großstadt Gate bridge Brücke",
-      "category": "haushalt",
-      "price": 89.0,
-      "priceBefore": 179.9,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/41-xnISKPIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1feca9241bd6d062?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:29:19+02:00"
-    },
-    {
-      "id": 238599,
-      "name": "EcoFlow Power Bank 10000mAh 45W mit 70cm Integrieterm einziehbarem Kabel | Klein & kompakt, 1x USB-C+1x USB-A, für Reisen, iPhone, Galaxy, X-Guard Sicherheitste",
-      "category": "elektronik",
-      "price": 18.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31W3UtDbA9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/427fb98345d3e3dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:29:19+02:00"
-    },
-    {
-      "id": 313548,
-      "name": "STABILO - Fineliner - point 88 Mini | 18er Pack inkl. 5 Neonfarben",
-      "category": "haushalt",
-      "price": 14.77,
-      "priceBefore": 18.75,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/51jtZ3hXAvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12adec78453c8938?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:29:04+02:00"
-    },
-    {
-      "id": 313547,
-      "name": "Invicta Pro Diver Edelstahl Herren Automatikuhr - 44mm",
-      "category": "mode",
-      "price": 106.25,
-      "priceBefore": 135.97,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/416b46sWluL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f4db102c44185ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:54+02:00"
     }
   ]
 }
