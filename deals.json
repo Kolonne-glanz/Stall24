@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T02:04:22.637922+00:00",
+  "updated_at": "2026-12-28T02:06:21.513050+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313010,
+      "name": "Freelander Camping Axt Outdoor mit Hammer, Geschenke für Männer | Survival Axt mit Nylon Scheide, Scharfe Camping Beil, Axt Bushcraft für Abenteuer Camping",
+      "category": "garten",
+      "price": 23.99,
+      "priceBefore": 29.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41xUxDiXeWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a07d4c02b7ff4b4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:06:09+02:00"
+    },
+    {
+      "id": 313009,
+      "name": "Accentra Geschenkset Frauen BATHING RITUALS in schönem Korb, 4tlg. Badeset Geschenk mit Duschgel, Schaumbad, Seife & Netzschwamm – Wellness Set für Frauen & Mäd",
+      "category": "drogerie",
+      "price": 14.58,
+      "priceBefore": 17.66,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/51MTKG6NJaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9dfc282329b8cab9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:05:14+02:00"
+    },
+    {
+      "id": 106335,
+      "name": "Microsoft Surface Laptop, 13.8\" | Snapdragon X Elite | 16GB RAM, 512GB SSD | 13.8\" LCD Touchscreen | Copilot+ PC | Schwarz | Windows 11 Home | 7. Edition",
+      "category": "elektronik",
+      "price": 949.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41avMz1OeiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8bcc4b2174729d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:05:04+02:00"
+    },
+    {
+      "id": 313007,
+      "name": "GAMEMAX RGB 850G Netzteil PC 850W Vollmodulares, 80 Plus Gold, LLC + DC‑DC, ARGB Sync, Japanische Kondensatoren, 140mm ARGB FDB Lüfter, 9 Schutzfunktionen, 10 J",
+      "category": "elektronik",
+      "price": 65.99,
+      "priceBefore": 89.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41emt+flhQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7146574506fd5bbd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:04:44+02:00"
+    },
     {
       "id": 313006,
       "name": "GAMEMAX GM 600B Netzteil PC 600 W, Vollmodular, 80 Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, 140 mm Lüfter, Hochwertige Kondensatoren, 7 Schutzfu",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/7ce929825e6908d0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:30:39+02:00"
-    },
-    {
-      "id": 306353,
-      "name": "Camel Active Damen 54Mwn11 Silber 38",
-      "category": "mode",
-      "price": 21.35,
-      "priceBefore": 31.77,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41j-kjYP8-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4090b7709a238e39?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:30:34+02:00"
-    },
-    {
-      "id": 298148,
-      "name": "Calvin Klein Herren-T-Shirts, Mehrfarbig (Bright White/Olive Night), XL",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 59.9,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/31XDpWMcexL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32e22e7e30c04b34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:29:54+02:00"
-    },
-    {
-      "id": 312888,
-      "name": "Luofanfei Winter Samt Spannbettlaken 140x200 Boxspringbett Fleece Hellblau | Warme Flauschige Weiche Bettlaken Frottee Spannbetttuch Kuschelig Cashmere Touch fü",
-      "category": "haushalt",
-      "price": 9.9,
-      "priceBefore": 12.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41MG++okdCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b0789a1783ca6c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:29:29+02:00"
-    },
-    {
-      "id": 312887,
-      "name": "One Piece OP16 The Time of the Final Battle – 4 Booster Japanisch inkl. steelducks Versandschutz",
-      "category": "spielzeug",
-      "price": 14.0,
-      "priceBefore": 18.9,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/51lecqDJiNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb2bcb37860c4cc5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:26:49+02:00"
     }
   ]
 }
