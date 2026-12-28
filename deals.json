@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:20:40.777931+00:00",
+  "updated_at": "2026-12-28T22:22:24.092440+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 303783,
+      "name": "Withosent Busy Board für Kleinkinder 5-Schichten, Montessori Spielzeug | Tragbar Activity Board, Baby Sensory Board ab 3 4 5 6 Jahre Mädchen Junge, Grundkenntni",
+      "category": "spielzeug",
+      "price": 5.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51gm+-Pi2sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d110a1ec256db391?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:21:14+02:00"
+    },
     {
       "id": 50028,
       "name": "bruno banani Man – Eau de Toilette Natural Spray – Herb-aromatisches Herren Parfüm – 1 er Pack (1 x 50ml)",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/21f1e92fc83f61af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:14:34+02:00"
-    },
-    {
-      "id": 291695,
-      "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
-      "category": "drogerie",
-      "price": 1.43,
-      "priceBefore": 9.99,
-      "discount": 86,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21pjAjTg93L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3506046aba51e03e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:13:39+02:00"
     }
   ]
 }
