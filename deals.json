@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:52:28.163796+00:00",
+  "updated_at": "2026-12-28T18:54:24.445637+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315153,
+      "name": "Cevapro Fahrradhandschuhe Warme Winterhandschuhe Wasserdichte Touchscreenhandschuhe Winddichte Laufhandschuhe Rutschfeste, Schwarz, S",
+      "category": "sonstiges",
+      "price": 7.99,
+      "priceBefore": 12.99,
+      "discount": 38,
+      "coupon": "96SCRIXT",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Kut9EENHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9d22da6054b73f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:54:19+02:00"
+    },
+    {
+      "id": 315152,
+      "name": "Kenwood Titanium Chef Baker - Küchenmaschine 5l+3,5l Schüsseln 1200W Silber | Küchenmaschine, Integrierte Waage, LightLift-rührarm, Edelstahlschüsseln, K-haken,",
+      "category": "haushalt",
+      "price": 348.0,
+      "priceBefore": 390.52,
+      "discount": 11,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FzDrvWnxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d90a9587b01b7269?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:53:19+02:00"
+    },
+    {
+      "id": 297855,
+      "name": "Garnier Wahre Schätze Reiswasser Ritual & Stärke, Glättendes Shampoo, 250 ml (6er Pack)",
+      "category": "drogerie",
+      "price": 9.31,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41kZD+GcdQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06749241192046cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:52:54+02:00"
+    },
     {
       "id": 314853,
       "name": "Amazon Echo Dot (5. Gen.), Anthrazit (Packung mit 2) | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit Alexa+ Early Access",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/9a65bcf4d9455bbb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:48:04+02:00"
-    },
-    {
-      "id": 314901,
-      "name": "ARTDECO Perfect Teint Foundation | Langanhaltende, flüssige Foundation ohne Öl und ohne Maskeneffekt, 1 x 20 ml",
-      "category": "drogerie",
-      "price": 11.6,
-      "priceBefore": 21.95,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JLcrp4MzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5705d17eb08e6ec6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:46:34+02:00"
-    },
-    {
-      "id": 26171,
-      "name": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml | Milde Pflegedusche ph-hautneutral",
-      "category": "drogerie",
-      "price": 5.7,
-      "priceBefore": 10.74,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41p7Aue8KoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:43:34+02:00"
-    },
-    {
-      "id": 314899,
-      "name": "PUMA Bella Donna SD Metallic AC PS Sneaker, Alpine Snow Silver, 44.5 EU Child, Alpine Snow PUMA Silber, 13.5 UK Child",
-      "category": "mode",
-      "price": 14.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ZA40j2emL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4a556b103a59572?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:43:29+02:00"
     }
   ]
 }
