@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T19:40:47.353065+00:00",
+  "updated_at": "2026-12-28T19:42:27.821414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315231,
+      "name": "Utopia Bedding - Spannbettlaken 180x200cm Bis 30 cm - Grau | 100% Polyester Mikrofaser Spannbetttuch - Oeko-Tex Zertifiziertes - Spannbettlaken für Babybett",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 13.99,
+      "discount": 29,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Uv1nUn4oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47fe223b34a1480e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:41:24+02:00"
+    },
     {
       "id": 5137,
       "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:25:40+02:00"
-    },
-    {
-      "id": 266128,
-      "name": "Barbie Bubble Sparkle Meerjungfrau-Puppe mit Farbsträhnen im Haar | mit Seifenblasen-Funktion und -Flüssigkeit, Tablett und Bürste, langes Blondes Haar, JLW56",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 26.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EMuWJUcDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80205ecba905be01?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:25:34+02:00"
     }
   ]
 }
