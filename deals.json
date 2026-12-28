@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T08:14:33.997322+00:00",
+  "updated_at": "2026-12-28T08:16:22.676591+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305553,
+      "name": "Walking Pad, 12 HIIT Programes Laufband für Zuhause mit 9% Steigung | Leises Laufband 1-10KM/H 2.5HP Bürstenloser Motor, Doppelter Stoßdämpfung Bis 150kg, LED-A",
+      "category": "sonstiges",
+      "price": 159.98,
+      "priceBefore": 259.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41mbrgokNVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10c2a63835400221?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:15:49+02:00"
+    },
+    {
+      "id": 313500,
+      "name": "Crocs Getaway Platform Toe Loop Sandale, Schwarz, Damen, EU 42-43 | Leichte Croslite-Konstruktion; ganztägiger Komfort; leicht zu tragen; wasserfreundlich; ikon",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 49.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31xYoJAoqML._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad584d696d5b3ec5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:15:19+02:00"
+    },
+    {
+      "id": 313499,
+      "name": "Zulay Kitchen Premium Suppenkelle Edelstahl 30,5 cm - Schöpfkelle mit rutschfestem Silikongriff, Spülmaschinenfest und hitzebeständig Suppenkelle– Schöpflöffel ",
+      "category": "haushalt",
+      "price": 11.99,
+      "priceBefore": 14.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31HJsAEa2PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d7a6b91d4e099cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:14:39+02:00"
+    },
     {
       "id": 264033,
       "name": "ECtury Weihnachtsgeschenke für Kinder, Glitzerstifte, Geschenke für Mädchen | 12 Filzstifte Outline Zauberstifte, Basteln Mädchen, Geschenk Mädchen 4-12 Jahre, ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:30:24+02:00"
-    },
-    {
-      "id": 302717,
-      "name": "Caffè Borbone Respresso Schwarze Kaffeemischung - 100 Kapseln Kompatibel mit Nespresso®*",
-      "category": "lebensmittel",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41RMgBWghRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/35253ac505ec4c87?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:30:24+02:00"
-    },
-    {
-      "id": 313380,
-      "name": "Tommy Hilfiger Damen Rucksack Elevated Nylon Backpack mit aufgedrucktem Logo, Schwarz (Black), Einheitsgröße",
-      "category": "mode",
-      "price": 43.7,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31gN8yBG76L._SL500_.jpg",
-      "url": "https://s.pirat.deals/848575bd0fc5a20c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:29:19+02:00"
-    },
-    {
-      "id": 285583,
-      "name": "Jacobs Kaffeekapseln Lungo Classico, 200 Kapseln, Nespresso* kompatibel",
-      "category": "lebensmittel",
-      "price": 51.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41zmwjEQGuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2d37b1ef881f629?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:29:14+02:00"
     }
   ]
 }
