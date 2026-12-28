@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T05:10:35.811942+00:00",
+  "updated_at": "2026-12-28T05:12:22.686317+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313150,
+      "name": "Skechers Herren Delson 3.0 Sr Oteron Turnschuhe, Black Textile/Synthetic, 42.5 EU",
+      "category": "mode",
+      "price": 46.0,
+      "priceBefore": 89.95,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41MpOp8VR4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b4e84c6ffb7f003?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:11:54+02:00"
+    },
+    {
+      "id": 313149,
+      "name": "Myir JUN Untersetzer Gläser Glasuntersetzer 12er doppelseitig Kunstleder | 10cm Untersetzer viereckig Untersetzer Teller wasserdicht rutschfeste mit Untersetzer",
+      "category": "haushalt",
+      "price": 7.59,
+      "priceBefore": 11.89,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41Pu9y3Ai7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fc9fc57d40552c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:11:29+02:00"
+    },
+    {
+      "id": 313148,
+      "name": "WOLTU Toilettendeckel mit Absenkautomatik Motiv, WC Sitz mit Schnellverschluss, Toilettensitz O Form, Klodeckel Klobrille, Montage von oben und unten, 175 kg be",
+      "category": "werkzeug",
+      "price": 24.56,
+      "priceBefore": 33.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51OfliLbhhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24170aedc469c187?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:11:29+02:00"
+    },
+    {
+      "id": 313147,
+      "name": "DEWENWILS Funkschalter 230 V mit Fernbedienung, magnetisch für Lampe | Abnehmbarer Funk-Taster, 30 m Reichweite, Funk-Wandschalter-Set für Lampen und Ventilator",
+      "category": "elektronik",
+      "price": 11.45,
+      "priceBefore": 16.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/218vHQKtqjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1cd82d0ff658bc8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:11:04+02:00"
+    },
     {
       "id": 313146,
       "name": "Scheurich 58869 Copa XXL, Wasserspender aus Kunststoff und Tonkegel, Green, 32 cm hoch, 1,0 Vol., 13 x 13 x 37 cm",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/e10526752f5dc4f8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:33:29+02:00"
-    },
-    {
-      "id": 313029,
-      "name": "WMF Emotion, 30-teiliges Besteck-Set, für 6 Personen, Cromargan® hochwertiger Edelstahl*, farbige Griffe, Wellenschliff-Messer, Smoky Wood, 1115916410",
-      "category": "haushalt",
-      "price": 94.99,
-      "priceBefore": 119.99,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/31y+w3e3lFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3791db83864123fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:32:59+02:00"
-    },
-    {
-      "id": 313028,
-      "name": "Fliegengitter Fenster 2er Set 250 x 150 cm | DIY zuschneidbar ohne Bohren, Klebemontage | Insektenschutz Fenster Fliegenvorhang Moskitonetz | mit Schneidewerkze",
-      "category": "werkzeug",
-      "price": 11.39,
-      "priceBefore": 15.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/61eG3qg+jYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9f3d97418cb4d01?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:31:34+02:00"
-    },
-    {
-      "id": 310138,
-      "name": "Calvin Klein Herren Crossbody Bag Tasche Bold Sling mit Reißverschluss, Schwarz (Black), Einheitsgröße",
-      "category": "mode",
-      "price": 33.0,
-      "priceBefore": 79.9,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31g940-AimL._SL500_.jpg",
-      "url": "https://s.pirat.deals/459bf224b2793d3f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:25:34+02:00"
-    },
-    {
-      "id": 313026,
-      "name": "Rieker F3614-25",
-      "category": "mode",
-      "price": 92.99,
-      "priceBefore": 99.95,
-      "discount": 7,
-      "image": "https://m.media-amazon.com/images/I/413SXlIuNLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e4c6b198706629c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:21:19+02:00"
     }
   ]
 }
