@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T06:12:24.850742+00:00",
+  "updated_at": "2026-12-28T06:14:24.243916+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 302345,
+      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
+      "category": "drogerie",
+      "price": 2.39,
+      "priceBefore": 6.49,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:14:19+02:00"
+    },
+    {
+      "id": 6367,
+      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
+      "category": "drogerie",
+      "price": 199.99,
+      "priceBefore": 409.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/51RPSKOr05L._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd6741305f176390?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:13:34+02:00"
+    },
+    {
+      "id": 313233,
+      "name": "Sehawei Haute42 T16 Arcade Fighting Stick für PS4/Switch/PC/PS3 | Fighting Arcade Game Keyboard,Street Fight keypad, with Turbo Functions & Custom RGB",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 87.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41WdOMWYdiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/412248db20de189a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:13:14+02:00"
+    },
+    {
+      "id": 275951,
+      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
+      "category": "baby",
+      "price": 104.4,
+      "priceBefore": 299.0,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:12:49+02:00"
+    },
     {
       "id": 313231,
       "name": "NEXT Jungen Kurzärmelige Slim Fit Hemden Baumwolle, 5er-Pack | Weiß, 116, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tr",
@@ -1312,18 +1360,6 @@
       "updated": "2026-12-28T05:49:34+02:00"
     },
     {
-      "id": 302345,
-      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
-      "category": "drogerie",
-      "price": 2.27,
-      "priceBefore": 2.39,
-      "discount": 5,
-      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:45:59+02:00"
-    },
-    {
       "id": 313121,
       "name": "Rasierer Damen,3-In-1 Intimrasierer für Frauen,Gesichtshaarentferner,Damenrasierer Elektrisch Nass-Trockenrasierer Ipx7 Wasserdicht Trimmer Damen,für Bikinizone",
       "category": "drogerie",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:35:19+02:00"
-    },
-    {
-      "id": 313114,
-      "name": "Calvin Klein Herren 3er Pack Unterhosen Hip Briefs mit Logobund, Schwarz (Black/Black/Black), XS",
-      "category": "mode",
-      "price": 21.8,
-      "priceBefore": 32.45,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41q1G6L8-pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b9218e65cfc03e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:33:04+02:00"
-    },
-    {
-      "id": 313113,
-      "name": "PANTASY Steampunk Nautilus U-Boot Klemmbausteine Set | Modulares 3-Sektionen-U-Boot mit Zahnradpropeller, Mini-Boot und detailreicher Unterwasser-Abenteuerszene",
-      "category": "spielzeug",
-      "price": 89.99,
-      "priceBefore": 119.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51PL6XlsjkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ba9b95c842c6f29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:20:39+02:00"
-    },
-    {
-      "id": 313112,
-      "name": "Tonecheer Book Nook Kits，Unendlichkeits-Zugabteil 3D-Puzzle, Buchstützen aus Holz Erwachsene Booknooks DIY Miniaturhaus zur Dekoration von Bibliotheken & Bücher",
-      "category": "spielzeug",
-      "price": 99.99,
-      "priceBefore": 135.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/51NSvFjBzJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/880ea2678921e7a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:20:19+02:00"
     }
   ]
 }
