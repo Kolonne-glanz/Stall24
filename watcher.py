@@ -133,6 +133,21 @@ def fetch_piratedeals_api(now: str):
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
 
+        coupon_raw = (
+            item.get("coupon")
+            or item.get("code")
+            or item.get("promoCode")
+            or item.get("voucher")
+            or item.get("discountCode")
+            or ""
+        )
+        coupon = re.sub(r"\s+", " ", str(coupon_raw or "")).strip()
+        subscribe_and_save = bool(
+            item.get("subscribeAndSave")
+            or item.get("sparAbo")
+            or item.get("isSubscribeAndSave")
+        )
+
         deals.append({
             "id": item.get("id"),
             "name": title,
@@ -140,6 +155,8 @@ def fetch_piratedeals_api(now: str):
             "price": price,
             "priceBefore": price_before,
             "discount": discount,
+            "coupon": coupon,
+            "subscribeAndSave": subscribe_and_save,
             "image": image,
             "url": resolved_url,
             "source": "piratedeals.de",
@@ -171,7 +188,8 @@ def send_ntfy_deal(deal: dict) -> bool:
 
     price_text = f"{deal['price']:.2f} €" if deal["price"] > 0 else "Preis prüfen"
     before_text = f" (statt {deal['priceBefore']:.2f} €)" if deal["priceBefore"] > 0 else ""
-    body = f"{deal['name']}\n{price_text}{before_text}"
+    coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
+    body = f"{deal['name']}\n{price_text}{before_text}{coupon_text}"
 
     safe_title = re.sub(r"[^\x20-\x7E]", "", f"STALL24: -{deal['discount']}%").strip() or "STALL24 Deal"
     headers = {
