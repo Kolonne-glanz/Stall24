@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T10:44:27.533284+00:00",
+  "updated_at": "2026-12-28T10:46:22.782652+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314002,
+      "name": "Onlevida S/S Short Dress Wvn Noos | Normal geschnitten fit, Kurzarm, Mini, Casual, Bei max. 30 grad im schongang waschen",
+      "category": "mode",
+      "price": 14.37,
+      "priceBefore": 23.9,
+      "discount": 40,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51CbS4AqTvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16fae8a08510720d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:45:49+02:00"
+    },
+    {
+      "id": 8686,
+      "name": "Carrera Hybrid Runway Chase | Rennbahn-Set 1:50 mit Porsche 911 GT3 R | Speed Yellow und Blue Thunder | Kostenlose App, KI und Motorengeräusche | Freies Fahren ",
+      "category": "spielzeug",
+      "price": 60.0,
+      "priceBefore": 72.07,
+      "discount": 17,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51nEXZSMQOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d309c0852f03dd4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:45:09+02:00"
+    },
+    {
+      "id": 314000,
+      "name": "PUMA Herren Teamjaws Graphic Jersey Trikots (1er Pack)",
+      "category": "sonstiges",
+      "price": 6.0,
+      "priceBefore": 24.35,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41usqvzLroL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7521148985d237b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:44:34+02:00"
+    },
+    {
+      "id": 313999,
+      "name": "Tommy Hilfiger Damen Jogginghose Sweatpants Lang, Blau (Navy Blazer), XS",
+      "category": "mode",
+      "price": 20.79,
+      "priceBefore": 54.99,
+      "discount": 62,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31YOVF19suS._SL500_.jpg",
+      "url": "https://s.pirat.deals/accf757380f011c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:44:29+02:00"
+    },
     {
       "id": 313998,
       "name": "Amazon Essentials Herren Slim-Fit Schnelltrocknende Casual Stretch Hose, Schwarz, 30W / 34L",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/3833811b55a26f63?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:25:04+02:00"
-    },
-    {
-      "id": 42471,
-      "name": "Effeet Bambus Sneaker Socken Damen 6/12 Paar, Atmungsaktive Gepolsterte Sportsocken Laufsocken, Anti Schweiß Kurze Socken Damen 39-42 35-38 Bunt, Geschenke für ",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 24.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41oGKxHrq8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8132f2e3efcb7245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:24:54+02:00"
-    },
-    {
-      "id": 133782,
-      "name": "Battlefield 6 Standard Edition PCWin | Download Code EA App | Deutsch Standard | PC Code - EA App",
-      "category": "medien",
-      "price": 17.49,
-      "priceBefore": 69.99,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51mBt-xLxSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/356d93e12731dc3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:24:49+02:00"
-    },
-    {
-      "id": 313740,
-      "name": "ONLY Damen ONLMISSOURI REG ANK Cargo PNT NOOS Hose 15170889,Oil Green,36W / 32L",
-      "category": "mode",
-      "price": 11.09,
-      "priceBefore": 24.9,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31PhNhc-rSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/222bef1ffff21bc5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:24:49+02:00"
-    },
-    {
-      "id": 103624,
-      "name": "ATM Gaming - PlayHit Gesellschaftsspiel – Das Musikquiz der 90er und 2000er – Party- und Kartenspiel für Erwachsene und Familien – für 2 bis 10 Spieler ab 16 Ja",
-      "category": "spielzeug",
-      "price": 11.55,
-      "priceBefore": 19.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ejMqHDBvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c2f5ec021a044bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:24:44+02:00"
     }
   ]
 }
