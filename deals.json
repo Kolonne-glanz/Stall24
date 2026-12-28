@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-28T06:06:23.056547+00:00",
+  "updated_at": "2026-12-28T06:08:26.135122+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313220,
+      "name": "Unicook Grillabdeckung für Weber 57 cm Kugelgrill, Φ70,4 cm x 96,5 cm | Wetterfest Grillhaube mit Befestigungsgurten, Griff, Wasserdicht Winddicht Lichtbeständi",
+      "category": "garten",
+      "price": 19.99,
+      "priceBefore": 26.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/312huw3CxdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/01bde8efcea70d39?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:08:24+02:00"
+    },
+    {
+      "id": 313219,
+      "name": "Leitz iLAM Set A3 Laminiergerät, Für 80 bis 125 mic Laminierfolien, 74400089 + Heißlaminierfolien A4 80 mic im 100er Pack, 33818 + Premium A3/A4-Reinigungsblätt",
+      "category": "haushalt",
+      "price": 72.08,
+      "priceBefore": 95.89,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41DZVPTpOoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f2eb0a07bf968843?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:08:09+02:00"
+    },
+    {
+      "id": 313218,
+      "name": "Skechers Mädchen Go Run 600 Shimmer Speeder sneakers,sports shoes, Light Pink Mesh Multi Foil Trim, 35 EU",
+      "category": "mode",
+      "price": 28.17,
+      "priceBefore": 44.95,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41K0bkp9AGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/713761b8ddae39db?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:08:04+02:00"
+    },
+    {
+      "id": 313217,
+      "name": "Adidas Unisex Kinder VL Court 3.0 Shoes Kids, Bright royal/Pulse lime/GUM10, 28 EU",
+      "category": "mode",
+      "price": 22.0,
+      "priceBefore": 50.0,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31s7LCkS69L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d3651f4692cc69a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:07:54+02:00"
+    },
+    {
+      "id": 313216,
+      "name": "Geox J VANIETT Boy C Sandal, Navy/ROYAL, 35 EU",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 44.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/310GeIsqAZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c240165cfc9c7805?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:07:49+02:00"
+    },
+    {
+      "id": 203979,
+      "name": "LEGO Botanicals Friedenslilie 11504 | Bausatz für Erwachsene, künstliche weiße Blüten und Knospen, DIY Deko, Set mit Kunstpflanze, Geschenkidee, 474 Teile",
+      "category": "spielzeug",
+      "price": 32.99,
+      "priceBefore": 59.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/415t33B38JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/456a75519ac7a035?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:07:34+02:00"
+    },
+    {
+      "id": 313215,
+      "name": "Logitech G G413 SE Mechanische Gaming-Tastatur - Mit Hintergrundbeleuchtung | Italienisches QWERTY-Layout - Schwarz",
+      "category": "elektronik",
+      "price": 51.11,
+      "priceBefore": 79.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/31NlEfTTlxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b200b787eb08b87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:07:34+02:00"
+    },
+    {
+      "id": 313213,
+      "name": "Tamaris Damen Armbanduhr eckige Quarzuhr | 3ATM - hautfreundlich - 25mm - Lederarmband mit Croco Muster - Kratzfest",
+      "category": "mode",
+      "price": 67.47,
+      "priceBefore": 89.95,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/310f06vJ2hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5cf70962dfb0cb89?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:07:29+02:00"
+    },
     {
       "id": 310413,
       "name": "Mega Bloks First Builders Große Bausteintasche für Kleinkinder, Pink | 60 bunte Teile, kreatives freies Spiel, Aufbewahrung, Pink, Kleinkinder ab 1 Jahr, DCH54",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/e64295170d2eb27d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:09:04+02:00"
-    },
-    {
-      "id": 313099,
-      "name": "NEXT Mädchen Standard Jersey-Skaterrock mit Stretch zum Hineinschlüpfen 116",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 16.0,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31nDGYy6RXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eddae1d00156372b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:59+02:00"
-    },
-    {
-      "id": 313100,
-      "name": "HIKMICRO Wärmebildkamera E02 SuperIR 240 x 240 IR-Auflösung mit visueller Kamera, tragbare kompakte Infrarotkamera mit Laserpointer, 20Hz Bildwiederholfrequenz,",
-      "category": "elektronik",
-      "price": 179.0,
-      "priceBefore": 239.0,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41L2z3qZn1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d58532024922bc97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:59+02:00"
-    },
-    {
-      "id": 313098,
-      "name": "Next Jungen Blau 5 Jahre",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 16.0,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/31VELyTPJnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ed84a0f48bf2013?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:54+02:00"
-    },
-    {
-      "id": 313096,
-      "name": "G-STAR RAW Herren Rovic Zip 3D Regular Tapered Hose",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 109.95,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41ljJpanW2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa49a99da4010fb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:49+02:00"
-    },
-    {
-      "id": 313097,
-      "name": "NEXT Mädchen Schuhe für die Schule mit aufgestickten Schmetterlingen Schwarz 30.5",
-      "category": "mode",
-      "price": 4.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/218A0gWe9sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a25b0fd73f65389?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:49+02:00"
-    },
-    {
-      "id": 313095,
-      "name": "NEXT Mädchen Standard Kilt 116",
-      "category": "mode",
-      "price": 4.0,
-      "priceBefore": 14.0,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/21GbxwRtvNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8afeee12275b7ee5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:08:44+02:00"
-    },
-    {
-      "id": 313094,
-      "name": "gartendekoparadies.de 2 Katzen im Set Braun, Steinfigur, H. 17/11 cm, 13 kg, Frostsicher aus Steinguss für Außenbereich",
-      "category": "haushalt",
-      "price": 103.0,
-      "priceBefore": 129.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41f1tRe6N9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6356dc77fef0816b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:04:24+02:00"
-    },
-    {
-      "id": 304523,
-      "name": "Street One Straight Leg Hose in Hose Papertouchware Pine Grove Green 34",
-      "category": "mode",
-      "price": 15.0,
-      "priceBefore": 59.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/319nMLl0TPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b750f5f9f908d41b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:04:04+02:00"
     }
   ]
 }
