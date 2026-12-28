@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T00:36:25.523484+00:00",
+  "updated_at": "2026-12-28T00:38:24.474636+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312910,
+      "name": "bugatti Herren Schlupfstiefel, Männer Stiefel Kaltfutter,Winterschuhe,uebergangsstiefel,uebergangsschuhe,Cognac/Dark Brown (6361),42 EU/EU UK",
+      "category": "mode",
+      "price": 54.0,
+      "priceBefore": 120.0,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/31jAvs3D5KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/314079c53ac841ff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:38:34+02:00"
+    },
+    {
+      "id": 312909,
+      "name": "Legero Damen WONDER warm gefütterte Gore-Tex Stiefelette, PALUDE (BEIGE) 4400",
+      "category": "mode",
+      "price": 57.0,
+      "priceBefore": 150.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/2113UtvjmcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b14f8d3ef680c56c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:37:59+02:00"
+    },
+    {
+      "id": 312908,
+      "name": "Leon_Runn_nyrbpu 10281585 01",
+      "category": "mode",
+      "price": 57.0,
+      "priceBefore": 84.0,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/31e4WGJRTnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f851a2b6cac8e751?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:37:34+02:00"
+    },
+    {
+      "id": 93,
+      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:36:49+02:00"
+    },
     {
       "id": 312906,
       "name": "Skechers Damen Arch Fit 2.0 Easy Chic Slip-InTurnschuhe, Mauve Mesh/Multi Trim, 41 EU",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/57532f2ec7ddd746?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:24:44+02:00"
-    },
-    {
-      "id": 199452,
-      "name": "Lifewit 75L Wäschekorb, faltbarer Wäschesammler mit Griffen, Grau | Große selbststehende Wäschebox und Wäschesack als Schmutzwäschebehälter für Bad, Schlafzimme",
-      "category": "haushalt",
-      "price": 7.96,
-      "priceBefore": 12.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/51sArMLYbCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/321ff070b7371610?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:24:44+02:00"
-    },
-    {
-      "id": 312789,
-      "name": "ZAAWUUT 6 Stück Waschbecken-Überlaufabdeckungen, einlagig, massive Ringlochkappen, Waschbeckenverkleidung, Überlaufabdeckung, Einsatz in runden Löchern, Ersatzt",
-      "category": "haushalt",
-      "price": 1.2,
-      "priceBefore": 7.99,
-      "discount": 85,
-      "image": "https://m.media-amazon.com/images/I/31Mvngdr4xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/47c7824f59597aeb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:24:24+02:00"
-    },
-    {
-      "id": 312788,
-      "name": "Aigle Herren Parcours 2 Vario Gummistiefel, Braun (Brun), 39 EU | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdic",
-      "category": "mode",
-      "price": 105.76,
-      "priceBefore": 190.0,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/21YmAmcUAZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ae7dde33bafb602?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:22:44+02:00"
-    },
-    {
-      "id": 312787,
-      "name": "Unicook Grillabdeckung Wetterfest, 152 x 58 x 107 cm | Wasserdicht, UV-beständig, Kältebeständig, mit Mesh-Luftöffnungen",
-      "category": "garten",
-      "price": 31.19,
-      "priceBefore": 38.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31kqvx2sA0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/04d5b9b03c642f02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:20:34+02:00"
     }
   ]
 }
