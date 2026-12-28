@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-28T05:38:22.881458+00:00",
+  "updated_at": "2026-12-28T05:40:39.218979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313190,
+      "name": "Enya NEXG 2 Elektro-Akustische Gitarren aus Kohlefaser 38'' | eingebaute 80 W Lautsprecher für Erwachsene Anfänger Reisegitarre Konzert Party (Basic Schwarz)",
+      "category": "medien",
+      "price": 462.39,
+      "priceBefore": 577.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41enmBZj-yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d88e1e090cfcbb0d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:40:04+02:00"
+    },
+    {
+      "id": 313189,
+      "name": "ROCKBROS Winter Sturmhaube, Fleece-Balaclava mit Kapuze für Damen & Herren | Als Skimaske & Halswärmer, Winddicht & wärmend für Motorrad, Fahrrad, Ski & Snowboa",
+      "category": "mode",
+      "price": 27.19,
+      "priceBefore": 33.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41V62RxezsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/893d8e978a46d509?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:39:39+02:00"
+    },
+    {
+      "id": 313188,
+      "name": "IBF Großschreibtisch 180cm Schwarz,Tisch Holz-Metall Gaming Homeoffice | 180cm 2-Personen Schreibtisch Holz-Metall mit großer Platte für Monitore, geeignet für ",
+      "category": "haushalt",
+      "price": 169.99,
+      "priceBefore": 229.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41o4YtHAQBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/826ab2896c5d6556?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:39:24+02:00"
+    },
+    {
+      "id": 313187,
+      "name": "Hogpoe 150-Watt-Rotlichtlampe für Den Hausgebrauch, Temperaturregelbar, mit Timer-Funktion",
+      "category": "haushalt",
+      "price": 47.99,
+      "priceBefore": 59.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41BNSR+AB4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a720f79fa9909b77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:39:14+02:00"
+    },
+    {
+      "id": 313186,
+      "name": "Klighten 2PCS 18W Aussenlampe mit Austauschbarer G9 Lampe 3000K, Anthrazit | Wasserdicht IP54, Wandleuchte Innen/Aussen, Einstellbarer Lichtstrahl, Aluminium Au",
+      "category": "haushalt",
+      "price": 79.19,
+      "priceBefore": 98.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31hNAdJ9grL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d8f874355640b89?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:38:59+02:00"
+    },
+    {
+      "id": 313185,
+      "name": "TRW MCB602SV Sinter Street Bremsbelagsatz für Kawasaki GPZ Vorderachse und andere Motorräder",
+      "category": "auto",
+      "price": 24.24,
+      "priceBefore": 32.26,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31oXfGhs2-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ba079b34f7ddb16?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:38:44+02:00"
+    },
+    {
+      "id": 313184,
+      "name": "Gonso Sura Light, Damen Fahrradjacke, Wasserdichte Regenjacke | Wasserdicht bis 10.000 mm, Winddicht, G-Tex, 2-Lagenlaminat & getapte Nähte, Perfekt für das gan",
+      "category": "sonstiges",
+      "price": 49.0,
+      "priceBefore": 68.44,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41GS8Bm1dRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b80d2c9c051c485?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:38:34+02:00"
+    },
+    {
+      "id": 59297,
+      "name": "OLIGHT Perun 3 Stirnlampe aufladbar, 3000 Lumen, bis zu 20 Tage Laufzeit | 7 Lichtmodi, wiederaufladbar Kopflampe wandern mit rotlicht, Sensor und Stirnband, LE",
+      "category": "haushalt",
+      "price": 75.57,
+      "priceBefore": 107.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41883szECvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/656f53b986065a6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:38:29+02:00"
+    },
     {
       "id": 313182,
       "name": "Skechers Herren Contour Foam Cozy Fit Slip-Ins, Black Mesh, 42 EU",
@@ -1346,102 +1442,6 @@
       "url": "https://s.pirat.deals/f200e52dcce9248e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:32:24+02:00"
-    },
-    {
-      "id": 313070,
-      "name": "Güde Hochdruckreiniger GHD 1800-135 (230 V, 1800 W, 135 bar max. Druck, 468 l/h max. Fördervol., 50°C max. Wassertemp., inkl. 5 m HD-Schlauch, Pistole & Lanze, ",
-      "category": "garten",
-      "price": 78.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/415453KmXdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1515ac05a9f2bd3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:30:09+02:00"
-    },
-    {
-      "id": 299774,
-      "name": "SwitchBot Smart Automatischer Vorhangöffner - Bluetooth Fernbedienung mit App/Timer, Aufgerüsteter Hochleistungsmotor, Kompatibel mit Alexa, Google Home Hub erf",
-      "category": "werkzeug",
-      "price": 49.26,
-      "priceBefore": 65.89,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41qcE7gJEsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8faabf2988de0735?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:27:24+02:00"
-    },
-    {
-      "id": 313068,
-      "name": "BONNYCO Montessori Busy Board Filz, 1 bis 4 Jahren, 8 Sensorische Tafeln | Koffer mit Motorikspielzeug. Pädagogisches Montessori Spielzeug, Activity Board Baby,",
-      "category": "spielzeug",
-      "price": 16.0,
-      "priceBefore": 20.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/51sHaECNAuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f7188094c1865d5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:27:09+02:00"
-    },
-    {
-      "id": 294909,
-      "name": "DJI Osmo Pocket 3 Bundle, vlog Kamera 4K mit 1-Zoll-CMOS | 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles Scharfstellen",
-      "category": "elektronik",
-      "price": 339.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/3182ID1Hy1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a23e6f23564d5bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:23:54+02:00"
-    },
-    {
-      "id": 313066,
-      "name": "K-Bright 2 Stück LED wandleuchte aussen, 20 W 4000 K Außenleuchte Schwarz | 1560LM Aluminium Außenleuchte, IP54 wasserdichte LED Außenwandlampe, geeignet für Ko",
-      "category": "haushalt",
-      "price": 45.99,
-      "priceBefore": 79.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31GeIoBOnRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2df21a9ccd4a833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:21:34+02:00"
-    },
-    {
-      "id": 313065,
-      "name": "Schiesser Jungen 5 Pack Boxershorts mit weichem Bündchen, Größe 140 bis 176 | Unterwäsche - 95/5 Baumwolle",
-      "category": "mode",
-      "price": 31.47,
-      "priceBefore": 44.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31rXR4ZWH-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/891feb76756ff54e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:21:24+02:00"
-    },
-    {
-      "id": 313064,
-      "name": "camel active Herren Schal aus einem Baumwoll-Kaschmir-Mix Nachtblau, menswear-OS",
-      "category": "mode",
-      "price": 35.0,
-      "priceBefore": 49.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/416Cdd1ghCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4aaf16ab02ed9fd0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:21:19+02:00"
-    },
-    {
-      "id": 11777,
-      "name": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Pr",
-      "category": "haushalt",
-      "price": 99.99,
-      "priceBefore": 149.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb73a00e9bfa0d22?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:21:04+02:00"
     }
   ]
 }
