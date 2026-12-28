@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T19:42:27.821414+00:00",
+  "updated_at": "2026-12-28T19:44:29.434828+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314748,
+      "name": "kinder Mini Friends Knusperkeks, Schokoladen-Spezialität 122 g | Vollmilchschokolade mit knusprigem Keks & Milchfüllung, für Nikolausstiefel, Weihnachtsteller &",
+      "category": "lebensmittel",
+      "price": 1.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Es1CfMRaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/642ce4038b6ce4ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:44:24+02:00"
+    },
+    {
+      "id": 298939,
+      "name": "AVerMedia Live Streamer Webcam PW313, Sichtschutzverschluss, FHD 1080p-Videoanruf und -Aufnahme, Plug-and-Play, Zwei Mikrofone, Stream, Game, Klein, Agil, 360-G",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 50.87,
+      "discount": 21,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41YTJ64j+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/69275ac9fc5ce66c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:44:19+02:00"
+    },
+    {
+      "id": 68332,
+      "name": "PUMA Unisex Puma Smash v2 L Low-Top, Puma Black-Puma Black, 46 EU | Glattes Leder und bequeme Passform, langlebige Gummisohle mit Grip für Stil und Komfort im A",
+      "category": "mode",
+      "price": 32.12,
+      "priceBefore": 54.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21sZYZMZ66L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7422be0661143963?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:43:44+02:00"
+    },
     {
       "id": 315231,
       "name": "Utopia Bedding - Spannbettlaken 180x200cm Bis 30 cm - Grau | 100% Polyester Mikrofaser Spannbetttuch - Oeko-Tex Zertifiziertes - Spannbettlaken für Babybett",
@@ -2216,20 +2258,6 @@
       "updated": "2026-12-28T19:10:39+02:00"
     },
     {
-      "id": 314748,
-      "name": "kinder Mini Friends Knusperkeks, Schokoladen-Spezialität 122 g | Vollmilchschokolade mit knusprigem Keks & Milchfüllung, für Nikolausstiefel, Weihnachtsteller &",
-      "category": "lebensmittel",
-      "price": 1.8,
-      "priceBefore": 3.59,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Es1CfMRaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/642ce4038b6ce4ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:10:34+02:00"
-    },
-    {
       "id": 315071,
       "name": "RJ-Sport Tieless elastische Schnürsenkel – robuste Schnürsenkel ohne Binden für Kinder und Erwachsene, mit starkem Verschluss und Schnellschnüren, Nummer 016 - ",
       "category": "mode",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/e164c0dd75174919?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:29:19+02:00"
-    },
-    {
-      "id": 314980,
-      "name": "Floordirekt Mülleimer 50 Liter, gelber Deckel, Abfalleimer für Küche und Büro, Mülltrennsystem, Tretmülleimer mit Step-On-Mechanismus, Papierkorb, Mülltonne Ola",
-      "category": "haushalt",
-      "price": 29.65,
-      "priceBefore": 39.9,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41NTQgfFKtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e232fc5d092aee84?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:27:09+02:00"
-    },
-    {
-      "id": 302550,
-      "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
-      "category": "elektronik",
-      "price": 27.99,
-      "priceBefore": 109.99,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41YYbHWqdEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:25:40+02:00"
     }
   ]
 }
