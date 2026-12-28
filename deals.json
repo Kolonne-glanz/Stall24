@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:01:04.243999+00:00",
+  "updated_at": "2026-12-28T19:02:26.500209+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315166,
+      "name": "Vlazom Damen Schlafanzug Flanell Hausanzug Winter Pyjama Set Lang Zweiteiliger Schlafanzug（L，Grün）",
+      "category": "mode",
+      "price": 19.79,
+      "priceBefore": 32.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31CStH0TTvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab8a02b8a133958f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:01:44+02:00"
+    },
+    {
+      "id": 224326,
+      "name": "Ofeace Dampfreiniger Handgerät, 1350W Steamer mit 550ml Tank und 12 Zubehör | 10s Schnellheizung; Kindersicherung; für Küche, Haushalt, Bad, Fenster, Polster; C",
+      "category": "elektronik",
+      "price": 59.99,
+      "priceBefore": 69.98,
+      "discount": 14,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Bj5j+K1JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45bbc86846664dd7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:01:09+02:00"
+    },
     {
       "id": 315164,
       "name": "Aigle Giboulee 2 – Wasserdichte, gefütterte Regenstiefel für Kinder | Aus Naturkautschuk, sehr warmes Fellfutter, reflektierendes Sicherheitsband, für Winter un",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/8859aca5ff2fe15c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:56:19+02:00"
-    },
-    {
-      "id": 186298,
-      "name": "Karl Lagerfeld Jeans Damen Denim Double Mini Skirt Mittelblau Blockiert XS",
-      "category": "mode",
-      "price": 12.08,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Zws5R1HQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd96b6983113e08f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:54:59+02:00"
-    },
-    {
-      "id": 147128,
-      "name": "Biotherm Homme Aquapower Duschgel, Shower Gel & Shampoo | Belebendes Körper- und Haarpflege für Männer mit Life Plankton, für eine erfrischte und hydratisierte ",
-      "category": "drogerie",
-      "price": 13.65,
-      "priceBefore": 22.0,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21+OkXP6vzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/053f8618d97f1ff8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:54:09+02:00"
     }
   ]
 }
