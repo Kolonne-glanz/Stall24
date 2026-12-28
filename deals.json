@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T03:50:43.459066+00:00",
+  "updated_at": "2026-12-28T03:52:30.980987+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313086,
+      "name": "greenandco 10 Stück GU10 LED warmweiss, 2.5W 450lm, 36° Abstrahlwinkel | GU 10 LED Leuchtmittel, 230V, 3000K, ersetzt 44W, Energieeffizienzklasse A, flimmerfrei",
+      "category": "haushalt",
+      "price": 29.99,
+      "priceBefore": 39.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/4141kahk5hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85b931cab944ee58?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:51:19+02:00"
+    },
+    {
+      "id": 313085,
+      "name": "Chameye 4K 60fps NDI HX3 PTZ-Kamera, KI Auto-Tracking, 20-Fach optischer Zoom, HDMI/USB/3G-SDI/LAN/PoE für Live-Gottesdienste, Bildungs, konferenzen, (NDI-Lizen",
+      "category": "elektronik",
+      "price": 579.0,
+      "priceBefore": 729.0,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41zvYW85mrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d8cdfcea89ebd077?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:51:19+02:00"
+    },
     {
       "id": 313084,
       "name": "Fjällräven Damen Stina W Jacket, Indigo Blue, M EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/23e2385a8fbcdbc8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:23:09+02:00"
-    },
-    {
-      "id": 312966,
-      "name": "Bose QuietComfort Ultra Bluetooth-Kopfhörer (2. Gen.), Over-Ear-Noise-Cancelling mit Mikrofon, bis zu 30h Wiedergabedauer, Treibholz-Sand",
-      "category": "elektronik",
-      "price": 303.0,
-      "priceBefore": 449.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31UxtmHt9SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b40076c50fdbafbb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:22:59+02:00"
-    },
-    {
-      "id": 312965,
-      "name": "HUK Herren Standard Trucker Anti-Glare Snapback Fischerhut Moss",
-      "category": "mode",
-      "price": 13.0,
-      "priceBefore": 17.14,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31+poplB9DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3383979a5432b627?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:22:44+02:00"
     }
   ]
 }
