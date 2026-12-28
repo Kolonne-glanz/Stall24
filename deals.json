@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:58:24.439214+00:00",
+  "updated_at": "2026-12-28T21:01:06.754580+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 288754,
+      "name": "2026 maysida 3 in 1 Gartengeräte mit Geräuschen und Lichtern Rose,Spielzeug Rasentrimmer, Spielzeug Heckenschere, Spielzeug Laubbläser",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51jdG9lP4PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0254fe383633b4b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:00:49+02:00"
+    },
+    {
+      "id": 315353,
+      "name": "2 Stück Brottaschen,Wiederverwendbare Brottaschen aus Bienenwachs für Selbstgebackenes Brot,Breite Sauerteigtasche aus Baumwolle mit Reißverschluss und Tragegri",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51MD9YKBmUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dffa7a04d1063219?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:00:29+02:00"
+    },
+    {
+      "id": 309178,
+      "name": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde ",
+      "category": "drogerie",
+      "price": 6.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41B6NqHtT9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/96fe60524cc5cdb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:00:04+02:00"
+    },
     {
       "id": 315351,
       "name": "Herren Kurzarm Sommer Ärmelloses Shirt, Männer Fitness ärmellos Weste, Washed Sleeveless t-Shirt, Workout, Fitnessstudio, Baumwolle",
@@ -1724,20 +1766,6 @@
       "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:39:04+02:00"
-    },
-    {
-      "id": 309178,
-      "name": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde ",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41B6NqHtT9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/96fe60524cc5cdb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:38:24+02:00"
     },
     {
       "id": 286168,
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/b4bf1d518558a391?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:27:59+02:00"
-    },
-    {
-      "id": 311054,
-      "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
-      "category": "sonstiges",
-      "price": 47.89,
-      "priceBefore": 149.95,
-      "discount": 68,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31M5LpYMvuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44cfce5755ad4df6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:27:09+02:00"
-    },
-    {
-      "id": 315097,
-      "name": "Victorinox Mini Schraubenzieher Set für Schweizer Taschenmesser, 4-teilig | Präzise Mini-Schraubendreher 1,5 mm, Phillips 000, Torx T4 & SIM-Karten Pin für 84-1",
-      "category": "haushalt",
-      "price": 13.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JNqbLaL7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/019987526eab3477?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:27:04+02:00"
     }
   ]
 }
