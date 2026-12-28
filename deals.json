@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T15:04:26.103196+00:00",
+  "updated_at": "2026-12-28T15:06:26.314499+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297115,
+      "name": "G.I.G.A. DX Damen Winterjacke mit Kapuze/Funktionsjacke in Daunenoptik GW 12 WMN QLTD JCKT, 42",
+      "category": "sonstiges",
+      "price": 65.7,
+      "priceBefore": 149.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31b2SPlJQvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bd42d0110552354?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:06:09+02:00"
+    },
+    {
+      "id": 38753,
+      "name": "sanotact Elektrolyte Plus (20 Beutel) • Elektrolyt Pulver für Flüssigkeitshaushalt • Kalium & Magnesium für Elektrolytgleichgewicht • 100% Vegan • Recovery Drin",
+      "category": "drogerie",
+      "price": 3.19,
+      "priceBefore": 5.49,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hrlas7+dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3be2033bd769a88e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:06:04+02:00"
+    },
+    {
+      "id": 93057,
+      "name": "Lange Wandleuchte Villa schwarz Wandleuchte LED Außen aus Aluminium Acryl wasserdicht IP65 für Gärten, Terrassen, Schlafzimmer, Wandleuchte für den Innenbereich",
+      "category": "haushalt",
+      "price": 52.99,
+      "priceBefore": 89.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/516e6cJIhlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf02ad6898c10b21?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:05:29+02:00"
+    },
     {
       "id": 314692,
       "name": "CRAFTMELODY 5.47 Yards Fischgräten Saumband 1 3/8 Zoll Breites Fischgräten Futter Weißes Organzaband Rüschensaum Nähanleitung Für Geschwungene Säume Kleidung",
@@ -3322,20 +3364,6 @@
       "updated": "2026-12-28T14:42:14+02:00"
     },
     {
-      "id": 38753,
-      "name": "sanotact Elektrolyte Plus (20 Beutel) • Elektrolyt Pulver für Flüssigkeitshaushalt • Kalium & Magnesium für Elektrolytgleichgewicht • 100% Vegan • Recovery Drin",
-      "category": "drogerie",
-      "price": 3.19,
-      "priceBefore": 5.49,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hrlas7+dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3be2033bd769a88e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:42:09+02:00"
-    },
-    {
       "id": 292460,
       "name": "Samsung 990 EVO NVMe M.2 SSD 2 TB, PCIe 4.0 x4 / PCIe 5.0 x2, NVMe 2.0 (2280), 5.000 MB/s Lesen, 3.200 MB/s Schreiben, Interne SSD für Gaming und Grafikbearbeit",
       "category": "elektronik",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/57f9d8be3258b0d3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:39:19+02:00"
-    },
-    {
-      "id": 314434,
-      "name": "Elbenwald Dragon Ball - Icons Müslischale",
-      "category": "haushalt",
-      "price": 11.23,
-      "priceBefore": 21.95,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MikQo7TOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/99717fad02a97db6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:38:54+02:00"
-    },
-    {
-      "id": 162659,
-      "name": "TOM TAILOR Kinder Mädchen Sweatjacke",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31mIGyS8UpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/baefb36084202795?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:38:24+02:00"
     }
   ]
 }
