@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T08:16:22.676591+00:00",
+  "updated_at": "2026-12-28T08:18:24.341351+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313504,
+      "name": "Hisredsun 4,8 kg 9-13mm Grün Polierte Dekosteine für Aquarium, Blumentopf | Dekosteine Klein,Polierte Ziersteine, Deko Steine für Landschaftsbau Vasen und Garte",
+      "category": "elektronik",
+      "price": 16.99,
+      "priceBefore": 22.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51z1CITAuzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fdda58387746c34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:18:09+02:00"
+    },
+    {
+      "id": 215789,
+      "name": "Crone Epic Herren Lederjacke Echtleder Jacke, Deep Blue, XXL | Echtleder, Stehkragen, Ziernähte an Brust und Armen, Edelstahl-Reißverschlüsse, Regular Fit",
+      "category": "mode",
+      "price": 119.0,
+      "priceBefore": 299.0,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41RTpTQ2WrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a1380d54cb90d06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:17:19+02:00"
+    },
+    {
+      "id": 313502,
+      "name": "roba Babybett EASY SLEEP 70 x 140 cm inkl. Umbauecken - Mitwachsendes Gitterbett 3-fach höhenverstellbar - 3 Schlupfsprossen - Holz weiß lackiert",
+      "category": "baby",
+      "price": 122.99,
+      "priceBefore": 259.9,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41ZN5aZfLcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/347c4beae1d253ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:16:39+02:00"
+    },
     {
       "id": 305553,
       "name": "Walking Pad, 12 HIIT Programes Laufband für Zuhause mit 9% Steigung | Leises Laufband 1-10KM/H 2.5HP Bürstenloser Motor, Doppelter Stoßdämpfung Bis 150kg, LED-A",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:31:34+02:00"
-    },
-    {
-      "id": 12359,
-      "name": "Anker Smart Ladegerät, Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17, iPad und MacBook, Displayanzeige",
-      "category": "elektronik",
-      "price": 27.98,
-      "priceBefore": 39.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/21yu-pFJvrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3750a6798796dd06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:31:34+02:00"
-    },
-    {
-      "id": 313383,
-      "name": "adidas Unisex VS Pace 2.0 Shoes, Cloud white/Cloud white/Cloud white, 44 2/3 EU",
-      "category": "mode",
-      "price": 42.93,
-      "priceBefore": 55.0,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/21cZ89-wrUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6463be89167af9aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:31:24+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 11.69,
-      "priceBefore": 20.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:30:24+02:00"
     }
   ]
 }
