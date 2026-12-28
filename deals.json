@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:24:44.283738+00:00",
+  "updated_at": "2026-12-28T21:26:26.389016+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315377,
+      "name": "Belle Poque Strickjacke Damen Langarm Rundhals mit Zopfmuster cardigan | Gerippter Saum, Mittel Elastisch, Weicher Strickstoff, Knopfleiste, Für Alltag & Beruf,",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 29.99,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41WWLlQuJlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd53f4b34cbc180b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:25:39+02:00"
+    },
     {
       "id": 314399,
       "name": "Jack Wolfskin AZURA PEAK DOWN COAT W RDS Daunenjacke Damen | Winddicht, wasserabweisend, atmungsaktiv, wärmend – Frauen Daunenmantel",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/51CbP9QNFxL._SL500_.jpg",
       "url": "https://s.pirat.deals/2926504f8a8c3f8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:34+02:00"
-    },
-    {
-      "id": 315122,
-      "name": "Shakira Perfumes – S von Shakira Eau Florale für Damen – Langanhaltend – Femininer, romantischer und charmanter Duft – Frische und blumige Noten – Ideal für tag",
-      "category": "drogerie",
-      "price": 10.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tmPPdIEML._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd18fe774ae5472e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:40:34+02:00"
     }
