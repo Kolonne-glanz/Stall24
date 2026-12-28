@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T20:32:25.064331+00:00",
+  "updated_at": "2026-12-28T20:34:25.507694+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315309,
+      "name": "Melitta BellaCrema Speciale Ganze Kaffee-Bohnen 1kg, ungemahlen & Barista Classic Crema, Ganze Kaffee-Bohnen 1kg, ungemahlen, Kaffeebohnen für Kaffee-Vollautoma",
+      "category": "lebensmittel",
+      "price": 27.98,
+      "priceBefore": 42.48,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41JPFgoaE0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3c6d04854bd51cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:34:14+02:00"
+    },
+    {
+      "id": 131620,
+      "name": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Re",
+      "category": "sonstiges",
+      "price": 499.99,
+      "priceBefore": 889.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75481f0b4e870a5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:33:49+02:00"
+    },
+    {
+      "id": 315307,
+      "name": "OYLCDI Beutelloser Bostaubsauger ohne Beutel,1600W Staubsauger|70dB|Bodenstaubsauger|HEPA Filter Bodendüse für Parkett,Teppich,Fliesen,leistungsstarker Staubsau",
+      "category": "haushalt",
+      "price": 85.49,
+      "priceBefore": 129.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51V1yAXCIYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/499de16c793f23a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:33:14+02:00"
+    },
+    {
+      "id": 186927,
+      "name": "MySims: Cozy Bundle Switch / Switch 2 | Deutsch",
+      "category": "medien",
+      "price": 19.99,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/512Onb088fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ce0b86f59a80aa4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:33:04+02:00"
+    },
     {
       "id": 300406,
       "name": "Melitta BellaCrema Intenso, Ganze Kaffeebohnen, Stärke 4, 1kg & BellaCrema Speciale, Ganze Kaffeebohnen, Stärke 2, 1kg",
@@ -1416,20 +1472,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:25:39+02:00"
-    },
-    {
-      "id": 186927,
-      "name": "MySims: Cozy Bundle Switch / Switch 2 | Deutsch",
-      "category": "medien",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/512Onb088fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ce0b86f59a80aa4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:25:34+02:00"
     },
     {
       "id": 315203,
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/27d6370e124fd4d2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:00:59+02:00"
-    },
-    {
-      "id": 315053,
-      "name": "Homaxy Mikrofaser Badezimmerteppich Badematte Rutschfest – 60x90 cm,Weinrot | modernes design, weich & flauschig, wasserabsorbierende, rutschfeste rückseite, ma",
-      "category": "haushalt",
-      "price": 28.99,
-      "priceBefore": 34.99,
-      "discount": 17,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41pr+Y8fm-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e16a40d95c660db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:00:54+02:00"
-    },
-    {
-      "id": 5978,
-      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
-      "category": "haushalt",
-      "price": 104.99,
-      "priceBefore": 149.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:00:49+02:00"
-    },
-    {
-      "id": 315051,
-      "name": "Sony VF-49MPAM Carl Zeiss T* MC-Schutzfilter 49 mm schwarz",
-      "category": "elektronik",
-      "price": 63.38,
-      "priceBefore": 100.0,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414F1JBpNoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/425598db62d4ddd3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:00:39+02:00"
     }
   ]
 }
