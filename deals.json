@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:06:36.087403+00:00",
+  "updated_at": "2026-12-28T16:08:28.363947+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314833,
+      "name": "SÄNGER Tassen Set mit Untertasse Bilgola Black Rim 12 tlg, Kaffeetassen | 6 Personen, Porzellan Kaffeeservice Kaffeetasse mit Untertasse, mit Schwarzen Akzenten",
+      "category": "haushalt",
+      "price": 29.73,
+      "priceBefore": 39.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41QjN8GN8wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdff63f069ab0f3e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:07:24+02:00"
+    },
+    {
+      "id": 299732,
+      "name": "Votoko Adventskalender zum Befüllen 2026, 24 Weihnachtskalender Stoffsäckchen Selberfüllen 2 Größ, DIY Adventssäckchen Stoff Beutel mit Holzzahlen, Weihnachten ",
+      "category": "haushalt",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51+wGpLYfhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29487d40559d7447?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:06:49+02:00"
+    },
     {
       "id": 260306,
       "name": "Only & Sons ONSWEFT REG. M. Blue 6755 DNM Jeans NOOS | Normal geschnitten fit, Casual, Bei max. 40 grad waschen",
@@ -30,20 +58,6 @@
       "url": "https://s.pirat.deals/c4c4f59e3bd4d11d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:06:04+02:00"
-    },
-    {
-      "id": 314829,
-      "name": "Votoko Adventskalender zum Befüllen 2026, 24 Weihnachtskalender Stoffsäckchen Selberfüllen 2 Größ, DIY Adventssäckchen Stoff Beutel mit Holzzahlen, Weihnachten ",
-      "category": "haushalt",
-      "price": 2.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51DzxrrQiML._SL500_.jpg",
-      "url": "https://s.pirat.deals/1dc7789e8fa43c3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:05:24+02:00"
     },
     {
       "id": 300621,
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/3ab0a1c02da395d6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:23:29+02:00"
-    },
-    {
-      "id": 134327,
-      "name": "Victorinox Schweizer Taschenmesser Spartan - Multitool mit 12 Funktionen | Robustes Taschenmesser mit Korkenzieher, Kapselheber und zwei Klingen für Alltag, Cam",
-      "category": "haushalt",
-      "price": 17.73,
-      "priceBefore": 27.0,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41SWQnMLu-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/95c6462d97b3521a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:22:49+02:00"
     }
   ]
 }
