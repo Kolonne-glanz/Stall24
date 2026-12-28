@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T06:42:24.436749+00:00",
+  "updated_at": "2026-12-28T06:44:22.980414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 97349,
+      "name": "Gillette Fusion One Hybrid Rasierer Herren Elektrisch, Schwarz | Barttrimmer Und Körperrasierer, Bodygroom, 45-Min Akku, Wasserdichter Trimmer, Inkl. 3 Kammaufs",
+      "category": "drogerie",
+      "price": 26.55,
+      "priceBefore": 34.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/419xmHi4gEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dc8e4e14b17d50a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:43:39+02:00"
+    },
+    {
+      "id": 313288,
+      "name": "GoveeLife Smart Luftqualitätsmonitor CO2-Detektor, Display und Alarm | Indoor-Temperatur-Feuchtigkeitssensoren für Gesundheit, Echtzeit-Schlafqualität & Energie",
+      "category": "werkzeug",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41dkotKfkLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92dd9545388eee9e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:43:34+02:00"
+    },
+    {
+      "id": 313287,
+      "name": "CAT Flat 5-100 Weiss 1m",
+      "category": "elektronik",
+      "price": 1.5,
+      "priceBefore": 2.15,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31mdqSWZXzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b785eb75ac5c172?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:42:54+02:00"
+    },
+    {
+      "id": 17067,
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 64.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73372c7da0c81812?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:42:49+02:00"
+    },
+    {
+      "id": 178858,
+      "name": "FAMIVAC R10 Saugroboter mit Wischfunktion 3-in-1, 6000pa & 160mins Laufzeit | 7,6cm schlank, 50dB leise, Gyroskop-Navigation, saug und wischroboter, Alexa & App",
+      "category": "haushalt",
+      "price": 109.99,
+      "priceBefore": 199.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/51mLUOc58wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83849622e51d7c52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:42:49+02:00"
+    },
     {
       "id": 295168,
       "name": "Blink Outdoor 4 Kamera 1080p HD, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bewegu",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/6e751193a65294b3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:26:19+02:00"
-    },
-    {
-      "id": 298881,
-      "name": "Calvin Klein Damen Pufferjacke Matte mit Kapuze, Elfenbein (Tofu), S",
-      "category": "mode",
-      "price": 81.21,
-      "priceBefore": 199.9,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41SpligLgKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e38de7680d827305?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:25:29+02:00"
-    },
-    {
-      "id": 269940,
-      "name": "Sanabelle Meat Bites Frisches Hühnchenfilet 7 x 55 g Katzen-Leckerlis | Leckereien für Katzen mit 90% Fleischanteil, getreidefreie Rezeptur, ohne Zuckerzusatz, ",
-      "category": "sonstiges",
-      "price": 8.0,
-      "priceBefore": 13.17,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41szEwK3TVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2852a85e2e9475b8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:24:09+02:00"
-    },
-    {
-      "id": 313167,
-      "name": "Juskys Polsterbett Nizza 140x200 Beige mit Matratze & Lattenrost | Samtbezug, Chesterfield Steppung, Bett mit Stauraum, LED Beleuchtung, hohes Kopfteil, H3 Kalt",
-      "category": "haushalt",
-      "price": 379.99,
-      "priceBefore": 499.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41Hj4XIh4tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1724f3e8eb2be554?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:23:34+02:00"
-    },
-    {
-      "id": 313166,
-      "name": "LE CREUSET Aluminium-Antihaft Profitopf, Ø 16 cm, Für alle Herdarten inkl. Induktion geeignet, Anthrazit/Silber, 51108160010302",
-      "category": "haushalt",
-      "price": 133.0,
-      "priceBefore": 205.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/21Ps+Dnyi1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bdf43f1b095bc07?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:23:24+02:00"
-    },
-    {
-      "id": 313165,
-      "name": "Juskys Polsterbett Nizza 140x200 Grau mit Matratze & Lattenrost | Samtbezug, Chesterfield Steppung, Bett mit Stauraum, LED Beleuchtung, hohes Kopfteil, H3 Kalts",
-      "category": "haushalt",
-      "price": 379.99,
-      "priceBefore": 499.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/411-o6PhbpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ed46e490accb7aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:23:24+02:00"
     }
   ]
 }
