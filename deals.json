@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T04:34:21.731919+00:00",
+  "updated_at": "2026-12-28T04:36:22.498309+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 62025,
+      "name": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 Läng",
+      "category": "drogerie",
+      "price": 79.99,
+      "priceBefore": 149.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/410d0DGZPtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c80742ab06a7e0f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:35:29+02:00"
+    },
+    {
+      "id": 313054,
+      "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41vMBUrgJtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:35:19+02:00"
+    },
     {
       "id": 313114,
       "name": "Calvin Klein Herren 3er Pack Unterhosen Hip Briefs mit Logobund, Schwarz (Black/Black/Black), XS",
@@ -724,18 +748,6 @@
       "updated": "2026-12-28T04:04:29+02:00"
     },
     {
-      "id": 313054,
-      "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
-      "category": "haushalt",
-      "price": 16.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41vMBUrgJtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:03:14+02:00"
-    },
-    {
       "id": 230559,
       "name": "LEGO City Feuerwehrboot 60373 | Spielzeug ab 5 Jahren, Jungen & Mädchen, 3 Minifiguren, Jetpack, Feuerwehr-Boot-Spielzeug, Rennboot, Geschenkidee, 144 Teile",
       "category": "spielzeug",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/89d670e8dcca8863?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:52:34+02:00"
-    },
-    {
-      "id": 297356,
-      "name": "Calvin Klein Damen Pufferjacke Essential Short Down mit Kapuze, Blau (Blue Nights), S",
-      "category": "mode",
-      "price": 76.0,
-      "priceBefore": 126.08,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41rXtZ+KGaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e24f2ee0f67d55b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:52:14+02:00"
     }
   ]
 }
