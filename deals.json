@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T17:18:25.507215+00:00",
+  "updated_at": "2026-12-28T17:20:41.509969+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314965,
+      "name": "Siku 1585, VW T5 Transporter, Metall/Kunststoff, Grün/Schwarz, Öffenbare Heckklappe, Spielzeugauto für Kinder",
+      "category": "spielzeug",
+      "price": 3.09,
+      "priceBefore": 4.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bB9s-nRcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0a838ae41ed584c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:19:44+02:00"
+    },
+    {
+      "id": 194264,
+      "name": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean 9000 elektrische Zahnbürste – Saubere Zähne, sauberes Zahnfleisch und Plaque-Entfernung, We",
+      "category": "drogerie",
+      "price": 129.99,
+      "priceBefore": 165.9,
+      "discount": 22,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51xYt0HgzGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/486078241c91d8f5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:18:59+02:00"
+    },
+    {
+      "id": 275951,
+      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
+      "category": "baby",
+      "price": 104.4,
+      "priceBefore": 299.0,
+      "discount": 65,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:18:54+02:00"
+    },
+    {
+      "id": 314962,
+      "name": "UQMIQURA Gewürzgläser Eckig Set mit Holzdeckel [12x 120ml], Gewürzstreuer mit Streueinsatz und Schwarzen Etiketten, Gewürzbehälter Set, Gewürze Organizer & Gewü",
+      "category": "haushalt",
+      "price": 13.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Xw8BHWspL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a98402e9283f3c6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:18:49+02:00"
+    },
     {
       "id": 314961,
       "name": "2 Stück Hängekorb, Baumwollkörbe Korb mit Ledergriff, Hängender Gewebter Wandkorb, Home Hängekorb mit 2 Stück Garderobenhaken, Korb Hängend für Büro, Küche, Sch",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/4526518af02eb458?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:12:09+02:00"
-    },
-    {
-      "id": 314714,
-      "name": "Melitta Solo - Kaffeevollautomat mit höhenverstellbarem Auslauf, kleine Kaffeemaschine mit abnehmbarem Wassertank, für z. B. Espresso oder Café Crème, pure blac",
-      "category": "haushalt",
-      "price": 279.0,
-      "priceBefore": 349.0,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/310pa27xzsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/440c561472976260?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:11:39+02:00"
-    },
-    {
-      "id": 154047,
-      "name": "LEGO DUPLO Classic LEGO DUPLO Deluxe Steinebox 10914 | Spielzeug ab 1 Jahr für Jungen & Mädchen, mit Auto, Zahlensteinen, Tierfiguren und Aufbewahrungsbox, Gesc",
-      "category": "spielzeug",
-      "price": 31.99,
-      "priceBefore": 49.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51fk-gXTTOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e9374d8a2f476940?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:11:34+02:00"
-    },
-    {
-      "id": 314712,
-      "name": "WORX WX844.9 18GA Akku-Tacker 20V, ohne Akku & Ladegerät | 80 Klammern/min Schießen, für Klammern 19-40 mm, elektrischer Tacker mit hoher Effizienz, werkzeugfre",
-      "category": "werkzeug",
-      "price": 149.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31GNMlj6pCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/476ced8b4eb1b35e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:11:19+02:00"
-    },
-    {
-      "id": 314711,
-      "name": "Marc OߴPolo Denim Damen Steppmantel, Schwarz, M | mit Kapuze, Relaxed Fit",
-      "category": "mode",
-      "price": 190.0,
-      "priceBefore": 259.95,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31V7fMrtP9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/da55798d3088809a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:11:14+02:00"
     }
   ]
 }
