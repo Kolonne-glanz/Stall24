@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:32:25.675645+00:00",
+  "updated_at": "2026-12-28T21:34:35.391190+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292566,
+      "name": "Toshiba 32LV3F63DAZ Fernseher 32 Zoll VIDAA Smart TV mit Full HD Auflösung | HDR | 2X HDMI | 1x USB | Bluetooth | Sprachsteuerung | DTS Virtual X | Triple-Tuner",
+      "category": "elektronik",
+      "price": 145.27,
+      "priceBefore": 189.99,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VynAxLK1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea7053fed17887f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:34:04+02:00"
+    },
+    {
+      "id": 315387,
+      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr & Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ Sportmodi, IP68",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 149.99,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cKOaGRUgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b17631e3087a023?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:33:49+02:00"
+    },
     {
       "id": 308474,
       "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/685977336050035c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:43:29+02:00"
-    },
-    {
-      "id": 300123,
-      "name": "Herschel Heritage™ Rucksack, Schwarz Tonal",
-      "category": "mode",
-      "price": 40.35,
-      "priceBefore": 51.15,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3179j4q4CfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b7ff8446b16e096?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:43:09+02:00"
-    },
-    {
-      "id": 315130,
-      "name": "BOSS Men Paddy 10241663 01 Dark Grey 022 XXL",
-      "category": "mode",
-      "price": 41.94,
-      "priceBefore": 99.95,
-      "discount": 58,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hFUGldrxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cee841ab267d4dbc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:42:39+02:00"
     }
   ]
 }
