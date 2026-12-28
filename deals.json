@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T16:08:28.363947+00:00",
+  "updated_at": "2026-12-28T16:10:44.988630+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314836,
+      "name": "Cecil Damen Basic U-Boot Shirt",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315KHOzMkiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2aa138889eb059f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:10:39+02:00"
+    },
+    {
+      "id": 314835,
+      "name": "NICENEEDED 8 Stück Knopfabdeckungen 2 Größe Rohlinge Für Runde Manschettenknopf Abdeckungen DIY Clip On Manschettenknopf Set Silberne Knopfkappen Für Formelle B",
+      "category": "haushalt",
+      "price": 6.68,
+      "priceBefore": 10.4,
+      "discount": 36,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XFS3hmEcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/086a0cbe9381dfc1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:10:04+02:00"
+    },
+    {
+      "id": 311484,
+      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
+      "category": "mode",
+      "price": 69.99,
+      "priceBefore": 139.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
+      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:09:54+02:00"
+    },
     {
       "id": 314833,
       "name": "SÄNGER Tassen Set mit Untertasse Bilgola Black Rim 12 tlg, Kaffeetassen | 6 Personen, Porzellan Kaffeeservice Kaffeetasse mit Untertasse, mit Schwarzen Akzenten",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/375c53fcad4a1664?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:26:19+02:00"
-    },
-    {
-      "id": 12342,
-      "name": "nutella & GO! – Knusprige Brot-Sticks und Nuss-Nugat-Creme – Idealer Snack für unterwegs und zwischendurch – 12 x 52 g",
-      "category": "lebensmittel",
-      "price": 12.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+jGBeU-YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e681e4086b9cee76?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:26:19+02:00"
-    },
-    {
-      "id": 314580,
-      "name": "Silvester Deko 2027 Set, Happy New Year Banner, Spiralen & Wabendeko | Happy New Year Deko für Silvester 2027, Schwarz Gold Partyset mit Girlande, 8 Hängespiral",
-      "category": "spielzeug",
-      "price": 3.99,
-      "priceBefore": 8.99,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51K3FFkmsCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/828657e89c5b2d65?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:23:39+02:00"
-    },
-    {
-      "id": 6264,
-      "name": "Anker Nano 70W USB C Ladegerät, Laptop Ladegerät, 3-Port-Netzteil | Kompaktes Schnellladegerät für Laptop, MacBook Air, iPhone 18/17/16/15 Serie, iPad, Galaxy, ",
-      "category": "elektronik",
-      "price": 31.0,
-      "priceBefore": 49.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CvcAgc49L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ab0a1c02da395d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:23:29+02:00"
     }
   ]
 }
