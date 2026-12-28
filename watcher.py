@@ -104,6 +104,55 @@ def load_existing_deals(path: str) -> list:
         return []
 
 
+def extract_coupon_and_abo(item: dict) -> tuple[str, bool]:
+    offers_raw = item.get("offers")
+    offers_list = []
+
+    if isinstance(offers_raw, dict):
+        offers_list = [offers_raw]
+    elif isinstance(offers_raw, list):
+        offers_list = [o for o in offers_raw if isinstance(o, dict)]
+
+    coupon_raw = ""
+    for offer in offers_list:
+        coupon_raw = (
+            offer.get("code")
+            or offer.get("coupon")
+            or offer.get("promoCode")
+            or offer.get("voucher")
+            or offer.get("discountCode")
+            or ""
+        )
+        if str(coupon_raw or "").strip():
+            break
+
+    if not str(coupon_raw or "").strip():
+        coupon_raw = (
+            item.get("coupon")
+            or item.get("code")
+            or item.get("promoCode")
+            or item.get("voucher")
+            or item.get("discountCode")
+            or ""
+        )
+
+    coupon = re.sub(r"\s+", " ", str(coupon_raw or "")).strip()
+
+    subscribe_and_save = bool(
+        item.get("subscribeAndSave")
+        or item.get("sparAbo")
+        or item.get("isSubscribeAndSave")
+        or any(
+            o.get("subscribeAndSave")
+            or o.get("sparAbo")
+            or o.get("isSubscribeAndSave")
+            for o in offers_list
+        )
+    )
+
+    return coupon, subscribe_and_save
+
+
 def fetch_piratedeals_api(now: str):
     req = urllib.request.Request(API_URL, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=25) as resp:
@@ -132,21 +181,7 @@ def fetch_piratedeals_api(now: str):
         price = parse_price(item.get("price"))
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
-
-        coupon_raw = (
-            item.get("coupon")
-            or item.get("code")
-            or item.get("promoCode")
-            or item.get("voucher")
-            or item.get("discountCode")
-            or ""
-        )
-        coupon = re.sub(r"\s+", " ", str(coupon_raw or "")).strip()
-        subscribe_and_save = bool(
-            item.get("subscribeAndSave")
-            or item.get("sparAbo")
-            or item.get("isSubscribeAndSave")
-        )
+        coupon, subscribe_and_save = extract_coupon_and_abo(item)
 
         deals.append({
             "id": item.get("id"),
@@ -189,7 +224,8 @@ def send_ntfy_deal(deal: dict) -> bool:
     price_text = f"{deal['price']:.2f} €" if deal["price"] > 0 else "Preis prüfen"
     before_text = f" (statt {deal['priceBefore']:.2f} €)" if deal["priceBefore"] > 0 else ""
     coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
-    body = f"{deal['name']}\n{price_text}{before_text}{coupon_text}"
+    abo_text = " | Spar-Abo" if deal.get("subscribeAndSave") else ""
+    body = f"{deal['name']}\n{price_text}{before_text}{abo_text}{coupon_text}"
 
     safe_title = re.sub(r"[^\x20-\x7E]", "", f"STALL24: -{deal['discount']}%").strip() or "STALL24 Deal"
     headers = {
@@ -249,8 +285,10 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
+    coupon_count = sum(1 for d in deals if d.get("coupon"))
     print(
         f"[DONE] {len(deals)} Live-Deals gespeichert | "
+        f"{coupon_count} mit Code | "
         f"{len(hot_new_deals)} neue >= {ALERT_MIN_DISCOUNT}% | "
         f"{sent} ntfy-Pushes gesendet."
     )
