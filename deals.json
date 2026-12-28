@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:36:22.498309+00:00",
+  "updated_at": "2026-12-28T04:38:23.212615+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313117,
+      "name": "Tommy Jeans Herren Windbreaker Jacke Chicago Packable mit Kapuze, Grau (Washed Black), S",
+      "category": "mode",
+      "price": 51.7,
+      "priceBefore": 89.26,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41Ytv3SnMVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59932e158eb74931?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:38:19+02:00"
+    },
     {
       "id": 62025,
       "name": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 Läng",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/b503e853be7703e8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:53:14+02:00"
-    },
-    {
-      "id": 312996,
-      "name": "Sunset Crew Ssnl Logo 2 Light Heather Gr",
-      "category": "mode",
-      "price": 30.33,
-      "priceBefore": 42.49,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41GMB16-h-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/89d670e8dcca8863?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:52:34+02:00"
     }
   ]
 }
