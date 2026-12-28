@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:52:27.748447+00:00",
+  "updated_at": "2026-12-28T22:54:25.962404+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 107543,
+      "name": "OSDUE Koffer Organizer Set 8-teilig, Packing Cubes, Wasserdichte Reise Kleidertaschen, Packtaschen für koffer, Verpackungswürfel mit Kosmetiktasche, Schuhbeutel",
+      "category": "haushalt",
+      "price": 11.89,
+      "priceBefore": 17.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sYvCgJ7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba8a0e276f4a93a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:54:14+02:00"
+    },
     {
       "id": 302501,
       "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Hoody Mw0mw39997 Pullover Hoodie, Toskanische Traube, XXL",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/c5305caa2b1e64ac?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:27:59+02:00"
-    },
-    {
-      "id": 191318,
-      "name": "Playshoes Fleece-Jacke Unisex Kinder Outdoor-Oberteil, marine, 104",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 23.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31yNHorO1SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ec16eeae952141b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:27:54+02:00"
     }
   ]
 }
