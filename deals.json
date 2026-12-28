@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T12:22:25.463182+00:00",
+  "updated_at": "2026-12-28T12:24:25.288681+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 300749,
+      "name": "GUESS Shopper Amorette 2 in 1 Tote Bag Beige",
+      "category": "mode",
+      "price": 81.5,
+      "priceBefore": 165.0,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31noWXsP2YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b0a4d7e4a0de688?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:22:39+02:00"
+    },
     {
       "id": 314254,
       "name": "Tommy Hilfiger Herren Hemdjacke Extra Lw Shirt Jacket Leicht, Grün (Eclipse Green), XL",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/16fae8a08510720d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:45:49+02:00"
-    },
-    {
-      "id": 8686,
-      "name": "Carrera Hybrid Runway Chase | Rennbahn-Set 1:50 mit Porsche 911 GT3 R | Speed Yellow und Blue Thunder | Kostenlose App, KI und Motorengeräusche | Freies Fahren ",
-      "category": "spielzeug",
-      "price": 60.0,
-      "priceBefore": 72.07,
-      "discount": 17,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nEXZSMQOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d309c0852f03dd4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:45:09+02:00"
     }
   ]
 }
