@@ -203,7 +203,10 @@ def main():
         previous_keys.update(deal_keys(d))
 
     raw_deals = fetch_piratedeals_api(now)
-    deals = deduplicate_deals(raw_deals)
+    combined_deals = raw_deals + previous_deals
+    deals = deduplicate_deals(combined_deals)
+    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
+    deals = deals[:MAX_DEALS]
 
     hot_new_deals = [
         d for d in deals
