@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T09:08:42.274775+00:00",
+  "updated_at": "2026-12-28T09:10:40.407533+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 210604,
+      "name": "Tristar Sandwichmaker, 21,6 x 12 cm, 750 W, Antihaftbeschichtung | Sicherheitsverschluss, Vertikale Aufbewahrung, Kontrollleuchten, Hitzeisolierter Griff, Antir",
+      "category": "haushalt",
+      "price": 11.63,
+      "priceBefore": 20.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31qksx+m4hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/25b6e4ffb1f81f68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:10:34+02:00"
+    },
+    {
+      "id": 207926,
+      "name": "Tom Tailor Mädchen Langarmshirt mit Print im 2er-Pack",
+      "category": "mode",
+      "price": 10.4,
+      "priceBefore": 22.99,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/21kY5Wozo5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d40ffe6edd118059?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:09:59+02:00"
+    },
+    {
+      "id": 151902,
+      "name": "adidas Unisex Bottle 0,5L Bottle, brown/black, One size",
+      "category": "sonstiges",
+      "price": 3.32,
+      "priceBefore": 8.0,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/21gZr-kjL8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f3ebb6c217aa194?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:09:54+02:00"
+    },
+    {
+      "id": 222590,
+      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
+      "category": "drogerie",
+      "price": 9.84,
+      "priceBefore": 17.01,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:09:54+02:00"
+    },
+    {
+      "id": 202674,
+      "name": "Lifewit Kühltasche Groß 20L, Isolierte Kühlbox, Tragbar Cooler Bag | Faltbar, Wasserdicht, Thermotasche für Picknick, Büro, Camping, Reisen, Lebensmittel Transp",
+      "category": "sonstiges",
+      "price": 12.33,
+      "priceBefore": 19.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51J4BwAX3SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/199018530cee61e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:09:49+02:00"
+    },
     {
       "id": 10252,
       "name": "roborock Saros Z70 Saugroboter mit Wischfunktion, OmniGrip Arm, KI-gestützt | 22.000 Pa Saugkraft, AdaptiLift Chassis, FlexiArm Riser, 7.98 cm Ultra Slim, Heißw",
@@ -1370,66 +1430,6 @@
       "url": "https://s.pirat.deals/fbc69e2fa7ed54a3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:37:49+02:00"
-    },
-    {
-      "id": 313573,
-      "name": "Silvester Deko 2027: Girlande und 9 Waben-Aufsteller in Schwarz-Gold | Silvester Tischdeko mit Wabenstruktur für festliche Tafeln; Beispielaufsteller: 18,5 cm h",
-      "category": "spielzeug",
-      "price": 2.99,
-      "priceBefore": 9.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/61Xw60pxbOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb0fb8cbdc128cf8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:34+02:00"
-    },
-    {
-      "id": 313574,
-      "name": "BOSS Chronograph Quarz Uhr Braunes Kollektion Grand Prix 44 mit Braunes Lederarmband - 1514313",
-      "category": "mode",
-      "price": 218.26,
-      "priceBefore": 329.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41BkaJ6qKeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6573f3951f62a205?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:34+02:00"
-    },
-    {
-      "id": 313572,
-      "name": "Fjällräven Damen Stina Padded Jacke, Fossil, S",
-      "category": "sonstiges",
-      "price": 202.0,
-      "priceBefore": 349.95,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41tB4xOTkBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46bb937a82396cb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:09+02:00"
-    },
-    {
-      "id": 313571,
-      "name": "Amazon Basics Runder Geriffelter Keramik-Pflanztopf mit Entwässerungsloch für Innen- und Außenbereich, für Kräuter, Sukkulenten, Blumen, Zimmerpflanzen, 20.3 cm",
-      "category": "haushalt",
-      "price": 14.45,
-      "priceBefore": 28.36,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/312iRZM3yuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1890282c87fdcdc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:36:59+02:00"
-    },
-    {
-      "id": 300785,
-      "name": "LACOR Eisen Pfanne, Gusseisen, Grau, 28 cm 63628 | PFOA-freie Antihaftbeschichtung; optimale Wärmeverteilung für gleichmäßiges und müheloses Kochen ohne Anhafte",
-      "category": "haushalt",
-      "price": 12.62,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31sbRCoNOXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c24374b35142b0e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:36:14+02:00"
     }
   ]
 }
