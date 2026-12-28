@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T08:01:00.400836+00:00",
+  "updated_at": "2026-12-28T08:02:32.437543+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313463,
+      "name": "BOSS Men Passenger 10256683 01 Medium Blue 424 L",
+      "category": "mode",
+      "price": 35.94,
+      "priceBefore": 89.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/21-EM5MVrxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c68df17ebe854d80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:01:34+02:00"
+    },
+    {
+      "id": 312290,
+      "name": "Maxi-Cosi RodiFix S i-Size, Kindersitz, 100–150 cm, Tonal Black | ISOFIX Kindersitz Auto, 3.5–12 Jahre, 3 Liegepositionen, Verstellbare Höhe/Breite, G-CELL Side",
+      "category": "baby",
+      "price": 117.99,
+      "priceBefore": 179.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31dKvN2DKEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e31c2b136dcbc229?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:01:34+02:00"
+    },
     {
       "id": 81459,
       "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:16:19+02:00"
-    },
-    {
-      "id": 292509,
-      "name": "Protect Shield Box passend für alle Pokemon Top Trainer Boxen/Elite Trainer Boxen - Storage Box bietet eine sichere Lagerung der Produkte",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Rc5dfoVUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18e19a8d03ca89da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:16:14+02:00"
-    },
-    {
-      "id": 313342,
-      "name": "Acfoda Ballettschuhe Mädchen Damen Ballettschläppchen Ledersohle Weiß 37 | Tanzschuhe Kinder,Erwachsene,Gymnastikschuhe,Leinwand Ballerinas",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31xEl6IqfXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca999aac854968c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:15:59+02:00"
     }
   ]
 }
