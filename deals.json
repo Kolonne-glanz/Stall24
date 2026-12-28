@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:42:23.284171+00:00",
+  "updated_at": "2026-12-28T01:44:22.854461+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312986,
+      "name": "Asics 1011B858-001 GT-1000 13 Herren Black/DIGITAL Aqua EU 39",
+      "category": "mode",
+      "price": 50.0,
+      "priceBefore": 130.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/41TZuOEj+CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07f522c16d0f325f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:43:14+02:00"
+    },
     {
       "id": 294579,
       "name": "Nanoleaf Shapes Ultra Black Triangle Starter Kit, 9 Smarten Dreieckigen LED Panels RGBW - Modulare WLAN 16 Mio Farben Wandleuchte, Musik & Bildschirm Sync, Funk",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/8d4fc755dbcc0460?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:11:19+02:00"
-    },
-    {
-      "id": 312866,
-      "name": "G-STAR Herren Mosa Straight Jeans, Blau (Sun Faded Blue Vapour D23692-D936-H112), 34W / 34L",
-      "category": "mode",
-      "price": 59.97,
-      "priceBefore": 129.94,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/311JncL6+xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/174f455e891d58c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:14+02:00"
     }
   ]
 }
