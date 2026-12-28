@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:22:39.784086+00:00",
+  "updated_at": "2026-12-28T21:24:44.283738+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314399,
+      "name": "Jack Wolfskin AZURA PEAK DOWN COAT W RDS Daunenjacke Damen | Winddicht, wasserabweisend, atmungsaktiv, wärmend – Frauen Daunenmantel",
+      "category": "sonstiges",
+      "price": 99.69,
+      "priceBefore": 168.84,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31yj4s8jwpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d160ff88755d057?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:22:44+02:00"
+    },
+    {
+      "id": 156033,
+      "name": "UGREEN FineTrack Slim G Tracker kompatibel mit Google Find Hub(nur Android) | 1,7mm Tracker Android, IP68 Walletfinder für Pass, 5 Jahre Batterielebensdauer, ko",
+      "category": "elektronik",
+      "price": 16.99,
+      "priceBefore": 25.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FIs6tfQxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d0fcaa8cc642655e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:22:44+02:00"
+    },
     {
       "id": 315374,
       "name": "CLT-K404S Kompatibel mit Samsung C480W Toner C48X Series Xpress C480FW | CLT-P404C CLT-Y404S P404C CLT-C404S CLT-M404S für C48X C430W C480 C430 C480FN C43X Seri",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/bd18fe774ae5472e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:40:34+02:00"
-    },
-    {
-      "id": 315121,
-      "name": "TZJS Kinderstiefel Jungen Mädchen Reißverschluss Wanderschuhe(Kamel 30) | Wasserdicht Rutschfest Leicht,Herbst Winter Übergangsschuhe,Wanderschuhe Halbschuhe St",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 42.95,
-      "discount": 77,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4152lpCSu0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/afa76efe765e720d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:19+02:00"
-    },
-    {
-      "id": 315120,
-      "name": "NEXT Mädchen Standard Latzkleid mit Reißverschluss vorne und Rüschen 104",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 13.0,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hEBupO9aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3269683e7e10638c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:09+02:00"
     }
   ]
 }
