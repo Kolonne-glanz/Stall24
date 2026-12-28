@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T06:50:38.207474+00:00",
+  "updated_at": "2026-12-28T06:52:21.926659+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311153,
+      "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
+      "category": "mode",
+      "price": 46.96,
+      "priceBefore": 109.95,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31zvLvDXazL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:51:49+02:00"
+    },
+    {
+      "id": 313297,
+      "name": "MSI MAG Gaming Monitor | UHD & UWQHD Options | 34\" / UWQHD, 180 Hz, VA | 3440 x 1440, 180 Hz, 1 ms, 1500R, HDR Ready, Eye Care, Frame-Less – HDMI 2.0b, DP 1.4a,",
+      "category": "elektronik",
+      "price": 269.0,
+      "priceBefore": 297.99,
+      "discount": 10,
+      "image": "https://m.media-amazon.com/images/I/41gDR-+t5SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f285a56a0fbdb81?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:51:04+02:00"
+    },
     {
       "id": 313296,
       "name": "Crocs Mickey Friends Classic Clog, Mehrfarbig, Kinder, EU 28-29 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/b5afd3efed5ae591?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:37:04+02:00"
-    },
-    {
-      "id": 313178,
-      "name": "VAUDE Regenhose Damen Drop Pants II, wasserdicht, leicht, 38-Short | Wasserdichte Outdoorhose für Fahrrad – leichte Überhose – atmungsaktive Fahrradhose – schne",
-      "category": "sonstiges",
-      "price": 50.99,
-      "priceBefore": 95.0,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31p5NSViwjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/526b418bebce0f3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:36:49+02:00"
-    },
-    {
-      "id": 313177,
-      "name": "Ziener Herren IDEALIST GWS Handschuhe, schwarz, 10",
-      "category": "sonstiges",
-      "price": 23.11,
-      "priceBefore": 45.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/41+XHTSWmVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1429905d7a6459c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:36:14+02:00"
     }
   ]
 }
