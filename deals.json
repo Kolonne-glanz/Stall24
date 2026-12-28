@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:06:25.861837+00:00",
+  "updated_at": "2026-12-28T21:08:25.776350+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 96910,
+      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
+      "category": "drogerie",
+      "price": 9.9,
+      "priceBefore": 16.97,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e01b4e3f2a7e76e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:06:59+02:00"
+    },
     {
       "id": 315359,
       "name": "LOWA Halbschuh RENEGADE EVO GTX LO navy/stein, 41",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/41AIm3HeoEL._SL500_.jpg",
       "url": "https://s.pirat.deals/f1ac551fccffab8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:30:14+02:00"
-    },
-    {
-      "id": 315103,
-      "name": "Einhell Professional Akku-Bohrhammer HEROCCO 18/20 Power X-Change (18 V, Brushless, 2,2 J, SDS-plus, pneumatisches Schlagwerk, Tiefenanschlag, inkl. Koffer, ink",
-      "category": "werkzeug",
-      "price": 202.43,
-      "priceBefore": 289.9,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ApWHNGixL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c15bc6e091f1dfd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:30:14+02:00"
     }
