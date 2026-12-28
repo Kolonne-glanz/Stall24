@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:22:25.364382+00:00",
+  "updated_at": "2026-12-28T00:24:24.988168+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 250503,
+      "name": "Superfit Mädchen Sparkle 1-609004 Sandale, Hellgrün Pink 7520, 28 EU",
+      "category": "mode",
+      "price": 25.0,
+      "priceBefore": 59.95,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/21gsR9UHcVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62907fd75e6758c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:23:19+02:00"
+    },
+    {
+      "id": 312886,
+      "name": "Superfit Männlich MARS Schwarz/Türkis 0000",
+      "category": "mode",
+      "price": 37.0,
+      "priceBefore": 48.62,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31dc5hKHFCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af9f2105a2f4a472?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:23:19+02:00"
+    },
     {
       "id": 312884,
       "name": "Calvin Klein Damen Bralette, Poseidon Blue, S",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/3205c40cf418786f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:08:29+02:00"
-    },
-    {
-      "id": 260158,
-      "name": "NICI 45717 NICI Hauschuhe Walross Walbo Wabbel Gr. 38-41 – Plüsch-Hauschuhe rutschfest – Warme Kuscheltier Hausschuhe Winter für Jungen und Mädchen – Tier-Schuh",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/513IhlWV1OL._SL500_.jpg",
-      "url": "https://s.pirat.deals/53094fee577c1353?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:04:54+02:00"
-    },
-    {
-      "id": 312765,
-      "name": "Superfit Mädchen Bonny 0-800283 Hausschuhe, Blau Pink 8800, 34 EU",
-      "category": "mode",
-      "price": 16.54,
-      "priceBefore": 27.95,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31W63qxS9hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfcf9ba5a3b8acf4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:03:19+02:00"
     }
   ]
 }
