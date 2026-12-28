@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:01:02.690009+00:00",
+  "updated_at": "2026-12-28T06:02:24.268925+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 165985,
+      "name": "adidas Unisex Tiro Backpack, Black/White, One Size",
+      "category": "sonstiges",
+      "price": 22.99,
+      "priceBefore": 40.0,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31oxjDW2uoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab9bc891626fd14a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:01:34+02:00"
+    },
+    {
+      "id": 87091,
+      "name": "Coca-Cola Classic, koffeinhaltiger Softdrink, Einweg Dosen, 24 x 330 ml - Specialty: Cola",
+      "category": "lebensmittel",
+      "price": 12.75,
+      "priceBefore": 16.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51DztlAdZyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8700cfa72b840a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:01:34+02:00"
+    },
+    {
+      "id": 313208,
+      "name": "SANDISK Optimus GX PRO 8100 PCIe Gen 5 NVMe SSD 4 TB (bis zu sequenzielle Lese-/Schreibgeschwindigkeiten von bis zu 14.900/14.000 MB/s, TLC 3D CBA NAND, bis zu ",
+      "category": "elektronik",
+      "price": 753.03,
+      "priceBefore": 0.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/311yVG-p0dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10014418511d7d5e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:01:19+02:00"
+    },
     {
       "id": 313207,
       "name": "Beats iPhone 17 Pro Max Case - MagSafe, Kamerasteuerung - Granitgrau | Kompatibel mit MagSafe Laden & Zubehör, Zugang zur Kamerasteuerung, matte Oberfläche, wei",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/30c679936a5ae086?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:03:04+02:00"
-    },
-    {
-      "id": 273262,
-      "name": "Smint 2 hours Peppermint, 12 Metall-Dosen mit je 50 Pfefferminz-Bonbons | Minz-Pastillen ohne Zucker, wiederverschließbare Dose, Mints für über 2 Stunden frisch",
-      "category": "lebensmittel",
-      "price": 17.87,
-      "priceBefore": 23.88,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41GrSpCuaVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fcda7c815069cc3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:02:59+02:00"
-    },
-    {
-      "id": 313089,
-      "name": "Calvin Klein Damen-Bikini, 3 Stück, Lv00qd5207 Bikini, Schwarz/Grau meliert/Marmorschlange, Größe S, L",
-      "category": "mode",
-      "price": 19.0,
-      "priceBefore": 25.37,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51X0MOsGcEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5df59046e03411a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:01:44+02:00"
-    },
-    {
-      "id": 313088,
-      "name": "JACK & JONES Jpstmarco Adam Belted Chino",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 49.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/21hwsT3bXeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d6ee04b641fffae2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:59:19+02:00"
     }
   ]
 }
