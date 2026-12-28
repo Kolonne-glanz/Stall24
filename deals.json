@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T08:10:40.077208+00:00",
+  "updated_at": "2026-12-28T08:12:26.313762+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313490,
+      "name": "ERGOMAKER Höhenverstellbarer Schreibtisch Gestell Elektrisch Weiß | Memory-Funktion & LED-Höhenanzeige,2-Fach-Teleskop 73cm-118cm,Tischgestell für Study Table G",
+      "category": "haushalt",
+      "price": 74.99,
+      "priceBefore": 99.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31HF1mHLUyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e756224a574ecb58?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:12:09+02:00"
+    },
+    {
+      "id": 313489,
+      "name": "camel active 309588-7K51 | Gestreifter leichter Strickpullover mit Brusttasche und 3/4-Arm aus reiner Baumwolle - atmungsaktiv und pflegeleicht",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 24.67,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31NP6k5TjSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e782f51a39893756?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:12:04+02:00"
+    },
+    {
+      "id": 313488,
+      "name": "Lights4fun Swinsty LED Rentier Acryl REH und Rehkitz 90cm & 60cm weiß Weihnachtsfigur Rentier Timer Weihnachtsbeleuchtung Außen Innen Rentier Beleuchtet aussen",
+      "category": "garten",
+      "price": 89.99,
+      "priceBefore": 149.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51f+VKZttlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/164c5d75a2cb6c9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:11:54+02:00"
+    },
+    {
+      "id": 313487,
+      "name": "Sofucor Deckenventilator mit Beleuchtung und Fernbedienung, DC, 132 cm | Deckenventilator mit Licht, 5 Flügeln, Timer, 3 Farbtemperatur, 6 Geschwindigkeiten, So",
+      "category": "haushalt",
+      "price": 99.89,
+      "priceBefore": 131.74,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/41gp6ecXWaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1019b3a3599672f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:11:54+02:00"
+    },
+    {
+      "id": 313486,
+      "name": "Erima Flash Junior Handball (7202507), Sky/Navy, 0",
+      "category": "sonstiges",
+      "price": 19.24,
+      "priceBefore": 24.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41OUvglnwsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/236367fab20c84d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:11:14+02:00"
+    },
+    {
+      "id": 169575,
+      "name": "NordicTrack Laufband T Serie 10",
+      "category": "sonstiges",
+      "price": 799.0,
+      "priceBefore": 999.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31pwnHnMGrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0271ed1f6dcf630?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:11:14+02:00"
+    },
+    {
+      "id": 303628,
+      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Blau,M | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
+      "category": "mode",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41tpftwDlFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e39ac7c7972a6ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:10:44+02:00"
+    },
     {
       "id": 313483,
       "name": "Skechers Damen Summits Diamond Dream Slip-InTurnschuhe, Black Mesh/Gunmetal Trim, 37 EU",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/7c24374b35142b0e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:25:34+02:00"
-    },
-    {
-      "id": 313371,
-      "name": "Hailo L80 ComfortLine Alu-Sicherheits-Stehleiter - 5 XXL-Stufen belastbar bis 150 kg - Tiefe Standfläche - Stehleiter mit Ablage - klappbare Aluleiter Made in G",
-      "category": "werkzeug",
-      "price": 79.95,
-      "priceBefore": 139.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31JuyI4IdfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5badb0fde6d11017?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:25:34+02:00"
-    },
-    {
-      "id": 258989,
-      "name": "ECCO Herren Terracruise 2 Schwarz 46",
-      "category": "mode",
-      "price": 80.96,
-      "priceBefore": 160.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31J4ctyOKCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ca1d0ed54c09444?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:24:59+02:00"
-    },
-    {
-      "id": 313368,
-      "name": "Ravensburger Puzzle Minecraft Cutaway - 300 XXL Teile Puzzle ab 9 Jahre | 300 XXL Teile Minecraft Puzzle, Kinderpuzzle ab 9 Jahre, Ravensburger Qualität",
-      "category": "spielzeug",
-      "price": 10.77,
-      "priceBefore": 13.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/51r2yYpUrsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9ffb5bab87bd7ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:23:09+02:00"
-    },
-    {
-      "id": 313367,
-      "name": "HAPBEAR Extra Groß Breit Sportmatte Fitnessmatte Gymnastikmatte rutschfest-Yogamatte 244m x 183cm x 8mm Dicke, Hoher Dichte Ultra Haltbar PVC,Trainingsmatten mi",
-      "category": "sonstiges",
-      "price": 119.97,
-      "priceBefore": 149.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41xV-8HPUpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b18262881eaef2b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:23:09+02:00"
-    },
-    {
-      "id": 313366,
-      "name": "Helly Hansen Herren Active Puffy Long Jacket, Schwarz, M",
-      "category": "sonstiges",
-      "price": 166.48,
-      "priceBefore": 218.26,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31KvZ1YZMHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bb257ed0b576cbe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:22:49+02:00"
-    },
-    {
-      "id": 264406,
-      "name": "Anybear Elektrisch Kegelmahlwerk Kaffeemühle, EasyClean, Antistatik, Memory | 50 mm Kegelmahlwerk aus Edelstahl; Touchscreen; 20 Mahlgrade; Zeit Tassenmodus; Si",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 177.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41JBPMe1ijL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bbc6aa8394f04dfb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:22:39+02:00"
-    },
-    {
-      "id": 26,
-      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
-      "category": "werkzeug",
-      "price": 17.96,
-      "priceBefore": 22.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:22:39+02:00"
     }
   ]
 }
