@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T09:58:25.348660+00:00",
+  "updated_at": "2026-12-28T10:01:01.780373+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 245,
   "deals": [
+    {
+      "id": 313836,
+      "name": "NAME IT Mädchen Nmfvigga Capsl Dress F1 Noos, Pirouette, 122 cm",
+      "category": "mode",
+      "price": 4.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Dv8JVg7zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ac976f066c86da3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:00:49+02:00"
+    },
+    {
+      "id": 313835,
+      "name": "2026 Haartrockner, 160.000 U/min Hochgeschwindigkeits Ionen Föhn, Schnelles Trocknen, 200 Million Negativ Ionen Fön, 59dB geräuscharme Thermocontrol Haarföhn mi",
+      "category": "drogerie",
+      "price": 59.99,
+      "priceBefore": 148.88,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41rk5S5352L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0070757c90fee0b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:00:04+02:00"
+    },
+    {
+      "id": 298006,
+      "name": "SUIDEK Displayport KVM Switch 2 PC 2 Monitore, DP In HDMI Out 4K@60Hz | mit 4 USB- Ports für 2 DP-IN teilen sich 2 HDMI-OUT, inklusive Desktop-Controller und 5V",
+      "category": "elektronik",
+      "price": 23.39,
+      "priceBefore": 39.5,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/41MJ+IXSDjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ac931f1abe58af9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:59:39+02:00"
+    },
+    {
+      "id": 131549,
+      "name": "Apple AirPods 5 Kabellose In Ear Kopfhörer | Bluetooth Kopfhörer, Aktive Geräuschunterdrückung, Personalisiertes 3D Audio, Live Übersetzung, USB C Ladecase, H2 ",
+      "category": "elektronik",
+      "price": 129.99,
+      "priceBefore": 149.0,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/21a0Axklq-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d09dbdb8c1cf900?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:59:19+02:00"
+    },
+    {
+      "id": 313833,
+      "name": "adidas Active Skin & Mind Pre-Sleep Calm Shower Gel, Duschgel für Damen und Herren, 250 ml - Unisex",
+      "category": "drogerie",
+      "price": 3.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31dWLQ5DwqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/038b8d7b8a583724?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:59:19+02:00"
+    },
+    {
+      "id": 293925,
+      "name": "NHL 27 Standard | Xbox Series X|S - Download Code",
+      "category": "medien",
+      "price": 31.99,
+      "priceBefore": 79.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/51OAtfK8bOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ecb4c04c8d650bf5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:58:44+02:00"
+    },
+    {
+      "id": 313830,
+      "name": "killtec Mädchen Outdoorjacke mit Kapuze KOW 195 GRLS JCKT, 140 | Funktionsjacke, verschweißte Nähte, wasserdicht, atmungsaktiv, Wasserdampfdurchlässigkeit 800 g",
+      "category": "sonstiges",
+      "price": 38.07,
+      "priceBefore": 74.9,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41JgKpgOc4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/93cd3276f816e441?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:58:34+02:00"
+    },
     {
       "id": 313828,
       "name": "heekpek Winterjacke Jungen Warm Kinder Jacke Gefüttert Puffer mit Kapuze | Mädchen Winter Mantel, Winddicht & Wasserabweisend, Outdoor Kinderjacken mit Taschen,",
@@ -2858,90 +2942,6 @@
       "url": "https://s.pirat.deals/ebab1e678df8e708?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:40:19+02:00"
-    },
-    {
-      "id": 4540,
-      "name": "Xiaomi Poco X8 Pro Max Smartphone 12GB+256GB, 8500mAh Akku, 50MP Hauptkamera, Schwarz",
-      "category": "elektronik",
-      "price": 449.0,
-      "priceBefore": 599.9,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41KGeb5l2jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37816ca13f06e414?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:04+02:00"
-    },
-    {
-      "id": 313584,
-      "name": "Google Pixel 11 - Obsidian, 256GB + Case mit Pixelsnap – Obsidian",
-      "category": "elektronik",
-      "price": 758.44,
-      "priceBefore": 0.0,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/31m07Y4JbZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9355a451d87ad8db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:39:59+02:00"
-    },
-    {
-      "id": 313583,
-      "name": "LEGO Ideas E.T. the Extra-Terrestrial 21370 | Bausatz für Erwachsene, Modellbau inkl. Alien Figur, künstlichen Topfpflanzen & Leuchtstein, Sci-Fi Fan, Geschenk,",
-      "category": "spielzeug",
-      "price": 89.99,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41quk8LCY5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb7858530c1292f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:39:29+02:00"
-    },
-    {
-      "id": 313582,
-      "name": "Thermoval standard digitales Fieberthermometer, hohe Messgenauigkeit, orale, axillare und rektale Messung, 1 Stück",
-      "category": "drogerie",
-      "price": 3.78,
-      "priceBefore": 9.17,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31jegQ1y5nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9974a7b48448cfa3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:39:09+02:00"
-    },
-    {
-      "id": 313581,
-      "name": "Philips AVENT Natural Response Glas-Geschenkset für Neugeborene – 3 x 120 ml und 2 x 240 ml Babyflaschen, 2 x ultra soft Schnuller 0–6 Monate, Flaschenbürste, B",
-      "category": "baby",
-      "price": 54.14,
-      "priceBefore": 74.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41RrdrjvNFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0cc656711ce3edd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:38:54+02:00"
-    },
-    {
-      "id": 313580,
-      "name": "Alpha Industries Long Fishtail Wmn Winterjacke für Damen Black",
-      "category": "mode",
-      "price": 185.53,
-      "priceBefore": 280.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/418yh-LoxNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b6ca01504aeae83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:38:49+02:00"
-    },
-    {
-      "id": 313579,
-      "name": "TetraMin XL Crisps - Fischfutter für größere Zierfische, 500 ml Dose | Nährstoffreiche Mischung | für gesunde Fische | klares Wasser",
-      "category": "sonstiges",
-      "price": 10.49,
-      "priceBefore": 14.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41IVYr56cpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e247a0fca59edc07?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:38:39+02:00"
     }
   ]
 }
