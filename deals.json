@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T23:58:23.520653+00:00",
+  "updated_at": "2026-12-28T00:01:09.432049+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312848,
+      "name": "BOSS Soody 10256713 01",
+      "category": "mode",
+      "price": 39.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31okoggnAbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/add0d84c29351434?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:00:24+02:00"
+    },
+    {
+      "id": 278688,
+      "name": "Nexpho Magnetische Bausteine, 100 Stück Baue Mine Magnet Welt Set, Magnetblöcke Spielzeug Magnetbausteine für Kinder Montessori Spielzeug ab 3 Jahre Junge Mädch",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/61+xSvRnNoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f94d23128cac30f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:00:04+02:00"
+    },
     {
       "id": 312846,
       "name": "Screamer Day One Edition (PlayStation 5)",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/ab988e76b21797fd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:34:49+02:00"
-    },
-    {
-      "id": 312729,
-      "name": "Pallit Hubwagen Five-R 2500 kg Stahl Gabellänge 1150 mm Gummiräder | Handhubwagen für Europaletten – Palettenhubwagen mit PU-Lenkrädern, vollständig montiert, f",
-      "category": "haushalt",
-      "price": 349.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41sjz1pg56L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd81501de9a65856?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:34:49+02:00"
-    },
-    {
-      "id": 312727,
-      "name": "ONLY ONLSEDONA Light Coat OTW NOOS | Langarm, Midi, Casual, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 28.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31o9pS+4ZeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1cc73357451233d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:33:59+02:00"
     }
   ]
 }
