@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:16:25.869701+00:00",
+  "updated_at": "2026-12-28T18:18:29.845823+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315085,
+      "name": "Indicode Herren INMassum Rundhals-Strickpullover Stone, L | Klassischer Feinstrickpullover aus weichem Baumwollmix, Herrenpullover, Freizeitpullover, Pullover f",
+      "category": "mode",
+      "price": 25.99,
+      "priceBefore": 49.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41DCHA+QjLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86172815c1fa0ef0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:18:09+02:00"
+    },
+    {
+      "id": 315084,
+      "name": "QUEER Socken – Pride Statement Crew Socks Unisex Größe 36-40 | Weiße Mode Socken mit schwarzem QUEER Aufdruck | LGBTQ Geschenkidee | Streetwear Accessoire für F",
+      "category": "mode",
+      "price": 1.58,
+      "priceBefore": 2.08,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vCDlR0ITL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9b0790375073b8f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:16:44+02:00"
+    },
+    {
+      "id": 315083,
+      "name": "THE NORTH FACE NF0A5GIEJK3 M HYDRENALITE Down Hoodie Langarmoberteil Herren TNF Black Größe L",
+      "category": "sonstiges",
+      "price": 169.99,
+      "priceBefore": 270.0,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Eai4gtPgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/da443ffea6017c3d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:16:39+02:00"
+    },
     {
       "id": 315082,
       "name": "Xerteam 400 ml Seifenspender zur Wandmontage, Badezimmer, Handshampoo und Duschgel, Waschmittelbehälter, für Küche, Büro, Hotel und Schule",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/4cbd8f2dfc1fe867?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:06:09+02:00"
-    },
-    {
-      "id": 314830,
-      "name": "Christophe Robin Fortifying Conditioner with Amaranth Peptides 200ml | For weakened hair, intensive conditioner helps reduce breakage and leaves lengths feeling",
-      "category": "drogerie",
-      "price": 8.19,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/11VBbAqqdOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4c4f59e3bd4d11d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:06:04+02:00"
-    },
-    {
-      "id": 300621,
-      "name": "Schrubber mit Stiel, CHIRISEN 3 in 1 Bodenbürste mit Langem Griff 132cm | 360° Harte Borsten, Schabbürste und Haarentferner, Bodenscheuerbürste für Terrasse, Ba",
-      "category": "haushalt",
-      "price": 18.99,
-      "priceBefore": 26.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318PXBtCdtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7cb0fcac27effee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:05:04+02:00"
-    },
-    {
-      "id": 314827,
-      "name": "SHOXTR Folienrasierer Herren, Rasierer Herren Elektrisch mit LED-Anzeige, IPX7 Nass-Trockenrasierer mit 3 Flexiblen Klingen, USB-C Ladestation für Gesicht und B",
-      "category": "drogerie",
-      "price": 35.98,
-      "priceBefore": 119.99,
-      "discount": 70,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JjxykF3iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f4eebb775c8c7ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:04:44+02:00"
     }
   ]
 }
