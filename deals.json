@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T09:50:38.388277+00:00",
+  "updated_at": "2026-12-28T09:52:24.722412+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 247,
+  "count": 246,
   "deals": [
+    {
+      "id": 313807,
+      "name": "adidas Unisex Pencil Case Backpack, olive strata/black, One size",
+      "category": "sonstiges",
+      "price": 19.98,
+      "priceBefore": 45.68,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31xpT6sWyGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/368b3bacc5a905b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:52:04+02:00"
+    },
+    {
+      "id": 313805,
+      "name": "JACK & JONES Male T-Shirt Einfarbig T-Shirt | T-shirt",
+      "category": "mode",
+      "price": 23.36,
+      "priceBefore": 42.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/21hEilJFMKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4f0982d432ada98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:51:09+02:00"
+    },
+    {
+      "id": 283613,
+      "name": "BEDSURE Hoodie Decke mit Ärmeln - Blau mit Haimotiv 107x90cm Geschenk | Kuscheldecke mit Ärmeln und Taschen, Tragbare Decke zum Anziehen, Flauschig, Warm & Kusc",
+      "category": "haushalt",
+      "price": 25.57,
+      "priceBefore": 39.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41rl8JrG0gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07e09c68f0d74f06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:51:09+02:00"
+    },
     {
       "id": 313804,
       "name": "Tommy Hilfiger Unisex TH ESSENTIAL BACKPACK KA0KA00017 Rucksack, Blau (Space Blue), Einheitsgröße, Blau (Space Blue), Einheitsgröße",
@@ -650,18 +686,6 @@
       "url": "https://s.pirat.deals/b1f5f82dc6ffca33?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:29:19+02:00"
-    },
-    {
-      "id": 313747,
-      "name": "JACK & JONES Male T-Shirt Einfarbig T-Shirt | T-shirt",
-      "category": "mode",
-      "price": 15.52,
-      "priceBefore": 37.99,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/21hEilJFMKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2e9fc3caca0cd3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:28:34+02:00"
     },
     {
       "id": 65823,
@@ -2930,42 +2954,6 @@
       "url": "https://s.pirat.deals/7e4dc58bf020d9a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:30:54+02:00"
-    },
-    {
-      "id": 313556,
-      "name": "AUKURA Hartschalenkoffer für Reisen und Aufbewahrung, Aufbewahrungsbox für Uhren zur Präsentation und Organisation (gepolsterte 18 Fächer)",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41OHmFescWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a89d08fc4651bd88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:49+02:00"
-    },
-    {
-      "id": 313555,
-      "name": "Arozzi Vernazza Gaming Stuhl Soft Fabric Hellgrau | Ergonomisch, höhenverstellbar, geräumiger Sitz, Stützkissen, schwedisches Design, Heimbüro",
-      "category": "haushalt",
-      "price": 259.0,
-      "priceBefore": 399.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31E9deFhYvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7639980770dfc10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:24+02:00"
-    },
-    {
-      "id": 313554,
-      "name": "Klarstein MultiChef 5 Induktions- und Gaskochfeld 9,8 kW, 5 Kochzonen mit Wok-Brenner, 2 Induktionsfelder, FlexZone, Schieberegler, Timer, Stop&Go, Schwarz",
-      "category": "haushalt",
-      "price": 317.58,
-      "priceBefore": 413.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/316epRz+6iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1fdd2bf7c671cc40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:24+02:00"
     }
   ]
 }
