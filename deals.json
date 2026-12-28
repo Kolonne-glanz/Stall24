@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:30:58.702424+00:00",
+  "updated_at": "2026-12-28T19:32:25.574562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 782,
+      "name": "Amazon Fire TV Stick 4K Plus | 4K-Streaming in Kinoqualität, Dolby Vision/Atmos, Free- und Live-TV, Finde Serien schneller mit Alexa+",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 84.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vHh0YX3hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89fa613f17c7b4ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:31:39+02:00"
+    },
+    {
+      "id": 298884,
+      "name": "TECKNET Solarlampen für Außen Garten, Warmweiß & 6 Farben & RGB, Solar Wandleuchte Aussen mit 8 Lichtfarben, Effizientes Laden, IP66 Wasserdicht Solarleuchten f",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 18.99,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51p1qUW+cGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd5e58e3eec07c80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:31:24+02:00"
+    },
     {
       "id": 5466,
       "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/a98402e9283f3c6d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:18:49+02:00"
-    },
-    {
-      "id": 314961,
-      "name": "2 Stück Hängekorb, Baumwollkörbe Korb mit Ledergriff, Hängender Gewebter Wandkorb, Home Hängekorb mit 2 Stück Garderobenhaken, Korb Hängend für Büro, Küche, Sch",
-      "category": "haushalt",
-      "price": 3.99,
-      "priceBefore": 10.99,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51zew1qwE9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd473104e0d8563c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:18:14+02:00"
-    },
-    {
-      "id": 314960,
-      "name": "Gerber Onesies Babybodys für Mädchen, kurzärmlig, 5er-Pack, Auswahl",
-      "category": "mode",
-      "price": 14.18,
-      "priceBefore": 20.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51odzkebusL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eed24c2bb549b2b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:18:09+02:00"
     }
   ]
 }
