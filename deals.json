@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T06:36:31.082283+00:00",
+  "updated_at": "2026-12-28T06:38:23.969421+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312978,
+      "name": "Victorinox Swiss Classic Schäl- und Gemüsemesser-Set, 2tlg, 8 cm, Blau | Rüstmesser für Obst und Gemüse mit geradem Schliff für präzise Schnitte, Rostfrei, Spül",
+      "category": "haushalt",
+      "price": 5.9,
+      "priceBefore": 8.9,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31gAZ+9i3XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3be2ead685fd746d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:19+02:00"
+    },
+    {
+      "id": 42254,
+      "name": "Vitamin D3 K2 hochdosiert Tropfen - 20000I.E. pro Dosis, Laborgeprüft | mit Vitamin K2 MK7 200 mcg pro Dosis, 10 ml, Ohne Zusätze, Laborgeprüft, Vegetarisch",
+      "category": "drogerie",
+      "price": 13.99,
+      "priceBefore": 21.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41cfLWVtx5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f412827ceb13b93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:19+02:00"
+    },
+    {
+      "id": 313278,
+      "name": "BUFF| Schlauchschal Merino Midweight Multifunktionaler Schal aus 100% Merinowolle, Wandern, Outdoor, Nachhaltig, Leicht Männlich Weiblich Einheitsgröße Rot",
+      "category": "sonstiges",
+      "price": 22.49,
+      "priceBefore": 29.95,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/416xJXKkY9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/632b86e3d9a3b264?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:19+02:00"
+    },
+    {
+      "id": 313275,
+      "name": "JONR 20000 Pa X9 PRO Roller Wischwalze Saugroboter mit Wischfunktion, Kontinuierlicher Frischwasser-Selbstreinigung, Moppwäsche mit 40-75℃ Heißem Wasser, KI-Hin",
+      "category": "haushalt",
+      "price": 499.99,
+      "priceBefore": 629.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41YSFmmheoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38aadb06d9869db0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:09+02:00"
+    },
+    {
+      "id": 313274,
+      "name": "Cricut Entgitterungsset, 5 teilig Werkzeugset",
+      "category": "haushalt",
+      "price": 18.29,
+      "priceBefore": 29.49,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/315h5InTDLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0160e47683960ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:37:59+02:00"
+    },
+    {
+      "id": 313273,
+      "name": "Skechers Damen Uno Pop Back Sneakers, White Durabuck Mint Suede Trim, 38 EU",
+      "category": "mode",
+      "price": 43.0,
+      "priceBefore": 89.95,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/31tiXruRz5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf93fc9b90612de9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:37:04+02:00"
+    },
+    {
+      "id": 249687,
+      "name": "FALKE Herren Wandersocken TK2 Explore M So Wolle Funktionsmaterial antiblasen dick 1 Paar, Grau Asphalt Melange 3180, 42-43",
+      "category": "sonstiges",
+      "price": 17.95,
+      "priceBefore": 27.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/412mMHNCweL._SL500_.jpg",
+      "url": "https://s.pirat.deals/274c90f41190e999?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:37:04+02:00"
+    },
     {
       "id": 291955,
       "name": "Logitech G G923 Racing Wheel und Pedale für PS5, PS4, PC, Mac – Schwarz | TRUEFORCE bis zu 1000 Hz Force Feedback, F1 Simulator für SIM-Racing-Spieler, Playstat",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/b30b164d96e6f830?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:21:39+02:00"
-    },
-    {
-      "id": 313158,
-      "name": "Crocs Classic IAM Monster Truck Clog, Neon Ozean, Kleinkind, EU 19-20 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; l",
-      "category": "mode",
-      "price": 11.0,
-      "priceBefore": 44.99,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/41qHT6B2-YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eeb1f36c71d869e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:21:24+02:00"
-    },
-    {
-      "id": 298830,
-      "name": "SONOFF Smart Heizkörperthermostat TRVZB, Smart Heizungsthermostat mit App-Funktion, Zigbee Thermostat Benötigt Zigbee 3.0 Hub, kompatibel mit Amazon Alexa/Home ",
-      "category": "werkzeug",
-      "price": 19.95,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/216NJsArnkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14c6bf828c7433f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:20:54+02:00"
-    },
-    {
-      "id": 50203,
-      "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
-      "category": "elektronik",
-      "price": 35.0,
-      "priceBefore": 49.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31EVlj70VkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:20:24+02:00"
-    },
-    {
-      "id": 313155,
-      "name": "Queenmore Hundemantel Für Kleine Hunde Hundejacke Mit Geschirr | Hunde Wintermantel Wasserdicht Für Chihuahua Yorkshire,Poodle Maltese,Pomeranian,Welpen Kaltes ",
-      "category": "sonstiges",
-      "price": 18.98,
-      "priceBefore": 34.57,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41a3ANvS1zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6476dd6c7edffe7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:18:59+02:00"
-    },
-    {
-      "id": 313154,
-      "name": "Sport Kopfhörer Kabellos Bluetooth 75Std mit APP, 48 Soundeffekte/EQ, 2026 | 3D-Stereo Tiefer Bass, ENC Noise Cancelling, IP-X8 Wasserdicht in Ear Ohrhörer, USB",
-      "category": "elektronik",
-      "price": 26.99,
-      "priceBefore": 129.99,
-      "discount": 79,
-      "image": "https://m.media-amazon.com/images/I/51CuMEieByL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ed276cc4d52d155?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:18:09+02:00"
-    },
-    {
-      "id": 8125,
-      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
-      "category": "sonstiges",
-      "price": 30.72,
-      "priceBefore": 60.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:18:09+02:00"
-    },
-    {
-      "id": 16508,
-      "name": "Listerine Cool Mint Mild Mundspülung Alkoholfrei, 12 x 80 ml | Antibakterielles Mundwasser mit ätherischen Ölen, milder Minzgeschmack, ohne Alkohol, Ergänzung z",
-      "category": "drogerie",
-      "price": 8.8,
-      "priceBefore": 13.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41RgyVy5V5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/84f8c5eda967c3bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:16:34+02:00"
     }
   ]
 }
