@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T01:46:25.444480+00:00",
+  "updated_at": "2026-12-28T01:48:35.079313+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312991,
+      "name": "Camper Brutus+ Women Mid boot Burgundy 36 (EU)",
+      "category": "mode",
+      "price": 155.99,
+      "priceBefore": 199.0,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31lLKMBOs9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/94c97d87bec5d7aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:48:09+02:00"
+    },
+    {
+      "id": 271261,
+      "name": "Kinderkraft FINI2 Kinderhochstuhl 2 in 1, Holzbeine, Doppeltablett, Grau",
+      "category": "baby",
+      "price": 78.53,
+      "priceBefore": 99.0,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/412m0SjdSGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/888a75daed334496?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:48:04+02:00"
+    },
+    {
+      "id": 302646,
+      "name": "Lexar Thor Z OC DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL40 PC Memory | 288-Pin UDIMM DRAM, unterstützt Intel XMP3.0/AMD EXPO, CL40-48-48-96, 1,4V, Desktop-Arbeitss",
+      "category": "elektronik",
+      "price": 529.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41FxvHPVVDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/399d58a11d8b667e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:47:34+02:00"
+    },
     {
       "id": 312988,
       "name": "Reebok Defiance 88",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:12:29+02:00"
-    },
-    {
-      "id": 291422,
-      "name": "Logitech G Astro A50 X Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset + Basisstation, PLAYSYNC, Bluetooth, HDMI 2.1 Passthru - Schwarz",
-      "category": "elektronik",
-      "price": 371.83,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/4195wBkJiYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46bfa6e175b32390?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:44+02:00"
-    },
-    {
-      "id": 291420,
-      "name": "Logitech G Astro A50 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset + Basisstation (5. Generation), PRO-G Graphene, 3-System-Umschaltung, US",
-      "category": "elektronik",
-      "price": 278.92,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41BtIIH8vxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ff68c3523a7f312?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:24+02:00"
-    },
-    {
-      "id": 312869,
-      "name": "Jack & Rose Haarschneidemaschine, Profi Haarschneider Kabellos & Wiederaufladbar, IPX7 Wasserdichte Präzisionstrimmer, Bartschneider, Friseur, Rasierer, Pfleges",
-      "category": "drogerie",
-      "price": 37.99,
-      "priceBefore": 49.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/51BdS98+e+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2f397f9b40a379b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:19+02:00"
     }
   ]
 }
