@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T23:32:23.089890+00:00",
+  "updated_at": "2026-12-28T23:34:30.760972+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313362,
+      "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
+      "category": "werkzeug",
+      "price": 21.0,
+      "priceBefore": 79.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41MWa5NpYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa11b65ab2595fe9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:33:54+02:00"
+    },
+    {
+      "id": 175022,
+      "name": "adidas Damen 3 Stripes V-Back Bikini Swimwear, Black/White, 44",
+      "category": "sonstiges",
+      "price": 14.0,
+      "priceBefore": 45.0,
+      "discount": 69,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rDORCHuSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9b8643d5ce9dbdb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:33:09+02:00"
+    },
     {
       "id": 298609,
       "name": "TCL 55V6D 55 Zoll Fernseher, 4K Smart TV, Fire TV, Dolby Atmos, HDR10+ | DTS:X, Game Master, Motion Clarity, Apple AirPlay 2, Alexa-kompatibel",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/30e14c3caa3923a3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:01:44+02:00"
-    },
-    {
-      "id": 178878,
-      "name": "BEDSURE Bettdecke Ohne Bezug 135x200 - Ganzjahresdecke Steppdecke 300gsm | Geschenke für Frauen, Waschbare, Weich & Wärmend, Hautfreundlich, Allergikerfreundlic",
-      "category": "haushalt",
-      "price": 31.34,
-      "priceBefore": 32.99,
-      "discount": 5,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51FZG+G3n6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf7be62d2d81b7ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:00:59+02:00"
-    },
-    {
-      "id": 313836,
-      "name": "NAME IT Mädchen Nmfvigga Capsl Dress F1 Noos, Pirouette, 122 cm",
-      "category": "mode",
-      "price": 4.75,
-      "priceBefore": 11.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Dv8JVg7zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ac976f066c86da3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:00:54+02:00"
     }
   ]
 }
