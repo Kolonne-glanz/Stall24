@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T05:02:25.302054+00:00",
+  "updated_at": "2026-12-28T05:04:23.927947+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:03:54+02:00"
+    },
+    {
+      "id": 295244,
+      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 149.98,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/21F2oBulRYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26908768e56a1daa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:03:14+02:00"
+    },
+    {
+      "id": 309697,
+      "name": "Lomffy Dampfreiniger Handgerät mit Touchscreen, Handdampfreiniger mit 3 Modi & 12-Teiligem Zubehör & Sicherheitssperre, 400ML Wassertank Tragbarer Steam Cleaner",
+      "category": "haushalt",
+      "price": 24.64,
+      "priceBefore": 55.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/51Mr9IWmH2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:03:04+02:00"
+    },
     {
       "id": 313133,
       "name": "AGI UD858 TURBOJET RGB 32GB Kit 2x16GB DDR5 6400MHz UDIMM PC RAM Noir | Latenz CL36, 288-Pin, Desktop-Arbeitsspeicher kompatibel mit AMD EXPO und Intel XMP. Opt",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/33a35be08dcd995f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:12:09+02:00"
-    },
-    {
-      "id": 313015,
-      "name": "Mishansha Damen Winterschuhe Rosa 42 EU | Warm Gefüttert,Rutschfest,Winterstiefel,Winter Trekking Wanderschuhe,Schneestiefel,Schneeschuhe",
-      "category": "mode",
-      "price": 41.55,
-      "priceBefore": 48.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41KuD66s8JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b15b579f3f99dd27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:11:29+02:00"
-    },
-    {
-      "id": 313014,
-      "name": "BOSS Te_Motors 10277382 01",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 69.95,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/21JYT0BgwNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a706471ef149923d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:09:49+02:00"
-    },
-    {
-      "id": 293277,
-      "name": "Marsail Bürostuhl Ergonomisch Schreibtischstuhl:Verstellbarer Kopfstütze Lendenwirbelstütze Klappbaren 3D Armlehnen,Computerstuhl hat Höhenverstellung,Dickes Si",
-      "category": "haushalt",
-      "price": 89.99,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41+y-MvWE7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b73d735fe81e800?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:09:14+02:00"
     }
   ]
 }
