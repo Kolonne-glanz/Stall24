@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T03:26:23.501103+00:00",
+  "updated_at": "2026-12-28T03:28:23.916936+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 299774,
+      "name": "SwitchBot Smart Automatischer Vorhangöffner - Bluetooth Fernbedienung mit App/Timer, Aufgerüsteter Hochleistungsmotor, Kompatibel mit Alexa, Google Home Hub erf",
+      "category": "werkzeug",
+      "price": 49.26,
+      "priceBefore": 65.89,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41qcE7gJEsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8faabf2988de0735?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:27:24+02:00"
+    },
+    {
+      "id": 313068,
+      "name": "BONNYCO Montessori Busy Board Filz, 1 bis 4 Jahren, 8 Sensorische Tafeln | Koffer mit Motorikspielzeug. Pädagogisches Montessori Spielzeug, Activity Board Baby,",
+      "category": "spielzeug",
+      "price": 16.0,
+      "priceBefore": 20.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51sHaECNAuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f7188094c1865d5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:27:09+02:00"
+    },
     {
       "id": 294909,
       "name": "DJI Osmo Pocket 3 Bundle, vlog Kamera 4K mit 1-Zoll-CMOS | 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles Scharfstellen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e240360b344396fb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:10:04+02:00"
-    },
-    {
-      "id": 312949,
-      "name": "Sneakers",
-      "category": "mode",
-      "price": 31.0,
-      "priceBefore": 39.33,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/31bE90CREhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f7dae07246c7fb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:09:49+02:00"
-    },
-    {
-      "id": 312947,
-      "name": "Calvin Klein Damen Monologo French Terry Fz Bf Hood Lv047b270g Sweatshirts (1er Pack), Schwarz (Schwarz), S",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 109.9,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41VlEesXwOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07326a8f01ecc978?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:09:29+02:00"
     }
   ]
 }
