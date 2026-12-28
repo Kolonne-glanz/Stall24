@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:14:35.653641+00:00",
+  "updated_at": "2026-12-28T16:16:25.239087+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314850,
+      "name": "Doppelherz aktiv Erkältungs Kapseln Eukalyptusöl wirken schleimlösend und befreien die Atemwege, 40 St. Kapseln",
+      "category": "drogerie",
+      "price": 5.72,
+      "priceBefore": 13.2,
+      "discount": 57,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pwiL5jcsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14b9814710c4a9f6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:16:14+02:00"
+    },
+    {
+      "id": 302681,
+      "name": "Govee RGBWIC TV Light Bars,WiFi TV Hintergrundbeleuchtung für 45-70Zoll TVs | 38cm Smart LED TV Backlights für TV & PC, kompatibel mit Matter, Alexa und Google ",
+      "category": "haushalt",
+      "price": 55.98,
+      "priceBefore": 79.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qE5fZu+6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b1983faa466ec1d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:15:04+02:00"
+    },
     {
       "id": 271900,
       "name": "JIAPEI 2 Stück 20 Beleuchtet LED Fensterdeko Stern, 8 Modi Batteriebetriebene Fenster Weihnachtsstern Lichter Weihnachtsbeleuchtung Deko Hängen mit Timer, Warmw",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/591af30c00a66af1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:29:19+02:00"
-    },
-    {
-      "id": 292186,
-      "name": "Creality Ender PLA Filament 1,75mm, Schwarz, 2er-Pack 1kg Spulen, Maßgenauigkeit ±0,03mm, PLA Filament für 3D-Drucker, kompatibel mit FFF Druckern, hohe Druckqu",
-      "category": "haushalt",
-      "price": 23.99,
-      "priceBefore": 29.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41a+nkx+R2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2a638971a784505?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:28:59+02:00"
-    },
-    {
-      "id": 298201,
-      "name": "Nothing Ear (3a) Noise-Cancelling-Buds, 45 dB Hybrid ANC Hi-Res Audio Weiß | 12-mm-Treiber und kräftigerem Bass, 6 Mikrofone für klare Anrufe und Aufnahmen, Dua",
-      "category": "elektronik",
-      "price": 63.2,
-      "priceBefore": 99.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41mYNxDS1HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/344291bd5ba58883?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:28:34+02:00"
     }
   ]
 }
