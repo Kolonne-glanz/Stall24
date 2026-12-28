@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:21:01.517260+00:00",
+  "updated_at": "2026-12-28T18:22:25.343400+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315091,
+      "name": "Citizen Herren Super Titanium Chronograph, Blau, 40 mm, AT2590-59L",
+      "category": "mode",
+      "price": 233.22,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Z1PEGUXKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc64a44b7733cd3e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:21:49+02:00"
+    },
+    {
+      "id": 190935,
+      "name": "Lico MARVIN Herren Fitnessschuhe, Weiß/ Grau, 38 EU",
+      "category": "mode",
+      "price": 20.79,
+      "priceBefore": 39.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Tq+iZF-YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d21846ee22c03c9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:21:14+02:00"
+    },
     {
       "id": 315088,
       "name": "Levi's Men's Graphic Crewneck Regular Fit Tee T-Shirt",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/c228e0eb6fc11d95?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:11:24+02:00"
-    },
-    {
-      "id": 314836,
-      "name": "Cecil Damen Basic U-Boot Shirt",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/315KHOzMkiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2aa138889eb059f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:10:39+02:00"
-    },
-    {
-      "id": 314835,
-      "name": "NICENEEDED 8 Stück Knopfabdeckungen 2 Größe Rohlinge Für Runde Manschettenknopf Abdeckungen DIY Clip On Manschettenknopf Set Silberne Knopfkappen Für Formelle B",
-      "category": "haushalt",
-      "price": 6.68,
-      "priceBefore": 10.4,
-      "discount": 36,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XFS3hmEcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/086a0cbe9381dfc1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:10:04+02:00"
     }
   ]
 }
