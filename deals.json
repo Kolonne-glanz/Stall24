@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T05:42:24.168852+00:00",
+  "updated_at": "2026-12-28T05:44:22.482939+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 309145,
+      "name": "Monopoly Brettspiel mit Aufbewahrungsfach und größeren Spielfiguren - Deutsche Fassung für Österreich",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51GeArXqYqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/967ff9a545700b2c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:43:34+02:00"
+    },
     {
       "id": 313190,
       "name": "Enya NEXG 2 Elektro-Akustische Gitarren aus Kohlefaser 38'' | eingebaute 80 W Lautsprecher für Erwachsene Anfänger Reisegitarre Konzert Party (Basic Schwarz)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/9a5fe8c287862563?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:33:24+02:00"
-    },
-    {
-      "id": 135126,
-      "name": "GLACIER FRESH Wasserfilter Kompatibel mit Jura E8, E6, S8, Z8, Z6, 4er Pack",
-      "category": "haushalt",
-      "price": 29.57,
-      "priceBefore": 45.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41aiFo46fsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f200e52dcce9248e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:32:24+02:00"
     }
   ]
 }
