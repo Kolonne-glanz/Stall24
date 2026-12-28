@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:46:45.006402+00:00",
+  "updated_at": "2026-12-28T19:48:24.562377+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315239,
+      "name": "Sterntaler Knotenmütze Herzen - Babymütze aus Flammgarn-Jersey mit Allover Print - Mädchen UV-Schutz 30 Turban Mütze - modische Beanie Baby und Kinder Mütze - Ü",
+      "category": "mode",
+      "price": 12.41,
+      "priceBefore": 19.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HMabIBnML._SL500_.jpg",
+      "url": "https://s.pirat.deals/a78537d642e23d3a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:48:14+02:00"
+    },
+    {
+      "id": 6878,
+      "name": "PUMA PUMA PHASE Backpack II, Unisex Klassische Rucksäcke, PUMA Black, OSFA - 091166",
+      "category": "sonstiges",
+      "price": 11.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uTA5awdvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d65c0af4b167d3d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:47:24+02:00"
+    },
     {
       "id": 32797,
       "name": "KIVY Gewürzgläser mit Streueinsatz - 24x 120ml + 240 Etiketten - Luftdicht | Wasserfeste Etiketten - Luftdichte Gewürzgläser Eckig - Gewürzstreuer Glas - Spice ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/52c5df8fd603de58?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:30:09+02:00"
-    },
-    {
-      "id": 144017,
-      "name": "MORE Collagen+, Neutral, mit Kollagenhydrolysat, Hyaluronsäure, 300 g | Vitaminen, Mineralstoffen und Glycin, made in Germany",
-      "category": "drogerie",
-      "price": 23.81,
-      "priceBefore": 29.99,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31HTE5QZ6bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7c7595df61a58e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:30:09+02:00"
-    },
-    {
-      "id": 314984,
-      "name": "Sony ECM-M1, Kabelloses Shotgun Mikrofon, 8 Audioaufnahme-Modi, Kompakt & Leicht, Ideal für Kameras, Vlogs, Content Kreation, Musik, Streaming",
-      "category": "elektronik",
-      "price": 279.99,
-      "priceBefore": 400.0,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31X3F7kMPWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/74d7b43f76cfef76?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:29:54+02:00"
     }
   ]
 }
