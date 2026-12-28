@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:42:41.679102+00:00",
+  "updated_at": "2026-12-28T04:44:35.354728+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313121,
+      "name": "Rasierer Damen,3-In-1 Intimrasierer für Frauen,Gesichtshaarentferner,Damenrasierer Elektrisch Nass-Trockenrasierer Ipx7 Wasserdicht Trimmer Damen,für Bikinizone",
+      "category": "drogerie",
+      "price": 24.99,
+      "priceBefore": 37.09,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41uWQLfvgVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c740908a0d83a2f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:43:34+02:00"
+    },
     {
       "id": 183181,
       "name": "Philips DryCare Pro Haartrockner mit leistungsstarkem AC-Motor (Modell BHD274/00)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3a98c3472e8fe0b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:00:09+02:00"
-    },
-    {
-      "id": 313000,
-      "name": "FOREST MIU Native series 3.5g Abalone Color #09 Yamame",
-      "category": "sonstiges",
-      "price": 7.59,
-      "priceBefore": 56.79,
-      "discount": 87,
-      "image": "https://m.media-amazon.com/images/I/41DUB41TOeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/abd12e518ca59647?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:57:59+02:00"
     }
   ]
 }
