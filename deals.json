@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T02:10:39.645383+00:00",
+  "updated_at": "2026-12-28T02:12:30.746748+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 268515,
+      "name": "TXX LED Maske, Rot & Blau, 432 LED-Chips, 630/850/460 nm, 2×1000mAh | LED Gesichtsmaske, 5 Modi, Rotlicht Maske Gesicht, Magnetsteuerung, Timer 10/20/30 Min, Au",
+      "category": "drogerie",
+      "price": 57.99,
+      "priceBefore": 212.99,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/41gdAFUyfcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33a35be08dcd995f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:12:09+02:00"
+    },
+    {
+      "id": 313015,
+      "name": "Mishansha Damen Winterschuhe Rosa 42 EU | Warm Gefüttert,Rutschfest,Winterstiefel,Winter Trekking Wanderschuhe,Schneestiefel,Schneeschuhe",
+      "category": "mode",
+      "price": 41.55,
+      "priceBefore": 48.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41KuD66s8JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b15b579f3f99dd27?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:11:29+02:00"
+    },
     {
       "id": 313014,
       "name": "BOSS Te_Motors 10277382 01",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:33:09+02:00"
-    },
-    {
-      "id": 312896,
-      "name": "Superfit Baby Jungen Rush HELLGRÜN/ORANGE 7500",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 69.95,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/21mK6X8520L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b9da5583ca59957?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:31:44+02:00"
-    },
-    {
-      "id": 312895,
-      "name": "s.Oliver Textil Sneaker",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 49.99,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41vmFdkpDaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e062224fcb35e785?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:31:24+02:00"
     }
   ]
 }
