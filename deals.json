@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T03:18:24.691864+00:00",
+  "updated_at": "2026-12-28T03:20:38.933955+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313061,
+      "name": "Under Armour Mens Long-Sleeves Men's ColdGear® Armour Fitted Mock, Black, 1366066-001, 4XL",
+      "category": "sonstiges",
+      "price": 35.95,
+      "priceBefore": 55.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31EvE+qcaQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/56bf3ae5dd5472d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:20:34+02:00"
+    },
+    {
+      "id": 62743,
+      "name": "Junk Food Unisex Team Helmet NFL Hooded Sweatshirt, Athletic Heather, XL EU",
+      "category": "mode",
+      "price": 40.73,
+      "priceBefore": 61.7,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41rb+g7pmwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/af056d6c9fe66b7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:20:24+02:00"
+    },
     {
       "id": 123755,
       "name": "WeightWorld Antarktisches Krillöl Weichkapseln - 1200 mg pro Portion Liefert Omega 3, DHA, EPA, Astaxanthin, Cholin, Marine Phospholipide, 180 Softgels für 3 Mo",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e64fc2bc6e97496d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:02:19+02:00"
-    },
-    {
-      "id": 312941,
-      "name": "Paulmann LED Einbauleuchte Nova Plus 3er-Set 2700K Alu gedreht",
-      "category": "haushalt",
-      "price": 67.34,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41yKi5xrj0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5392fc09948d5ec1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:01:59+02:00"
-    },
-    {
-      "id": 312940,
-      "name": "JACK & JONES Jorchamberi Typo Sweat Hood Jnr",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 44.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31MoofPuZ8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9df4f79fb8656af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:01:24+02:00"
     }
   ]
 }
