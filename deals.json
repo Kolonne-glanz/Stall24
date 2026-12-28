@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:32:23.619581+00:00",
+  "updated_at": "2026-12-28T01:34:22.175931+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312974,
+      "name": "HUNTER Livingston Hundesofa | Strukturstoff, klassisches Design, Maße: 100 x 75 x 35 cm, Farbe: beige, Größe: L",
+      "category": "sonstiges",
+      "price": 159.0,
+      "priceBefore": 199.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41YWgDQZq6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa17e0bbc35dc804?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:33:19+02:00"
+    },
     {
       "id": 312973,
       "name": "Hazet 919-1 Schwenkbare Verlängerung, Innenvierkant 12,5 mm (1/2 Zoll) 45 mm Länge",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f14e2364af114302?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:06:09+02:00"
-    },
-    {
-      "id": 312854,
-      "name": "BOSS Kieran_Tenn_sdnyn 10280067 01",
-      "category": "mode",
-      "price": 50.0,
-      "priceBefore": 180.0,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/31CnfN24bEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14e36f4f33a5907f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:05:59+02:00"
     }
   ]
 }
