@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T00:38:24.474636+00:00",
+  "updated_at": "2026-12-28T00:42:22.775473+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312916,
+      "name": "EASTPAK Benchmark Federmäppchen, kompakt, mit Reißverschluss und großem Hauptfach, 6 x 20.5 x 7.5 cm, kariert, Blau",
+      "category": "mode",
+      "price": 5.0,
+      "priceBefore": 12.0,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31wmE5CEizL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d647aeef02ec949d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:41:54+02:00"
+    },
+    {
+      "id": 311896,
+      "name": "Sharkoon Skiller SGP50 Black XXL",
+      "category": "elektronik",
+      "price": 8.0,
+      "priceBefore": 23.0,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/21Zx44Ye+cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:41:44+02:00"
+    },
+    {
+      "id": 312759,
+      "name": "ESPRIT Damen Hose 032ee1b350, 690/Light Pink, 30W / 34L",
+      "category": "mode",
+      "price": 5.49,
+      "priceBefore": 24.59,
+      "discount": 78,
+      "image": "https://m.media-amazon.com/images/I/31xFsUNzY1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/67aabec046949306?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:41:34+02:00"
+    },
+    {
+      "id": 312540,
+      "name": "Procter & Gamble AZ 3D White Ultra White Dentifricio 3 Benefici in 1 75ml",
+      "category": "drogerie",
+      "price": 5.5,
+      "priceBefore": 20.48,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/51G8Fs9CWRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2fa8050f93516865?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:39:49+02:00"
+    },
+    {
+      "id": 312912,
+      "name": "GANT FOOTWEAR Herren YOUTRON Sneaker, beige, 44 EU",
+      "category": "mode",
+      "price": 53.0,
+      "priceBefore": 129.95,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/313Yd+V+2cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8cd81793f81b0e33?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:39:34+02:00"
+    },
+    {
+      "id": 312911,
+      "name": "Merrell Men's Tempo Sol Mid Wp Mountain 11 46",
+      "category": "mode",
+      "price": 50.0,
+      "priceBefore": 120.0,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41shJE8E2pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b3b95b3579993a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:39:04+02:00"
+    },
     {
       "id": 312910,
       "name": "bugatti Herren Schlupfstiefel, Männer Stiefel Kaltfutter,Winterschuhe,uebergangsstiefel,uebergangsschuhe,Cognac/Dark Brown (6361),42 EU/EU UK",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/db689adf1ed2dd60?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:32:44+02:00"
-    },
-    {
-      "id": 294008,
-      "name": "MAXSUN NVIDIA GeForce GT 710 2GB Silent Grafikkarte (Passiv 0dB Kühlung, Low Profile DVI, VGA, HDMI)",
-      "category": "elektronik",
-      "price": 73.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41+kiWJSuiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/20593fb703298c3c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:32:34+02:00"
-    },
-    {
-      "id": 124648,
-      "name": "Gritin Schlafmaske für Seitenschläfer Damen & Herren 3D Bequem Schlafbrille | Hautfreundlich Lichtblockierend, Ergonomische Augenmaske mit Verstellbar Gummiband",
-      "category": "drogerie",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31Q0-JN-V4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec9291dfef0ca43f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:32:29+02:00"
-    },
-    {
-      "id": 312794,
-      "name": "Rieker Herren 11359 Slipper Blau 40",
-      "category": "mode",
-      "price": 17.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31RlmjlBATL._SL500_.jpg",
-      "url": "https://s.pirat.deals/110b6813d193c41c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:26:19+02:00"
-    },
-    {
-      "id": 190261,
-      "name": "Kinderkraft XRIDER2 I-SIZE 40-150 cm, Kindersitz 0-36 kg, 0-12 Jahre, 5-Punkt-Gurte, 360 grad drehbar, Kinderautositz mit ISOFIX, FWF und RWF, verstärkte Kopfst",
-      "category": "baby",
-      "price": 99.0,
-      "priceBefore": 189.9,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/41USKJaecZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85e6836f1f39516b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:25:09+02:00"
-    },
-    {
-      "id": 287926,
-      "name": "SANMEIHO Profi Santoku Messer 18cm, Scharfes Küchenmesser | 5-Lagen-Edelstahl mit 10Cr15MoV Carbon-Kern, scharfe 12° Klinge, ergonomischer Pakkaholzgriff, Messe",
-      "category": "haushalt",
-      "price": 29.88,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41ckm-UNbbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10fab374f7f60448?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:24:59+02:00"
-    },
-    {
-      "id": 167539,
-      "name": "Samsung Galaxy Watch9 AI Smartwatch 40mm, Minimalistisches Design, Cream | Snapdragon Wear Elite, Bluetooth, 390 mAh Akku, Schlaf-/Gesundheits-Coach, 3 Jahre He",
-      "category": "elektronik",
-      "price": 245.83,
-      "priceBefore": 409.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31r+RkrvwCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/57532f2ec7ddd746?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:24:44+02:00"
     }
   ]
 }
