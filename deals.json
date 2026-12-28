@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T16:28:31.748394+00:00",
+  "updated_at": "2026-12-28T16:31:14.732237+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314876,
+      "name": "Matratzen Topper 160x200cm H3/H4, 7,5 cm Matratzentopper 160x200 mit Gel-Viscoschaum & Komfortschaum, 2-in-1 Härtegrad, 7-Zonen Topper für Boxspringbett, Schlaf",
+      "category": "haushalt",
+      "price": 101.63,
+      "priceBefore": 146.99,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41IT0fTpQQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dbcf496058287b47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:31:24+02:00"
+    },
+    {
+      "id": 314875,
+      "name": "10PCS Gesichtsmaske Weihnachten - Gesichtsmaske Frauen & Kinder - Tuchmasken Gesicht mit Hyaluron, Avocado, Arbutin, Süßorangen & Algen - Pflegende Adventskalen",
+      "category": "drogerie",
+      "price": 4.99,
+      "priceBefore": 9.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51aYVK2qztL._SL500_.jpg",
+      "url": "https://s.pirat.deals/04b5c467cfbac631?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:30:14+02:00"
+    },
+    {
+      "id": 314874,
+      "name": "TOM TAILOR Herren Lightweight Steppjacke mit Stehkragen",
+      "category": "mode",
+      "price": 37.63,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PigN7VWqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e53e3209c9327e4e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:28:44+02:00"
+    },
     {
       "id": 81459,
       "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d6e51745f4fb6732?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:36:49+02:00"
-    },
-    {
-      "id": 314624,
-      "name": "Meiwaltee 9PCS Inbuschlüssesatz, Extra langes Armkugel-Design,Metrische Größe 1.5-10MM,Cr-V Stahl, Farblich Gekennzeichnete Anti-Rutsch-Schlüssel Für Reparatur ",
-      "category": "werkzeug",
-      "price": 9.56,
-      "priceBefore": 27.23,
-      "discount": 65,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/413EAotWEGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/abcc558e3eb315d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:36:39+02:00"
-    },
-    {
-      "id": 314622,
-      "name": "Effcotuo Hülle für Oppo Find X10 Pro Max 5G Case mit 1 Schutzglas Panzerglas Schutzfolie, Klappbar Schutzhülle Leder Flip Case Kartenfach Ständer Handytasche Hü",
-      "category": "elektronik",
-      "price": 6.99,
-      "priceBefore": 11.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412AtySTgDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ba99f977a7e3f27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:36:09+02:00"
-    },
-    {
-      "id": 314623,
-      "name": "Odlo Active Warm Thermounterwäsche Damen – Kurzarmshirt mit Rundhals | Weiches Kurzarm-Funktionsshirt aus 100% recyceltem Polyester – wärmend und ideal als Base",
-      "category": "sonstiges",
-      "price": 32.99,
-      "priceBefore": 54.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Sd2yQQ3bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/984c664cb32cd76b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:36:09+02:00"
     }
   ]
 }
