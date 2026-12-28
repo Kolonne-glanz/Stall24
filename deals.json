@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:01:09.173039+00:00",
+  "updated_at": "2026-12-28T20:02:26.215660+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308240,
+      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
+      "category": "elektronik",
+      "price": 99.99,
+      "priceBefore": 299.99,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f4380d7ad9384fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:02:19+02:00"
+    },
+    {
+      "id": 8193,
+      "name": "More or Less | Mehr Oder Weniger Kartenspiel | Wie gut ist Ihr Urteilsvermögen? Spiel für Erwachsene, Famile & Kinder | 2+ Spieler | Familienspiel | Reisespiel ",
+      "category": "spielzeug",
+      "price": 10.0,
+      "priceBefore": 12.99,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41SzAw5G5-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/49277277176adae2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:02:19+02:00"
+    },
+    {
+      "id": 178565,
+      "name": "Kinderkraft XPEDITION2 Kindersitz I-SIZE 40-150cm, 360° drehbar, Grau",
+      "category": "baby",
+      "price": 107.5,
+      "priceBefore": 159.0,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hv9ZhdRXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30e14c3caa3923a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:01:44+02:00"
+    },
     {
       "id": 178878,
       "name": "BEDSURE Bettdecke Ohne Bezug 135x200 - Ganzjahresdecke Steppdecke 300gsm | Geschenke für Frauen, Waschbare, Weich & Wärmend, Hautfreundlich, Allergikerfreundlic",
@@ -2902,20 +2944,6 @@
       "updated": "2026-12-28T19:00:04+02:00"
     },
     {
-      "id": 308240,
-      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 299.99,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f4380d7ad9384fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:59:29+02:00"
-    },
-    {
       "id": 235996,
       "name": "TOMEEK Winterjacke Herren Winter Parka Warm Fleecejacke Winddicht Outdoorjacke Mantel Lang Gefüttert Steppjacke mit Abnehmbar Kapuze und Taschen Winterparka(Sch",
       "category": "mode",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/acc27d25d53702ed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:40:34+02:00"
-    },
-    {
-      "id": 305352,
-      "name": "OSRAM BATTERYjumpstart 1250A, Lithium Starthilfegerät 12V, Auto Batteriestarter mit Powerbank & USB, für Benzinmotoren bis 6L & Diesel bis 2,8L",
-      "category": "auto",
-      "price": 76.82,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41UrFK+KfUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70ee858357fe2fb3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:39:49+02:00"
-    },
-    {
-      "id": 201298,
-      "name": "Jil Sander Softly Eau de Toilette für Damen | Ein blumig-holziger Duft mit Magnolie, Jasmin, Sandelholz, Vanille und Moschus für ein sanftes, feminines Finish.",
-      "category": "drogerie",
-      "price": 27.5,
-      "priceBefore": 54.0,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31W3RQWQlYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c5cdc2b36830d349?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:39:09+02:00"
     }
   ]
 }
