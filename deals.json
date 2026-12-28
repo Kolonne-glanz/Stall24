@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T11:32:30.008047+00:00",
+  "updated_at": "2026-12-28T11:34:25.090611+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314121,
+      "name": "CHMMY Cruella de Vil Kostüm für Kinder Mädchen, Karneval Fasching Kostüm mit Rot Weiß Tutu, Feder Haarreif, Halskette, Handschuhe und Augenbinde, perfekt für Ka",
+      "category": "spielzeug",
+      "price": 10.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qSx29wgYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/64e3d6e880407cb1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:34:04+02:00"
+    },
+    {
+      "id": 314120,
+      "name": "ZWILLING Maniküre-Set 5-tlg, Nagelpflege-Set mit Nagelknipser, Classic | Umfassendes Pediküre- und Maniküre-Set im schwarzen Rindleder-Etui aus rostfreiem Edels",
+      "category": "drogerie",
+      "price": 65.0,
+      "priceBefore": 114.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31zqCWClRsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58a6dc52cd48e357?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:33:09+02:00"
+    },
+    {
+      "id": 314119,
+      "name": "Vibrationsplatte Testsieger 2026,Vibration Plate,Rüttelplatte Sport für Zuhause,Vibration Plate mit 180 Stufen und 5 Modi,150 kg Belastbar, mit Bluetooth, für G",
+      "category": "sonstiges",
+      "price": 69.99,
+      "priceBefore": 99.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41g5y+JJguL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2e08b94f27dd1d1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:33:04+02:00"
+    },
     {
       "id": 300013,
       "name": "Gutology Hydroxyapatit-Zahnpasta 120ml, fluoridfrei – aufhellend | Mikrobiomfreundlich • Für Erwachsene & Kinder geeignet • Wilde Minze",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ccfa037d6769a778?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:11:39+02:00"
-    },
-    {
-      "id": 313868,
-      "name": "Le Creuset Flamme Dorée Flache Kasserolle, 30 cm",
-      "category": "haushalt",
-      "price": 263.0,
-      "priceBefore": 439.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31rEH-ZvmGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32e493493547120d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:11:34+02:00"
-    },
-    {
-      "id": 307096,
-      "name": "BOSS Jersey Trousers",
-      "category": "mode",
-      "price": 31.19,
-      "priceBefore": 139.95,
-      "discount": 78,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31zdolWKhkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1084288c76c83f57?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:11:29+02:00"
-    },
-    {
-      "id": 313866,
-      "name": "Beck Jungen politie Niedrige Hausschuhe, Blau, 28 EU",
-      "category": "mode",
-      "price": 13.45,
-      "priceBefore": 26.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41y8uhmo4cS._SL500_.jpg",
-      "url": "https://s.pirat.deals/a386c3aea52d8fed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:11:24+02:00"
     }
   ]
 }
