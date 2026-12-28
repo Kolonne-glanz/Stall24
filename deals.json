@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T00:50:47.899030+00:00",
+  "updated_at": "2026-12-28T00:58:25.171072+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312935,
+      "name": "4 Befestigungssets Motorabdeckung 2.0 HDI, Clips Halter Bolzen Kit Kompatibel mit Citroën Berlingo C4 C5 Xsara Xantia Peugeot 206 306 307 406 607 806 Expert, Er",
+      "category": "werkzeug",
+      "price": 8.49,
+      "priceBefore": 52.43,
+      "discount": 84,
+      "image": "https://m.media-amazon.com/images/I/414HD4OjODL._SL500_.jpg",
+      "url": "https://s.pirat.deals/84f8c70cc4c92078?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:58:04+02:00"
+    },
+    {
+      "id": 312934,
+      "name": "Suplint Multivitamin für Männer – Vitamin Komplex hochdosiert – 180 Kapseln | Nahrungsergänzungsmittel Männer mit Zink, Selen & B12 – Vitamin A-Z mit D3 & Magne",
+      "category": "drogerie",
+      "price": 15.89,
+      "priceBefore": 21.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51JNHDENtLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/035dbbaf96fd2e10?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:56:44+02:00"
+    },
+    {
+      "id": 69647,
+      "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
+      "category": "drogerie",
+      "price": 29.99,
+      "priceBefore": 44.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41IWqsUke+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc00504c2e2b8b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:56:19+02:00"
+    },
+    {
+      "id": 2277,
+      "name": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9565, Titan | Bart Rasierer mit 52 Längen, Trimmer mit 180 Min. Akku, Wasserdicht, Inkl. 14 Barbe",
+      "category": "drogerie",
+      "price": 109.99,
+      "priceBefore": 199.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/41HnKYUmT2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/327bae8615973e43?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:55:59+02:00"
+    },
+    {
+      "id": 60810,
+      "name": "Braun Rasierer Herren Elektrisch Series 6, 62-G1200si, Grau | Kabelloser Elektrorasierer, Barttrimmer, 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. 1 Präzi",
+      "category": "drogerie",
+      "price": 89.99,
+      "priceBefore": 214.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41mQHdbV4SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/073e9fb74ffc8195?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:54:44+02:00"
+    },
     {
       "id": 312930,
       "name": "Klarstein Noir - Retro Dunstabzugshaube, Abzugshaube, Edelstahl, 60 cm, 352 m³/h Abluftleistung, drei Leistungsstufen, Abluftbetrieb, Umluftbetrieb möglich, mat",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/b35495c11a344cb9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:41:29+02:00"
-    },
-    {
-      "id": 312815,
-      "name": "TORRAS Guardian für iPhone 15 Pro Max Hülle [Upgraded Zertifizierte Militärschutz] [Samtweiche Haptik] Handyhülle iPhone 15 Pro Max Stoßfest Matte mit Abnehmbar",
-      "category": "elektronik",
-      "price": 13.71,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/417+KuGgV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4af88fe5abd99734?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:59+02:00"
-    },
-    {
-      "id": 312814,
-      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51nPdhRAnmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23515bbd2b58bf29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:49+02:00"
-    },
-    {
-      "id": 312813,
-      "name": "CRAFTYMELODY Kunstdrucke Zum Thema Psychische Gesundheit: „Es Ist Okay Nicht Okay Zu Sein“ – Wanddeko Street Art Kunstwerke Zur Sensibilisierung Für Psychische ",
-      "category": "haushalt",
-      "price": 4.79,
-      "priceBefore": 18.52,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/41cjohqDX5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efe4afac64be0d11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:44+02:00"
-    },
-    {
-      "id": 280480,
-      "name": "FIBRAVE3er-Set Weihnachts-Geschenkboxen mit Goldener Schleifen-Wasserdicht | hochwertig und elegant, geeignet für den Innen- und Außenbereich sowie als.",
-      "category": "haushalt",
-      "price": 9.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51N+RfpHnlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11fdf5ccf5e933b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:39+02:00"
-    },
-    {
-      "id": 308341,
-      "name": "Damen、Cami、Bodycon、Kleid、Casual、Basic、Solid、Spaghetti Strap、Maxikleid、TikTok Influencer (Khaki-1, L)",
-      "category": "mode",
-      "price": 5.41,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31FnLmYWkmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e1998e22bb748a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:29+02:00"
     }
   ]
 }
