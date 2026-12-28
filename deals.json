@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T01:58:28.488717+00:00",
+  "updated_at": "2026-12-28T02:00:57.691178+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 26,
+      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
+      "category": "werkzeug",
+      "price": 17.96,
+      "priceBefore": 22.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:00:49+02:00"
+    },
+    {
+      "id": 217524,
+      "name": "Axe 3-in-1 Duschgel & Shampoo Dark Temptation 250 ml | für ganztägige Frische, unwiderstehlichen Duft und eine angenehme Dusche dermatologisch getestet",
+      "category": "elektronik",
+      "price": 12.98,
+      "priceBefore": 19.9,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41GE4yr31JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a98c3472e8fe0b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:00:09+02:00"
+    },
     {
       "id": 313000,
       "name": "FOREST MIU Native series 3.5g Abalone Color #09 Yamame",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/b2041e8c98902898?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:21:19+02:00"
-    },
-    {
-      "id": 214963,
-      "name": "Calvin Klein Damen Cupsole Sneaker Low Top, Rot (Bordeaux/Bright White), 38",
-      "category": "mode",
-      "price": 28.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31RtBRzTXwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/247c3668db5ceb4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:20:49+02:00"
-    },
-    {
-      "id": 312881,
-      "name": "BOSS Te_Dye_ 10262477 01",
-      "category": "mode",
-      "price": 17.0,
-      "priceBefore": 69.95,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/31giz8-hBsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cab2e035e10e1540?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:20:14+02:00"
     }
   ]
 }
