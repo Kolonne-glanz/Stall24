@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T15:48:27.640124+00:00",
+  "updated_at": "2026-12-28T15:50:46.563296+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314800,
+      "name": "WEARXI Karneval Kostüm Herren, 20er Jahre Kostüm Herren, Mafia Gatsby",
+      "category": "spielzeug",
+      "price": 12.57,
+      "priceBefore": 19.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UdonMv+XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e265021757788f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:50:29+02:00"
+    },
+    {
+      "id": 312569,
+      "name": "adidas Unisex Kinder Essentials 3 Stripes Pants, Black/White, 4-5 Years",
+      "category": "sonstiges",
+      "price": 18.49,
+      "priceBefore": 30.0,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21fQXGSRzsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e63f6055081a0b7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:49:34+02:00"
+    },
+    {
+      "id": 63844,
+      "name": "Waterdrop Wasserfilter Ersatz für Siemens® EQ Series, EQ6 Plus, 4 Stück | Ersatz für EQ5, EQ6, EQ7, EQ9, EQ500, S700, Brita® Intenza® TZ70033A TZ70003 575491, B",
+      "category": "haushalt",
+      "price": 12.78,
+      "priceBefore": 19.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jEYLzJ6JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e0f13bf2b0a419c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:48:59+02:00"
+    },
+    {
+      "id": 314797,
+      "name": "PUMA PUMA BUZZ HEATHER Backpack, Unisex Mehrschichtige Rucksäcke, Medium Gray Heather, OSFA - 091350",
+      "category": "sonstiges",
+      "price": 18.3,
+      "priceBefore": 31.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PRGt9Kz1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1722a687915bcc12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:48:49+02:00"
+    },
     {
       "id": 224696,
       "name": "Fisher-Price Soothe ‘n Snuggle Otter, Pink | Plüsch-Babyspielzeug, Atmungsbewegung und Lichter, tragbares Geräuschgerät, für Neugeborene ab 0+ Monaten",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/b299648d37f9b1d4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:06:04+02:00"
-    },
-    {
-      "id": 162432,
-      "name": "LEGO Fortnite Vorratslieferung 77080 | Spielzeug ab 10 Jahren, Jungen & Mädchen, Minifiguren, Leviathan, Lebkuchenkanonier & mehr Zubehör, Geschenk, 314 Teile",
-      "category": "spielzeug",
-      "price": 25.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51npO6q-M3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f623eaf3e6543595?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:06:04+02:00"
-    },
-    {
-      "id": 269286,
-      "name": "KOSMOS Catan - Seefahrer, Erweiterung zu Catan - Das Spiel | Brettspiel für 3-4 Personen ab 10 Jahre, Familienspiel, nur spielbar mit Basisspiel",
-      "category": "spielzeug",
-      "price": 19.49,
-      "priceBefore": 36.99,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51xoDW8oFjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2727d82ffe7a0066?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:05:34+02:00"
-    },
-    {
-      "id": 314544,
-      "name": "Denash Fensterkamera, Blendfreie 2K-Überwachungskamera mit 2,4G 5G WiFi-Bewegungserkennung für die Sicherheit von Innenräumen",
-      "category": "werkzeug",
-      "price": 9.22,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41IoGzK6Y-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4838ac23181d5891?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:05:34+02:00"
-    },
-    {
-      "id": 314542,
-      "name": "NAME IT Nmfhaile Skirt",
-      "category": "mode",
-      "price": 4.5,
-      "priceBefore": 6.93,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GDgXlejxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83411be82da3fc09?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:05:29+02:00"
     }
   ]
 }
