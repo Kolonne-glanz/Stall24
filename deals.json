@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T14:48:26.312703+00:00",
+  "updated_at": "2026-12-28T14:50:38.717843+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314649,
+      "name": "Weihnachtsteppich 3D Rutschfest Weihnachtsdruck Teppich Wohnzimmer Boden Küche Badezimmer Teppich Weihnachtsmann & Reh Weihnachtsbaum Schneemann",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 17.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51PP6zPH0sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81ef24d9082c89ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:50:29+02:00"
+    },
+    {
+      "id": 205515,
+      "name": "Belkin BoostCharge 30-W-Kfz-Schnellladegerät, Zigarettenanzünder USB, kompaktes Modell mit USB-C-Power Delivery-Anschluss, kompatibel mit iPhone 17,16, Galaxy S",
+      "category": "elektronik",
+      "price": 10.99,
+      "priceBefore": 24.99,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21VQbX3AyPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48c4acd061652c78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:50:19+02:00"
+    },
+    {
+      "id": 314647,
+      "name": "As Fairy Still-BHS zum Stillen Kabelloser Nahtloser Schwangerschafts-BH | Komfort Stillen Schlaf Bralette für Frauen，Ohne Bügel Still BH für Damen, Praktischer ",
+      "category": "mode",
+      "price": 19.95,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41G04hV7flL._SL500_.jpg",
+      "url": "https://s.pirat.deals/631d67ab096cbb42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:49:44+02:00"
+    },
+    {
+      "id": 255186,
+      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
+      "category": "elektronik",
+      "price": 54.99,
+      "priceBefore": 159.98,
+      "discount": 66,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21qrdbuIVlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce1aed552b8ab34e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:48:54+02:00"
+    },
+    {
+      "id": 301857,
+      "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Sea Glass Aura | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
+      "category": "sonstiges",
+      "price": 27.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31EuoteGlgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f4d637be270a621?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:48:39+02:00"
+    },
     {
       "id": 314644,
       "name": "Yakuza Kiwami 3 & Dark Ties (Switch 2)",
@@ -590,20 +660,6 @@
       "url": "https://s.pirat.deals/d9974c0da66ec667?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:30:04+02:00"
-    },
-    {
-      "id": 234734,
-      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 159.98,
-      "discount": 66,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/219xlUHJmDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6a7e6cc788194ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:29:29+02:00"
     },
     {
       "id": 314601,
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/5a8fd3992eeea0d8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:21:34+02:00"
-    },
-    {
-      "id": 314391,
-      "name": "KROSER Handgepäck Koffer 55x40x20 - Leicht, Hartschale, Reisekoffer Trolley mit 4 Rädern & Integriertes TSA-Schloss, Robuster Trolley-Koffer mit USB-Anschluss, ",
-      "category": "mode",
-      "price": 46.19,
-      "priceBefore": 76.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31e+2FVqLJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b57952bb9ee9a1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:21:14+02:00"
-    },
-    {
-      "id": 314390,
-      "name": "Hundebürste Unterwolle mit Breiten Edelstahlzinken für Kurz- und Langhaar | Tierhaarbürste mit Ergonomischem Griff, für Katzen, Pferde und Kaninchen, ideal zur ",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 14.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41z5-zJeuGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c685e878d953fbf7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:20:19+02:00"
-    },
-    {
-      "id": 314388,
-      "name": "BOSS SW_Hoodie 10280170 01",
-      "category": "mode",
-      "price": 49.78,
-      "priceBefore": 139.95,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c730cd933e53ed2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:18:59+02:00"
-    },
-    {
-      "id": 222590,
-      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
-      "category": "drogerie",
-      "price": 9.84,
-      "priceBefore": 17.01,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:18:54+02:00"
     }
   ]
 }
