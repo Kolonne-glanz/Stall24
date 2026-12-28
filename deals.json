@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-28T09:02:23.416319+00:00",
+  "updated_at": "2026-12-28T09:04:22.179033+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313681,
+      "name": "MERACH Q1S Rudergerät für Zuhause, 16 Stufen, leise & gleichmäßig | 158 kg Tragkraft, Doppelschienen-Design, unter 20 dB leise, App-Verbindung, Aufbau in ca. 30",
+      "category": "sonstiges",
+      "price": 369.99,
+      "priceBefore": 569.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41wj2Vxl9AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a9881515681d2f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:54+02:00"
+    },
+    {
+      "id": 313680,
+      "name": "Calvin Klein Low Rise Trunk",
+      "category": "mode",
+      "price": 21.67,
+      "priceBefore": 57.5,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/416rg7wdErL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1670ff94ec22c91b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:44+02:00"
+    },
+    {
+      "id": 313679,
+      "name": "KAISER plastic® Akustikpaneele | Farbe: Eiche | Wandpaneele in verschiedenen Formaten | Deko Wohnzimmer | Wanddeko in Holz | Akustik Paneele Wand | Lamellenwand",
+      "category": "werkzeug",
+      "price": 94.05,
+      "priceBefore": 189.95,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41opU5EbCCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36416d2e487821d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:14+02:00"
+    },
+    {
+      "id": 258965,
+      "name": "MERACH S29 Heimtrainer Fahrrad - 10kg Schwungrad, extra leise, sanfter Lauf | 16 Stufen Magnetwiderstand, MERACH App, Bluetooth, Kinomap & Zwift kompatibel, 159",
+      "category": "sonstiges",
+      "price": 309.99,
+      "priceBefore": 459.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/5192w4T+4jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c18c7ea5e5526884?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:09+02:00"
+    },
+    {
+      "id": 313677,
+      "name": "APART Fashion langes Paillettenkleid",
+      "category": "mode",
+      "price": 37.99,
+      "priceBefore": 175.0,
+      "discount": 78,
+      "image": "https://m.media-amazon.com/images/I/21Wjkghgp5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d4b33c70017c200d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:04+02:00"
+    },
+    {
+      "id": 3646,
+      "name": "RENPHO Körperfettwaage mit Handsensoren, 8 Elektroden, 180 kg/400 lbs | Personenwaage mit körperfett, Smart Waage mit App für Körperfett, Muskelmasse, BMI, Präz",
+      "category": "drogerie",
+      "price": 89.99,
+      "priceBefore": 119.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41oR1r9Fi2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/97a7044aa3ba37fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:03:04+02:00"
+    },
+    {
+      "id": 313675,
+      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Grün (Blue Nights W White Wb/Ashes of Ro), XS",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 24.85,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/31L7KuvFPiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ab9434c1a8e7154?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:54+02:00"
+    },
+    {
+      "id": 313674,
+      "name": "VERO MODA Female Hemd VMLINN Hemd | Shirt",
+      "category": "mode",
+      "price": 13.05,
+      "priceBefore": 49.99,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/31kXtIeCcSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5eb975a1cd125b74?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:02:34+02:00"
+    },
     {
       "id": 292425,
       "name": "Severin Elektro-Grill für Balkon mit Standfuß, Grillplatte und Haube, 2000W | Standgrill für draußen, Kugelgrill, schnelles Aufheizen, Electric Grill, Camping-G",
@@ -1334,102 +1430,6 @@
       "url": "https://s.pirat.deals/15a8f472aabf6305?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:31:49+02:00"
-    },
-    {
-      "id": 5978,
-      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
-      "category": "haushalt",
-      "price": 104.99,
-      "priceBefore": 149.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:44+02:00"
-    },
-    {
-      "id": 312334,
-      "name": "adidas Damen Essentials Linear Cotton Shirt, medium Grey Heather/Black, M",
-      "category": "sonstiges",
-      "price": 12.51,
-      "priceBefore": 20.0,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31ivHpIIkyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f704bd2ca02fae1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:39+02:00"
-    },
-    {
-      "id": 308936,
-      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
-      "category": "mode",
-      "price": 27.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XvXrGp7hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcd3ebe2b02eec68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:14+02:00"
-    },
-    {
-      "id": 172791,
-      "name": "Hasbro Klassisches Tabu Spiel, Partyspiel, Wörterspiel für Erwachsene und Teenager, Ratespiel für 4 und mehr Spieler, ab 13 Jahren, Deutsche Version",
-      "category": "spielzeug",
-      "price": 22.49,
-      "priceBefore": 34.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/512tdS4zcPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f9c7a7c1a41c9a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:59+02:00"
-    },
-    {
-      "id": 281698,
-      "name": "Drsaec Kopfhörer Kabellos Bluetooth 5.4 Kopfhörer 6D Mini in Ear Ohrhörer | 48 EQ APP & AI, 56Std Kabellose Kopfhörer mit 4 ENC Mic, Noise Cancelling Ear Buds, ",
-      "category": "elektronik",
-      "price": 21.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41t6yqfu2DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e4dc58bf020d9a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:54+02:00"
-    },
-    {
-      "id": 313556,
-      "name": "AUKURA Hartschalenkoffer für Reisen und Aufbewahrung, Aufbewahrungsbox für Uhren zur Präsentation und Organisation (gepolsterte 18 Fächer)",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41OHmFescWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a89d08fc4651bd88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:49+02:00"
-    },
-    {
-      "id": 313555,
-      "name": "Arozzi Vernazza Gaming Stuhl Soft Fabric Hellgrau | Ergonomisch, höhenverstellbar, geräumiger Sitz, Stützkissen, schwedisches Design, Heimbüro",
-      "category": "haushalt",
-      "price": 259.0,
-      "priceBefore": 399.0,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31E9deFhYvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7639980770dfc10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:24+02:00"
-    },
-    {
-      "id": 313554,
-      "name": "Klarstein MultiChef 5 Induktions- und Gaskochfeld 9,8 kW, 5 Kochzonen mit Wok-Brenner, 2 Induktionsfelder, FlexZone, Schieberegler, Timer, Stop&Go, Schwarz",
-      "category": "haushalt",
-      "price": 317.58,
-      "priceBefore": 413.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/316epRz+6iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1fdd2bf7c671cc40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:24+02:00"
     }
   ]
 }
