@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:54:24.091502+00:00",
+  "updated_at": "2026-12-28T07:56:24.486898+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 300833,
+      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
+      "category": "elektronik",
+      "price": 8.39,
+      "priceBefore": 13.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:55:44+02:00"
+    },
+    {
+      "id": 313454,
+      "name": "Naturehike 2er Campingstuhl Tragbarer Faltstuhl 200kg Campingsessel Klappstuhl Gepolstert mit Getränkehaltern Angelstuhl Picknic Garten Outdoor Strand(Grün)",
+      "category": "sonstiges",
+      "price": 71.99,
+      "priceBefore": 89.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41Q7Y1zQdjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ae49cb2c7457a54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:55:44+02:00"
+    },
+    {
+      "id": 237392,
+      "name": "Mattel Games UNO-Kartenspiel, mit 112 Karten in hochwertiger Metallbox, exklusive Sammlerdose, Gesellschaftsspiel, Spielzeug ab 7 Jahren, HGB63",
+      "category": "spielzeug",
+      "price": 8.89,
+      "priceBefore": 14.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/51na6SOdZaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdbf137dc2046f78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:54:49+02:00"
+    },
+    {
+      "id": 313451,
+      "name": "Klarstein MultiChef 4 Gas Elektro Kochfeld - 2 Gas- & 2 Elektro-Zonen, 6300 W, Edelstahl, Automatische Zündung & Abschaltung, Lpg & Erdgas Kompatibel, Gusseisen",
+      "category": "haushalt",
+      "price": 135.0,
+      "priceBefore": 175.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41gMmqw2HjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3d66fd3a0a5a9e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:54:29+02:00"
+    },
     {
       "id": 313449,
       "name": "GASLAND GH30BF 30 cm Glas-Gaskochfeld, 2 Flammen Einbau Gaskochfeld, 5200 W, Butan Gas Kochfeld mit Wok Brenner, Kompatibel mit Erdgas und Flüssiggas",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:12:04+02:00"
-    },
-    {
-      "id": 313334,
-      "name": "Jabra Evolve2 Buds (20797-999-999) True Wireless In-Ear Bluetooth ANC 4 Mic MultiSensor Schwarz",
-      "category": "elektronik",
-      "price": 129.0,
-      "priceBefore": 308.2,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31T9p4dwvEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f40704333ef54c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:11:29+02:00"
-    },
-    {
-      "id": 70674,
-      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 44.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:11:24+02:00"
-    },
-    {
-      "id": 313333,
-      "name": "adidas Herren Runfalcon 5 Running Shoes, Grey Six/Core Black/Cloud White, 39 1/3 EU",
-      "category": "mode",
-      "price": 26.13,
-      "priceBefore": 60.0,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/21So6C9QubL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f23fb05b8bc2dfe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:11:24+02:00"
-    },
-    {
-      "id": 299502,
-      "name": "adidas Herren Trunk (6er Pack) - Active Micro Tech | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 27.0,
-      "priceBefore": 35.72,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/318yrhpyTlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf238f5e6e0ca7d3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:10:59+02:00"
     }
   ]
 }
