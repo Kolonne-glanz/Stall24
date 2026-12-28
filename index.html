@@ -464,13 +464,40 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .deals-controls select {
       padding: 9px 10px;
       font-size: 0.82rem;
       font-weight: 600;
+      border-radius: 10px;
+    }
+
+    .alert-threshold-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .alert-threshold-row label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .alert-threshold-row select {
+      width: auto;
+      min-width: 112px;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
       border-radius: 10px;
     }
 
@@ -885,6 +912,19 @@
           <option value="70">ab 70% Rabatt</option>
         </select>
       </div>
+      <div class="alert-threshold-row">
+        <label for="minDiscountSelect">Alarm-Schwelle</label>
+        <select id="minDiscountSelect" onchange="changeMinDiscount(this.value)" aria-label="Alarm ab Rabatt">
+          <option value="60">ab 60%</option>
+          <option value="65">ab 65%</option>
+          <option value="70">ab 70%</option>
+          <option value="75" selected>ab 75%</option>
+          <option value="80">ab 80%</option>
+          <option value="85">ab 85%</option>
+          <option value="90">ab 90%</option>
+          <option value="95">ab 95%</option>
+        </select>
+      </div>
       <div id="liveDealsList"></div>
       <button type="button" id="loadMoreDealsBtn" class="btn-load-more" hidden></button>
     </section>
@@ -922,11 +962,13 @@
       dealsUpdated: document.getElementById("dealsUpdated"),
       dealSort: document.getElementById("dealSort"),
       dealMinDiscount: document.getElementById("dealMinDiscount"),
+      minDiscountSelect: document.getElementById("minDiscountSelect"),
       loadMoreDealsBtn: document.getElementById("loadMoreDealsBtn"),
       newDealsBanner: document.getElementById("newDealsBanner")
     };
 
     const STORAGE_PREFIX = "stall24_";
+    const MIN_DISCOUNT_KEY = STORAGE_PREFIX + "min_discount";
     const AFFILIATE_TAG = "stall24-21";
     const DEALS_DEPARTMENT_IDS = {
       computers: "340844031"
@@ -985,6 +1027,33 @@
 
     updateAlertsBtn();
 
+    function getSavedMinDiscount() {
+      const parsed = parseInt(localStorage.getItem(MIN_DISCOUNT_KEY) || "75", 10);
+      if (Number.isNaN(parsed)) return 75;
+      return Math.min(95, Math.max(60, parsed));
+    }
+
+    function updateMinDiscountUI() {
+      const select = els.minDiscountSelect || document.getElementById("minDiscountSelect");
+      if (!select) return;
+      const val = String(getSavedMinDiscount());
+      select.value = val;
+    }
+
+    function changeMinDiscount(value) {
+      const parsed = parseInt(value, 10);
+      const percent = Number.isNaN(parsed) ? 75 : Math.min(95, Math.max(60, parsed));
+      localStorage.setItem(MIN_DISCOUNT_KEY, String(percent));
+      updateMinDiscountUI();
+      showToast(`Alarm ab ${percent}% Rabatt`);
+
+      if (window.AndroidBridge && typeof window.AndroidBridge.setMinDiscount === "function") {
+        window.AndroidBridge.setMinDiscount(percent);
+      }
+    }
+
+    updateMinDiscountUI();
+
     function updateSliderUI() {
       let minV = parseInt(els.minDiscount.value, 10);
       let maxV = parseInt(els.maxDiscount.value, 10);
@@ -1041,6 +1110,7 @@
         else el.value = saved;
       });
       updateSliderUI();
+      updateMinDiscountUI();
     }
 
     fieldIds.forEach(id => {
@@ -1497,11 +1567,12 @@
     window.addEventListener("online", loadLiveDeals);
   </script>
 
-  <!-- STALL24 Live-Alert (>= 75%) -->
+  <!-- STALL24 Live-Alert (60% - 95% per App-Schwelle) -->
   <script>
     (function () {
       const NTFY_TOPIC = "stall24-deals-75-de-x9k4m2p7";
       const SEEN_KEY = "stall24_last_alert_id";
+      const MIN_DISCOUNT_KEY = "stall24_min_discount";
       const ICON_URL = "https://kolonne-glanz.github.io/Stall24/logo.png";
       const btn = document.getElementById("stall24-alert-btn");
 
@@ -1509,21 +1580,35 @@
       let eventSource = null;
       let reconnectTimer = null;
 
+      function getMinDiscount() {
+        const parsed = parseInt(localStorage.getItem(MIN_DISCOUNT_KEY) || "75", 10);
+        if (Number.isNaN(parsed)) return 75;
+        return Math.min(95, Math.max(60, parsed));
+      }
+
+      function extractDiscountPercent(title, message) {
+        const match = /(\d{1,2})\s*%/.exec(`${title || ""} ${message || ""}`);
+        if (!match) return null;
+        const val = parseInt(match[1], 10);
+        return Number.isNaN(val) ? null : val;
+      }
+
       function updateButton() {
         if (!btn) return;
+        const minDisc = getMinDiscount();
         if (!("Notification" in window)) {
           btn.textContent = "Push nicht unterstützt";
           btn.style.background = "#64748b";
           return;
         }
         if (Notification.permission === "granted") {
-          btn.textContent = "🔔 75%-Alarm aktiv";
+          btn.textContent = `🔔 ${minDisc}%-Alarm aktiv`;
           btn.style.background = "#16a34a";
         } else if (Notification.permission === "denied") {
           btn.textContent = "🔕 Push blockiert";
           btn.style.background = "#64748b";
         } else {
-          btn.textContent = "🔔 75%-Alarm aktivieren";
+          btn.textContent = `🔔 ${minDisc}%-Alarm aktivieren`;
           btn.style.background = "#ea580c";
         }
       }
@@ -1579,9 +1664,21 @@
           return;
         }
 
-        const title = data.title || "STALL24: Top-Deal!";
+        const rawTitle = (data.title || "").trim();
         const body = data.message || "Neues Schnäppchen gefunden.";
         const clickUrl = data.click || window.location.href;
+
+        const discount = extractDiscountPercent(rawTitle, body);
+        const minDiscount = getMinDiscount();
+        if (discount !== null && discount < minDiscount) {
+          if (typeof loadLiveDeals === "function") loadLiveDeals();
+          return;
+        }
+
+        let title = rawTitle;
+        if (!title || /^neuer\s+75%\s+deal$/i.test(title)) {
+          title = discount !== null ? `STALL24: Neuer ${discount}% Deal!` : "STALL24: Top-Deal!";
+        }
 
         void playAlertSound();
 
