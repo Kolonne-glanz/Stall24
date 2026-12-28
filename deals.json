@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T07:48:22.144762+00:00",
+  "updated_at": "2026-12-28T07:50:50.553351+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313433,
+      "name": "idea-station Körbchen aus Plastik - 6 Stück - 2 Liter - pastell | BPA-frei + Stapelbar + Rattan-Optik - 6er Aufbewahrungskorb Set aus Kunststoff - Organizer Kör",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 11.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/414fSCzxfHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00199fe72a17079b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:49:14+02:00"
+    },
+    {
+      "id": 286619,
+      "name": "LORENZ | ErdnußLocken Jumbos | 11 x 150 g | vegan",
+      "category": "lebensmittel",
+      "price": 10.89,
+      "priceBefore": 25.19,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/51crAFMUhiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf0b554ea69f7816?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:48:49+02:00"
+    },
     {
       "id": 144854,
       "name": "VACTechPro Akku Staubsauger kabellos F02 mit 35KPa Saugkraft | Kabelloser Staubsauger mit abnehmbarem Akku,bis zu 35min Laufzeit,6 in 1 Akkustaubsauger Tierhaar",
@@ -1406,30 +1430,6 @@
       "url": "https://s.pirat.deals/1c3a4e8f92f068f0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:01:39+02:00"
-    },
-    {
-      "id": 205261,
-      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
-      "category": "spielzeug",
-      "price": 10.0,
-      "priceBefore": 31.48,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:01:34+02:00"
-    },
-    {
-      "id": 313312,
-      "name": "Wimpern Lashes Wimpern Extensions, FADLASH Gemischte 8-16mm 100D+200D für natürlichen zu Hause mit Wimpernkleber Dauerhaft, Wimpern Pinzette und Wimpern Remover",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 17.99,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/51R2bwk1kzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d02fdc540efb0df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:00:14+02:00"
     }
   ]
 }
