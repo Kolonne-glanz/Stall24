@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T07:44:23.506440+00:00",
+  "updated_at": "2026-12-28T07:46:24.528120+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 93,
+      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:45:49+02:00"
+    },
+    {
+      "id": 313425,
+      "name": "ONLY Onlkenzie L/S Dnm Jacket Akm Noos | Langarm, Casual, Bei max. 30 grad waschen",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/412c7SpkJYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7daf4e66ce29f648?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:45:09+02:00"
+    },
+    {
+      "id": 313424,
+      "name": "DIY Wimpernverlängerungsset Einzellaschen Clusters mit Eyeliner Braun Wimpernkleber und Versiegelung, Clusters Wimpernkleberentferner und Wimpernpinzette (40D-0",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51hyaWLVtEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/097ce0e875d03fa5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:44:49+02:00"
+    },
     {
       "id": 313423,
       "name": "Landora Kinder Badebekleidung, langärmliger Einteiler mit UV-Schutz 50+ und Oeko-Tex 100 Zertifizierung violett; Größe 74/80",
@@ -1394,42 +1430,6 @@
       "url": "https://s.pirat.deals/01ac153bbff6e93c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:57:04+02:00"
-    },
-    {
-      "id": 313306,
-      "name": "Gant Herren Reg Archive Shield Emb T-Shirt T Shirt, Schwarz, XL EU",
-      "category": "mode",
-      "price": 22.55,
-      "priceBefore": 50.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/317QwqnXo+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/81b9f3fe2f36b3b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:56:24+02:00"
-    },
-    {
-      "id": 306975,
-      "name": "HUGO BLUE2_Naolo",
-      "category": "mode",
-      "price": 13.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/21JiD0GXPFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/957b05e030c22a3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:56:24+02:00"
-    },
-    {
-      "id": 313304,
-      "name": "BRIO World Einsturzbrücke - Spielzeug ab 3 Jahre | BRIO Holzeisenbahn-Zubehör, Kleinkindspielzeug, Geschenk für Jungen und Mädchen",
-      "category": "spielzeug",
-      "price": 27.88,
-      "priceBefore": 35.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41Sc6wN9egL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b36cc41c09ce752?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:54:14+02:00"
     }
   ]
 }
