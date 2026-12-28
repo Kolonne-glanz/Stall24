@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:06:26.902306+00:00",
+  "updated_at": "2026-12-28T20:08:27.401278+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 273361,
+      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
+      "category": "elektronik",
+      "price": 88.99,
+      "priceBefore": 129.0,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:08:19+02:00"
+    },
+    {
+      "id": 315272,
+      "name": "PLUSHCEWT 2er‑Set Weihnachten‑Kissenbezüge, 45×45 cm Zierkissenbezüge(C) | 2er-Set, 45×45 cm, Weihnachtsmotiv, Dekorativ",
+      "category": "haushalt",
+      "price": 2.6,
+      "priceBefore": 4.79,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51LRF+aPpML._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8e2e50d49cc0896?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:06:59+02:00"
+    },
+    {
+      "id": 286619,
+      "name": "LORENZ | ErdnußLocken Jumbos | 11 x 150 g | vegan",
+      "category": "lebensmittel",
+      "price": 10.89,
+      "priceBefore": 25.19,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51crAFMUhiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf0b554ea69f7816?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:06:54+02:00"
+    },
     {
       "id": 315270,
       "name": "7er Zinngießen mit Zinn Gießen wie Bleigießen Bleigießen mit & Löffel & Orakelheft mit Deutungen - Gesellschaftsspiele & Partyspiele 2027 Feuerwerk Silvester Ne",
@@ -2188,20 +2230,6 @@
       "updated": "2026-12-28T19:37:34+02:00"
     },
     {
-      "id": 273361,
-      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
-      "category": "elektronik",
-      "price": 88.99,
-      "priceBefore": 129.0,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:36:49+02:00"
-    },
-    {
       "id": 315112,
       "name": "adidas Unisex Baby Adilette Estrap 2.0 Infants Sandal, Bliss Pink/Ftwr White/Bliss Pink, 21 EU",
       "category": "mode",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/355e9d9f83e90318?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:45:09+02:00"
-    },
-    {
-      "id": 307375,
-      "name": "HUAWEI Watch D2 Smartwatch, 1,82\" AMOLED-Display, Schwarz | Ambulante Blutdruckmessung, EKG, smarte Lifestyle-Funktionen, Gesundheits-Community, für iOS & Andro",
-      "category": "elektronik",
-      "price": 209.86,
-      "priceBefore": 399.0,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41gAdLWLKaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9379adbbbecc0bea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:04+02:00"
-    },
-    {
-      "id": 202916,
-      "name": "FINTIE Tastatur Hülle für iPad 10.2 Zoll (9/8/7 Generation, 2021/2020/2019) | Schutzhülle mit TPU Rückschale, Pencil Halter und magnetisch Abnehmbarer Tastatur ",
-      "category": "elektronik",
-      "price": 21.65,
-      "priceBefore": 39.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41d8DzmuY3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f58f1471e72343fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:04+02:00"
     }
   ]
 }
