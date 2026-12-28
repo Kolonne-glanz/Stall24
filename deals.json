@@ -1,8 +1,128 @@
 {
-  "updated_at": "2026-12-28T10:08:22.669640+00:00",
+  "updated_at": "2026-12-28T10:10:41.648277+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313862,
+      "name": "Leversic Langarmshirt Damen V-Ausschnitt mit Knopfleiste Oberteil | Henley Basic Bequem Hautfreundlich Oberteil Modisches Vielseitiges Oberteil für den Alltag P",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 19.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41eLmzJn4kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d1a57c87862f89d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:10:39+02:00"
+    },
+    {
+      "id": 268135,
+      "name": "Sonos Era 100 | Smart Speaker mit WLAN, Bluetooth, kompatibel mit Amazon Alexa - Weiß",
+      "category": "elektronik",
+      "price": 169.0,
+      "priceBefore": 229.0,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/21e1g60MthL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07ef90f7f5090907?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:10:19+02:00"
+    },
+    {
+      "id": 313860,
+      "name": "Amazon Kids Tablet 8 (neueste Gen.), ab 6 Jahren, Barbie Club 59 | 8,7-Zoll-HD-Display, Schlanke Hülle, Akku für den ganzen Tag, 1 Jahr Kids+ mit Videos, Apps, ",
+      "category": "medien",
+      "price": 129.99,
+      "priceBefore": 229.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31BZqy4y2FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8560d919f18c07c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:59+02:00"
+    },
+    {
+      "id": 303972,
+      "name": "Belkin BoostCharge 3-in-1 Verstellbare Induktive Ladestation Qi2, 15W | Faltbar, Qi2-zertifiziert, MagSafe Kompatibles Ladegerät für iPhone, Apple Watch, AirPod",
+      "category": "elektronik",
+      "price": 47.0,
+      "priceBefore": 59.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31ZleGi3lhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29fcce5275f1f5f7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:49+02:00"
+    },
+    {
+      "id": 313859,
+      "name": "Rainbow High Rainbow Shimmers with Slime - Bella, Pink - 28 cm Modepuppe mit 1 Schleim-Set und 1 Llama-Haustier, Geeignet für Kinder ab 4 Jahren, 9.245 inch",
+      "category": "spielzeug",
+      "price": 17.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41k3D2D3r7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a726a11a5b01c29b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:49+02:00"
+    },
+    {
+      "id": 313857,
+      "name": "Calvin Klein Herren Casual Rollschnalle 40 mm LV04D7098G Gürtel, Braun (CK Kastanienbraun/Antiksilber), 105",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 49.9,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/41WqqY+tG5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc5d1e3d95406071?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:09+02:00"
+    },
+    {
+      "id": 313855,
+      "name": "VAUDE Manukau III Parka, wasserdicht – Agave – Gr. 42 | Wasserdichte, winddichte urbane Jacke für Damen mit Primalof Wattierung – mit 2-Wege-Reißverschluss und",
+      "category": "sonstiges",
+      "price": 174.98,
+      "priceBefore": 350.0,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31X77agYhrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aae59b15b2188980?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:04+02:00"
+    },
+    {
+      "id": 79347,
+      "name": "UGREEN FineTrack Mini Duo 2 Tracker kompatibel mit iOS & Android, 4 Pack | GPS Tracker mit 110dB Signalton, Leuchtendes Design, IP68, Schlüsselfinder für Koffer",
+      "category": "elektronik",
+      "price": 27.97,
+      "priceBefore": 42.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31GJcMO2eJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e85987359c52aa83?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:09:04+02:00"
+    },
+    {
+      "id": 313854,
+      "name": "BOSS Women C_Ever 10273638 01 ORANGE L",
+      "category": "mode",
+      "price": 33.78,
+      "priceBefore": 66.8,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/311bR3LRgdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ff9c2a962ee0884c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:08:29+02:00"
+    },
+    {
+      "id": 54584,
+      "name": "Anker Nano 65W USB C Ladegerät, 3-Port PPS Schnellladegerät, iPad Ladegerät | Netzteil USB C, Schnellladen für MacBook Pro, Dell XPS, iPhone 18/17/16/15 Serie, ",
+      "category": "elektronik",
+      "price": 29.0,
+      "priceBefore": 45.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31kIe9pLXVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c36bd1871ea2afd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:08:29+02:00"
+    },
     {
       "id": 313852,
       "name": "BOSS C_Forleans 10278543 01",
@@ -2752,18 +2872,6 @@
       "updated": "2026-12-28T09:49:14+02:00"
     },
     {
-      "id": 79347,
-      "name": "UGREEN FineTrack Mini Duo 2 Tracker kompatibel mit iOS & Android, 4 Pack | GPS Tracker mit 110dB Signalton, Leuchtendes Design, IP68, Schlüsselfinder für Koffer",
-      "category": "elektronik",
-      "price": 27.97,
-      "priceBefore": 42.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31GJcMO2eJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e85987359c52aa83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:48:59+02:00"
-    },
-    {
       "id": 313616,
       "name": "Gant Damen Stretch Cotton Cable Cardigan Strickjacke, Evening Blue, L EU",
       "category": "mode",
@@ -2894,114 +3002,6 @@
       "url": "https://s.pirat.deals/d394a43fcae4034e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:45:14+02:00"
-    },
-    {
-      "id": 285,
-      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 319.0,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:44:19+02:00"
-    },
-    {
-      "id": 313604,
-      "name": "Sodastream FRESH Wassersprudler Starter Set, 2x CO2-Zylinder & 1-L-Flasche | Sprudelwasser-Maschine mit 2x 60L Quick-Connect CO2-Zylindern und 1L FRESH Kunststo",
-      "category": "haushalt",
-      "price": 65.51,
-      "priceBefore": 99.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41o5+agVJ0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d02467062523e80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:43:49+02:00"
-    },
-    {
-      "id": 313603,
-      "name": "Leader Accessories Garderobe Stauraum - 176x30x84cm Hellgraue Holzmaserung | Metall Garderobenständer mit Schuhablage und Sitzbank Standgarderobe für Jacken Män",
-      "category": "haushalt",
-      "price": 24.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31jnZB6iwjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/21e9dfe075d0f8e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:43:34+02:00"
-    },
-    {
-      "id": 300657,
-      "name": "Ninja BlendBoss Mixer mit tragbarem Becher, Sand DB351EUSD1 | Mixgerät mit abnehmbarem Reisebecher, 3 voreingestellte Auto-Modi",
-      "category": "haushalt",
-      "price": 89.9,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/31lHYwQi+UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a418b7b7ada94636?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:54+02:00"
-    },
-    {
-      "id": 313601,
-      "name": "Digitalkamera, AutoFocus 4K 64MP Fotokamera mit Dual-Kamera, 16X Digitalzoom Fotoapparat mit 32 GB SD Karte, 2,8\" Großem Bildschirm Kompaktkamera für Teenager E",
-      "category": "elektronik",
-      "price": 19.98,
-      "priceBefore": 45.68,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/51nG57P6s6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/139a4e171cd7200f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:49+02:00"
-    },
-    {
-      "id": 313600,
-      "name": "Purple Dragon Friseurschere Set 6 Zoll Lila Haarschneideschere Set | (Haarschere & Effilierschere) mit 2 Kamm Haar Bart Trimmen Formung Pflege für Männer Frauen",
-      "category": "drogerie",
-      "price": 5.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51brab0xW0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7095068f1ca68c43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:49+02:00"
-    },
-    {
-      "id": 313599,
-      "name": "2 in 1 - Raclette Set für 8 Personen mit heißer Steinplatte mit Pfännchen & Schaber - Rostfrei & Regulierbar (Eckig)",
-      "category": "haushalt",
-      "price": 44.99,
-      "priceBefore": 79.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/51F9k5GKD4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6763d259ad55da6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:24+02:00"
-    },
-    {
-      "id": 313598,
-      "name": "Gemini Damen Sneaker schwarz",
-      "category": "mode",
-      "price": 84.0,
-      "priceBefore": 105.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31lUj3NZ94L._SL500_.jpg",
-      "url": "https://s.pirat.deals/72fb3c680bc66302?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:19+02:00"
-    },
-    {
-      "id": 313597,
-      "name": "Marc OߴPolo Damen Steppjacke, Beige, 32 | mit Kapuze, wasserabweisend",
-      "category": "mode",
-      "price": 239.95,
-      "priceBefore": 299.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31GH0TxG23L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef461c148590234d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:19+02:00"
     }
   ]
 }
