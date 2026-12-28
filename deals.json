@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T07:22:24.286949+00:00",
+  "updated_at": "2026-12-28T07:24:26.652292+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313368,
+      "name": "Ravensburger Puzzle Minecraft Cutaway - 300 XXL Teile Puzzle ab 9 Jahre | 300 XXL Teile Minecraft Puzzle, Kinderpuzzle ab 9 Jahre, Ravensburger Qualität",
+      "category": "spielzeug",
+      "price": 10.77,
+      "priceBefore": 13.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/51r2yYpUrsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9ffb5bab87bd7ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:23:09+02:00"
+    },
+    {
+      "id": 313367,
+      "name": "HAPBEAR Extra Groß Breit Sportmatte Fitnessmatte Gymnastikmatte rutschfest-Yogamatte 244m x 183cm x 8mm Dicke, Hoher Dichte Ultra Haltbar PVC,Trainingsmatten mi",
+      "category": "sonstiges",
+      "price": 119.97,
+      "priceBefore": 149.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41xV-8HPUpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b18262881eaef2b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:23:09+02:00"
+    },
+    {
+      "id": 313366,
+      "name": "Helly Hansen Herren Active Puffy Long Jacket, Schwarz, M",
+      "category": "sonstiges",
+      "price": 166.48,
+      "priceBefore": 218.26,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/31KvZ1YZMHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bb257ed0b576cbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:49+02:00"
+    },
+    {
+      "id": 264406,
+      "name": "Anybear Elektrisch Kegelmahlwerk Kaffeemühle, EasyClean, Antistatik, Memory | 50 mm Kegelmahlwerk aus Edelstahl; Touchscreen; 20 Mahlgrade; Zeit Tassenmodus; Si",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 177.99,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/41JBPMe1ijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bbc6aa8394f04dfb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:39+02:00"
+    },
+    {
+      "id": 26,
+      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
+      "category": "werkzeug",
+      "price": 17.96,
+      "priceBefore": 22.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:39+02:00"
+    },
+    {
+      "id": 313363,
+      "name": "PreSonus Eris 4.5BT Gen 2, 4,5\"-Aktivlautsprecher für Multimedia, Gaming, hochwertige Studio-Musikproduktion mit Bluetooth, 50 W Leistung",
+      "category": "medien",
+      "price": 134.0,
+      "priceBefore": 179.0,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/412zXcIS1fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fb2fc959b277d7e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:34+02:00"
+    },
     {
       "id": 313362,
       "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/55e3ee3ba676e56a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:23:19+02:00"
-    },
-    {
-      "id": 313248,
-      "name": "Nike Herren Club Fleece-Hoodie Mit Durchgehendem Reißverschluss Sweatshirt, Birch Heather/White/White, S EU",
-      "category": "sonstiges",
-      "price": 45.59,
-      "priceBefore": 69.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/31kHfMcsG0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/070632829b90d3da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:23:14+02:00"
-    },
-    {
-      "id": 313247,
-      "name": "Brennenstuhl Camping Verlängerungskabel, CEE-Stecker und Winkelkupplung 10m | Inkl. Schutzkontakt-Kombisteckdose, Kabel in schwarz, 230V/16A, Einsatz im Außenbe",
-      "category": "werkzeug",
-      "price": 43.47,
-      "priceBefore": 69.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/411jmPoKelL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6811e791c9522eeb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:22:59+02:00"
-    },
-    {
-      "id": 9560,
-      "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
-      "category": "mode",
-      "price": 21.99,
-      "priceBefore": 49.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31HEcxBJELL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2e6a19b36464da6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:21:49+02:00"
-    },
-    {
-      "id": 313245,
-      "name": "The Drop Damen Gestuftes Minikleid mit Rüschenausschnitt von @caralynmirand, Olivgrün, S",
-      "category": "mode",
-      "price": 5.32,
-      "priceBefore": 12.35,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/31oMxWexMlS._SL500_.jpg",
-      "url": "https://s.pirat.deals/a82a26ebf817f2d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:21:09+02:00"
-    },
-    {
-      "id": 313244,
-      "name": "PONY DANCE Stores Gardinen mit Ösen Vorhang 200cm Lang Weiß Transparent | H200 x B140 cm,2er Set,Vorhang Durchsichtig für Wohnzimmer,Sheer Curtains Living Room,",
-      "category": "haushalt",
-      "price": 22.06,
-      "priceBefore": 27.95,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41xqZ6bUnZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0de3984666d29b9f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:21:04+02:00"
-    },
-    {
-      "id": 10368,
-      "name": "DJI ROMO P Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Transparentes Design von Roboter und Ladestation, 25.000 Pa Saugkraft, Hinderniserkennung auf Dr",
-      "category": "haushalt",
-      "price": 573.12,
-      "priceBefore": 0.0,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/41E-KLWz7NL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6821a6350e1eba8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:20:24+02:00"
     }
   ]
 }
