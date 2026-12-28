@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:58:24.580476+00:00",
+  "updated_at": "2026-12-28T23:01:14.525421+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315468,
+      "name": "PUMA Unisex Popcat 20 BX Badelatschen, White-Black, 40.5 EU | Schnell reingeschlüpft, sofort entspannt, mit gepolstertem Riemen und weicher, dämpfender Sohle au",
+      "category": "mode",
+      "price": 17.5,
+      "priceBefore": 24.95,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21oLcbvqEXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b17c5a38a34ba30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:01:09+02:00"
+    },
+    {
+      "id": 315467,
+      "name": "Skechers Herren Lancer Dalton Turnschuhe, Black Gray Knit / Synthetic, 42.5 EU",
+      "category": "mode",
+      "price": 29.0,
+      "priceBefore": 74.95,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AP1pfsSrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c46b1b0862603a83?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:58:59+02:00"
+    },
     {
       "id": 297259,
       "name": "Merrell Trail Glove 8 Women's,Black 39 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/89fa613f17c7b4ec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:31:39+02:00"
-    },
-    {
-      "id": 298884,
-      "name": "TECKNET Solarlampen für Außen Garten, Warmweiß & 6 Farben & RGB, Solar Wandleuchte Aussen mit 8 Lichtfarben, Effizientes Laden, IP66 Wasserdicht Solarleuchten f",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 18.99,
-      "discount": 58,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51p1qUW+cGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd5e58e3eec07c80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:31:24+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:30:54+02:00"
     }
   ]
 }
