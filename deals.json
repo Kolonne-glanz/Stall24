@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T00:48:21.232038+00:00",
+  "updated_at": "2026-12-28T00:50:47.899030+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312930,
+      "name": "Klarstein Noir - Retro Dunstabzugshaube, Abzugshaube, Edelstahl, 60 cm, 352 m³/h Abluftleistung, drei Leistungsstufen, Abluftbetrieb, Umluftbetrieb möglich, mat",
+      "category": "haushalt",
+      "price": 157.25,
+      "priceBefore": 204.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/314Dj-v12wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea32741e48d7794a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:50:24+02:00"
+    },
+    {
+      "id": 312929,
+      "name": "Enesco Willow Tree Home Figurine",
+      "category": "haushalt",
+      "price": 39.11,
+      "priceBefore": 49.95,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31v-PsRqcwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba4ad3d94bab9c24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:50:09+02:00"
+    },
+    {
+      "id": 312927,
+      "name": "Skechers Herren Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Navy Knit/Trim, 43 EU",
+      "category": "mode",
+      "price": 59.23,
+      "priceBefore": 99.95,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31oHYcc3ESL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d7d664a997fe791?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:50:04+02:00"
+    },
+    {
+      "id": 312928,
+      "name": "Einhell Professional Akku-Nagler FIXETTO 18/50 N | PXC | 18 V | 60 Schuss/min | 50 mm Nagellänge | Einzel-/Serienschuss | 500 Nägel | ohne Akku",
+      "category": "werkzeug",
+      "price": 141.39,
+      "priceBefore": 202.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41e4g+YLxxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd67ae43c4adee5b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:50:04+02:00"
+    },
+    {
+      "id": 312926,
+      "name": "Skechers Herren Elite Flex Hartnell Slip On Sneaker, Black Gray Mesh Trim, 41 EU",
+      "category": "mode",
+      "price": 48.82,
+      "priceBefore": 94.95,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/51XIcjPwcQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c78020a6165715eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:49:34+02:00"
+    },
+    {
+      "id": 312925,
+      "name": "Einhell Professional Akku-Bohrhammer TP-HD 18/26 Li BL-Solo | PXC | 18 V | Brushless | 2,6 J | SDS-plus | 26 mm Bohrleistung in Beton | 4 Funktionen | Koffer | ",
+      "category": "werkzeug",
+      "price": 147.43,
+      "priceBefore": 211.95,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41af6kEM4KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b975efff48c74ff9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:49:24+02:00"
+    },
+    {
+      "id": 312924,
+      "name": "Skechers Damen Ultra Flex 3.0 Smooth Step Slip-InTurnschuhe, Black Knit/Jersey/Trim, 39 EU",
+      "category": "mode",
+      "price": 53.0,
+      "priceBefore": 99.95,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/319nYi39gxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b234692f499d03fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:49:04+02:00"
+    },
     {
       "id": 305621,
       "name": "Siemens 16x Staubsaugerbeutel PowerProtect Typ G ALL VZ16GALL, 99,9% Feinstaubfilterung, Höhere Reinigungsleistung, 50% Längere Nutzungsdauer, Passend Für Alle ",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/8e1998e22bb748a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:40:29+02:00"
-    },
-    {
-      "id": 248627,
-      "name": "Piarhlie 30kPa Handstaubsauger Akku Kabellos Mini Stark Autostaubsauger Auto Staubsauger Handsauger mit Bürstenloser Motor für Autos, Büros, Küche, Schlafzimmer",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/412ezcjTfLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be21d7b2324d6f4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:40:19+02:00"
-    },
-    {
-      "id": 282219,
-      "name": "bmani Kabelloser Bluetooth Over-Ear-Kopfhörer mit Hybrid Active Noise Cancelling, 120 Stunden Lange Spielzeit, 6 ENC-HD-Mikrofone, Hi-Res-Audio, ANC-Kopfhörer f",
-      "category": "elektronik",
-      "price": 50.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41EJROR4k3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/50a2d42489340801?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:39:59+02:00"
-    },
-    {
-      "id": 80815,
-      "name": "VATAN Automatik Gürtel Herren, Ratsche Ledergürtel 35mm Breit | Herrengürtel mit Verstellbarer Schnalle, Passend Zuschneidbar, Ohne Löcher, Business Anzüge, Ges",
-      "category": "mode",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41HyMOaL6OL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5bfc6a0425a9f361?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:39:09+02:00"
-    },
-    {
-      "id": 305407,
-      "name": "Kreatin Monohydrat Gummies, 5g Creatin Monohydrat Gummies mit L-Carnitin, Vitamin B6 B12, Für Muskelaufbau, Zuckerfrei, Anti-Schmelz-Formel, Vegan, Glutenfrei, ",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51iYQI2WjkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/762a751f45eed9e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:38:59+02:00"
-    },
-    {
-      "id": 287145,
-      "name": "Pourbibi Magnetische Bausteine,Magnetbausteine 108 Teile, Professioneller | Magnetspielzeug,Magnetische Spielzeug Magnetblöcke für Kinder ab 3 4 5 6 7 8 9 Jahre",
-      "category": "spielzeug",
-      "price": 17.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/61pChyKR+BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48470a6c22473796?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:38:44+02:00"
-    },
-    {
-      "id": 292021,
-      "name": "#DoYourDart Dartscheibe elektronisch - inkl. 12 Darts & 100 Ersatzspitzen | Dartboard mit automatischem Punktezähler, LCD-Display, Soundausgabe, E Dartscheibe b",
-      "category": "sonstiges",
-      "price": 39.98,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51jAVp9EOZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/acafcd01d0663ee0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:37:44+02:00"
-    },
-    {
-      "id": 312804,
-      "name": "PureCozy Weihnachten Teppich 200x300cm Weihnachtsteppich Roter Teppiche Wohnzimmer Schlafzimmer Esszimmer Schneeflocken REH Weihnachtsbaum Waschbarer rutschfest",
-      "category": "haushalt",
-      "price": 24.99,
-      "priceBefore": 89.99,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/61khFYD0SKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce9b445659bf1468?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:37:39+02:00"
     }
   ]
 }
