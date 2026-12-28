@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T17:26:27.264382+00:00",
+  "updated_at": "2026-12-28T17:28:26.051608+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314980,
+      "name": "Floordirekt Mülleimer 50 Liter, gelber Deckel, Abfalleimer für Küche und Büro, Mülltrennsystem, Tretmülleimer mit Step-On-Mechanismus, Papierkorb, Mülltonne Ola",
+      "category": "haushalt",
+      "price": 29.65,
+      "priceBefore": 39.9,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NTQgfFKtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e232fc5d092aee84?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:27:09+02:00"
+    },
     {
       "id": 302550,
       "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/21H1V7nQgQL._SL500_.jpg",
       "url": "https://s.pirat.deals/2a2ae09b2bf5cf2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:15:04+02:00"
-    },
-    {
-      "id": 314729,
-      "name": "PUMA Unisex Shuffle Sneaker, Black-White-Team Gold, 40 EU | SoftFoam+ Innensohle, perforierte Zehenpartie und Fersenklappe aus Wildleder für klassischen Komfort",
-      "category": "mode",
-      "price": 32.79,
-      "priceBefore": 59.95,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DygwRMaDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/480aeb5bd2379f95?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:15:04+02:00"
     }
