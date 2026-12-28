@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:01:13.551630+00:00",
+  "updated_at": "2026-12-28T18:02:24.504874+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 211366,
+      "name": "LIQUI MOLY Felgenreiniger Spezial, Art.-Nr.: 1597 I 1 L Auto Felgenreiniger für Alufelgen & Stahlfelgen I Felgenpflege für Auto und Motorrad I Felgenspray zur F",
+      "category": "auto",
+      "price": 11.99,
+      "priceBefore": 19.04,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fxq9V9s3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a15d26416af7f0f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:02:24+02:00"
+    },
+    {
+      "id": 315056,
+      "name": "Klarstein Gasherd, Einbau-Gasherd für Propan Gasflasche, Gaskochfeld 4 Flammig, für Küche, Camping & Wohnmobil, 8000 W Kochplatte, LPG Gaskocher, Herdplatte Pro",
+      "category": "haushalt",
+      "price": 166.44,
+      "priceBefore": 219.99,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GG6nUCJqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/feef4530486e4dea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:01:59+02:00"
+    },
+    {
+      "id": 315055,
+      "name": "Sony LCS-LTS Objektiv-Tasche – Kleine Tragetasche für Kamera-Objektive & Zubehör, softcase, gepolstert, kompakt, mit Trageband",
+      "category": "elektronik",
+      "price": 63.0,
+      "priceBefore": 179.99,
+      "discount": 65,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31B9ny0Wm2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/049d6d2b8eb841e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:01:19+02:00"
+    },
     {
       "id": 315054,
       "name": "Klarstein Limelight Dunstabzugshaube - Edelstahl Wandhaube, Abzugshaube mit 3 Leistungsstufen, 600 m³/h, Digitalanzeige, LED-Beleuchtung, 64 dB, 90 cm Breite, s",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/4eb7dad4827902ff?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:54:04+02:00"
-    },
-    {
-      "id": 314806,
-      "name": "Majority Bowfell Axis Soundbar 140W 2.1 mit Subwoofer, Dolby Audio | Soundbar für tv Geräte, HDMI eARC, Bluetooth 5.3, 40cm Kompakt Wandmontage PC Sound Bar, EQ",
-      "category": "elektronik",
-      "price": 59.97,
-      "priceBefore": 99.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/310K9u4-7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/677320580a718123?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:53:29+02:00"
-    },
-    {
-      "id": 314805,
-      "name": "Gardena Classic Bewässerungssteuerung 6030 | Bodenfeuchtesensor, Bewässerungscomputer zur automatischen Bewässerung, großes Display, für bis zu 6 Ventile",
-      "category": "garten",
-      "price": 55.48,
-      "priceBefore": 109.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Bb-wdEuFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc7b3cab03089a42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:52:34+02:00"
-    },
-    {
-      "id": 34464,
-      "name": "NATURTREU® Kulturen Komplex magensaftresistent & vegan - 23 Bakterienstämme | ohne Inulin - Komplex u.a. mit Lactobacillus & Bifidobakterien - 60 Kapseln",
-      "category": "drogerie",
-      "price": 11.04,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51UK-8B6rGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eac4b175a4ecc422?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:51:49+02:00"
     }
   ]
 }
