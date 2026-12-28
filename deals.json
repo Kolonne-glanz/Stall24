@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T20:08:27.401278+00:00",
+  "updated_at": "2026-12-28T20:10:44.668361+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285602,
+      "name": "Vitabay Omega 3 Algenöl vegan – 600 mg DHA + 300 mg EPA je Tag – 60 Kapseln | Algenöl-Kapseln mit Vitamin E – Tagesdosis 2 Kapseln – laborgeprüft – 30 Tage Vorr",
+      "category": "drogerie",
+      "price": 13.56,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412JKqo-RKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fa0a71116ae64e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:09:59+02:00"
+    },
+    {
+      "id": 195002,
+      "name": "Baollansa Wasserhahn Küche,vorfenster küchenarmatur klappbar，Hochdruck Kitchen Faucet 360°Drehbar Edelstahl Spültischarmatur Küchenspüle Armatur mit Brause Arma",
+      "category": "werkzeug",
+      "price": 35.14,
+      "priceBefore": 59.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31yxx+FNDKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/104a4b63f7bee262?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:09:54+02:00"
+    },
+    {
+      "id": 298010,
+      "name": "Ketom RGB Aufladbare Glühbirne E27, Wiederaufladbare Glühbirne mit Timer | 2 Stück Akku Glühbirne mit Fernbedienung, Glühbirne mit Batterie, 7W & 3 Farben & Dim",
+      "category": "haushalt",
+      "price": 14.56,
+      "priceBefore": 19.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51sqthkIQNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df7fcd997905afe1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:09:54+02:00"
+    },
+    {
+      "id": 126568,
+      "name": "Villeroy & Boch - Piemont Besteckset 30 teilig 6 Personen | Spülmaschinenfest, Rostfrei, Besteck Set, Tafelbesteck, Hochwertiges Besteck, Essbesteck Set, Messer",
+      "category": "haushalt",
+      "price": 99.95,
+      "priceBefore": 349.0,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31i2ouCfHGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/72b6b8d241e5db2d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:09:09+02:00"
+    },
     {
       "id": 273361,
       "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f82287ab1c9b0b2d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:45:34+02:00"
-    },
-    {
-      "id": 315020,
-      "name": "Sony LCR-EL – Große, wetterfeste Regenhülle für Kamera & Objektiv, atmungsaktives Material, Sichtfenster, Schnellverschluss, Regenschutz, Weiß",
-      "category": "elektronik",
-      "price": 109.13,
-      "priceBefore": 179.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21G0Cfplo9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8b3553f5d4f209c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:34+02:00"
-    },
-    {
-      "id": 12989,
-      "name": "Bosch Professional 12V System Akku Bohrschrauber GSR 12V-15 (39 Tlg. Zubehörset, 1x 2.0Ah 1x 4. Ladegerät, in Tasche), schwarz, blau, Size, Battery Powered",
-      "category": "werkzeug",
-      "price": 150.15,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-xbcopYjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/736b08fa485d3ea9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:19+02:00"
-    },
-    {
-      "id": 315018,
-      "name": "TOM TAILOR Denim Herren T-Shirt mit Print 10723 - Black Non-Solid XL",
-      "category": "mode",
-      "price": 9.8,
-      "priceBefore": 15.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sQXN2Nx0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd71988ab5179f49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:14+02:00"
-    },
-    {
-      "id": 315017,
-      "name": "GORGECRAFT 4.6 m 41mm Kariertes Chiffonband Karo Rüschen Falten Und Spitzenborte Gerafftes Netzband Stoff Schwarz Kariert Bestickter Tüllapplikationsbesatz Zum ",
-      "category": "haushalt",
-      "price": 6.49,
-      "priceBefore": 22.78,
-      "discount": 72,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/512JX3b+EAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/355e9d9f83e90318?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:09+02:00"
     }
   ]
 }
