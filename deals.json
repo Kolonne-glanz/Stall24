@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:50:50.553351+00:00",
+  "updated_at": "2026-12-28T07:52:24.331733+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "id": 313437,
+      "name": "D-Link DMS-105 5-Port Multi-Gigabit Unmanaged Desktop Switch | 5x 2,5G Ports, Lüfterlos, Metal Gehäuse, QoS, Plug and Play",
+      "category": "elektronik",
+      "price": 65.04,
+      "priceBefore": 99.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31fPFk0cq5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f46d1da0ccb6cba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:51:54+02:00"
+    },
+    {
+      "id": 312264,
+      "name": "Dove Men+Care Deo-Spray Antitranspirant Advanced Invisible Dry 150 ml | Deodorant mit 72 Stunden Schutz gegen Körpergeruch und Achselnässe",
+      "category": "drogerie",
+      "price": 2.29,
+      "priceBefore": 3.49,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31kzVH4SoaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/392a8f6e7a2a8c16?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:51:49+02:00"
+    },
+    {
+      "id": 313435,
+      "name": "SCHOTT Herren Lc1380, Schwarz (Black), (Herstellergröße: L Taille Fabricant L)",
+      "category": "mode",
+      "price": 364.0,
+      "priceBefore": 569.95,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/410W1gInxIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5789f10fb276a93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:51:39+02:00"
+    },
+    {
+      "id": 195983,
+      "name": "DIUWEU Sonnenbrille Herren Polarisiert, UV400 Schutz, Leichter TR-Rahmen, Stylische Sonnenbrillegeeignet Für Autofahrten, Reisen und Outdoor-Sport, Kategorie 3(",
+      "category": "mode",
+      "price": 11.99,
+      "priceBefore": 22.99,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31ig7Jr-FcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/546c456da494b54b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:51:04+02:00"
+    },
     {
       "id": 313433,
       "name": "idea-station Körbchen aus Plastik - 6 Stück - 2 Liter - pastell | BPA-frei + Stapelbar + Rattan-Optik - 6er Aufbewahrungskorb Set aus Kunststoff - Organizer Kör",
@@ -1394,42 +1442,6 @@
       "url": "https://s.pirat.deals/208f7e937e15e5b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:03:49+02:00"
-    },
-    {
-      "id": 310352,
-      "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
-      "category": "mode",
-      "price": 19.96,
-      "priceBefore": 49.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31UNU9LE-DS._SL500_.jpg",
-      "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:02:19+02:00"
-    },
-    {
-      "id": 313314,
-      "name": "Capslpad Sofabezug Waschbar, rutschfeste Dicke Sofa, BaumwolleWeiß 70x180cm | Für 2 3 4 Sitzer, Ledersofa, Familien mit Kindern und Haustieren, Wohnzimmer, Chai",
-      "category": "haushalt",
-      "price": 9.5,
-      "priceBefore": 19.99,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/51bUxNbUg0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/349e1693fa438aa8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:01:39+02:00"
-    },
-    {
-      "id": 313315,
-      "name": "tectake® Aktenschrank, Büroschrank abschließbar, Mehrzweckschrank aus Stahl, Allzweckschrank mit 2 Türen, inkl. 3 höhenverstellbare Einlegeböden, Aktenschrank a",
-      "category": "haushalt",
-      "price": 155.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41ywyeJXoXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c3a4e8f92f068f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:01:39+02:00"
     }
   ]
 }
