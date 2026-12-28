@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T10:06:26.424342+00:00",
+  "updated_at": "2026-12-28T10:08:22.669640+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313852,
+      "name": "BOSS C_Forleans 10278543 01",
+      "category": "mode",
+      "price": 29.28,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/4184o9eYQRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca481e4651a9c9c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:07:59+02:00"
+    },
+    {
+      "id": 225532,
+      "name": "JDY Damen JDYGEGGO New Long Pant JRS NOOS weite Hose, Schwarz, XL/30 | Weiter Beinschnitt fit, Lang, Casual, Bei max. 30 grad waschen",
+      "category": "mode",
+      "price": 12.0,
+      "priceBefore": 29.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/21dhbVElMcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2f24dc1f3c8cd41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:07:54+02:00"
+    },
+    {
+      "id": 291668,
+      "name": "G-STAR RAW Herren Rovic Zip 3D Regular Tapered Hose",
+      "category": "mode",
+      "price": 48.06,
+      "priceBefore": 109.95,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31aYNzJjauL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1945f09da8c09308?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:07:54+02:00"
+    },
+    {
+      "id": 313849,
+      "name": "BOSS Herren 3er-Pack Baumwolle mit klassischem Logo T-Shirt, Helles Weiß, XL",
+      "category": "mode",
+      "price": 31.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21Q4AjoPW8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5efae4839359aa3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:07:19+02:00"
+    },
     {
       "id": 310352,
       "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
@@ -2954,54 +3002,6 @@
       "url": "https://s.pirat.deals/ef461c148590234d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:42:19+02:00"
-    },
-    {
-      "id": 313596,
-      "name": "Lepro 13W E27 LED Warmweiss, 1521LM 2700K Glühbirne E27 | Nicht Dimmbar, 180° Abstrahlwinkel E27 Glühbirne, ersetzt 100W Leuchtmittel, A60 glühbirnen, 12 Stück",
-      "category": "haushalt",
-      "price": 26.37,
-      "priceBefore": 32.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41SaH9gSc4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ace2049f9618c9c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:14+02:00"
-    },
-    {
-      "id": 313594,
-      "name": "Klighten LED Spiegellampe Bad 70cm,24W 1650LM,4000K,Chrom | Drehung Spiegellampen für bad IP44, Spiegelleuchte Badezimmer, LED Badspiegelleuchten Badezimmerspie",
-      "category": "haushalt",
-      "price": 50.99,
-      "priceBefore": 63.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31Zi3bK41rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d41ae428249194a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:41:54+02:00"
-    },
-    {
-      "id": 262206,
-      "name": "Haferriegel Corny Haferkraft Zero Apfel | Vegan | 121 kcal | 48 x 35 g | Vollkornhafer | Ohne Zuckerzusatz | Bewusste Snackmomente | Frühstück, Büro & Pausen | ",
-      "category": "lebensmittel",
-      "price": 14.25,
-      "priceBefore": 28.68,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51jvy0+rMaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06bfd9b63159aaec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:41:29+02:00"
-    },
-    {
-      "id": 313592,
-      "name": "11508pcs 72 Farben 4mm Glasperlen zum Auffädeln, Rocailles Perlen Set Perlen zum Auffädeln Perlen für Armbänder Ketten Ringe Handykette Schmuckherstellung,Perle",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/61DV5EQ63dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/991f4db834c42e7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:41:19+02:00"
     }
   ]
 }
