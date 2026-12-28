@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:26:22.609171+00:00",
+  "updated_at": "2026-12-28T06:28:21.606004+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313253,
+      "name": "ONLY ONLMADISON Blush HW Wide DNM CRO371 NOOS | Weiter Beinschnitt fit, Casual, Bei max. 40 Grad im wollprogramm waschen",
+      "category": "mode",
+      "price": 29.8,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31fTrHcJt9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6552c88a052ebc16?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:27:04+02:00"
+    },
     {
       "id": 189902,
       "name": "ECOVACS T90S PRO Omni Black Care kit Saugroboter mit Wischfunktion 40.000Pa | OZMO Roller 3.0 Selbstreinigender, Blast, TruEdge 3.0 Kantenreinigung, ZeroTangle ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/557918501f6fcadf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:03:04+02:00"
-    },
-    {
-      "id": 313133,
-      "name": "AGI UD858 TURBOJET RGB 32GB Kit 2x16GB DDR5 6400MHz UDIMM PC RAM Noir | Latenz CL36, 288-Pin, Desktop-Arbeitsspeicher kompatibel mit AMD EXPO und Intel XMP. Opt",
-      "category": "elektronik",
-      "price": 469.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/315eAK3alfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/197c2b480bedcde2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:01:59+02:00"
     }
   ]
 }
