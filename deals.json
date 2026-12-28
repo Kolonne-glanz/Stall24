@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:12:24.415602+00:00",
+  "updated_at": "2026-12-28T00:14:21.922513+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312873,
+      "name": "WoldoClean Fensterputzroboter Reiniger 5L - kompatibel mit Ecovacs Winbot | Reinigungslösung schaumarm streifenfrei, gebrauchsfertig, löst Fett und Fingerabdrüc",
+      "category": "drogerie",
+      "price": 29.99,
+      "priceBefore": 59.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/51BAdfRCmaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/658c4771dd2e8222?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:13:39+02:00"
+    },
+    {
+      "id": 291425,
+      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 89.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:12:29+02:00"
+    },
     {
       "id": 291422,
       "name": "Logitech G Astro A50 X Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset + Basisstation, PLAYSYNC, Bluetooth, HDMI 2.1 Passthru - Schwarz",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/e8a7b076113bae40?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:51:54+02:00"
-    },
-    {
-      "id": 308959,
-      "name": "ALLJOY Heizkissen,Ultraweich Wärmekissen für Nacken Rücken Schulter 60x30CM | Heizkissen mit Abschaltautomatik, Heizkissen Mit Schnellheizung, Maschinen Waschba",
-      "category": "drogerie",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41ZJTOIasAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ddb841708e2f629?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:50:34+02:00"
-    },
-    {
-      "id": 199357,
-      "name": "STABILO - Premium-Filzstift - Pen 68 | 30er Rollerset",
-      "category": "haushalt",
-      "price": 23.31,
-      "priceBefore": 34.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/61iLOFrUMVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d241e04b53065727?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:49:29+02:00"
     }
   ]
 }
