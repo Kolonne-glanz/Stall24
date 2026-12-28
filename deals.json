@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T09:10:40.407533+00:00",
+  "updated_at": "2026-12-28T09:12:22.819048+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 313698,
+      "name": "Lico Unisex Kinder Moritz Tex Schneestiefel, Marine Grau Orange, 28 EU",
+      "category": "mode",
+      "price": 23.36,
+      "priceBefore": 42.99,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/416vOkZhqQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be49c2ed7d651a03?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:12:04+02:00"
+    },
+    {
+      "id": 313696,
+      "name": "Bügelflicken Jeans, Jeans Flicken zum Aufbügeln, Aufbügelflicken Schwarz | 12pcs Baumwolle Bügelflicken, Jeans Flicken zum Aufbügeln Innen und Außen, Aufbügelfl",
+      "category": "haushalt",
+      "price": 3.59,
+      "priceBefore": 8.98,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/51Ne1od50zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27664bd6a15a6ade?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:11:19+02:00"
+    },
+    {
+      "id": 313697,
+      "name": "essence JUICY BOMB body mist, Eau de Toilette, Nr. 06, vegan, ohne Mikroplastikpartikel, ohne Konservierungsstoffe, glutenfrei, 1er Pack (100ml)",
+      "category": "drogerie",
+      "price": 1.85,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31oVKhSW0jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/43fc114d56589a80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:11:19+02:00"
+    },
+    {
+      "id": 236442,
+      "name": "HAZENS Sturmhaube Motorrad, Balaclava Skimaske für Herren & Damen | Unisex Winter Sturmmaske für Ski & Snowboard, Fahrrad, Motorrad und Outdoors, Winddicht Warm",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 13.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/51qygO3CYbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9105dedf833a8df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:10:54+02:00"
+    },
     {
       "id": 210604,
       "name": "Tristar Sandwichmaker, 21,6 x 12 cm, 750 W, Antihaftbeschichtung | Sicherheitsverschluss, Vertikale Aufbewahrung, Kontrollleuchten, Hitzeisolierter Griff, Antir",
@@ -1382,54 +1430,6 @@
       "url": "https://s.pirat.deals/e247a0fca59edc07?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:38:39+02:00"
-    },
-    {
-      "id": 313578,
-      "name": "Lico Almeria VS Sneaker, Weiss schwarz, 34 EU",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 35.95,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41SLw+pU2FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/659111adf32eb08f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:38:34+02:00"
-    },
-    {
-      "id": 313577,
-      "name": "Toms Herren Alp FWD Flacher Slipper",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31E6K1E9WGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ab2e166faf84445?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:54+02:00"
-    },
-    {
-      "id": 313576,
-      "name": "FitFlop Lulu EC5-A94, Women flip-flops, Beige, 38 EU",
-      "category": "mode",
-      "price": 46.0,
-      "priceBefore": 90.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/31a8o2z7e5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f59d963441436cb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:49+02:00"
-    },
-    {
-      "id": 313575,
-      "name": "PLAYMOBIL Dollhouse 70205 Mein Großes Puppenhaus, Mit funktionsfähiger Türklingel, Ab 4 Jahren & Dollhouse 70211 Badezimmer, ab 4 Jahren",
-      "category": "spielzeug",
-      "price": 131.18,
-      "priceBefore": 197.98,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41zoiyo0KcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fbc69e2fa7ed54a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:37:49+02:00"
     }
   ]
 }
