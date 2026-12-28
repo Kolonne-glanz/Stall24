@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T09:32:23.340092+00:00",
+  "updated_at": "2026-12-28T09:34:24.710739+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 12139,
+      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
+      "category": "medien",
+      "price": 79.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:34:14+02:00"
+    },
+    {
+      "id": 306063,
+      "name": "Tommy Hilfiger Herren Jeans Hose Straight Dover Earl Grey Regular Fit, Grau (Earl Grey), 34W/34L",
+      "category": "mode",
+      "price": 32.88,
+      "priceBefore": 119.9,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/41rcYxtPvjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8f151c121b003aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:33:19+02:00"
+    },
+    {
+      "id": 313759,
+      "name": "FakeFace Fäustlinge mit Knopf Klappe Fingerlose Handschuhe für Kinder Winter Warm Strickhandschuhe Plüschfutter Winterhandschuhe Jungen Mädchen (Eule-Rot)",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 8.59,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/41hOG0xoFHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4cc48f5ae5edd338?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:33:14+02:00"
+    },
+    {
+      "id": 313758,
+      "name": "Orthoexpert immun-boost - der Immun Shot mit Vitamin C Zink hochdosiert | | der Immunbooster | Immunsystem stärken Erwachsene 1| Ampullen zum Trinken 7 Stück",
+      "category": "drogerie",
+      "price": 24.87,
+      "priceBefore": 86.7,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/41UmTAjwHXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b5fe04e6d161ee1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:32:54+02:00"
+    },
     {
       "id": 301999,
       "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/16b2a905d4c44a0a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:53:39+02:00"
-    },
-    {
-      "id": 131571,
-      "name": "BURNHARD Burger-Set 6-TLG. inkl. Burgerpresse, Wender, Smasher, 2 Melting Domes aus Edelstahl und Rezeptheft",
-      "category": "haushalt",
-      "price": 59.92,
-      "priceBefore": 74.9,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41Rm0BoG-9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b61dff02f13a29a4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:29+02:00"
-    },
-    {
-      "id": 11780,
-      "name": "Calvin Klein Herren 3er Pack Boxershorts Trunks Unterwäsche, Mehrfarbig (C-Black/Blu/Blu), L",
-      "category": "mode",
-      "price": 25.45,
-      "priceBefore": 44.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31tNlVQQrkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6456044c50458701?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:24+02:00"
-    },
-    {
-      "id": 313639,
-      "name": "Klighten 2 Stücke Aussenlampe mit Austauschbarer G9 Lampe 3000K, Blau‑Grau | Wasserdicht IP54, Wandleuchte Innen/Aussen, Einstellbarer Lichtstrahl, Aluminium Au",
-      "category": "haushalt",
-      "price": 38.39,
-      "priceBefore": 47.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31+E8Q2QL3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ccb2be8d99d9877?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:19+02:00"
-    },
-    {
-      "id": 313638,
-      "name": "keeeper fritzi Faltbare Dekobox, 0,7 l, Zusammenklappbare Box, Kompakt und platzsparend, Grau (Nordic Grey)",
-      "category": "haushalt",
-      "price": 8.32,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41i9A8gDCPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce0f8c5e688f9a42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:19+02:00"
     }
   ]
 }
