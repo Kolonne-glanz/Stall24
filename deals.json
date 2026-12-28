@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T05:08:20.869150+00:00",
+  "updated_at": "2026-12-28T05:10:35.811942+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313146,
+      "name": "Scheurich 58869 Copa XXL, Wasserspender aus Kunststoff und Tonkegel, Green, 32 cm hoch, 1,0 Vol., 13 x 13 x 37 cm",
+      "category": "garten",
+      "price": 14.87,
+      "priceBefore": 22.95,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/41DGCYWKOBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e268c1f4d20bfd3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:10:24+02:00"
+    },
+    {
+      "id": 309867,
+      "name": "Beurer PO 60 Pulsoximeter mit Bluetooth, Ermittlung der arteriellen Sauerstoffsättigung im Blut",
+      "category": "drogerie",
+      "price": 35.99,
+      "priceBefore": 49.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41urCVKmyjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e10e48613b7fd81b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:10:19+02:00"
+    },
+    {
+      "id": 222590,
+      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
+      "category": "drogerie",
+      "price": 9.84,
+      "priceBefore": 17.01,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:09:54+02:00"
+    },
+    {
+      "id": 306889,
+      "name": "BOSS SW_Crewneck 10280170 01",
+      "category": "mode",
+      "price": 43.13,
+      "priceBefore": 129.95,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31-ECoy2FOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2231f9e123ba782?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:08:44+02:00"
+    },
     {
       "id": 313142,
       "name": "Amythe Ergo Schulranzen Teenager Jungen mit Abnehmbarem Hüftgurt",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/7e4c6b198706629c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:21:19+02:00"
-    },
-    {
-      "id": 313025,
-      "name": "Schiesser Jungen 5 Pack Boxershort - 95/5 Baumwolle - Größe 92 bis 140 | Unterwäsche",
-      "category": "mode",
-      "price": 24.23,
-      "priceBefore": 34.95,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41NlltCC3VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2006a063a460e61f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:19:09+02:00"
-    },
-    {
-      "id": 313024,
-      "name": "Chef Works Herren Springfield Kochmantel Kochjacken, Weiß, X-Large",
-      "category": "mode",
-      "price": 40.02,
-      "priceBefore": 62.37,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/316btwAgs6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/db1d043fd27c8279?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:17:54+02:00"
-    },
-    {
-      "id": 313023,
-      "name": "s.Oliver Damen Kleid – Chiffon, ärmellos, Regular Fit",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 59.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/31rSaKxRMIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/008a75f70b41b455?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:17:39+02:00"
-    },
-    {
-      "id": 313022,
-      "name": "adidas Herren Woven Boxer (2 Pack) - Active Woven - Boxershorts | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 18.48,
-      "priceBefore": 24.29,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31BQep2fo+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3d426c240e2f853?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:16:59+02:00"
     }
   ]
 }
