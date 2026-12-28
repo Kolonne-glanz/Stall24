@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T15:40:49.399873+00:00",
+  "updated_at": "2026-12-28T15:42:25.308620+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314782,
+      "name": "KADAX Aufbewahrungsbox mit Deckel, 12 x 12 x 10,5 cm, Aufbewahrungskorb | Kunststoffbox für Bad, Küche und Büro, kleine Aufbewahrung Box aus Kunststoff, mini Or",
+      "category": "haushalt",
+      "price": 7.0,
+      "priceBefore": 13.99,
+      "discount": 50,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/418FZKd0feL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c458258b888363e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:41:29+02:00"
+    },
+    {
+      "id": 314781,
+      "name": "VINATO Bento Box 1700 ml, Lunchbox Salat To Go Box Mit Fächern | Brotdose für Salat und Meal Prep mit Besteck, Mikrowellen- & Kühlschrankgeeignet",
+      "category": "haushalt",
+      "price": 11.28,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41szSvpsNfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c69c782afaeb0d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:41:09+02:00"
+    },
     {
       "id": 296413,
       "name": "Twinzee - Brotdose Edelstahl, Lunchbox Erwachsene, brotdosen, Groß 1400 ml | Brotdose mit Fächern Erwachsene・Jausenbox・Stainless Steel Lunch Box・Edelstahldosen ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/69eb97dc6646f633?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:02:19+02:00"
-    },
-    {
-      "id": 314527,
-      "name": "Panama Jack Damenstiefel, Panama 03 Igloo Trav B2, Schwarz, 40 EU",
-      "category": "mode",
-      "price": 127.67,
-      "priceBefore": 229.0,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41aNtW+FMlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c35ecd6ac7ddd79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:02:14+02:00"
-    },
-    {
-      "id": 314526,
-      "name": "Levi's Herren 511 Slim",
-      "category": "mode",
-      "price": 56.0,
-      "priceBefore": 110.0,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21bKvGquvjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/036094ecf71f0bf8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:02:04+02:00"
     }
   ]
 }
