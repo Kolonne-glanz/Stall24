@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T07:02:39.064962+00:00",
+  "updated_at": "2026-12-28T07:04:23.526330+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 280887,
+      "name": "Tom Tailor Damen 1051230 T-Shirt, 11270-Kentucky Blue, M",
+      "category": "mode",
+      "price": 8.64,
+      "priceBefore": 19.99,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31fcmjup2sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/43efd3e963d55862?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:03:54+02:00"
+    },
+    {
+      "id": 313318,
+      "name": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0.59L - Violet Blossom | Kühlt 8 Std. - 30 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfes",
+      "category": "sonstiges",
+      "price": 25.0,
+      "priceBefore": 37.9,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/21GYFerO31L._SL500_.jpg",
+      "url": "https://s.pirat.deals/208f7e937e15e5b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:03:49+02:00"
+    },
     {
       "id": 310352,
       "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/7187b3899045db18?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:53:39+02:00"
-    },
-    {
-      "id": 313199,
-      "name": "Lyla Ring Belt Mocha Bisque",
-      "category": "mode",
-      "price": 19.94,
-      "priceBefore": 60.0,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/41aLh-tNPmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1433c0529ec9ce13?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:53:24+02:00"
-    },
-    {
-      "id": 313197,
-      "name": "DC Shoes DC Pradoe - Leather Shoes for Men - Lederschuhe - Männer - 40 - Schwarz",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 38.64,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/21L5bZMKmpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8101b57691831f38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:53:09+02:00"
     }
   ]
 }
