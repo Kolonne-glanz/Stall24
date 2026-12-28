@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T12:32:36.422377+00:00",
+  "updated_at": "2026-12-28T12:34:29.314232+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 17067,
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 64.99,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73372c7da0c81812?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:34:24+02:00"
+    },
+    {
+      "id": 284999,
+      "name": "Clinique Almost Lipstick Pink Honey | Nicht ganz Lippenstift, nicht ganz Gloss – Textur eines getönten Lippenbalsams | Durchscheinend & ultraleicht",
+      "category": "drogerie",
+      "price": 16.59,
+      "priceBefore": 29.5,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319QLTCMooL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36c3ffd86d43ad36?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:33:59+02:00"
+    },
+    {
+      "id": 314284,
+      "name": "SGZIOO Tragebar USB Heizkissen 5V, 60*30cm Waschbar Wärmekissen Elektrisch, Winter Wärmekissen mit 3 Temperatursstufen, Graphen-Reisedecke, Weiche Flanelloberfl",
+      "category": "drogerie",
+      "price": 11.89,
+      "priceBefore": 21.99,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/419ilMqxNCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/607a9e72bc7064c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:33:14+02:00"
+    },
     {
       "id": 293479,
       "name": "725 High Rise Bootcut Good Find",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ad82c9dfd46f7559?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:56:09+02:00"
-    },
-    {
-      "id": 286052,
-      "name": "Kismile Eiswürfelmaschine, Eiswürfel in 6 Min., 11,8 kg/24 Std., Schwarz | 2 Eiswürfelgrößen, Tragegriff, Ein-Knopf-Selbstreinigung, leiser Betrieb unter 35 dB,",
-      "category": "elektronik",
-      "price": 59.99,
-      "priceBefore": 79.99,
-      "discount": 25,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hFPgCJBIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7e4b07d513b9f21?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:56:09+02:00"
-    },
-    {
-      "id": 314032,
-      "name": "APART Fashion Abendkleid",
-      "category": "mode",
-      "price": 37.99,
-      "priceBefore": 239.36,
-      "discount": 84,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hKuj96wOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e86c98ea793c10cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:55:44+02:00"
-    },
-    {
-      "id": 314031,
-      "name": "Meta Glasses, Nova AI Glasses Standard, Sandstein, Gläser: Schokoladenbraun | 12-MP-Kamera, Videos in 3K, 6 Mikrofone, Unisex, anpassbar, Brillenglasoptionen, T",
-      "category": "medien",
-      "price": 215.0,
-      "priceBefore": 299.99,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21GbgapD2CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4648725722716923?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:55:09+02:00"
     }
   ]
 }
