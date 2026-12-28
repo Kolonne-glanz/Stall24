@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T06:22:23.585067+00:00",
+  "updated_at": "2026-12-28T06:24:23.998485+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291428,
+      "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 79.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51SE+1TZ6EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bec1fddce748532?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:23:59+02:00"
+    },
+    {
+      "id": 313250,
+      "name": "Trio Leuchten Außen Wandleuchte Mirande 262260124, Aluminium Druckguss rostfarbig, Glas klar, exkl. 1x E27",
+      "category": "haushalt",
+      "price": 16.66,
+      "priceBefore": 22.41,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41OyY6ySkzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36712b70100a7491?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:23:44+02:00"
+    },
+    {
+      "id": 313249,
+      "name": "PUPCA Laser Cap für Haarwachstum mit 24 Laserdioden & 288 LEDs | LLLT Laser Haarwachstumskappe mit 460nm/660nm/850nm Rotlicht und Infrarot, Rotlichtkappe für Dü",
+      "category": "drogerie",
+      "price": 139.99,
+      "priceBefore": 179.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51RDNnevK2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55e3ee3ba676e56a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:23:19+02:00"
+    },
+    {
+      "id": 313248,
+      "name": "Nike Herren Club Fleece-Hoodie Mit Durchgehendem Reißverschluss Sweatshirt, Birch Heather/White/White, S EU",
+      "category": "sonstiges",
+      "price": 45.59,
+      "priceBefore": 69.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31kHfMcsG0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/070632829b90d3da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:23:14+02:00"
+    },
+    {
+      "id": 313247,
+      "name": "Brennenstuhl Camping Verlängerungskabel, CEE-Stecker und Winkelkupplung 10m | Inkl. Schutzkontakt-Kombisteckdose, Kabel in schwarz, 230V/16A, Einsatz im Außenbe",
+      "category": "werkzeug",
+      "price": 43.47,
+      "priceBefore": 69.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/411jmPoKelL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6811e791c9522eeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:22:59+02:00"
+    },
     {
       "id": 9560,
       "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/7a7e51255988e0ab?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:01:34+02:00"
-    },
-    {
-      "id": 206496,
-      "name": "JACK & JONES JJEHILL Knit Crew Neck NOOS",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31RM5u1-PoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8b3380629602541?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:00:59+02:00"
-    },
-    {
-      "id": 313130,
-      "name": "ProGrade Digitaler CFexpress Typ A Mobiler Kartenleser USB-C 3.2 (PGM12) | Übertragungsgeschwindigkeiten von bis zu 10 Gbit/s für schnelle Dateiübertragungen in",
-      "category": "elektronik",
-      "price": 49.49,
-      "priceBefore": 65.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31AAfNUmc-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e1be43266958d0d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:53:34+02:00"
-    },
-    {
-      "id": 313129,
-      "name": "Eichhorn Color Kleines Spiele-Center, 7-teilig, ab 12 Monaten | Motorikschleife, Zählrahmen, 5 Steckbausteinen, Birkenholz und MDF, bunt lackiertes Holz, 20 x 2",
-      "category": "spielzeug",
-      "price": 27.04,
-      "priceBefore": 34.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/4194iWUxUpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e9ac9921c850408?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:53:19+02:00"
-    },
-    {
-      "id": 313128,
-      "name": "ENYA XMARI Smarte E-Gitarre set, integrierten Effekten mit 5W-Lautsprecher | Kohlefaser-Korpus, USB-C-Aufnahme, Kopfhörerausgang, 39-Zoll-Komplettset mit Gigbag",
-      "category": "medien",
-      "price": 224.99,
-      "priceBefore": 299.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41f91YaYTvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e73f8f585ecd8f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:52:54+02:00"
-    },
-    {
-      "id": 313127,
-      "name": "Playstation Sony PS5 DualSense Wireless Controller Weiß",
-      "category": "medien",
-      "price": 59.99,
-      "priceBefore": 79.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31BdzR4ALjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07941ab1db9ff0ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:52:09+02:00"
     }
   ]
 }
