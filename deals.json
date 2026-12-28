@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:06:26.516241+00:00",
+  "updated_at": "2026-12-28T19:08:26.145077+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 81923,
+      "name": "G3 Ferrari G10006 Pizza Äußern Vergnügen, Ofen Pizza, 33.5 x 20 x 35 (L x H x P) cm, 1200 W, 400°C, Rot",
+      "category": "haushalt",
+      "price": 81.61,
+      "priceBefore": 99.99,
+      "discount": 18,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VzXDweZRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7737d6b190f89973?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:07:49+02:00"
+    },
+    {
+      "id": 298641,
+      "name": "JACK & JONES Jacaaron Flower Trunks 12 Pack",
+      "category": "mode",
+      "price": 27.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iUo++ubLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/debd380c83e8ce51?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:07:39+02:00"
+    },
+    {
+      "id": 315175,
+      "name": "TrendiMax Hoodie Damen Herbst Übergangs Strickpullover Kapuzenpullover mit Kordelzug Locker Sweatshirt Langarm Pullover Damen mit Kapuze (S, Dunkelgrau Lila)",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 26.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41YVir6arFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bee2c04aef823615?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:06:59+02:00"
+    },
+    {
+      "id": 142427,
+      "name": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x 1,5 Ah Akku & Ladegerät",
+      "category": "werkzeug",
+      "price": 74.99,
+      "priceBefore": 124.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41n9JYf6R0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3451ecaf004ca46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:06:49+02:00"
+    },
     {
       "id": 315032,
       "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
@@ -3168,20 +3224,6 @@
       "updated": "2026-12-28T18:12:04+02:00"
     },
     {
-      "id": 142427,
-      "name": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x 1,5 Ah Akku & Ladegerät",
-      "category": "werkzeug",
-      "price": 74.99,
-      "priceBefore": 124.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41n9JYf6R0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3451ecaf004ca46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:11:24+02:00"
-    },
-    {
       "id": 314945,
       "name": "FairyStyle Weihnachtsteppich 120x170 cm, Weihnachtsbaum Motiv, Rot | ca. 6mm Ultradünn, Waldtiere Weihnachten, Waschbarer Festtagsteppich Wohnzimmer, Wintertepp",
       "category": "haushalt",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:00:54+02:00"
-    },
-    {
-      "id": 186927,
-      "name": "MySims: Cozy Bundle Switch / Switch 2 | Deutsch",
-      "category": "medien",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/512Onb088fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ce0b86f59a80aa4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:00:39+02:00"
-    },
-    {
-      "id": 117146,
-      "name": "adidas Unisex Classic 3Bars Backpack, Black/White, One Size",
-      "category": "sonstiges",
-      "price": 11.6,
-      "priceBefore": 25.0,
-      "discount": 54,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CXDFeVvhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db27ec5eadf55587?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:00:04+02:00"
-    },
-    {
-      "id": 292414,
-      "name": "Tefal Dolci Eismaschine – Eiscreme, Gelato, Protein-Eis & Sorbet | auf Knopfdruck, 10 Programme & 1-Step-Perfector, inkl. 3x Tritan-Bechern & Eisportionierer, a",
-      "category": "haushalt",
-      "price": 159.93,
-      "priceBefore": 279.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31yrYaLcaVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d7dc43cf0624a89b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:59:19+02:00"
     }
   ]
 }
