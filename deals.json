@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T21:10:42.869611+00:00",
+  "updated_at": "2026-12-28T21:12:28.270288+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 281261,
+      "name": "GRAEF CH502 Elektrischer Zerkleinerer, Glasbehälter, 500 W, Edelstahlmesser | Vierflügeliges Edelstahlmesser, Einhand-Pulse-Bedienung, 1-Liter-Glasbehälter, Ide",
+      "category": "haushalt",
+      "price": 41.4,
+      "priceBefore": 64.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/318ms2qCi0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e7804d4e93e506a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:12:14+02:00"
+    },
+    {
+      "id": 315364,
+      "name": "Utensilsto 4 Paar Tennissocken Herren 43-46 Sportsocken Herren Baumwollesocken lustige Socken Geschenke Herrensocken mit lächeln Motiv(Dämonisch lächeln)",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 10.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FP9SHyHSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d436e45630c01963?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:11:29+02:00"
+    },
+    {
+      "id": 315363,
+      "name": "Paco Home Teppich Rund Wohnzimmer Jute Boho Ethno Muster Modern Handgefertigt Naturteppich, Grösse:80 cm Rund, Farbe:Natur 5",
+      "category": "haushalt",
+      "price": 22.09,
+      "priceBefore": 25.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/516HdEkDP0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/906f1a99cee78244?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:11:19+02:00"
+    },
     {
       "id": 315362,
       "name": "Pepe Jeans Damen Straight Jeans UHW Lexa Jeans, Blau (Denim-6CD), 32W / 32L",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/7892274bab9e9aef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:33:14+02:00"
-    },
-    {
-      "id": 75984,
-      "name": "Philips Hue Lightguide Smart LED-Lampe ST70, Triangle Form, E27 | White & Color Ambiance, Weißes und farbiges Licht, 500 lm, Smart Home, App- und Sprachsteuerun",
-      "category": "haushalt",
-      "price": 73.42,
-      "priceBefore": 99.99,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41tFoH1eEgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96cb73eb12ed1086?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:32:34+02:00"
-    },
-    {
-      "id": 212418,
-      "name": "BlueBrixx Die DREI ??? Toteninsel Hadden Explorer, 2038 Klemmbausteine | 3 Minifiguren enthalten, Brücke, Maschinenraum, Bedruckte Details, ab 10 Jahren, 607 x ",
-      "category": "spielzeug",
-      "price": 69.95,
-      "priceBefore": 99.95,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XfrirjoQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc6784d61bdc8d8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:32:19+02:00"
-    },
-    {
-      "id": 315106,
-      "name": "Einhell Professional Akku-Oberfräsen-Kantenfräsen-Set TP-RO 18 Set Li BL-Solo Power X-Change (18 V, Brushless, Frästiefen-Feineinstellung, inkl. Zubehör, Tasche",
-      "category": "werkzeug",
-      "price": 183.86,
-      "priceBefore": 261.9,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41o5t718EuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d0d6925bd291befd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:31:54+02:00"
     }
   ]
 }
