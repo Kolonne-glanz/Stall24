@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T05:52:22.890746+00:00",
+  "updated_at": "2026-12-28T05:54:37.051119+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313202,
+      "name": "JAKO Damen Trainingshose One, Kurzgrößen, schwarz, 19 | Schwarz, 8400DS-800, 19",
+      "category": "sonstiges",
+      "price": 9.9,
+      "priceBefore": 20.0,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/31TI8G6MQLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7d0768899115b10?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:54:34+02:00"
+    },
+    {
+      "id": 313201,
+      "name": "Ipanema ANATOMIC COLORS KIDS - Flip Flops für Kinder - anatomische Innensohle - rutschfest - bequemer Badeschuh",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 23.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31CU9CjcZ5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55e76bd33d5f7ec0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:53:54+02:00"
+    },
+    {
+      "id": 313200,
+      "name": "Adidas Herren Positivity Shapes Graphic Tee, White, S",
+      "category": "sonstiges",
+      "price": 18.0,
+      "priceBefore": 28.44,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/21iwfQNSkJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7187b3899045db18?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:53:39+02:00"
+    },
+    {
+      "id": 313199,
+      "name": "Lyla Ring Belt Mocha Bisque",
+      "category": "mode",
+      "price": 19.94,
+      "priceBefore": 60.0,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/41aLh-tNPmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1433c0529ec9ce13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:53:24+02:00"
+    },
+    {
+      "id": 313197,
+      "name": "DC Shoes DC Pradoe - Leather Shoes for Men - Lederschuhe - Männer - 40 - Schwarz",
+      "category": "mode",
+      "price": 29.0,
+      "priceBefore": 38.64,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/21L5bZMKmpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8101b57691831f38?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:53:09+02:00"
+    },
+    {
+      "id": 313198,
+      "name": "Google Pixel 10a 128GB Obsidian + Buds 2a - Iris",
+      "category": "elektronik",
+      "price": 550.98,
+      "priceBefore": 698.0,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/31hPKPQT1BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d84396aee24fd9f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:53:09+02:00"
+    },
+    {
+      "id": 302498,
+      "name": "Geox Woman D ANNYTAH MOC B A Moccasins LT Brown 42_EU",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 110.0,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31NWXzbjObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b639c25f21b44589?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:52:29+02:00"
+    },
     {
       "id": 313195,
       "name": "SANDISK Ultra Slider 1 TB, USB-Type-C™-Laufwerk, bis zu 400 MB/s Lesen | USB Flash-Laufwerk, für USB-C-Laptops, Tablets & Type-C-Geräte, einziehbarer Anschluss,",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/6340728010b2b01f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:49:39+02:00"
-    },
-    {
-      "id": 73385,
-      "name": "JACK & JONES JJEORGANIC Basic Tee SS O-Neck 3PK MP",
-      "category": "mode",
-      "price": 14.6,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/21L0uOmPw7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ff3b9067aadb9c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:46:09+02:00"
-    },
-    {
-      "id": 312449,
-      "name": "Apple MFi Zertifiziert Dünne Geldbörsen-Tracker-Karte (nur iOS), Kompatibel mit Apple Find My, Unterstützt Kabelloses Laden, bis zu 10 Jahr Akkulaufzeit, für Wa",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 129.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/41Vqen4zzpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df950948d21aaf7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:45:49+02:00"
-    },
-    {
-      "id": 312531,
-      "name": "Echo Dot (5. Generation) | Weiß + OSRAM SMART+ Smarte Steckdose mit Matter, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 107.98,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41sxRc17gdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8dd3d7be3dd0201d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:45:39+02:00"
-    },
-    {
-      "id": 311896,
-      "name": "Sharkoon Skiller SGP50 Black XXL",
-      "category": "elektronik",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21Zx44Ye+cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:45:24+02:00"
-    },
-    {
-      "id": 312846,
-      "name": "Screamer Day One Edition (PlayStation 5)",
-      "category": "medien",
-      "price": 15.99,
-      "priceBefore": 39.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/519rLUQ91KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe274ec2152c70bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:45:14+02:00"
-    },
-    {
-      "id": 313077,
-      "name": "DJI Osmo Pocket 3 Bundle Volg Combo mit Mic Mini 2 Sender, vlog Kamera 4K | 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
-      "category": "elektronik",
-      "price": 379.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/419gU26MLVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ddc718ecde223c47?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:34:59+02:00"
-    },
-    {
-      "id": 313076,
-      "name": "Captain Tsubasa II - World Fighters",
-      "category": "medien",
-      "price": 36.99,
-      "priceBefore": 69.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51EeqlWWT3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bcb45c286c591c69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:34:54+02:00"
     }
   ]
 }
