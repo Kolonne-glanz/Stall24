@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:40:26.479561+00:00",
+  "updated_at": "2026-12-28T21:42:46.916469+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292430,
+      "name": "UWANT Polsterreiniger Gerät mit Dampf, nasssauger,Teppichreiniger, 18 kPa | 3 Modi: Kaltwasser, Heißwasser, Dampf, 2,4-L-Tank, Leiser Betrieb, Teppich- und Pols",
+      "category": "haushalt",
+      "price": 139.99,
+      "priceBefore": 219.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KHDJmtFQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f268d51ad732be96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:42:14+02:00"
+    },
     {
       "id": 315393,
       "name": "FANCY WELL Schal Damen Winter, Damen Schal Dicker Oversized Chenille, Weiche Lange Schals Warme Für Kalte Winter",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/09af54f745cf0b4c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:45:34+02:00"
-    },
-    {
-      "id": 286202,
-      "name": "Hasbro Beyblade X Victory Grip rechtsdrehendes Starter-Set",
-      "category": "spielzeug",
-      "price": 18.49,
-      "priceBefore": 29.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318hdeU-MZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dcfcc0f557cf90f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:45:04+02:00"
     }
   ]
 }
