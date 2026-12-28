@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T15:01:03.172853+00:00",
+  "updated_at": "2026-12-28T15:02:28.486690+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 17756,
+      "name": "Severin Küchenmaschine mit Waage, Knetmaschine, für bis zu 3 kg Kuchenteig | Robuste Teigmaschine mit Knethaken, Flachrührer und Schneebesen, 1.000 W, schwarz, ",
+      "category": "haushalt",
+      "price": 144.69,
+      "priceBefore": 279.0,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FUQZZ69TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/329da4c4a26f29b7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:01:34+02:00"
+    },
+    {
+      "id": 269047,
+      "name": "Belkin AirTag Hülle mit Karabinerhaken, Secure Holder Schutzhülle für Air Tag, Accessoire mit Kratzschutz, (Schwarz)",
+      "category": "elektronik",
+      "price": 11.19,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31CkgGkBIkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/312b6a64b93271bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:01:34+02:00"
+    },
+    {
+      "id": 314685,
+      "name": "Helly Hansen Herren Dubliner Jacket Trainingsjacke, Blau (Azul Navy 597), Small",
+      "category": "sonstiges",
+      "price": 90.99,
+      "priceBefore": 120.0,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31muA7XEQgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a244371133e7271e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:01:14+02:00"
+    },
+    {
+      "id": 314684,
+      "name": "NUOZA Unterhemd Herren 5er Pack 100% Baumwolle Tank Top Ärmellos | Angenehm weich, atmungsaktiv, feuchtigkeitsabsorbierend, als Unterhemd oder Oberteil tragbar,",
+      "category": "mode",
+      "price": 24.99,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31VpVv4VArL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49a1f039e8a98b52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:01:04+02:00"
+    },
     {
       "id": 314683,
       "name": "Nike Damen Pegasus 41 Sneaker, White Bright Crimson Magic Ember Black, 35.5 EU",
@@ -2958,20 +3014,6 @@
       "updated": "2026-12-28T14:47:19+02:00"
     },
     {
-      "id": 17756,
-      "name": "Severin Küchenmaschine mit Waage, Knetmaschine, für bis zu 3 kg Kuchenteig | Robuste Teigmaschine mit Knethaken, Flachrührer und Schneebesen, 1.000 W, schwarz, ",
-      "category": "haushalt",
-      "price": 144.69,
-      "priceBefore": 279.0,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41FUQZZ69TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/329da4c4a26f29b7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:46:44+02:00"
-    },
-    {
       "id": 168944,
       "name": "Seidensticker Herren Mens Regular Longsleeve Cotton Business Shirt, Weiß, 41 EU",
       "category": "mode",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/69c9515d47c14dc7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:36:49+02:00"
-    },
-    {
-      "id": 314427,
-      "name": "Denash Schaltpaddel, 2 Stück, Aluminium-Legierung, Haltbarkeit, Lenkgetriebe-Schaltpaddel für Auto",
-      "category": "werkzeug",
-      "price": 4.75,
-      "priceBefore": 24.41,
-      "discount": 81,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41y-2t4id4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a7a1cd9de5b3972?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:36:39+02:00"
-    },
-    {
-      "id": 314426,
-      "name": "Denash Unter Kissen Bluetooth -Lautsprecher für den Schlaf, Private Knochenleitung Tragbarer Lautsprecher mit Weißem Rauschen, 360 -Grad -Stereo -Bass -Bluetoot",
-      "category": "elektronik",
-      "price": 3.8,
-      "priceBefore": 18.99,
-      "discount": 80,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314mkHqIFzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/79cbec7bb867556b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:34:04+02:00"
-    },
-    {
-      "id": 305101,
-      "name": "NEW'C Schutzfolie für Samsung Galaxy S20 FE/S20 FE 5G für Panzerglas | 3 Stück, Transparent, 6,5 Zoll, 9H Härte, Kratzfest, Blasenfrei, HD Klar, Oleophob, Berüh",
-      "category": "elektronik",
-      "price": 6.55,
-      "priceBefore": 9.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41U79qX0OVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b3d5dcea8d603d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:33:09+02:00"
     }
   ]
 }
