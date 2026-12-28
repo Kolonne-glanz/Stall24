@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T02:34:21.904010+00:00",
+  "updated_at": "2026-12-28T02:36:23.450144+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313036,
+      "name": "adidas Unisex Kinder Grand Court 00S Kids Shoes, Wonder White/Core Black/FTWR White, 38 2/3 EU",
+      "category": "mode",
+      "price": 31.0,
+      "priceBefore": 50.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/31REDlPqiZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a742a0718cdd7978?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:34:29+02:00"
+    },
+    {
+      "id": 306448,
+      "name": "Gillette Fusion 5 Proglide Rasierer Herren, Metall, Blau/Schwarz | UEFA Champions League Special Edition, Inkl. 1 Nassrasierer, 12 Rasierklingen, 5 Klingen für ",
+      "category": "drogerie",
+      "price": 41.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51aGryTNKZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/420c82000517bcf0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:34:29+02:00"
+    },
     {
       "id": 313034,
       "name": "Rieker 25590, Herren Pantoletten, Schwarz (schwarz), 45 EU (10.5 UK) | Bequemer als barfuß: Die Rieker Herren Pantolette aus Leder überzeugt mit Komfortweite, i",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/27d5615b62f6c47e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:42:34+02:00"
-    },
-    {
-      "id": 312916,
-      "name": "EASTPAK Benchmark Federmäppchen, kompakt, mit Reißverschluss und großem Hauptfach, 6 x 20.5 x 7.5 cm, kariert, Blau",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 12.0,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31wmE5CEizL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d647aeef02ec949d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:41:54+02:00"
-    },
-    {
-      "id": 311896,
-      "name": "Sharkoon Skiller SGP50 Black XXL",
-      "category": "elektronik",
-      "price": 8.0,
-      "priceBefore": 23.0,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/21Zx44Ye+cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:41:44+02:00"
     }
   ]
 }
