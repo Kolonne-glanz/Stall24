@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:38:44.559696+00:00",
+  "updated_at": "2026-12-28T19:40:47.353065+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 5137,
+      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 169.98,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a849a80575001c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:39:54+02:00"
+    },
+    {
+      "id": 149466,
+      "name": "LIEBESKIND Berlin Armband",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 59.9,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pGv9k4bkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:39:04+02:00"
+    },
     {
       "id": 309178,
       "name": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde ",
@@ -3056,20 +3084,6 @@
       "updated": "2026-12-28T18:42:44+02:00"
     },
     {
-      "id": 149466,
-      "name": "LIEBESKIND Berlin Armband",
-      "category": "mode",
-      "price": 32.99,
-      "priceBefore": 59.9,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31pGv9k4bkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:41:49+02:00"
-    },
-    {
       "id": 58690,
       "name": "Red Bull Energy Drink Gletschereis-Himbeere Glacier Edition | beinhaltet Koffein, Taurin, B-Vitamine, Zucker und Wasser, 250 ml, 24-Pack",
       "category": "lebensmittel",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/80205ecba905be01?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:25:34+02:00"
-    },
-    {
-      "id": 115637,
-      "name": "Super Mario Galaxy Movie Hatchin' Yoshi im Ei, ab 4 Jahren | Schlüpft selbst aus dem Ei | Spricht & antwortet | Licht & Sound | Reagiert auf Berührungen | Inter",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Ppf2Geu9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a41643ba83aefa75?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:24:49+02:00"
     }
   ]
 }
