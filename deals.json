@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T06:14:24.243916+00:00",
+  "updated_at": "2026-12-28T06:16:21.457683+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313241,
+      "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers ROYAL/LT Ivory 24_EU",
+      "category": "mode",
+      "price": 17.0,
+      "priceBefore": 44.95,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/41SIAbt2iUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2a529b1dab1de119?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:16:14+02:00"
+    },
+    {
+      "id": 313240,
+      "name": "Superfit Mädchen Storm Weiss/PINK 1010",
+      "category": "mode",
+      "price": 25.0,
+      "priceBefore": 36.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/21VjGBkxI6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c523d823c38f7f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:16:04+02:00"
+    },
+    {
+      "id": 105579,
+      "name": "HELA - Gewürz Ketchup Curry scharf 300 ml - würziger Curryketchup mit angenehm scharfer Note - vegan, ohne Konservierungsstoffe - scharfes Ketchup - Curry Ketch",
+      "category": "lebensmittel",
+      "price": 2.69,
+      "priceBefore": 6.43,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41dm4OJu5eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/50476c26199d3c30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:15:14+02:00"
+    },
+    {
+      "id": 3713,
+      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
+      "category": "spielzeug",
+      "price": 135.99,
+      "priceBefore": 159.99,
+      "discount": 15,
+      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:15:09+02:00"
+    },
+    {
+      "id": 313237,
+      "name": "Street One Straight Leg Hose in Washed-Optik Black 40",
+      "category": "mode",
+      "price": 36.0,
+      "priceBefore": 59.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31g58AsYf2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0786c9c94e5ac0bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:15:04+02:00"
+    },
+    {
+      "id": 313236,
+      "name": "EFOGEP Damen Rockabilly Kleid Polka Dot Vintage Swing Kleid Weiß XXL | 50er Jahre Kleid mit Reverskragen, Gürtel und ausgestelltem Rock für Party, Cocktail, Hoc",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51n76+kum6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/eaf98a1d5ef190e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:15:04+02:00"
+    },
     {
       "id": 302345,
       "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/c740908a0d83a2f3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:43:34+02:00"
-    },
-    {
-      "id": 183181,
-      "name": "Philips DryCare Pro Haartrockner mit leistungsstarkem AC-Motor (Modell BHD274/00)",
-      "category": "drogerie",
-      "price": 33.99,
-      "priceBefore": 49.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41oj8LVpoJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b409486bfc59a824?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:42:19+02:00"
-    },
-    {
-      "id": 125510,
-      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 15.99,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:41:24+02:00"
-    },
-    {
-      "id": 293447,
-      "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
-      "category": "werkzeug",
-      "price": 14.74,
-      "priceBefore": 29.9,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1df5e4a473cbe9c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:38:39+02:00"
-    },
-    {
-      "id": 313117,
-      "name": "Tommy Jeans Herren Windbreaker Jacke Chicago Packable mit Kapuze, Grau (Washed Black), S",
-      "category": "mode",
-      "price": 51.7,
-      "priceBefore": 89.26,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41Ytv3SnMVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/59932e158eb74931?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:38:19+02:00"
-    },
-    {
-      "id": 62025,
-      "name": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 Läng",
-      "category": "drogerie",
-      "price": 79.99,
-      "priceBefore": 149.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/410d0DGZPtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c80742ab06a7e0f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:35:29+02:00"
-    },
-    {
-      "id": 313054,
-      "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
-      "category": "haushalt",
-      "price": 16.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41vMBUrgJtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:35:19+02:00"
     }
   ]
 }
