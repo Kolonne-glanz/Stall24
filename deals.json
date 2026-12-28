@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T12:01:02.948253+00:00",
+  "updated_at": "2026-12-28T12:02:25.841523+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 147642,
+      "name": "adidas Unisex Baby DISNEY MICKEY MOUSE T-SHIRT SET, Pure Orange/off white, 3-6 Months",
+      "category": "sonstiges",
+      "price": 11.02,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fyWhny4iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/062f8971473907bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:01:39+02:00"
+    },
+    {
+      "id": 223921,
+      "name": "CERATHERM T25 | Badearmatur AP 315x183x80 mm, 158 mm vertikaler Abstand bis Mitte Auslauf, 20.0 l/min (3 bar) | Thermostatfunktion, Wasser- & Energiesparend, Co",
+      "category": "werkzeug",
+      "price": 137.94,
+      "priceBefore": 165.41,
+      "discount": 17,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31QowClY72L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d6df9e7ce480646?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:01:29+02:00"
+    },
+    {
+      "id": 314207,
+      "name": "Silvester Deko 2027 Set, 12 Lampenschirme, 20 Servietten, ca. 500 Konfetti | Silvester Tischdeko 2027 aus Papier, Schwarz Gold Silber, Tischlichter Ø 8,5×10 cm,",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Y2SYd6JAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dbcceba56d6058b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:01:24+02:00"
+    },
     {
       "id": 295168,
       "name": "Blink Outdoor 4 Kamera 1080p HD, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bewegu",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ab56998f4f19c0cb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:30:49+02:00"
-    },
-    {
-      "id": 65823,
-      "name": "DANISH ENDURANCE Merinowolle Mütze mit Fleece, Beanie, Grün, One size | Merinowolle Mütze mit Fleece, Warm & Stretchy mit weichem Innenfutter für kalte Winterta",
-      "category": "mode",
-      "price": 26.95,
-      "priceBefore": 48.45,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412I8obQ0SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb5d1a72755b49bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:29:19+02:00"
-    },
-    {
-      "id": 313949,
-      "name": "AXV Vibrationsplatte Vibration Plate Rüttelplatte Sport für Zuhause | Vibrationsplatte Testsieger 200W Kraftvolle 120 Stufen Ganzkörperliche Vibrationsboard für",
-      "category": "sonstiges",
-      "price": 69.99,
-      "priceBefore": 99.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41wgAWM4VCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5e514f9115ab7c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:28:34+02:00"
-    },
-    {
-      "id": 313951,
-      "name": "PETLIBRO 5L Futterautomat Katze für 2 Katzen mit 5G WLAN und App | Doppelnapf, Sensor für niedrigen Futterstand, 1–10 Mahlzeiten täglich",
-      "category": "sonstiges",
-      "price": 99.97,
-      "priceBefore": 129.99,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zehjH3-5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/64dc2617d9b7d913?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:28:34+02:00"
     }
   ]
 }
