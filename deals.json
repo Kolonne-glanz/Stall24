@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T04:50:38.664135+00:00",
+  "updated_at": "2026-12-28T04:52:32.307183+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313127,
+      "name": "Playstation Sony PS5 DualSense Wireless Controller Weiß",
+      "category": "medien",
+      "price": 59.99,
+      "priceBefore": 79.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31BdzR4ALjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/07941ab1db9ff0ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:52:09+02:00"
+    },
+    {
+      "id": 313126,
+      "name": "AOXONEL Damen Bifold Leather Wallet RFID blockiert Damen Armband mit kartenhalter-id Fenster geldbörse Small (Rosa3)",
+      "category": "sonstiges",
+      "price": 13.0,
+      "priceBefore": 18.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41BsLKphs9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed70c152fbe6059e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:51:59+02:00"
+    },
     {
       "id": 313125,
       "name": "Orzbow Tragecover Babytrage Winter, Schwarz | Universal Regenschutz Babytrage mit Abnehmbares Oberteil, Wintercover Babytrage mit Korallenvlies-Futter, Vorderta",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/7146574506fd5bbd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:04:44+02:00"
-    },
-    {
-      "id": 313006,
-      "name": "GAMEMAX GM 600B Netzteil PC 600 W, Vollmodular, 80 Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, 140 mm Lüfter, Hochwertige Kondensatoren, 7 Schutzfu",
-      "category": "elektronik",
-      "price": 35.99,
-      "priceBefore": 59.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41zjRFhQvbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67b8a997699a8f80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:03:44+02:00"
-    },
-    {
-      "id": 313005,
-      "name": "Anker SOLIX C300X DC Tragbare Powerstation | 288Wh LiFePO4-Akku, 300W Solargenerator, für Outdoor, Camping, Reisen und Notfälle",
-      "category": "werkzeug",
-      "price": 169.99,
-      "priceBefore": 219.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41fiogZfuOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4d4ce55b1394266?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:03:04+02:00"
     }
   ]
 }
