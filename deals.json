@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T22:50:47.368575+00:00",
+  "updated_at": "2026-12-28T22:52:27.748447+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 302501,
+      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Hoody Mw0mw39997 Pullover Hoodie, Toskanische Traube, XXL",
+      "category": "mode",
+      "price": 46.61,
+      "priceBefore": 64.17,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31TNeBqb-uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/28617d555f74bb65?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:52:19+02:00"
+    },
+    {
+      "id": 315461,
+      "name": "PrimeCrest Sweatshirt Herren Pullover Winter Baumwolle Fleecepullover Thermo Fleece Solid Langarm Winterpullover Ohne Kapuze Rundhals Slim Fit Sweatshirts Warme",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31AVAPuCJnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/acd803764de2db6c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:51:54+02:00"
+    },
+    {
+      "id": 314945,
+      "name": "FairyStyle Weihnachtsteppich 120x170 cm, Weihnachtsbaum Motiv, Rot | ca. 6mm Ultradünn, Waldtiere Weihnachten, Waschbarer Festtagsteppich Wohnzimmer, Wintertepp",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61-sKuE2V0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6a20e4e4a8f5c6e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:51:19+02:00"
+    },
+    {
+      "id": 279138,
+      "name": "adidas Unisex Starlancer Club Ball Recreation Ball, Lucid Lemon/Black, 5",
+      "category": "sonstiges",
+      "price": 10.99,
+      "priceBefore": 18.0,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OSrWRLuCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a940ac788d4ad521?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:51:14+02:00"
+    },
     {
       "id": 315458,
       "name": "LittleZoom T1 E Scooter Kinder, 6.5\", 6-12 Jahre, 1.2-1.6m | Motor 130W (Max. 200W), Reichweite 10KM, 3 Fahrstufen, LED Licht 7 Farben, Faltbar, Tragbar",
@@ -3266,20 +3322,6 @@
       "updated": "2026-12-28T20:36:59+02:00"
     },
     {
-      "id": 314945,
-      "name": "FairyStyle Weihnachtsteppich 120x170 cm, Weihnachtsbaum Motiv, Rot | ca. 6mm Ultradünn, Waldtiere Weihnachten, Waschbarer Festtagsteppich Wohnzimmer, Wintertepp",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61-sKuE2V0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a20e4e4a8f5c6e1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:36:49+02:00"
-    },
-    {
       "id": 315222,
       "name": "Belts",
       "category": "mode",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/6ec16eeae952141b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:27:54+02:00"
-    },
-    {
-      "id": 315207,
-      "name": "Champion RD18 Low B Ps Low Top Jungen Schuhe Weiß Ww001 33.5 EU",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 34.95,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21eXBFh8meL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81e025b1f4076ced?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:26:54+02:00"
-    },
-    {
-      "id": 19283,
-      "name": "Lifewit 105L Wäschekorb mit Deckel, faltbarer Wäschesammler, Beige | Große Wäschebox mit entnehmbarem Wäschesack und Tragegriffen, Schmutzwäschebehälter für Sch",
-      "category": "haushalt",
-      "price": 16.12,
-      "priceBefore": 25.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41LUQFTNtvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6eb03e161349f0c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:26:29+02:00"
-    },
-    {
-      "id": 93,
-      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:25:39+02:00"
     }
   ]
 }
