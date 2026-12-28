@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T20:30:55.601063+00:00",
+  "updated_at": "2026-12-28T20:32:25.064331+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 300406,
+      "name": "Melitta BellaCrema Intenso, Ganze Kaffeebohnen, Stärke 4, 1kg & BellaCrema Speciale, Ganze Kaffeebohnen, Stärke 2, 1kg",
+      "category": "lebensmittel",
+      "price": 28.27,
+      "priceBefore": 42.98,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61OuRI2BlTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2fae5fb42a370341?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:32:24+02:00"
+    },
+    {
+      "id": 302905,
+      "name": "OREO Original Kakaokekse mit Vanillecremefüllung, 154 g (16er-Pack) | Knusprige Schokoladenkekse gefüllt mit glatter Vanillecreme für ein klassisches Geschmacks",
+      "category": "lebensmittel",
+      "price": 14.87,
+      "priceBefore": 30.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51U2i1YhQPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fccf04d15835ddaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:32:09+02:00"
+    },
     {
       "id": 293242,
       "name": "CYBEX Gold Kindersitz Pallas G3 i-Size Plus, Stone Grey | Ab ca. 15 Monate bis ca. 12 Jahre, 76 bis 150 cm, ca. 9 bis 50 kg, neigungsverstellbare Kopfstütze, in",
@@ -1472,20 +1500,6 @@
       "url": "https://s.pirat.deals/2f6404abbf65562f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:21:49+02:00"
-    },
-    {
-      "id": 302905,
-      "name": "OREO Original Kakaokekse mit Vanillecremefüllung, 154 g (16er-Pack) | Knusprige Schokoladenkekse gefüllt mit glatter Vanillecreme für ein klassisches Geschmacks",
-      "category": "lebensmittel",
-      "price": 14.87,
-      "priceBefore": 30.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51U2i1YhQPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fccf04d15835ddaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:21:39+02:00"
     },
     {
       "id": 296471,
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/425598db62d4ddd3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:00:39+02:00"
-    },
-    {
-      "id": 305713,
-      "name": "Puzzle Potato Anti-Gravity - Rätselbox aus Holz für Erwachsene, Escape Room Spiel mit Geheimfach, Knobelspiel als Geschenk (Kristallblau)",
-      "category": "spielzeug",
-      "price": 24.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412TuemX47L._SL500_.jpg",
-      "url": "https://s.pirat.deals/81fdc946685d1a71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:00:04+02:00"
     }
   ]
 }
