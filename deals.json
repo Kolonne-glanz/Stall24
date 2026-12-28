@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:44:22.626678+00:00",
+  "updated_at": "2026-12-28T22:47:21.169440+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 291551,
+      "name": "adidas Damen Essentials 3-Stripes Open Hem French Terry Pants, Wonder Alumina/White, S",
+      "category": "sonstiges",
+      "price": 32.5,
+      "priceBefore": 50.0,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21SaaG9PNCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06dd580a5d58b561?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:45:14+02:00"
+    },
+    {
+      "id": 196413,
+      "name": "Silit Pfanne Induktion 28 cm, Alugusspfanne antihaftbeschichtet, Antihaftbeschichtung, backofenfest bis 70 Grad, für alle Herdarten geeignet, Handwäsche",
+      "category": "haushalt",
+      "price": 42.69,
+      "priceBefore": 62.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21qkj4Yi+7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b421651db1a56743?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:44:29+02:00"
+    },
     {
       "id": 315453,
       "name": "PUMA Kinder Trainingssjacke teamRISE Training Poly Jacket Jr 657393, Peacoat-Puma White, 152",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6d6d24cdddb6df64?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:23:59+02:00"
-    },
-    {
-      "id": 153799,
-      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
-      "category": "lebensmittel",
-      "price": 16.54,
-      "priceBefore": 27.9,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:23:54+02:00"
-    },
-    {
-      "id": 315200,
-      "name": "Utensilsto 6 Paar Socken Jungen 31-34 Tennissocken Baumwolle Kindersocken | Sportsocken für Mädchen Jungen Schulkind",
-      "category": "mode",
-      "price": 3.96,
-      "priceBefore": 10.99,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411vwgm298L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb563b6386342033?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:22:19+02:00"
     }
   ]
 }
