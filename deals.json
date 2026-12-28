@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T00:08:23.452815+00:00",
+  "updated_at": "2026-12-28T00:10:40.090446+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 8125,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 30.72,
+      "priceBefore": 60.0,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:10:39+02:00"
+    },
+    {
+      "id": 74834,
+      "name": "Samsung SSD 990, Interne M.2 NVMe SSD Festplatte, 2TB, PCIe 4.0 x4 | Datenspeicher, NVMe 2.0, Bis zu 7.250/6.450 MB/s Lese-/Schreibgeschwindigkeit, Für Arbeit, ",
+      "category": "elektronik",
+      "price": 391.85,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31YO67hrAiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:10:29+02:00"
+    },
+    {
+      "id": 291419,
+      "name": "Logitech G G522 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset, Full-Band-Mikrofon, Tri-Connect (Lightspeed, Bluetooth, USB A auf C), LIGHTS",
+      "category": "elektronik",
+      "price": 185.92,
+      "priceBefore": 239.98,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41SNm43xAwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8a9c7d24331a8da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:10:24+02:00"
+    },
+    {
+      "id": 292460,
+      "name": "Samsung 990 EVO NVMe M.2 SSD 2 TB, PCIe 4.0 x4 / PCIe 5.0 x2, NVMe 2.0 (2280), 5.000 MB/s Lesen, 3.200 MB/s Schreiben, Interne SSD für Gaming und Grafikbearbeit",
+      "category": "elektronik",
+      "price": 319.37,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31ZaloLv5FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55cc8099bad4039b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:10:04+02:00"
+    },
+    {
+      "id": 291421,
+      "name": "Logitech G Astro A20 X Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset mit 2-System PLAYSYNC Audio, Bluetooth, LIGHTSYNC RGB und 48-kHz-Boom-",
+      "category": "elektronik",
+      "price": 202.92,
+      "priceBefore": 259.98,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41SzYWl9CZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fd0e752a2cb9282?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:09:54+02:00"
+    },
+    {
+      "id": 312860,
+      "name": "CRAFTYMELODY Abnehmbarer Kunstkragen Weißes Polyester Halbhemd Falscher Dickey Kragen Rüschen Jacquard Einsätze Ausgehöhlter Hoher Halsausschnitt Victoria Kunst",
+      "category": "spielzeug",
+      "price": 6.09,
+      "priceBefore": 22.22,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/41HIjNdTFpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c0de79b490c1035?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:09:24+02:00"
+    },
+    {
+      "id": 312859,
+      "name": "bugatti man-Herren - Sneakers-341-ADT05, Blue, 43",
+      "category": "mode",
+      "price": 33.0,
+      "priceBefore": 79.95,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/31cu6uUgMPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2bd32d5306ccb073?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:08:34+02:00"
+    },
     {
       "id": 312858,
       "name": "Under Armour Herren Turbulence 3 Shoes Blau 44",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/52743bf1f6950dd9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:48:24+02:00"
-    },
-    {
-      "id": 290700,
-      "name": "Amazfit Active Max Smartwatch 48mm, 25 Tage Akku, Offline-Karten, NFC, GPS | 1,5\" AMOLED-Display, 4GB Speicher, 170+ Sportmodi, 5 ATM Wasserschutz, Herzfrequenz",
-      "category": "sonstiges",
-      "price": 95.71,
-      "priceBefore": 169.9,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41FV2R4zRHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df8096ea86377094?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:48:14+02:00"
-    },
-    {
-      "id": 312744,
-      "name": "Superfit Baby - Mädchen GROOVY Boot, Schneestiefel 1006316, ROSA/GRAU 5500, 20",
-      "category": "mode",
-      "price": 55.99,
-      "priceBefore": 84.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31xKUKmi-KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7a8e7ac6b95238a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:47:59+02:00"
-    },
-    {
-      "id": 312743,
-      "name": "Calvin Klein Damen Chunky Cupsole Lace-up LTH Met Yw0yw01948 Low-Top, Weiß, helles Weiß, Silber, 39 EU",
-      "category": "mode",
-      "price": 54.91,
-      "priceBefore": 129.9,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/21vtHh4p9LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b16f01b86250474e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:47:29+02:00"
-    },
-    {
-      "id": 50203,
-      "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
-      "category": "elektronik",
-      "price": 35.0,
-      "priceBefore": 49.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31EVlj70VkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:47:24+02:00"
-    },
-    {
-      "id": 312741,
-      "name": "CHAOKE Liegeergometer für Zuhause mit 16-stufigem Magnetwiderstand | Heimtrainer Fahrrad mit Smart-App und Herzfrequenzsensoren, verstellbare Rückenlehne. Leise",
-      "category": "sonstiges",
-      "price": 209.99,
-      "priceBefore": 309.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41OUQ2h85yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/854bbca46074c0d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:46:39+02:00"
-    },
-    {
-      "id": 125510,
-      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 15.99,
-      "discount": 13,
-      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:46:34+02:00"
-    },
-    {
-      "id": 301617,
-      "name": "FILA Damen Superbubble Wmn Sneaker, Affogat, 37 EU",
-      "category": "mode",
-      "price": 55.95,
-      "priceBefore": 80.0,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/21yG1hnzQgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4464bc9bf7f635d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:46:24+02:00"
     }
   ]
 }
