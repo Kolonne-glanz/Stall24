@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T20:24:25.351328+00:00",
+  "updated_at": "2026-12-28T20:26:53.281343+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315297,
+      "name": "OtterBox Defender Pro Pixelsnap Hülle für Pixel 11/Pixel 11 Pro, Schwarz | stoßfest, sturzsicher, extrem robust, Schutzhülle mit Magneten, 7X getestet nach Mili",
+      "category": "elektronik",
+      "price": 42.75,
+      "priceBefore": 69.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ptZPR04RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb3db3092bfc5405?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:26:24+02:00"
+    },
     {
       "id": 315296,
       "name": "FINGERINSPIRE 4 Stück Konfetti Party Muster Malschablonen Mit Pinsel 15x15cm Breitem Band Stern Feiervorlage Festliche Feuerwerks Schablone DIY Bastelvorlage Fü",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/c8a94c605202a7ba?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:56:54+02:00"
-    },
-    {
-      "id": 216531,
-      "name": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 2 abnehmbare Glasbehälter & Deckel, 1.700 W",
-      "category": "haushalt",
-      "price": 119.0,
-      "priceBefore": 179.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+YsmAMFIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23bed4987782ee01?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:56:29+02:00"
     }
   ]
 }
