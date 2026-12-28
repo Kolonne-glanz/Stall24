@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T06:52:21.926659+00:00",
+  "updated_at": "2026-12-28T06:54:24.742666+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313304,
+      "name": "BRIO World Einsturzbrücke - Spielzeug ab 3 Jahre | BRIO Holzeisenbahn-Zubehör, Kleinkindspielzeug, Geschenk für Jungen und Mädchen",
+      "category": "spielzeug",
+      "price": 27.88,
+      "priceBefore": 35.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41Sc6wN9egL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b36cc41c09ce752?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:54:14+02:00"
+    },
+    {
+      "id": 305229,
+      "name": "Tommy Hilfiger Herren ESS Seasonal Fleece Crewneck Mw0mw40000 Pullover Sweatshirt, Leichte Narzisse, L",
+      "category": "mode",
+      "price": 37.2,
+      "priceBefore": 99.9,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/313RR4H3PlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3cad500648f983a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:54:04+02:00"
+    },
+    {
+      "id": 313302,
+      "name": "Sorel Snow Angel, Winter Schneestiefel für Damen, Rootbeer, Größe 39 EU",
+      "category": "mode",
+      "price": 105.74,
+      "priceBefore": 160.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/4166XGbJqUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91a33ba777dc17e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:53:29+02:00"
+    },
+    {
+      "id": 202233,
+      "name": "SANDISK 64 GB Ultra, USB-A Laufwerk, bis zu 130 MB/s Lesen- altes Modell | USB Flash- Laufwerk für Laptops und Desktop-PCs, bis zu 10-mal schneller als Standard",
+      "category": "elektronik",
+      "price": 12.99,
+      "priceBefore": 18.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/315vLm4T1OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1cd29ac47013c9ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:53:24+02:00"
+    },
+    {
+      "id": 313300,
+      "name": "LOWA Stiefel mittel CAMINO EVO GTX stahlblau/kiwi, 41",
+      "category": "mode",
+      "price": 210.0,
+      "priceBefore": 300.0,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31AnlC5dNkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d324ea70ef2a5bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:53:09+02:00"
+    },
+    {
+      "id": 313299,
+      "name": "Head Tour Tennisschläger Bag L, Pink | 7-9 Tennisschläger | Separates Schuhfach",
+      "category": "sonstiges",
+      "price": 64.49,
+      "priceBefore": 100.0,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41e5DRv45kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44a541759e28fbc0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:52:34+02:00"
+    },
     {
       "id": 311153,
       "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/9ba079b34f7ddb16?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:38:44+02:00"
-    },
-    {
-      "id": 313184,
-      "name": "Gonso Sura Light, Damen Fahrradjacke, Wasserdichte Regenjacke | Wasserdicht bis 10.000 mm, Winddicht, G-Tex, 2-Lagenlaminat & getapte Nähte, Perfekt für das gan",
-      "category": "sonstiges",
-      "price": 49.0,
-      "priceBefore": 68.44,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41GS8Bm1dRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b80d2c9c051c485?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:38:34+02:00"
-    },
-    {
-      "id": 59297,
-      "name": "OLIGHT Perun 3 Stirnlampe aufladbar, 3000 Lumen, bis zu 20 Tage Laufzeit | 7 Lichtmodi, wiederaufladbar Kopflampe wandern mit rotlicht, Sensor und Stirnband, LE",
-      "category": "haushalt",
-      "price": 75.57,
-      "priceBefore": 107.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41883szECvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/656f53b986065a6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:38:29+02:00"
-    },
-    {
-      "id": 313182,
-      "name": "Skechers Herren Contour Foam Cozy Fit Slip-Ins, Black Mesh, 42 EU",
-      "category": "mode",
-      "price": 50.91,
-      "priceBefore": 89.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31jc882+1rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a8ebc48d7f9d8401?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:37:49+02:00"
-    },
-    {
-      "id": 239,
-      "name": "Ninja SLUSHi Maschine für Slush, Eis-Cocktails, Frappé, 1,9 L, Blau & Grau | Milchshakes & gefrorener Saft, ohne Eis oder Vorbereitungsaufwand, WhisperChill-Tec",
-      "category": "haushalt",
-      "price": 199.99,
-      "priceBefore": 349.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41WsZuZhiyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72918b8d67276a67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:37:34+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:37:34+02:00"
-    },
-    {
-      "id": 313179,
-      "name": "Skechers Damen Contour Foam In Motion Slip-InTurnschuhe, White Mesh/Black Duraleather/Leather/Gray Tri, 39 EU",
-      "category": "mode",
-      "price": 48.99,
-      "priceBefore": 89.95,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/31TSik+ednL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5afd3efed5ae591?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:37:04+02:00"
     }
   ]
 }
