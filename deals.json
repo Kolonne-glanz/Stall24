@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:20:40.047794+00:00",
+  "updated_at": "2026-12-28T00:22:25.364382+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312884,
+      "name": "Calvin Klein Damen Bralette, Poseidon Blue, S",
+      "category": "mode",
+      "price": 23.0,
+      "priceBefore": 47.9,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41BCH-DOV8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/edc65b1634a9976f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:22:24+02:00"
+    },
+    {
+      "id": 312883,
+      "name": "Superfit Mädchen Kicks ROSA/Silber 5510",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 69.95,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/21ee-6HI7-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2041e8c98902898?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:21:19+02:00"
+    },
     {
       "id": 214963,
       "name": "Calvin Klein Damen Cupsole Sneaker Low Top, Rot (Bordeaux/Bright White), 38",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/cfcf9ba5a3b8acf4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:03:19+02:00"
-    },
-    {
-      "id": 312764,
-      "name": "Crocs Unisex Kinder Crocband Clog Kids Clog, Bright Cobalt/Charcoal, 19/20 EU",
-      "category": "mode",
-      "price": 18.07,
-      "priceBefore": 31.99,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/41a2kUz+ipL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef10b6547c25ed8e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:02:54+02:00"
-    },
-    {
-      "id": 200939,
-      "name": "Paco Home Hochflor Teppich Wohnzimmer rutschfest Fellteppich Shaggy Flauschig Weich Modern Kunstfell Fell Imitat Einfarbig, Grösse:80x150 cm, Farbe:Grau",
-      "category": "haushalt",
-      "price": 11.96,
-      "priceBefore": 19.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51Qm9tJnV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/842cfc97057790e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:02:29+02:00"
     }
   ]
 }
