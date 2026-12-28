@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T08:04:22.722171+00:00",
+  "updated_at": "2026-12-28T08:06:21.539939+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313472,
+      "name": "Aseniza Damen Schlafanzug Kurz Pyjama Shorty Set Baumwolle Sommer Kurzarm Top Schlafhose Sleepwear Nachtwäsche Hausanzug Brusttasche Navyblau XXL",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41FGGHQccsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55a3570630f2364b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:06:14+02:00"
+    },
+    {
+      "id": 313471,
+      "name": "Skechers Damen Uno Night Shades Sneaker, Hot Pink Durabuck, 38 EU",
+      "category": "mode",
+      "price": 52.61,
+      "priceBefore": 89.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31Rm2y2sxiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6acf773a571e7737?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:05:24+02:00"
+    },
+    {
+      "id": 313470,
+      "name": "Inateck Surface Pro 12 13'' Smart AI Tastatur | Kompatibel mit Pro 12 (2026)/11/10/9/8/X, Touchpad, 7 FarbigerBeleuchtung, Stiftablage, QWERTZ",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 69.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41j+znch0tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7bd5b3368e64bbcc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:05:19+02:00"
+    },
+    {
+      "id": 313469,
+      "name": "ECCO Damen Classic Sneaker Bootie Schwarz 35",
+      "category": "mode",
+      "price": 52.0,
+      "priceBefore": 160.0,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/31TpYdtGpGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e85a2f12eb0f707?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:05:09+02:00"
+    },
+    {
+      "id": 313468,
+      "name": "BOSS Passenger 10256683 01",
+      "category": "mode",
+      "price": 35.94,
+      "priceBefore": 89.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/21oH+-WdhPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b6cce943712f073?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:05:04+02:00"
+    },
+    {
+      "id": 222972,
+      "name": "dreame L50s Pro Ultra Saugroboter mit Wischfunktion, 30.000 Pa | Mopp-Selbstreinigung 100 °C, Ecken/Kanten-Tiefenreinigung, DuoBrush mit 100% Haarentwirrung, 4 ",
+      "category": "haushalt",
+      "price": 499.0,
+      "priceBefore": 749.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41cwY0ToP8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f340d19defcabd7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:04:39+02:00"
+    },
     {
       "id": 6715,
       "name": "Amazon Echo Spot, Blau | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/77fe61a28d95fa12?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:19:34+02:00"
-    },
-    {
-      "id": 8037,
-      "name": "Chupa Chups Zungenmaler Lutscher, Dose mit 100 Lollis in 3 Sorten | Praktische Dose mit 100 zungenfärbenden Lollys in den Sorten Cola, Kirsch, Orange, Lollipops",
-      "category": "lebensmittel",
-      "price": 12.81,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51yeKbcQd8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e1a91e9e4e53665c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:19:34+02:00"
-    },
-    {
-      "id": 152217,
-      "name": "Beurer MG 10 Massageball mit Vibration, ergonomischer Form und tiefenwirksamer Oberflächenstruktur, für die gezielte Triggerpunkt-Massage von verspannten Muskel",
-      "category": "drogerie",
-      "price": 13.6,
-      "priceBefore": 20.49,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41bZ8GOfsyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9748d89031c14ab6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:18:54+02:00"
-    },
-    {
-      "id": 313350,
-      "name": "Tommy Hilfiger Damen Tote Bag Tasche Modern mit Branding, Beige (Safari Canvas), Einheitsgröße",
-      "category": "mode",
-      "price": 46.75,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xxSEYT7LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/236582d42d54ac14?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:18:04+02:00"
-    },
-    {
-      "id": 109313,
-      "name": "PUMA Unisex Epic Flip V3 Flip-Flops, Poised Pink-Berry, 42 EU | Reinschlüpfen und den Sommer spüren, leichtes Fußbett aus EVA und strukturierte Sohle für Strand",
-      "category": "mode",
-      "price": 7.5,
-      "priceBefore": 17.95,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41i6zpxtjxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16897a88a0acbc12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:17:19+02:00"
-    },
-    {
-      "id": 313348,
-      "name": "MONDO Toys - Basket Junior - Basketballkorb mit mobiler Basketballanlage Säule | hohe Stabilität | Höhenverstellbar von 165 bis 205 cm - 18294",
-      "category": "sonstiges",
-      "price": 16.34,
-      "priceBefore": 114.09,
-      "discount": 86,
-      "image": "https://m.media-amazon.com/images/I/31M+Fp5Yv7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d394a43fcae4034e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:17:04+02:00"
-    },
-    {
-      "id": 245707,
-      "name": "IronMaxx Protein Adventskalender 2026 | 24 sportliche Überraschungen für Fitness-Fans | High Protein Riegel, Shakes & mehr | Limitierte Fitness-Geschenkidee",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 59.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51GvOuokPPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b65a3903d76fd7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:16:44+02:00"
     }
   ]
 }
