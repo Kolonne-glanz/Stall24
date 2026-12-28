@@ -38,7 +38,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RESOLVE_REDIRECTS: "0"
-          MIN_DISCOUNT: "75"
+          MIN_DISCOUNT: "60"
         run: python watcher.py
 
       - name: deals.json aktualisieren
