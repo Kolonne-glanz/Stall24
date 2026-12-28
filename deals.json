@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T06:10:37.388400+00:00",
+  "updated_at": "2026-12-28T06:12:24.850742+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313231,
+      "name": "NEXT Jungen Kurzärmelige Slim Fit Hemden Baumwolle, 5er-Pack | Weiß, 116, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tr",
+      "category": "mode",
+      "price": 8.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21z4frCNmhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6375bdb88f2895c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:12:14+02:00"
+    },
+    {
+      "id": 313230,
+      "name": "WINGO Kapodaster für Westerngitarre Akustik E-Gitarre, 10 Plektren Schwarz | Schnellverschluss, Starke Feder, 10 Rutschfeste Plektren",
+      "category": "medien",
+      "price": 12.79,
+      "priceBefore": 15.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41WWWQFq+aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc07a3dd81945827?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:11:44+02:00"
+    },
+    {
+      "id": 313229,
+      "name": "Inateck 38.5-46.2L Reiserucksack Erweiterbarer Handgepäck Rucksack,Grau | Spritzwassergeschütztes Carry on Kabinenrucksack Flugzeug Backpack, Herren Damen für 1",
+      "category": "elektronik",
+      "price": 39.98,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/413aJucXKdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/650fb28d7a571f70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:11:34+02:00"
+    },
+    {
+      "id": 313228,
+      "name": "Paintersisters Studio Staffelei 147 - für Keilrahmen bis 200 cm, mit großer Ablage für Malutensilien, Atelierstaffelei aus Buchenholz FSC®, Holzstaffelei",
+      "category": "haushalt",
+      "price": 99.95,
+      "priceBefore": 129.95,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41lnXsHLaXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5fd47fb0ccdc796a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:11:24+02:00"
+    },
+    {
+      "id": 313227,
+      "name": "Brennenstuhl 1153904314 Steckdosenleiste \"Eco-Line\", 4-fach, schwarz",
+      "category": "werkzeug",
+      "price": 12.61,
+      "priceBefore": 19.77,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/21+bbC+LDeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:11:19+02:00"
+    },
+    {
+      "id": 66467,
+      "name": "Govee LED Strip RGBIC Pro 5m, Smart LED Streifen Funktioniert mit Alexa | Funktioniert mit Google Assistant, Beschichtes Lichtband LED Leiste Sync mit Musik, Ap",
+      "category": "haushalt",
+      "price": 29.99,
+      "priceBefore": 39.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/515mv2kM+-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8a2c39c364f078e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:10:59+02:00"
+    },
     {
       "id": 313224,
       "name": "FLEXISPOT Höhenverstellbarer Schreibtisch Gestell mit Dual-Motor | 3-stufige Säulen für 60–125 cm Höhenverstellung, Flexibles Tischgestell für Sitz-Steh-Arbeits",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/880ea2678921e7a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:20:19+02:00"
-    },
-    {
-      "id": 308278,
-      "name": "Superfit Mädchen Bonny Hausschuh, Blau Pink 8800, 31 EU",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 27.95,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/31W63qxS9hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3f1a01193365f7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:19:24+02:00"
-    },
-    {
-      "id": 313110,
-      "name": "Superfit Jungen Bill Hausschuhe, Blau Weiß 8800, 26 EU",
-      "category": "mode",
-      "price": 16.74,
-      "priceBefore": 25.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/318gxd-GFwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6427c26f4e854b11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:19:14+02:00"
-    },
-    {
-      "id": 313109,
-      "name": "Peu Cami FW",
-      "category": "mode",
-      "price": 45.79,
-      "priceBefore": 69.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31en1H37TVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32516106b48c175b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:19:04+02:00"
-    },
-    {
-      "id": 220946,
-      "name": "Crocs Crocband Clog, Schwarz, Kleinkind, EU 20-21 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu reinigen; C",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 39.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/414KPAd4+SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/356fda333411b88a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:18:39+02:00"
-    },
-    {
-      "id": 290886,
-      "name": "DJI Osmo Pocket 3 Kreativ Combo Bundle, vlog Kamera 4K mit 1-Zoll-CMOS | 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles Scharfstellen",
-      "category": "elektronik",
-      "price": 439.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31a+cX3KI7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd7ca2d1b3ae99c3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:18:29+02:00"
-    },
-    {
-      "id": 313106,
-      "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
-      "category": "elektronik",
-      "price": 389.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/417k6XyVOoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:17:24+02:00"
     }
   ]
 }
