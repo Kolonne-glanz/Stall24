@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T01:50:37.951819+00:00",
+  "updated_at": "2026-12-28T01:52:23.293450+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 297356,
+      "name": "Calvin Klein Damen Pufferjacke Essential Short Down mit Kapuze, Blau (Blue Nights), S",
+      "category": "mode",
+      "price": 76.0,
+      "priceBefore": 126.08,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41rXtZ+KGaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f2ee0f67d55b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:52:14+02:00"
+    },
+    {
+      "id": 302566,
+      "name": "Calvin Klein Herren Ls Solid Oxford Klassisches Hemd Lv140em125 Andere Hemden (1er Pack), Blau (Kombiblau), M",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 89.9,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/4138kmLl2FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/875c884988aab2ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:51:54+02:00"
+    },
+    {
+      "id": 293964,
+      "name": "720 Hirise Super Skinny Don't Let It Go",
+      "category": "mode",
+      "price": 31.06,
+      "priceBefore": 47.14,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31TVM-+RMHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1110812b477bebf1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:51:44+02:00"
+    },
     {
       "id": 312992,
       "name": "IBF 120 cm Schwarz Moderne Schuhbank Schuhschrank Sitzbank mit Stauraum | Farmhouse Design Holz Metall Sitzbank Schuhbank Schuhschrank Stauraum Sitzfläche Flur ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:16:39+02:00"
-    },
-    {
-      "id": 312875,
-      "name": "BOSS SW_Placket Polo 10280170 01",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/210wOe92jYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a8f3662f3c48793?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:16:09+02:00"
-    },
-    {
-      "id": 312874,
-      "name": "NYX Professional Makeup, Wonder Snatch Concealer, flüssig-cremige Formel, soft-mattes Finish, wasserfest, färbt nicht ab, spendet bis zu 24 Stunden Feuchtigkeit",
-      "category": "drogerie",
-      "price": 3.0,
-      "priceBefore": 8.21,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/41uwXHCRNML._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa59e6bba98ff48a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:15:39+02:00"
-    },
-    {
-      "id": 312873,
-      "name": "WoldoClean Fensterputzroboter Reiniger 5L - kompatibel mit Ecovacs Winbot | Reinigungslösung schaumarm streifenfrei, gebrauchsfertig, löst Fett und Fingerabdrüc",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 59.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/51BAdfRCmaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/658c4771dd2e8222?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:13:39+02:00"
     }
   ]
 }
