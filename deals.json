@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:18:24.610482+00:00",
+  "updated_at": "2026-12-28T19:20:40.293584+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293942,
+      "name": "VAUDE Kinderrucksack Jungen & Mädchen Puck – Blau | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe",
+      "category": "sonstiges",
+      "price": 35.87,
+      "priceBefore": 53.0,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hQT6Ah6cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac8f001fcde6c585?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:20:24+02:00"
+    },
+    {
+      "id": 74692,
+      "name": "Helly Hansen Damen Jacke W Aden Long Jacket, Schwarz, M, 62648",
+      "category": "sonstiges",
+      "price": 62.71,
+      "priceBefore": 140.0,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ceB9oLOKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9458520dc3106562?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:20:14+02:00"
+    },
+    {
+      "id": 315193,
+      "name": "Tommy Hilfiger Core Harlem Essential Twill Mw0mw41997 Chino, Beige, 28 W/32 L für Herren",
+      "category": "mode",
+      "price": 20.87,
+      "priceBefore": 99.9,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hpoSYllRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45d536ed0d6fec9e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:19:44+02:00"
+    },
+    {
+      "id": 315192,
+      "name": "Toyete 120M Lichterkette Outdoor für Weihnachtsdeko, Warmweiß | Weihnachtsbeleuchtung mit Fernbedienung, Wasserdicht, 8 Modi mit Timer, Dekoration für Partys, I",
+      "category": "haushalt",
+      "price": 27.99,
+      "priceBefore": 55.98,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61RqNKZpEEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/758f8aec91d03724?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:18:49+02:00"
+    },
     {
       "id": 300045,
       "name": "OSCOO 512GB NVMe SSD – M.2 2242 PCIe Gen4x4 Interne Solid-State-Drive | Bis zu 4800 MB/s Lesen & 2800 MB/s Schreiben, 3D NAND, Kompaktes Hochgeschwindigkeitsspe",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/1775b79dc76e43ab?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:09:14+02:00"
-    },
-    {
-      "id": 147841,
-      "name": "Schiesser Herren Schlafanzug lang - Nightwear Set",
-      "category": "mode",
-      "price": 39.87,
-      "priceBefore": 59.95,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318C5xJ7BUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee6521397e40874d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:09:09+02:00"
-    },
-    {
-      "id": 207188,
-      "name": "TOM TAILOR Jungen Kinder Matt Extra Skinny Jeans, 10110 - Blue Denim, 134",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 22.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rsoTXfpIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d916c8de9b3fd3a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:08:24+02:00"
-    },
-    {
-      "id": 283622,
-      "name": "TZJS Kinderstiefel Jungen Mädchen Reißverschluss Wanderschuhe(Kamel 29) | Wasserdicht Rutschfest Leicht,Herbst Winter Übergangsschuhe,Wanderschuhe Halbschuhe St",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 42.95,
-      "discount": 77,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4152lpCSu0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a1b1cb3d8f13b12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:08:19+02:00"
-    },
-    {
-      "id": 158197,
-      "name": "AXEVMEN Thermo Winterhandschuhe Herren Damen,Touchscreen | wasserdichte Warme Fahrradhandschuhe, Plüschfutter, Winddicht & rutschfest für SKI, Outdoor, Laufen W",
-      "category": "sonstiges",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41evQpW8miL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7d40a5e3c32005d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:07:44+02:00"
     }
   ]
 }
