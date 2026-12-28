@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T07:01:24.957466+00:00",
+  "updated_at": "2026-12-28T07:02:39.064962+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310352,
+      "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
+      "category": "mode",
+      "price": 19.96,
+      "priceBefore": 49.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31UNU9LE-DS._SL500_.jpg",
+      "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:02:19+02:00"
+    },
+    {
+      "id": 313316,
+      "name": "Fadlash DIY Wimpernverlängerungsset 0.07 D Curl Mix 8-16mm 100D Fluffy Wispy Einzellaschen Cluster Wimpern Mit Kleber Und Versiegelung Wimpernset Remover Und Pi",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 12.99,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/51B3b3pKMSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/94789aa6c7258745?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:01:59+02:00"
+    },
+    {
+      "id": 313314,
+      "name": "Capslpad Sofabezug Waschbar, rutschfeste Dicke Sofa, BaumwolleWeiß 70x180cm | Für 2 3 4 Sitzer, Ledersofa, Familien mit Kindern und Haustieren, Wohnzimmer, Chai",
+      "category": "haushalt",
+      "price": 9.5,
+      "priceBefore": 19.99,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/51bUxNbUg0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/349e1693fa438aa8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:01:39+02:00"
+    },
+    {
+      "id": 313315,
+      "name": "tectake® Aktenschrank, Büroschrank abschließbar, Mehrzweckschrank aus Stahl, Allzweckschrank mit 2 Türen, inkl. 3 höhenverstellbare Einlegeböden, Aktenschrank a",
+      "category": "haushalt",
+      "price": 155.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41ywyeJXoXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c3a4e8f92f068f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:01:39+02:00"
+    },
+    {
+      "id": 205261,
+      "name": "Rose Kinder Werkzeugset, 3 n 1 Gartengeräte für Kleinkinder mit Geräuschen und Lichtern, Lautstärkeregelung, Spielzeug-Rasentrimmer, Laubbläser und Heckenschere",
+      "category": "spielzeug",
+      "price": 10.0,
+      "priceBefore": 31.48,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/51Yhy3JAuJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c6ca77bbcdcdec5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:01:34+02:00"
+    },
     {
       "id": 313312,
       "name": "Wimpern Lashes Wimpern Extensions, FADLASH Gemischte 8-16mm 100D+200D für natürlichen zu Hause mit Wimpernkleber Dauerhaft, Wimpern Pinzette und Wimpern Remover",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/8101b57691831f38?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:53:09+02:00"
-    },
-    {
-      "id": 313198,
-      "name": "Google Pixel 10a 128GB Obsidian + Buds 2a - Iris",
-      "category": "elektronik",
-      "price": 550.98,
-      "priceBefore": 698.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/31hPKPQT1BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d84396aee24fd9f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:53:09+02:00"
-    },
-    {
-      "id": 302498,
-      "name": "Geox Woman D ANNYTAH MOC B A Moccasins LT Brown 42_EU",
-      "category": "mode",
-      "price": 48.0,
-      "priceBefore": 110.0,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31NWXzbjObL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b639c25f21b44589?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:52:29+02:00"
-    },
-    {
-      "id": 313195,
-      "name": "SANDISK Ultra Slider 1 TB, USB-Type-C™-Laufwerk, bis zu 400 MB/s Lesen | USB Flash-Laufwerk, für USB-C-Laptops, Tablets & Type-C-Geräte, einziehbarer Anschluss,",
-      "category": "elektronik",
-      "price": 122.38,
-      "priceBefore": 206.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31oB-PpXQBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/694994aa58c250a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:52:09+02:00"
-    },
-    {
-      "id": 311769,
-      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
-      "category": "haushalt",
-      "price": 12.95,
-      "priceBefore": 16.95,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
-      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:51:04+02:00"
-    },
-    {
-      "id": 292996,
-      "name": "Ring Akku-Videotürklingel 2K (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
-      "category": "elektronik",
-      "price": 49.99,
-      "priceBefore": 149.98,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/21cvTveVB+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a54014a464bc64cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:49:39+02:00"
     }
   ]
 }
