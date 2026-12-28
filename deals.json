@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T14:44:27.470454+00:00",
+  "updated_at": "2026-12-28T14:46:42.255989+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314640,
+      "name": "Ersatz Fernbedienung für Samsung Smart TV, Universal Fernbedienung kompatibel mit Samsung Smart TV Crystal UHD QLED OLED 4K 8K, Ersatz Remote Control für KU6290",
+      "category": "elektronik",
+      "price": 9.49,
+      "priceBefore": 54.95,
+      "discount": 83,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tMvXPGQSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5928c59267dc2ab6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:46:34+02:00"
+    },
+    {
+      "id": 314641,
+      "name": "Low Top",
+      "category": "mode",
+      "price": 24.95,
+      "priceBefore": 109.9,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ECFQmUW+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b534fcf289fd7d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:46:34+02:00"
+    },
+    {
+      "id": 314442,
+      "name": "Lansinoh NaturalWave® Anti-Kolik-Flasche - 2 Stück - 160ml - Reduziert die Verwirrung der Brustwarzen, BPA und BPS, stapelbarer Deckel für Stillen, Kühlschrank,",
+      "category": "baby",
+      "price": 14.92,
+      "priceBefore": 25.78,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hARkvi77L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5675db2ffbbc798?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:45:49+02:00"
+    },
+    {
+      "id": 109662,
+      "name": "UGREEN SD Kartenleser Micro SD USB C Card Reader (SD 3.0) | 170MB/S Kartenlesegerät USB C Card Reader, kompatibel mit iPhone 17 Serien, Galaxy S25 Serie, iPad P",
+      "category": "elektronik",
+      "price": 8.53,
+      "priceBefore": 12.97,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dR1J7hvJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62a5803426f44b14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:45:14+02:00"
+    },
+    {
+      "id": 160214,
+      "name": "Erima Unisex-Erwachsene Hybrid Training Fußball (719505), royal/Lime, 5",
+      "category": "sonstiges",
+      "price": 18.49,
+      "priceBefore": 39.99,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51mr-ss1DtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6413a917531cd4f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:45:04+02:00"
+    },
     {
       "id": 314636,
       "name": "Fruit of the Loom Herren T-Shirt Valueweight Langarm T, Farbe:weiß, Größe:L",
@@ -2636,20 +2706,6 @@
       "updated": "2026-12-28T14:41:29+02:00"
     },
     {
-      "id": 314442,
-      "name": "Lansinoh NaturalWave® Anti-Kolik-Flasche - 2 Stück - 160ml - Reduziert die Verwirrung der Brustwarzen, BPA und BPS, stapelbarer Deckel für Stillen, Kühlschrank,",
-      "category": "baby",
-      "price": 14.92,
-      "priceBefore": 25.78,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hARkvi77L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d5675db2ffbbc798?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:41:24+02:00"
-    },
-    {
       "id": 314443,
       "name": "ONLY Damen ONLCHLOE 3-Pack LACE Bra Bügelloser Spitzen BH, Cloud Dancer,S | Basic, Bei max. 30 Grad im schongang waschen",
       "category": "mode",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/546076fe5ed7dc82?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:17:24+02:00"
-    },
-    {
-      "id": 314383,
-      "name": "OutPro Herren Skijacke Winterjacke Warme FleecejackeWasserdicht Winddicht Funktions Baumwolljacke Winterjacke Outdoor WandernTibetisch schwarz,M",
-      "category": "mode",
-      "price": 53.99,
-      "priceBefore": 79.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31rkKKCz3LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/865cf2c15567631b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:15:54+02:00"
-    },
-    {
-      "id": 314382,
-      "name": "Pokèmon PKW4857 - Battle Action Pikachu 30 cm, interaktive Figur | Über 100+ einzigartige Reaktionen mit Lichtern und Sounds plus Ballwerfer mit Zubehör",
-      "category": "spielzeug",
-      "price": 34.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410yaGzYPUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/193cf15c29ef7bb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:15:49+02:00"
-    },
-    {
-      "id": 314381,
-      "name": "12 Stück Flaschentüten Weihnachten aus Jute, Wein Geschenktüten Set | Elegante Weinflaschen Verpackung mit Anhängern. Perfekte kleine Geschenke und festliche We",
-      "category": "drogerie",
-      "price": 5.99,
-      "priceBefore": 13.99,
-      "discount": 57,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51ZA4em7ZwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3284a34d6bdb3f24?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:15:24+02:00"
-    },
-    {
-      "id": 314380,
-      "name": "Tischeckenschutz Niedlicher Schreibtischkantenschutz",
-      "category": "haushalt",
-      "price": 3.64,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hIqqPXCnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/804bc24748bbb8fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:14:59+02:00"
     }
   ]
 }
