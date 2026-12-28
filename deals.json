@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T07:56:24.486898+00:00",
+  "updated_at": "2026-12-28T07:58:23.077965+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 286626,
+      "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 25.99,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/51u6UGNa7eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:58:04+02:00"
+    },
     {
       "id": 300833,
       "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:12:49+02:00"
-    },
-    {
-      "id": 311484,
-      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 139.99,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:12:04+02:00"
     }
   ]
 }
