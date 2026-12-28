@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:36:26.826069+00:00",
+  "updated_at": "2026-12-28T22:38:28.605577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315451,
+      "name": "Rapoo Winterjacke Herren Skijacke mit Kapuze Warme Fleecejacke Jacke Arbeitsjacke mit Multi Taschen Dicke Hardshelljacke Männer Kurz Parka Schwarz 2XL",
+      "category": "mode",
+      "price": 49.99,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41n+AfIsbrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86727d0b4cd9ef32?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:38:29+02:00"
+    },
+    {
+      "id": 160433,
+      "name": "Spear & Jackson 8100RS Razorsharp Teleskop-Amboss-Astschere – Ausziehbare Griffe für Baumschnitt, Heckenschnitt & Gartenpflege",
+      "category": "garten",
+      "price": 14.0,
+      "priceBefore": 17.87,
+      "discount": 22,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21ziUSwrCqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0790213e587167d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:37:14+02:00"
+    },
     {
       "id": 161119,
       "name": "K-Swiss Homme Rinzler Basket, extérieur blanc , 43 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6129742f87392b53?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:21:19+02:00"
-    },
-    {
-      "id": 143411,
-      "name": "SEVERIN Automatik-Toaster, für 2 Scheiben, Brötchenaufsatz aus Edelstahl, Aufwärm- & Defrosterfunktion, einstellbarer Bräunungsgrad, Auto-Abschaltung, 850 W, we",
-      "category": "haushalt",
-      "price": 19.98,
-      "priceBefore": 34.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31QDzbMGJRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d561fcf8a06fad5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:21:09+02:00"
-    },
-    {
-      "id": 293942,
-      "name": "VAUDE Kinderrucksack Jungen & Mädchen Puck – Blau | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe",
-      "category": "sonstiges",
-      "price": 35.87,
-      "priceBefore": 53.0,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hQT6Ah6cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac8f001fcde6c585?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:20:24+02:00"
     }
   ]
 }
