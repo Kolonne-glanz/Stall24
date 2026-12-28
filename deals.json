@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T03:52:30.980987+00:00",
+  "updated_at": "2026-12-28T03:54:22.202573+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 220775,
+      "name": "roborock F25 Steam Set Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 80 Min Laufzeit, 25.000 Pa Staubsauger mit Wischfunktion, 95 °C Selbstreinigung, Dampfsa",
+      "category": "haushalt",
+      "price": 349.0,
+      "priceBefore": 599.0,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31s23L76JjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/de2d982d89574e7d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:52:54+02:00"
+    },
     {
       "id": 313086,
       "name": "greenandco 10 Stück GU10 LED warmweiss, 2.5W 450lm, 36° Abstrahlwinkel | GU 10 LED Leuchtmittel, 230V, 3000K, ersetzt 44W, Energieeffizienzklasse A, flimmerfrei",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/3fa6499416adf40a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:23:24+02:00"
-    },
-    {
-      "id": 312967,
-      "name": "Winged Sirenny Echte Seide Gymnastik Tanzband mit Stab,Seidenstreamer Spielseide Tanzzubehör Anbetung streamer 250cm (lila-rosa-gelb)",
-      "category": "sonstiges",
-      "price": 10.19,
-      "priceBefore": 16.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41TllC08s0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/23e2385a8fbcdbc8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:23:09+02:00"
     }
   ]
 }
