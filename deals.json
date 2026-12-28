@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:38:26.585202+00:00",
+  "updated_at": "2026-12-28T21:40:26.479561+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315393,
+      "name": "FANCY WELL Schal Damen Winter, Damen Schal Dicker Oversized Chenille, Weiche Lange Schals Warme Für Kalte Winter",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410NI7Z8hQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/931016e9b86feb90?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:39:14+02:00"
+    },
+    {
+      "id": 236442,
+      "name": "HAZENS Sturmhaube Motorrad, Balaclava Skimaske für Herren & Damen | Unisex Winter Sturmmaske für Ski & Snowboard, Fahrrad, Motorrad und Outdoors, Winddicht Warm",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 13.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51qygO3CYbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9105dedf833a8df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:39:09+02:00"
+    },
     {
       "id": 315391,
       "name": "JACK & JONES Kunstlederjacke Herren,Schwarz-2,S",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/0dcfcc0f557cf90f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:45:04+02:00"
-    },
-    {
-      "id": 265913,
-      "name": "StylSense Thermounterwäsche Herren Winter Lange Unterhosen Skiunterwäsche | Funktionsunterwäsche Thermohose Herren Set Warme Weich und Atmungsaktiv Thermo Ski U",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zX4P9DwrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9af9353af5de5936?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:44:24+02:00"
-    },
-    {
-      "id": 315135,
-      "name": "WOLFANG 2K 360° WLAN Überwachungskamera Innen, Kamera Indoor Hundekamera 4P | Kamera Überwachung Innen mit APP, Babyphone mit Kamera, Nachtsicht, 2.4G WiFi, Zwe",
-      "category": "elektronik",
-      "price": 59.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GQfByWt7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f9b599b486ba4ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:44:19+02:00"
     }
   ]
 }
