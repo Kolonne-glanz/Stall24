@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:36:28.031238+00:00",
+  "updated_at": "2026-12-28T16:38:43.483004+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 21280,
+      "name": "BERING Damen Uhr Quarz Movement - Classic Collection mit Edelstahl und Saphirglas 12927-000",
+      "category": "mode",
+      "price": 52.52,
+      "priceBefore": 119.0,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41chHQOXRrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e3fc033b25a20ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:38:29+02:00"
+    },
+    {
+      "id": 314882,
+      "name": "Calvin Klein Herren Übergangsjacke Padded Harrington mit Stehkragen, Grün (Fatigue), L",
+      "category": "mode",
+      "price": 35.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31wIJsqVFXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b786dd53a3e4dd7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:38:19+02:00"
+    },
     {
       "id": 314881,
       "name": "Tommy Hilfiger Herren Core Stretch Slim C-neck Tee Mw0mw27539 Kurzarm T-Shirts, Weiß, M EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/f586df6f791aa9db?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:40:29+02:00"
-    },
-    {
-      "id": 209418,
-      "name": "AEG VX9 Staubsauger mit Beutel, Stiftung Warentest Gut (2,2), VX9-5-EBR | 3 J. Garantie, leise 69dB, 650W, für Allergiker + Haustierbesitzer, HEPA Filter, AllFl",
-      "category": "haushalt",
-      "price": 199.95,
-      "priceBefore": 279.95,
-      "discount": 29,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41VhqTi9ciL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19eb6bf53aed6927?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:40:19+02:00"
-    },
-    {
-      "id": 314630,
-      "name": "Amazon Essentials Herren Relaxed-Fit Zweireihiger Langer Mantel Aus Wollmischung, Schwarz, XXL",
-      "category": "mode",
-      "price": 62.14,
-      "priceBefore": 94.7,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31f4DZ4lkuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db1a7e4a235c7b8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:39:49+02:00"
     }
   ]
 }
