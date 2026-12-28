@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:56:25.323910+00:00",
+  "updated_at": "2026-12-28T20:58:24.439214+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315351,
+      "name": "Herren Kurzarm Sommer Ärmelloses Shirt, Männer Fitness ärmellos Weste, Washed Sleeveless t-Shirt, Workout, Fitnessstudio, Baumwolle",
+      "category": "mode",
+      "price": 14.24,
+      "priceBefore": 21.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eubquO4HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed891ebc2dd4129f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:57:09+02:00"
+    },
+    {
+      "id": 298932,
+      "name": "Fisher-Price Simply Senses Spielmatte für Neugeborene | Waschbare Baby-Spielmatte und 6 Aktivitäts-Spielzeuge, Mobile, Sinnesförderung und Motorik, ab 0 Monaten",
+      "category": "spielzeug",
+      "price": 31.49,
+      "priceBefore": 47.23,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41QidRLWxkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/516ed57b9d6f0792?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:57:04+02:00"
+    },
+    {
+      "id": 284131,
+      "name": "Indicode Herren INLayton Stehkragen-Strickjacke Black, L | Klassischer Cardigan mit Reißverschluss, Strickjacke, Herrenjacke, Freizeitjacke, Strickoberteil für ",
+      "category": "mode",
+      "price": 31.99,
+      "priceBefore": 54.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41WSMNnFsbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cdb7a1e922dc477a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:56:29+02:00"
+    },
     {
       "id": 315348,
       "name": "JP 1880 Herren große Größen Übergrößen Menswear L-8XL Bermuda, AOP, Viscose, 1/2",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/019987526eab3477?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:27:04+02:00"
-    },
-    {
-      "id": 315096,
-      "name": "SAGUARO Unisex Badeschuhe Outdoor Schnell Trocken Wasserschuhe Damen Sommer Aquaschuhe Frauen Surfschuhe Männer Barfußschuhe für Herren Leicht Azur 42/43 EU",
-      "category": "mode",
-      "price": 8.38,
-      "priceBefore": 12.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4129GlhKq0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2022dc7aee7f7236?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:26:24+02:00"
-    },
-    {
-      "id": 217870,
-      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:26:19+02:00"
-    },
-    {
-      "id": 314879,
-      "name": "XXL 2 in 1 Set Raclette für 8 Personen - Mit Grillplatte & Fondue Topf Funktion - Tischgrill inkl. Pfännchen & Schaber (Fondue Raclette Set)",
-      "category": "haushalt",
-      "price": 89.99,
-      "priceBefore": 144.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51WYljpX3dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82f8ad62cd2aa2ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:25:34+02:00"
     }
   ]
 }
