@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T02:08:23.321489+00:00",
+  "updated_at": "2026-12-28T02:10:39.645383+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313014,
+      "name": "BOSS Te_Motors 10277382 01",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 69.95,
+      "discount": 74,
+      "image": "https://m.media-amazon.com/images/I/21JYT0BgwNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a706471ef149923d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:09:49+02:00"
+    },
+    {
+      "id": 293277,
+      "name": "Marsail Bürostuhl Ergonomisch Schreibtischstuhl:Verstellbarer Kopfstütze Lendenwirbelstütze Klappbaren 3D Armlehnen,Computerstuhl hat Höhenverstellung,Dickes Si",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 129.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41+y-MvWE7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b73d735fe81e800?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:09:14+02:00"
+    },
+    {
+      "id": 313012,
+      "name": "Philips Sonicare 6100 elektrische Zahnbürste, Schallzahnbürste mit 2 Putzmodi und 3 Intensitätsstufen, Andruckkontrolle, EasyStart, SmarTimer, Schwarz, Modell H",
+      "category": "drogerie",
+      "price": 89.99,
+      "priceBefore": 139.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41BnJ6ZGb2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2a18fd2bd87f2869?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:08:49+02:00"
+    },
     {
       "id": 54593,
       "name": "Philips Sonicare C1 ProResults-Bürstenköpfe für elektrische Schallzahnbürsten, 10 Stück (Modell HX6010/32)",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e062224fcb35e785?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:31:24+02:00"
-    },
-    {
-      "id": 312894,
-      "name": "Schiesser Baby Unisex 5er Pack Bodies Kurzarm Doppelripp - Baby Double Rib | Mädchen - Jungen",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 47.95,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/312xaMz3BTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/061aaa9e126450e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:31:09+02:00"
-    },
-    {
-      "id": 312893,
-      "name": "ONLY Onlfancy L/S Hood String SWT | Normal geschnitten fit, Langarm, Casual, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 44.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31a-JtXRENL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1db777557ace5e1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:31:09+02:00"
-    },
-    {
-      "id": 170763,
-      "name": "ONLY & SONS Herren Onsmark Regular 0209 Pant Noos, Night Sky, 28W / 34L EU",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/21bGQiFbjGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/283a9edcdbba48aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:30:59+02:00"
     }
   ]
 }
