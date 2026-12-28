@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T03:48:36.632688+00:00",
+  "updated_at": "2026-12-28T03:50:43.459066+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313084,
+      "name": "Fjällräven Damen Stina W Jacket, Indigo Blue, M EU",
+      "category": "sonstiges",
+      "price": 152.55,
+      "priceBefore": 229.95,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/412SQ8q6kBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd7d1c5c52e4bd5f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:50:34+02:00"
+    },
+    {
+      "id": 309873,
+      "name": "Helly Hansen Damen W Adore Puffy Parka, Schwarz, M",
+      "category": "sonstiges",
+      "price": 156.85,
+      "priceBefore": 330.0,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/31aidBHhWsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6340728010b2b01f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:49:39+02:00"
+    },
     {
       "id": 73385,
       "name": "JACK & JONES JJEORGANIC Basic Tee SS O-Neck 3PK MP",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/3383979a5432b627?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:22:44+02:00"
-    },
-    {
-      "id": 57563,
-      "name": "Liebeskind Berlin Armbanduhr LT-0144-MQ silber",
-      "category": "mode",
-      "price": 45.88,
-      "priceBefore": 57.06,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41ygNs6hfwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfa5b2743c3a22fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:22:34+02:00"
-    },
-    {
-      "id": 312962,
-      "name": "RINTI - Max-i-Mum Senior | Trockenfutter für ältere Hunde ab 8 Jahren mit 70% Fleisch & Innereien. Getreidefreies Alleinfutter mit ausgewogenem Protein-/Fett-Ve",
-      "category": "sonstiges",
-      "price": 38.65,
-      "priceBefore": 70.15,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/411LZdNjH1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a127f6f5a5d9a829?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:22:14+02:00"
     }
   ]
 }
