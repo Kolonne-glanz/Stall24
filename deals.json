@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T02:44:25.050655+00:00",
+  "updated_at": "2026-12-28T02:46:23.772417+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313043,
+      "name": "JACK & JONES Jpstevan Bradley Sweat Pants",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 34.99,
+      "discount": 54,
+      "image": "https://m.media-amazon.com/images/I/21MWtY1RhIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b008371f4c67dc7c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:45:34+02:00"
+    },
+    {
+      "id": 313042,
+      "name": "Bodum Canteen Gläser-Set (Doppelwandig, 0,1 liters) transparent, 6 Stück (1er Pack)",
+      "category": "haushalt",
+      "price": 16.07,
+      "priceBefore": 59.9,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/41jdz8rfQdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11c9fc822e0a13fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:44:29+02:00"
+    },
     {
       "id": 313041,
       "name": "Erima Damen T&F Wings leichtes Singlet (8282609) schwarz/weiß, 42",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/b234692f499d03fe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:49:04+02:00"
-    },
-    {
-      "id": 305621,
-      "name": "Siemens 16x Staubsaugerbeutel PowerProtect Typ G ALL VZ16GALL, 99,9% Feinstaubfilterung, Höhere Reinigungsleistung, 50% Längere Nutzungsdauer, Passend Für Alle ",
-      "category": "haushalt",
-      "price": 18.12,
-      "priceBefore": 47.99,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/41mCesyaJQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b54c8f5facc3455?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:48:34+02:00"
-    },
-    {
-      "id": 294112,
-      "name": "Levi's Herren 511 Slim Jeans, Main Stage LTWT, 29W / 30L",
-      "category": "mode",
-      "price": 43.0,
-      "priceBefore": 54.95,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/31wvDfRYXrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/297d699974c8e902?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:46:49+02:00"
     }
   ]
 }
