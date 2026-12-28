@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T03:04:22.718205+00:00",
+  "updated_at": "2026-12-28T03:06:24.508560+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 192051,
+      "name": "Enituo Handwärmer Wiederaufladbar 2er-Set, Handwärmer Elektrisch 6000 mAh mit 3 Stufen Heizung, Ultra Leicht & Dünn, USB Tragbarer Taschenwärmer für Frauen Männ",
+      "category": "sonstiges",
+      "price": 20.99,
+      "priceBefore": 29.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41oXFdRd18L._SL500_.jpg",
+      "url": "https://s.pirat.deals/37657d4bf85cfac4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:04:39+02:00"
+    },
+    {
+      "id": 313056,
+      "name": "OXO Steel Drehschäler aus Edelstahl | Scharfe Edelstahlklinge, komfortabler rutschfester Griff, spülmaschinengeeignet",
+      "category": "haushalt",
+      "price": 14.38,
+      "priceBefore": 19.61,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/21-OjfPGWBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7dd2f455f0223ff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:04:34+02:00"
+    },
+    {
+      "id": 309330,
+      "name": "arboleaf Blutdruckmessgerät Oberarm mit großem LED-Display, Herzfrequenz- und Pulsmessung, 4x199 Speicherplätze, USB-C-Ladung order AA-Batterie, Blutdruckmessge",
+      "category": "drogerie",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/4161eFSJJdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18adb2592b5eb8a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:04:29+02:00"
+    },
     {
       "id": 313054,
       "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:00:49+02:00"
-    },
-    {
-      "id": 312937,
-      "name": "Low Top",
-      "category": "mode",
-      "price": 26.0,
-      "priceBefore": 129.9,
-      "discount": 80,
-      "image": "https://m.media-amazon.com/images/I/21QRu2mnNgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f0dc4cb00cdc641?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:00:29+02:00"
-    },
-    {
-      "id": 312936,
-      "name": "Carlile Classic Poplin Shirt String Me A",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 45.99,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/41-4y+Tw+2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/047d64b1efd8edf6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:59:54+02:00"
-    },
-    {
-      "id": 312935,
-      "name": "4 Befestigungssets Motorabdeckung 2.0 HDI, Clips Halter Bolzen Kit Kompatibel mit Citroën Berlingo C4 C5 Xsara Xantia Peugeot 206 306 307 406 607 806 Expert, Er",
-      "category": "werkzeug",
-      "price": 8.49,
-      "priceBefore": 52.43,
-      "discount": 84,
-      "image": "https://m.media-amazon.com/images/I/414HD4OjODL._SL500_.jpg",
-      "url": "https://s.pirat.deals/84f8c70cc4c92078?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:58:04+02:00"
     }
   ]
 }
