@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T05:58:25.291876+00:00",
+  "updated_at": "2026-12-28T06:01:02.690009+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313207,
+      "name": "Beats iPhone 17 Pro Max Case - MagSafe, Kamerasteuerung - Granitgrau | Kompatibel mit MagSafe Laden & Zubehör, Zugang zur Kamerasteuerung, matte Oberfläche, wei",
+      "category": "elektronik",
+      "price": 26.08,
+      "priceBefore": 55.0,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/21HmGytdqSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dafdff0e5ac0c045?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:00:39+02:00"
+    },
     {
       "id": 313206,
       "name": "TOM TAILOR Rosa Damen Rucksack Backpack Handtasche Klein Mittelblau",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d6ee04b641fffae2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:59:19+02:00"
-    },
-    {
-      "id": 220775,
-      "name": "roborock F25 Steam Set Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 80 Min Laufzeit, 25.000 Pa Staubsauger mit Wischfunktion, 95 °C Selbstreinigung, Dampfsa",
-      "category": "haushalt",
-      "price": 349.0,
-      "priceBefore": 599.0,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/31s23L76JjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de2d982d89574e7d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:52:54+02:00"
     }
   ]
 }
