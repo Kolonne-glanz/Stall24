@@ -232,6 +232,16 @@
       color: var(--muted);
     }
 
+    .settings-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .settings-link:hover {
+      text-decoration: underline;
+    }
+
     .settings-actions {
       display: grid;
       gap: 8px;
@@ -1064,15 +1074,15 @@
         <h3>App-Informationen</h3>
         <div class="settings-row">
           <span>Version</span>
-          <strong id="settingsVersion">Web / GitHub Pages</strong>
+          <strong id="settingsVersion">1.0.1</strong>
         </div>
         <div class="settings-row">
           <span>Backend-Schwelle</span>
           <strong>ab 60%</strong>
         </div>
         <div class="settings-row">
-          <span>Kanal</span>
-          <strong>ntfy (STALL24)</strong>
+          <span>Kontakt</span>
+          <a class="settings-link" href="mailto:STALL24@mail.de">STALL24@mail.de</a>
         </div>
         <p class="settings-note">
           Tipp: Der Hintergrund-Filter in der Android-App greift nach dem nächsten APK-Update.
@@ -1211,6 +1221,8 @@
       updateMinDiscountUI();
       if (window.AndroidBridge && typeof window.AndroidBridge.getAppVersion === "function") {
         els.settingsVersion.textContent = window.AndroidBridge.getAppVersion();
+      } else {
+        els.settingsVersion.textContent = "1.0.1";
       }
     }
 
