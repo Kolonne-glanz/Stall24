@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:26:26.668336+00:00",
+  "updated_at": "2026-12-28T19:28:24.328173+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315209,
+      "name": "G-STAR Women's Judee Loose Low Waist Jeans Schwarz (Pitch Black D22889-B479-A810) 23W / 32L",
+      "category": "mode",
+      "price": 53.1,
+      "priceBefore": 119.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/310YhRWe5mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5305caa2b1e64ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:27:59+02:00"
+    },
+    {
+      "id": 191318,
+      "name": "Playshoes Fleece-Jacke Unisex Kinder Outdoor-Oberteil, marine, 104",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 23.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31yNHorO1SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ec16eeae952141b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:27:54+02:00"
+    },
+    {
+      "id": 315207,
+      "name": "Champion RD18 Low B Ps Low Top Jungen Schuhe Weiß Ww001 33.5 EU",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 34.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21eXBFh8meL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81e025b1f4076ced?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:26:54+02:00"
+    },
+    {
+      "id": 19283,
+      "name": "Lifewit 105L Wäschekorb mit Deckel, faltbarer Wäschesammler, Beige | Große Wäschebox mit entnehmbarem Wäschesack und Tragegriffen, Schmutzwäschebehälter für Sch",
+      "category": "haushalt",
+      "price": 16.12,
+      "priceBefore": 25.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LUQFTNtvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6eb03e161349f0c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:26:29+02:00"
+    },
     {
       "id": 93,
       "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/ed4183258232946a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:17:49+02:00"
-    },
-    {
-      "id": 314956,
-      "name": "Logitech G G413 SE Mechanische Gaming-Tastatur - Mit Hintergrundbeleuchtung | Englishes QWERTY-Layout - Schwarz",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 79.99,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/317fNA5CHAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02652c3d86567140?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:17:49+02:00"
-    },
-    {
-      "id": 314955,
-      "name": "Amazon Basics 40L Rechteckig Mülltrennsystem mit Fußpedal, Soft-Close, 25 + 15 Liter, Entnehmbare Inneneimer, Anti-Fingerabdruck, Edelstahl, Mülltrenner, Softcl",
-      "category": "haushalt",
-      "price": 54.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312XV+mlE4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fb42183839c11f3c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:17:19+02:00"
-    },
-    {
-      "id": 190011,
-      "name": "Body Attack Creatin Monohydrat Pulver 500 g | reines Kreatin Pulver, Mashfaktor 200, Produkt der Kölner Liste, perfekt löslich, vegan",
-      "category": "drogerie",
-      "price": 10.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BaDpKuV+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/22230f0d29c592cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:17:19+02:00"
-    },
-    {
-      "id": 314953,
-      "name": "coocaa 40 Zoll Fernseher, 100cm, QLED FHD Smart TV mit Google TV | HDR10, HLG, Dolby Audio, EyeCare, Triple Tuner DVB-T/-T2/-C/-S/-S2 CI+, Bluetooth 5.1, 40CGQH",
-      "category": "elektronik",
-      "price": 154.35,
-      "priceBefore": 204.99,
-      "discount": 25,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41cSPARXEJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2501997aa7d1b0bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:17:04+02:00"
     }
   ]
 }
