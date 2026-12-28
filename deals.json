@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T02:38:20.845539+00:00",
+  "updated_at": "2026-12-28T02:40:38.811933+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313038,
+      "name": "Motordrome Dachspoiler passgenau | kompatibel mit Mercedes Vito W447 2014- (mit Heckklappe) (PU)",
+      "category": "auto",
+      "price": 31.0,
+      "priceBefore": 40.91,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/416ctt735JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02f6bfc07181d21d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:40:34+02:00"
+    },
+    {
+      "id": 313037,
+      "name": "Legero Damen T4 RUN warm gefütterte Gore-Tex Stiefelette, SCHWARZ (SCHWARZ) 0100",
+      "category": "mode",
+      "price": 65.0,
+      "priceBefore": 170.0,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/31XkmejyksL._SL500_.jpg",
+      "url": "https://s.pirat.deals/252c1355e438d946?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:40:29+02:00"
+    },
     {
       "id": 313036,
       "name": "adidas Unisex Kinder Grand Court 00S Kids Shoes, Wonder White/Core Black/FTWR White, 38 2/3 EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/70f7d4bf0637bf77?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:45:39+02:00"
-    },
-    {
-      "id": 209669,
-      "name": "Amazon Ember QLED-Serie mit Fire TV (neueste Gen.), 65-Zoll-4K-Smart-TV | 4K Ultra HD, HDR10+, Dolby Vision, Dolby Audio, Quad-Core-Prozessor, Finde Serien schn",
-      "category": "elektronik",
-      "price": 699.99,
-      "priceBefore": 0.0,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/31JiQ1mfqiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f0cb50044be2dde?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:42:44+02:00"
-    },
-    {
-      "id": 312917,
-      "name": "Calvin Klein Herren Runner Sneaker Light Eva Runn ESS Laceup Ny-Su Sportlich, Schwarz (Black/Bright White), 42",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 99.9,
-      "discount": 61,
-      "image": "https://m.media-amazon.com/images/I/31eGdi5aSzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27d5615b62f6c47e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:42:34+02:00"
     }
   ]
 }
