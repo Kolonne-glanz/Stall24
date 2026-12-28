@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T19:32:25.574562+00:00",
+  "updated_at": "2026-12-28T19:34:39.264049+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 94810,
+      "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (1M)",
+      "category": "elektronik",
+      "price": 5.99,
+      "priceBefore": 9.39,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416X2DmqlVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/317c55f52dc55c56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:34:39+02:00"
+    },
+    {
+      "id": 308474,
+      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 100.0,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315yUl86SLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e19d37d84f7f90b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:33:49+02:00"
+    },
+    {
+      "id": 304331,
+      "name": "Nasenhaartrimmer, wiederaufladbare kabellose Ohr Augenbrauen Trimmen Werkzeug Dual-Edge-Klingen Rasierapparat einfache Reinigung mit Anzeigelampe für Mann Frau ",
+      "category": "drogerie",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21Ko7LlACWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/79e208a207541c6c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:33:49+02:00"
+    },
     {
       "id": 782,
       "name": "Amazon Fire TV Stick 4K Plus | 4K-Streaming in Kinoqualität, Dolby Vision/Atmos, Free- und Live-TV, Finde Serien schneller mit Alexa+",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/c0a838ae41ed584c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:19:44+02:00"
-    },
-    {
-      "id": 194264,
-      "name": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean 9000 elektrische Zahnbürste – Saubere Zähne, sauberes Zahnfleisch und Plaque-Entfernung, We",
-      "category": "drogerie",
-      "price": 129.99,
-      "priceBefore": 165.9,
-      "discount": 22,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51xYt0HgzGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/486078241c91d8f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:18:59+02:00"
-    },
-    {
-      "id": 275951,
-      "name": "Kinderkraft MOOV2 Kinderwagen 3 in 1 Kinderwagenset bis 26 kg mit Kindersitz I-SIZE 40-75 cm, Buggy Funktion, Liegeposition verstellbar, Große ausziehbare Verde",
-      "category": "baby",
-      "price": 104.4,
-      "priceBefore": 299.0,
-      "discount": 65,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hTSjzYPpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1997592e5adc3582?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:18:54+02:00"
-    },
-    {
-      "id": 314962,
-      "name": "UQMIQURA Gewürzgläser Eckig Set mit Holzdeckel [12x 120ml], Gewürzstreuer mit Streueinsatz und Schwarzen Etiketten, Gewürzbehälter Set, Gewürze Organizer & Gewü",
-      "category": "haushalt",
-      "price": 13.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Xw8BHWspL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a98402e9283f3c6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:18:49+02:00"
     }
   ]
 }
