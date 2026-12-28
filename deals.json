@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T11:26:33.228762+00:00",
+  "updated_at": "2026-12-28T11:28:26.378600+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314110,
+      "name": "Kopfhörer Kabellos Bluetooth 5.4, 2026 Bluetooth Kopfhörer, 6D Bass mit APP | 48 EQ, 60 Std Spielzeit, HiFi Stereo, In Ear Kabellose Ohrhörer, 6 ENC Noise Cance",
+      "category": "elektronik",
+      "price": 26.99,
+      "priceBefore": 129.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51VjmQGrOIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1530b0cf79c8553d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:27:54+02:00"
+    },
+    {
+      "id": 297652,
+      "name": "Under Armour Men's Tech 2.0 Short Sleeve Tee Carbon Heather/Black XXL | Schnelltrocknendes Funktionsmaterial. Rundhalsausschnitt.",
+      "category": "sonstiges",
+      "price": 15.99,
+      "priceBefore": 30.0,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41D21JWEhML._SL500_.jpg",
+      "url": "https://s.pirat.deals/209d796bd202c18e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:27:54+02:00"
+    },
+    {
+      "id": 314108,
+      "name": "Geox Junior Boy J FLEXYPER PLUS BOY ANKLE BOOTS MILITARY/ORANGE 39_EU",
+      "category": "mode",
+      "price": 46.95,
+      "priceBefore": 89.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ezRhFz4UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/092c2aee9aed25ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:26:49+02:00"
+    },
     {
       "id": 249959,
       "name": "Samsung Galaxy S10 FE+ AI-Tablet, Android Tablet, 128 GB Speicher, 8 GB RAM, 33,28 cm/13,1\" Display, Inkl. S Pen, Wi-Fi, Lange Akkulaufzeit, Silver, 36 Monate H",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/a726a11a5b01c29b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:09:49+02:00"
-    },
-    {
-      "id": 313857,
-      "name": "Calvin Klein Herren Casual Rollschnalle 40 mm LV04D7098G Gürtel, Braun (CK Kastanienbraun/Antiksilber), 105",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 49.9,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41WqqY+tG5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc5d1e3d95406071?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:09+02:00"
-    },
-    {
-      "id": 313855,
-      "name": "VAUDE Manukau III Parka, wasserdicht – Agave – Gr. 42 | Wasserdichte, winddichte urbane Jacke für Damen mit Primalof Wattierung – mit 2-Wege-Reißverschluss und",
-      "category": "sonstiges",
-      "price": 174.98,
-      "priceBefore": 350.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31X77agYhrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aae59b15b2188980?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:04+02:00"
-    },
-    {
-      "id": 79347,
-      "name": "UGREEN FineTrack Mini Duo 2 Tracker kompatibel mit iOS & Android, 4 Pack | GPS Tracker mit 110dB Signalton, Leuchtendes Design, IP68, Schlüsselfinder für Koffer",
-      "category": "elektronik",
-      "price": 27.97,
-      "priceBefore": 42.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31GJcMO2eJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e85987359c52aa83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:04+02:00"
     }
   ]
 }
