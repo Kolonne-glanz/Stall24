@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T00:16:26.021922+00:00",
+  "updated_at": "2026-12-28T00:18:23.069370+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312878,
+      "name": "Sony ULTMIC1 - Kabelloses Mikrofonset mit 2 Mikrofonen und Empfänger, erweiterte Rauschunterdrückung, Duettunterstützung, 20-Stunden-Akku, stoßfest, perfekt für",
+      "category": "elektronik",
+      "price": 99.0,
+      "priceBefore": 149.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31A8-vDlbcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a87761e900495761?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:18:09+02:00"
+    },
+    {
+      "id": 312877,
+      "name": "Tamaris Damen Stiefel Leder schwarz 41",
+      "category": "mode",
+      "price": 37.0,
+      "priceBefore": 99.95,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/21xIBdEahZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f79b61080bc69060?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:17:39+02:00"
+    },
+    {
+      "id": 148332,
+      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:16:39+02:00"
+    },
     {
       "id": 312875,
       "name": "BOSS SW_Placket Polo 10280170 01",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/67aabec046949306?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:00:14+02:00"
-    },
-    {
-      "id": 312758,
-      "name": "Amazon Essentials Damen Tanga-Unterwäsche Baumwolle, 6er Pack, Schwarz, 42",
-      "category": "mode",
-      "price": 6.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31qLVPjHstL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2bdf06c1fdface23?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:00:14+02:00"
-    },
-    {
-      "id": 312757,
-      "name": "s.Oliver Damen Overall – Regular Fit, V-Ausschnitt, Interlockjersey",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31VxOVwsP6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/13ad2bea935c48f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:58:49+02:00"
-    },
-    {
-      "id": 312756,
-      "name": "Emporio Armani Men's Pattern Mix Short Pajamas Red M",
-      "category": "mode",
-      "price": 44.12,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Uh7QaGyjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19190caac55a4416?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:53:44+02:00"
     }
   ]
 }
