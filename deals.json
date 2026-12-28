@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:32:23.768268+00:00",
+  "updated_at": "2026-12-28T06:34:22.119618+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 311298,
+      "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
+      "category": "spielzeug",
+      "price": 12.49,
+      "priceBefore": 21.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51++DpcSyiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/487cc5511340e2e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:33:49+02:00"
+    },
     {
       "id": 308525,
       "name": "Calvin Klein Herren Lounge Shorts Terry Eu Graphic mit Seitentaschen, Beige (Shadow), XL",
@@ -1428,18 +1440,6 @@
       "discount": 36,
       "image": "https://m.media-amazon.com/images/I/41Pu9y3Ai7L._SL500_.jpg",
       "url": "https://s.pirat.deals/6fc9fc57d40552c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:11:29+02:00"
-    },
-    {
-      "id": 313148,
-      "name": "WOLTU Toilettendeckel mit Absenkautomatik Motiv, WC Sitz mit Schnellverschluss, Toilettensitz O Form, Klodeckel Klobrille, Montage von oben und unten, 175 kg be",
-      "category": "werkzeug",
-      "price": 24.56,
-      "priceBefore": 33.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/51OfliLbhhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/24170aedc469c187?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:11:29+02:00"
     }
