@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T20:10:44.668361+00:00",
+  "updated_at": "2026-12-28T20:12:25.702497+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315282,
+      "name": "PH PandaHall 170 Stück 12mm Grün Perlen Set, 10 Stile Glas-Acryl-Perle Runde Strass Perle Craft lose Perlen für Armband Halskette Ohrring DIY Handwerk Beadable ",
+      "category": "haushalt",
+      "price": 4.49,
+      "priceBefore": 31.38,
+      "discount": 86,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ROM99hy2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f581b4ce38403ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:12:14+02:00"
+    },
+    {
+      "id": 315281,
+      "name": "2.1 M / 7 Ft künstlicher Weihnachtsbaum mit 1650 PVC- & PE-Zweigspitzen, Metallscharniere & Stabiler Metallfuß, faltbar, einfache Montage für Haus, Büro und Fes",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 49.0,
+      "discount": 59,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51LlV4WJuYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0febae85a33f1775?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:12:04+02:00"
+    },
+    {
+      "id": 312631,
+      "name": "Play-Doh Marvel Spider-Man Netz-Action Set, 2 Spielfiguren und vielen Knetformen, 4 Dosen Modelliermasse in passenden Farben, kreatives für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 11.49,
+      "priceBefore": 19.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51wZSmgm8fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dea11220faa4dc25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:12:04+02:00"
+    },
+    {
+      "id": 306723,
+      "name": "Ansell AlphaTec 1500 Model 138 Schutzanzug Einweg Overall, Weiß, Größe XL | Maleranzug und Ganzkörperanzug als professionelle Arbeitskleidung, Arbeitsoverall mi",
+      "category": "elektronik",
+      "price": 4.4,
+      "priceBefore": 9.49,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qQQPk60WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73dea610ba3eca0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:11:29+02:00"
+    },
+    {
+      "id": 307351,
+      "name": "SPTA 5tlg 150mm Polierschwämme Pad Wachs Schwämme Pad Polierschwamm Auto Polieren Pad Schwamm Polierschaum Pad Set für Exzenter Poliermaschine Schleifmaschine -",
+      "category": "auto",
+      "price": 19.0,
+      "priceBefore": 26.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bbIbILH7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c2deb73d2f331ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:10:49+02:00"
+    },
     {
       "id": 285602,
       "name": "Vitabay Omega 3 Algenöl vegan – 600 mg DHA + 300 mg EPA je Tag – 60 Kapseln | Algenöl-Kapseln mit Vitamin E – Tagesdosis 2 Kapseln – laborgeprüft – 30 Tage Vorr",
@@ -3182,20 +3252,6 @@
       "updated": "2026-12-28T18:57:54+02:00"
     },
     {
-      "id": 312631,
-      "name": "Play-Doh Marvel Spider-Man Netz-Action Set, 2 Spielfiguren und vielen Knetformen, 4 Dosen Modelliermasse in passenden Farben, kreatives für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 11.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51wZSmgm8fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dea11220faa4dc25?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:57:49+02:00"
-    },
-    {
       "id": 261790,
       "name": "2027 Mini Beamer 4K-Unterstützung, integrierten Apps & Lautsprechern, Auto Keystone, Schnellfokus, 270°-Drehung, Tragbarer Projektor Unterstützung für Omnidirek",
       "category": "elektronik",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/b7f81b09840f2a8d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:47:04+02:00"
-    },
-    {
-      "id": 253761,
-      "name": "Gillette Mach 3 Standard Rasierer Herren, Metall, Blau/Grau | Herrenrasierer, Inkl. 1 Nassrasierer, Reiseschutzkappe, 12 Rasierklingen mit Gleitstreifen und Kli",
-      "category": "drogerie",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51rmAyxd15L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c81d983f9c147eeb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:46:34+02:00"
-    },
-    {
-      "id": 238915,
-      "name": "Bosch Professional 18V System Akku Bohrschrauber GSR 18V-55 (max. Drehmoment 55 Nm, 1.800 min⁻¹, inkl. 2x 4.0Ah Akku, Ladegerät GAL 18V-20, 82-teiliges Zubehör-",
-      "category": "werkzeug",
-      "price": 329.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41TBk5i5z0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d385c1af600986e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:46:29+02:00"
-    },
-    {
-      "id": 315022,
-      "name": "Reusch Winterhandschuhe für Herren & Damen | warm & wasserabweisend | Winddichte & atmungsaktive Skihandschuhe, für Alltag, Freizeit & Wintersport, Größe 6,5-11",
-      "category": "sonstiges",
-      "price": 19.0,
-      "priceBefore": 34.95,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318ETmujLGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/988de20341f7345d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:46:09+02:00"
-    },
-    {
-      "id": 315021,
-      "name": "Viking Unisex Villrein PRO High GTX BOA, Dark Brown/Black, 40",
-      "category": "mode",
-      "price": 76.3,
-      "priceBefore": 429.0,
-      "discount": 82,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416D2MEO9CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f82287ab1c9b0b2d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:45:34+02:00"
     }
   ]
 }
