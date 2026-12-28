@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:58:23.997935+00:00",
+  "updated_at": "2026-12-28T03:01:08.408413+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313050,
+      "name": "Reolink 4K Wi-Fi 6 PTZ Überwachungskamera Aussen mit Einstellbar Flutlicht | 3000 Lumen Flutlicht(3000K~6500K), Auto-Tracking-Zoom, Lokaler KI-Videosuche, 270° ",
+      "category": "werkzeug",
+      "price": 215.99,
+      "priceBefore": 269.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/31uihD05ESL._SL500_.jpg",
+      "url": "https://s.pirat.deals/77c954f77769d093?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:00:59+02:00"
+    },
     {
       "id": 109255,
       "name": "KÄRCHER Hartbodenreiniger FC 7 Cordless Extra, kabelloser Bodenreiniger mit 4 rotierenden Mikrofaserwalzen, Akkulaufzeit: ca. 45 min, Flächenleistung pro Akkula",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/073e9fb74ffc8195?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:54:44+02:00"
-    },
-    {
-      "id": 312930,
-      "name": "Klarstein Noir - Retro Dunstabzugshaube, Abzugshaube, Edelstahl, 60 cm, 352 m³/h Abluftleistung, drei Leistungsstufen, Abluftbetrieb, Umluftbetrieb möglich, mat",
-      "category": "haushalt",
-      "price": 157.25,
-      "priceBefore": 204.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/314Dj-v12wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ea32741e48d7794a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:50:24+02:00"
     }
   ]
 }
