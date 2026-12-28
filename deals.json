@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T11:01:19.156281+00:00",
+  "updated_at": "2026-12-28T11:02:31.616927+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314058,
+      "name": "Ion Scrub Select MIPS EU/CE Helm schwarz",
+      "category": "sonstiges",
+      "price": 122.99,
+      "priceBefore": 222.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41d1bBdMdDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b25b5d5a7efad5c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:02:24+02:00"
+    },
+    {
+      "id": 314057,
+      "name": "GIGABYTE A520M H ARGB Mainboard – Unterstützt AMD Ryzen 5000 Prozessoren, bis zu 5100 MHz DDR4 (OC), PCIe 3.0 x4 M.2, 1-GbE-LAN, USB 3.2 Gen 1",
+      "category": "elektronik",
+      "price": 48.47,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/511fiTSxDNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0098d6976b334eff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:02:24+02:00"
+    },
     {
       "id": 314056,
       "name": "CASCHO Smartwatch Damen mit Telefonfunktion,1.85'' HD Fitness Tracker mit Herzfrequenz SpO2 Schlafmonitor,120+ Sportmodi Fitnessuhr, IP68 Smart Watch for Women ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/e4f0982d432ada98?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:51:09+02:00"
-    },
-    {
-      "id": 283613,
-      "name": "BEDSURE Hoodie Decke mit Ärmeln - Blau mit Haimotiv 107x90cm Geschenk | Kuscheldecke mit Ärmeln und Taschen, Tragbare Decke zum Anziehen, Flauschig, Warm & Kusc",
-      "category": "haushalt",
-      "price": 25.57,
-      "priceBefore": 39.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rl8JrG0gL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07e09c68f0d74f06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:51:09+02:00"
-    },
-    {
-      "id": 313804,
-      "name": "Tommy Hilfiger Unisex TH ESSENTIAL BACKPACK KA0KA00017 Rucksack, Blau (Space Blue), Einheitsgröße, Blau (Space Blue), Einheitsgröße",
-      "category": "mode",
-      "price": 43.7,
-      "priceBefore": 65.19,
-      "discount": 33,
-      "coupon": "R56VG4TI",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ghj1OWHGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5431c167523f5c18?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:50:34+02:00"
     }
   ]
 }
