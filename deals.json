@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T00:18:23.069370+00:00",
+  "updated_at": "2026-12-28T00:20:40.047794+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 214963,
+      "name": "Calvin Klein Damen Cupsole Sneaker Low Top, Rot (Bordeaux/Bright White), 38",
+      "category": "mode",
+      "price": 28.85,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31RtBRzTXwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/247c3668db5ceb4d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:20:49+02:00"
+    },
+    {
+      "id": 312881,
+      "name": "BOSS Te_Dye_ 10262477 01",
+      "category": "mode",
+      "price": 17.0,
+      "priceBefore": 69.95,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/31giz8-hBsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cab2e035e10e1540?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:20:14+02:00"
+    },
+    {
+      "id": 312880,
+      "name": "Skechers Herren Delson 3.0 Sr Oteron Turnschuhe, Black Textile/Synthetic, 44 EU",
+      "category": "mode",
+      "price": 32.0,
+      "priceBefore": 89.95,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/41MpOp8VR4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/edadcc6770646c24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:19:49+02:00"
+    },
+    {
+      "id": 312879,
+      "name": "Qub Focus III 1-Phasen Led Schienensystem Komplettset - 400cm - Set 6 Spots und 2 Pendelleuchten - 4x 1m Licht Schienensystem - I-Form - GU10 & LED-Kompatibel -",
+      "category": "haushalt",
+      "price": 188.76,
+      "priceBefore": 235.95,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/21+c0K-SRYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8895ccca90973de0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:18:34+02:00"
+    },
     {
       "id": 312878,
       "name": "Sony ULTMIC1 - Kabelloses Mikrofonset mit 2 Mikrofonen und Empfänger, erweiterte Rauschunterdrückung, Duettunterstützung, 20-Stunden-Akku, stoßfest, perfekt für",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/842cfc97057790e2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:02:29+02:00"
-    },
-    {
-      "id": 306374,
-      "name": "GLOTRENDS PCIe 5.0 GPU-Halterung zur vertikalen Montage für 2-Slot-GPU, RTX 5090(Ti)/RX 9070(XT) bereit, belegt 7-Slot-Blende, inkl. 180 mm PCIe 5.0-Riser-Kabel",
-      "category": "elektronik",
-      "price": 98.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/318c3VyWWmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4bd058f15d8c88a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:02:24+02:00"
-    },
-    {
-      "id": 312761,
-      "name": "adidas Unisex Kinder Grand Court 00S Children Shoes, Collegiate Green/Off White/Gum, 35 EU",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 45.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31lCbRJ6BdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2cb5d00f63747b86?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:00:54+02:00"
-    },
-    {
-      "id": 114301,
-      "name": "Skechers Burns- Agoura Herren Turnschuhe, Black, 45 EU",
-      "category": "mode",
-      "price": 48.66,
-      "priceBefore": 54.99,
-      "discount": 12,
-      "image": "https://m.media-amazon.com/images/I/41ba65k3LXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1aa5e4abf6d425e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:00:54+02:00"
-    },
-    {
-      "id": 312759,
-      "name": "ESPRIT Damen Hose 032ee1b350, 690/Light Pink, 30W / 34L",
-      "category": "mode",
-      "price": 5.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xFsUNzY1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/67aabec046949306?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:00:14+02:00"
     }
   ]
 }
