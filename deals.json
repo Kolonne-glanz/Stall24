@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T04:40:35.470833+00:00",
+  "updated_at": "2026-12-28T04:42:41.679102+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 183181,
+      "name": "Philips DryCare Pro Haartrockner mit leistungsstarkem AC-Motor (Modell BHD274/00)",
+      "category": "drogerie",
+      "price": 33.99,
+      "priceBefore": 49.99,
+      "discount": 32,
+      "image": "https://m.media-amazon.com/images/I/41oj8LVpoJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b409486bfc59a824?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:42:19+02:00"
+    },
+    {
+      "id": 125510,
+      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 15.99,
+      "discount": 13,
+      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:41:24+02:00"
+    },
     {
       "id": 293447,
       "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/abd12e518ca59647?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:57:59+02:00"
-    },
-    {
-      "id": 312999,
-      "name": "JACK & JONES Jjebarron Tee Ls O-Neck Sn",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 24.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31DoVtXmLtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b32d9bfcdebd409?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:54:04+02:00"
-    },
-    {
-      "id": 304741,
-      "name": "Tommy Hilfiger Jungen Jeans Hose Blue Denim Straight Fit, Blau (Mediumused), 6 Jahre",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 49.9,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41wBeBog88L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8d7f621203d6b92?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:53:44+02:00"
     }
   ]
 }
