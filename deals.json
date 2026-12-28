@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:12:24.966923+00:00",
+  "updated_at": "2026-12-28T19:14:24.236437+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 291695,
+      "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
+      "category": "drogerie",
+      "price": 1.43,
+      "priceBefore": 9.99,
+      "discount": 86,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21pjAjTg93L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3506046aba51e03e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:13:39+02:00"
+    },
+    {
+      "id": 315184,
+      "name": "Sandsack, Praktischer Leerer Boxsack aus Oxford-Stoff PU für Camping, Picknick, Aktives Spiel für Erwachsene (1 m / 3,3 Fuß)",
+      "category": "sonstiges",
+      "price": 7.18,
+      "priceBefore": 36.89,
+      "discount": 81,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311ljKs-KTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d4d4dfe69bb77d08?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:13:39+02:00"
+    },
     {
       "id": 315182,
       "name": "Valery Madelyn Holz Weihnachtsdeko mit LED Lichtern, Skandinavische Hütte Rustikale Weihnachtshaus Dekoration Fensterdeko mit Elch, Baum Winter Hüttenlandschaft",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/cacab5cd25fce69b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:02:09+02:00"
-    },
-    {
-      "id": 259795,
-      "name": "UGREEN FineCam Lite 4K, Autofokus, Dual-Mikrofon, mit Objektivabdeckung | UHD Webcam 4K, 70° FOV, automatische Lichtkorrektur, Rauschunterdrückung, USB-A/C Ansc",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 43.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31OrLnAMizL._SL500_.jpg",
-      "url": "https://s.pirat.deals/599e0461b56fc755?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:01:44+02:00"
-    },
-    {
-      "id": 314928,
-      "name": "adidas Herren Trunk (3 Pack) - Active Flex Cotton - Boxershorts | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 26.99,
-      "priceBefore": 34.95,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CvD+EziHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ddcade727aa3cd83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:01:29+02:00"
     }
   ]
 }
