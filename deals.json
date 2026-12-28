@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T09:44:22.397584+00:00",
+  "updated_at": "2026-12-28T09:46:24.870677+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 248,
+  "count": 247,
   "deals": [
+    {
+      "id": 313797,
+      "name": "Eastpak BENCHMARK Single Federmäppchen",
+      "category": "mode",
+      "price": 15.99,
+      "priceBefore": 28.99,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/2191iWxVZGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef3c8d87eaf8ad55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:46:14+02:00"
+    },
+    {
+      "id": 313796,
+      "name": "Jil Sander Sun Delight Eau de Toilette für Damen | Ein fruchtig-blumiger Duft mit Passionsfrucht, Bergamotte, Vanille, Schokolade, Frangipani und weichen Hölzer",
+      "category": "drogerie",
+      "price": 27.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31QUG0p3IrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09c6931b57576a42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:45:49+02:00"
+    },
+    {
+      "id": 312814,
+      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51nPdhRAnmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23515bbd2b58bf29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:44:49+02:00"
+    },
     {
       "id": 313794,
       "name": "JACK & JONES Herren Jjeorganic Basic Tee O-Hals 3pk Mp T Shirt, Black/Pack:1black 1navy 1white, M EU",
@@ -422,18 +458,6 @@
       "url": "https://s.pirat.deals/4cc48f5ae5edd338?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:33:14+02:00"
-    },
-    {
-      "id": 301999,
-      "name": "TaroKitc 0.89L Weihnachts Thermobecher mit Henkel und Flip Strohhalm Deckel, Doppelwandiger Vakuumgehäuse Edelstahl Trinkflasche, Auslaufsicher, 24h Eisgekühlt ",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 28.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/510c5FmlPRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dba56d16e9705fcf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:32:19+02:00"
     },
     {
       "id": 295181,
@@ -2942,42 +2966,6 @@
       "url": "https://s.pirat.deals/2f4db102c44185ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:28:54+02:00"
-    },
-    {
-      "id": 313546,
-      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Aprikose,M | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 36.99,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/41h5c2iOCtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8bce8a1ac81da547?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:44+02:00"
-    },
-    {
-      "id": 53749,
-      "name": "Laufband für Zuhause Walking Pad - Klappbar Laufbänder Elektrisches Laufbänder Schreibtisch Foldable Treadmill for Home Büro Laufpad Leise Klein 10Km/h Tretmühl",
-      "category": "sonstiges",
-      "price": 136.79,
-      "priceBefore": 579.99,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/41edwOg86KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9ec366f538c0acd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:44+02:00"
-    },
-    {
-      "id": 9560,
-      "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
-      "category": "mode",
-      "price": 21.99,
-      "priceBefore": 49.99,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31HEcxBJELL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2e6a19b36464da6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:28:39+02:00"
     }
   ]
 }
