@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T11:38:24.234705+00:00",
+  "updated_at": "2026-12-28T11:40:40.642973+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 269205,
+      "name": "Ätherische Öle Set 18 x 10 ml, Teebaum, Lavendel, Eukalyptus, Weihrauch, Zitronengras, Rosmarin, Orange, Minze, Zitrone, Bergamotte, Ylang-Ylang, Grapefruit, Ka",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 39.99,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51R+ImQkYxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab4ad91ef1d664d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:40:34+02:00"
+    },
+    {
+      "id": 249578,
+      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), M",
+      "category": "mode",
+      "price": 134.1,
+      "priceBefore": 299.0,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f7f1e955e951c8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:39:24+02:00"
+    },
+    {
+      "id": 731,
+      "name": "Nintendo Switch 2",
+      "category": "medien",
+      "price": 498.24,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31NOUnDw5KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40176d6ab06e2ac9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:38:49+02:00"
+    },
     {
       "id": 190189,
       "name": "Groß Rucksack Herren 50L,Arbeit Rucksack Laptop Rucksack Herren Schwarz | 17.3 Zoll Schulrucksack mit USB Ladeanschluss Business Reisen Notebook Tasche Rucksäck",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d5e11e466817f365?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:13:09+02:00"
-    },
-    {
-      "id": 80201,
-      "name": "Soundcore by Anker Sport X20, kabellose Workout Kopfhörer Flexible Passform | drehbare und ausziehbare Ohrhaken, tiefer Bass, IP68, 48h Play, Sport Kopfhörer",
-      "category": "elektronik",
-      "price": 66.0,
-      "priceBefore": 99.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31WChFqOTwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c0aee42fd2edf8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:12:54+02:00"
-    },
-    {
-      "id": 313875,
-      "name": "Rieker Damen Stiefel 55020-33 rot Gr. 42",
-      "category": "mode",
-      "price": 29.93,
-      "priceBefore": 54.95,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XUbzb+O5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d68fc9aeeb1033b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:12:49+02:00"
-    },
-    {
-      "id": 313874,
-      "name": "MERACH Rudergerät für Zuhause, 40 kg Magnetwiderstand, 16 Stufen | Klappbares Rudergerät für Zuhause mit 16 Widerstandsstufen, 130 cm Doppelschienen, LED-Anzeig",
-      "category": "sonstiges",
-      "price": 439.99,
-      "priceBefore": 699.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410N3otZiRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ceb5a311d57562b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:12:34+02:00"
     }
   ]
 }
