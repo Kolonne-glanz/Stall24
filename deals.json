@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T04:48:25.133323+00:00",
+  "updated_at": "2026-12-28T04:50:38.664135+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313125,
+      "name": "Orzbow Tragecover Babytrage Winter, Schwarz | Universal Regenschutz Babytrage mit Abnehmbares Oberteil, Wintercover Babytrage mit Korallenvlies-Futter, Vorderta",
+      "category": "baby",
+      "price": 39.98,
+      "priceBefore": 53.41,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41RkDXDg-AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8af9b45ddc7b68c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:50:19+02:00"
+    },
+    {
+      "id": 216492,
+      "name": "Xiaomi TV F Pro 32 2026, 32 Zoll (81 cm), QLED, Smart TV, Fire OS14 | Dolby Audio™,Triple Tuner DVB-C/S/S2/T/T2, Dolby Audio™, Virtual:X, HD, Sprachsteuerung mi",
+      "category": "elektronik",
+      "price": 132.82,
+      "priceBefore": 179.0,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/41mJcC8TgdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b004bf0ff0d5dac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:49:59+02:00"
+    },
+    {
+      "id": 313123,
+      "name": "TRKOY 45W Power Bank Klein 20000mAh Handyakkus mit Integriertem USB-C Kabel | LED-Digitalanzeige, Flugtauglich 35% Kleiner für Reisen, Externer Akku für iPhone ",
+      "category": "elektronik",
+      "price": 27.98,
+      "priceBefore": 126.99,
+      "discount": 78,
+      "image": "https://m.media-amazon.com/images/I/31BwswK+NvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/392404954d5f5124?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:49:34+02:00"
+    },
     {
       "id": 302345,
       "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e4d4ce55b1394266?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:03:04+02:00"
-    },
-    {
-      "id": 84363,
-      "name": "Pampers Premium Protection Größe 3, 204 Windeln, 6kg-10kg, unser Nr. 1 Haut- und Auslaufschutz",
-      "category": "drogerie",
-      "price": 44.99,
-      "priceBefore": 55.5,
-      "discount": 19,
-      "image": "https://m.media-amazon.com/images/I/51Xhdea4qZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/08a753e9bbf3d900?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:02:49+02:00"
-    },
-    {
-      "id": 313003,
-      "name": "LEONE 1947, Ambassador AC952 Rucksack für Erwachsene, Unisex, Grün, Einheitsgröße",
-      "category": "sonstiges",
-      "price": 27.0,
-      "priceBefore": 34.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31IHjqkvESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/115b63825c7de4e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:01:39+02:00"
-    },
-    {
-      "id": 26,
-      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
-      "category": "werkzeug",
-      "price": 17.96,
-      "priceBefore": 22.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:00:49+02:00"
     }
   ]
 }
