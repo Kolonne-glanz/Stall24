@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T01:34:22.175931+00:00",
+  "updated_at": "2026-12-28T01:36:42.391970+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:36:39+02:00"
+    },
+    {
+      "id": 312978,
+      "name": "Victorinox Swiss Classic Schäl- und Gemüsemesser-Set, 2tlg, 8 cm, Blau | Rüstmesser für Obst und Gemüse mit geradem Schliff für präzise Schnitte, Rostfrei, Spül",
+      "category": "haushalt",
+      "price": 5.0,
+      "priceBefore": 9.9,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31gAZ+9i3XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3be2ead685fd746d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:36:39+02:00"
+    },
+    {
+      "id": 6715,
+      "name": "Amazon Echo Spot, Blau | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 44.99,
+      "priceBefore": 119.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31+cS9z74cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a356eba7db20c30f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:36:04+02:00"
+    },
+    {
+      "id": 312975,
+      "name": "JiAmy Baby Mädchen Mein Erstes Weihnachtskleidung Tüllkleid 6-9 M, Weiß | 35% Baumwolle 4-teiliges Weihnachts Baby Mädchen Tutu Strampler Set, Langarmkleid,Stir",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41fj8hS34zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fc103b91df9980e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:35:04+02:00"
+    },
     {
       "id": 312974,
       "name": "HUNTER Livingston Hundesofa | Strukturstoff, klassisches Design, Maße: 100 x 75 x 35 cm, Farbe: beige, Größe: L",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/2bd32d5306ccb073?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:08:34+02:00"
-    },
-    {
-      "id": 312858,
-      "name": "Under Armour Herren Turbulence 3 Shoes Blau 44",
-      "category": "mode",
-      "price": 32.0,
-      "priceBefore": 95.0,
-      "discount": 66,
-      "image": "https://m.media-amazon.com/images/I/31uhJb5kVML._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca111628922eda45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:08:24+02:00"
-    },
-    {
-      "id": 312857,
-      "name": "Calvin Klein Herren Tank Top Badge Muscle aus Baumwolle, Weiß (Bright White), M",
-      "category": "mode",
-      "price": 30.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31Sbpvj0pGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44413e92f49e3791?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:07:34+02:00"
-    },
-    {
-      "id": 312856,
-      "name": "Under Armour Herren Rogue 6 Sneakers Schwarz 42.5",
-      "category": "mode",
-      "price": 34.0,
-      "priceBefore": 85.0,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31BWc-oWpEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14ff4ccedfe7ae8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:06:34+02:00"
-    },
-    {
-      "id": 312855,
-      "name": "Calvin Klein Herren Gürtel Mono Plaque aus Leder, Schwarz (Black/Pewter), 90 cm",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 35.67,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/31-fqp4KGaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f14e2364af114302?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:06:09+02:00"
     }
   ]
 }
