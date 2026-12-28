@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T15:50:46.563296+00:00",
+  "updated_at": "2026-12-28T15:52:27.881127+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 34464,
+      "name": "NATURTREU® Kulturen Komplex magensaftresistent & vegan - 23 Bakterienstämme | ohne Inulin - Komplex u.a. mit Lactobacillus & Bifidobakterien - 60 Kapseln",
+      "category": "drogerie",
+      "price": 11.04,
+      "priceBefore": 16.99,
+      "discount": 35,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UK-8B6rGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eac4b175a4ecc422?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:51:49+02:00"
+    },
+    {
+      "id": 66997,
+      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
+      "category": "spielzeug",
+      "price": 10.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:51:49+02:00"
+    },
+    {
+      "id": 314802,
+      "name": "Wimpern Extensions Set DIY Wimpern Extensions Kit Wimpern Cluster Super Halt Bindung und Dichtung, Wimpern Entferner Remover Wimpernpinzette Wimpern Einzeln für",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 9.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51kxH9VIyuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93913803a2a22739?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:51:04+02:00"
+    },
+    {
+      "id": 240400,
+      "name": "TACVASEN Kapuzenpullover Herren Winter Hoodie Herren Pullover Baumwolle | Baumwolle Langarm Kapuzenpullover,Fleece Winddicht Warmhaltend Hoodie,für Arbeits Spor",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 55.98,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415sNXx4kYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1dbafb609b85f10?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:50:54+02:00"
+    },
     {
       "id": 314800,
       "name": "WEARXI Karneval Kostüm Herren, 20er Jahre Kostüm Herren, Mafia Gatsby",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/d38e7d7973f9183d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:09:04+02:00"
-    },
-    {
-      "id": 314549,
-      "name": "UGREEN Dockingstation 3 Monitore für Windows, 2,5 GbE, ohne Netzteil | Netzteil Nicht enthalten, Nicht für Mac, 2,5 Gigabit Ethernet, 5X USB Ports, SD/TF",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/310WXHIkcVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67305fc81657b659?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:07:34+02:00"
-    },
-    {
-      "id": 314548,
-      "name": "Sonnengöttin Halo Stirnband,Sonne Kostüm Costume Accessories | Sonnengöttin Heiligenschein Kopfschmuck,Haarreif Sonne Halskette & Ohrringe für Karneval Frauen B",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 50.93,
-      "discount": 82,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41odfUj1gXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81cb5d8d71a2a75f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:06:54+02:00"
-    },
-    {
-      "id": 314547,
-      "name": "KADAX Aufbewahrungsbox mit Deckel, 30 x 20 x 27 cm, Aufbewahrungskorb | Aufbewahrungsbehälter aus Kunststoff, Papierkorb mit Tragegriff, Kunststoffbox für Bad, ",
-      "category": "haushalt",
-      "price": 9.0,
-      "priceBefore": 15.99,
-      "discount": 44,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41jbsiwMy2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3897c287eed1166d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:06:49+02:00"
-    },
-    {
-      "id": 314545,
-      "name": "Razer Barracuda Pro - Kabelloses Gaming-Headset mit Hybrid ANC (THX Achromatic Audio Amplifier, Triforce 50mm Treiber, Integriertes Beamforming Noise-Cancelling",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31xLOsjkaAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b299648d37f9b1d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:06:04+02:00"
     }
   ]
 }
