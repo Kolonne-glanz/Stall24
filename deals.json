@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T09:34:24.710739+00:00",
+  "updated_at": "2026-12-28T09:36:25.101834+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "id": 313763,
+      "name": "adidas Unisex Kinder Tiro 26 League Presentation Kids Coat, team navy blue 2/white, 15-16 Years",
+      "category": "sonstiges",
+      "price": 11.15,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31rJR3A0EiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/adb7004ed4a09bbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:35:29+02:00"
+    },
+    {
+      "id": 313762,
+      "name": "Orthoexpert immun-boost - der Immun Shot mit Vitamin C Zink hochdosiert | | der Immunbooster | Immunsystem stärken Erwachsene 1| Ampullen zum Trinken 7 Stück",
+      "category": "drogerie",
+      "price": 14.95,
+      "priceBefore": 86.7,
+      "discount": 83,
+      "image": "https://m.media-amazon.com/images/I/41UmTAjwHXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc7d4478a649ae43?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:35:19+02:00"
+    },
     {
       "id": 12139,
       "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
@@ -38,18 +62,6 @@
       "url": "https://s.pirat.deals/4cc48f5ae5edd338?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:33:14+02:00"
-    },
-    {
-      "id": 313758,
-      "name": "Orthoexpert immun-boost - der Immun Shot mit Vitamin C Zink hochdosiert | | der Immunbooster | Immunsystem stärken Erwachsene 1| Ampullen zum Trinken 7 Stück",
-      "category": "drogerie",
-      "price": 24.87,
-      "priceBefore": 86.7,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/41UmTAjwHXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b5fe04e6d161ee1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:32:54+02:00"
     },
     {
       "id": 301999,
@@ -1418,30 +1430,6 @@
       "url": "https://s.pirat.deals/584c87f00689a133?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:53:59+02:00"
-    },
-    {
-      "id": 210252,
-      "name": "Odoland Skibrille Unisex für Damen und Herren Jugendlich, Rahmenlose Snowboardbrille mit Magnetische Wechselglas UV-Schutz Anti-Nebel Schneebrille Helmkompatibl",
-      "category": "sonstiges",
-      "price": 22.99,
-      "priceBefore": 49.99,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/41t4eY+ywRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/006628a6f9160c20?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:44+02:00"
-    },
-    {
-      "id": 275692,
-      "name": "Klarstein Dunstabzugshaube Alina - 60-cm-Wandhaube, 600 m³/h Luftstrom, Energieeffizienzklasse A, LED-Beleuchtung in 9 Farben, Touch-Bedienfeld, Umluftbetrieb, ",
-      "category": "haushalt",
-      "price": 147.28,
-      "priceBefore": 191.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31PegvMGyEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/16b2a905d4c44a0a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:53:39+02:00"
     }
   ]
 }
