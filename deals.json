@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:20:39.566097+00:00",
+  "updated_at": "2026-12-28T02:22:24.449602+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313026,
+      "name": "Rieker F3614-25",
+      "category": "mode",
+      "price": 92.99,
+      "priceBefore": 99.95,
+      "discount": 7,
+      "image": "https://m.media-amazon.com/images/I/413SXlIuNLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e4c6b198706629c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:21:19+02:00"
+    },
     {
       "id": 313025,
       "name": "Schiesser Jungen 5 Pack Boxershort - 95/5 Baumwolle - Größe 92 bis 140 | Unterwäsche",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:36:49+02:00"
-    },
-    {
-      "id": 312906,
-      "name": "Skechers Damen Arch Fit 2.0 Easy Chic Slip-InTurnschuhe, Mauve Mesh/Multi Trim, 41 EU",
-      "category": "mode",
-      "price": 48.0,
-      "priceBefore": 119.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/41ADZ7y4zfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07df675852d9bc8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:35:59+02:00"
     }
   ]
 }
