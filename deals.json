@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:01:06.754580+00:00",
+  "updated_at": "2026-12-28T21:02:23.691452+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315355,
+      "name": "IronMaxx 100% Whey Protein Pulver - Stracciatella 900g Dose | zuckerreduziertes, wasserlösliches Eiweißpulver aus Molkenprotein | viele verschiedene Geschmacksr",
+      "category": "drogerie",
+      "price": 35.89,
+      "priceBefore": 44.9,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/5128ApPMsYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23c1ae0d8cd22240?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:01:29+02:00"
+    },
     {
       "id": 288754,
       "name": "2026 maysida 3 in 1 Gartengeräte mit Geräuschen und Lichtern Rose,Spielzeug Rasentrimmer, Spielzeug Heckenschere, Spielzeug Laubbläser",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/138cf5c340b12115?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:29:19+02:00"
-    },
-    {
-      "id": 248964,
-      "name": "UGREEN Zapix Qi2 15W Magnetisches Kabelloses Ladepad für iPhone | Qi2 zertifizier, Wireless Charger kompatibel mit MagSafe für iPhone 17/16/15/14/13/12 Serie & ",
-      "category": "elektronik",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31XTCvITDFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4bf1d518558a391?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:27:59+02:00"
     }
   ]
 }
