@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T17:46:28.097389+00:00",
+  "updated_at": "2026-12-28T17:48:26.818077+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315026,
+      "name": "Elektrische Grillbürste Akku, 3-Stufen 300-450 U/min, 180° Bürstenkopf, 70-90 Min Laufzeit, 2 Bürstenköpfe, Hitzebeständig bis 200°C, Edelstahlborsten ohne Ablö",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41husOV+1VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a337172fee1c0b56?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:47:34+02:00"
+    },
+    {
+      "id": 315025,
+      "name": "Skechers Herren Summits Key Pace Slip-InTurnschuhe, Black Mesh, 48.5 EU",
+      "category": "mode",
+      "price": 47.99,
+      "priceBefore": 84.95,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Wa1be5OXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7f81b09840f2a8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:47:04+02:00"
+    },
+    {
+      "id": 253761,
+      "name": "Gillette Mach 3 Standard Rasierer Herren, Metall, Blau/Grau | Herrenrasierer, Inkl. 1 Nassrasierer, Reiseschutzkappe, 12 Rasierklingen mit Gleitstreifen und Kli",
+      "category": "drogerie",
+      "price": 18.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51rmAyxd15L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c81d983f9c147eeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:46:34+02:00"
+    },
+    {
+      "id": 238915,
+      "name": "Bosch Professional 18V System Akku Bohrschrauber GSR 18V-55 (max. Drehmoment 55 Nm, 1.800 min⁻¹, inkl. 2x 4.0Ah Akku, Ladegerät GAL 18V-20, 82-teiliges Zubehör-",
+      "category": "werkzeug",
+      "price": 329.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41TBk5i5z0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d385c1af600986e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:46:29+02:00"
+    },
     {
       "id": 315022,
       "name": "Reusch Winterhandschuhe für Herren & Damen | warm & wasserabweisend | Winddichte & atmungsaktive Skihandschuhe, für Alltag, Freizeit & Wintersport, Größe 6,5-11",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/2718dc14e81e2a6b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:39:09+02:00"
-    },
-    {
-      "id": 314774,
-      "name": "BIROYAL Gefühlstagebuch Kinder 6-12 Jahre, 100 Tage, 5 Minuten Pro Tag | Tagebuch Kinder, mit 10 Spiele, 20 Emotionsmonster, 120g/m² Papier, Dankbarkeitstagebuc",
-      "category": "haushalt",
-      "price": 5.99,
-      "priceBefore": 8.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/5188e6aZcqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/60f62891059691d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:39:04+02:00"
-    },
-    {
-      "id": 314773,
-      "name": "Regenponcho Herren Damen Wasserdicht Regencape für Outdoor Wandern Festival | Vielseitiger 3-in-1 Regenmantel mit Kapuze, Ultraleicht & Atmungsaktiv, Leicht Reg",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tqkGq+X0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9913c246173e341b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:38:29+02:00"
-    },
-    {
-      "id": 312609,
-      "name": "QUEENWEN WLAN Steckdose 16A Smart WiFi Steckdose mit Stromzähler | Smart Steckdosen mit Zeitschaltuhr Smart Plug mit Sprachsteuerung, Kompatibel mit Tuya APP Sm",
-      "category": "elektronik",
-      "price": 8.99,
-      "priceBefore": 13.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+GJY5BssL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd0c9256d4e4a96f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:38:24+02:00"
-    },
-    {
-      "id": 129317,
-      "name": "Ozongenerator 168,000mg/h Ozongerät - 2-In-1 Ozon Luftreiniger,240-Minuten-Timer,Mit Temperatur- und Feuchtigkeitsanzeige,Ozonisator Industrieller O3 für Auto W",
-      "category": "werkzeug",
-      "price": 39.99,
-      "priceBefore": 79.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+H--TfO9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae9978cfd25cd857?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:36:54+02:00"
     }
   ]
 }
