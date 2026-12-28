@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T06:46:23.956583+00:00",
+  "updated_at": "2026-12-28T06:48:25.820522+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313294,
+      "name": "Rieker Damen Umhängetasche H1033-80 weiss",
+      "category": "mode",
+      "price": 13.54,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41RiZwTqCRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e29338f9a608adc5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:47:04+02:00"
+    },
+    {
+      "id": 15393,
+      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
+      "category": "sonstiges",
+      "price": 33.61,
+      "priceBefore": 53.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51TTVsholOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc1c6e32f9a5267c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:46:34+02:00"
+    },
     {
       "id": 313292,
       "name": "Eastpak BENCHMARK Single Federmäppchen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/f5ab2e5443c10b1e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:32:19+02:00"
-    },
-    {
-      "id": 313174,
-      "name": "Citizen Promaster Eco-Drive Diver Herrenuhr 40.55 mm, BN0260-54L | Eco-Drive Solar, Keine Batterie Nötig, Saphirglas, 20 bar Wasserdicht, 180 Tage Gangreserve, ",
-      "category": "mode",
-      "price": 299.0,
-      "priceBefore": 349.0,
-      "discount": 14,
-      "image": "https://m.media-amazon.com/images/I/41RdxqwyAjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0fdb04000df9533?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:30:54+02:00"
-    },
-    {
-      "id": 313173,
-      "name": "OLYCRAFT 4 Stück 4 Farbiges Maskenset Im Venezianischen Stil Partymasken Mit Bändern Strass Masken Wiederverwendbare Partymaske Aus Federspitze Für Frauen Hallo",
-      "category": "haushalt",
-      "price": 6.39,
-      "priceBefore": 26.28,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/41n9f3ldUfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cbc6b0386ebc53ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:29:29+02:00"
     }
   ]
 }
