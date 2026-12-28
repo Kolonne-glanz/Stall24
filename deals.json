@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T08:31:03.478046+00:00",
+  "updated_at": "2026-12-28T08:32:23.602519+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313565,
+      "name": "WIYETY Bento Lunchbox 4 Stück Brotdose mit Fächern mit 4 Gabel, Snackteller mit Fächern für Frühstück mit Transparentem Deckel für Verwendung in Küche, Picknick",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41watZUDUcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5faac6381ec764e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:32:19+02:00"
+    },
+    {
+      "id": 313564,
+      "name": "OutIn Nano Tragbare Elektrische Espressomaschine mit USB-C, Space Grey | USB-C-Selbsterhitzung, für Kaffeepulver und NS-Kapseln, kompakt für Reise, Camping und ",
+      "category": "haushalt",
+      "price": 149.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31nPsWQZc7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5a1d056650e5fa9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:32:19+02:00"
+    },
+    {
+      "id": 313563,
+      "name": "Cerdà Disney Lilo und Stitch Rucksack - Kunstleder - Stitch-Motiv Küsschen - Blau",
+      "category": "medien",
+      "price": 10.68,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Fuk9Y4jtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b54853cc327a2567?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:32:09+02:00"
+    },
+    {
+      "id": 313562,
+      "name": "BOSS Tee Collar 10279542 01",
+      "category": "mode",
+      "price": 19.0,
+      "priceBefore": 69.95,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/31InKYoWglL._SL500_.jpg",
+      "url": "https://s.pirat.deals/15a8f472aabf6305?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:31:49+02:00"
+    },
+    {
+      "id": 5978,
+      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
+      "category": "haushalt",
+      "price": 104.99,
+      "priceBefore": 149.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:31:44+02:00"
+    },
+    {
+      "id": 312334,
+      "name": "adidas Damen Essentials Linear Cotton Shirt, medium Grey Heather/Black, M",
+      "category": "sonstiges",
+      "price": 12.51,
+      "priceBefore": 20.0,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/31ivHpIIkyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f704bd2ca02fae1f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:31:39+02:00"
+    },
+    {
+      "id": 308936,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
+      "category": "mode",
+      "price": 27.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41XvXrGp7hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fcd3ebe2b02eec68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:31:14+02:00"
+    },
     {
       "id": 172791,
       "name": "Hasbro Klassisches Tabu Spiel, Partyspiel, Wörterspiel für Erwachsene und Teenager, Ratespiel für 4 und mehr Spieler, ab 13 Jahren, Deutsche Version",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/bdaaefc424c2407c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:53:59+02:00"
-    },
-    {
-      "id": 141569,
-      "name": "Cuptacc Pullover Damen Herbst Rundhals Oversized Sweatshirt Schwarz XL | Rundhalsausschnitt,Oversized,Farbblock,Drop-Schulter,Langarm,Herbst,Winter,Warm,Casual,",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/315JJarlPDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ef1ff3f489130e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:24+02:00"
-    },
-    {
-      "id": 313444,
-      "name": "EASTPAK Ultimate 42L Reiserucksack Handgepäck Wochenende Großvolumen",
-      "category": "mode",
-      "price": 74.42,
-      "priceBefore": 100.0,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41z216+HLBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3763c470dca89fb5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:24+02:00"
-    },
-    {
-      "id": 313443,
-      "name": "SP Moto Mount 3D | SPC+ | Praktisch",
-      "category": "sonstiges",
-      "price": 59.85,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31nNZZtpoxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a78d569dfbce4c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:19+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:19+02:00"
-    },
-    {
-      "id": 313441,
-      "name": "Subsonic-Motorhead - Gaming-Mauspad - Geschenk Desktop-Mauspad mit offizieller Motorhead-Lizenz - 30 cm",
-      "category": "medien",
-      "price": 12.05,
-      "priceBefore": 14.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/417DRqi5q9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/99057be9417cabf6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:53:04+02:00"
-    },
-    {
-      "id": 313440,
-      "name": "Stagg PPD-52 Doppelfußmaschine mit Doppelkette und 4-Wege-Schlägeln | Stahlplatte mit rutschfestem Gummi, einstellbare Federspannung, in 2 Einzelpedale umbaubar",
-      "category": "medien",
-      "price": 99.0,
-      "priceBefore": 125.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41nHG1ePfrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19ef5fe34a8b671f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:52:54+02:00"
-    },
-    {
-      "id": 313439,
-      "name": "45348Pcs 72 Farben 2mm Rocailles Perlen Set zum Auffädeln, Glasperlen zum Auffädeln für Armbänder Ketten Ringe Handykette Schmuckherstellung,Perlenset mit 708 Z",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 19.9,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/61Gywxn5NXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fea12a19106656ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:52:44+02:00"
     }
   ]
 }
