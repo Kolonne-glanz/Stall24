@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T11:42:26.011234+00:00",
+  "updated_at": "2026-12-28T11:44:30.382923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 28543,
+      "name": "KIVY Trinkflasche 1l aus Tritan - Kohlensäure geeignet & Auslaufsicher | Für Sport, Schule & Büro - Sport Trinkflasche Gym - Wasserflasche für Sprudel - Sportfl",
+      "category": "haushalt",
+      "price": 17.99,
+      "priceBefore": 28.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dZnl9ogbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a966f4973f315893?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:42:29+02:00"
+    },
     {
       "id": 57242,
       "name": "Levi's Herren 511 Slim",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/050a2a5b42278148?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:13:59+02:00"
-    },
-    {
-      "id": 313697,
-      "name": "essence JUICY BOMB body mist, Eau de Toilette, Nr. 06, vegan, ohne Mikroplastikpartikel, ohne Konservierungsstoffe, glutenfrei, 1er Pack (100ml)",
-      "category": "drogerie",
-      "price": 1.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31oVKhSW0jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/43fc114d56589a80?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:13:39+02:00"
     }
   ]
 }
