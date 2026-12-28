@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T17:31:21.292220+00:00",
+  "updated_at": "2026-12-28T17:32:24.703955+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 223822,
+      "name": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinig",
+      "category": "haushalt",
+      "price": 303.2,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31DcWR0KzEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/53429421c92c1790?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:32:19+02:00"
+    },
+    {
+      "id": 314992,
+      "name": "s.Oliver Herren Schmuck – Bolde Halskette & Armband aus Edelstahl – Klassisch, Markant und Maskulin – Perfekte Geschenkidee",
+      "category": "mode",
+      "price": 51.98,
+      "priceBefore": 79.95,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41k59bQooxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4dba21ce900e51f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:31:39+02:00"
+    },
+    {
+      "id": 290226,
+      "name": "Oral-B Pro Cross Action Aufsteckbürsten für elektrische Zahnbürste, 8 Stück",
+      "category": "drogerie",
+      "price": 19.99,
+      "priceBefore": 24.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41tax-6PlhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68e84d3582fc2c7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:31:34+02:00"
+    },
     {
       "id": 314990,
       "name": "Klighten 30W Außenlampe Außenwandleuchte,2PCS,3000K Warmweiß,Anthrazit | LED Außenleuchte Innen/Außen,IP67,Aussenlampe Up Down Licht,einstellbarer Abstrahlwinke",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/6e5aba210a107817?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:20:29+02:00"
-    },
-    {
-      "id": 314741,
-      "name": "Lenor Weichspüler Aprilfrisch, 190 Wäschen | Sorgt für lang anhaltende Frische, weiche Wäsche und ein angenehmes Duftgefühl.",
-      "category": "drogerie",
-      "price": 12.12,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41TtRpcnmPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca4b73667c456e95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:20:29+02:00"
-    },
-    {
-      "id": 310513,
-      "name": "FEOYA Damen Leichte Regenjacke Wasserdichte Outdoor Softshelljacke mit Kapuze Atmungsaktiv Funktionsjacke Winddichte Fahrradjacke Wandern Orange S",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 41.99,
-      "discount": 76,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Rmhc0EnOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9c228deebeee4859?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:20:09+02:00"
-    },
-    {
-      "id": 314739,
-      "name": "LEGO City F1 Williams Racing und Haas F1 Rennautos 60464 | Spielzeug ab 4 Jahren für Jungen und Mädchen, Formel 1 Modellautos mit 2 Rennfahrer Minifiguren, Gesc",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51lIIX3ekML._SL500_.jpg",
-      "url": "https://s.pirat.deals/03e5bac346c2307f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:19:49+02:00"
     }
   ]
 }
