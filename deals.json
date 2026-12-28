@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T06:56:27.357566+00:00",
+  "updated_at": "2026-12-28T06:58:23.544587+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 254637,
+      "name": "HOMRELEXA Matratze 90x200, Taschenfederkernmatratze mit 26 cm Höhe, H3 | Gel Memory Schaumstoff, 7-Zonen Orthopädische Matratze, Atmungsaktiv, Druckentlastend, ",
+      "category": "elektronik",
+      "price": 95.99,
+      "priceBefore": 179.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41qGKEJ4WoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13f4b17c36eb1dbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:57:49+02:00"
+    },
+    {
+      "id": 313307,
+      "name": "NEXT Jungen Standard Schul-Poloshirts aus Baumwolle 98-176 | Weiß, 116, Echt cool, Echt bequem, Leger geschnitten, Haben einen Kragen, Polokragen, Kurzarm, Masc",
+      "category": "mode",
+      "price": 8.0,
+      "priceBefore": 27.0,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/21THkndaHTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/01ac153bbff6e93c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:57:04+02:00"
+    },
     {
       "id": 313306,
       "name": "Gant Herren Reg Archive Shield Emb T-Shirt T Shirt, Schwarz, XL EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/893d8e978a46d509?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:39:39+02:00"
-    },
-    {
-      "id": 313188,
-      "name": "IBF Großschreibtisch 180cm Schwarz,Tisch Holz-Metall Gaming Homeoffice | 180cm 2-Personen Schreibtisch Holz-Metall mit großer Platte für Monitore, geeignet für ",
-      "category": "haushalt",
-      "price": 169.99,
-      "priceBefore": 229.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41o4YtHAQBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826ab2896c5d6556?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:39:24+02:00"
-    },
-    {
-      "id": 313187,
-      "name": "Hogpoe 150-Watt-Rotlichtlampe für Den Hausgebrauch, Temperaturregelbar, mit Timer-Funktion",
-      "category": "haushalt",
-      "price": 47.99,
-      "priceBefore": 59.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41BNSR+AB4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a720f79fa9909b77?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:39:14+02:00"
     }
   ]
 }
