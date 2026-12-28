@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T05:06:30.369561+00:00",
+  "updated_at": "2026-12-28T05:08:20.869150+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313142,
+      "name": "Amythe Ergo Schulranzen Teenager Jungen mit Abnehmbarem Hüftgurt",
+      "category": "mode",
+      "price": 36.32,
+      "priceBefore": 46.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41jWrnrllbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2a5c88fba96b53b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:06:54+02:00"
+    },
     {
       "id": 313141,
       "name": "Tommy Hilfiger Men's Tipped Slim Fit Seasonal Polo Mw0Mw39993 Blue (Well Water) XL -",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/c3d426c240e2f853?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:16:59+02:00"
-    },
-    {
-      "id": 294039,
-      "name": "camel active Damen 57TRS01-400360_36 Schoko 36 EU",
-      "category": "mode",
-      "price": 39.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31QgYtPnQXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc3752fcfc707e2d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:16:54+02:00"
     }
   ]
 }
