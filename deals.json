@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T19:14:24.236437+00:00",
+  "updated_at": "2026-12-28T19:16:40.698989+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 242215,
+      "name": "Sagrotan Samt-Schaum Schaumseife Kirschblüte & Rose 6 x 250 ml",
+      "category": "drogerie",
+      "price": 2.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GBkvzz78L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2059107b4d55ad49?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:16:34+02:00"
+    },
+    {
+      "id": 302022,
+      "name": "Hisense WD3S8043BW3 Waschtrockner, ConnectLife, 16 Programme 8 Kg, waschen 5Kg trocknen, 54 Liter 1400 Umin, Dampffunktion, JetWash, Anti-Allergie Program, Auto",
+      "category": "haushalt",
+      "price": 398.05,
+      "priceBefore": 529.0,
+      "discount": 25,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bvr8qZOKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:15:09+02:00"
+    },
+    {
+      "id": 99723,
+      "name": "COMPO Buchsbaum- und Ilex Langzeit-Dünger 2kg",
+      "category": "elektronik",
+      "price": 6.81,
+      "priceBefore": 11.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/611MKakzKcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/21f1e92fc83f61af?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:14:34+02:00"
+    },
     {
       "id": 291695,
       "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/dca4e3c344809f59?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:02:44+02:00"
-    },
-    {
-      "id": 292995,
-      "name": "Intenso 2TB M.2 SSD PCIe Premium, bis zu 2100 MB/s, (PCI Express Gen.3x4 NVMe 1.3, Solid State Drive)",
-      "category": "elektronik",
-      "price": 237.82,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nqBitgn0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/82b338e2482e8aa2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:02:29+02:00"
-    },
-    {
-      "id": 31542,
-      "name": "Dell 27 Monitor - SE2726HS, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT | AMD FreeSync, Höhenverstellbar, VESA (100x100mm), 2 HDMI, 3 Jahre Garantie, Schwarz",
-      "category": "elektronik",
-      "price": 135.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41FOBBl5GEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ea34230f7c8541a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:02:24+02:00"
-    },
-    {
-      "id": 314930,
-      "name": "Dell 27 Plus Monitor - S2725QS, 4K UHD (3840x2160), 120Hz, IPS, 4ms | AMD FreeSync Premium, 99% sRGB, Höhenverstellbar, Eingebaute Lautsprecher, DisplayPort, 2 ",
-      "category": "elektronik",
-      "price": 214.02,
-      "priceBefore": 295.0,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41WHO-jZSUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cacab5cd25fce69b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:02:09+02:00"
     }
   ]
 }
