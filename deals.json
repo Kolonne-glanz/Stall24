@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T02:32:25.015808+00:00",
+  "updated_at": "2026-12-28T02:34:21.904010+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313034,
+      "name": "Rieker 25590, Herren Pantoletten, Schwarz (schwarz), 45 EU (10.5 UK) | Bequemer als barfuß: Die Rieker Herren Pantolette aus Leder überzeugt mit Komfortweite, i",
+      "category": "mode",
+      "price": 40.0,
+      "priceBefore": 50.96,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31rGYZOmVhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f9db18a165b8097?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:34:19+02:00"
+    },
+    {
+      "id": 313033,
+      "name": "Skechers Damen Freisprecheinrichtung Ultra Flex 3.0 Smooth Step",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 99.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/41cuphf6tFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f3b94c8c7f36df63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:34:04+02:00"
+    },
+    {
+      "id": 313032,
+      "name": "Clinique All About Clean™ Liquid Facial Soap | Gesichtsreiniger | Für trockene Mischhaut | 400 ml",
+      "category": "drogerie",
+      "price": 32.0,
+      "priceBefore": 49.5,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31cshmzGJVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e36fedaaf181a61?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:33:59+02:00"
+    },
+    {
+      "id": 313031,
+      "name": "ALPINA XIMO Flash Kinderfahrradhelm, Retro, 47-51 cm | individuelle Größenanpassung - optimale Belüftung - reflektierende Elemente - besonders leicht",
+      "category": "sonstiges",
+      "price": 29.99,
+      "priceBefore": 49.95,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51G98zF34mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/191fc91e76d8b05e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:33:54+02:00"
+    },
+    {
+      "id": 313030,
+      "name": "Viking Unisex Kinder Ultra Warm Black Grey 22 EU | Ultra leicht, ultra warm: Winterstiefel mit Wollmischfutter bis –20 °C und griffiger PU-Sohle für sicheren Ha",
+      "category": "mode",
+      "price": 34.0,
+      "priceBefore": 65.0,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31zX3uuP3jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e10526752f5dc4f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:33:29+02:00"
+    },
+    {
+      "id": 313029,
+      "name": "WMF Emotion, 30-teiliges Besteck-Set, für 6 Personen, Cromargan® hochwertiger Edelstahl*, farbige Griffe, Wellenschliff-Messer, Smoky Wood, 1115916410",
+      "category": "haushalt",
+      "price": 94.99,
+      "priceBefore": 119.99,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/31y+w3e3lFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3791db83864123fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:32:59+02:00"
+    },
     {
       "id": 313028,
       "name": "Fliegengitter Fenster 2er Set 250 x 150 cm | DIY zuschneidbar ohne Bohren, Klebemontage | Insektenschutz Fenster Fliegenvorhang Moskitonetz | mit Schneidewerkze",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/e2a0b2b0a9ce76cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:41:44+02:00"
-    },
-    {
-      "id": 312759,
-      "name": "ESPRIT Damen Hose 032ee1b350, 690/Light Pink, 30W / 34L",
-      "category": "mode",
-      "price": 5.49,
-      "priceBefore": 24.59,
-      "discount": 78,
-      "image": "https://m.media-amazon.com/images/I/31xFsUNzY1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/67aabec046949306?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:41:34+02:00"
-    },
-    {
-      "id": 312540,
-      "name": "Procter & Gamble AZ 3D White Ultra White Dentifricio 3 Benefici in 1 75ml",
-      "category": "drogerie",
-      "price": 5.5,
-      "priceBefore": 20.48,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/51G8Fs9CWRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2fa8050f93516865?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:39:49+02:00"
-    },
-    {
-      "id": 312912,
-      "name": "GANT FOOTWEAR Herren YOUTRON Sneaker, beige, 44 EU",
-      "category": "mode",
-      "price": 53.0,
-      "priceBefore": 129.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/313Yd+V+2cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8cd81793f81b0e33?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:39:34+02:00"
-    },
-    {
-      "id": 312911,
-      "name": "Merrell Men's Tempo Sol Mid Wp Mountain 11 46",
-      "category": "mode",
-      "price": 50.0,
-      "priceBefore": 120.0,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41shJE8E2pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b3b95b3579993a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:39:04+02:00"
-    },
-    {
-      "id": 312910,
-      "name": "bugatti Herren Schlupfstiefel, Männer Stiefel Kaltfutter,Winterschuhe,uebergangsstiefel,uebergangsschuhe,Cognac/Dark Brown (6361),42 EU/EU UK",
-      "category": "mode",
-      "price": 54.0,
-      "priceBefore": 120.0,
-      "discount": 55,
-      "image": "https://m.media-amazon.com/images/I/31jAvs3D5KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/314079c53ac841ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:38:34+02:00"
-    },
-    {
-      "id": 312909,
-      "name": "Legero Damen WONDER warm gefütterte Gore-Tex Stiefelette, PALUDE (BEIGE) 4400",
-      "category": "mode",
-      "price": 57.0,
-      "priceBefore": 150.0,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/2113UtvjmcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b14f8d3ef680c56c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:37:59+02:00"
     }
   ]
 }
