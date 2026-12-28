@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:11:00.040912+00:00",
+  "updated_at": "2026-12-28T18:12:36.014898+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 87748,
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - saftiges Hühnchen pur, 12er Pack (12 x 125 g), getreidefrei mit extra viel Fleisch",
+      "category": "sonstiges",
+      "price": 10.15,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41TVwaxrTaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/19a3e9786976e035?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:12:04+02:00"
+    },
+    {
+      "id": 302801,
+      "name": "Milka & Daim Tafelschokolade, 24 x 90 g | Knusprige Daim-Karamellstückchen in zarter Milka Alpenmilch Schokolade für einzigartigen Genuss mit Crunch",
+      "category": "lebensmittel",
+      "price": 27.0,
+      "priceBefore": 47.76,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/511zJMUKV3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ace902960933b00a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:11:39+02:00"
+    },
+    {
+      "id": 139663,
+      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
+      "category": "sonstiges",
+      "price": 10.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:11:19+02:00"
+    },
     {
       "id": 182915,
       "name": "Elektrische Luftpumpe, Akku Fahrradpumpe, Tragbarer Reifenfüller mit Memory, 90s Schnellaufpumpen, Auto-Stopp, präzise Druckkontrolle, LED/SOS bei Pannen, 30 Mi",
@@ -2244,20 +2286,6 @@
       "updated": "2026-12-28T17:54:59+02:00"
     },
     {
-      "id": 139663,
-      "name": "adidas Unisex Classic Daily Backpack, black/white, One Size",
-      "category": "sonstiges",
-      "price": 10.25,
-      "priceBefore": 20.0,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tncIfp7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a9f75c98fae00f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:54:49+02:00"
-    },
-    {
       "id": 147128,
       "name": "Biotherm Homme Aquapower Duschgel, Shower Gel & Shampoo | Belebendes Körper- und Haarpflege für Männer mit Life Plankton, für eine erfrischte und hydratisierte ",
       "category": "drogerie",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:01:34+02:00"
-    },
-    {
-      "id": 314138,
-      "name": "Sth Big Seamless String Tanga Damen Nahtlose Unterwäsche Frauen Sport Slip | Tanga Damen Nahtlos,Unsichtbar Unterhosen,Baumwollzwickel Ohne Naht Slip,Scalloped ",
-      "category": "mode",
-      "price": 7.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Lb3D5I-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/685977336050035c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:01:04+02:00"
-    },
-    {
-      "id": 205533,
-      "name": "Dr.meter 6000mAh Wiederaufladbare Elektrische SUP Pumpe, SUP Pumpe Elektrisch Akku mit Auto-Off, Kann 4 SUPs Aufladen, 2 USB Anschlüssen und 3 LED Lichtern für ",
-      "category": "sonstiges",
-      "price": 65.48,
-      "priceBefore": 68.98,
-      "discount": 5,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41M5HygKRqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd03e414bcd69cdc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:00:59+02:00"
     }
   ]
 }
