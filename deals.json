@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:16:25.239087+00:00",
+  "updated_at": "2026-12-28T16:18:27.477500+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314852,
+      "name": "Superfit Weiblich SUPIES Pink 5510",
+      "category": "mode",
+      "price": 28.47,
+      "priceBefore": 54.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311Rc1ixfNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0bec43c51fb229f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:18:09+02:00"
+    },
+    {
+      "id": 314851,
+      "name": "Smart & Mini Beamer 4K XuanPad Projektor with WiFi Bluetooth | 1080P FHD Unterstützt, Heimkino Video Projector Kompatibel Mit Tv Stick/HDMI/USB/AV/Laptop/iPhone",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 82.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41e9AQVnekL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ea71b6e712eea67?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:16:39+02:00"
+    },
     {
       "id": 314850,
       "name": "Doppelherz aktiv Erkältungs Kapseln Eukalyptusöl wirken schleimlösend und befreien die Atemwege, 40 St. Kapseln",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:29:24+02:00"
-    },
-    {
-      "id": 314599,
-      "name": "TINGN 14 Paar Ohrringe mit Flachem Verschluss für Damen Hypoallergene Ohrringe aus Chirurgischem Stahl für Empfindliche Ohren Vergoldete Creolen Ohrstecker Sets",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41eJjUypJcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/adc9d0b0b50a3d7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:29:19+02:00"
-    },
-    {
-      "id": 314042,
-      "name": "ARTDECO Couture Lipstick Case | Anniversary Design, Limitierte Nachfüllbare Lippenstifthülse für die Couture Lipstick Refills, 1 Stück",
-      "category": "drogerie",
-      "price": 3.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31jgiT0OneL._SL500_.jpg",
-      "url": "https://s.pirat.deals/591af30c00a66af1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:29:19+02:00"
     }
   ]
 }
