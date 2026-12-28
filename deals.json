@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:44:25.085051+00:00",
+  "updated_at": "2026-12-28T20:46:24.051557+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315334,
+      "name": "uvex Stride Fahrradhelm, sage Green matt, 56-59 cm | mit Plug-in LED nachrüstbar - individuelle Größenanpassung",
+      "category": "sonstiges",
+      "price": 48.99,
+      "priceBefore": 79.95,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OyL0xfyDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/90f254ac106a1c30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:45:59+02:00"
+    },
+    {
+      "id": 315333,
+      "name": "20 Stück Zinngießen Set mit 18 Glücksbringer Silvester Spiele und 2 Löffel | Zinn Gießen Gesunde Alternative Zum Bleigießen für Silvester Deko 2027 Neujahrsgesc",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 18.99,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/616C1wz5btL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4f4f0b9c4bc887e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:45:04+02:00"
+    },
+    {
+      "id": 303540,
+      "name": "MAIDeSITe Fit Pro Stehpult höhenverstellbar 76–110 cm,Mobiler Schreibtisch mit Rollen,pneumatischer Laptoptisch mit klappbarer Tischplatte,Beistelltisch für Hom",
+      "category": "haushalt",
+      "price": 64.99,
+      "priceBefore": 99.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31agd9j4KWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f6db1dccf500bf9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:44:34+02:00"
+    },
     {
       "id": 315331,
       "name": "Orthoexpert energy-boost | Vit B12 Hochdosiert + Koffein Pulver+ Magnesium | Anders als typische Energy Drinks oder Koffeintabletten | Energie Kick mit Vitamine",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/59d69432a445308e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:14:54+02:00"
-    },
-    {
-      "id": 226372,
-      "name": "PUMA Unisex Rebound V6 Turnschuhe, Puma White Puma Black Shadow Gray, 43 EU",
-      "category": "mode",
-      "price": 42.95,
-      "priceBefore": 69.95,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31i28+urMOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e8d6c27a77741cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:14:29+02:00"
-    },
-    {
-      "id": 315078,
-      "name": "Plus Size BH ohne Nähte unsichtbarer Schnitt, voll abdeckend & Push-up, mit verstellbaren Trägern, atmungsaktiv und bequem",
-      "category": "mode",
-      "price": 8.41,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41vFdg5d3TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0817068e65c1305?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:12:49+02:00"
-    },
-    {
-      "id": 302046,
-      "name": "Milka Biscoff Tafelschokolade, 90 g (24er-Pack) | Milka Alpenmilchschokolade mit knusprigen Lotus Biscoff-Keksstückchen für einzigartigen Genuss",
-      "category": "lebensmittel",
-      "price": 30.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41cUV8LPVSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab54c93baf548ee8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:12:49+02:00"
     }
   ]
 }
