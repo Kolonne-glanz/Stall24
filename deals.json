@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:34:22.119618+00:00",
+  "updated_at": "2026-12-28T06:36:31.082283+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 291955,
+      "name": "Logitech G G923 Racing Wheel und Pedale für PS5, PS4, PC, Mac – Schwarz | TRUEFORCE bis zu 1000 Hz Force Feedback, F1 Simulator für SIM-Racing-Spieler, Playstat",
+      "category": "elektronik",
+      "price": 229.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/316yB3c2O5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/084a23bb772ab692?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:36:14+02:00"
+    },
+    {
+      "id": 313270,
+      "name": "Jack Wolfskin PS Trail Low M",
+      "category": "mode",
+      "price": 43.0,
+      "priceBefore": 100.0,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31QD4vCRpRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44c3f22ef3d3f1b6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:35:59+02:00"
+    },
+    {
+      "id": 293666,
+      "name": "Mepal - Trinkflasche Pop-up Campus - 400 ml - L.O.L. surprise | Wasserflasche - Auslaufsichere Flasche für die Schule - Wiederverwendbar - Spülmaschinenfest",
+      "category": "haushalt",
+      "price": 7.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/317d3Nx-UuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/950b0e279190341f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:35:19+02:00"
+    },
     {
       "id": 311298,
       "name": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in Germany I Seifenblasen für Hochzeit, Kindergeburtstag, Sommerfest I Bunte ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/84f8c5eda967c3bb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:16:34+02:00"
-    },
-    {
-      "id": 312819,
-      "name": "BOSS Paddy Structure 10280616 01",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 99.95,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/11-gkSxKW8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/86d8ed669cbe5973?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:14:59+02:00"
-    },
-    {
-      "id": 313150,
-      "name": "Skechers Herren Delson 3.0 Sr Oteron Turnschuhe, Black Textile/Synthetic, 42.5 EU",
-      "category": "mode",
-      "price": 46.0,
-      "priceBefore": 89.95,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41MpOp8VR4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b4e84c6ffb7f003?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:11:54+02:00"
-    },
-    {
-      "id": 313149,
-      "name": "Myir JUN Untersetzer Gläser Glasuntersetzer 12er doppelseitig Kunstleder | 10cm Untersetzer viereckig Untersetzer Teller wasserdicht rutschfeste mit Untersetzer",
-      "category": "haushalt",
-      "price": 7.59,
-      "priceBefore": 11.89,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41Pu9y3Ai7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6fc9fc57d40552c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:11:29+02:00"
     }
   ]
 }
