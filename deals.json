@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T12:06:27.507254+00:00",
+  "updated_at": "2026-12-28T12:08:28.029650+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313054,
+      "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41vMBUrgJtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:06:49+02:00"
+    },
     {
       "id": 295855,
       "name": "GoveeLife Smart WLAN-Wassermelder Boden, 5 Wassersensoren mit Hub | 550 m Ultra-Reichweite, WLAN-Wassersensor mit Hoch Alarm, E-Mail/App-Push, 5 J. Batterielauf",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/41jRc-54QeL._SL500_.jpg",
       "url": "https://s.pirat.deals/59bff4b2a52c76e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:30:59+02:00"
-    },
-    {
-      "id": 278650,
-      "name": "PawHut Hundekäfig Klappbar für Mittelgroße Hunde 94 x 58 x 78 cm Schwarz | Hundebox Hochbelastbar, Schwerlast Haustierkäfig, Doppeltüren, 4 Rollen, Hundegitterb",
-      "category": "sonstiges",
-      "price": 48.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nO9f8vpbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd389768e42e293d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:30:59+02:00"
     }
