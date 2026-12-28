@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T12:02:25.841523+00:00",
+  "updated_at": "2026-12-28T12:04:35.996626+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 6414,
+      "name": "Oral-B iO Series 10 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, iOSense, Electric Toothbrush mit 7 Putzmodi für Zahnpflege",
+      "category": "drogerie",
+      "price": 299.99,
+      "priceBefore": 609.99,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51CNbAJa2pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9671da8ffce5c215?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:02:29+02:00"
+    },
     {
       "id": 147642,
       "name": "adidas Unisex Baby DISNEY MICKEY MOUSE T-SHIRT SET, Pure Orange/off white, 3-6 Months",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/d43f0c87503e7801?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:30:59+02:00"
-    },
-    {
-      "id": 313953,
-      "name": "GEDALABELS Trinkflasche Sport HP Hogwarts Express Watercolor 500ml | GEDA | Sport | Sportbottle | Flasche | Kindergarten | Schule | Harry Potter",
-      "category": "haushalt",
-      "price": 6.95,
-      "priceBefore": 11.95,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31C078jFAwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab56998f4f19c0cb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:30:49+02:00"
     }
   ]
 }
