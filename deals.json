@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:32:24.703955+00:00",
+  "updated_at": "2026-12-28T17:34:24.231893+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 215145,
+      "name": "MediaRange USB-Stick USB 2.0 8GB Schwarz | mit Drehkappe | Plug & Play | für Windows, macOS & Linux",
+      "category": "elektronik",
+      "price": 3.95,
+      "priceBefore": 6.49,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41UBFr2mPIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/203817b4d58bfeaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:33:54+02:00"
+    },
+    {
+      "id": 109331,
+      "name": "Hasbro Gaming Cluedo Brettspiel für Kinder ab 8 Jahren, neu gestaltetes Cluedo-Spiel für 2 bis 6 Spieler, Detektiv- und Rätselspiel, Mysteryspiel perfekt für di",
+      "category": "spielzeug",
+      "price": 20.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51nlHHexcaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/513ae1f27f69bbc0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:33:49+02:00"
+    },
     {
       "id": 223822,
       "name": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinig",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/9c38ec5d1e1c21c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:23:19+02:00"
-    },
-    {
-      "id": 314743,
-      "name": "Bosch Professional Metallbohrer HSS-G geschliffen (Ø 4,3 mm)",
-      "category": "werkzeug",
-      "price": 3.69,
-      "priceBefore": 4.31,
-      "discount": 14,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31L8jOP0qLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e6a824a3b95d3fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:21:04+02:00"
-    },
-    {
-      "id": 314742,
-      "name": "Tommy Jeans Damen Pufferjacke Midi mit Kapuze, Blau (Dark Blue), M",
-      "category": "mode",
-      "price": 96.1,
-      "priceBefore": 249.9,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41dvtX8ihML._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e5aba210a107817?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:20:29+02:00"
     }
   ]
 }
