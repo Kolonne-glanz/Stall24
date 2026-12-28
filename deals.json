@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T11:28:26.378600+00:00",
+  "updated_at": "2026-12-28T11:30:53.950645+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 294650,
+      "name": "Samsung 990 EVO Plus NVMe M.2 SSD, 2 TB, Interne SSD, MZ-V9S2T0BW | NVMe-Speicher für Gaming & Grafikbearbeitung, 7.250/6.300 MB/s Lesen/Schreiben, Kompatibel m",
+      "category": "elektronik",
+      "price": 364.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31DhjZGjH0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/00026ba4bf73e513?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:28:59+02:00"
+    },
+    {
+      "id": 314113,
+      "name": "Mackie Thump12v4 12\" Professioneller Aktivlautsprecher mit Soundcheck DSP und Bluetooth",
+      "category": "medien",
+      "price": 332.36,
+      "priceBefore": 429.0,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+dNsJoGsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3597b83abd1b996e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:28:54+02:00"
+    },
+    {
+      "id": 314112,
+      "name": "YOSUDA Crosstrainer für Zuhause, 3-in-1 Ellipsentrainer+Stepper+Stairmaster, 16 Widerstandsstufen, 8kg Schwungrad, Ultraleiser Magnetisch, 45° Neigung, Pulssens",
+      "category": "sonstiges",
+      "price": 279.99,
+      "priceBefore": 399.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41piN4FHBuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75422a6a813e24d3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:28:44+02:00"
+    },
+    {
+      "id": 279689,
+      "name": "Klarstein Dunstabzug, Insel-Dunstabzug Freihängend, 522m³/h Luftstrom, Abluft/Umluft-Dunstabzug zur Deckenmontage, Moderne Insel Dunstabzugshaube, 3 Stufen, Akt",
+      "category": "haushalt",
+      "price": 161.85,
+      "priceBefore": 210.99,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312a57kXONL._SL500_.jpg",
+      "url": "https://s.pirat.deals/98a6e7b68e8fdfd0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:28:34+02:00"
+    },
     {
       "id": 314110,
       "name": "Kopfhörer Kabellos Bluetooth 5.4, 2026 Bluetooth Kopfhörer, 6D Bass mit APP | 48 EQ, 60 Std Spielzeit, HiFi Stereo, In Ear Kabellose Ohrhörer, 6 ENC Noise Cance",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/1d1a57c87862f89d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:10:39+02:00"
-    },
-    {
-      "id": 268135,
-      "name": "Sonos Era 100 | Smart Speaker mit WLAN, Bluetooth, kompatibel mit Amazon Alexa - Weiß",
-      "category": "elektronik",
-      "price": 169.0,
-      "priceBefore": 229.0,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21e1g60MthL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07ef90f7f5090907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:10:19+02:00"
-    },
-    {
-      "id": 313860,
-      "name": "Amazon Kids Tablet 8 (neueste Gen.), ab 6 Jahren, Barbie Club 59 | 8,7-Zoll-HD-Display, Schlanke Hülle, Akku für den ganzen Tag, 1 Jahr Kids+ mit Videos, Apps, ",
-      "category": "medien",
-      "price": 129.99,
-      "priceBefore": 229.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BZqy4y2FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8560d919f18c07c3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:59+02:00"
-    },
-    {
-      "id": 303972,
-      "name": "Belkin BoostCharge 3-in-1 Verstellbare Induktive Ladestation Qi2, 15W | Faltbar, Qi2-zertifiziert, MagSafe Kompatibles Ladegerät für iPhone, Apple Watch, AirPod",
-      "category": "elektronik",
-      "price": 47.0,
-      "priceBefore": 59.99,
-      "discount": 22,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ZleGi3lhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29fcce5275f1f5f7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:49+02:00"
-    },
-    {
-      "id": 313859,
-      "name": "Rainbow High Rainbow Shimmers with Slime - Bella, Pink - 28 cm Modepuppe mit 1 Schleim-Set und 1 Llama-Haustier, Geeignet für Kinder ab 4 Jahren, 9.245 inch",
-      "category": "spielzeug",
-      "price": 17.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41k3D2D3r7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a726a11a5b01c29b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:09:49+02:00"
     }
   ]
 }
