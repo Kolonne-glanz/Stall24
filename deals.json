@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:28:22.935441+00:00",
+  "updated_at": "2026-12-28T22:30:53.935255+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 168873,
+      "name": "Theo Klein Barista Espressomaschine Rollenspielzeug ab 3 Jahren | Mit Wassertank, Durchlauffunktion, Kaffeepads und Bechern, Art.-Nr. 9510",
+      "category": "spielzeug",
+      "price": 11.9,
+      "priceBefore": 18.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/316Me-wyugL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a63bd60bf2dd8583?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:29:24+02:00"
+    },
     {
       "id": 231461,
       "name": "Severin Single-Kochplatte, Campingkocher, Edelstahl, 1.500 W | Stufenloser Drehregler, 18,5cm Heizring, Kontrollleuchte, platzsparend für kleine Küche, Büro ode",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/4cf7f7ffa447cf19?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:16:59+02:00"
-    },
-    {
-      "id": 242215,
-      "name": "Sagrotan Samt-Schaum Schaumseife Kirschblüte & Rose 6 x 250 ml",
-      "category": "drogerie",
-      "price": 2.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GBkvzz78L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2059107b4d55ad49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:16:34+02:00"
     }
   ]
 }
