@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:40:39.785472+00:00",
+  "updated_at": "2026-12-28T06:42:24.436749+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 295168,
+      "name": "Blink Outdoor 4 Kamera 1080p HD, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bewegu",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 74.99,
+      "discount": 67,
+      "image": "https://m.media-amazon.com/images/I/31VsxRNko0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/109a73b105ea15f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:42:09+02:00"
+    },
+    {
+      "id": 237112,
+      "name": "Premom Schwangerschaftstest Frühtest 10 mIU/mL, 3 Stück | Premom-App-Unterstützung, Frühschwangerschaftstest mit hoher Präzision, zuverlässiger Frühtest",
+      "category": "drogerie",
+      "price": 5.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41t3sNtEtWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6738d17788866712?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:42:04+02:00"
+    },
+    {
+      "id": 214206,
+      "name": "Brennenstuhl Garant Kompakt IP44 Kabeltrommel 15m | Kabel in blau, Spezialkunststoff, kurzfristiger Einsatz im Außenbereich, Made in Germany",
+      "category": "werkzeug",
+      "price": 33.43,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41LE0kXP1lL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef3c8d87eaf8ad55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:41:19+02:00"
+    },
     {
       "id": 313281,
       "name": "Aigle Herren Parcours 2 Var Gummistiefel, Khaki, 36 EU | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdicht",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/5ed46e490accb7aa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:23:24+02:00"
-    },
-    {
-      "id": 313164,
-      "name": "HIXZAP Fensterputzroboter mit Bidirektionaler Ultraschall-Wasserstrahl | Doppelhelix4800-6400Pa,Extern und Intern 85 ml Tank, Kantenerkennung, Gründliche Reinig",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 179.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/413XDnMxvYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18b04ea7bca5e2f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:22:54+02:00"
-    },
-    {
-      "id": 107390,
-      "name": "PLAYMOBIL Dollhouse 70210 Babyzimmer mit Babybett und Figuren, ab 4 Jahren",
-      "category": "elektronik",
-      "price": 13.86,
-      "priceBefore": 17.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/513U3mC9mVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/354f07f431927814?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:22:34+02:00"
-    },
-    {
-      "id": 313162,
-      "name": "Dell Alienware AW2524HF 62,23 cm (24,5\")",
-      "category": "elektronik",
-      "price": 358.99,
-      "priceBefore": 537.0,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/21gt57dBkLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3cbf95fc11ca751?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:22:19+02:00"
     }
   ]
 }
