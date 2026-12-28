@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T21:52:39.998233+00:00",
+  "updated_at": "2026-12-28T21:54:38.456521+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 179775,
+      "name": "Gentle North Ergonomisches Nackenstützkissen aus hochwertigem Memory Schaum - Nackenkissen - Kopfkissen für Seiten-, Rücken- & Bauchschläfer - waschbarer Bezug ",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 34.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41yxFtlsQKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c9ab4e51cdf64d0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:54:14+02:00"
+    },
+    {
+      "id": 313604,
+      "name": "Sodastream FRESH Wassersprudler Starter Set, 2x CO2-Zylinder & 1-L-Flasche | Sprudelwasser-Maschine mit 2x 60L Quick-Connect CO2-Zylindern und 1L FRESH Kunststo",
+      "category": "haushalt",
+      "price": 65.61,
+      "priceBefore": 99.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41o5+agVJ0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d02467062523e80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:53:29+02:00"
+    },
+    {
+      "id": 12139,
+      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:53:29+02:00"
+    },
     {
       "id": 315404,
       "name": "Superfit Jungen BUBBLE Grau 2060",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d90a9587b01b7269?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:53:19+02:00"
-    },
-    {
-      "id": 297855,
-      "name": "Garnier Wahre Schätze Reiswasser Ritual & Stärke, Glättendes Shampoo, 250 ml (6er Pack)",
-      "category": "drogerie",
-      "price": 9.31,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41kZD+GcdQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06749241192046cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:52:54+02:00"
-    },
-    {
-      "id": 314853,
-      "name": "Amazon Echo Dot (5. Gen.), Anthrazit (Packung mit 2) | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 59.98,
-      "priceBefore": 179.98,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21l2hCbDzaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc7b35fd86a47445?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:51:54+02:00"
-    },
-    {
-      "id": 225487,
-      "name": "Cecotec Akku-Haarschneider Precisioncare Wet&Dry, 120 Min | Titanium-beschichtete Edelstahlklingen, LED-Display mit Ladestandsanzeige, IPX6-Schutz Gegen Hochdru",
-      "category": "drogerie",
-      "price": 15.99,
-      "priceBefore": 28.17,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41k2SBy-M5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c47cda503981ace3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:51:49+02:00"
     }
   ]
 }
