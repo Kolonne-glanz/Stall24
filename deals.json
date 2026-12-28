@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T00:02:22.045808+00:00",
+  "updated_at": "2026-12-28T00:04:33.350975+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312851,
+      "name": "Calvin Klein Herren Runner Sneaker Light Eva Runn ESS Laceup Ny-Su Sportlich, Schwarz (Triple Black), 42",
+      "category": "mode",
+      "price": 34.0,
+      "priceBefore": 99.9,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31M04lUD6TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/682ef06770c3e180?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:04:19+02:00"
+    },
+    {
+      "id": 312850,
+      "name": "Calvin Klein Damen Schultertasche Bold Crescent mit Reißverschluss, Blau (Key Largo), Einheitsgröße",
+      "category": "mode",
+      "price": 37.0,
+      "priceBefore": 129.9,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/31-ByOxxNEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f22ec1f360e3df9e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:03:34+02:00"
+    },
+    {
+      "id": 312849,
+      "name": "Gardena 2-Wege-Verteiler: Anschlussmöglichkeit für 2 Geräte an den Wasserhahn, passend zu Gardena Bewässerungscomputern & -uhren, Wasserdurchfluss regulier- und",
+      "category": "garten",
+      "price": 17.99,
+      "priceBefore": 29.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41Dlz+qdszL._SL500_.jpg",
+      "url": "https://s.pirat.deals/efb731966f45f5f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:02:24+02:00"
+    },
     {
       "id": 312848,
       "name": "BOSS Soody 10256713 01",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/ddb9348e07587114?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:38:29+02:00"
-    },
-    {
-      "id": 312731,
-      "name": "Dnenellr Heizdecke XXL 200 x 180 cm, 6 Heizstufen, Abschaltautomatik | Elektrische Wärmedecke für Bett und Sofa, 1–10-Stunden-Timer, Überhitzungsschutz, Waschba",
-      "category": "drogerie",
-      "price": 59.99,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41YqqXgFQRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/58ab35ffb90bb57c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:36:09+02:00"
-    },
-    {
-      "id": 312730,
-      "name": "YUNZII X98 QMK/VIA Kabellose Mechanisch Gaming Tastatur(Purple,Snow Switch) | BT5.0/USB-C/2,4 GHz,1800 Layout mit Nummernblock,Transparent Tastatur, Vorgeschmie",
-      "category": "elektronik",
-      "price": 87.99,
-      "priceBefore": 109.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41wTzFDyRUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/65907cff967310ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:34:54+02:00"
-    },
-    {
-      "id": 312728,
-      "name": "fischer Red-Box DuoPower, Sortimentsbox mit 280 DuoPower Dübeln (30 Stk. 5 x 25, 140 Stk. 6 x 30, 80 Stk. 8 x 40, 30 Stk. 10 x 50), vorsortiertes Dübel-Set für ",
-      "category": "werkzeug",
-      "price": 25.89,
-      "priceBefore": 32.39,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51iJGuYqohL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab988e76b21797fd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:34:49+02:00"
     }
   ]
 }
