@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T22:16:24.182315+00:00",
+  "updated_at": "2026-12-28T22:18:25.042512+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315429,
+      "name": "JAKO Unisex Allwetterjacke Team 2.0, rot, L",
+      "category": "sonstiges",
+      "price": 28.9,
+      "priceBefore": 44.98,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41TxcVVU0YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e40b7e42a18c3818?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:18:09+02:00"
+    },
+    {
+      "id": 58936,
+      "name": "UGREEN USB C Adapter, 10Gbps USB auf USB C Adapter (5er Pack) | Adapter USB C auf USB kompatibel mit iPhone 17 Serie, iPad Air/Pro, Galaxy S26/S25 Serie, Karten",
+      "category": "elektronik",
+      "price": 8.98,
+      "priceBefore": 12.99,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AHMlUvUQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/33d6191986762211?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:18:04+02:00"
+    },
+    {
+      "id": 315427,
+      "name": "Geekria Comfort Mesh-Stoff Ersatz-Ohrpolster für JBL JR300, JR300BT, T450BT, T500BT, Tune 500, Tune 500BT, Tune 510BT, Tune 520BT Kopfhörer, Ohrmuscheln (Schwar",
+      "category": "elektronik",
+      "price": 6.79,
+      "priceBefore": 7.17,
+      "discount": 5,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qDsGs25tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd4cb6e5f1d9f506?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:16:34+02:00"
+    },
     {
       "id": 315426,
       "name": "Haribo Bärli Runddose 150 Stück 1200g",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/bee2c04aef823615?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:06:59+02:00"
-    },
-    {
-      "id": 142427,
-      "name": "Einhell Akku-Bohrschrauber TE-CD 18/40 Li (2x1,5 Ah) | PXC | 18 V | 40 Nm | 13-mm-Bohrfutter | 2-Gang | Drehzahlelektronik | LED | 2x 1,5 Ah Akku & Ladegerät",
-      "category": "werkzeug",
-      "price": 74.99,
-      "priceBefore": 124.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41n9JYf6R0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3451ecaf004ca46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:06:49+02:00"
-    },
-    {
-      "id": 315032,
-      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 24.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:06:09+02:00"
-    },
-    {
-      "id": 315172,
-      "name": "Sonive Matratzenschoner 140x200cm Wasserdicht, Dünner Matratzenschutz | Oeko-TEX Zertifiziert Matratzenauflage Atmungsaktive mit 38 Tiefen Taschen, Grau",
-      "category": "haushalt",
-      "price": 11.99,
-      "priceBefore": 14.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Um07PkQ9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/13c716da8e2e5301?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:05:44+02:00"
     }
   ]
 }
