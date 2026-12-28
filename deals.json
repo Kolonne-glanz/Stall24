@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:24:31.555219+00:00",
+  "updated_at": "2026-12-28T18:26:27.230610+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315096,
+      "name": "SAGUARO Unisex Badeschuhe Outdoor Schnell Trocken Wasserschuhe Damen Sommer Aquaschuhe Frauen Surfschuhe Männer Barfußschuhe für Herren Leicht Azur 42/43 EU",
+      "category": "mode",
+      "price": 8.38,
+      "priceBefore": 12.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4129GlhKq0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2022dc7aee7f7236?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:26:24+02:00"
+    },
+    {
+      "id": 217870,
+      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 12.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:26:19+02:00"
+    },
+    {
+      "id": 314879,
+      "name": "XXL 2 in 1 Set Raclette für 8 Personen - Mit Grillplatte & Fondue Topf Funktion - Tischgrill inkl. Pfännchen & Schaber (Fondue Raclette Set)",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 144.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51WYljpX3dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/82f8ad62cd2aa2ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:25:34+02:00"
+    },
     {
       "id": 116088,
       "name": "Helly Hansen Herren Daybreaker Block Jacke, Schwarz, XL",
@@ -2972,20 +3014,6 @@
       "updated": "2026-12-28T17:35:59+02:00"
     },
     {
-      "id": 314879,
-      "name": "XXL 2 in 1 Set Raclette für 8 Personen - Mit Grillplatte & Fondue Topf Funktion - Tischgrill inkl. Pfännchen & Schaber (Fondue Raclette Set)",
-      "category": "haushalt",
-      "price": 89.99,
-      "priceBefore": 144.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51WYljpX3dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82f8ad62cd2aa2ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:33:59+02:00"
-    },
-    {
       "id": 70674,
       "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
       "category": "spielzeug",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/83a57c4d4716b882?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:12:49+02:00"
-    },
-    {
-      "id": 314841,
-      "name": "Philips Avent Elektrische Milchpumpe (Modell SCF395/11) Rosa 1 Stück (1er Pack)",
-      "category": "baby",
-      "price": 98.49,
-      "priceBefore": 154.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/11U64cZLSgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/39af7686deb6f008?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:12:29+02:00"
-    },
-    {
-      "id": 314839,
-      "name": "Set aus AVENT Schneller Premium-Fläschchenwärmer Modell SCF358/00 + Philips AVENT Babyflaschen Natural Response – Babyflaschen mit AirFree Ventil, 260 ml, BPA-f",
-      "category": "baby",
-      "price": 44.99,
-      "priceBefore": 72.98,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31A5k4eJX-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfdf27b62d541e05?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:11:34+02:00"
     }
   ]
 }
