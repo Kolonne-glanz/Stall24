@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:06:30.312853+00:00",
+  "updated_at": "2026-12-28T18:08:25.253047+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 300197,
+      "name": "Yaheetech 4-stufiger Badezimmerschrank Bodenschrank mit Einzeltür & Verstellbarem Einlegeboden Standschrank fürs Badezimmer/Wohnzimmer/Küche/Flur/Kleine Räume W",
+      "category": "haushalt",
+      "price": 29.25,
+      "priceBefore": 44.79,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ceKnS880L._SL500_.jpg",
+      "url": "https://s.pirat.deals/88493a8bdd4e69ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:07:34+02:00"
+    },
+    {
+      "id": 125510,
+      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 15.99,
+      "discount": 13,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:06:49+02:00"
+    },
+    {
+      "id": 314840,
+      "name": "Philips Hue Discover Flutlicht, Schwarz | White and Colour Ambiance Licht, Smart-LED, 2.050 lm, IP44, Benötigt Hue Bridge, Smart Home",
+      "category": "haushalt",
+      "price": 119.35,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FuUqBy6EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf44b781221c82f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:06:49+02:00"
+    },
     {
       "id": 315062,
       "name": "Hot Wheels Racing Formel 1 Grid Start Set mit 2 Autos | F1-Playset mit Oracle Red Bull Racing und Visa Cash App Racing Bulls Teamfahrzeugen, Maßstab 1:64, JNN35",
@@ -3098,20 +3140,6 @@
       "updated": "2026-12-28T17:12:29+02:00"
     },
     {
-      "id": 314840,
-      "name": "Philips Hue Discover Flutlicht, Schwarz | White and Colour Ambiance Licht, Smart-LED, 2.050 lm, IP44, Benötigt Hue Bridge, Smart Home",
-      "category": "haushalt",
-      "price": 119.35,
-      "priceBefore": 199.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31FuUqBy6EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf44b781221c82f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:12:24+02:00"
-    },
-    {
       "id": 314839,
       "name": "Set aus AVENT Schneller Premium-Fläschchenwärmer Modell SCF358/00 + Philips AVENT Babyflaschen Natural Response – Babyflaschen mit AirFree Ventil, 260 ml, BPA-f",
       "category": "baby",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/9055d1f99c86b64a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:59:19+02:00"
-    },
-    {
-      "id": 314812,
-      "name": "G-STAR RAW Damen 3301 High Skinny Jeans",
-      "category": "mode",
-      "price": 72.78,
-      "priceBefore": 99.95,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31fcIoh5EeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14869bfa9b1f5cad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:59:04+02:00"
-    },
-    {
-      "id": 314811,
-      "name": "Schott NYC Herren Lcusa Lederjacke Not Applicable, Schwarz/Schwarz, Large",
-      "category": "mode",
-      "price": 275.95,
-      "priceBefore": 459.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fdR9ayJXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d3576379fe55d66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:57:49+02:00"
     }
   ]
 }
