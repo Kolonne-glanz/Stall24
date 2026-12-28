@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T23:50:42.984506+00:00",
+  "updated_at": "2026-12-28T23:52:47.507362+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 148332,
+      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
+      "category": "sonstiges",
+      "price": 35.99,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:52:39+02:00"
+    },
+    {
+      "id": 315524,
+      "name": "Vans LA Costa Slide-ON Schwarz 43",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 40.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31S9v17LLhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/94ba60aae366b450?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:51:54+02:00"
+    },
+    {
+      "id": 315523,
+      "name": "Lovasy Bademantel Damen Satin Japanisch Kimono Jacke Damen mit Gürtel Sexy Morgenmantel Leicht Pyjama für Hochzeit Braut Party,Lake Blue,M",
+      "category": "mode",
+      "price": 14.44,
+      "priceBefore": 17.63,
+      "discount": 18,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41wdnCm3WGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f7261cc2fde1e8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:51:04+02:00"
+    },
     {
       "id": 279970,
       "name": "NAME IT Nmfvix 2P Ls Top",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/df7fcd997905afe1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:09:54+02:00"
-    },
-    {
-      "id": 126568,
-      "name": "Villeroy & Boch - Piemont Besteckset 30 teilig 6 Personen | Spülmaschinenfest, Rostfrei, Besteck Set, Tafelbesteck, Hochwertiges Besteck, Essbesteck Set, Messer",
-      "category": "haushalt",
-      "price": 99.95,
-      "priceBefore": 349.0,
-      "discount": 71,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31i2ouCfHGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72b6b8d241e5db2d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:09:09+02:00"
-    },
-    {
-      "id": 273361,
-      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
-      "category": "elektronik",
-      "price": 88.99,
-      "priceBefore": 129.0,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:08:19+02:00"
-    },
-    {
-      "id": 315272,
-      "name": "PLUSHCEWT 2er‑Set Weihnachten‑Kissenbezüge, 45×45 cm Zierkissenbezüge(C) | 2er-Set, 45×45 cm, Weihnachtsmotiv, Dekorativ",
-      "category": "haushalt",
-      "price": 2.6,
-      "priceBefore": 4.79,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51LRF+aPpML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8e2e50d49cc0896?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:06:59+02:00"
     }
   ]
 }
