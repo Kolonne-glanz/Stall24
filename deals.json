@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T00:04:33.350975+00:00",
+  "updated_at": "2026-12-28T00:06:24.043224+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312855,
+      "name": "Calvin Klein Herren Gürtel Mono Plaque aus Leder, Schwarz (Black/Pewter), 90 cm",
+      "category": "mode",
+      "price": 25.0,
+      "priceBefore": 35.67,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/31-fqp4KGaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f14e2364af114302?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:06:09+02:00"
+    },
+    {
+      "id": 312854,
+      "name": "BOSS Kieran_Tenn_sdnyn 10280067 01",
+      "category": "mode",
+      "price": 50.0,
+      "priceBefore": 180.0,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/31CnfN24bEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14e36f4f33a5907f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:05:59+02:00"
+    },
+    {
+      "id": 312853,
+      "name": "Tamaris Damen Stiefel Leder beige 40",
+      "category": "mode",
+      "price": 29.0,
+      "priceBefore": 79.95,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/31AnB35ifXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86836bce506426d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:05:54+02:00"
+    },
+    {
+      "id": 312356,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Schwarz (Black/Bright White), 39",
+      "category": "mode",
+      "price": 24.0,
+      "priceBefore": 79.9,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41bEyY4aOeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2ee82df21060928?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:05:09+02:00"
+    },
     {
       "id": 312851,
       "name": "Calvin Klein Herren Runner Sneaker Light Eva Runn ESS Laceup Ny-Su Sportlich, Schwarz (Triple Black), 42",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/599564a4730bdabe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:43:04+02:00"
-    },
-    {
-      "id": 312735,
-      "name": "Tatonka Sitzmatte Alu Seat Mat 50 x 180 cm - Faltbare Sitzunterlage mit Aluminium-Oberfläche für warme Sitzgelegenheiten beim Wandern, Trekking, Camping oder Sp",
-      "category": "sonstiges",
-      "price": 10.49,
-      "priceBefore": 16.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31r9K7lDh5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ab19514cbc8043e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:42:14+02:00"
-    },
-    {
-      "id": 451,
-      "name": "EMSA Clip & Close Frischhaltedose, rechteckig, 0,55 L, Aufbewahrungsbox, 100 Prozent dicht, spülmaschinen-, gefrier-, mikrowellenfest, Transparent, Blau, Made i",
-      "category": "haushalt",
-      "price": 2.99,
-      "priceBefore": 5.09,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/31UUzVxZOWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ae1ced75ffe349c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:40:59+02:00"
-    },
-    {
-      "id": 310288,
-      "name": "Tommy Hilfiger Herren 3P Ss V-Neck Tee UM0UM03865 S/S T-Shirt, Gelb (Weiß/Weiß/Weiß), M",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31xmd2-7wvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc0e3b01101b5c02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:40:44+02:00"
-    },
-    {
-      "id": 312732,
-      "name": "s.Oliver Collier Edelstahl für Herren, Halsschmuck, Silber, Kommt in Schmuck Geschenk Box",
-      "category": "mode",
-      "price": 12.11,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41bVqPEPieL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ddb9348e07587114?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:38:29+02:00"
     }
   ]
 }
