@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:56:29.067626+00:00",
+  "updated_at": "2026-12-28T18:58:28.549841+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315158,
+      "name": "Makita D-39992 Rundbürste Ø 100 mm, gewellt, verzinkter Stahldraht, 6 mm Rundschaftaufnahme, Drahtbürste zum Entrosten, Entzundern, Aufrauen und Reinigen von St",
+      "category": "werkzeug",
+      "price": 4.4,
+      "priceBefore": 4.85,
+      "discount": 9,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/511A34fLyLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c26683aac647010?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:57:14+02:00"
+    },
+    {
+      "id": 315157,
+      "name": "TUBBZ Splash Bath Fizzer Surprise Blue Bathtub – Mini-Sammelfigur, 5 cm | Splash Mini-Vinylfigur – mit Badewannen-Display, ideal zum Sammeln, Ausstellen und Ver",
+      "category": "drogerie",
+      "price": 4.27,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41HqlBxebbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/099d0d7bc6497a22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:57:04+02:00"
+    },
     {
       "id": 152287,
       "name": "PUMA Damen Carina L Sneakers, Puma White-Puma White-Puma Silver, 40 EU | Perforiertes Leder und griffige Gummisohle, lässiger Look der kalifornischen 80er für j",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6f23b8e03becdbce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:51:14+02:00"
-    },
-    {
-      "id": 199381,
-      "name": "Princess Belgisches Waffeleisen, 1200 W, Antihaftbeschichtete Platten | Regelbarer Thermostat, Wärmeisolierter Griff, Rutschfeste Füße, Backfläche 19,8 x 19,8 c",
-      "category": "haushalt",
-      "price": 25.96,
-      "priceBefore": 40.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41A0++ENkSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfe8a16c2d3a72d7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:50:24+02:00"
-    },
-    {
-      "id": 314904,
-      "name": "GORGECRAFT 5.5 Yards 5mm Weicher Lederspitzenstreifen 1mm Dickes Flaches Lederband Doppelseitiges Lederband Mit Litschi Muster Glänzendes PU Lammlederband Umkla",
-      "category": "haushalt",
-      "price": 4.39,
-      "priceBefore": 20.49,
-      "discount": 79,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BkrnjyecL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fbdf5c285b72b7dc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:49:54+02:00"
     }
   ]
 }
