@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T07:26:23.222591+00:00",
+  "updated_at": "2026-12-28T07:28:21.427053+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 287069,
+      "name": "Mugler Starlicious Eau Gourmande Spray für Damen Pistachio Praline | Pistazien- und Karamellakkord, Patschuli; fruchtig-holzig, warm und cremig, inspiriert von ",
+      "category": "drogerie",
+      "price": 23.28,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31NCTzu-n+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/30007f467623b5de?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:27:49+02:00"
+    },
+    {
+      "id": 313374,
+      "name": "TUUHAW Tennissocken Herren 39-42 Sportsocken Herren 39-42 Weiß Wandersocken | Frotteesocken, Laufsocken mit Gepolstert, Lange Baumwollsocken, Atmungsaktive Netz",
+      "category": "mode",
+      "price": 12.99,
+      "priceBefore": 39.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/41Ueu9OUGcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ca121f8c1ae3b0f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:27:14+02:00"
+    },
     {
       "id": 189902,
       "name": "ECOVACS T90S PRO Omni Black Care kit Saugroboter mit Wischfunktion 40.000Pa | OZMO Roller 3.0 Selbstreinigender, Blast, TruEdge 3.0 Kantenreinigung, ZeroTangle ",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/fafa2b20a9b1649a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:29:59+02:00"
-    },
-    {
-      "id": 148332,
-      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
-      "category": "sonstiges",
-      "price": 35.99,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:29:24+02:00"
-    },
-    {
-      "id": 293321,
-      "name": "ONLY Damen Onlroyal Haigh Waist Skinny Pim504 Jeans, Medium Blue Denim, XS 34L EU",
-      "category": "mode",
-      "price": 11.9,
-      "priceBefore": 29.95,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/31UB7bd1GsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ee26f84ec9fbe77?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:29:19+02:00"
     }
   ]
 }
