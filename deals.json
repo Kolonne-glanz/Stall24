@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T16:42:26.215637+00:00",
+  "updated_at": "2026-12-28T16:46:26.933203+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 26171,
+      "name": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml | Milde Pflegedusche ph-hautneutral",
+      "category": "drogerie",
+      "price": 5.7,
+      "priceBefore": 10.74,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41p7Aue8KoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:43:34+02:00"
+    },
+    {
+      "id": 314899,
+      "name": "PUMA Bella Donna SD Metallic AC PS Sneaker, Alpine Snow Silver, 44.5 EU Child, Alpine Snow PUMA Silber, 13.5 UK Child",
+      "category": "mode",
+      "price": 14.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ZA40j2emL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4a556b103a59572?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:43:29+02:00"
+    },
+    {
+      "id": 314898,
+      "name": "HUGO Dereso222 10231467 01",
+      "category": "mode",
+      "price": 29.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31AmpYBXjDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/35b3846212d9400f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:43:04+02:00"
+    },
+    {
+      "id": 250530,
+      "name": "WORK IDEA Herren Fleece Sweatshirt Crewneck Arbeitspullover aus Baumwolle Langarm mit Rippbündchen an Kragen Ärmeln und Saum Maschinenwaschbar",
+      "category": "mode",
+      "price": 18.99,
+      "priceBefore": 29.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31lApiX4slL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfc1b5601fd3d69c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:42:54+02:00"
+    },
     {
       "id": 314896,
       "name": "FanVince Laufhandschuhe Touchscreen Winter Warm Handschuh - Winddicht Wasserdicht für Radfahren Fahren Telefonieren Outdoor Wandern Klettern bei kaltem Wetter f",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/81ef24d9082c89ad?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:50:29+02:00"
-    },
-    {
-      "id": 205515,
-      "name": "Belkin BoostCharge 30-W-Kfz-Schnellladegerät, Zigarettenanzünder USB, kompaktes Modell mit USB-C-Power Delivery-Anschluss, kompatibel mit iPhone 17,16, Galaxy S",
-      "category": "elektronik",
-      "price": 10.99,
-      "priceBefore": 24.99,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21VQbX3AyPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48c4acd061652c78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:50:19+02:00"
-    },
-    {
-      "id": 314647,
-      "name": "As Fairy Still-BHS zum Stillen Kabelloser Nahtloser Schwangerschafts-BH | Komfort Stillen Schlaf Bralette für Frauen，Ohne Bügel Still BH für Damen, Praktischer ",
-      "category": "mode",
-      "price": 19.95,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41G04hV7flL._SL500_.jpg",
-      "url": "https://s.pirat.deals/631d67ab096cbb42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:49:44+02:00"
-    },
-    {
-      "id": 255186,
-      "name": "Ring Außenkamera 2K, Akku (neueste Gen.) und Innenkamera Plus | Sicherheit für Zuhause und Gewerbe",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 159.98,
-      "discount": 66,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21qrdbuIVlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce1aed552b8ab34e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:48:54+02:00"
-    },
-    {
-      "id": 301857,
-      "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Sea Glass Aura | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
-      "category": "sonstiges",
-      "price": 27.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EuoteGlgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f4d637be270a621?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:48:39+02:00"
     }
   ]
 }
