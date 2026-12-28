@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:32:25.659910+00:00",
+  "updated_at": "2026-12-28T16:34:29.161229+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314879,
+      "name": "XXL 2 in 1 Set Raclette für 8 Personen - Mit Grillplatte & Fondue Topf Funktion - Tischgrill inkl. Pfännchen & Schaber (Fondue Raclette Set)",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 144.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51WYljpX3dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/82f8ad62cd2aa2ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:33:59+02:00"
+    },
+    {
+      "id": 70674,
+      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:33:54+02:00"
+    },
     {
       "id": 314877,
       "name": "TZJS Kinderstiefel Jungen Mädchen Warm winterschuhe（Rosa,29） | Schneestiefel Winterschuhe mit Wolle Gefüttert,Wasserdicht Rutschfeste Wintersohle,Outdoor-Aktivi",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/0d94f1fd3db122b1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:39:09+02:00"
-    },
-    {
-      "id": 314627,
-      "name": "Carson 500608222-7,2V/2500mAh NiMH Race Akku TAM, wiederaufladbar, mit Tamiya Stecker, Akkupack für RC Auto, Ersatzzakku ferngesteuertes Fahrzeug, hochwertig, M",
-      "category": "spielzeug",
-      "price": 16.63,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xTtTcGvjS._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c502666160d2942?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:39:04+02:00"
-    },
-    {
-      "id": 88138,
-      "name": "Chupa Chups Big Babol Zungenmaler, für große Kaugummi-Blasen, 20 Stangen | Großpackung enthält 20 Stangen Kaugummis mit Frucht-Geschmack, Bubble Gum für Geburts",
-      "category": "lebensmittel",
-      "price": 6.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51UvUdX19nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26729dc9d0c1dfcc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:37:14+02:00"
     }
   ]
 }
