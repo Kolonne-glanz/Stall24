@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T11:52:28.065743+00:00",
+  "updated_at": "2026-12-28T11:54:45.040216+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 247756,
+      "name": "Luftentfeuchter Elektrisch 1800ML, Raumentfeuchter Hocheffizienter | 400ML/Tag, 22.5W Energiesparend Automatische Abtauung und Abschaltung 7 Farbiges Licht, Lei",
+      "category": "werkzeug",
+      "price": 39.99,
+      "priceBefore": 79.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hKgESuIgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ba73e7cebae80db?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:54:09+02:00"
+    },
+    {
+      "id": 267540,
+      "name": "Nike Herren M Nk Df Park Iii Nb K Shorts, Safety Orange/Black, S EU",
+      "category": "sonstiges",
+      "price": 6.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31kvsqH5DdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1041b396f5fe4664?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:53:39+02:00"
+    },
+    {
+      "id": 314174,
+      "name": "Reebok Classic AZ",
+      "category": "mode",
+      "price": 25.48,
+      "priceBefore": 71.99,
+      "discount": 65,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BNAOnIiTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e7feebb422430d1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:53:29+02:00"
+    },
     {
       "id": 314173,
       "name": "NEXT Damen Baumwollslips mit Logo im 10er-Pack, Boyshorts Neutral 42",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/fd8abac6b7dd6db6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:22:54+02:00"
-    },
-    {
-      "id": 313920,
-      "name": "LARS NYSØM Käsehobel Edelstahl - Käseschneider für gleichmäßige Scheiben | Käseschneider für Müheloses Schneiden aller Käsesorten - Käseschäler aus Edelstahl - ",
-      "category": "haushalt",
-      "price": 16.19,
-      "priceBefore": 21.99,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41aOluzCdoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b0e9544763f7247?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:22:54+02:00"
-    },
-    {
-      "id": 313916,
-      "name": "Rieker Damen Stiefel X9180-64 beige Gr. 39",
-      "category": "mode",
-      "price": 28.71,
-      "priceBefore": 48.95,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31A8m8icuRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23932fff155f34a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:22:34+02:00"
-    },
-    {
-      "id": 313915,
-      "name": "THE NORTH FACE Limitless Shorts LED Yellow XXL",
-      "category": "sonstiges",
-      "price": 20.48,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31YoOUTyihL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc30e63af31c3586?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:22:14+02:00"
     }
   ]
 }
