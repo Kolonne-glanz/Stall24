@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T20:51:07.390296+00:00",
+  "updated_at": "2026-12-28T20:52:51.540784+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 83091,
+      "name": "Rii Tastatur Kabelgebunden, PC Tastatur USB für Computer, Laptop, Mac, Windows, macOS, QWERTZ Deutsches Layout– Schwarz",
+      "category": "elektronik",
+      "price": 6.99,
+      "priceBefore": 10.8,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41i1FcD1DaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e201e732523efa28?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:52:39+02:00"
+    },
+    {
+      "id": 315342,
+      "name": "557 Western Straight Howdy Partner",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 100.0,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BXj-uTauL._SL500_.jpg",
+      "url": "https://s.pirat.deals/28f8e9f50be2cfa1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:52:09+02:00"
+    },
+    {
+      "id": 315341,
+      "name": "Lepro 4.2W E27 LED Warmweiss, 470LM 2700K Glühbirne E27 | Nicht Dimmbar, 180° Abstrahlwinkel E27 Glühbirne, ersetzt 40W Leuchtmittel, G45 glühbirnen, 90% Energi",
+      "category": "haushalt",
+      "price": 9.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fIefkPCyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7d0160ecf5731f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:51:19+02:00"
+    },
     {
       "id": 304570,
       "name": "501 '90S Cash Out STF",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/c9f15cef2952d6da?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:21:04+02:00"
-    },
-    {
-      "id": 303645,
-      "name": "Creality CR-PETG 3D-Druckfilament 1,75 mm, Ausgezeichnete Zähigkeit, Hohe Präzision, Geruchlos, Ungiftig, Feuchtigkeitsbeständig, 1 kg (2,2 lbs), Glänzendes PET",
-      "category": "elektronik",
-      "price": 13.11,
-      "priceBefore": 18.99,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41NLefW9DaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6aefdff5285e29de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:21:04+02:00"
-    },
-    {
-      "id": 299008,
-      "name": "Asmodee, Azul – Der Sommerpavillon, Grundspiel, Familienspiel, Deutsch | Eigenständiges strategisches Legespiel mit kunstvollen Mosaiken für 2-4 Spieler, 30-45 ",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/519uJQ78-yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c49f3e8281b0a4d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:21:04+02:00"
-    },
-    {
-      "id": 315086,
-      "name": "N!CK'S Protein Wafer Riegel Orange Schokolade, 9x40g | 25% Eiweiß, 203 Kalorien, Low Carb, Ohne Zuckerzusatz, Glutenfrei",
-      "category": "lebensmittel",
-      "price": 14.45,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/512Mz2USirL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d04cfba242dd3750?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:20:19+02:00"
     }
   ]
 }
