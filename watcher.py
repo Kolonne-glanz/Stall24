@@ -28,7 +28,7 @@ SHORT_REDIRECT_DOMAINS = (
 )
 
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "75"))
-MAX_DEALS = int(os.environ.get("MAX_DEALS", "120"))
+MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
 RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
 
