@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T02:02:24.470198+00:00",
+  "updated_at": "2026-12-28T02:04:22.637922+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313006,
+      "name": "GAMEMAX GM 600B Netzteil PC 600 W, Vollmodular, 80 Plus Bronze, Active PFC & DC-to-DC, ATX Single 12V Rail, 140 mm Lüfter, Hochwertige Kondensatoren, 7 Schutzfu",
+      "category": "elektronik",
+      "price": 35.99,
+      "priceBefore": 59.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41zjRFhQvbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67b8a997699a8f80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:03:44+02:00"
+    },
+    {
+      "id": 313005,
+      "name": "Anker SOLIX C300X DC Tragbare Powerstation | 288Wh LiFePO4-Akku, 300W Solargenerator, für Outdoor, Camping, Reisen und Notfälle",
+      "category": "werkzeug",
+      "price": 169.99,
+      "priceBefore": 219.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/41fiogZfuOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e4d4ce55b1394266?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:03:04+02:00"
+    },
+    {
+      "id": 84363,
+      "name": "Pampers Premium Protection Größe 3, 204 Windeln, 6kg-10kg, unser Nr. 1 Haut- und Auslaufschutz",
+      "category": "drogerie",
+      "price": 44.99,
+      "priceBefore": 55.5,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51Xhdea4qZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08a753e9bbf3d900?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:02:49+02:00"
+    },
     {
       "id": 313003,
       "name": "LEONE 1947, Ambassador AC952 Rucksack für Erwachsene, Unisex, Grün, Einheitsgröße",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/bb2bcb37860c4cc5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:26:49+02:00"
-    },
-    {
-      "id": 250503,
-      "name": "Superfit Mädchen Sparkle 1-609004 Sandale, Hellgrün Pink 7520, 28 EU",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 59.95,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/21gsR9UHcVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62907fd75e6758c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:23:19+02:00"
-    },
-    {
-      "id": 312886,
-      "name": "Superfit Männlich MARS Schwarz/Türkis 0000",
-      "category": "mode",
-      "price": 37.0,
-      "priceBefore": 48.62,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/31dc5hKHFCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af9f2105a2f4a472?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:23:19+02:00"
-    },
-    {
-      "id": 312884,
-      "name": "Calvin Klein Damen Bralette, Poseidon Blue, S",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 47.9,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/41BCH-DOV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/edc65b1634a9976f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:22:24+02:00"
     }
   ]
 }
