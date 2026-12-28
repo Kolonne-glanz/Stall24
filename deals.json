@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T07:14:22.889538+00:00",
+  "updated_at": "2026-12-28T07:16:24.108218+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 292510,
+      "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
+      "category": "spielzeug",
+      "price": 119.0,
+      "priceBefore": 146.7,
+      "discount": 19,
+      "image": "https://m.media-amazon.com/images/I/51r7x9vYYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91be9afee92c4107?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:16:24+02:00"
+    },
+    {
+      "id": 300481,
+      "name": "Protect Shield Box passend für alle Pokemon 36 Booster Displays - Storage Box bietet eine sichere Lagerung der Produkte",
+      "category": "haushalt",
+      "price": 18.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NzDn9upcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ee041e2b66158fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:16:24+02:00"
+    },
+    {
+      "id": 291335,
+      "name": "Pokémon TCG CSV10C „Chasing Glory Together“ Booster Box Chinesisch vereinfacht - 15 Umschläge / 75 Karten",
+      "category": "spielzeug",
+      "price": 33.89,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41XrDVMqy1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d52ae34c2e5a466?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:16:19+02:00"
+    },
+    {
+      "id": 292509,
+      "name": "Protect Shield Box passend für alle Pokemon Top Trainer Boxen/Elite Trainer Boxen - Storage Box bietet eine sichere Lagerung der Produkte",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Rc5dfoVUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18e19a8d03ca89da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:16:14+02:00"
+    },
+    {
+      "id": 313342,
+      "name": "Acfoda Ballettschuhe Mädchen Damen Ballettschläppchen Ledersohle Weiß 37 | Tanzschuhe Kinder,Erwachsene,Gymnastikschuhe,Leinwand Ballerinas",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 16.99,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/31xEl6IqfXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca999aac854968c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:15:59+02:00"
+    },
+    {
+      "id": 410,
+      "name": "OOONO Co-Driver NO1: Warnt vor Tempo-Kontrollen und Gefahren im Straßenverkehr in Echtzeit - Automatisch aktiv nach Verbindung zum Smartphone über Bluetooth",
+      "category": "auto",
+      "price": 26.49,
+      "priceBefore": 49.95,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/41yXtNN7G8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd47183211079e68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:15:04+02:00"
+    },
+    {
+      "id": 313340,
+      "name": "APART Fashion Damen Satin Abendkleid, Rückenfreies Wickelkleid, Spaghettiträger Maxikleid, Hochzeitsgast-Outfit, tiefes V-Ausschnitt Cocktail Party Kleid, Ballk",
+      "category": "mode",
+      "price": 37.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31MIRW6vjQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70877f798a488dc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:14:59+02:00"
+    },
     {
       "id": 308936,
       "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:11:19+02:00"
-    },
-    {
-      "id": 66467,
-      "name": "Govee LED Strip RGBIC Pro 5m, Smart LED Streifen Funktioniert mit Alexa | Funktioniert mit Google Assistant, Beschichtes Lichtband LED Leiste Sync mit Musik, Ap",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/515mv2kM+-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8a2c39c364f078e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:10:59+02:00"
-    },
-    {
-      "id": 313224,
-      "name": "FLEXISPOT Höhenverstellbarer Schreibtisch Gestell mit Dual-Motor | 3-stufige Säulen für 60–125 cm Höhenverstellung, Flexibles Tischgestell für Sitz-Steh-Arbeits",
-      "category": "haushalt",
-      "price": 169.98,
-      "priceBefore": 239.98,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31BQNZ6In9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a17afef2dac09697?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:09:09+02:00"
-    },
-    {
-      "id": 313225,
-      "name": "MERACH Heimtrainer Fahrrad mit 21,5\" Drehbarem FHD-Bildschirm, Leises Hometrainer Fahrrad mit Automatischer Widerstand, Verstärkter H-Rahmen, Stoßdämpfender Luf",
-      "category": "sonstiges",
-      "price": 529.99,
-      "priceBefore": 699.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/415E++dE7uL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a2f415aa9ce7f1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:09:09+02:00"
-    },
-    {
-      "id": 53749,
-      "name": "Laufband für Zuhause Walking Pad - Klappbar Laufbänder Elektrisches Laufbänder Schreibtisch Foldable Treadmill for Home Büro Laufpad Leise Klein 10Km/h Tretmühl",
-      "category": "sonstiges",
-      "price": 500.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41edwOg86KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9ec366f538c0acd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:09:09+02:00"
-    },
-    {
-      "id": 313222,
-      "name": "Tetra Pond Variety Sticks - Fischfutter, 4 L Beutel | Fischfutter-Mix für Teichfische aus drei verschiedenen Sticks | für die Gesundheit",
-      "category": "sonstiges",
-      "price": 11.49,
-      "priceBefore": 16.59,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/51oXBvzvEEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee0a596c6edd52c1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:08:44+02:00"
-    },
-    {
-      "id": 313221,
-      "name": "MERACH Crosstrainer für Zuhause mit 47cm Schrittlänge, steckerlos Ellipsentrainer mit Magnetwiderstand, 16 Stufen, Kompatibel mit eigener App, bis 180 kg belast",
-      "category": "sonstiges",
-      "price": 541.48,
-      "priceBefore": 699.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/418trIpxh7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/15f60318cbb13279?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:08:39+02:00"
-    },
-    {
-      "id": 313220,
-      "name": "Unicook Grillabdeckung für Weber 57 cm Kugelgrill, Φ70,4 cm x 96,5 cm | Wetterfest Grillhaube mit Befestigungsgurten, Griff, Wasserdicht Winddicht Lichtbeständi",
-      "category": "garten",
-      "price": 19.99,
-      "priceBefore": 26.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/312huw3CxdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/01bde8efcea70d39?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:08:24+02:00"
     }
   ]
 }
