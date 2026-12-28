@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:26:26.389016+00:00",
+  "updated_at": "2026-12-28T21:28:24.971979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 105118,
+      "name": "Pritt Klebestift, kinderfreundlicher Kleber für Schule & Büro, 4x11g | 97% natürliche Inhaltsstoffe inkl. Wasser, lösemittelfrei, faltenfreies Kleben, auswaschb",
+      "category": "haushalt",
+      "price": 3.49,
+      "priceBefore": 5.4,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51C+Hdv04dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/78f01a82fbb3e9fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:27:09+02:00"
+    },
+    {
+      "id": 151960,
+      "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
+      "category": "drogerie",
+      "price": 184.0,
+      "priceBefore": 399.99,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41n2dev8bNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:27:04+02:00"
+    },
     {
       "id": 315377,
       "name": "Belle Poque Strickjacke Damen Langarm Rundhals mit Zopfmuster cardigan | Gerippter Saum, Mittel Elastisch, Weicher Strickstoff, Knopfleiste, Für Alltag & Beruf,",
@@ -2216,20 +2244,6 @@
       "updated": "2026-12-28T20:35:14+02:00"
     },
     {
-      "id": 151960,
-      "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
-      "category": "drogerie",
-      "price": 184.0,
-      "priceBefore": 399.99,
-      "discount": 54,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41n2dev8bNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:34:44+02:00"
-    },
-    {
       "id": 94810,
       "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (1M)",
       "category": "elektronik",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/aaafd346d297bfc0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:40:44+02:00"
-    },
-    {
-      "id": 315123,
-      "name": "Holz Adventskalender Zum Befüllen Weihnachtsdorf Weihnachtsdeko | Adventskalender 2026 Weihnachten Deko LED Warmweiß 24 Türchen Batteriebetrieben, Wiederverwend",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 31.99,
-      "discount": 84,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51CbP9QNFxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2926504f8a8c3f8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:34+02:00"
     }
   ]
 }
