@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T05:50:37.377324+00:00",
+  "updated_at": "2026-12-28T05:52:22.890746+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313195,
+      "name": "SANDISK Ultra Slider 1 TB, USB-Type-C™-Laufwerk, bis zu 400 MB/s Lesen | USB Flash-Laufwerk, für USB-C-Laptops, Tablets & Type-C-Geräte, einziehbarer Anschluss,",
+      "category": "elektronik",
+      "price": 122.38,
+      "priceBefore": 206.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31oB-PpXQBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/694994aa58c250a5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:52:09+02:00"
+    },
+    {
+      "id": 311769,
+      "name": "FORYOU24 Salz- und Pfeffermühlen Set aus Akazienholz, 2 Gewürzmühlen mit Keramikmahlwerk, stufenlos verstellbar",
+      "category": "haushalt",
+      "price": 12.95,
+      "priceBefore": 16.95,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51OVryQNijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/befcacb051c15eaf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:51:04+02:00"
+    },
     {
       "id": 292996,
       "name": "Ring Akku-Videotürklingel 2K (neueste Gen.) mit Innenkamera inklusive | Rabatt wird beim Bezahlen auf beide Artikel angewendet",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/bcb45c286c591c69?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:34:54+02:00"
-    },
-    {
-      "id": 26723,
-      "name": "GLACIER FRESH Wasserfilter Kompatibel mit Jura E8, E6, S8, Z8, Z6, 6er Pack",
-      "category": "haushalt",
-      "price": 47.99,
-      "priceBefore": 59.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41z9R264KrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e57d54326540feae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:33:44+02:00"
-    },
-    {
-      "id": 313073,
-      "name": "BOLASEN Nagelkleber Extra Stark für Tips & künstliche Nägel, Schnelltrocknender Nail Glue mit Pinsel, für Nagelreparatur, Strass & Nail Art, langlebiger Halt, 6",
-      "category": "elektronik",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41855KJA8VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ceb6a61c8500bc3a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:33:29+02:00"
     }
   ]
 }
