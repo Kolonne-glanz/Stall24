@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T11:12:41.169757+00:00",
+  "updated_at": "2026-12-28T11:14:29.698360+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314086,
+      "name": "Pioneer Camp Herren Jacke Übergangsjacke Steppjacke Packbar für Freizeit Wandern Reisen Lightweight Puffer Jacket(Black;XL)",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 67.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qeQkVsXnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/014c0d56dd130937?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:14:24+02:00"
+    },
+    {
+      "id": 314085,
+      "name": "ORPAPA Socken Jungen Tennissocken Socken Kinder Sportsocken Kindersocken Jungen Mädchen Baumwolle Baumwollesocken Unisex 12 Paar 27-32",
+      "category": "mode",
+      "price": 7.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41y3wey0m9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7cf21d0b7506b63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:14:04+02:00"
+    },
+    {
+      "id": 314084,
+      "name": "adidas Unisex Kinder Adilette Estrap 2.0 Children Sandal, Bliss Pink/Ftwr White/Bliss Pink, 29 EU",
+      "category": "mode",
+      "price": 12.5,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/219uGXT1pRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c27294ed30d196a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:13:34+02:00"
+    },
+    {
+      "id": 201534,
+      "name": "EHEYCIGA Orthopädisches Hundebett Grosse Hunde, 112x81cm, Grau | Orthopädischer Eierkistenschaum, Waschbarer und wasserdichte Bezug, Rutschfester Boden, Reversi",
+      "category": "sonstiges",
+      "price": 46.38,
+      "priceBefore": 57.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41diUs0+4tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7d3f5461fa8f8ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:13:19+02:00"
+    },
     {
       "id": 305980,
       "name": "Hot Wheels Mit 20 Fahrzeugen ist 20-facher Spielspaß garantiert! | Set mit 20 Spielzeugautos oder Lkws im Maßstab 1:64 zum Spielen oder Sammeln, Sofort-Sammlung",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/0ac931f1abe58af9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:59:39+02:00"
-    },
-    {
-      "id": 131549,
-      "name": "Apple AirPods 5 Kabellose In Ear Kopfhörer | Bluetooth Kopfhörer, Aktive Geräuschunterdrückung, Personalisiertes 3D Audio, Live Übersetzung, USB C Ladecase, H2 ",
-      "category": "elektronik",
-      "price": 129.99,
-      "priceBefore": 149.0,
-      "discount": 13,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21a0Axklq-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d09dbdb8c1cf900?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:59:19+02:00"
-    },
-    {
-      "id": 313833,
-      "name": "adidas Active Skin & Mind Pre-Sleep Calm Shower Gel, Duschgel für Damen und Herren, 250 ml - Unisex",
-      "category": "drogerie",
-      "price": 3.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31dWLQ5DwqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/038b8d7b8a583724?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:59:19+02:00"
-    },
-    {
-      "id": 293925,
-      "name": "NHL 27 Standard | Xbox Series X|S - Download Code",
-      "category": "medien",
-      "price": 31.99,
-      "priceBefore": 79.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51OAtfK8bOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ecb4c04c8d650bf5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:58:44+02:00"
-    },
-    {
-      "id": 313828,
-      "name": "heekpek Winterjacke Jungen Warm Kinder Jacke Gefüttert Puffer mit Kapuze | Mädchen Winter Mantel, Winddicht & Wasserabweisend, Outdoor Kinderjacken mit Taschen,",
-      "category": "mode",
-      "price": 34.98,
-      "priceBefore": 53.98,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41PdwAGm3CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6444b722ce05c126?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:57:54+02:00"
     }
   ]
 }
