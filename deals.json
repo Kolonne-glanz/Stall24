@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T07:20:38.024452+00:00",
+  "updated_at": "2026-12-28T07:22:24.286949+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313362,
+      "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
+      "category": "werkzeug",
+      "price": 21.0,
+      "priceBefore": 71.39,
+      "discount": 71,
+      "image": "https://m.media-amazon.com/images/I/41MWa5NpYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa11b65ab2595fe9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:24+02:00"
+    },
+    {
+      "id": 313361,
+      "name": "Skechers Herren Slade Caster Slip-InTurnschuhe, Black Knitted Mesh / Synthetic, 48.5 EU",
+      "category": "mode",
+      "price": 43.0,
+      "priceBefore": 84.95,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/41SBTUPNZtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9351b54a1f227e3c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:19+02:00"
+    },
+    {
+      "id": 97457,
+      "name": "LEGO Creator 3in1 Retro-Spielkonsole 31380 | Spielzeug ab 8 Jahren, Jungen & Mädchen, 3 Bauoptionen: Konsole, Computer oder Spielautomat, Geschenk für Kinder, 2",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/51exhQCrarL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bba7251c434655f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:22:14+02:00"
+    },
+    {
+      "id": 77712,
+      "name": "Victorinox 6x Frühstücksmesser 11 cm Wellenschliff, Tomatenmesser | Vielseitiges Brötchenmesser Set mit rundem Wellenschliff für Brot und Gemüse, ergonomischer ",
+      "category": "haushalt",
+      "price": 22.99,
+      "priceBefore": 35.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/416HNgZWsYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c6595fcd18d2cab2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:21:54+02:00"
+    },
+    {
+      "id": 313359,
+      "name": "STANLEY 1913 IceFlow Bottle Twist Flip 0.47L - Kühlt 12 Stunden - 3 Tage Eisgekühlt - Spülmaschinenfest - Recycelter Edelstahl - BPA Frei - Doppelwandige Vakuum",
+      "category": "sonstiges",
+      "price": 20.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21iKNNnt0KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8295eaefc18ee25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:21:54+02:00"
+    },
+    {
+      "id": 313357,
+      "name": "Biotherm Blue Peptides Uplift Cream, Anti Age Tagescreme, 75ml | Strafft die Haut in nur 4 Stunden, stimuliert die Kollagensynthese für einen strahlenden Glow u",
+      "category": "drogerie",
+      "price": 70.0,
+      "priceBefore": 105.0,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/31AJlJHueGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ad5976da97afdd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:21:34+02:00"
+    },
+    {
+      "id": 313356,
+      "name": "160cm Aufblasen Schweren Boxsack Mit Boxhandschuhen Und Luftpumpe,Trainingsboxsack,Freistehende Kickboxsäcke Ausrüstung,0,3 Mm Dickem PVC-Material Standboxsack ",
+      "category": "sonstiges",
+      "price": 6.99,
+      "priceBefore": 25.61,
+      "discount": 73,
+      "image": "https://m.media-amazon.com/images/I/31aJj1pDaDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b099aa086cd4d9e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:21:04+02:00"
+    },
     {
       "id": 313355,
       "name": "adidas Unisex Kinder Essentials 3 Stripes Shirt, White/Black, 11-12 Years",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/6821a6350e1eba8d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:20:24+02:00"
-    },
-    {
-      "id": 300342,
-      "name": "Tommy Hilfiger Herren Jeans Hose Madison Rio Blue Regular Fit, Blau (Rio Blue), 46W/32L",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 99.9,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/41MAr4hZfYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f19e6355783ca5e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:16:34+02:00"
-    },
-    {
-      "id": 313241,
-      "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers ROYAL/LT Ivory 24_EU",
-      "category": "mode",
-      "price": 17.0,
-      "priceBefore": 44.95,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/41SIAbt2iUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2a529b1dab1de119?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:16:14+02:00"
-    },
-    {
-      "id": 313240,
-      "name": "Superfit Mädchen Storm Weiss/PINK 1010",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 36.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/21VjGBkxI6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c523d823c38f7f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:16:04+02:00"
-    },
-    {
-      "id": 105579,
-      "name": "HELA - Gewürz Ketchup Curry scharf 300 ml - würziger Curryketchup mit angenehm scharfer Note - vegan, ohne Konservierungsstoffe - scharfes Ketchup - Curry Ketch",
-      "category": "lebensmittel",
-      "price": 2.69,
-      "priceBefore": 6.43,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41dm4OJu5eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/50476c26199d3c30?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:15:14+02:00"
-    },
-    {
-      "id": 3713,
-      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
-      "category": "spielzeug",
-      "price": 135.99,
-      "priceBefore": 159.99,
-      "discount": 15,
-      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:15:09+02:00"
-    },
-    {
-      "id": 313237,
-      "name": "Street One Straight Leg Hose in Washed-Optik Black 40",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 59.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/31g58AsYf2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0786c9c94e5ac0bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:15:04+02:00"
-    },
-    {
-      "id": 313236,
-      "name": "EFOGEP Damen Rockabilly Kleid Polka Dot Vintage Swing Kleid Weiß XXL | 50er Jahre Kleid mit Reverskragen, Gürtel und ausgestelltem Rock für Party, Cocktail, Hoc",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51n76+kum6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eaf98a1d5ef190e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:15:04+02:00"
     }
   ]
 }
