@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T04:16:22.926984+00:00",
+  "updated_at": "2026-12-28T04:18:41.164084+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 220946,
+      "name": "Crocs Crocband Clog, Schwarz, Kleinkind, EU 20-21 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu reinigen; C",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/414KPAd4+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/356fda333411b88a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:18:39+02:00"
+    },
+    {
+      "id": 290886,
+      "name": "DJI Osmo Pocket 3 Kreativ Combo Bundle, vlog Kamera 4K mit 1-Zoll-CMOS | 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles Scharfstellen",
+      "category": "elektronik",
+      "price": 439.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31a+cX3KI7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd7ca2d1b3ae99c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:18:29+02:00"
+    },
+    {
+      "id": 313106,
+      "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
+      "category": "elektronik",
+      "price": 389.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/417k6XyVOoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:17:24+02:00"
+    },
     {
       "id": 313105,
       "name": "GPC IMAGE Kompatible Tintenpatrone als Ersatz für Epson 33XL für Expression Premium XP-540 XP-530 XP-830 XP-7100 XP-900 XP-640 XP-630 XP-635 XP-645(Schwarz Foto",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/399d58a11d8b667e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:47:34+02:00"
-    },
-    {
-      "id": 312988,
-      "name": "Reebok Defiance 88",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 120.0,
-      "discount": 76,
-      "image": "https://m.media-amazon.com/images/I/315PRBVKLcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d022f00030c4e9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:46:24+02:00"
-    },
-    {
-      "id": 20700,
-      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Weiß (Bright White/Burnt Sienna), 42",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 79.9,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31KHx1C5u9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a238226bab14352?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:45:59+02:00"
-    },
-    {
-      "id": 312986,
-      "name": "Asics 1011B858-001 GT-1000 13 Herren Black/DIGITAL Aqua EU 39",
-      "category": "mode",
-      "price": 50.0,
-      "priceBefore": 130.0,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/41TZuOEj+CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07f522c16d0f325f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:43:14+02:00"
     }
   ]
 }
