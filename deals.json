@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T21:34:35.391190+00:00",
+  "updated_at": "2026-12-28T21:36:37.135957+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315391,
+      "name": "JACK & JONES Kunstlederjacke Herren,Schwarz-2,S",
+      "category": "mode",
+      "price": 40.04,
+      "priceBefore": 69.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AJkxzAmAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e75913caa6868d3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:36:09+02:00"
+    },
+    {
+      "id": 20738,
+      "name": "Kneipp Badekristalle Muskel Entspannung - mit naturreinem Tiefensalz der Saline Luisenhall & mit wertvollem Extrakt der Arnika & ätherischen Ölen aus Cabreuva, ",
+      "category": "drogerie",
+      "price": 0.58,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XExLGAvDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/12dc84138b20271b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:35:29+02:00"
+    },
+    {
+      "id": 315389,
+      "name": "AKKQHH Thermo Unterhosen Herren Lange Warm Thermohose Männer Thermounterwäsche Winter Skiunterwäsche Fleece Funktionsunterwäsche Unterwäsche Hose(Schwarz,XL)",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 16.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319vAhSCiUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f79ca467948c64fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:34:44+02:00"
+    },
     {
       "id": 292566,
       "name": "Toshiba 32LV3F63DAZ Fernseher 32 Zoll VIDAA Smart TV mit Full HD Auflösung | HDR | 2X HDMI | 1x USB | Bluetooth | Sprachsteuerung | DTS Virtual X | Triple-Tuner",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/9f9b599b486ba4ff?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:44:19+02:00"
-    },
-    {
-      "id": 315134,
-      "name": "Donner 3 in 1 Metronom Stimmgerät Gitarre Tuner Tongenerator mit LCD Display Elektronisches Clip-on für Gitarre, Ukulele, Bass, Violin, Mandoline, Klavier, Trom",
-      "category": "medien",
-      "price": 11.99,
-      "priceBefore": 14.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51lER5pkt9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ecfb8beb0b0bf380?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:44:04+02:00"
-    },
-    {
-      "id": 50203,
-      "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
-      "category": "elektronik",
-      "price": 35.0,
-      "priceBefore": 49.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EVlj70VkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:43:39+02:00"
-    },
-    {
-      "id": 314138,
-      "name": "Sth Big Seamless String Tanga Damen Nahtlose Unterwäsche Frauen Sport Slip | Tanga Damen Nahtlos,Unsichtbar Unterhosen,Baumwollzwickel Ohne Naht Slip,Scalloped ",
-      "category": "mode",
-      "price": 7.49,
-      "priceBefore": 14.99,
-      "discount": 50,
-      "coupon": "SV761QO3",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Lb3D5I-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/685977336050035c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:43:29+02:00"
     }
   ]
 }
