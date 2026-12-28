@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T18:04:25.076055+00:00",
+  "updated_at": "2026-12-28T18:06:30.312853+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315062,
+      "name": "Hot Wheels Racing Formel 1 Grid Start Set mit 2 Autos | F1-Playset mit Oracle Red Bull Racing und Visa Cash App Racing Bulls Teamfahrzeugen, Maßstab 1:64, JNN35",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 34.99,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Id-qZ+pyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7268de2c3dab6e94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:06:09+02:00"
+    },
+    {
+      "id": 298062,
+      "name": "Philips Hue Secure Smart Home Kontaktsensor, Weiß | Für Türen und Fenster, Einfache Installation, Smart Home Security und Lichtsteuerung mit einer App, Hue Brid",
+      "category": "werkzeug",
+      "price": 24.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31mSUVlSb3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a2a00abda2646c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:06:04+02:00"
+    },
+    {
+      "id": 81459,
+      "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
+      "category": "lebensmittel",
+      "price": 18.83,
+      "priceBefore": 30.24,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51EBc3DlF4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:05:19+02:00"
+    },
+    {
+      "id": 53466,
+      "name": "PHILIPS Multigroom Series 5000 All-in-One 10-teiliger Barttrimmer und Haarschneider für Gesicht, Kopf und Körper, selbstschärfende Metallklingen, elf Längeneins",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41S3yc9kGYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e90decff5dd3c1c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:05:19+02:00"
+    },
     {
       "id": 243623,
       "name": "Cuptacc Pullover Damen Herbst Langarm Shirt Elegant Rosa Kaffee Gestreift L | Rundhals Sweatshirts,Streifenshirt,Lockere Pullover,Lässiger Longsleeve,Loose Fit ",
@@ -2594,20 +2650,6 @@
       "updated": "2026-12-28T17:28:44+02:00"
     },
     {
-      "id": 81459,
-      "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
-      "category": "lebensmittel",
-      "price": 18.83,
-      "priceBefore": 30.24,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51EBc3DlF4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:28:24+02:00"
-    },
-    {
       "id": 293046,
       "name": "GAVRIXON 2x Hängelampe mit Batterie Innen Außen, Boho Rattan Pendelleuchte | Hängeleuchte ohne Strom, Dimmbar & Timer Fernbedienung, 3x E27 LED inkl. Ersatz, IP",
       "category": "haushalt",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/2d3576379fe55d66?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:57:49+02:00"
-    },
-    {
-      "id": 314810,
-      "name": "Fjällräven Herren Bergtagen GTX Touring Jacke, Deep Forest, L",
-      "category": "sonstiges",
-      "price": 405.0,
-      "priceBefore": 749.95,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41SQYq7b3jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/77ebf2f2e26a50bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:57:34+02:00"
-    },
-    {
-      "id": 131237,
-      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
-      "category": "haushalt",
-      "price": 99.98,
-      "priceBefore": 179.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:57:09+02:00"
-    },
-    {
-      "id": 314808,
-      "name": "Luofanfei Samt Fleece Winter Bettwäsche 135x200 Rot Flauschig Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
-      "category": "haushalt",
-      "price": 9.9,
-      "priceBefore": 36.99,
-      "discount": 73,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nIEZP6FvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5979f4858d41c910?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:55:29+02:00"
     }
   ]
 }
