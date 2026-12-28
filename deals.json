@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T23:02:24.586507+00:00",
+  "updated_at": "2026-12-28T23:06:24.591906+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 284514,
+      "name": "Aseniza Schlafanzug Herren Lang Pyjama Baumwolle Winter Männer Grau,XL | Weicher Langarm Nachtwäsche Zweiteilige Pyjamas mit Langarmshirt und Schlafanzughose",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 31.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ESFCO61EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3758a4a26ec906ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:06:09+02:00"
+    },
+    {
+      "id": 315471,
+      "name": "2 Stück Eierkocher Mikrowelle, Mikrowellen Eierpochierer 2 Eier | Pochierte Eierkocher PP Microwave Egg Poacher Weiß Mikrowellen-Eierkocher mit Deckel Griff für",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 8.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31NZ1dZkMEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea2ab80a9758dc24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:04:39+02:00"
+    },
     {
       "id": 315470,
       "name": "adidas Unisex Kinder TENSAUR Run 3.0 Shoes Children, Clear Pink/Cloud White/Pulse Magenta, 28 1/2 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d530c101562ffd40?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:35:29+02:00"
-    },
-    {
-      "id": 291651,
-      "name": "nacodex AJAZZ AK35I V3 Kabelgebundene Mechanische Tastatur, 104 Tasten Gaming Tastatur, Ausgestattet Mit Multimedia-Tasten Und Drehknopf, Mit Deutschem QWERTZ-T",
-      "category": "elektronik",
-      "price": 47.87,
-      "priceBefore": 59.84,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41IArTEWbML._SL500_.jpg",
-      "url": "https://s.pirat.deals/64024c3a624a5219?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:35:14+02:00"
-    },
-    {
-      "id": 94810,
-      "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (1M)",
-      "category": "elektronik",
-      "price": 5.99,
-      "priceBefore": 9.39,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416X2DmqlVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/317c55f52dc55c56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:34:39+02:00"
     }
   ]
 }
