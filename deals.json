@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T13:06:27.182232+00:00",
+  "updated_at": "2026-12-28T13:08:27.793386+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 224465,
+      "name": "Cecotec Allesschneider Rock’nCut Shuriken ProBlades, 150 W, Solingen Klinge, 170 mm Scheibe, stufenlos 0-15 mm, QuickOut abnehmbar, klappbar, für Fleisch, Wurst",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 89.9,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41MAls9qyLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d50274b20eec0729?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:08:14+02:00"
+    },
+    {
+      "id": 168220,
+      "name": "Swarovski Una Halskette, Glücksklee, Rosa, Roségold-Legierungsschicht",
+      "category": "mode",
+      "price": 82.0,
+      "priceBefore": 139.0,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31fR485UdJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed434c37ccd0da06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:06:54+02:00"
+    },
+    {
+      "id": 5466,
+      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
+      "category": "elektronik",
+      "price": 9.33,
+      "priceBefore": 10.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:06:54+02:00"
+    },
+    {
+      "id": 314367,
+      "name": "Dreo Ölradiator Energiesparend 2000W, Mobile Elektroheizung 9 Rippen mit Fernbedienung, 3 Heizstufen, 4 Modus, 24h Timer, Überhitzungs-Kippschutz, Radiatoren El",
+      "category": "werkzeug",
+      "price": 118.99,
+      "priceBefore": 139.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417-suDkJ8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/62941fd600cf79c9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:06:44+02:00"
+    },
     {
       "id": 22818,
       "name": "LISEN 54W Zigarettenanzünder USB C, PD&QC3.0 Auto Ladegerät KFZ | 12V USB Adapter Auto Zigarettenanzünder Steckdose 24V für iPhone 18 Pro Max Air, Galaxy S26Ult",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/a2e08b94f27dd1d1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:33:04+02:00"
-    },
-    {
-      "id": 300013,
-      "name": "Gutology Hydroxyapatit-Zahnpasta 120ml, fluoridfrei – aufhellend | Mikrobiomfreundlich • Für Erwachsene & Kinder geeignet • Wilde Minze",
-      "category": "drogerie",
-      "price": 13.0,
-      "priceBefore": 18.0,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41M01rBVoKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81691286aec2923a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:31:54+02:00"
-    },
-    {
-      "id": 314117,
-      "name": "OSRAM LED Base Classic A 75 Filament Warmweiß 2700 K 7,5 W | Klare Filament LED-Lampen aus Glas für E27 Sockel, Warmweiß (2700K), 1055 Lumen, Ersatz für 75W-Glü",
-      "category": "haushalt",
-      "price": 6.49,
-      "priceBefore": 13.59,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51g3uFH4OqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8e2a5b726bb8488?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:31:39+02:00"
-    },
-    {
-      "id": 314116,
-      "name": "s.Oliver Junior Outdoor-Jacke – wasserabweisend, warm wattiert",
-      "category": "mode",
-      "price": 66.17,
-      "priceBefore": 99.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JW8Zc2uTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f160dff121abb6b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:30:59+02:00"
-    },
-    {
-      "id": 30597,
-      "name": "Baseus USB C Ladegerät 120W, 6-Port GaN Ladestation mit PD | Ideal für Büro und Zuhause, kompatibel mit MacBook Air, iPhone 17/16/15 Serie, Galaxy, iPad und vie",
-      "category": "elektronik",
-      "price": 35.99,
-      "priceBefore": 39.99,
-      "discount": 10,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MRoSYc++L._SL500_.jpg",
-      "url": "https://s.pirat.deals/07f92a81c27593ee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:30:59+02:00"
     }
   ]
 }
