@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T14:16:27.556133+00:00",
+  "updated_at": "2026-12-28T14:18:25.197823+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 203026,
+      "name": "TOPICK Gardinen Vorhänge Verdunklungsvorhänge 2er Set H175xB140 Dunkelgrau | Gardinen mit Ösen Wohnzimmer Vorhänge Blickdicht Blackout Schlafzimmer Curtains Fen",
+      "category": "haushalt",
+      "price": 11.37,
+      "priceBefore": 17.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41SpqZbY7zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d9262d211aaaf34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:18:09+02:00"
+    },
+    {
+      "id": 308138,
+      "name": "JACK & JONES JJEMULTI BODYWARMER COLLAR NOOS | Regular Fit, Colour Blocking, Ohne Ärmel, Normal, Casual, Bei max. 30°C im schongang waschen",
+      "category": "mode",
+      "price": 23.26,
+      "priceBefore": 49.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ZzHnVVg9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a6388635ff87484?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:16:39+02:00"
+    },
     {
       "id": 314570,
       "name": "Nilfisk Hochdruckreiniger Excellent 170 Bar (2300 W) | 170 bar, 2300 W, Induktionsmotor. Leistungsstarker Hochdruckreiniger für große Terrassen, Gärten und Auto",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5212c3672760b70b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T13:44:19+02:00"
-    },
-    {
-      "id": 314316,
-      "name": "KIKILIVE Airtrack Matte 3m, Turnmatte Aufblasbar Gymnastikmatte mit Pumpe | 15m Dick Air Matte, Hochwertiges PVC, Gut Dämpfend & Rückfedernd, Trainingsmatte für",
-      "category": "sonstiges",
-      "price": 159.99,
-      "priceBefore": 199.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41DTzwJ1MlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12d7a3b25bd01cd2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:44:14+02:00"
-    },
-    {
-      "id": 314315,
-      "name": "Inkbird ITC-308 Digitaler Temperaturregler mit fühler, Heizen Kühlen Temperaturschalter, 230V Thermostate",
-      "category": "elektronik",
-      "price": 27.99,
-      "priceBefore": 38.99,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41vXSpvNlML._SL500_.jpg",
-      "url": "https://s.pirat.deals/86317ee324b00885?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:43:44+02:00"
     }
   ]
 }
