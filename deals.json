@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T08:34:23.323457+00:00",
+  "updated_at": "2026-12-28T08:36:23.652421+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 300785,
+      "name": "LACOR Eisen Pfanne, Gusseisen, Grau, 28 cm 63628 | PFOA-freie Antihaftbeschichtung; optimale Wärmeverteilung für gleichmäßiges und müheloses Kochen ohne Anhafte",
+      "category": "haushalt",
+      "price": 12.62,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31sbRCoNOXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c24374b35142b0e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:36:14+02:00"
+    },
+    {
+      "id": 178999,
+      "name": "by Amazon Orange Zero, 24 x 330ml",
+      "category": "lebensmittel",
+      "price": 8.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41jLL-t8avL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92e8dc1df90cf1f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:35:29+02:00"
+    },
+    {
+      "id": 313568,
+      "name": "LIQUI MOLY MoS2 Leichtlauf 10W-40 | 5 L | teilsynthetisches Motoröl | Art.-Nr.: 1092",
+      "category": "auto",
+      "price": 48.87,
+      "priceBefore": 73.49,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/51lQGkzV-YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55d0e1ac05af8c1f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:35:24+02:00"
+    },
     {
       "id": 252700,
       "name": "Lindt Schokolade | Napolitains in 6 Sorten, 1kg Beutel, Großpackung | Mini Täfelchen, Vollmilch Extra, Nuss, LINDOR, Cresta, Weisse Cresta, Crémant, zum Teilen ",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/a3d66fd3a0a5a9e0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:54:29+02:00"
-    },
-    {
-      "id": 313449,
-      "name": "GASLAND GH30BF 30 cm Glas-Gaskochfeld, 2 Flammen Einbau Gaskochfeld, 5200 W, Butan Gas Kochfeld mit Wok Brenner, Kompatibel mit Erdgas und Flüssiggas",
-      "category": "haushalt",
-      "price": 106.39,
-      "priceBefore": 139.99,
-      "discount": 24,
-      "image": "https://m.media-amazon.com/images/I/41iPpx0KMiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ac1a3f3bcd21de5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:24+02:00"
-    },
-    {
-      "id": 313450,
-      "name": "KIDSCOOL SPACE Baby Jungen Mädchen Latzhose, Kleinkind Denim 3D Affen Latzhose, Blau, 18-24 Monate",
-      "category": "mode",
-      "price": 25.59,
-      "priceBefore": 31.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41i5AM8ykBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f9d14331e9d249a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:24+02:00"
-    },
-    {
-      "id": 313448,
-      "name": "Klarstein Mini Kühlschrank für Zimmer, 33L Mini-Kühlschrank für Getränke & Kosmetik, Kleine Minibar, Klein & Leise, Verstellbare Ablage, Kleiner Skincare 6-15°C",
-      "category": "haushalt",
-      "price": 148.82,
-      "priceBefore": 193.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/31v-Kb0vDbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/521e20657593776f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:19+02:00"
     }
   ]
 }
