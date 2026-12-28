@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T06:54:24.742666+00:00",
+  "updated_at": "2026-12-28T06:56:27.357566+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313306,
+      "name": "Gant Herren Reg Archive Shield Emb T-Shirt T Shirt, Schwarz, XL EU",
+      "category": "mode",
+      "price": 22.55,
+      "priceBefore": 50.0,
+      "discount": 55,
+      "image": "https://m.media-amazon.com/images/I/317QwqnXo+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/81b9f3fe2f36b3b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:56:24+02:00"
+    },
+    {
+      "id": 306975,
+      "name": "HUGO BLUE2_Naolo",
+      "category": "mode",
+      "price": 13.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/21JiD0GXPFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/957b05e030c22a3d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:56:24+02:00"
+    },
     {
       "id": 313304,
       "name": "BRIO World Einsturzbrücke - Spielzeug ab 3 Jahre | BRIO Holzeisenbahn-Zubehör, Kleinkindspielzeug, Geschenk für Jungen und Mädchen",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/a720f79fa9909b77?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:39:14+02:00"
-    },
-    {
-      "id": 313186,
-      "name": "Klighten 2PCS 18W Aussenlampe mit Austauschbarer G9 Lampe 3000K, Anthrazit | Wasserdicht IP54, Wandleuchte Innen/Aussen, Einstellbarer Lichtstrahl, Aluminium Au",
-      "category": "haushalt",
-      "price": 79.19,
-      "priceBefore": 98.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31hNAdJ9grL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d8f874355640b89?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:38:59+02:00"
-    },
-    {
-      "id": 313185,
-      "name": "TRW MCB602SV Sinter Street Bremsbelagsatz für Kawasaki GPZ Vorderachse und andere Motorräder",
-      "category": "auto",
-      "price": 24.24,
-      "priceBefore": 32.26,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31oXfGhs2-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ba079b34f7ddb16?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:38:44+02:00"
     }
   ]
 }
