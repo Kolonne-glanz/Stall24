@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:31:04.520365+00:00",
+  "updated_at": "2026-12-28T07:32:23.615357+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 23792,
+      "name": "Guhl Panthenol + Reparatur Shampoo - Inhalt: 250ml - Mildes Shampoo - Haartyp: beansprucht - Sanft zur Kopfhaut",
+      "category": "drogerie",
+      "price": 2.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31JZLAm2woL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c42f44e6957be39?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:32:19+02:00"
+    },
+    {
+      "id": 250696,
+      "name": "MYATOTO Wireless CarPlay Android Auto Adapter, 2GB+16GB AI Box Für Autos mit Kabel-CarPlay, Integrierte Video-Apps (YouTube/Netflix), DriveChat AI, Dual-WiFi, Y",
+      "category": "elektronik",
+      "price": 33.2,
+      "priceBefore": 66.4,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41-FK3JZ3ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/360cdbe9d2006f44?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:31:34+02:00"
+    },
+    {
+      "id": 12359,
+      "name": "Anker Smart Ladegerät, Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17, iPad und MacBook, Displayanzeige",
+      "category": "elektronik",
+      "price": 27.98,
+      "priceBefore": 39.99,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/21yu-pFJvrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3750a6798796dd06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:31:34+02:00"
+    },
+    {
+      "id": 313383,
+      "name": "adidas Unisex VS Pace 2.0 Shoes, Cloud white/Cloud white/Cloud white, 44 2/3 EU",
+      "category": "mode",
+      "price": 42.93,
+      "priceBefore": 55.0,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/21cZ89-wrUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6463be89167af9aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:31:24+02:00"
+    },
     {
       "id": 138563,
       "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/527cd0282b8339be?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:31:44+02:00"
-    },
-    {
-      "id": 313266,
-      "name": "DENKRIESEN JAMMERLAPPEN | Kartenspiel ab 9 Jahren für 2–6 Spieler | Dramatisch lustiges Kartenspiel und Gesellschaftsspiel mit hohem Wiederspielwert für Reisen ",
-      "category": "spielzeug",
-      "price": 10.39,
-      "priceBefore": 14.99,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/414bj4WKRbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c99c3d42e357956?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:31:34+02:00"
-    },
-    {
-      "id": 313265,
-      "name": "Amorea Das ist eine Umarmung nur für Dich für die Zeit wenn wir getrennt sind Um Dich daran zu erinnern Ich Liebe Dich Und du bist Immer in Meinem Herzen Decke ",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 26.98,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/41cb5MW+pUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b0cec36e83a8d1d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:31:29+02:00"
-    },
-    {
-      "id": 313264,
-      "name": "Ekouaer Mesh Oberteil Damen Langarmshirt Spitzen Party Outfit Lila-2 S | Slim fit Unterhemd, transparentes Longsleeve Tops, durchsichtige Bluse Rundhals, elegan",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/419Ax1d45pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29bfcd87b0950c96?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:31:19+02:00"
-    },
-    {
-      "id": 313263,
-      "name": "adidas Unisex Cushioned Essentials Ankle 6 Pair Pack Socks, White/White/Black, 40-42",
-      "category": "sonstiges",
-      "price": 18.32,
-      "priceBefore": 23.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/21wKul9adFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b8bdd3b72e6c9af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:30:54+02:00"
     }
   ]
 }
