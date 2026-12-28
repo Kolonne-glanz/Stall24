@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T04:18:41.164084+00:00",
+  "updated_at": "2026-12-28T04:20:38.989649+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313113,
+      "name": "PANTASY Steampunk Nautilus U-Boot Klemmbausteine Set | Modulares 3-Sektionen-U-Boot mit Zahnradpropeller, Mini-Boot und detailreicher Unterwasser-Abenteuerszene",
+      "category": "spielzeug",
+      "price": 89.99,
+      "priceBefore": 119.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51PL6XlsjkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ba9b95c842c6f29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:20:39+02:00"
+    },
+    {
+      "id": 313112,
+      "name": "Tonecheer Book Nook Kits，Unendlichkeits-Zugabteil 3D-Puzzle, Buchstützen aus Holz Erwachsene Booknooks DIY Miniaturhaus zur Dekoration von Bibliotheken & Bücher",
+      "category": "spielzeug",
+      "price": 99.99,
+      "priceBefore": 135.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51NSvFjBzJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/880ea2678921e7a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:20:19+02:00"
+    },
+    {
+      "id": 308278,
+      "name": "Superfit Mädchen Bonny Hausschuh, Blau Pink 8800, 31 EU",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 27.95,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/31W63qxS9hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3f1a01193365f7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:19:24+02:00"
+    },
+    {
+      "id": 313110,
+      "name": "Superfit Jungen Bill Hausschuhe, Blau Weiß 8800, 26 EU",
+      "category": "mode",
+      "price": 16.74,
+      "priceBefore": 25.95,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/318gxd-GFwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6427c26f4e854b11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:19:14+02:00"
+    },
+    {
+      "id": 313109,
+      "name": "Peu Cami FW",
+      "category": "mode",
+      "price": 45.79,
+      "priceBefore": 69.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/31en1H37TVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32516106b48c175b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:19:04+02:00"
+    },
     {
       "id": 220946,
       "name": "Crocs Crocband Clog, Schwarz, Kleinkind, EU 20-21 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht zu reinigen; C",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/875c884988aab2ac?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:51:54+02:00"
-    },
-    {
-      "id": 293964,
-      "name": "720 Hirise Super Skinny Don't Let It Go",
-      "category": "mode",
-      "price": 31.06,
-      "priceBefore": 47.14,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31TVM-+RMHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1110812b477bebf1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:51:44+02:00"
-    },
-    {
-      "id": 312992,
-      "name": "IBF 120 cm Schwarz Moderne Schuhbank Schuhschrank Sitzbank mit Stauraum | Farmhouse Design Holz Metall Sitzbank Schuhbank Schuhschrank Stauraum Sitzfläche Flur ",
-      "category": "haushalt",
-      "price": 79.99,
-      "priceBefore": 99.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41Wk-ganMsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fae8ffe28fc1bac7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:49:54+02:00"
-    },
-    {
-      "id": 312991,
-      "name": "Camper Brutus+ Women Mid boot Burgundy 36 (EU)",
-      "category": "mode",
-      "price": 155.99,
-      "priceBefore": 199.0,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/31lLKMBOs9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/94c97d87bec5d7aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:48:09+02:00"
-    },
-    {
-      "id": 271261,
-      "name": "Kinderkraft FINI2 Kinderhochstuhl 2 in 1, Holzbeine, Doppeltablett, Grau",
-      "category": "baby",
-      "price": 78.53,
-      "priceBefore": 99.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/412m0SjdSGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/888a75daed334496?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:48:04+02:00"
-    },
-    {
-      "id": 302646,
-      "name": "Lexar Thor Z OC DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL40 PC Memory | 288-Pin UDIMM DRAM, unterstützt Intel XMP3.0/AMD EXPO, CL40-48-48-96, 1,4V, Desktop-Arbeitss",
-      "category": "elektronik",
-      "price": 529.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41FxvHPVVDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/399d58a11d8b667e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:47:34+02:00"
     }
   ]
 }
