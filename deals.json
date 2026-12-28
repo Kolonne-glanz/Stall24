@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:32:23.684317+00:00",
+  "updated_at": "2026-12-28T04:34:21.731919+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313114,
+      "name": "Calvin Klein Herren 3er Pack Unterhosen Hip Briefs mit Logobund, Schwarz (Black/Black/Black), XS",
+      "category": "mode",
+      "price": 21.8,
+      "priceBefore": 32.45,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41q1G6L8-pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b9218e65cfc03e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:33:04+02:00"
+    },
     {
       "id": 313113,
       "name": "PANTASY Steampunk Nautilus U-Boot Klemmbausteine Set | Modulares 3-Sektionen-U-Boot mit Zahnradpropeller, Mini-Boot und detailreicher Unterwasser-Abenteuerszene",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/e24f2ee0f67d55b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:52:14+02:00"
-    },
-    {
-      "id": 302566,
-      "name": "Calvin Klein Herren Ls Solid Oxford Klassisches Hemd Lv140em125 Andere Hemden (1er Pack), Blau (Kombiblau), M",
-      "category": "mode",
-      "price": 26.0,
-      "priceBefore": 89.9,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/4138kmLl2FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/875c884988aab2ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:51:54+02:00"
     }
   ]
 }
