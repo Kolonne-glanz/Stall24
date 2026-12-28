@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T01:40:38.206493+00:00",
+  "updated_at": "2026-12-28T01:42:23.284171+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 294579,
+      "name": "Nanoleaf Shapes Ultra Black Triangle Starter Kit, 9 Smarten Dreieckigen LED Panels RGBW - Modulare WLAN 16 Mio Farben Wandleuchte, Musik & Bildschirm Sync, Funk",
+      "category": "haushalt",
+      "price": 155.0,
+      "priceBefore": 199.99,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/416AUVfKj0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/81e337ad61df01d2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:41:59+02:00"
+    },
+    {
+      "id": 312984,
+      "name": "Sänger Kaffeebecher Set Bilgola 6 teiliges Becher Set für 6 Personen | aus Porzellan, Tee-Becher, erweiterbar, Alltag, Frühstück, Füllmenge: 350 ml",
+      "category": "haushalt",
+      "price": 29.74,
+      "priceBefore": 39.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/31E5lwYmGLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ca2e4d6dcb2ee41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:40:54+02:00"
+    },
     {
       "id": 7161,
       "name": "Bosch Maßband 5m + Tieflochmarker Bleistift (mit Bleistiftclip; Auto-Lock; Nylonbeschichtetes Band; 22mm Bandbreite; 2m Stabilität; Zweirichtungshaken; Metall-G",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/174f455e891d58c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:11:14+02:00"
-    },
-    {
-      "id": 8125,
-      "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
-      "category": "sonstiges",
-      "price": 30.72,
-      "priceBefore": 60.0,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41c-eWBLgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:10:39+02:00"
-    },
-    {
-      "id": 74834,
-      "name": "Samsung SSD 990, Interne M.2 NVMe SSD Festplatte, 2TB, PCIe 4.0 x4 | Datenspeicher, NVMe 2.0, Bis zu 7.250/6.450 MB/s Lese-/Schreibgeschwindigkeit, Für Arbeit, ",
-      "category": "elektronik",
-      "price": 391.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31YO67hrAiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:10:29+02:00"
     }
   ]
 }
