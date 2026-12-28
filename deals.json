@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T10:04:22.695219+00:00",
+  "updated_at": "2026-12-28T10:06:26.424342+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 248,
+  "count": 250,
   "deals": [
+    {
+      "id": 310352,
+      "name": "Lee - Jeans Herren - Slim Fit - Legendary - Road Rash",
+      "category": "mode",
+      "price": 19.96,
+      "priceBefore": 49.95,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31UNU9LE-DS._SL500_.jpg",
+      "url": "https://s.pirat.deals/62834081d4ac8887?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:06:04+02:00"
+    },
+    {
+      "id": 313848,
+      "name": "camel active Strick-Troyer in melierter Optik | Pullover mit kurzem Reißverschluss und Stehkragen im Regular Fit - stabile Passform - pflegeleicht",
+      "category": "mode",
+      "price": 53.98,
+      "priceBefore": 99.95,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/412dvkqRuaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0910ffc79cb88478?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:06:04+02:00"
+    },
+    {
+      "id": 313846,
+      "name": "febi bilstein 23468 Ölfilter | mit Dichtring, 1 Stück",
+      "category": "auto",
+      "price": 4.28,
+      "priceBefore": 4.5,
+      "discount": 5,
+      "image": "https://m.media-amazon.com/images/I/51YL71LfpmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/230e04dd0613aa07?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:05:24+02:00"
+    },
+    {
+      "id": 313845,
+      "name": "killtec Mädchen Outdoorjacke mit Kapuze KOW 195 GRLS JCKT, 140 | Funktionsjacke, verschweißte Nähte, wasserdicht, atmungsaktiv, Wasserdampfdurchlässigkeit 800 g",
+      "category": "sonstiges",
+      "price": 35.0,
+      "priceBefore": 54.0,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/413ZgO3QaRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/234c0a7dedff815f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:05:04+02:00"
+    },
+    {
+      "id": 313843,
+      "name": "Kinderwagen Handmuff Lenker - Winter Warm Handmuff | Für Outdoor, tägliche Reisen, Camping, Wandern, Abenteuer, Einkaufen, Roadtrips",
+      "category": "baby",
+      "price": 12.39,
+      "priceBefore": 24.69,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41ezN8O68WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a4451b0d8349113?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:04:34+02:00"
+    },
+    {
+      "id": 102345,
+      "name": "Grundig HD 9480 Ionic Haartrockner mit Hochgeschwindigkeits-Technologie BLDC | Anti-Frizz Föhn mit Diffusor & Stylingdüse | 1.600 W, Rosa/Lila",
+      "category": "drogerie",
+      "price": 29.45,
+      "priceBefore": 49.73,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31n7dmVTU4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc0179387c86f819?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:04:34+02:00"
+    },
     {
       "id": 133981,
       "name": "WELEDA Bio Happiness XXL Duschgel vegan - Naturkosmetik Aroma Shower Dusche für Frauen & Männer mit Grapefruit, Mandarine & Limette Duft - Natürliche Hautpflege",
@@ -146,18 +218,6 @@
       "url": "https://s.pirat.deals/ecb4c04c8d650bf5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:58:44+02:00"
-    },
-    {
-      "id": 313830,
-      "name": "killtec Mädchen Outdoorjacke mit Kapuze KOW 195 GRLS JCKT, 140 | Funktionsjacke, verschweißte Nähte, wasserdicht, atmungsaktiv, Wasserdampfdurchlässigkeit 800 g",
-      "category": "sonstiges",
-      "price": 38.07,
-      "priceBefore": 74.9,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41JgKpgOc4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/93cd3276f816e441?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:58:34+02:00"
     },
     {
       "id": 313828,
@@ -2942,42 +3002,6 @@
       "url": "https://s.pirat.deals/991f4db834c42e7b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:41:19+02:00"
-    },
-    {
-      "id": 42559,
-      "name": "Soundcore by Anker Boom 2 Outdoor-Lautsprecher, 80W, Subwoofer, BassUp 2.0 | 24h Akku, IPX7 Wasserdicht & Schwimmt, LED-Licht, EQ, BT 6.0, Mobiler Bluetooth-Spe",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 129.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41GYdg7jTjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c43f344ee92436d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:41:14+02:00"
-    },
-    {
-      "id": 313590,
-      "name": "Klighten 2PCS Außenlampe Wand 10W,Aussenlampe GU10 Up Down 3000K,Anthrazit | IP65 Außenwandleuchte,LED Wandleuchte aussen für Garage & Korridor",
-      "category": "haushalt",
-      "price": 55.62,
-      "priceBefore": 77.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41si-3z6HML._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcbf4e5a810af08f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:59+02:00"
-    },
-    {
-      "id": 79493,
-      "name": "ONLY ONLBLUSH MID SK RW ANK DNM REA0730 NOOS | Skinny Fit, Knöchellang, Casual, Bei max. 40 Grad waschen",
-      "category": "mode",
-      "price": 25.98,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/21gBMK+M8yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36ce8b76fb7059ab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:40:44+02:00"
     }
   ]
 }
