@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T18:02:24.504874+00:00",
+  "updated_at": "2026-12-28T18:04:25.076055+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 243623,
+      "name": "Cuptacc Pullover Damen Herbst Langarm Shirt Elegant Rosa Kaffee Gestreift L | Rundhals Sweatshirts,Streifenshirt,Lockere Pullover,Lässiger Longsleeve,Loose Fit ",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jfQSAq4tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3643209e20dabb5f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:02:29+02:00"
+    },
     {
       "id": 211366,
       "name": "LIQUI MOLY Felgenreiniger Spezial, Art.-Nr.: 1597 I 1 L Auto Felgenreiniger für Alufelgen & Stahlfelgen I Felgenpflege für Auto und Motorrad I Felgenspray zur F",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/5979f4858d41c910?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:55:29+02:00"
-    },
-    {
-      "id": 314807,
-      "name": "Subtail 216 Stück Magnetische Bausteine Set für Kinder ab 3-9 Jahren | STEM Magnetspielzeug, Kreatives Magnetbausteine mit Aufbewahrung, Geschenk für Halloween,",
-      "category": "spielzeug",
-      "price": 36.99,
-      "priceBefore": 69.99,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61ISe+d7xcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4eb7dad4827902ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:54:04+02:00"
     }
   ]
 }
