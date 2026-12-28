@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T12:10:56.145891+00:00",
+  "updated_at": "2026-12-28T12:12:24.173461+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 2969,
+      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
+      "category": "haushalt",
+      "price": 51.54,
+      "priceBefore": 53.46,
+      "discount": 4,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:12:09+02:00"
+    },
+    {
+      "id": 35780,
+      "name": "BOSS Herren Rn 3p Co T-Shirt, White 100, XL EU",
+      "category": "mode",
+      "price": 33.95,
+      "priceBefore": 44.95,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21lhg1sWOaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed1a07c8df109d80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:11:14+02:00"
+    },
     {
       "id": 307192,
       "name": "EZDIY-FAB PCIe 5.1 Adapter-600W 12+4pin,16pin 12VHPWR GPU Stecker,12V-2x6 GPU Adapter,Rechter 90 Grad Winkel-Kompatibel mit RTX 3090Ti,4070Ti,4080,4090 GPUs-RVS",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/01226c2c26586d9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:35:24+02:00"
-    },
-    {
-      "id": 302666,
-      "name": "Ring Intercom Audio und Fire TV Stick 4K Plus",
-      "category": "elektronik",
-      "price": 56.99,
-      "priceBefore": 164.98,
-      "discount": 65,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MItl4DB2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/16b026b6f5db9372?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:33:49+02:00"
-    },
-    {
-      "id": 185882,
-      "name": "AIYAPLAY Sandkasten mit Sitzbank für 4 Kinder 3-7 Jahre 133 x 108 cm Blau | Sandkiste aus Holz, Sandbox, Bodenschutzfolie",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41incSV1M2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5076976979e65b00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:32:29+02:00"
     }
   ]
 }
