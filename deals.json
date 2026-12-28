@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T03:34:24.002489+00:00",
+  "updated_at": "2026-12-28T03:36:43.639858+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313077,
+      "name": "DJI Osmo Pocket 3 Bundle Volg Combo mit Mic Mini 2 Sender, vlog Kamera 4K | 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
+      "category": "elektronik",
+      "price": 379.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/419gU26MLVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ddc718ecde223c47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:34:59+02:00"
+    },
+    {
+      "id": 313076,
+      "name": "Captain Tsubasa II - World Fighters",
+      "category": "medien",
+      "price": 36.99,
+      "priceBefore": 69.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/51EeqlWWT3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bcb45c286c591c69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:34:54+02:00"
+    },
     {
       "id": 26723,
       "name": "GLACIER FRESH Wasserfilter Kompatibel mit Jura E8, E6, S8, Z8, Z6, 6er Pack",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/686f1a502a0f304b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:18:34+02:00"
-    },
-    {
-      "id": 299858,
-      "name": "Hunter Hundehalsband Malia, Farbe: brombeer/Dunkelbraun, aus geschmeidigem Tau & robustem Leder, leicht, strapazierfähig, moderner & eleganter Look, frische Far",
-      "category": "sonstiges",
-      "price": 26.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31C10IsDVTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2422b824eaff9510?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:16:29+02:00"
-    },
-    {
-      "id": 306761,
-      "name": "Philips Epilierer Series 2000, kabelgebundener Epilierer für Körper und empfindliche Bereiche, epilieren und rasieren, Haarentferner für Damen, Modell BRE237/00",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41hLY8zSrvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8eff6113509081c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:13:24+02:00"
     }
   ]
 }
