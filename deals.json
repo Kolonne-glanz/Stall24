@@ -1,8 +1,92 @@
 {
-  "updated_at": "2026-12-28T08:36:23.652421+00:00",
+  "updated_at": "2026-12-28T08:38:22.996701+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313577,
+      "name": "Toms Herren Alp FWD Flacher Slipper",
+      "category": "mode",
+      "price": 36.0,
+      "priceBefore": 60.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/31E6K1E9WGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ab2e166faf84445?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:54+02:00"
+    },
+    {
+      "id": 313576,
+      "name": "FitFlop Lulu EC5-A94, Women flip-flops, Beige, 38 EU",
+      "category": "mode",
+      "price": 46.0,
+      "priceBefore": 90.0,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/31a8o2z7e5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f59d963441436cb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:49+02:00"
+    },
+    {
+      "id": 313575,
+      "name": "PLAYMOBIL Dollhouse 70205 Mein Großes Puppenhaus, Mit funktionsfähiger Türklingel, Ab 4 Jahren & Dollhouse 70211 Badezimmer, ab 4 Jahren",
+      "category": "spielzeug",
+      "price": 131.18,
+      "priceBefore": 197.98,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41zoiyo0KcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fbc69e2fa7ed54a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:49+02:00"
+    },
+    {
+      "id": 313573,
+      "name": "Silvester Deko 2027: Girlande und 9 Waben-Aufsteller in Schwarz-Gold | Silvester Tischdeko mit Wabenstruktur für festliche Tafeln; Beispielaufsteller: 18,5 cm h",
+      "category": "spielzeug",
+      "price": 2.99,
+      "priceBefore": 9.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/61Xw60pxbOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb0fb8cbdc128cf8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:34+02:00"
+    },
+    {
+      "id": 313574,
+      "name": "BOSS Chronograph Quarz Uhr Braunes Kollektion Grand Prix 44 mit Braunes Lederarmband - 1514313",
+      "category": "mode",
+      "price": 218.26,
+      "priceBefore": 329.0,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41BkaJ6qKeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6573f3951f62a205?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:34+02:00"
+    },
+    {
+      "id": 313572,
+      "name": "Fjällräven Damen Stina Padded Jacke, Fossil, S",
+      "category": "sonstiges",
+      "price": 202.0,
+      "priceBefore": 349.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41tB4xOTkBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46bb937a82396cb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:37:09+02:00"
+    },
+    {
+      "id": 313571,
+      "name": "Amazon Basics Runder Geriffelter Keramik-Pflanztopf mit Entwässerungsloch für Innen- und Außenbereich, für Kräuter, Sukkulenten, Blumen, Zimmerpflanzen, 20.3 cm",
+      "category": "haushalt",
+      "price": 14.45,
+      "priceBefore": 28.36,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/312iRZM3yuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1890282c87fdcdc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:36:59+02:00"
+    },
     {
       "id": 300785,
       "name": "LACOR Eisen Pfanne, Gusseisen, Grau, 28 cm 63628 | PFOA-freie Antihaftbeschichtung; optimale Wärmeverteilung für gleichmäßiges und müheloses Kochen ohne Anhafte",
@@ -1358,90 +1442,6 @@
       "url": "https://s.pirat.deals/72a60b3a7bfa670c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:58:54+02:00"
-    },
-    {
-      "id": 306732,
-      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
-      "category": "drogerie",
-      "price": 159.99,
-      "priceBefore": 499.99,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:58:34+02:00"
-    },
-    {
-      "id": 7159,
-      "name": "Amazon Echo Show 15 (neueste Generation), 15,6-Zoll-Full-HD-Smart-Display | Familien-Organisationszentrale, Integriertes Fire TV, Alexa-Sprachfernbedienung, Kra",
-      "category": "elektronik",
-      "price": 219.99,
-      "priceBefore": 379.99,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/21W9uJYR2hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f284519bcfdb103?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:58:34+02:00"
-    },
-    {
-      "id": 286626,
-      "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 25.99,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/51u6UGNa7eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/969d11ee910d54aa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:58:04+02:00"
-    },
-    {
-      "id": 300833,
-      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
-      "category": "elektronik",
-      "price": 8.39,
-      "priceBefore": 13.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:55:44+02:00"
-    },
-    {
-      "id": 313454,
-      "name": "Naturehike 2er Campingstuhl Tragbarer Faltstuhl 200kg Campingsessel Klappstuhl Gepolstert mit Getränkehaltern Angelstuhl Picknic Garten Outdoor Strand(Grün)",
-      "category": "sonstiges",
-      "price": 71.99,
-      "priceBefore": 89.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41Q7Y1zQdjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ae49cb2c7457a54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:55:44+02:00"
-    },
-    {
-      "id": 237392,
-      "name": "Mattel Games UNO-Kartenspiel, mit 112 Karten in hochwertiger Metallbox, exklusive Sammlerdose, Gesellschaftsspiel, Spielzeug ab 7 Jahren, HGB63",
-      "category": "spielzeug",
-      "price": 8.89,
-      "priceBefore": 14.99,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/51na6SOdZaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdbf137dc2046f78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:49+02:00"
-    },
-    {
-      "id": 313451,
-      "name": "Klarstein MultiChef 4 Gas Elektro Kochfeld - 2 Gas- & 2 Elektro-Zonen, 6300 W, Edelstahl, Automatische Zündung & Abschaltung, Lpg & Erdgas Kompatibel, Gusseisen",
-      "category": "haushalt",
-      "price": 135.0,
-      "priceBefore": 175.99,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41gMmqw2HjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3d66fd3a0a5a9e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:54:29+02:00"
     }
   ]
 }
