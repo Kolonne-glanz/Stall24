@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T11:34:25.090611+00:00",
+  "updated_at": "2026-12-28T11:36:25.171012+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314123,
+      "name": "EFOGEP Damen Korsett Midikleid Blumen Fr�Hling Sommer Boho Kleid �rmellos Spaghettitr�ger Flie�end Schlitz Lace Up Schaukel Kleid Casual Urlaub Sonnenkleid Hoch",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 39.98,
+      "discount": 75,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VZB90s9QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b851765c9c23a00a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:36:14+02:00"
+    },
+    {
+      "id": 313921,
+      "name": "Hexagon LED Panel RGB Smartlights Sechseck Gaming Wandleucht Gaming (8pcs) | Steuerung über Fernbedienung und App, synchronisierte Lichteffekte zur Musik, DIY-Z",
+      "category": "haushalt",
+      "price": 16.79,
+      "priceBefore": 23.99,
+      "discount": 30,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41heh5lAYxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7bf741e78a5fd0bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:36:04+02:00"
+    },
     {
       "id": 314121,
       "name": "CHMMY Cruella de Vil Kostüm für Kinder Mädchen, Karneval Fasching Kostüm mit Rot Weiß Tutu, Feder Haarreif, Halskette, Handschuhe und Augenbinde, perfekt für Ka",
@@ -716,20 +744,6 @@
       "url": "https://s.pirat.deals/232959cc5e661a43?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:08:59+02:00"
-    },
-    {
-      "id": 314070,
-      "name": "EFOGEP Damen Korsett Midikleid Blumen Fr�Hling Sommer Boho Kleid �rmellos Spaghettitr�ger Flie�end Schlitz Lace Up Schaukel Kleid Casual Urlaub Sonnenkleid Hoch",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 39.98,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31XdS+NZRQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7355516b72664e1d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:07:39+02:00"
     },
     {
       "id": 73553,
@@ -2788,20 +2802,6 @@
       "url": "https://s.pirat.deals/e4c596fb8e7f1c20?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:23:19+02:00"
-    },
-    {
-      "id": 313921,
-      "name": "Hexagon LED Panel RGB Smartlights Sechseck Gaming Wandleucht Gaming (8pcs) | Steuerung über Fernbedienung und App, synchronisierte Lichteffekte zur Musik, DIY-Z",
-      "category": "haushalt",
-      "price": 12.29,
-      "priceBefore": 23.99,
-      "discount": 49,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41heh5lAYxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7bf741e78a5fd0bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:22:59+02:00"
     },
     {
       "id": 291037,
