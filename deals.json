@@ -1,8 +1,104 @@
 {
-  "updated_at": "2026-12-28T09:52:24.722412+00:00",
+  "updated_at": "2026-12-28T09:54:22.783793+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 246,
+  "count": 245,
   "deals": [
+    {
+      "id": 313815,
+      "name": "Diesel Mr. Daddy Watch for Men, Quartz Three Hand Multifunctional Movement with Stainless Steel Strap",
+      "category": "mode",
+      "price": 256.0,
+      "priceBefore": 429.0,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41JmviftAXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/392ada960403a1aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:54:14+02:00"
+    },
+    {
+      "id": 313814,
+      "name": "LEGO Editions Ayrton Senna Helm 43024 | Spielzeug ab 14 Jahren für Jugendliche, Rennhelm Modellbau zum Ausstellen mit sammelbarer Minifigur, F1 Geschenk, 931 Te",
+      "category": "spielzeug",
+      "price": 54.99,
+      "priceBefore": 89.99,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/41IdSZ+8hjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/338dd6eecd418981?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:54:14+02:00"
+    },
+    {
+      "id": 313813,
+      "name": "Ntaanoo iPhone Powerbank für Magsafe, Ultra Slim 10000mAh Magnetic Power Bank Wireless, 20W PD Schnellladung Akkuspack Induktives Laden für iPhone 18/Air/17/16/",
+      "category": "elektronik",
+      "price": 26.99,
+      "priceBefore": 87.66,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/41s8aoC3iTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf4d2215187b1413?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:54:04+02:00"
+    },
+    {
+      "id": 312711,
+      "name": "LEGO Technic Ford Mustang GT Auto aus der Tuning-Werkstatt 42236 | Spielzeug ab 10 Jahren, Jungen & Mädchen, anpassbares Spielzeugauto mit Lenkung & 8-Zylinder-",
+      "category": "spielzeug",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51RXVbVjFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8fb590d8812eb054?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:54:04+02:00"
+    },
+    {
+      "id": 29666,
+      "name": "TOM TAILOR Herren 1012819 Basic Strickpullover Mit Crewneck, 13160 - Knitted Navy Melange, M EU",
+      "category": "mode",
+      "price": 15.76,
+      "priceBefore": 29.99,
+      "discount": 47,
+      "image": "https://m.media-amazon.com/images/I/31nWnzU8i8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/02d9a8acbf6a3336?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:52:39+02:00"
+    },
+    {
+      "id": 313810,
+      "name": "NIKE Therma-FIT Park Jacket",
+      "category": "sonstiges",
+      "price": 29.8,
+      "priceBefore": 47.79,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/313taMW-K2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/26fb7642e287b9ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:52:39+02:00"
+    },
+    {
+      "id": 313808,
+      "name": "schleich ELDRADOR | Steinwurm 70853 | Spielzeug ab 7 Jahren | 26 x 5 x 4 cm | detailgetreue Monster Sammelfiguren | mit beweglichem Körper | tolles Geschenk für",
+      "category": "spielzeug",
+      "price": 11.78,
+      "priceBefore": 19.99,
+      "discount": 41,
+      "image": "https://m.media-amazon.com/images/I/31fzGpkABaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/499011d71f6b7c9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:52:34+02:00"
+    },
+    {
+      "id": 313809,
+      "name": "Crunchy Adventskalender 2026 Frauen Männer Weihnachtskalender 2026 Frauen | 85% Baumwolle, 24 Paare Socken Adventskalender Damen, Täglich 1 Komplettes Paar, Adv",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51oCjdMcZmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/445cec74573125da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:52:34+02:00"
+    },
     {
       "id": 313807,
       "name": "adidas Unisex Pencil Case Backpack, olive strata/black, One size",
@@ -480,18 +576,6 @@
       "discount": 57,
       "image": "https://m.media-amazon.com/images/I/41BSiukIwEL._SL500_.jpg",
       "url": "https://s.pirat.deals/26fb7642e287b9ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:37:34+02:00"
-    },
-    {
-      "id": 313766,
-      "name": "NIKE Therma-FIT Park Jacket",
-      "category": "sonstiges",
-      "price": 42.0,
-      "priceBefore": 84.9,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/313taMW-K2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f992e021b0d5448d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:37:34+02:00"
     },
@@ -2858,102 +2942,6 @@
       "url": "https://s.pirat.deals/a5faac6381ec764e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:32:19+02:00"
-    },
-    {
-      "id": 313564,
-      "name": "OutIn Nano Tragbare Elektrische Espressomaschine mit USB-C, Space Grey | USB-C-Selbsterhitzung, für Kaffeepulver und NS-Kapseln, kompakt für Reise, Camping und ",
-      "category": "haushalt",
-      "price": 149.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31nPsWQZc7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5a1d056650e5fa9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:32:19+02:00"
-    },
-    {
-      "id": 313563,
-      "name": "Cerdà Disney Lilo und Stitch Rucksack - Kunstleder - Stitch-Motiv Küsschen - Blau",
-      "category": "medien",
-      "price": 10.68,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41Fuk9Y4jtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b54853cc327a2567?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:32:09+02:00"
-    },
-    {
-      "id": 313562,
-      "name": "BOSS Tee Collar 10279542 01",
-      "category": "mode",
-      "price": 19.0,
-      "priceBefore": 69.95,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/31InKYoWglL._SL500_.jpg",
-      "url": "https://s.pirat.deals/15a8f472aabf6305?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:49+02:00"
-    },
-    {
-      "id": 5978,
-      "name": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, ",
-      "category": "haushalt",
-      "price": 104.99,
-      "priceBefore": 149.99,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7175d6e2b995438?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:44+02:00"
-    },
-    {
-      "id": 312334,
-      "name": "adidas Damen Essentials Linear Cotton Shirt, medium Grey Heather/Black, M",
-      "category": "sonstiges",
-      "price": 12.51,
-      "priceBefore": 20.0,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31ivHpIIkyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f704bd2ca02fae1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:39+02:00"
-    },
-    {
-      "id": 308936,
-      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
-      "category": "mode",
-      "price": 27.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XvXrGp7hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcd3ebe2b02eec68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:31:14+02:00"
-    },
-    {
-      "id": 172791,
-      "name": "Hasbro Klassisches Tabu Spiel, Partyspiel, Wörterspiel für Erwachsene und Teenager, Ratespiel für 4 und mehr Spieler, ab 13 Jahren, Deutsche Version",
-      "category": "spielzeug",
-      "price": 22.49,
-      "priceBefore": 34.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/512tdS4zcPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f9c7a7c1a41c9a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:59+02:00"
-    },
-    {
-      "id": 281698,
-      "name": "Drsaec Kopfhörer Kabellos Bluetooth 5.4 Kopfhörer 6D Mini in Ear Ohrhörer | 48 EQ APP & AI, 56Std Kabellose Kopfhörer mit 4 ENC Mic, Noise Cancelling Ear Buds, ",
-      "category": "elektronik",
-      "price": 21.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41t6yqfu2DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e4dc58bf020d9a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:30:54+02:00"
     }
   ]
 }
