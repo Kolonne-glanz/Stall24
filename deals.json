@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T15:31:01.627055+00:00",
+  "updated_at": "2026-12-28T15:32:23.813228+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 4562,
+      "name": "Anker Kabelloses Ladepad Pad, Qi-Zertifiziert 10W Max für Samsung | Kompatibel mit iPhone 18/17/16/15/14 Serie, AirPods (Ohne Netzteil, Nicht kompatibel mit Mag",
+      "category": "elektronik",
+      "price": 10.99,
+      "priceBefore": 14.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31CNwOhZk-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/373362607f105690?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:31:59+02:00"
+    },
+    {
+      "id": 260187,
+      "name": "BEDSURE Bettdecken-Set ohne Bezug 135x200 -Mit Kissenbezug 80x80,Dunkelgrün | Bettdecke mit Muster, Waschbare, Oeko-TEX Hautverträglich Allergiegetestet, Weichh",
+      "category": "haushalt",
+      "price": 25.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51n3r06V+nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96c93f241d31c7a9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:31:49+02:00"
+    },
     {
       "id": 192335,
       "name": "Hama USB-Hub 4 Ports, USB-A, USB-C-Anschluss, Aluminium, Ultra Slim | USB-Adapter Silber für Büro, Home Office, 4X USB-A für Maus, Tastatur, Externe Festplatte,",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/a0ae090b94864808?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:57:04+02:00"
-    },
-    {
-      "id": 314506,
-      "name": "NAME IT Nmmalfa08 Softshell Suit AOP 1Fo Noos | Softshell Suit",
-      "category": "mode",
-      "price": 34.64,
-      "priceBefore": 54.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Cfu3a696L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eebdab34f92694e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:56:49+02:00"
-    },
-    {
-      "id": 314505,
-      "name": "Denash USB 3.2 Gen1 PCIe-Karte, 5 Gbit/s A Key High Speed ​​PCIE zu USB 3.2 Erweiterungskarte für Desktop-Front Typ C (PCIE X1 zu USB3.2)",
-      "category": "haushalt",
-      "price": 5.18,
-      "priceBefore": 25.88,
-      "discount": 80,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bYhbL68RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e11624af783f1b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:56:44+02:00"
     }
   ]
 }
