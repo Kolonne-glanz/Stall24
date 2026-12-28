@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T03:22:22.518467+00:00",
+  "updated_at": "2026-12-28T03:24:23.573122+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 294909,
+      "name": "DJI Osmo Pocket 3 Bundle, vlog Kamera 4K mit 1-Zoll-CMOS | 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles Scharfstellen",
+      "category": "elektronik",
+      "price": 339.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/3182ID1Hy1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6a23e6f23564d5bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:23:54+02:00"
+    },
     {
       "id": 313066,
       "name": "K-Bright 2 Stück LED wandleuchte aussen, 20 W 4000 K Außenleuchte Schwarz | 1560LM Aluminium Außenleuchte, IP54 wasserdichte LED Außenwandlampe, geeignet für Ko",
@@ -1428,18 +1440,6 @@
       "discount": 65,
       "image": "https://m.media-amazon.com/images/I/41VlEesXwOL._SL500_.jpg",
       "url": "https://s.pirat.deals/07326a8f01ecc978?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:09:29+02:00"
-    },
-    {
-      "id": 312948,
-      "name": "bugatti Herren Schlupfstiefel, Männer Stiefel Kaltfutter,Flacher Absatz,kaltgefüttert,Schnuerschuhe,Schnuerer,Grey/Dark Grey (1511),42 EU/EU UK",
-      "category": "mode",
-      "price": 43.0,
-      "priceBefore": 99.95,
-      "discount": 57,
-      "image": "https://m.media-amazon.com/images/I/31WWOtnaYBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3a73c433f0151f64?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:09:29+02:00"
     }
