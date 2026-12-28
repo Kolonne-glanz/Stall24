@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T16:50:51.817773+00:00",
+  "updated_at": "2026-12-28T16:52:44.250917+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312419,
+      "name": "Einhell VDE 20-tlg. Schraubendreher-Set | Schraubendrehergriff | Wechselklingen | SL / PH / PZ / T | Phasenprüfer | Schaltschrankschlüssel | inkl. Tasche",
+      "category": "werkzeug",
+      "price": 39.4,
+      "priceBefore": 49.99,
+      "discount": 21,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gLVgYseGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9932b15d24969c25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:51:49+02:00"
+    },
+    {
+      "id": 257299,
+      "name": "Joma Herren Sport T-Shirt, 6XS - 3XL - Leicht und Atmungsaktiv, Optimal zum Laufen und Für das Fitnessstudio - Combi",
+      "category": "sonstiges",
+      "price": 4.99,
+      "priceBefore": 11.6,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31B56IwGBjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c5e42dec2ca9638?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:51:24+02:00"
+    },
+    {
+      "id": 314906,
+      "name": "Love Moschino JC4112PP1OLC0129, für Damen, Beige, Einheitsgröße, beige, Einheitsgröße",
+      "category": "mode",
+      "price": 56.46,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21vBls68hkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f23b8e03becdbce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:51:14+02:00"
+    },
     {
       "id": 199381,
       "name": "Princess Belgisches Waffeleisen, 1200 W, Antihaftbeschichtete Platten | Regelbarer Thermostat, Wärmeisolierter Griff, Rutschfeste Füße, Backfläche 19,8 x 19,8 c",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/4bf6eaeb538fa0cd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:55:34+02:00"
-    },
-    {
-      "id": 314657,
-      "name": "Ring Video-Türspion 2K (Peephole Camera 2K) + Echo Show 8, 32,5–60 mm Türstärke, Kabellose Türklingelkamera zur Selbstinstallation, ideal für Mieter, ersetzt vo",
-      "category": "elektronik",
-      "price": 159.98,
-      "priceBefore": 319.98,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/316M26qhTsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7af00a7b025d69c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:55:19+02:00"
-    },
-    {
-      "id": 314655,
-      "name": "adidas Unisex 3-Stripes Cushioned Crew 3 Pair Pack Socks, White/Black/Black, 37-40",
-      "category": "sonstiges",
-      "price": 9.75,
-      "priceBefore": 25.0,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31iJxkbHpIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d85fb5b32a447f1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:54:49+02:00"
-    },
-    {
-      "id": 314654,
-      "name": "Amazon Echo Spot, Weiß + Ring Akku-Videotürklingel (Battery Video Doorbell) (neueste Gen.), Gesprenkeltes Grau",
-      "category": "elektronik",
-      "price": 84.99,
-      "priceBefore": 219.98,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qOQ1ENdHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/76b75d41dc4bb52c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:53:39+02:00"
     }
   ]
 }
