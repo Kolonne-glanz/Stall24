@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T15:56:28.692858+00:00",
+  "updated_at": "2026-12-28T15:58:38.721665+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314811,
+      "name": "Schott NYC Herren Lcusa Lederjacke Not Applicable, Schwarz/Schwarz, Large",
+      "category": "mode",
+      "price": 275.95,
+      "priceBefore": 459.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fdR9ayJXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d3576379fe55d66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:57:49+02:00"
+    },
+    {
+      "id": 314810,
+      "name": "Fjällräven Herren Bergtagen GTX Touring Jacke, Deep Forest, L",
+      "category": "sonstiges",
+      "price": 405.0,
+      "priceBefore": 749.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41SQYq7b3jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/77ebf2f2e26a50bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:57:34+02:00"
+    },
+    {
+      "id": 131237,
+      "name": "Cosori Airfryer, Testsieger Stiftung Warentest, Heißluftfritteuse 2 Kammern | 1750W Low-Watt-Tech, NTC-Tech, Intelligente MCU-Steuerung, Geruchstrennung",
+      "category": "haushalt",
+      "price": 99.98,
+      "priceBefore": 179.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-JHNVORxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e594b267eef6ed9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:57:09+02:00"
+    },
     {
       "id": 314808,
       "name": "Luofanfei Samt Fleece Winter Bettwäsche 135x200 Rot Flauschig Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ec9291dfef0ca43f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:12:54+02:00"
-    },
-    {
-      "id": 292021,
-      "name": "#DoYourDart Dartscheibe elektronisch - inkl. 12 Darts & 100 Ersatzspitzen | Dartboard mit automatischem Punktezähler, LCD-Display, Soundausgabe, E Dartscheibe b",
-      "category": "sonstiges",
-      "price": 39.98,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51jAVp9EOZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/acafcd01d0663ee0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:12:54+02:00"
-    },
-    {
-      "id": 298137,
-      "name": "L'Oréal Paris Telescopic Lift Mascara, Langanhaltendes Lifting bis zu 36 Stunden, Sichtbar mehr Wimpernlänge, Kein Verklumpen, kein Verschmieren & kein Krümeln,",
-      "category": "drogerie",
-      "price": 6.03,
-      "priceBefore": 14.99,
-      "discount": 60,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BlONW5NNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8b4b0119f2edf592?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:12:24+02:00"
-    },
-    {
-      "id": 55134,
-      "name": "Hairich Drehmomentschlüssel Fahrrad 1/4 Zoll 1–25 Nm, ±3% Genauigkeit, 72-Zähne Ratsche, 33-teiliges Torque Wrench Set mit Verlängerung, 1/4\"- 3/8\" Adapter & Ka",
-      "category": "werkzeug",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41H-+p2OXeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d32b2b4dce3f7ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:11:14+02:00"
     }
   ]
 }
