@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T18:34:26.531684+00:00",
+  "updated_at": "2026-12-28T18:36:33.344068+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315112,
+      "name": "adidas Unisex Baby Adilette Estrap 2.0 Infants Sandal, Bliss Pink/Ftwr White/Bliss Pink, 21 EU",
+      "category": "mode",
+      "price": 13.9,
+      "priceBefore": 23.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21WeFnaNZ3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8e377bb0bbbf04f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:36:14+02:00"
+    },
     {
       "id": 285300,
       "name": "XDQX Smartwatch Damen Herren ohne Display, 140+Sportmodi Fitness Tracker mit Pulsmesser Schlafmonitor Schrittzähler, 35 Tage Akkulaufzeit, IP68 Wasserdicht Spor",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/9839924c6b52b41c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:22:49+02:00"
-    },
-    {
-      "id": 100844,
-      "name": "Kleeneze zusammenklappbare 3-stufige Trittleiter, leichte Klappleiter für Heimwerker, sicheres Arbeiten, rutschfeste Trittstufen, robuster Stahl, Sicherheitscli",
-      "category": "haushalt",
-      "price": 20.8,
-      "priceBefore": 30.67,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tTGlwhBEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d7f3033b03a83f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:22:34+02:00"
     }
   ]
 }
