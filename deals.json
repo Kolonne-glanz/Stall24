@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T06:08:26.135122+00:00",
+  "updated_at": "2026-12-28T06:10:37.388400+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313224,
+      "name": "FLEXISPOT Höhenverstellbarer Schreibtisch Gestell mit Dual-Motor | 3-stufige Säulen für 60–125 cm Höhenverstellung, Flexibles Tischgestell für Sitz-Steh-Arbeits",
+      "category": "haushalt",
+      "price": 169.98,
+      "priceBefore": 239.98,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/31BQNZ6In9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a17afef2dac09697?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:09:09+02:00"
+    },
+    {
+      "id": 313225,
+      "name": "MERACH Heimtrainer Fahrrad mit 21,5\" Drehbarem FHD-Bildschirm, Leises Hometrainer Fahrrad mit Automatischer Widerstand, Verstärkter H-Rahmen, Stoßdämpfender Luf",
+      "category": "sonstiges",
+      "price": 529.99,
+      "priceBefore": 699.99,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/415E++dE7uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a2f415aa9ce7f1b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:09:09+02:00"
+    },
+    {
+      "id": 53749,
+      "name": "Laufband für Zuhause Walking Pad - Klappbar Laufbänder Elektrisches Laufbänder Schreibtisch Foldable Treadmill for Home Büro Laufpad Leise Klein 10Km/h Tretmühl",
+      "category": "sonstiges",
+      "price": 500.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41edwOg86KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9ec366f538c0acd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:09:09+02:00"
+    },
+    {
+      "id": 313222,
+      "name": "Tetra Pond Variety Sticks - Fischfutter, 4 L Beutel | Fischfutter-Mix für Teichfische aus drei verschiedenen Sticks | für die Gesundheit",
+      "category": "sonstiges",
+      "price": 11.49,
+      "priceBefore": 16.59,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51oXBvzvEEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee0a596c6edd52c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:08:44+02:00"
+    },
+    {
+      "id": 313221,
+      "name": "MERACH Crosstrainer für Zuhause mit 47cm Schrittlänge, steckerlos Ellipsentrainer mit Magnetwiderstand, 16 Stufen, Kompatibel mit eigener App, bis 180 kg belast",
+      "category": "sonstiges",
+      "price": 541.48,
+      "priceBefore": 699.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/418trIpxh7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/15f60318cbb13279?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:08:39+02:00"
+    },
     {
       "id": 313220,
       "name": "Unicook Grillabdeckung für Weber 57 cm Kugelgrill, Φ70,4 cm x 96,5 cm | Wetterfest Grillhaube mit Befestigungsgurten, Griff, Wasserdicht Winddicht Lichtbeständi",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:17:24+02:00"
-    },
-    {
-      "id": 313105,
-      "name": "GPC IMAGE Kompatible Tintenpatrone als Ersatz für Epson 33XL für Expression Premium XP-540 XP-530 XP-830 XP-7100 XP-900 XP-640 XP-630 XP-635 XP-645(Schwarz Foto",
-      "category": "haushalt",
-      "price": 20.96,
-      "priceBefore": 28.49,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/513KuRRs7nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14dc22dd17b0a3cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:11:04+02:00"
-    },
-    {
-      "id": 313104,
-      "name": "NEXT Mädchen Schlupf-Stretchhose aus Jersey mit Baumwolle 110",
-      "category": "mode",
-      "price": 4.0,
-      "priceBefore": 14.0,
-      "discount": 71,
-      "image": "https://m.media-amazon.com/images/I/21KZ7tJb+BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4012d8cdae7b5a53?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:09:24+02:00"
-    },
-    {
-      "id": 306818,
-      "name": "Vgo... Herren Sicherheits-Arbeitshandschuhe,Gartenhandschuhe(NB7581,S) | Gelb,Mikrofaser,atmungsaktiv,Anti-Vibration,Fingerfertigkeit,weich,leicht,Bauarbeiter,B",
-      "category": "elektronik",
-      "price": 7.14,
-      "priceBefore": 12.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41isWnEzSRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb4ff1fa7b4e4546?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:09:19+02:00"
-    },
-    {
-      "id": 313101,
-      "name": "NEXT Mädchen Langärmelige Jersey-Oberteile, 2er-Pack | Weiß, 104, Gefertigt aus weichem Jerseymaterial und mit einem hübschen Rüschenkragen Versehen, Maschinenw",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 18.0,
-      "discount": 72,
-      "image": "https://m.media-amazon.com/images/I/21zoAuBI19L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c087cbf84fa53940?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:09:04+02:00"
-    },
-    {
-      "id": 313102,
-      "name": "NEXT Mädchen Standard 2 Jersey-Oberteile Stretch-Baumwolle mit Kragen | Weiß, 116, Oberteile verfügen über hübsche Rüschenkragen",
-      "category": "mode",
-      "price": 5.0,
-      "priceBefore": 16.0,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/218neJ-io8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e64295170d2eb27d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:09:04+02:00"
     }
   ]
 }
