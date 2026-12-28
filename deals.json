@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:44:22.980414+00:00",
+  "updated_at": "2026-12-28T06:46:23.956583+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313292,
+      "name": "Eastpak BENCHMARK Single Federmäppchen",
+      "category": "mode",
+      "price": 7.0,
+      "priceBefore": 13.0,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/2191iWxVZGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3765cb63013382f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:45:04+02:00"
+    },
+    {
+      "id": 313291,
+      "name": "Aigle Stiefel Parcours® 2 Jagdstiefel Bronze, 40 | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdicht",
+      "category": "mode",
+      "price": 98.0,
+      "priceBefore": 190.0,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/31OsPSxdAwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ca911d38c34763d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:44:39+02:00"
+    },
+    {
+      "id": 313290,
+      "name": "Hellum Ersatzkerzen Glühfaden 2x, 16V 4W, 15 Brennstellen E14 außen 905021 | Ersatzkerzen für Lichterketten & Schwibbogen, 2 Stück Schaftkerzen E14 (ø20 mm), 34",
+      "category": "haushalt",
+      "price": 7.63,
+      "priceBefore": 13.98,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/31P85OXmtLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09dfff033cd8186b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:44:24+02:00"
+    },
     {
       "id": 97349,
       "name": "Gillette Fusion One Hybrid Rasierer Herren Elektrisch, Schwarz | Barttrimmer Und Körperrasierer, Bodygroom, 45-Min Akku, Wasserdichter Trimmer, Inkl. 3 Kammaufs",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/cbc6b0386ebc53ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:29:29+02:00"
-    },
-    {
-      "id": 167799,
-      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
-      "category": "lebensmittel",
-      "price": 14.99,
-      "priceBefore": 26.75,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:29:24+02:00"
-    },
-    {
-      "id": 306701,
-      "name": "WOLFANG 4G LTE Wildkamera Solar, 2.5K Wildkamera mit Handyübertragung App, 0,2s PIR Auslösezeit, Bewegungsmelder & Echtzeitalarm, Infrarot Nachtsicht, 8000mAh A",
-      "category": "werkzeug",
-      "price": 35.71,
-      "priceBefore": 49.99,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/41IhE3T8SuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f6be18736594052?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:28:54+02:00"
-    },
-    {
-      "id": 294794,
-      "name": "721 High Rise Skinny Finder Keeper Clean",
-      "category": "mode",
-      "price": 38.0,
-      "priceBefore": 46.02,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/31lrzqA5C6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e751193a65294b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:26:19+02:00"
     }
   ]
 }
