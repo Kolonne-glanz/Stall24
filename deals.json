@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:47:21.169440+00:00",
+  "updated_at": "2026-12-28T22:48:26.140339+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 279132,
+      "name": "Beamer 4K [Kompatibel mit Google TV] 2500 ANSI- Projektor mit WiFi 6 und Bluetooth, 1080P Projector, Autofokus & 360° Standfuß, Outdoor Beamer für Garten & Heim",
+      "category": "elektronik",
+      "price": 199.49,
+      "priceBefore": 399.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/5129etH0b0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/099fd3508b1aad83?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:48:09+02:00"
+    },
     {
       "id": 291551,
       "name": "adidas Damen Essentials 3-Stripes Open Hem French Terry Pants, Wonder Alumina/White, S",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/66396e5907d05091?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:24:09+02:00"
-    },
-    {
-      "id": 263918,
-      "name": "BRITA Wasserfilter-Kanne MAXTRA Marella, 3x Pure Performance Kartusche | Blau (2,4l) kühlschrankgeeignete Kanne mit Filterwechselanzeige, Klappdeckel, reduziert",
-      "category": "haushalt",
-      "price": 21.41,
-      "priceBefore": 31.39,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415eJk5AM5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d6d24cdddb6df64?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:23:59+02:00"
     }
   ]
 }
