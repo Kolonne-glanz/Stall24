@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:22:25.343400+00:00",
+  "updated_at": "2026-12-28T18:24:31.555219+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 116088,
+      "name": "Helly Hansen Herren Daybreaker Block Jacke, Schwarz, XL",
+      "category": "sonstiges",
+      "price": 59.9,
+      "priceBefore": 90.0,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31O0TLMWdVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3174a85d6df63b8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:23:24+02:00"
+    },
+    {
+      "id": 315092,
+      "name": "EFOGEP Renaissance Kleid Damen,Mittelalter Kleid Off-Shoulder Marineblau XL | Glockenärmel, Elastische Taille, Fließender Stoff, Ideal als Kostüm für LARP, Mitt",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 18.64,
+      "discount": 46,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311gHXvOfrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f01ef9a61c2d02c5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:22:39+02:00"
+    },
     {
       "id": 315091,
       "name": "Citizen Herren Super Titanium Chronograph, Blau, 40 mm, AT2590-59L",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/cfdf27b62d541e05?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:11:34+02:00"
-    },
-    {
-      "id": 312481,
-      "name": "Dampfreiniger,10-in-1Dampfbesen mit Handgerät Steam Zubehör Bügeleisensohle | 350-ml-Tank,10 Sekunden Aufheizzeit,120 °C Dampfbesen, 2-stufige Temperaturregelun",
-      "category": "haushalt",
-      "price": 65.99,
-      "priceBefore": 99.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/413ZiUT6pLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c77e636bea2f0db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:11:24+02:00"
-    },
-    {
-      "id": 274581,
-      "name": "Amazon Basics A5-Notizbuch, liniert, 240 Seiten, Schwarz",
-      "category": "haushalt",
-      "price": 4.75,
-      "priceBefore": 7.25,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21qt77oAkpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c228e0eb6fc11d95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:11:24+02:00"
     }
   ]
 }
