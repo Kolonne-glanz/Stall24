@@ -1047,6 +1047,32 @@
       }
     }
 
+    function isImageUrl(rawUrl) {
+      const safe = sanitizeUrl(rawUrl);
+      if (!safe) return false;
+      try {
+        const parsed = new URL(safe);
+        if (/(^|\.)media-amazon\.com$/i.test(parsed.hostname) && /\/images\//i.test(parsed.pathname)) {
+          return true;
+        }
+        return /\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(parsed.pathname);
+      } catch {
+        return false;
+      }
+    }
+
+    function getDealTargetUrl(deal) {
+      const candidates = [deal?.url, deal?.link, deal?.dealUrl, deal?.amazonUrl];
+      for (const raw of candidates) {
+        const safe = applyAffiliateTag(raw);
+        if (safe && !isImageUrl(safe)) return safe;
+      }
+      const title = String(deal?.name ?? deal?.title ?? "").trim();
+      const baseSearch = els.domain?.value || "https://www.amazon.de/s";
+      const searchQuery = title ? `${baseSearch}?k=${encodeURIComponent(title)}` : baseSearch;
+      return applyAffiliateTag(searchQuery);
+    }
+
     function parsePrice(value) {
       if (typeof value === "number") return Number.isFinite(value) ? value : 0;
       const cleaned = String(value ?? "").replace(",", ".").replace(/[^\d.-]/g, "");
@@ -1168,6 +1194,11 @@
       const shareText = `STALL24 Deal: ${name}${priceText}${discountText}${codeText}`;
       const title = `${name}${priceText}${discountText}`;
 
+      if (window.AndroidShare && typeof window.AndroidShare.share === "function") {
+        window.AndroidShare.share(shareText, shareUrl);
+        return;
+      }
+
       if (navigator.share) {
         try {
           await navigator.share({ title, text: shareText, url: shareUrl });
@@ -1209,7 +1240,7 @@
       }
 
       els.liveDealsList.innerHTML = visible.map((d, idx) => {
-        const safeUrl = applyAffiliateTag(d.url);
+        const safeUrl = getDealTargetUrl(d);
         const safeImage = sanitizeUrl(d.image);
         const safeName = escapeHtml(d.name || "Deal");
         const price = parsePrice(d.price);
@@ -1369,7 +1400,7 @@
         if (requestedDealId) {
           const matched = data.deals.find(d => String(d.id) === String(requestedDealId));
           if (matched && matched.url) {
-            const target = applyAffiliateTag(matched.url);
+            const target = getDealTargetUrl(matched);
             if (target) {
               window.location.replace(target);
               return;
