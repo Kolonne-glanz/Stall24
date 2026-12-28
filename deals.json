@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:06:21.513050+00:00",
+  "updated_at": "2026-12-28T02:08:23.321489+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 54593,
+      "name": "Philips Sonicare C1 ProResults-Bürstenköpfe für elektrische Schallzahnbürsten, 10 Stück (Modell HX6010/32)",
+      "category": "drogerie",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41cMnwbSl4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/686ebebf9efcae8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:08:04+02:00"
+    },
     {
       "id": 313010,
       "name": "Freelander Camping Axt Outdoor mit Hammer, Geschenke für Männer | Survival Axt mit Nylon Scheide, Scharfe Camping Beil, Axt Bushcraft für Abenteuer Camping",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/283a9edcdbba48aa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:30:59+02:00"
-    },
-    {
-      "id": 312891,
-      "name": "LIEBESKIND Berlin Geldbörse XS New Wallet aus Kuhleder",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 28.82,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/21DM5MT01lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ce929825e6908d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:30:39+02:00"
     }
   ]
 }
