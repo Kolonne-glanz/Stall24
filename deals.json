@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:26:26.127405+00:00",
+  "updated_at": "2026-12-28T15:28:26.061920+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 191480,
+      "name": "Digitalkamera 4K: Digital Kamera Klappdisplay - Schwarz Kamera für Kinder | 16X Digitalzoom - Autofokus Kompaktkamera Mini- Fotoapparat - Fotokamera mit 1000mAh",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 49.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518vq9+aa2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ac1c3b8ae1c8ca49?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:27:59+02:00"
+    },
     {
       "id": 293237,
       "name": "UPXNBOR Smart Steckdose, 16A Smart Home WLAN Steckdose mit Strommessung, Alexa Steckdose Funktioniert mit Alexa, Google Home, Timer & APP Fernzugriff, Kein Hub ",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/a5dd8c1405b37ebb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:56:19+02:00"
-    },
-    {
-      "id": 314498,
-      "name": "Artrastar Lichterkette Meerestiere mit Timer 2.5M 20LED Maritim Deko | für Kinderzimmer Fenster Garten Hochzeit Party Seepferdchen Seestern Muschel Schnecke Bat",
-      "category": "haushalt",
-      "price": 5.62,
-      "priceBefore": 14.24,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51YVAf76NWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96782f251a42217a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:56:09+02:00"
     }
   ]
 }
