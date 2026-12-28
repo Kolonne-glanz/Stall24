@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T22:14:23.240893+00:00",
+  "updated_at": "2026-12-28T22:16:24.182315+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315426,
+      "name": "Haribo Bärli Runddose 150 Stück 1200g",
+      "category": "drogerie",
+      "price": 8.02,
+      "priceBefore": 13.39,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51zgplZQS7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/baefb37710f00c9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:15:59+02:00"
+    },
+    {
+      "id": 288100,
+      "name": "LDHTHOPI Akku Hochdruckreiniger mit 16L Wassertank, 51.7Bar 4 Druckstufen Kabelloser Druckreiniger 2×5000mAh Akku, für Auto Fahrrad Terrasse Balkon – ohne Wasse",
+      "category": "garten",
+      "price": 109.99,
+      "priceBefore": 189.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41yZC3T5X5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/11de997e77bd1b73?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:15:09+02:00"
+    },
+    {
+      "id": 85791,
+      "name": "Lepro AI Smart Glühbirne B2, E27, 10W, 1100lm, 4er-Pack, dimmbar, RGB+CCT | KI-Lichtdesigner erzeugt persönliche Farben und Lichtszenen; App und Sprachbefehle r",
+      "category": "haushalt",
+      "price": 24.44,
+      "priceBefore": 36.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41EnelUuXzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e23928675acf9ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:15:09+02:00"
+    },
     {
       "id": 307643,
       "name": "Calvin Klein Herren Ls Easy 20s Retro Calvin Back Gr Lv04rh851g Graphic Tees (1er Pack), Weiß (Hellweiß), M",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/13c716da8e2e5301?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:05:44+02:00"
-    },
-    {
-      "id": 315171,
-      "name": "Litfun Damen Plüsch Hausschuhe kuschelig Memory Foam, Blau 40-41 | Kunstwildleder,Weiche Sohle,Maschinenwaschbar,Geschenke,Gepolstert,Für zu Hause,Schlafzimmer,",
-      "category": "mode",
-      "price": 22.79,
-      "priceBefore": 30.99,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31v4yW9QAEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f1f76d81333ff49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:04:59+02:00"
-    },
-    {
-      "id": 167799,
-      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
-      "category": "lebensmittel",
-      "price": 14.99,
-      "priceBefore": 26.75,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:04:34+02:00"
-    },
-    {
-      "id": 315169,
-      "name": "Beko FS127940N Gefrierschrank, 5 Gefrierschubladen, 2 Gefrierfächer mit transparenter Front, 36 dB, 244 l Gesamtrauminhalt, Weiß",
-      "category": "haushalt",
-      "price": 357.79,
-      "priceBefore": 549.0,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/11PDUvUp9lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6718ad446776e5a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:03:54+02:00"
     }
   ]
 }
