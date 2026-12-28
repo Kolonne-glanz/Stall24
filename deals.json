@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T01:38:23.429560+00:00",
+  "updated_at": "2026-12-28T01:40:38.206493+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 7161,
+      "name": "Bosch Maßband 5m + Tieflochmarker Bleistift (mit Bleistiftclip; Auto-Lock; Nylonbeschichtetes Band; 22mm Bandbreite; 2m Stabilität; Zweirichtungshaken; Metall-G",
+      "category": "werkzeug",
+      "price": 15.46,
+      "priceBefore": 20.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/31yz9gpqu1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4aadf975894ac528?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:40:39+02:00"
+    },
+    {
+      "id": 312982,
+      "name": "KIVY Müslischalen Keramik - 6 x 850ml - Große Bowls für Müsli & Suppen | Suppenschüssel - Bowl Schüssel Groß - Müslischüsseln - Suppenschalen Set - Schalen Set ",
+      "category": "haushalt",
+      "price": 42.49,
+      "priceBefore": 59.9,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41dbBfcbXyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26e5e89c5dea261c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:39:54+02:00"
+    },
+    {
+      "id": 312981,
+      "name": "Durable Stellplatzmarkierung in L Form, selbstklebend und abriebfest, RAL 1003 Signalgelb , 170204",
+      "category": "haushalt",
+      "price": 22.79,
+      "priceBefore": 31.59,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51Tx4c78SAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c492b468c84ef73?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:39:49+02:00"
+    },
+    {
+      "id": 312980,
+      "name": "KAIWEETS EMF Messgerät, Gleichzeitige Anzeige von EF/MF/RF-Daten, LED-Display, Typ-C-Ladeanschluss, Tragbar für Zuhause, Büro und Außenbereich",
+      "category": "elektronik",
+      "price": 43.69,
+      "priceBefore": 69.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51cC9RHpoOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/39e0458c6affee87?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:39:24+02:00"
+    },
+    {
+      "id": 301949,
+      "name": "Fiskars All Steel Kochmesser, Groß, Gesamtlänge: 32,5 cm | Japanischer Aichi-Hartstahl, 1062882",
+      "category": "garten",
+      "price": 65.68,
+      "priceBefore": 87.47,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/21jAOi1hqOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7077dab4ee897740?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:38:34+02:00"
+    },
     {
       "id": 306732,
       "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:10:29+02:00"
-    },
-    {
-      "id": 291419,
-      "name": "Logitech G G522 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset, Full-Band-Mikrofon, Tri-Connect (Lightspeed, Bluetooth, USB A auf C), LIGHTS",
-      "category": "elektronik",
-      "price": 185.92,
-      "priceBefore": 239.98,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41SNm43xAwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8a9c7d24331a8da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:10:24+02:00"
-    },
-    {
-      "id": 292460,
-      "name": "Samsung 990 EVO NVMe M.2 SSD 2 TB, PCIe 4.0 x4 / PCIe 5.0 x2, NVMe 2.0 (2280), 5.000 MB/s Lesen, 3.200 MB/s Schreiben, Interne SSD für Gaming und Grafikbearbeit",
-      "category": "elektronik",
-      "price": 319.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31ZaloLv5FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/55cc8099bad4039b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:10:04+02:00"
-    },
-    {
-      "id": 291421,
-      "name": "Logitech G Astro A20 X Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset mit 2-System PLAYSYNC Audio, Bluetooth, LIGHTSYNC RGB und 48-kHz-Boom-",
-      "category": "elektronik",
-      "price": 202.92,
-      "priceBefore": 259.98,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41SzYWl9CZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fd0e752a2cb9282?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:09:54+02:00"
-    },
-    {
-      "id": 312860,
-      "name": "CRAFTYMELODY Abnehmbarer Kunstkragen Weißes Polyester Halbhemd Falscher Dickey Kragen Rüschen Jacquard Einsätze Ausgehöhlter Hoher Halsausschnitt Victoria Kunst",
-      "category": "spielzeug",
-      "price": 6.09,
-      "priceBefore": 22.22,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/41HIjNdTFpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c0de79b490c1035?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:09:24+02:00"
-    },
-    {
-      "id": 312859,
-      "name": "bugatti man-Herren - Sneakers-341-ADT05, Blue, 43",
-      "category": "mode",
-      "price": 33.0,
-      "priceBefore": 79.95,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/31cu6uUgMPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2bd32d5306ccb073?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:08:34+02:00"
     }
   ]
 }
