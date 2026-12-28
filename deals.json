@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T22:48:26.140339+00:00",
+  "updated_at": "2026-12-28T22:50:47.368575+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315458,
+      "name": "LittleZoom T1 E Scooter Kinder, 6.5\", 6-12 Jahre, 1.2-1.6m | Motor 130W (Max. 200W), Reichweite 10KM, 3 Fahrstufen, LED Licht 7 Farben, Faltbar, Tragbar",
+      "category": "sonstiges",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31+KI1pGTnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/564ad3a6c63a21dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:49:39+02:00"
+    },
+    {
+      "id": 276998,
+      "name": "pewjury Decke mit Ärmeln und Kapuze, Schneeeule Decke mit Handschuhen, Tiermuster kuscheldecke flauschig, Kuschelige Flanell Geschenke Kuscheldecke für Frauen",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41lrCfl3hvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f15001c6a3b6c8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:48:59+02:00"
+    },
     {
       "id": 279132,
       "name": "Beamer 4K [Kompatibel mit Google TV] 2500 ANSI- Projektor mit WiFi 6 und Bluetooth, 1080P Projector, Autofokus & 360° Standfuß, Outdoor Beamer für Garten & Heim",
@@ -1922,20 +1950,6 @@
       "updated": "2026-12-28T21:37:39+02:00"
     },
     {
-      "id": 315319,
-      "name": "pewjury Decke mit Ärmeln und Kapuze, Schneeeule Decke mit Handschuhen, Tiermuster kuscheldecke flauschig, Kuschelige Flanell Geschenke Kuscheldecke für Frauen",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 29.99,
-      "discount": 80,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RaGG29ceL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4187f84f3ea65028?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:37:34+02:00"
-    },
-    {
       "id": 315318,
       "name": "Calvin Klein Unisex Small Chest Inst. Logo Reg Cn LV1CKTJB10 Other Sweatshirts, PINK (Mangano Calcite), 12 Jahre",
       "category": "mode",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:25:39+02:00"
-    },
-    {
-      "id": 315203,
-      "name": "Rasierer Herren Elektrisch: 3 Schwimmenden Klingen Folienrasierer Herren | USB-C Schnellladefunktion und LED-Ladeanzeige Trockenrasierer herren elektrisch, IPX7",
-      "category": "drogerie",
-      "price": 25.99,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4125wiQ-lKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66396e5907d05091?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:24:09+02:00"
     }
   ]
 }
