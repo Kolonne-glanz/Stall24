@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:58:39.965458+00:00",
+  "updated_at": "2026-12-28T22:01:03.392809+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315409,
+      "name": "Beckmann & Rommerskirchen LEO Besteckset 60-tlg, für 12 Personen | Hochwertiges Edelstahl 18/0, hochglanzpoliert, spülmaschinenfest und mit zeitlosem, gradlinig",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Belk6SHgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfb5fab586c2c298?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:59:59+02:00"
+    },
     {
       "id": 167222,
       "name": "Battlefield 6 Standard Edition XBOX Series X | Deutsch",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/8a20f0d01a50d004?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:54:49+02:00"
-    },
-    {
-      "id": 315153,
-      "name": "Cevapro Fahrradhandschuhe Warme Winterhandschuhe Wasserdichte Touchscreenhandschuhe Winddichte Laufhandschuhe Rutschfeste, Schwarz, S",
-      "category": "sonstiges",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "coupon": "96SCRIXT",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Kut9EENHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9d22da6054b73f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:54:19+02:00"
     }
   ]
 }
