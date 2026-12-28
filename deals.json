@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T03:10:38.499274+00:00",
+  "updated_at": "2026-12-28T03:12:22.664301+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 123755,
+      "name": "WeightWorld Antarktisches Krillöl Weichkapseln - 1200 mg pro Portion Liefert Omega 3, DHA, EPA, Astaxanthin, Cholin, Marine Phospholipide, 180 Softgels für 3 Mo",
+      "category": "drogerie",
+      "price": 23.99,
+      "priceBefore": 28.99,
+      "discount": 17,
+      "image": "https://m.media-amazon.com/images/I/41u-I9iPKXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d08e0bccb45f194?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:11:09+02:00"
+    },
     {
       "id": 193574,
       "name": "Samsung OLED S85H 4K 55 Zoll (138 cm), UHD Fernseher, Smart TV, 2026 | OLED HDR, Gaming bis 120 Hz, NVIDIA G-SYNC, AMD FreeSync Premium, Dolby Atmos, Contour De",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/d9df4f79fb8656af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:01:24+02:00"
-    },
-    {
-      "id": 307024,
-      "name": "Jorcassis Rush Bomber Jacket | Regular Fit, Langarm, Kurz, Outdoor, Bei max. 40°C im schongang waschen",
-      "category": "mode",
-      "price": 15.0,
-      "priceBefore": 49.99,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/310ka9JfJIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0995d057c76f2bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:01:09+02:00"
     }
   ]
 }
