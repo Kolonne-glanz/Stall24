@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T13:02:29.397986+00:00",
+  "updated_at": "2026-12-28T13:04:25.969782+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 65434,
+      "name": "Siemens Kaffeevollautomat EQ500 classic, farbiges TFT-Display, 5 Kaffee- und Milchgetränke, Doppeltassenfunktion, einfache Reinigung, entnehmbare Brüheinheit, m",
+      "category": "haushalt",
+      "price": 445.32,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Aiw3oil8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55a5f79de8481210?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:04:09+02:00"
+    },
+    {
+      "id": 314360,
+      "name": "Urban Classics Damen Einteiler Ladies Lace Block Jumpsuit, Schwarz (Black 00007), Small (Herstellergröße: S)",
+      "category": "mode",
+      "price": 19.06,
+      "priceBefore": 59.9,
+      "discount": 68,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31bsVpUj6YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa1961fd84aa013e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:03:59+02:00"
+    },
+    {
+      "id": 314359,
+      "name": "Livdouyu 3er Weihnachtsschürze wasserdicht für Damen & Herren(Mehrfarbig) | Geeignet für Weihnachtsküche, Backen & Party. Passend für Frauen und Männer. Wasserd",
+      "category": "mode",
+      "price": 3.99,
+      "priceBefore": 10.89,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/5167aYVur1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d3511f0b73d5dbf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:03:54+02:00"
+    },
+    {
+      "id": 314358,
+      "name": "Schleich Horse Club | Sofia & Blossom 42540 | ab 5 Jahren | 10 Teile | bewegliche Mädchenfigur mit Pferd, Sattel & Zubehör | Geschenk für Mädchen und Jungen | e",
+      "category": "spielzeug",
+      "price": 15.6,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-BFZN0mgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e2422ae7ae3037e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:03:14+02:00"
+    },
     {
       "id": 314357,
       "name": "Tommy Hilfiger Herren T-Shirt Kurzarm Seasonal Stripe aus Baumwolle, Blau (White/Regal Blue Stripe), XXL",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/1530b0cf79c8553d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:27:54+02:00"
-    },
-    {
-      "id": 297652,
-      "name": "Under Armour Men's Tech 2.0 Short Sleeve Tee Carbon Heather/Black XXL | Schnelltrocknendes Funktionsmaterial. Rundhalsausschnitt.",
-      "category": "sonstiges",
-      "price": 15.99,
-      "priceBefore": 30.0,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41D21JWEhML._SL500_.jpg",
-      "url": "https://s.pirat.deals/209d796bd202c18e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:27:54+02:00"
-    },
-    {
-      "id": 314108,
-      "name": "Geox Junior Boy J FLEXYPER PLUS BOY ANKLE BOOTS MILITARY/ORANGE 39_EU",
-      "category": "mode",
-      "price": 46.95,
-      "priceBefore": 89.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ezRhFz4UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/092c2aee9aed25ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:26:49+02:00"
-    },
-    {
-      "id": 249959,
-      "name": "Samsung Galaxy S10 FE+ AI-Tablet, Android Tablet, 128 GB Speicher, 8 GB RAM, 33,28 cm/13,1\" Display, Inkl. S Pen, Wi-Fi, Lange Akkulaufzeit, Silver, 36 Monate H",
-      "category": "elektronik",
-      "price": 585.99,
-      "priceBefore": 799.0,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41pm7pXtNLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b438a3a15b9f8b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:26:29+02:00"
-    },
-    {
-      "id": 255395,
-      "name": "GRUNDIG KVA 6230 Kaffeevollautomat, 5 Spezialitäten, 19 Bar | 13-stufiges Edelstahl-Kegelmahlwerk · Milchschaumdüse · Doppel-Auslauf · Tassenwärmer · Self-Clean",
-      "category": "haushalt",
-      "price": 259.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/413wMk7JCsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b72679de175363d3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:26:29+02:00"
     }
   ]
 }
