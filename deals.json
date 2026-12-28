@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T17:51:00.119776+00:00",
+  "updated_at": "2026-12-28T17:52:35.992847+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315033,
+      "name": "MAGCOMSEN Winter Pullover für Herren Sweatshirts Fleece Baumwolle Sweater | Sportlich&Lässig,Weiches Fleece-Futter, Thermo Crewneck Langarmshirt,Longsleeve Outd",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 41.98,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31eL+0iOZ4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/33e8f3d1a82cdde0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:51:09+02:00"
+    },
+    {
+      "id": 315032,
+      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:51:04+02:00"
+    },
     {
       "id": 312387,
       "name": "NICI Kuscheltier Hase 20cm - braun - 62676 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Gesche",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/c458258b888363e8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:41:29+02:00"
-    },
-    {
-      "id": 314781,
-      "name": "VINATO Bento Box 1700 ml, Lunchbox Salat To Go Box Mit Fächern | Brotdose für Salat und Meal Prep mit Besteck, Mikrowellen- & Kühlschrankgeeignet",
-      "category": "haushalt",
-      "price": 11.28,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41szSvpsNfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c69c782afaeb0d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:41:09+02:00"
-    },
-    {
-      "id": 296413,
-      "name": "Twinzee - Brotdose Edelstahl, Lunchbox Erwachsene, brotdosen, Groß 1400 ml | Brotdose mit Fächern Erwachsene・Jausenbox・Stainless Steel Lunch Box・Edelstahldosen ",
-      "category": "haushalt",
-      "price": 16.14,
-      "priceBefore": 25.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51wd19T5E-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/195fb2eb522e390e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:40:39+02:00"
     }
   ]
 }
