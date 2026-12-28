@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:00:57.691178+00:00",
+  "updated_at": "2026-12-28T02:02:24.470198+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313003,
+      "name": "LEONE 1947, Ambassador AC952 Rucksack für Erwachsene, Unisex, Grün, Einheitsgröße",
+      "category": "sonstiges",
+      "price": 27.0,
+      "priceBefore": 34.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/31IHjqkvESL._SL500_.jpg",
+      "url": "https://s.pirat.deals/115b63825c7de4e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:01:39+02:00"
+    },
     {
       "id": 26,
       "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/edc65b1634a9976f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:22:24+02:00"
-    },
-    {
-      "id": 312883,
-      "name": "Superfit Mädchen Kicks ROSA/Silber 5510",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 69.95,
-      "discount": 74,
-      "image": "https://m.media-amazon.com/images/I/21ee-6HI7-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2041e8c98902898?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:21:19+02:00"
     }
   ]
 }
