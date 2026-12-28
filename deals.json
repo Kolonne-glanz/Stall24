@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T18:18:29.845823+00:00",
+  "updated_at": "2026-12-28T18:21:01.517260+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315088,
+      "name": "Levi's Men's Graphic Crewneck Regular Fit Tee T-Shirt",
+      "category": "mode",
+      "price": 11.0,
+      "priceBefore": 17.47,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/316Vkj302SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9f15cef2952d6da?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:21:04+02:00"
+    },
+    {
+      "id": 303645,
+      "name": "Creality CR-PETG 3D-Druckfilament 1,75 mm, Ausgezeichnete Zähigkeit, Hohe Präzision, Geruchlos, Ungiftig, Feuchtigkeitsbeständig, 1 kg (2,2 lbs), Glänzendes PET",
+      "category": "elektronik",
+      "price": 13.11,
+      "priceBefore": 18.99,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NLefW9DaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6aefdff5285e29de?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:21:04+02:00"
+    },
+    {
+      "id": 299008,
+      "name": "Asmodee, Azul – Der Sommerpavillon, Grundspiel, Familienspiel, Deutsch | Eigenständiges strategisches Legespiel mit kunstvollen Mosaiken für 2-4 Spieler, 30-45 ",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/519uJQ78-yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c49f3e8281b0a4d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:21:04+02:00"
+    },
+    {
+      "id": 315086,
+      "name": "N!CK'S Protein Wafer Riegel Orange Schokolade, 9x40g | 25% Eiweiß, 203 Kalorien, Low Carb, Ohne Zuckerzusatz, Glutenfrei",
+      "category": "lebensmittel",
+      "price": 14.45,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/512Mz2USirL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d04cfba242dd3750?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:20:19+02:00"
+    },
     {
       "id": 315085,
       "name": "Indicode Herren INMassum Rundhals-Strickpullover Stone, L | Klassischer Feinstrickpullover aus weichem Baumwollmix, Herrenpullover, Freizeitpullover, Pullover f",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/086a0cbe9381dfc1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:10:04+02:00"
-    },
-    {
-      "id": 311484,
-      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 139.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:09:54+02:00"
-    },
-    {
-      "id": 314833,
-      "name": "SÄNGER Tassen Set mit Untertasse Bilgola Black Rim 12 tlg, Kaffeetassen | 6 Personen, Porzellan Kaffeeservice Kaffeetasse mit Untertasse, mit Schwarzen Akzenten",
-      "category": "haushalt",
-      "price": 29.73,
-      "priceBefore": 39.99,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41QjN8GN8wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdff63f069ab0f3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:07:24+02:00"
-    },
-    {
-      "id": 299732,
-      "name": "Votoko Adventskalender zum Befüllen 2026, 24 Weihnachtskalender Stoffsäckchen Selberfüllen 2 Größ, DIY Adventssäckchen Stoff Beutel mit Holzzahlen, Weihnachten ",
-      "category": "haushalt",
-      "price": 2.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51+wGpLYfhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/29487d40559d7447?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:06:49+02:00"
-    },
-    {
-      "id": 260306,
-      "name": "Only & Sons ONSWEFT REG. M. Blue 6755 DNM Jeans NOOS | Normal geschnitten fit, Casual, Bei max. 40 grad waschen",
-      "category": "mode",
-      "price": 23.98,
-      "priceBefore": 39.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31L06bAZ5xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cbd8f2dfc1fe867?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:06:09+02:00"
     }
   ]
 }
