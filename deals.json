@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T23:36:25.683762+00:00",
+  "updated_at": "2026-12-28T23:38:39.912641+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315511,
+      "name": "ATHLON TOOLS 4x 2L Frischhaltedosen-Set in Gastro-Qualität Auslaufsicher | 100% luftdicht -40 bis +100 Grad - für alle Lebensmittel - BPA-frei - Vorratsdosen fü",
+      "category": "haushalt",
+      "price": 19.95,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LIR227iPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/584bb0e802f6252d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:36:59+02:00"
+    },
     {
       "id": 313362,
       "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/49277277176adae2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:02:19+02:00"
-    },
-    {
-      "id": 178565,
-      "name": "Kinderkraft XPEDITION2 Kindersitz I-SIZE 40-150cm, 360° drehbar, Grau",
-      "category": "baby",
-      "price": 107.5,
-      "priceBefore": 159.0,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hv9ZhdRXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30e14c3caa3923a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:01:44+02:00"
     }
   ]
 }
