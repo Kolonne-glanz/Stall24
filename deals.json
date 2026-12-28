@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T10:32:44.878478+00:00",
+  "updated_at": "2026-12-28T10:34:24.375456+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 302666,
+      "name": "Ring Intercom Audio und Fire TV Stick 4K Plus",
+      "category": "elektronik",
+      "price": 56.99,
+      "priceBefore": 164.98,
+      "discount": 65,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MItl4DB2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/16b026b6f5db9372?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:33:49+02:00"
+    },
     {
       "id": 185882,
       "name": "AIYAPLAY Sandkasten mit Sitzbank für 4 Kinder 3-7 Jahre 133 x 108 cm Blau | Sandkiste aus Holz, Sandbox, Bodenschutzfolie",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/d3ba3ab8d4664e66?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:14:44+02:00"
-    },
-    {
-      "id": 5906,
-      "name": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with A",
-      "category": "elektronik",
-      "price": 391.97,
-      "priceBefore": 999.0,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e3e4efec5b85f09?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:14:19+02:00"
     }
   ]
 }
