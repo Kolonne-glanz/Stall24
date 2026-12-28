@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T10:02:23.221205+00:00",
+  "updated_at": "2026-12-28T10:04:22.695219+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 245,
+  "count": 248,
   "deals": [
+    {
+      "id": 133981,
+      "name": "WELEDA Bio Happiness XXL Duschgel vegan - Naturkosmetik Aroma Shower Dusche für Frauen & Männer mit Grapefruit, Mandarine & Limette Duft - Natürliche Hautpflege",
+      "category": "drogerie",
+      "price": 9.92,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41Qno-HFtNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89830174b3efeaa1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:03:49+02:00"
+    },
+    {
+      "id": 307314,
+      "name": "Calvin Klein Damen Sweatshirt Badge Logo Cropped, Schwarz (Black), XXS",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 51.2,
+      "discount": 69,
+      "image": "https://m.media-amazon.com/images/I/41pypAbp9-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa7b52c89c536133?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:03:19+02:00"
+    },
+    {
+      "id": 313840,
+      "name": "Nike NSW Air Hose Alligator/Medium Olive/Medium XL",
+      "category": "sonstiges",
+      "price": 22.72,
+      "priceBefore": 48.85,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41MFyxdstwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/640260fd59937e3f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:03:04+02:00"
+    },
     {
       "id": 313839,
       "name": "Brütting Damen Circle Walkingschuhe, Braun Bordeaux Schwarz, 36 EU",
