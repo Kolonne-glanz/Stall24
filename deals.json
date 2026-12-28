@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T21:50:42.356496+00:00",
+  "updated_at": "2026-12-28T21:52:39.998233+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315404,
+      "name": "Superfit Jungen BUBBLE Grau 2060",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 29.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31GV6CdWzHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3dca8066ac8eb7ac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:51:54+02:00"
+    },
+    {
+      "id": 290669,
+      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
+      "category": "elektronik",
+      "price": 197.99,
+      "priceBefore": 699.99,
+      "discount": 72,
+      "coupon": "M66SVEAT",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:51:09+02:00"
+    },
+    {
+      "id": 315403,
+      "name": "Calvin Klein Damen Push-Up BH Plunge mit Bügel, Grau (Grey Heather), 65E",
+      "category": "mode",
+      "price": 19.45,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31bvJCpaJ+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffa794b9e39a7386?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:51:09+02:00"
+    },
     {
       "id": 158197,
       "name": "AXEVMEN Thermo Winterhandschuhe Herren Damen,Touchscreen | wasserdichte Warme Fahrradhandschuhe, Plüschfutter, Winddicht & rutschfest für SKI, Outdoor, Laufen W",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/c47cda503981ace3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:51:49+02:00"
-    },
-    {
-      "id": 186381,
-      "name": "GDOR 1100W Pürierstab, 3 In 1 Stabmixer Edelstahl, Stufenlos Geschwindigkeitseinstellung Hand Blender Mit 2 Schneebesen",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419oExzoStL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14cec96b72f550da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:51:04+02:00"
-    },
-    {
-      "id": 315148,
-      "name": "Arcona Matratzenschoner 90x200 cm wasserdicht, Spannbettlaken, Grau | Oeko-TEX Zertifiziert | Nässeschutz bei Inkontinenz | Weich gebürstet | Direkt als Bettlak",
-      "category": "haushalt",
-      "price": 12.74,
-      "priceBefore": 14.99,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BLrHYlcpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f3f4b63ea0b0e12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:51:04+02:00"
-    },
-    {
-      "id": 314207,
-      "name": "Silvester Deko 2027 Set, 12 Lampenschirme, 20 Servietten, ca. 500 Konfetti | Silvester Tischdeko 2027 aus Papier, Schwarz Gold Silber, Tischlichter Ø 8,5×10 cm,",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Y2SYd6JAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dbcceba56d6058b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:50:54+02:00"
     }
   ]
 }
