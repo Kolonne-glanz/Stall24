@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T12:46:25.104093+00:00",
+  "updated_at": "2026-12-28T12:48:24.846320+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 157846,
+      "name": "Lepro Stirnlampe LED Wiederaufladbar, USB C Kopflampe mit 5 Modi & Rotlicht | IPX4 Wasserdichte Mini Stirnlampe für Kinder, Leicht Stirnlampen Ideal für Joggen ",
+      "category": "sonstiges",
+      "price": 9.83,
+      "priceBefore": 16.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31J7T5G5IjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd3ea5734ce6ef5f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:48:04+02:00"
+    },
+    {
+      "id": 5830,
+      "name": "Ninja SLUSHi Maschine für Slush, Eis-Cocktails, Frappé, 1,9 L, Stone Gold | Milchshakes & gefrorener Saft, ohne Eis oder Vorbereitungsaufwand, WhisperChill-Tech",
+      "category": "haushalt",
+      "price": 229.99,
+      "priceBefore": 349.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pZG23gjCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ff2d6ae7d3539bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:48:04+02:00"
+    },
+    {
+      "id": 301851,
+      "name": "Calvin Klein Damen Jeans Hose High Rise Skinny Fit, Blau (Denim Medium), 25W/30L",
+      "category": "mode",
+      "price": 25.6,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315T8zbSmAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dfcc606fe003066c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:46:34+02:00"
+    },
     {
       "id": 10458,
       "name": "VEHHE Duschkopf Wassersparend, 7 Strahlarten Duschkopf Regendusche mit Stopptaste, Einhand-Einstellung und Anti-Stau-Silikondüse, Gross Duschbrause Druckerhöhen",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d38e7d7973f9183d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:07:39+02:00"
-    },
-    {
-      "id": 310002,
-      "name": "OTraki Duschvorhang 120x200cm, Duschvorhang Durchsichtig Antischimmel Waschbar Eva Badewannenvorhang für Badezimmer Familie mit 8 Ringen",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 14.68,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41QlgF9bvlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a578a45148f07478?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:07:34+02:00"
-    },
-    {
-      "id": 314067,
-      "name": "Peach elektrischer Anspitzer - Blau - Spitzer für dicke und dünne Stifte | Spitzmaschine, Bleistiftspitzer elektrisch für Kinder, mit Ersatzklingen, Pencil Shar",
-      "category": "haushalt",
-      "price": 11.68,
-      "priceBefore": 17.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31OxfpFYotL._SL500_.jpg",
-      "url": "https://s.pirat.deals/555dfa4bbc095cae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:06:54+02:00"
-    },
-    {
-      "id": 153799,
-      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
-      "category": "lebensmittel",
-      "price": 16.54,
-      "priceBefore": 39.96,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:06:04+02:00"
     }
   ]
 }
