@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:02:24.268925+00:00",
+  "updated_at": "2026-12-28T06:04:24.210921+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 138563,
+      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
+      "category": "lebensmittel",
+      "price": 11.69,
+      "priceBefore": 20.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:03:49+02:00"
+    },
     {
       "id": 165985,
       "name": "adidas Unisex Tiro Backpack, Black/White, One Size",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/4e7787c13f6c09df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:03:34+02:00"
-    },
-    {
-      "id": 300019,
-      "name": "ASUS ROG Strix 1000W Platinum Gaming Netzteil (Vollmodulares ATX Netzteil, GPU-First, 80 Plus Platin, Cybenetics Platinum Zertifizierung, GaN-MOSFET, ATX 3.1, P",
-      "category": "elektronik",
-      "price": 159.36,
-      "priceBefore": 249.9,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41RBnlYLu6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/30c679936a5ae086?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:03:04+02:00"
     }
   ]
 }
