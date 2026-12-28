@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T08:22:22.480033+00:00",
+  "updated_at": "2026-12-28T08:24:24.213883+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313524,
+      "name": "NEXT Jungen Sneaker mit 1 Riemen und elastischen Schnürsenkeln | Schwarz, 25.5, Standard Passform (F), für die Schule, Schnürung, Flacher Absatz, Sohle aus Synt",
+      "category": "mode",
+      "price": 9.0,
+      "priceBefore": 29.99,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/31tzu+0gNbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1362f5cf8d3cce22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:24:09+02:00"
+    },
+    {
+      "id": 299453,
+      "name": "Calvin Klein Herren Umhängetasche Bold Camera Bag Elegant, Blau (Blue Nights), Einheitsgröße",
+      "category": "mode",
+      "price": 34.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31ldyUO8NwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10fd81271cc9a514?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:24:09+02:00"
+    },
+    {
+      "id": 313042,
+      "name": "Bodum Canteen Gläser-Set (Doppelwandig, 0,1 liters) transparent, 6 Stück (1er Pack)",
+      "category": "haushalt",
+      "price": 16.07,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41jdz8rfQdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11c9fc822e0a13fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:24:04+02:00"
+    },
+    {
+      "id": 127446,
+      "name": "Braun NEVO Rasierer Herren Elektrisch, NEVO17005C, Silber | Elektrorasierer mit AeroTouch-Technologie für Eine Sanfte Rasur Ohne Kompromisse, Inkl. Pflegesystem",
+      "category": "drogerie",
+      "price": 489.99,
+      "priceBefore": 869.99,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/51KvgaMfhSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2216a0e3f028d634?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:23:34+02:00"
+    },
+    {
+      "id": 298700,
+      "name": "Bandai One Piece Card Game Booster Pack, God Rule OP-18 (Box), 24 Packs",
+      "category": "spielzeug",
+      "price": 109.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/415qj0+26+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f625084448f9b76?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:22:54+02:00"
+    },
     {
       "id": 3414,
       "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/25d42996838bb4df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:38:19+02:00"
-    },
-    {
-      "id": 313404,
-      "name": "camel active Herren Softshell Jacke mit Kapuze | wasserabweisende Softshelljacke mit abnehmbarer Kapuze und verstellbaren Bündchen im Regular Fit",
-      "category": "mode",
-      "price": 82.36,
-      "priceBefore": 215.95,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/31Lpbag0wML._SL500_.jpg",
-      "url": "https://s.pirat.deals/65e5a9d72e57f840?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:37:59+02:00"
-    },
-    {
-      "id": 313403,
-      "name": "BOSS SW_Hoodie 10280170 01",
-      "category": "mode",
-      "price": 37.87,
-      "priceBefore": 139.95,
-      "discount": 73,
-      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c7804cfaabff687?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:37:49+02:00"
-    },
-    {
-      "id": 77734,
-      "name": "adidas Unisex F50 Messi League FG/MG Fußballschuh",
-      "category": "mode",
-      "price": 22.97,
-      "priceBefore": 100.0,
-      "discount": 77,
-      "image": "https://m.media-amazon.com/images/I/31u5QZSxYTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d7002850ca8fe4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:37:39+02:00"
-    },
-    {
-      "id": 198906,
-      "name": "adidas Herren Trunk (5 Pack) - Active Flex Cotton - Boxershorts | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 54.95,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/31ZK74FGzFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12115b641b83d3a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:37:39+02:00"
-    },
-    {
-      "id": 308114,
-      "name": "2027 Neueste Tablet Kinder 9-Zoll Android 16, Tablet Kinder ab 3-14 Jahre, 32GB+TF 2TB, WiFi 6, BT 5.0, 5000mAh Akku, 1340x800 pixels, Widevine L1, Kindersicher",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 169.99,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/51BbUk4iFHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75a336c5ef4f7372?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:37:34+02:00"
     }
   ]
 }
