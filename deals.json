@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:24:22.254213+00:00",
+  "updated_at": "2026-12-28T02:26:21.584149+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 310138,
+      "name": "Calvin Klein Herren Crossbody Bag Tasche Bold Sling mit Reißverschluss, Schwarz (Black), Einheitsgröße",
+      "category": "mode",
+      "price": 33.0,
+      "priceBefore": 79.9,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/31g940-AimL._SL500_.jpg",
+      "url": "https://s.pirat.deals/459bf224b2793d3f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:25:34+02:00"
+    },
     {
       "id": 313026,
       "name": "Rieker F3614-25",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/f851a2b6cac8e751?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:37:34+02:00"
-    },
-    {
-      "id": 93,
-      "name": "Viwares Vorratsdosen mit Deckel Luftdicht, 12er Vorratsbehälter Set | BPA-Frei, Vorratsdose zur Müsli Mehl Aufbewahrung Küche, Frischhaltedosen für Lebensmittel",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.9,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/511vjZh2l7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:36:49+02:00"
     }
   ]
 }
