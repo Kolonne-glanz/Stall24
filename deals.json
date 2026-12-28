@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T14:30:54.043386+00:00",
+  "updated_at": "2026-12-28T14:32:31.609945+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 28488,
+      "name": "ültje Ofen Erdnüsse gesalzen, 180 g",
+      "category": "lebensmittel",
+      "price": 1.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41btEdgDOYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/152b00d594f891d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:32:19+02:00"
+    },
+    {
+      "id": 314606,
+      "name": "THE SET Mädchen T-Shirts aus gerippte Jersey, 5er-Pack Pink/Purple/Chocolate Brown 98",
+      "category": "mode",
+      "price": 14.0,
+      "priceBefore": 28.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Qt6Ml3l8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cbf15363d64e8361?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:32:09+02:00"
+    },
+    {
+      "id": 137546,
+      "name": "Sterntaler Jungen Baby sko Stiefel, Grau(Anthrazit Melange), 19/20 EU",
+      "category": "mode",
+      "price": 15.75,
+      "priceBefore": 29.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41tObzumE3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1a3e6587522455a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:31:44+02:00"
+    },
     {
       "id": 234062,
       "name": "Cuptacc Damen T Shirt Rundhals Kurzarm Slim Fit Sommer T-Shirt Weiß XS | Modal,Short Sleeve,Enganliegend,Round Neck,Basic,Feine Ribbed,Dehnbar,Herbst,Lässig,Lei",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/606b6020312c5bdc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T13:59:19+02:00"
-    },
-    {
-      "id": 314349,
-      "name": "Reebok Court CLEAN",
-      "category": "mode",
-      "price": 27.0,
-      "priceBefore": 50.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21qXh-LP3wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa30a2bf82f4f40f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:58:09+02:00"
-    },
-    {
-      "id": 205549,
-      "name": "Shadowhawk Starke 8+1 Taschenlampe LED Aufladbar 1000000 LM Mit COB - 1600M | Spot/Flutlicht, LCD-Prozentanzeige Doppelschalter taktische taschenlampe, Extrem H",
-      "category": "haushalt",
-      "price": 31.97,
-      "priceBefore": 47.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51AFfk38fKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7425b7a782cd2ae3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:58:09+02:00"
-    },
-    {
-      "id": 314347,
-      "name": "Puma Herren ESS No. 1 Logo Crew TR Crew-Sweatshirts, Medium Gray Heather,",
-      "category": "sonstiges",
-      "price": 15.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31aKFdlLUqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f304074b6a6a2f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:58:04+02:00"
     }
   ]
 }
