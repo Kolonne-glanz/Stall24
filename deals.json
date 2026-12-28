@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T15:24:25.045017+00:00",
+  "updated_at": "2026-12-28T15:26:26.127405+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293237,
+      "name": "UPXNBOR Smart Steckdose, 16A Smart Home WLAN Steckdose mit Strommessung, Alexa Steckdose Funktioniert mit Alexa, Google Home, Timer & APP Fernzugriff, Kein Hub ",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 18.99,
+      "discount": 21,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31K7okp-b0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/15c1ee8f99fccab8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:25:44+02:00"
+    },
+    {
+      "id": 214402,
+      "name": "Mister Tee Herren Kapuzenpullover Pray Hoody, Black, M, MT275-00007-0046",
+      "category": "mode",
+      "price": 11.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31py97uIFdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1828b59f7e7bb5a8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:24:59+02:00"
+    },
+    {
+      "id": 312499,
+      "name": "KIKO Milano Twist 'N Twinkle Holiday Secret Santa Make Up Gift Set, Make-up-Geschenkset: Mini-Mascara, Wimperntusche, Wimperntusche mit Maxi-Volumen-Effekt und ",
+      "category": "drogerie",
+      "price": 8.5,
+      "priceBefore": 16.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31+BP7B8SNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e68b7fb39fe8ad8f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:24:49+02:00"
+    },
+    {
+      "id": 303787,
+      "name": "Thermaltake Dockpower FI 850W ATX 3.1 PCIe 5.1 PC Netzteil | Cybenetics Platinum & 80 Plus Gold | Vollmodular | 12V-2x6 Stecker | Main- & Docking-Modul | Leiser",
+      "category": "elektronik",
+      "price": 103.76,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GsLPgTtGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dad3292c8358c3aa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:24:49+02:00"
+    },
     {
       "id": 269253,
       "name": "Heimfleiss® Bürostuhl Ergonomisch mit Kopfstütze | Schreibtischstuhl | Office Chair Individuell einstellbar & bis 150 kg belastbar | PC Drehstuhl mit Rollen für",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/96782f251a42217a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:56:09+02:00"
-    },
-    {
-      "id": 314496,
-      "name": "ARGB DDR-Speicher-RAM-Kühler, Computerspeicher-RAM-Kühler, PWM-Temperaturregelung, Doppellüfter für DDR DDR2 DDR3 DDR4 DDR5 (BLACK)",
-      "category": "elektronik",
-      "price": 8.0,
-      "priceBefore": 40.74,
-      "discount": 80,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31GoCrb1k1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/98ae1c245e8053b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:55:39+02:00"
-    },
-    {
-      "id": 314493,
-      "name": "Rolife Puppenhaus Weihnachten Süßigkeitenstand, DIY Miniatur Haus Bausatz | Anfängerfreundlich, 2 Stunden, Mini Holz Puppenhaus mit LED, Weihnachtliche Wohndeko",
-      "category": "spielzeug",
-      "price": 19.99,
-      "priceBefore": 31.96,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/513XBT54pPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e13bd74e680b3d8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:55:24+02:00"
-    },
-    {
-      "id": 201479,
-      "name": "SASMO® Fahrradrucksack klein 6L (Schwarz) - Thermofach & Helmnetz | MTB Rucksack & Skirucksack - Ultraleicht 350g | Fahrrad Rucksack wasserdicht - inkl. Regensc",
-      "category": "auto",
-      "price": 24.6,
-      "priceBefore": 37.9,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Q4Td68pML._SL500_.jpg",
-      "url": "https://s.pirat.deals/63504d09d1aa96cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:54:59+02:00"
-    },
-    {
-      "id": 23275,
-      "name": "PUMA Unisex Anzarun Lite Sneaker, White-White, 39 EU | Leicht und atmungsaktiv, gepolsterte Zwischensohle aus EVA für mühelose Bewegung den ganzen Tag",
-      "category": "mode",
-      "price": 29.95,
-      "priceBefore": 59.95,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31d3Q95yDkS._SL500_.jpg",
-      "url": "https://s.pirat.deals/5365c07d40a76ad9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:54:54+02:00"
     }
   ]
 }
