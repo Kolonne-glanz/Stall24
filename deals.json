@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T19:08:26.145077+00:00",
+  "updated_at": "2026-12-28T19:10:42.041045+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315180,
+      "name": "Turandoss 3Pcs Layered Halskette für Damen Vergoldete Kette Verstellbar | Layering kette Mit Anhänger,Personalisiert Kette Schmuck Wunderschöne Halskette als Ne",
+      "category": "mode",
+      "price": 4.99,
+      "priceBefore": 15.99,
+      "discount": 69,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FaCz-OglL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48bcf15e0ac6d090?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:09:14+02:00"
+    },
+    {
+      "id": 78331,
+      "name": "LEGO Creator 3in1 Magisches Einhorn 31140 | Spielzeug ab 7 Jahren, Mädchen & Jungen, Modellbau mit 3 umbaubaren Tierfiguren: Seepferdchen oder Pfau, Geschenk, 1",
+      "category": "spielzeug",
+      "price": 6.44,
+      "priceBefore": 9.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iP3DxXmEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/016ad44718720f06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:09:09+02:00"
+    },
+    {
+      "id": 268171,
+      "name": "Hama USB Hub 4 Ports, High-Speed, 4X USB-A, Multiport Adapter, 4in1 | USB Datenübertragung, weiß, für Büro, Homeoffice und unterwegs, für Maus, USB-Stick, USB-D",
+      "category": "elektronik",
+      "price": 6.94,
+      "priceBefore": 11.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BQVEdbn8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb6d4d22c35c8b1c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:08:29+02:00"
+    },
     {
       "id": 81923,
       "name": "G3 Ferrari G10006 Pizza Äußern Vergnügen, Ofen Pizza, 33.5 x 20 x 35 (L x H x P) cm, 1200 W, 400°C, Rot",
@@ -478,20 +520,6 @@
       "url": "https://s.pirat.deals/82fe2c4c6a566c9e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:50:24+02:00"
-    },
-    {
-      "id": 315143,
-      "name": "Turandoss 3Pcs Layered Halskette für Damen Vergoldete Kette Verstellbar | Layering kette Mit Anhänger,Personalisiert Kette Schmuck Geburtstagsgeschenk Neujahrsg",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 15.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21HL+c4stHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89a07a1f184115fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:50:14+02:00"
     },
     {
       "id": 210143,
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/723b7f04d629b088?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:01:24+02:00"
-    },
-    {
-      "id": 314925,
-      "name": "FINGERINSPIRE 9 Stück Schablone Mit Floralem Blattmuster Und Pinsel 15x15cm 9 verschiedene Runde Rahmenschablonen Mit Floralem Blattmuster Kunststoffvorlage Zum",
-      "category": "haushalt",
-      "price": 5.69,
-      "priceBefore": 6.49,
-      "discount": 12,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51-7Mnmfy8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2cb81cd15eff84a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:00:59+02:00"
-    },
-    {
-      "id": 6182,
-      "name": "SONGMICS Pfandflaschen-Sammelbehälter, 95 L, Flaschensammler Leergut | Recycling-Behälter, mit Loch, Deckel, Innensack mit Griffen, Küche, tintenschwarz-naturbe",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 23.99,
-      "discount": 17,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417hVqORBuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40e2be5229602733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:00:54+02:00"
     }
   ]
 }
