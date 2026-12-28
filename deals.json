@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T05:14:30.393748+00:00",
+  "updated_at": "2026-12-28T05:16:40.160933+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 16508,
+      "name": "Listerine Cool Mint Mild Mundspülung Alkoholfrei, 12 x 80 ml | Antibakterielles Mundwasser mit ätherischen Ölen, milder Minzgeschmack, ohne Alkohol, Ergänzung z",
+      "category": "drogerie",
+      "price": 8.8,
+      "priceBefore": 13.99,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41RgyVy5V5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/84f8c5eda967c3bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:16:34+02:00"
+    },
+    {
+      "id": 312819,
+      "name": "BOSS Paddy Structure 10280616 01",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 99.95,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/11-gkSxKW8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/86d8ed669cbe5973?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:14:59+02:00"
+    },
     {
       "id": 313150,
       "name": "Skechers Herren Delson 3.0 Sr Oteron Turnschuhe, Black Textile/Synthetic, 42.5 EU",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/1e36fedaaf181a61?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:33:59+02:00"
-    },
-    {
-      "id": 313031,
-      "name": "ALPINA XIMO Flash Kinderfahrradhelm, Retro, 47-51 cm | individuelle Größenanpassung - optimale Belüftung - reflektierende Elemente - besonders leicht",
-      "category": "sonstiges",
-      "price": 29.99,
-      "priceBefore": 49.95,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51G98zF34mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/191fc91e76d8b05e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:33:54+02:00"
-    },
-    {
-      "id": 313030,
-      "name": "Viking Unisex Kinder Ultra Warm Black Grey 22 EU | Ultra leicht, ultra warm: Winterstiefel mit Wollmischfutter bis –20 °C und griffiger PU-Sohle für sicheren Ha",
-      "category": "mode",
-      "price": 34.0,
-      "priceBefore": 65.0,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/31zX3uuP3jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e10526752f5dc4f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:33:29+02:00"
     }
   ]
 }
