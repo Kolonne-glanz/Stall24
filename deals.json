@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T21:44:25.039728+00:00",
+  "updated_at": "2026-12-28T21:46:37.273969+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315395,
+      "name": "MELAYR Deckenlampe, 21W LED Deckenleuchte 3 Lichtfarben 3000K/4500K/6500K | Modern Design Lampe Decke mit Memory-Funktion 1650 lm, CRI ≥80, für Schlafzimmer Woh",
+      "category": "haushalt",
+      "price": 25.98,
+      "priceBefore": 39.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41R2ik4QmML._SL500_.jpg",
+      "url": "https://s.pirat.deals/f66a3c2ebc4665f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:45:09+02:00"
+    },
     {
       "id": 292430,
       "name": "UWANT Polsterreiniger Gerät mit Dampf, nasssauger,Teppichreiniger, 18 kPa | 3 Modi: Kaltwasser, Heißwasser, Dampf, 2,4-L-Tank, Leiser Betrieb, Teppich- und Pols",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/78c36a975f685dbf?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:46:04+02:00"
-    },
-    {
-      "id": 315138,
-      "name": "Ficerd 3er-Pack Damen-Shirts mit Stehkragen, Kurzarm-Rollkragenoberteile, Schmal Geschnitten, Lässige Sommer-Basic-Shirts(Nebelblau, Rosa, Graugrün,M)",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 36.99,
-      "discount": 73,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qbbWxp3dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09af54f745cf0b4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:45:34+02:00"
     }
   ]
 }
