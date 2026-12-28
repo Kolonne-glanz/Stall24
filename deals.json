@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:20:42.924649+00:00",
+  "updated_at": "2026-12-28T06:22:23.585067+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 9560,
+      "name": "JACK & JONES JACBASIC Trunks 7 Pack NOOS | Baumwolle | Slim fit | unifarben | elastisch | Pull-on | Casual-Style | ideal für Basic",
+      "category": "mode",
+      "price": 21.99,
+      "priceBefore": 49.99,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/31HEcxBJELL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2e6a19b36464da6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:21:49+02:00"
+    },
+    {
+      "id": 313245,
+      "name": "The Drop Damen Gestuftes Minikleid mit Rüschenausschnitt von @caralynmirand, Olivgrün, S",
+      "category": "mode",
+      "price": 5.32,
+      "priceBefore": 12.35,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/31oMxWexMlS._SL500_.jpg",
+      "url": "https://s.pirat.deals/a82a26ebf817f2d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:21:09+02:00"
+    },
+    {
+      "id": 313244,
+      "name": "PONY DANCE Stores Gardinen mit Ösen Vorhang 200cm Lang Weiß Transparent | H200 x B140 cm,2er Set,Vorhang Durchsichtig für Wohnzimmer,Sheer Curtains Living Room,",
+      "category": "haushalt",
+      "price": 22.06,
+      "priceBefore": 27.95,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/41xqZ6bUnZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0de3984666d29b9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:21:04+02:00"
+    },
     {
       "id": 10368,
       "name": "DJI ROMO P Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Transparentes Design von Roboter und Ladestation, 25.000 Pa Saugkraft, Hinderniserkennung auf Dr",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/07941ab1db9ff0ce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:52:09+02:00"
-    },
-    {
-      "id": 313126,
-      "name": "AOXONEL Damen Bifold Leather Wallet RFID blockiert Damen Armband mit kartenhalter-id Fenster geldbörse Small (Rosa3)",
-      "category": "sonstiges",
-      "price": 13.0,
-      "priceBefore": 18.99,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/41BsLKphs9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed70c152fbe6059e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:51:59+02:00"
-    },
-    {
-      "id": 313125,
-      "name": "Orzbow Tragecover Babytrage Winter, Schwarz | Universal Regenschutz Babytrage mit Abnehmbares Oberteil, Wintercover Babytrage mit Korallenvlies-Futter, Vorderta",
-      "category": "baby",
-      "price": 39.98,
-      "priceBefore": 53.41,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41RkDXDg-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8af9b45ddc7b68c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:50:19+02:00"
-    },
-    {
-      "id": 216492,
-      "name": "Xiaomi TV F Pro 32 2026, 32 Zoll (81 cm), QLED, Smart TV, Fire OS14 | Dolby Audio™,Triple Tuner DVB-C/S/S2/T/T2, Dolby Audio™, Virtual:X, HD, Sprachsteuerung mi",
-      "category": "elektronik",
-      "price": 132.82,
-      "priceBefore": 179.0,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/41mJcC8TgdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b004bf0ff0d5dac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:49:59+02:00"
     }
   ]
 }
