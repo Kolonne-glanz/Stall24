@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T23:10:41.404151+00:00",
+  "updated_at": "2026-12-28T23:12:26.011510+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315475,
+      "name": "Blink Batterie-Videotürklingel 2K+ (neueste Gen.), nur Zusatzgerät | Smarte Videotürklingel, Kopf-bis-Fuß-Ansicht, Zwei-Wege-Audio, Nachtsicht, Bewegungserkennu",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 69.99,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21Jf36fZS7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/83129bc1cdcdc03b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:11:29+02:00"
+    },
+    {
+      "id": 271441,
+      "name": "HORISUN Damen-Push-up-BH mit V-Ausschnitt, ohne Bügel und mit sanftem Halt | BH mit vorne verstellbaren Trägern, nahtlos und gepolstert – ideal als T-Shirt-BH f",
+      "category": "mode",
+      "price": 36.99,
+      "priceBefore": 45.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Ix4ezRjFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3b3868a7161838f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:10:54+02:00"
+    },
     {
       "id": 315473,
       "name": "Erima Herren Racing 2.0 Kurze Lauftight (8292313), schwarz, 3XL",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/670bbbc453b6c50c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:36:59+02:00"
-    },
-    {
-      "id": 315222,
-      "name": "Belts",
-      "category": "mode",
-      "price": 17.6,
-      "priceBefore": 59.9,
-      "discount": 71,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21qXHGGtAtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eedd62badb1faead?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:36:19+02:00"
-    },
-    {
-      "id": 315221,
-      "name": "Calvin Klein Damen Gürtel Round Buckle 3,0 cm mit Monogramm-Schnalle, Braun (Argan Oil/Antique Light Gold), 105 cm",
-      "category": "mode",
-      "price": 17.16,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31qLgpWiaPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f3a9e48d70fac56e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:36:04+02:00"
     }
   ]
 }
