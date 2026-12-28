@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T14:50:38.717843+00:00",
+  "updated_at": "2026-12-28T14:52:33.083150+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 167804,
+      "name": "Milka Choco Wafer, 150 g (14er-Pack) | Waffelkeks mit feiner Kakaocrème-Füllung, umhüllt von Alpenmilch-Schokolade",
+      "category": "lebensmittel",
+      "price": 26.46,
+      "priceBefore": 41.86,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41QFNDffjgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/69f5399c76ef585a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:52:04+02:00"
+    },
+    {
+      "id": 311153,
+      "name": "Skechers Damen Go Walk Glide-Step 2.0 Maria Slip-InTurnschuhe, Natural, 38 EU",
+      "category": "mode",
+      "price": 46.96,
+      "priceBefore": 109.95,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31zvLvDXazL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f3f6da176aaacf2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:51:04+02:00"
+    },
     {
       "id": 314649,
       "name": "Weihnachtsteppich 3D Rutschfest Weihnachtsdruck Teppich Wohnzimmer Boden Küche Badezimmer Teppich Weihnachtsmann & Reh Weihnachtsbaum Schneemann",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/8f8b047ca9050096?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:22:34+02:00"
-    },
-    {
-      "id": 544,
-      "name": "Blink Mini 2K+, Innenkamera mit Netzstecker | Smarte Überwachungskamera, Zwei-Wege-Audio, Nachtsicht, Bewegungserkennung, Alexa-kompatibel",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 44.99,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/214lBXY3kFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9a1230f0cc9f8c7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:21:49+02:00"
-    },
-    {
-      "id": 314392,
-      "name": "GOKEN Hülle für Xiaomi Poco X8 Pro Max -PU Leder Klapp Handyhülle mit Kartenfach & Reißverschluss & Ständer Funktion, Stoßfeste Schutzhülle, Magnetverschluss - ",
-      "category": "elektronik",
-      "price": 4.99,
-      "priceBefore": 14.86,
-      "discount": 66,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51izp0MV-WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a8fd3992eeea0d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:21:34+02:00"
     }
   ]
 }
