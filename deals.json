@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:16:21.457683+00:00",
+  "updated_at": "2026-12-28T06:18:23.172498+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 300342,
+      "name": "Tommy Hilfiger Herren Jeans Hose Madison Rio Blue Regular Fit, Blau (Rio Blue), 46W/32L",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 99.9,
+      "discount": 72,
+      "image": "https://m.media-amazon.com/images/I/41MAr4hZfYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f19e6355783ca5e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:16:34+02:00"
+    },
     {
       "id": 313241,
       "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers ROYAL/LT Ivory 24_EU",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/392404954d5f5124?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T05:49:34+02:00"
-    },
-    {
-      "id": 313121,
-      "name": "Rasierer Damen,3-In-1 Intimrasierer für Frauen,Gesichtshaarentferner,Damenrasierer Elektrisch Nass-Trockenrasierer Ipx7 Wasserdicht Trimmer Damen,für Bikinizone",
-      "category": "drogerie",
-      "price": 24.99,
-      "priceBefore": 37.09,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41uWQLfvgVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c740908a0d83a2f3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T05:43:34+02:00"
     }
   ]
 }
