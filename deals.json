@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:50:40.598897+00:00",
+  "updated_at": "2026-12-28T19:52:26.577606+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315242,
+      "name": "50x Kraftpapiertüten - EXTRA STARK - nachhaltige braune Beutel 20 x 13 cm - Kraftpapierbeutel als DIY Adventskalender - Ostern & Weihnachten & Advent - zum Befü",
+      "category": "drogerie",
+      "price": 8.99,
+      "priceBefore": 10.99,
+      "discount": 18,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PUrdgQ53L._SL500_.jpg",
+      "url": "https://s.pirat.deals/357b74648b52fd69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:51:19+02:00"
+    },
+    {
+      "id": 300833,
+      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
+      "category": "elektronik",
+      "price": 6.77,
+      "priceBefore": 13.99,
+      "discount": 52,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:51:04+02:00"
+    },
     {
       "id": 296825,
       "name": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Ins",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5bce3f00cf68f0fb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:30:54+02:00"
-    },
-    {
-      "id": 17780,
-      "name": "nimm2 Lachgummi Softies Rote Früchte, gefüllte Fruchtgummis - 1 x 225 g | Fruchtgummi in 6 beerigen Sorten mit Fruchtsaft-Füllung & Vitaminen, Süßigkeit zum Nas",
-      "category": "lebensmittel",
-      "price": 1.29,
-      "priceBefore": 1.49,
-      "discount": 13,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Kz2B6k4rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4bc007ef329cabe1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:30:49+02:00"
-    },
-    {
-      "id": 314987,
-      "name": "HELLA Valuefit TS1700 LED Arbeitsscheinwerfer 12V | 1GA 357 110-002, Arbeitsscheinwerfer",
-      "category": "auto",
-      "price": 21.53,
-      "priceBefore": 27.32,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41kGMZ+pEVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8eafad7048057085?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:30:39+02:00"
     }
   ]
 }
