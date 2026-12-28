@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T19:04:32.409608+00:00",
+  "updated_at": "2026-12-28T19:06:26.516241+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315032,
+      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 24.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:06:09+02:00"
+    },
+    {
+      "id": 315172,
+      "name": "Sonive Matratzenschoner 140x200cm Wasserdicht, Dünner Matratzenschutz | Oeko-TEX Zertifiziert Matratzenauflage Atmungsaktive mit 38 Tiefen Taschen, Grau",
+      "category": "haushalt",
+      "price": 11.99,
+      "priceBefore": 14.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Um07PkQ9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13c716da8e2e5301?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:05:44+02:00"
+    },
+    {
+      "id": 315171,
+      "name": "Litfun Damen Plüsch Hausschuhe kuschelig Memory Foam, Blau 40-41 | Kunstwildleder,Weiche Sohle,Maschinenwaschbar,Geschenke,Gepolstert,Für zu Hause,Schlafzimmer,",
+      "category": "mode",
+      "price": 22.79,
+      "priceBefore": 30.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31v4yW9QAEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f1f76d81333ff49?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:04:59+02:00"
+    },
+    {
+      "id": 167799,
+      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
+      "category": "lebensmittel",
+      "price": 14.99,
+      "priceBefore": 26.75,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:04:34+02:00"
+    },
     {
       "id": 315169,
       "name": "Beko FS127940N Gefrierschrank, 5 Gefrierschubladen, 2 Gefrierfächer mit transparenter Front, 36 dB, 244 l Gesamtrauminhalt, Weiß",
@@ -1922,20 +1978,6 @@
       "updated": "2026-12-28T18:51:09+02:00"
     },
     {
-      "id": 315032,
-      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:51:04+02:00"
-    },
-    {
       "id": 312387,
       "name": "NICI Kuscheltier Hase 20cm - braun - 62676 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Gesche",
       "category": "spielzeug",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d7dc43cf0624a89b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:59:19+02:00"
-    },
-    {
-      "id": 2038,
-      "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 79.98,
-      "priceBefore": 239.98,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31dwv1-wIHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cae584a25d034ee9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:58:34+02:00"
-    },
-    {
-      "id": 314918,
-      "name": "NIKE Unisex Kids B NK DROPSET SS Tee Short Set Blender, bunt, 2 años",
-      "category": "sonstiges",
-      "price": 16.27,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41MfycNfIBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3be6df0c86cffc0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:58:19+02:00"
-    },
-    {
-      "id": 314916,
-      "name": "TOM TAILOR Herren Marvin Straight Jeans, 10281 - Mid Stone Wash Denim, 38/36",
-      "category": "mode",
-      "price": 32.71,
-      "priceBefore": 49.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31agfSmrAiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/382fe149af4eb2e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:57:54+02:00"
     }
   ]
 }
