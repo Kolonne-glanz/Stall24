@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T01:44:22.854461+00:00",
+  "updated_at": "2026-12-28T01:46:25.444480+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312988,
+      "name": "Reebok Defiance 88",
+      "category": "mode",
+      "price": 29.0,
+      "priceBefore": 120.0,
+      "discount": 76,
+      "image": "https://m.media-amazon.com/images/I/315PRBVKLcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d022f00030c4e9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:46:24+02:00"
+    },
+    {
+      "id": 20700,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Weiß (Bright White/Burnt Sienna), 42",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 79.9,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31KHx1C5u9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a238226bab14352?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:45:59+02:00"
+    },
     {
       "id": 312986,
       "name": "Asics 1011B858-001 GT-1000 13 Herren Black/DIGITAL Aqua EU 39",
@@ -1416,30 +1440,6 @@
       "discount": 24,
       "image": "https://m.media-amazon.com/images/I/51BdS98+e+L._SL500_.jpg",
       "url": "https://s.pirat.deals/c2f397f9b40a379b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:19+02:00"
-    },
-    {
-      "id": 311392,
-      "name": "One Piece TCG: Die Stärksten Krieger der Welt Booster Box (OP-17) – 24 Packungen",
-      "category": "spielzeug",
-      "price": 265.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51NUQ17X96L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f9b66abf4be0e17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:11:19+02:00"
-    },
-    {
-      "id": 291418,
-      "name": "One Piece Card Game - 3er Mystery Booster Pack Set & BBTT Toploader | japanische Boosterpacks 3 unterschiedliche Packungen",
-      "category": "spielzeug",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51raHuGsROL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d4fc755dbcc0460?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:11:19+02:00"
     }
