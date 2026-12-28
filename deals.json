@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T00:44:22.880738+00:00",
+  "updated_at": "2026-12-28T00:48:21.232038+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 305621,
+      "name": "Siemens 16x Staubsaugerbeutel PowerProtect Typ G ALL VZ16GALL, 99,9% Feinstaubfilterung, Höhere Reinigungsleistung, 50% Längere Nutzungsdauer, Passend Für Alle ",
+      "category": "haushalt",
+      "price": 18.12,
+      "priceBefore": 47.99,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/41mCesyaJQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b54c8f5facc3455?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:48:34+02:00"
+    },
+    {
+      "id": 294112,
+      "name": "Levi's Herren 511 Slim Jeans, Main Stage LTWT, 29W / 30L",
+      "category": "mode",
+      "price": 43.0,
+      "priceBefore": 54.95,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/31wvDfRYXrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/297d699974c8e902?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:46:49+02:00"
+    },
+    {
+      "id": 306690,
+      "name": "TELESIN Master Grip Magnetischer Kameragriff für MagSafe iPhone & Android | Set mit iPhone 17 Pro Hülle, 3200mAh Akku, Kabelloses Laden, DSLR-ähnliches Griffgef",
+      "category": "elektronik",
+      "price": 33.99,
+      "priceBefore": 79.99,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/31W0LFlzmcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a61ee13e5c300bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:46:29+02:00"
+    },
+    {
+      "id": 312921,
+      "name": "adidas Damen Adizero Sl2 Shoes, FTWR White/core Black/Dash Grey, 37 1/3 EU",
+      "category": "mode",
+      "price": 47.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/213zDXQ-LIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/136ca8e8d1e59b01?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:46:29+02:00"
+    },
+    {
+      "id": 312919,
+      "name": "Calvin Klein Damen Runner Sneaker Retro Lace Up Low Top, Schwarz (Triple Black), 37",
+      "category": "mode",
+      "price": 40.38,
+      "priceBefore": 99.9,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31GCh2UywmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70f7d4bf0637bf77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:45:39+02:00"
+    },
     {
       "id": 209669,
       "name": "Amazon Ember QLED-Serie mit Fire TV (neueste Gen.), 65-Zoll-4K-Smart-TV | 4K Ultra HD, HDR10+, Dolby Vision, Dolby Audio, Quad-Core-Prozessor, Finde Serien schn",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/ce9b445659bf1468?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T00:37:39+02:00"
-    },
-    {
-      "id": 312803,
-      "name": "Indicode Herren Veneto Baumwoll-Leinenhose Lt Grey, XL | Leichte und Bequeme Herrenhose für Urlaub und Freizeit, Stoffhose, Freizeithose, Chinohose, Strandhose,",
-      "category": "mode",
-      "price": 37.99,
-      "priceBefore": 59.99,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/31HoEZeTQrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93ee180074d43051?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:35:29+02:00"
-    },
-    {
-      "id": 312802,
-      "name": "BOSS TS_Structure Logo 10274735 01",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 69.95,
-      "discount": 70,
-      "image": "https://m.media-amazon.com/images/I/2146nUOwD+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a402a9c8b8fa8954?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:34:54+02:00"
-    },
-    {
-      "id": 312801,
-      "name": "UniqueMe für iPhone 18 Pro Max Kameraschutz - 3 Stück, Burgund | Vollständige Abdeckung Kameraschutz für iPhone 18 Pro Max Kamera Schutz, 9H Härte Ultra-Klar, B",
-      "category": "elektronik",
-      "price": 5.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/51L1J4wSlqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7fcc464c65929375?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:34:34+02:00"
-    },
-    {
-      "id": 312800,
-      "name": "BRIMAX 15m LED Lichterkette Außen mit 15+1x S14 2W 2700K Warmweiß | AC 220-240V, IP44 Wasserdicht, für Garten Party Hochzeit Camping Balkon Outdoor",
-      "category": "haushalt",
-      "price": 39.99,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51LofT+XymL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c27fa470109c6063?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:33:59+02:00"
-    },
-    {
-      "id": 312799,
-      "name": "COOLIFE 2-TLG Kofferset, L+XL, leicht Reisekoffer mit TSA, ABS-Hartschale | 3 cm erweiterbar(nur XL), leise 360° Rollen, Teleskopgriff, YKK-Reißverschlüsse, sto",
-      "category": "mode",
-      "price": 97.97,
-      "priceBefore": 124.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41ohnzbHZvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8b887c8d2005519?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T00:33:44+02:00"
     }
   ]
 }
