@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T06:30:53.930776+00:00",
+  "updated_at": "2026-12-28T06:32:23.768268+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308525,
+      "name": "Calvin Klein Herren Lounge Shorts Terry Eu Graphic mit Seitentaschen, Beige (Shadow), XL",
+      "category": "mode",
+      "price": 27.75,
+      "priceBefore": 69.9,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31cFehnigZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/527cd0282b8339be?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:31:44+02:00"
+    },
+    {
+      "id": 313266,
+      "name": "DENKRIESEN JAMMERLAPPEN | Kartenspiel ab 9 Jahren für 2–6 Spieler | Dramatisch lustiges Kartenspiel und Gesellschaftsspiel mit hohem Wiederspielwert für Reisen ",
+      "category": "spielzeug",
+      "price": 10.39,
+      "priceBefore": 14.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/414bj4WKRbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3c99c3d42e357956?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:31:34+02:00"
+    },
+    {
+      "id": 313265,
+      "name": "Amorea Das ist eine Umarmung nur für Dich für die Zeit wenn wir getrennt sind Um Dich daran zu erinnern Ich Liebe Dich Und du bist Immer in Meinem Herzen Decke ",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 26.98,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/41cb5MW+pUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b0cec36e83a8d1d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:31:29+02:00"
+    },
+    {
+      "id": 313264,
+      "name": "Ekouaer Mesh Oberteil Damen Langarmshirt Spitzen Party Outfit Lila-2 S | Slim fit Unterhemd, transparentes Longsleeve Tops, durchsichtige Bluse Rundhals, elegan",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/419Ax1d45pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29bfcd87b0950c96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:31:19+02:00"
+    },
     {
       "id": 313263,
       "name": "adidas Unisex Cushioned Essentials Ankle 6 Pair Pack Socks, White/White/Black, 40-42",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/24170aedc469c187?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:11:29+02:00"
-    },
-    {
-      "id": 313147,
-      "name": "DEWENWILS Funkschalter 230 V mit Fernbedienung, magnetisch für Lampe | Abnehmbarer Funk-Taster, 30 m Reichweite, Funk-Wandschalter-Set für Lampen und Ventilator",
-      "category": "elektronik",
-      "price": 11.45,
-      "priceBefore": 16.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/218vHQKtqjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1cd82d0ff658bc8e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:11:04+02:00"
-    },
-    {
-      "id": 313146,
-      "name": "Scheurich 58869 Copa XXL, Wasserspender aus Kunststoff und Tonkegel, Green, 32 cm hoch, 1,0 Vol., 13 x 13 x 37 cm",
-      "category": "garten",
-      "price": 14.87,
-      "priceBefore": 22.95,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41DGCYWKOBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e268c1f4d20bfd3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:10:24+02:00"
-    },
-    {
-      "id": 309867,
-      "name": "Beurer PO 60 Pulsoximeter mit Bluetooth, Ermittlung der arteriellen Sauerstoffsättigung im Blut",
-      "category": "drogerie",
-      "price": 35.99,
-      "priceBefore": 49.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/41urCVKmyjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e10e48613b7fd81b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:10:19+02:00"
-    },
-    {
-      "id": 222590,
-      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
-      "category": "drogerie",
-      "price": 9.84,
-      "priceBefore": 17.01,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:09:54+02:00"
     }
   ]
 }
