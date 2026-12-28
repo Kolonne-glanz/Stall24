@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T11:30:53.950645+00:00",
+  "updated_at": "2026-12-28T11:32:30.008047+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 300013,
+      "name": "Gutology Hydroxyapatit-Zahnpasta 120ml, fluoridfrei – aufhellend | Mikrobiomfreundlich • Für Erwachsene & Kinder geeignet • Wilde Minze",
+      "category": "drogerie",
+      "price": 13.0,
+      "priceBefore": 18.0,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41M01rBVoKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81691286aec2923a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:31:54+02:00"
+    },
+    {
+      "id": 314117,
+      "name": "OSRAM LED Base Classic A 75 Filament Warmweiß 2700 K 7,5 W | Klare Filament LED-Lampen aus Glas für E27 Sockel, Warmweiß (2700K), 1055 Lumen, Ersatz für 75W-Glü",
+      "category": "haushalt",
+      "price": 6.49,
+      "priceBefore": 13.59,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51g3uFH4OqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8e2a5b726bb8488?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:31:39+02:00"
+    },
+    {
+      "id": 314116,
+      "name": "s.Oliver Junior Outdoor-Jacke – wasserabweisend, warm wattiert",
+      "category": "mode",
+      "price": 66.17,
+      "priceBefore": 99.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31JW8Zc2uTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f160dff121abb6b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:30:59+02:00"
+    },
+    {
+      "id": 30597,
+      "name": "Baseus USB C Ladegerät 120W, 6-Port GaN Ladestation mit PD | Ideal für Büro und Zuhause, kompatibel mit MacBook Air, iPhone 17/16/15 Serie, Galaxy, iPad und vie",
+      "category": "elektronik",
+      "price": 35.99,
+      "priceBefore": 39.99,
+      "discount": 10,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MRoSYc++L._SL500_.jpg",
+      "url": "https://s.pirat.deals/07f92a81c27593ee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:30:59+02:00"
+    },
     {
       "id": 294650,
       "name": "Samsung 990 EVO Plus NVMe M.2 SSD, 2 TB, Interne SSD, MZ-V9S2T0BW | NVMe-Speicher für Gaming & Grafikbearbeitung, 7.250/6.300 MB/s Lesen/Schreiben, Kompatibel m",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/a386c3aea52d8fed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:11:24+02:00"
-    },
-    {
-      "id": 313865,
-      "name": "ONLY Carmakoma Damen Carsiri Front Slit Skirt DNM Gua Noos Rock, Medium Blue Denim, 44 EU",
-      "category": "mode",
-      "price": 19.9,
-      "priceBefore": 27.9,
-      "discount": 29,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GrGLa9IvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81e56997cdb1533d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:11:19+02:00"
-    },
-    {
-      "id": 292814,
-      "name": "Bose TV-Lautsprecher (2. Gen.) – Kompakte Soundbar mit Bluetooth und HDMI-ARC-Verbindung, klare Dialoge, Dolby Atmos, tiefer Bass, einfache Einrichtung Dank bei",
-      "category": "elektronik",
-      "price": 219.0,
-      "priceBefore": 299.95,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31etv7lDHfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5379764e84085dc7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:11:04+02:00"
-    },
-    {
-      "id": 313863,
-      "name": "BOSS SW_Collar Full Zip 10280170 01",
-      "category": "mode",
-      "price": 42.65,
-      "priceBefore": 111.99,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21a58igSQBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85d08c91a9ddcaa6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:10:54+02:00"
-    },
-    {
-      "id": 313862,
-      "name": "Leversic Langarmshirt Damen V-Ausschnitt mit Knopfleiste Oberteil | Henley Basic Bequem Hautfreundlich Oberteil Modisches Vielseitiges Oberteil für den Alltag P",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 19.99,
-      "discount": 70,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41eLmzJn4kL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d1a57c87862f89d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:10:39+02:00"
     }
   ]
 }
