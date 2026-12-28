@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T16:40:42.481134+00:00",
+  "updated_at": "2026-12-28T16:42:26.215637+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314896,
+      "name": "FanVince Laufhandschuhe Touchscreen Winter Warm Handschuh - Winddicht Wasserdicht für Radfahren Fahren Telefonieren Outdoor Wandern Klettern bei kaltem Wetter f",
+      "category": "sonstiges",
+      "price": 11.98,
+      "priceBefore": 14.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FdeVFuKdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c49e10921b6b9bfe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:42:14+02:00"
+    },
+    {
+      "id": 314895,
+      "name": "Champion Unisex Socks Basics 6pk Crew Füßlinge, Schwarz, 35-38 EU",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 17.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BhQAA3-lL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bfd439808a3f2edd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:41:39+02:00"
+    },
+    {
+      "id": 298070,
+      "name": "Soundcore by Anker Space 2, Noise Cancelling Kopfhörer, bequem, 50h Akku | LDAC Hi-Res Wireless Audio, Duale Verbindungen, klare Telefonate, BT 6.1, Nap-Modus, ",
+      "category": "elektronik",
+      "price": 89.0,
+      "priceBefore": 129.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31oOLCYiG5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ce1995a2e2f7b52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:41:29+02:00"
+    },
+    {
+      "id": 314893,
+      "name": "Lehmann Stabmixer Set Chopsui 1300 W | Pürierstab mit Turbofunktion und Geschwindigkeitsregelung | Elektrische Multifunktions Hand Blender | inkl. 9-teiliges Zu",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 59.99,
+      "discount": 17,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/519w8OY0enL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75a2ef2c74af01ec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:41:09+02:00"
+    },
     {
       "id": 312839,
       "name": "BOSS Passerford 10280967 01",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/9f4d637be270a621?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:48:39+02:00"
-    },
-    {
-      "id": 314644,
-      "name": "Yakuza Kiwami 3 & Dark Ties (Switch 2)",
-      "category": "medien",
-      "price": 23.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ZoVKeTunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb9f848342b22c38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:48:04+02:00"
-    },
-    {
-      "id": 314642,
-      "name": "Koaxialkabel RG178 SMA Buchse auf U.FL IPX, Antennenadapter für PCI-Karte, 10 cm, RP-SMA-Verlängerung, WiFi-Antenne, geringer Verlust, 50 Ohm, GPS Mini RF für R",
-      "category": "elektronik",
-      "price": 9.49,
-      "priceBefore": 54.97,
-      "discount": 83,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41a5pzTp2AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d6bb71ccef43278?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:47:29+02:00"
-    },
-    {
-      "id": 314643,
-      "name": "2 Stücke Ersatz Fernbedienung Kompatibel mit Samsung TV BN59-01315B, Universal Fernbedienung für Smart TV LED QLED Crystal UHD Neo QLED The Frame Curved 4K 8K F",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 54.93,
-      "discount": 82,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41At2HjNaCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b9f1f71dcada4a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:47:29+02:00"
-    },
-    {
-      "id": 314640,
-      "name": "Ersatz Fernbedienung für Samsung Smart TV, Universal Fernbedienung kompatibel mit Samsung Smart TV Crystal UHD QLED OLED 4K 8K, Ersatz Remote Control für KU6290",
-      "category": "elektronik",
-      "price": 9.49,
-      "priceBefore": 54.95,
-      "discount": 83,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tMvXPGQSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5928c59267dc2ab6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:46:34+02:00"
     }
   ]
 }
