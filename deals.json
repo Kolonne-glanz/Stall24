@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:08:25.776350+00:00",
+  "updated_at": "2026-12-28T21:10:42.869611+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315362,
+      "name": "Pepe Jeans Damen Straight Jeans UHW Lexa Jeans, Blau (Denim-6CD), 32W / 32L",
+      "category": "mode",
+      "price": 38.84,
+      "priceBefore": 79.0,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319LgOktC6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/81dbb9e5bd5046cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:10:14+02:00"
+    },
+    {
+      "id": 239519,
+      "name": "MySimaa Wischmopp Bodenwischer mit Waschbaren Pads, 2-in-1-Bodenwischer mit Sprühfunktion, 360° Rotations Wischer, 400ml Sprühwischer, Trocken- & Nasswischer Sp",
+      "category": "haushalt",
+      "price": 12.91,
+      "priceBefore": 20.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41MBMG7862L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa264c29960c5659?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:09:14+02:00"
+    },
     {
       "id": 96910,
       "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d0d6925bd291befd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:31:54+02:00"
-    },
-    {
-      "id": 315105,
-      "name": "Einhell Professional Akku-Nass-Trockensauger TP-VC 36/30 S Auto-Solo | PXC | 36 V | 30-L-Behälter | 150 mbar | Auto-Start | inkl. Filter & Düsen | ohne Akku",
-      "category": "werkzeug",
-      "price": 181.66,
-      "priceBefore": 228.95,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rRTY2BjeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69a100df449b6507?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:31:29+02:00"
-    },
-    {
-      "id": 315104,
-      "name": "BRPOM Starthilfe Powerbank 9000A 12V, Auto Batteriestarter 15800mAh mit LED | 9000A Starthilfe Powerbank für 12V-Autos, Benziner bis 12,0 L und Diesel bis 10,0 ",
-      "category": "auto",
-      "price": 38.99,
-      "priceBefore": 59.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41AIm3HeoEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1ac551fccffab8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:30:14+02:00"
     }
   ]
 }
