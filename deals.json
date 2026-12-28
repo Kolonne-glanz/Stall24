@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:56:24.942096+00:00",
+  "updated_at": "2026-12-28T01:58:28.488717+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313000,
+      "name": "FOREST MIU Native series 3.5g Abalone Color #09 Yamame",
+      "category": "sonstiges",
+      "price": 7.59,
+      "priceBefore": 56.79,
+      "discount": 87,
+      "image": "https://m.media-amazon.com/images/I/41DUB41TOeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abd12e518ca59647?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:57:59+02:00"
+    },
     {
       "id": 312999,
       "name": "JACK & JONES Jjebarron Tee Ls O-Neck Sn",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/cab2e035e10e1540?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:20:14+02:00"
-    },
-    {
-      "id": 312880,
-      "name": "Skechers Herren Delson 3.0 Sr Oteron Turnschuhe, Black Textile/Synthetic, 44 EU",
-      "category": "mode",
-      "price": 32.0,
-      "priceBefore": 89.95,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/41MpOp8VR4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/edadcc6770646c24?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:19:49+02:00"
     }
   ]
 }
