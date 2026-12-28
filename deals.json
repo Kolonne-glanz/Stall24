@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T15:02:28.486690+00:00",
+  "updated_at": "2026-12-28T15:04:26.103196+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314692,
+      "name": "CRAFTMELODY 5.47 Yards Fischgräten Saumband 1 3/8 Zoll Breites Fischgräten Futter Weißes Organzaband Rüschensaum Nähanleitung Für Geschwungene Säume Kleidung",
+      "category": "elektronik",
+      "price": 3.69,
+      "priceBefore": 22.58,
+      "discount": 84,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Os+fnLtEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed9614062579bbea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:04:19+02:00"
+    },
+    {
+      "id": 313227,
+      "name": "Brennenstuhl 1153904314 Steckdosenleiste \"Eco-Line\", 4-fach, schwarz",
+      "category": "werkzeug",
+      "price": 12.61,
+      "priceBefore": 19.77,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21+bbC+LDeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:03:49+02:00"
+    },
+    {
+      "id": 312669,
+      "name": "RÖSLE Edelstahl 18/10 Topf-Set 4-tlg., mit Glasdeckel und Schüttrand | 3 Universaltöpfe, 1 Stielkasserolle, Edelstahl 18/10, induktions- und spülmaschinengeeign",
+      "category": "haushalt",
+      "price": 75.99,
+      "priceBefore": 129.0,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/91LsTnDDsgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32d2c872b0b1eba9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:03:29+02:00"
+    },
+    {
+      "id": 314688,
+      "name": "Michelin Hochdruckreiniger MPX25EHDS mit Double Speed System (2500 W, 170 bar, 500 l/h)",
+      "category": "werkzeug",
+      "price": 66.1,
+      "priceBefore": 97.94,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3154lcvR5cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/876ce662b5e272a9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:03:04+02:00"
+    },
+    {
+      "id": 222590,
+      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
+      "category": "drogerie",
+      "price": 9.84,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:03:04+02:00"
+    },
     {
       "id": 17756,
       "name": "Severin Küchenmaschine mit Waage, Knetmaschine, für bis zu 3 kg Kuchenteig | Robuste Teigmaschine mit Knethaken, Flachrührer und Schneebesen, 1.000 W, schwarz, ",
@@ -3322,20 +3392,6 @@
       "updated": "2026-12-28T14:41:24+02:00"
     },
     {
-      "id": 312669,
-      "name": "RÖSLE Edelstahl 18/10 Topf-Set 4-tlg., mit Glasdeckel und Schüttrand | 3 Universaltöpfe, 1 Stielkasserolle, Edelstahl 18/10, induktions- und spülmaschinengeeign",
-      "category": "haushalt",
-      "price": 75.99,
-      "priceBefore": 129.0,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/91LsTnDDsgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32d2c872b0b1eba9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:40:39+02:00"
-    },
-    {
       "id": 314440,
       "name": "Disney 100 Mickey Joyful Grauer Kabinenkoffer 40 x 55 x 20 cm, starres ABS, integriertes TSA-Schloss, 38,4 l, 2 kg, 4 Doppelrollen, Handgepäck",
       "category": "mode",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/baefb36084202795?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:38:24+02:00"
-    },
-    {
-      "id": 314432,
-      "name": "Calvin Klein Herren Übergangsjacke Padded Harrington mit Stehkragen, Grün (Fatigue), M",
-      "category": "mode",
-      "price": 48.6,
-      "priceBefore": 113.99,
-      "discount": 57,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31wIJsqVFXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f5de208df1456cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:38:19+02:00"
-    },
-    {
-      "id": 307750,
-      "name": "NOTODD Laptop 14 Zoll Core i3 8GB RAM 256GB SSD Win 11 Pro Silver-3 | 5000mAh Notebook 1920x1080 5G WiFi Deutscher Tastaturschutz und kabellose Maus",
-      "category": "elektronik",
-      "price": 249.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Dt31PK71L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0668c729386be2f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:38:19+02:00"
-    },
-    {
-      "id": 117146,
-      "name": "adidas Unisex Classic 3Bars Backpack, Black/White, One Size",
-      "category": "sonstiges",
-      "price": 11.6,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CXDFeVvhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db27ec5eadf55587?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:37:34+02:00"
-    },
-    {
-      "id": 314428,
-      "name": "Kärcher Stein- und Fassadenreiniger RM 611, 3-in-1-Formel, 1 Liter, zur Reinigung von Stein- und Fassadenflächen, mit Wind- und Wetterschutz zur idealen Pflege ",
-      "category": "werkzeug",
-      "price": 4.7,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BiMwjfQ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/69c9515d47c14dc7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:36:49+02:00"
     }
   ]
 }
