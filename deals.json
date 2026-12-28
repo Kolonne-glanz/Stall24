@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:42:25.421732+00:00",
+  "updated_at": "2026-12-28T02:44:25.050655+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313041,
+      "name": "Erima Damen T&F Wings leichtes Singlet (8282609) schwarz/weiß, 42",
+      "category": "sonstiges",
+      "price": 17.0,
+      "priceBefore": 34.99,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/21BkxT8uRoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ee692d9877d9da3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:43:14+02:00"
+    },
     {
       "id": 313040,
       "name": "Trigema Herren T-Shirt mit aufgesetzter Brusttasche Salbei XL",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/297d699974c8e902?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:46:49+02:00"
-    },
-    {
-      "id": 306690,
-      "name": "TELESIN Master Grip Magnetischer Kameragriff für MagSafe iPhone & Android | Set mit iPhone 17 Pro Hülle, 3200mAh Akku, Kabelloses Laden, DSLR-ähnliches Griffgef",
-      "category": "elektronik",
-      "price": 33.99,
-      "priceBefore": 79.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31W0LFlzmcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a61ee13e5c300bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:46:29+02:00"
     }
   ]
 }
