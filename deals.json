@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T21:18:26.054121+00:00",
+  "updated_at": "2026-12-28T21:20:40.032882+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 294226,
+      "name": "Intenso Speed Line, 16GB Speicherstick, USB-Stick 3.2 Gen 1x1, schwarz | Super Speed USB Stick mit bis zu 70 MB/s Lesegeschwindigkeit, Leichter Kunststoff-Speic",
+      "category": "elektronik",
+      "price": 5.59,
+      "priceBefore": 10.26,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31A0HT74B3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b482c11d7ced55b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:20:29+02:00"
+    },
+    {
+      "id": 314644,
+      "name": "Yakuza Kiwami 3 & Dark Ties (Switch 2)",
+      "category": "medien",
+      "price": 23.99,
+      "priceBefore": 59.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ZoVKeTunL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb9f848342b22c38?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:19:49+02:00"
+    },
+    {
+      "id": 315371,
+      "name": "Kräutertee lose | Frische Brise 90 g | Premium Qualität | Glutenfrei | Laktosefrei | Vegan",
+      "category": "lebensmittel",
+      "price": 4.07,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Rf7OOpAoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85a5a7003ab2407c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:19:24+02:00"
+    },
+    {
+      "id": 162148,
+      "name": "Rowenta Everlast Anticalc Dampfbügeleisen, 2700 W, 45 g/Min. kontinuierliche Dampfabgabe, 220 g/Min. Dampfstoß, Tropfstopp, Antikalk-System, 300 ml Wassertank, ",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 114.39,
+      "discount": 21,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41THyq8Rb4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/19ab4edb896bb64a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:18:49+02:00"
+    },
     {
       "id": 3414,
       "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/5ad42e72f70f5350?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:40:04+02:00"
-    },
-    {
-      "id": 315118,
-      "name": "Mepal - Lernlöffel Mio - Deep turquoise | Baby Lernlöffel - Lernbesteck - Spülmaschinengeeignet - 2er Set",
-      "category": "baby",
-      "price": 2.75,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21Xwxn5dgXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7d56b2a359d030d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:04+02:00"
-    },
-    {
-      "id": 315117,
-      "name": "NEXT Jungen Shorts für die Schule mit Flacher Front, 2er-Pack Schwarz 110",
-      "category": "mode",
-      "price": 6.0,
-      "priceBefore": 21.0,
-      "discount": 71,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21S2acDqJnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09917cdb2c5a1c05?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:40:00+02:00"
-    },
-    {
-      "id": 161795,
-      "name": "Cuisinart 6-in-1 Grill, Griddle & Waffeleisen | Kontaktgrill, Flächengrill, Kombi-Grill/Griddle, Waffelplatten | Wendeplatten mit Antihaftbeschichtung | Digital",
-      "category": "haushalt",
-      "price": 129.9,
-      "priceBefore": 199.9,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31g5Z+eiOsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/136c4ece90fa88d7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:39:59+02:00"
-    },
-    {
-      "id": 315114,
-      "name": "Gaming Headset Wireless mit Mikrofon für PS5 PS4 PC Handy, 100-Hr, Faltbar | Surround Sound, LED-Licht, 50mm-Treiber, 3D Audio, Niedriger Latenz(≤20ms), Zubehör",
-      "category": "medien",
-      "price": 29.99,
-      "priceBefore": 59.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41oufLIT+fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b76ba5c757ff1a5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:37:34+02:00"
     }
   ]
 }
