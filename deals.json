@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T20:48:26.533946+00:00",
+  "updated_at": "2026-12-28T20:51:07.390296+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304570,
+      "name": "501 '90S Cash Out STF",
+      "category": "mode",
+      "price": 45.15,
+      "priceBefore": 83.96,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31CJVOg3LOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6b00bd23b3bf1b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:50:59+02:00"
+    },
+    {
+      "id": 315339,
+      "name": "ARA Sneaker Rom Weiss,Beach,Shell Gr. 42",
+      "category": "mode",
+      "price": 40.0,
+      "priceBefore": 119.95,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pSnvCehtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b4952529564ca6c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:50:44+02:00"
+    },
+    {
+      "id": 315338,
+      "name": "ECCO Damen Elaina Loafer Blau 37 | ECCO FLUIDFORM™ Technologie sorgt für eine angenehme Dämpfung und Komfort den ganzen Tag",
+      "category": "mode",
+      "price": 57.0,
+      "priceBefore": 130.0,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vC9Bnpi5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/64facb119f35e05f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:49:34+02:00"
+    },
+    {
+      "id": 315337,
+      "name": "Odizli Festliches Kleid Mädchen Kinder Sommer Vintage Spaghettiträger Blumen Stickerei A-Linie Sommerkleid Tüllkleid Hochzeit Einschulung Mädchenkleider Kinderk",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 32.98,
+      "discount": 70,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Lv8-5Tj9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f92ea913a1df9b3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:48:59+02:00"
+    },
     {
       "id": 288203,
       "name": "JACK & JONES JPRBUSHWICK Mathew Regular Suit | Regular Fit, Einfarbig, Langarm, Formal, Bei max. 40°C waschen",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/d04cfba242dd3750?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:20:19+02:00"
-    },
-    {
-      "id": 315085,
-      "name": "Indicode Herren INMassum Rundhals-Strickpullover Stone, L | Klassischer Feinstrickpullover aus weichem Baumwollmix, Herrenpullover, Freizeitpullover, Pullover f",
-      "category": "mode",
-      "price": 25.99,
-      "priceBefore": 49.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41DCHA+QjLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86172815c1fa0ef0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:18:09+02:00"
-    },
-    {
-      "id": 315084,
-      "name": "QUEER Socken – Pride Statement Crew Socks Unisex Größe 36-40 | Weiße Mode Socken mit schwarzem QUEER Aufdruck | LGBTQ Geschenkidee | Streetwear Accessoire für F",
-      "category": "mode",
-      "price": 1.58,
-      "priceBefore": 2.08,
-      "discount": 24,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31vCDlR0ITL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b0790375073b8f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:16:44+02:00"
-    },
-    {
-      "id": 315083,
-      "name": "THE NORTH FACE NF0A5GIEJK3 M HYDRENALITE Down Hoodie Langarmoberteil Herren TNF Black Größe L",
-      "category": "sonstiges",
-      "price": 169.99,
-      "priceBefore": 270.0,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Eai4gtPgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/da443ffea6017c3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:16:39+02:00"
-    },
-    {
-      "id": 315082,
-      "name": "Xerteam 400 ml Seifenspender zur Wandmontage, Badezimmer, Handshampoo und Duschgel, Waschmittelbehälter, für Küche, Büro, Hotel und Schule",
-      "category": "haushalt",
-      "price": 3.79,
-      "priceBefore": 5.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Lsqm8EMTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87418147c1b8c60c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:16:04+02:00"
     }
   ]
 }
