@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T16:52:44.250917+00:00",
+  "updated_at": "2026-12-28T16:54:26.200755+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 147128,
+      "name": "Biotherm Homme Aquapower Duschgel, Shower Gel & Shampoo | Belebendes Körper- und Haarpflege für Männer mit Life Plankton, für eine erfrischte und hydratisierte ",
+      "category": "drogerie",
+      "price": 13.65,
+      "priceBefore": 22.0,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21+OkXP6vzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/053f8618d97f1ff8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:54:09+02:00"
+    },
+    {
+      "id": 314910,
+      "name": "Nintendo Switch Lite - Blau",
+      "category": "medien",
+      "price": 170.98,
+      "priceBefore": 229.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414GoJtbdgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/820c84723abb093c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:53:54+02:00"
+    },
+    {
+      "id": 314909,
+      "name": "KARL LAGERFELD JEANS Herren Relaxed Denim Vest Säurehellblau S",
+      "category": "mode",
+      "price": 17.05,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41y0u90TynL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ba2f6d2cd71b168?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:53:29+02:00"
+    },
     {
       "id": 312419,
       "name": "Einhell VDE 20-tlg. Schraubendreher-Set | Schraubendrehergriff | Wechselklingen | SL / PH / PZ / T | Phasenprüfer | Schaltschrankschlüssel | inkl. Tasche",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d8fb1a099d5e3274?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:56:29+02:00"
-    },
-    {
-      "id": 314660,
-      "name": "Easezen LED Lichttherapie Gesichtsmaske, Rotlicht Maske mit 8 Modi (Rot, Blau und NIR), 465–850nm für Hautpflege, Timer, Tragbar Kabellose LED Maske Gesicht, Ge",
-      "category": "drogerie",
-      "price": 109.99,
-      "priceBefore": 159.99,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417Nf1H-0cL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e44672556f83d182?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:56:14+02:00"
-    },
-    {
-      "id": 314659,
-      "name": "Der neue Amazon Echo Time mit Verstellbarer Ständer",
-      "category": "elektronik",
-      "price": 136.98,
-      "priceBefore": 254.98,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31q5SCKcjtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f98abae6344247d7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:55:59+02:00"
-    },
-    {
-      "id": 72948,
-      "name": "Müsliriegel Corny BIG Chocolate Biscuit Marshmallow | Riegel | 24 x 40 g | Mit wertvollem Getreide | XXL-Riegel | Ideal für unterwegs | Für Schule, Büro, Freize",
-      "category": "lebensmittel",
-      "price": 13.52,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410BqAX7qkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4bf6eaeb538fa0cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:55:34+02:00"
     }
   ]
 }
