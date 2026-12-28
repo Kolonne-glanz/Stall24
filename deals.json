@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:58:38.312253+00:00",
+  "updated_at": "2026-12-28T05:00:59.194182+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 206496,
+      "name": "JACK & JONES JJEHILL Knit Crew Neck NOOS",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/31RM5u1-PoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8b3380629602541?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:00:59+02:00"
+    },
     {
       "id": 313130,
       "name": "ProGrade Digitaler CFexpress Typ A Mobiler Kartenleser USB-C 3.2 (PGM12) | Übertragungsgeschwindigkeiten von bis zu 10 Gbit/s für schnelle Dateiübertragungen in",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/686ebebf9efcae8f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:08:04+02:00"
-    },
-    {
-      "id": 313010,
-      "name": "Freelander Camping Axt Outdoor mit Hammer, Geschenke für Männer | Survival Axt mit Nylon Scheide, Scharfe Camping Beil, Axt Bushcraft für Abenteuer Camping",
-      "category": "garten",
-      "price": 23.99,
-      "priceBefore": 29.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41xUxDiXeWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a07d4c02b7ff4b4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:06:09+02:00"
     }
   ]
 }
