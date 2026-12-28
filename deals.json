@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T05:00:59.194182+00:00",
+  "updated_at": "2026-12-28T05:02:25.302054+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313133,
+      "name": "AGI UD858 TURBOJET RGB 32GB Kit 2x16GB DDR5 6400MHz UDIMM PC RAM Noir | Latenz CL36, 288-Pin, Desktop-Arbeitsspeicher kompatibel mit AMD EXPO und Intel XMP. Opt",
+      "category": "elektronik",
+      "price": 469.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/315eAK3alfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/197c2b480bedcde2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:01:59+02:00"
+    },
+    {
+      "id": 313132,
+      "name": "LiveFresh DIY Adventskalender Ingwer Shots 2026 – 24 × 60 ml zum Befüllen | 6 Sorten à 4 Shots: Kurkuma Power, Sunshine Berry, Ingwer Xtreme, Ingwer Sturm, Pris",
+      "category": "lebensmittel",
+      "price": 29.94,
+      "priceBefore": 44.95,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41cI+EcBd+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a7e51255988e0ab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:01:34+02:00"
+    },
     {
       "id": 206496,
       "name": "JACK & JONES JJEHILL Knit Crew Neck NOOS",
@@ -1418,30 +1442,6 @@
       "url": "https://s.pirat.deals/4b73d735fe81e800?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:09:14+02:00"
-    },
-    {
-      "id": 313012,
-      "name": "Philips Sonicare 6100 elektrische Zahnbürste, Schallzahnbürste mit 2 Putzmodi und 3 Intensitätsstufen, Andruckkontrolle, EasyStart, SmarTimer, Schwarz, Modell H",
-      "category": "drogerie",
-      "price": 89.99,
-      "priceBefore": 139.99,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/41BnJ6ZGb2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2a18fd2bd87f2869?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:08:49+02:00"
-    },
-    {
-      "id": 54593,
-      "name": "Philips Sonicare C1 ProResults-Bürstenköpfe für elektrische Schallzahnbürsten, 10 Stück (Modell HX6010/32)",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41cMnwbSl4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/686ebebf9efcae8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:08:04+02:00"
     }
   ]
 }
