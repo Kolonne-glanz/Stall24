@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T13:08:27.793386+00:00",
+  "updated_at": "2026-12-28T13:10:40.480066+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 62025,
+      "name": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 Läng",
+      "category": "drogerie",
+      "price": 79.99,
+      "priceBefore": 149.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410d0DGZPtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c80742ab06a7e0f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:10:34+02:00"
+    },
+    {
+      "id": 314372,
+      "name": "Vacplus Luftentfeuchter ohne Strom, 3 Nachfülltabletten, Leise, 1200g | Schlafzimmer, Badezimmer, Küche, Schrank, Kleiderschrank, Wohnmobil, Sichtfenster, ohne ",
+      "category": "werkzeug",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FAobWMtKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f7c8259ac82acdd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:10:24+02:00"
+    },
+    {
+      "id": 56672,
+      "name": "BaByliss 25mm Lockenstab – Satin Touch Beschichtung, 10 Wärmestufen, professionelles Styling-Tool mit integriertem Standfuß, Schwarz & Pink, C325E",
+      "category": "drogerie",
+      "price": 18.14,
+      "priceBefore": 34.9,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31E8ok7SfpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee160d1e69b6b289?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:09:09+02:00"
+    },
     {
       "id": 224465,
       "name": "Cecotec Allesschneider Rock’nCut Shuriken ProBlades, 150 W, Solingen Klinge, 170 mm Scheibe, stufenlos 0-15 mm, QuickOut abnehmbar, klappbar, für Fleisch, Wurst",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/7bf741e78a5fd0bb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:36:04+02:00"
-    },
-    {
-      "id": 314121,
-      "name": "CHMMY Cruella de Vil Kostüm für Kinder Mädchen, Karneval Fasching Kostüm mit Rot Weiß Tutu, Feder Haarreif, Halskette, Handschuhe und Augenbinde, perfekt für Ka",
-      "category": "spielzeug",
-      "price": 10.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qSx29wgYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/64e3d6e880407cb1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:34:04+02:00"
-    },
-    {
-      "id": 314120,
-      "name": "ZWILLING Maniküre-Set 5-tlg, Nagelpflege-Set mit Nagelknipser, Classic | Umfassendes Pediküre- und Maniküre-Set im schwarzen Rindleder-Etui aus rostfreiem Edels",
-      "category": "drogerie",
-      "price": 65.0,
-      "priceBefore": 114.95,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31zqCWClRsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/58a6dc52cd48e357?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:33:09+02:00"
-    },
-    {
-      "id": 314119,
-      "name": "Vibrationsplatte Testsieger 2026,Vibration Plate,Rüttelplatte Sport für Zuhause,Vibration Plate mit 180 Stufen und 5 Modi,150 kg Belastbar, mit Bluetooth, für G",
-      "category": "sonstiges",
-      "price": 69.99,
-      "priceBefore": 99.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41g5y+JJguL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2e08b94f27dd1d1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:33:04+02:00"
     }
   ]
 }
