@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:46:28.900437+00:00",
+  "updated_at": "2026-12-28T18:48:26.952091+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306890,
+      "name": "Philips Sonicare 4100 – elektrische Sonicare Zahnbürste für Erwachsene mit 1 x Philips W2 Optimal White Bürstenkopf in Schwarz, schlankem Reiseetui und USB-Lade",
+      "category": "drogerie",
+      "price": 41.0,
+      "priceBefore": 49.99,
+      "discount": 18,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41RZ2VtAUpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b4c48b6da0d3292?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:48:04+02:00"
+    },
+    {
+      "id": 66997,
+      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
+      "category": "spielzeug",
+      "price": 10.49,
+      "priceBefore": 19.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:46:34+02:00"
+    },
     {
       "id": 13180,
       "name": "Govee Smart Glühbirne E27, WLAN LED Lampe RGBWW 800lm,dimmbare,2 Stück | Smart Bulb kompatibel mit Matter, Alexa und Google Assistant, 16 Millionen DIY-Farben,5",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ca481e4651a9c9c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:40:34+02:00"
-    },
-    {
-      "id": 314889,
-      "name": "Waxing Set Nasenhaarentferner Wachs 100g mit Mini Wax Maschine | 15 Nasenwachs Stäbchen, 20 Holzapplikatoren, 10 Schnurrbartaufkleber, USB-Heizung, Wachs Haaren",
-      "category": "drogerie",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Nb1MRIYDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4df48bf708105820?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:40:19+02:00"
-    },
-    {
-      "id": 314888,
-      "name": "Hüttenschlafsack210 x 115cm, Ultraleicht aus Mikrofaser, 2in1 Reiseschlafsack, Reiseschlafsack atmungsaktiv (Blau, 210 x 115cm)",
-      "category": "sonstiges",
-      "price": 11.99,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41okVS0nL-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/550578eef9123629?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:39:59+02:00"
     }
   ]
 }
