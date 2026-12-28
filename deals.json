@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T13:24:30.176222+00:00",
+  "updated_at": "2026-12-28T13:26:24.499533+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 144367,
+      "name": "VAUDE Race Light XL Ultraleichte Satteltasche mit Klettverschluss | Ultraleichte Satteltasche fürs Fahrrad – Fahrradsatteltasche mit Klett-Befestigung & Innent",
+      "category": "sonstiges",
+      "price": 10.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41CBnpTD10L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1981430ca1ec87b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:26:19+02:00"
+    },
+    {
+      "id": 314404,
+      "name": "NEXT Mädchen RIPP-Sweatshirts 2er-Pack Grün Lila 116",
+      "category": "mode",
+      "price": 21.0,
+      "priceBefore": 45.0,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Q3L+hWfBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a585eacae0f24c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:26:09+02:00"
+    },
+    {
+      "id": 264237,
+      "name": "Eorthex Truck Pickup-Zelt 5.5FT, PU2000 wasserdicht, 200x150x165cm | Ladeflächenzelt mit Fiberglas & Teleskoprohr – für Camping, Angeln & Roadtrip. das mobile Z",
+      "category": "garten",
+      "price": 12.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51BiRlbILSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c2260d7bb217cde?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:25:59+02:00"
+    },
+    {
+      "id": 314402,
+      "name": "NEXT Boxershorts Herren 5er-Pack Baumwolle Schwarz Farbiger Bund l | Kein Eingriff, Hipster-Schnitt mit kürzerer Beinlänge und elastischer Bund, dazu Baumwolle ",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 40.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/214prXyvExL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02498450da02836b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:25:44+02:00"
+    },
+    {
+      "id": 314401,
+      "name": "Jcolegacy Ribstop Puffer Jacket | Regular Fit, Einfarbig, Langarm, Kurz, Outdoor, Bei max. 40°C im schongang waschen",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 99.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41naPMK7XmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d95e37ad44d91fef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:25:19+02:00"
+    },
     {
       "id": 314399,
       "name": "Jack Wolfskin AZURA PEAK DOWN COAT W RDS Daunenjacke Damen | Winddicht, wasserabweisend, atmungsaktiv, wärmend – Frauen Daunenmantel",
@@ -2930,20 +3000,6 @@
       "updated": "2026-12-28T12:58:39+02:00"
     },
     {
-      "id": 264237,
-      "name": "Eorthex Truck Pickup-Zelt 5.5FT, PU2000 wasserdicht, 200x150x165cm | Ladeflächenzelt mit Fiberglas & Teleskoprohr – für Camping, Angeln & Roadtrip. das mobile Z",
-      "category": "garten",
-      "price": 12.99,
-      "priceBefore": 43.63,
-      "discount": 70,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51BiRlbILSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a4c6f5a727c709d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:58:29+02:00"
-    },
-    {
       "id": 16230,
       "name": "Spongebob Schwammkopf : Giganten der Gezeiten - PlayStation 5",
       "category": "medien",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/b29cb3a9667acc3a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:49:34+02:00"
-    },
-    {
-      "id": 314152,
-      "name": "TOM TAILOR Damen Lightweight Steppjacke mit Knopfleiste",
-      "category": "mode",
-      "price": 18.04,
-      "priceBefore": 62.33,
-      "discount": 71,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41N-1JDuxUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e31a707ea7e26b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:49:14+02:00"
-    },
-    {
-      "id": 293598,
-      "name": "adidas Unisex Cushioned Sportswear Crew Socks 3 Pair Pack Socks, maroon/ivory/magic mauve/white, XS",
-      "category": "sonstiges",
-      "price": 7.99,
-      "priceBefore": 22.49,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31J+OJxYwdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/54919941b49f2b2e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:49:09+02:00"
-    },
-    {
-      "id": 314150,
-      "name": "Wrangler Herren Masonry Kapuzenjacke, Blau Schwarz Plaid, S",
-      "category": "mode",
-      "price": 31.11,
-      "priceBefore": 84.82,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41wCRjrNYdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d64281d4209afda?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:48:59+02:00"
-    },
-    {
-      "id": 8726,
-      "name": "EUFAB 12010LAS Fahrradträger POKER-F, E-Bike geeignet, komplett vormontiert, Diebstahlschutz, für 2 Fahrräder, für Anhängerkupplung, Schwarz, 142 x 70 x 58 cm",
-      "category": "auto",
-      "price": 186.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fmUaKGwGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/46371e28b2a5ade6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:48:59+02:00"
     }
   ]
 }
