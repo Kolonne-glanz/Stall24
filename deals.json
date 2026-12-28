@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:10:39.478323+00:00",
+  "updated_at": "2026-12-28T04:12:22.560684+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313105,
+      "name": "GPC IMAGE Kompatible Tintenpatrone als Ersatz für Epson 33XL für Expression Premium XP-540 XP-530 XP-830 XP-7100 XP-900 XP-640 XP-630 XP-635 XP-645(Schwarz Foto",
+      "category": "haushalt",
+      "price": 20.96,
+      "priceBefore": 28.49,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/513KuRRs7nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14dc22dd17b0a3cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:11:04+02:00"
+    },
     {
       "id": 313104,
       "name": "NEXT Mädchen Schlupf-Stretchhose aus Jersey mit Baumwolle 110",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/07f522c16d0f325f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:43:14+02:00"
-    },
-    {
-      "id": 294579,
-      "name": "Nanoleaf Shapes Ultra Black Triangle Starter Kit, 9 Smarten Dreieckigen LED Panels RGBW - Modulare WLAN 16 Mio Farben Wandleuchte, Musik & Bildschirm Sync, Funk",
-      "category": "haushalt",
-      "price": 155.0,
-      "priceBefore": 199.99,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/416AUVfKj0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/81e337ad61df01d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:41:59+02:00"
     }
   ]
 }
