@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T23:52:47.507362+00:00",
+  "updated_at": "2026-12-28T23:54:27.735469+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315527,
+      "name": "SALCAR 706W Smart Thermostat Programmierbar Kein Gateway Erforderlich | Energie Sparen WLAN Heizungsthermostat, Smarte Steuerung, Heizkörper Kompatibel mit Alex",
+      "category": "werkzeug",
+      "price": 34.19,
+      "priceBefore": 45.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41xIfl3gX2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6b9ce4092245683?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:53:24+02:00"
+    },
+    {
+      "id": 181473,
+      "name": "MONSGA Saugroboter mit Wischfunktion, 5000 Pa Saugkraft, 140 Min.Laufzeit | 3-in-1 Saug and Wischroboter, Anti-Tangle, Teppich-Boost, Laufzeit, App & Alexa Spra",
+      "category": "haushalt",
+      "price": 94.99,
+      "priceBefore": 129.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41igErCCb6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/91ae0cc2103afa45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:52:54+02:00"
+    },
     {
       "id": 148332,
       "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/9fa0a71116ae64e8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:09:59+02:00"
-    },
-    {
-      "id": 195002,
-      "name": "Baollansa Wasserhahn Küche,vorfenster küchenarmatur klappbar，Hochdruck Kitchen Faucet 360°Drehbar Edelstahl Spültischarmatur Küchenspüle Armatur mit Brause Arma",
-      "category": "werkzeug",
-      "price": 35.14,
-      "priceBefore": 59.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31yxx+FNDKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/104a4b63f7bee262?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:09:54+02:00"
-    },
-    {
-      "id": 298010,
-      "name": "Ketom RGB Aufladbare Glühbirne E27, Wiederaufladbare Glühbirne mit Timer | 2 Stück Akku Glühbirne mit Fernbedienung, Glühbirne mit Batterie, 7W & 3 Farben & Dim",
-      "category": "haushalt",
-      "price": 14.56,
-      "priceBefore": 19.99,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51sqthkIQNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df7fcd997905afe1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:09:54+02:00"
     }
   ]
 }
