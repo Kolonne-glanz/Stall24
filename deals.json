@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T02:18:22.587042+00:00",
+  "updated_at": "2026-12-28T02:20:39.566097+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313025,
+      "name": "Schiesser Jungen 5 Pack Boxershort - 95/5 Baumwolle - Größe 92 bis 140 | Unterwäsche",
+      "category": "mode",
+      "price": 24.23,
+      "priceBefore": 34.95,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/41NlltCC3VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2006a063a460e61f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T03:19:09+02:00"
+    },
     {
       "id": 313024,
       "name": "Chef Works Herren Springfield Kochmantel Kochjacken, Weiß, X-Large",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/07df675852d9bc8d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:35:59+02:00"
-    },
-    {
-      "id": 8157,
-      "name": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindern",
-      "category": "haushalt",
-      "price": 329.99,
-      "priceBefore": 599.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/31nd55kF6TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d51b82bc146f588f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:35:49+02:00"
     }
   ]
 }
