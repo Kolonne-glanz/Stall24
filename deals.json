@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:34:38.447649+00:00",
+  "updated_at": "2026-12-28T22:36:26.826069+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 161119,
+      "name": "K-Swiss Homme Rinzler Basket, extérieur blanc , 43 EU",
+      "category": "mode",
+      "price": 65.92,
+      "priceBefore": 109.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41SO-5ff4tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0609d274d58ad988?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:36:09+02:00"
+    },
     {
       "id": 134764,
       "name": "Lenovo Yoga Pro 27UD-10 | 26.5\"QD-OLED Monitor mit 4K-Modulkamera -4 Mikrofonen | 3840x2160 | 16:9 | 120Hz | 0.03 ms Reaktionszeit | HDMI 2.1 | DisplayPort | US",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/ac8f001fcde6c585?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:20:24+02:00"
-    },
-    {
-      "id": 74692,
-      "name": "Helly Hansen Damen Jacke W Aden Long Jacket, Schwarz, M, 62648",
-      "category": "sonstiges",
-      "price": 62.71,
-      "priceBefore": 140.0,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ceB9oLOKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9458520dc3106562?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:20:14+02:00"
     }
   ]
 }
