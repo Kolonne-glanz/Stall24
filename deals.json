@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T18:26:27.230610+00:00",
+  "updated_at": "2026-12-28T18:28:27.747933+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 248964,
+      "name": "UGREEN Zapix Qi2 15W Magnetisches Kabelloses Ladepad für iPhone | Qi2 zertifizier, Wireless Charger kompatibel mit MagSafe für iPhone 17/16/15/14/13/12 Serie & ",
+      "category": "elektronik",
+      "price": 12.99,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31XTCvITDFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4bf1d518558a391?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:27:59+02:00"
+    },
+    {
+      "id": 311054,
+      "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
+      "category": "sonstiges",
+      "price": 47.89,
+      "priceBefore": 149.95,
+      "discount": 68,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31M5LpYMvuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44cfce5755ad4df6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:27:09+02:00"
+    },
+    {
+      "id": 315097,
+      "name": "Victorinox Mini Schraubenzieher Set für Schweizer Taschenmesser, 4-teilig | Präzise Mini-Schraubendreher 1,5 mm, Phillips 000, Torx T4 & SIM-Karten Pin für 84-1",
+      "category": "haushalt",
+      "price": 13.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31JNqbLaL7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/019987526eab3477?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:27:04+02:00"
+    },
     {
       "id": 315096,
       "name": "SAGUARO Unisex Badeschuhe Outdoor Schnell Trocken Wasserschuhe Damen Sommer Aquaschuhe Frauen Surfschuhe Männer Barfußschuhe für Herren Leicht Azur 42/43 EU",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/c3c1a10ff20f0916?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:13:54+02:00"
-    },
-    {
-      "id": 102989,
-      "name": "CASO MG 20 Ecostyle Ceramic - Design Mikrowelle mit Grill, Testsieger Haus & Garten Test, größere Nutzfläche dank CASOTEK Boden, 20 Liter, Garen auf zwei Ebenen",
-      "category": "haushalt",
-      "price": 95.19,
-      "priceBefore": 149.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31+t95VC-nL._SL500_.jpg",
-      "url": "https://s.pirat.deals/138cf5c340b12115?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:13:44+02:00"
-    },
-    {
-      "id": 137927,
-      "name": "Litherday Schlafanzug Damen Lang Pyjama Set Baumwolle V-Ausschnitt Nachtwäsche Sleepwear Set Zweiteiliger mit Pyjamahose Casual Elastischer Bund",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31b3raC5cjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ccad091f55e90568?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:12:54+02:00"
-    },
-    {
-      "id": 314842,
-      "name": "ELEGOO PLA Filament 1.75mm, 3D Drucker Filament PLA Schwarz Weiß 2KG | Maßgenauigkeit +/- 0,02mm, 1kg Pappspule (2.2lbs), Sauber Gewickelte, Vakuumverpackung fü",
-      "category": "haushalt",
-      "price": 22.09,
-      "priceBefore": 28.59,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51+J7vd2eRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83a57c4d4716b882?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:12:49+02:00"
     }
   ]
 }
