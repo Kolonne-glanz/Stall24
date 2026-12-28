@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T06:38:23.969421+00:00",
+  "updated_at": "2026-12-28T06:40:39.785472+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313281,
+      "name": "Aigle Herren Parcours 2 Var Gummistiefel, Khaki, 36 EU | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdicht",
+      "category": "mode",
+      "price": 75.0,
+      "priceBefore": 190.0,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/31JUsDb3qJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2332bc6cf445dac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:40:39+02:00"
+    },
+    {
+      "id": 313280,
+      "name": "PHENSEM 24 Stück Holz Glücksbringer mit Karten Set, Silvester Deko 2027 | Glücksbringer Silvester Anhänger mit Neujahrskarten, Holz Kleeblätter Glücksbringer De",
+      "category": "spielzeug",
+      "price": 3.99,
+      "priceBefore": 5.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51zNuZgV2BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/186992c20f542095?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:39+02:00"
+    },
+    {
+      "id": 313279,
+      "name": "Doctor Bark Hundedecke I Hundematte 95 °C waschbar, Grün 140x110 cm | Hunde Decke mit Komfort-Polsterung, robust, schadstofffrei nach Oeko-TEX Standard 100, Mad",
+      "category": "sonstiges",
+      "price": 90.32,
+      "priceBefore": 112.9,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41x75vHYlRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f825351142eadbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:38:39+02:00"
+    },
     {
       "id": 312978,
       "name": "Victorinox Swiss Classic Schäl- und Gemüsemesser-Set, 2tlg, 8 cm, Blau | Rüstmesser für Obst und Gemüse mit geradem Schliff für präzise Schnitte, Rostfrei, Spül",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/e3cbf95fc11ca751?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:22:19+02:00"
-    },
-    {
-      "id": 313161,
-      "name": "Crocs Mickey Friends Minnie Clog, Mehrfarbig, Kinder, EU 33-34 | Leichter Croslite-Clog; Belüftungsöffnungen; drehbarer Fersenriemen für sicheren Halt; leicht z",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 59.99,
-      "discount": 67,
-      "image": "https://m.media-amazon.com/images/I/31qZfucOFyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e0c9167832b2d8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:22:09+02:00"
-    },
-    {
-      "id": 2969,
-      "name": "LQIYLQNR TV-Netzteilplatine BN44-00878A L55E7_KSM, Kompatibel for Samsung, LCD-TV UE55KS7000U UE55KS7000, TV-Netzteilplatine",
-      "category": "haushalt",
-      "price": 48.98,
-      "priceBefore": 53.46,
-      "discount": 8,
-      "image": "https://m.media-amazon.com/images/I/51prq9HPEdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9df8ba65fade3290?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:21:54+02:00"
-    },
-    {
-      "id": 229696,
-      "name": "Samsung Galaxy Watch Ultra2 Smartwatch, 47 mm, LTE, Titanium Gray | Fitnessuhr für Trail Running, Tauchen, Radfahren, 800mAh Akku, Schnellladen, 3 Jahre Herstel",
-      "category": "elektronik",
-      "price": 699.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41XSBWbnbWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b30b164d96e6f830?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:21:39+02:00"
     }
   ]
 }
