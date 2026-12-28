@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T09:26:22.442875+00:00",
+  "updated_at": "2026-12-28T09:28:23.739266+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 65823,
+      "name": "DANISH ENDURANCE Merinowolle Mütze mit Fleece, Beanie, Grün, One size | Merinowolle Mütze mit Fleece, Warm & Stretchy mit weichem Innenfutter für kalte Winterta",
+      "category": "mode",
+      "price": 26.95,
+      "priceBefore": 48.45,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/412I8obQ0SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb5d1a72755b49bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T10:27:14+02:00"
+    },
     {
       "id": 313745,
       "name": "White Noise Machine Baby mit Nachtlicht & Tragbar, Weißes Rauschen Baby | 5 Helligkeitsstufen, 30/60/90 Min. Timer, Kindersicherung & Aufhänger – perfekt für un",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/dcf9cdb876cc69d9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:51:09+02:00"
-    },
-    {
-      "id": 313626,
-      "name": "bugatti Herren Jeans Modern Fit mit Stretch – Bequeme elastische Denim Hose für Alltag – Ganzjahresjeans mit hohem",
-      "category": "mode",
-      "price": 75.13,
-      "priceBefore": 99.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31XEGFb18YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a842d15a90998fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:50:44+02:00"
     }
   ]
 }
