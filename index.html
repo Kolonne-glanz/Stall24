@@ -119,6 +119,13 @@
       color: var(--muted);
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
     .theme-btn {
       width: 42px;
       height: 42px;
@@ -137,6 +144,11 @@
 
     .theme-btn:active {
       transform: scale(0.92);
+    }
+
+    .theme-btn.muted {
+      opacity: 0.55;
+      background: var(--input-bg);
     }
 
     /* Form */
@@ -742,7 +754,10 @@
           <span>STALL24-Amazon-Link-Suche</span>
         </div>
       </div>
-      <button type="button" id="themeToggle" class="theme-btn" title="Dark / Light Mode">🌙</button>
+      <div class="header-actions">
+        <button type="button" id="alertsToggle" class="theme-btn" title="Benachrichtigungen an/aus" aria-label="Benachrichtigungen an oder aus">🔔</button>
+        <button type="button" id="themeToggle" class="theme-btn" title="Dark / Light Mode">🌙</button>
+      </div>
     </header>
 
     <form id="finderForm">
@@ -898,6 +913,7 @@
       dealsBtn: document.getElementById("dealsBtn"),
       copyBtn: document.getElementById("copyBtn"),
       resetBtn: document.getElementById("resetBtn"),
+      alertsToggle: document.getElementById("alertsToggle"),
       themeToggle: document.getElementById("themeToggle"),
       toast: document.getElementById("toast"),
       presets: document.querySelectorAll(".preset-btn"),
@@ -940,6 +956,34 @@
       const current = document.documentElement.getAttribute("data-theme");
       applyTheme(current === "dark" ? "light" : "dark");
     });
+
+    const ALERTS_KEY = STORAGE_PREFIX + "alerts_enabled";
+
+    function isAlertsEnabled() {
+      return localStorage.getItem(ALERTS_KEY) !== "false";
+    }
+
+    function updateAlertsBtn() {
+      const enabled = isAlertsEnabled();
+      els.alertsToggle.textContent = enabled ? "🔔" : "🔕";
+      els.alertsToggle.classList.toggle("muted", !enabled);
+      els.alertsToggle.title = enabled
+        ? "Benachrichtigungen sind an (tippen zum Ausschalten)"
+        : "Benachrichtigungen sind aus (tippen zum Einschalten)";
+    }
+
+    els.alertsToggle.addEventListener("click", () => {
+      const next = !isAlertsEnabled();
+      localStorage.setItem(ALERTS_KEY, String(next));
+      updateAlertsBtn();
+      showToast(next ? "Benachrichtigungen an" : "Benachrichtigungen aus");
+
+      if (window.AndroidBridge && typeof window.AndroidBridge.setAlertsEnabled === "function") {
+        window.AndroidBridge.setAlertsEnabled(next);
+      }
+    });
+
+    updateAlertsBtn();
 
     function updateSliderUI() {
       let minV = parseInt(els.minDiscount.value, 10);
@@ -1530,6 +1574,11 @@
       }
 
       function showDealNotification(data) {
+        if (localStorage.getItem("stall24_alerts_enabled") === "false") {
+          if (typeof loadLiveDeals === "function") loadLiveDeals();
+          return;
+        }
+
         const title = data.title || "STALL24: Neuer 75% Deal!";
         const body = data.message || "Neues Schnäppchen gefunden.";
         const clickUrl = data.click || window.location.href;
