@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T01:52:23.293450+00:00",
+  "updated_at": "2026-12-28T01:54:23.276397+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312999,
+      "name": "JACK & JONES Jjebarron Tee Ls O-Neck Sn",
+      "category": "mode",
+      "price": 10.0,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31DoVtXmLtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b32d9bfcdebd409?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:54:04+02:00"
+    },
+    {
+      "id": 304741,
+      "name": "Tommy Hilfiger Jungen Jeans Hose Blue Denim Straight Fit, Blau (Mediumused), 6 Jahre",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 49.9,
+      "discount": 64,
+      "image": "https://m.media-amazon.com/images/I/41wBeBog88L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8d7f621203d6b92?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:53:44+02:00"
+    },
+    {
+      "id": 301507,
+      "name": "MAGCOMSEN Sweatshirt Herren Thermo Pullover Winter Fleecepullover Rundhals | Langarm Sweatshirt, dünnes Fleecefutter, Warmer Arbeitspullover für Freizeit, Allta",
+      "category": "mode",
+      "price": 14.98,
+      "priceBefore": 40.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31LGn9ooOBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b503e853be7703e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:53:14+02:00"
+    },
+    {
+      "id": 312996,
+      "name": "Sunset Crew Ssnl Logo 2 Light Heather Gr",
+      "category": "mode",
+      "price": 30.33,
+      "priceBefore": 42.49,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/41GMB16-h-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/89d670e8dcca8863?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:52:34+02:00"
+    },
     {
       "id": 297356,
       "name": "Calvin Klein Damen Pufferjacke Essential Short Down mit Kapuze, Blau (Blue Nights), S",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/edadcc6770646c24?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:19:49+02:00"
-    },
-    {
-      "id": 312879,
-      "name": "Qub Focus III 1-Phasen Led Schienensystem Komplettset - 400cm - Set 6 Spots und 2 Pendelleuchten - 4x 1m Licht Schienensystem - I-Form - GU10 & LED-Kompatibel -",
-      "category": "haushalt",
-      "price": 188.76,
-      "priceBefore": 235.95,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/21+c0K-SRYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8895ccca90973de0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:18:34+02:00"
-    },
-    {
-      "id": 312878,
-      "name": "Sony ULTMIC1 - Kabelloses Mikrofonset mit 2 Mikrofonen und Empfänger, erweiterte Rauschunterdrückung, Duettunterstützung, 20-Stunden-Akku, stoßfest, perfekt für",
-      "category": "elektronik",
-      "price": 99.0,
-      "priceBefore": 149.99,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/31A8-vDlbcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a87761e900495761?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:18:09+02:00"
-    },
-    {
-      "id": 312877,
-      "name": "Tamaris Damen Stiefel Leder schwarz 41",
-      "category": "mode",
-      "price": 37.0,
-      "priceBefore": 99.95,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/21xIBdEahZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f79b61080bc69060?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:17:39+02:00"
-    },
-    {
-      "id": 148332,
-      "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
-      "category": "sonstiges",
-      "price": 35.99,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/21-ZCZ92IOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce6f621061307c46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:16:39+02:00"
     }
   ]
 }
