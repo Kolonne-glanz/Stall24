@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T14:36:33.481636+00:00",
+  "updated_at": "2026-12-28T14:38:25.450299+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 88138,
+      "name": "Chupa Chups Big Babol Zungenmaler, für große Kaugummi-Blasen, 20 Stangen | Großpackung enthält 20 Stangen Kaugummis mit Frucht-Geschmack, Bubble Gum für Geburts",
+      "category": "lebensmittel",
+      "price": 6.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UvUdX19nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26729dc9d0c1dfcc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:37:14+02:00"
+    },
+    {
+      "id": 314625,
+      "name": "Cecotec Zubehörset für 5 Bis 6,5L Heißluftfritteuse Cecofry Pack | Accessories, 8 Zubehörteile, Antihaftbeschichtung, Spülmaschinenfest, BPA - Frei",
+      "category": "haushalt",
+      "price": 10.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415IGp0dZlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6e51745f4fb6732?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:36:49+02:00"
+    },
     {
       "id": 314624,
       "name": "Meiwaltee 9PCS Inbuschlüssesatz, Extra langes Armkugel-Design,Metrische Größe 1.5-10MM,Cr-V Stahl, Farblich Gekennzeichnete Anti-Rutsch-Schlüssel Für Reparatur ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ed434c37ccd0da06?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:06:54+02:00"
-    },
-    {
-      "id": 5466,
-      "name": "INIU 240W USB C Kabel, [2Stück 2m] PD Schnellladekabel USB C auf USBC Kabel | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, S",
-      "category": "elektronik",
-      "price": 9.33,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41r3DXOHFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:06:54+02:00"
-    },
-    {
-      "id": 314367,
-      "name": "Dreo Ölradiator Energiesparend 2000W, Mobile Elektroheizung 9 Rippen mit Fernbedienung, 3 Heizstufen, 4 Modus, 24h Timer, Überhitzungs-Kippschutz, Radiatoren El",
-      "category": "werkzeug",
-      "price": 118.99,
-      "priceBefore": 139.99,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417-suDkJ8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/62941fd600cf79c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:06:44+02:00"
     }
   ]
 }
