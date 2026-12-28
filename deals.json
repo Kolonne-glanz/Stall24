@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:24:23.998485+00:00",
+  "updated_at": "2026-12-28T06:26:22.609171+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 189902,
+      "name": "ECOVACS T90S PRO Omni Black Care kit Saugroboter mit Wischfunktion 40.000Pa | OZMO Roller 3.0 Selbstreinigender, Blast, TruEdge 3.0 Kantenreinigung, ZeroTangle ",
+      "category": "haushalt",
+      "price": 498.99,
+      "priceBefore": 799.0,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/41bE6VU8teL._SL500_.jpg",
+      "url": "https://s.pirat.deals/603ced0508c2c29d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T07:25:34+02:00"
+    },
     {
       "id": 291428,
       "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/197c2b480bedcde2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:01:59+02:00"
-    },
-    {
-      "id": 313132,
-      "name": "LiveFresh DIY Adventskalender Ingwer Shots 2026 – 24 × 60 ml zum Befüllen | 6 Sorten à 4 Shots: Kurkuma Power, Sunshine Berry, Ingwer Xtreme, Ingwer Sturm, Pris",
-      "category": "lebensmittel",
-      "price": 29.94,
-      "priceBefore": 44.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41cI+EcBd+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a7e51255988e0ab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:01:34+02:00"
     }
   ]
 }
