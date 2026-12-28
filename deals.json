@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T10:34:24.375456+00:00",
+  "updated_at": "2026-12-28T10:36:26.571309+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 199501,
+      "name": "IPL Geräte Haarentfernung Laser - Schmerzfreie Haarentfernungsgerät mit 3 Erweiterte Funktionen HR/SC/RA, 9 Stufen 999,900 Blitzen zu Hause für Frauen, Männer, ",
+      "category": "drogerie",
+      "price": 49.99,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/313JQTsaTeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2fb581effbcddb15?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:36:14+02:00"
+    },
+    {
+      "id": 622,
+      "name": "Apple AirPods Pro 3 Kabellose In‑Ear Kopfhörer, Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, 3D Audio, Hi‑Fi Sound",
+      "category": "elektronik",
+      "price": 198.0,
+      "priceBefore": 249.0,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:35:34+02:00"
+    },
+    {
+      "id": 313964,
+      "name": "Pepe Jeans Damen Gen Straight Jeans, 000denim (D45), 31W / 32L",
+      "category": "mode",
+      "price": 44.79,
+      "priceBefore": 99.0,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41BmZmSaZQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/01226c2c26586d9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:35:24+02:00"
+    },
     {
       "id": 302666,
       "name": "Ring Intercom Audio und Fire TV Stick 4K Plus",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/01ac153bbff6e93c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:16:34+02:00"
-    },
-    {
-      "id": 313706,
-      "name": "OutPro Herren Skijacke Winterjacke Warme FleecejackeWasserdicht Winddicht Funktions Baumwolljacke Winterjacke Outdoor WandernTibetisch schwarz,L",
-      "category": "mode",
-      "price": 53.99,
-      "priceBefore": 79.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31rkKKCz3LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/544aadd81beaf5a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:15:59+02:00"
-    },
-    {
-      "id": 311278,
-      "name": "Amazon Fire TV Stick 4K Plus und 12-cm-HDMI-Verlängerungskabel",
-      "category": "elektronik",
-      "price": 46.63,
-      "priceBefore": 91.98,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21f4gjbhfsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e482cf212820896?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:15:54+02:00"
-    },
-    {
-      "id": 266949,
-      "name": "PHILIPS Ambilight TV 55PUS8001/12 55 Zoll 4K LED Smart-TV | Pixel Precise Ultra HD, Titan OS, Dolby Atmos Sound",
-      "category": "elektronik",
-      "price": 332.21,
-      "priceBefore": 479.0,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51fTahVougL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3ba3ab8d4664e66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:14:44+02:00"
     }
   ]
 }
