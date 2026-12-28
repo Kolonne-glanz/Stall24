@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:06:23.364790+00:00",
+  "updated_at": "2026-12-28T07:08:23.541019+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313323,
+      "name": "EaseZen Kabelloses Nackenmassagegerät mit Wärme, 4D Shiatsu Massagegerät | Tiefenknetmassage für Nacken, Schulter, Nackenmassage mit 4 Massagemodi und Sprachans",
+      "category": "drogerie",
+      "price": 71.99,
+      "priceBefore": 99.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41IYskKHuoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/98a7cac14ab6d738?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:08:04+02:00"
+    },
+    {
+      "id": 313322,
+      "name": "NAME IT Nkndry10 Rain Set Fo Noos | Rain Set",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 44.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31-xlJUp2mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b63deddd69b97c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:07:39+02:00"
+    },
+    {
+      "id": 313321,
+      "name": "EHEYCIGA Hundetreppe für Kleine Hunde 30 cm Hoch, 2 Stufen, Grau | Gelenkschonende Haustiertreppe für Sofa & Bett, Hochdichter Schaumstoff, Rutschfester Boden, ",
+      "category": "sonstiges",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/41xUYwORTGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d0ba3d7e4d9c362?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:07:19+02:00"
+    },
+    {
+      "id": 313320,
+      "name": "Bauknecht GKN W19170D Gefrierschrank",
+      "category": "haushalt",
+      "price": 504.94,
+      "priceBefore": 629.0,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/21JHvn9+hmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b4b1751353c751b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:07:19+02:00"
+    },
     {
       "id": 280887,
       "name": "Tom Tailor Damen 1051230 T-Shirt, 11270-Kentucky Blue, M",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/5a0c81c73fa80d47?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T06:55:14+02:00"
-    },
-    {
-      "id": 311054,
-      "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
-      "category": "sonstiges",
-      "price": 47.49,
-      "priceBefore": 149.95,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/31M5LpYMvuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44cfce5755ad4df6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:54:54+02:00"
-    },
-    {
-      "id": 313202,
-      "name": "JAKO Damen Trainingshose One, Kurzgrößen, schwarz, 19 | Schwarz, 8400DS-800, 19",
-      "category": "sonstiges",
-      "price": 9.9,
-      "priceBefore": 20.0,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/31TI8G6MQLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7d0768899115b10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:54:34+02:00"
-    },
-    {
-      "id": 313201,
-      "name": "Ipanema ANATOMIC COLORS KIDS - Flip Flops für Kinder - anatomische Innensohle - rutschfest - bequemer Badeschuh",
-      "category": "mode",
-      "price": 10.0,
-      "priceBefore": 23.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/31CU9CjcZ5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/55e76bd33d5f7ec0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:53:54+02:00"
-    },
-    {
-      "id": 313200,
-      "name": "Adidas Herren Positivity Shapes Graphic Tee, White, S",
-      "category": "sonstiges",
-      "price": 18.0,
-      "priceBefore": 28.44,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/21iwfQNSkJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7187b3899045db18?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T06:53:39+02:00"
     }
   ]
 }
