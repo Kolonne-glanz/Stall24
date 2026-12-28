@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-28T08:54:24.616792+00:00",
+  "updated_at": "2026-12-28T08:56:21.822130+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 119,
   "deals": [
+    {
+      "id": 311310,
+      "name": "Jean & Len Silky & Rich Treatment Cardamom & Tonka, vegan, 75 ml | Reichhaltige Handcreme für weiche Hände, ohne Parabene & Silikone",
+      "category": "drogerie",
+      "price": 4.49,
+      "priceBefore": 6.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/310UwErSOvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f5071dd597d8e9d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:55:34+02:00"
+    },
+    {
+      "id": 313646,
+      "name": "Odoland 65L Skischuhrucksack, Clamshell Stiefeltasche mit Rückenstütze | Gepolstertes Tragesystem, Aluminiumstreben, Skirucksack mit Helmtasche und Skischuhefac",
+      "category": "sonstiges",
+      "price": 37.49,
+      "priceBefore": 79.99,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/41b7XsQvuhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2412a74c7ac416d2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:55:29+02:00"
+    },
     {
       "id": 302524,
       "name": "wonder Black Rice Probiotics Barrier Essence, 120 ml, Vegan | Milchiger Toner, Tiefenhydration, Glass Skin, Nicht komedogen, Leichte Textur, Hautbarriere, Ceram",
@@ -1406,30 +1430,6 @@
       "url": "https://s.pirat.deals/c6595fcd18d2cab2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:24:54+02:00"
-    },
-    {
-      "id": 313527,
-      "name": "Skechers Damen Skech-air Dynamight Laid Out Sneaker, Lavender Mesh Multi Trim, 39 EU",
-      "category": "mode",
-      "price": 37.99,
-      "priceBefore": 74.95,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/41kUoRXCWAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9aa4817edc9eedd0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:24:49+02:00"
-    },
-    {
-      "id": 134327,
-      "name": "Victorinox Schweizer Taschenmesser Spartan - Multitool mit 12 Funktionen | Robustes Taschenmesser mit Korkenzieher, Kapselheber und zwei Klingen für Alltag, Cam",
-      "category": "haushalt",
-      "price": 17.73,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41SWQnMLu-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/95c6462d97b3521a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:24:49+02:00"
     }
   ]
 }
