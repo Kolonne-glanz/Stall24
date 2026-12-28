@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:12:21.992144+00:00",
+  "updated_at": "2026-12-28T07:14:22.889538+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 308936,
+      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
+      "category": "mode",
+      "price": 27.8,
+      "priceBefore": 79.9,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/41XvXrGp7hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fcd3ebe2b02eec68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:14:19+02:00"
+    },
+    {
+      "id": 217870,
+      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 12.99,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:13:34+02:00"
+    },
+    {
+      "id": 313337,
+      "name": "Under Armour Herren Charged Pursuit 4 BL Shoes Weiß 44.5",
+      "category": "mode",
+      "price": 23.0,
+      "priceBefore": 65.0,
+      "discount": 65,
+      "image": "https://m.media-amazon.com/images/I/31+N5-HyrfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b66ac78b31784546?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:12:54+02:00"
+    },
+    {
+      "id": 302550,
+      "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
+      "category": "elektronik",
+      "price": 27.99,
+      "priceBefore": 109.99,
+      "discount": 75,
+      "image": "https://m.media-amazon.com/images/I/41YYbHWqdEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:12:49+02:00"
+    },
     {
       "id": 311484,
       "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/01bde8efcea70d39?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:08:24+02:00"
-    },
-    {
-      "id": 313219,
-      "name": "Leitz iLAM Set A3 Laminiergerät, Für 80 bis 125 mic Laminierfolien, 74400089 + Heißlaminierfolien A4 80 mic im 100er Pack, 33818 + Premium A3/A4-Reinigungsblätt",
-      "category": "haushalt",
-      "price": 72.08,
-      "priceBefore": 95.89,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41DZVPTpOoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2eb0a07bf968843?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:08:09+02:00"
-    },
-    {
-      "id": 313218,
-      "name": "Skechers Mädchen Go Run 600 Shimmer Speeder sneakers,sports shoes, Light Pink Mesh Multi Foil Trim, 35 EU",
-      "category": "mode",
-      "price": 28.17,
-      "priceBefore": 44.95,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41K0bkp9AGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/713761b8ddae39db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:08:04+02:00"
-    },
-    {
-      "id": 313217,
-      "name": "Adidas Unisex Kinder VL Court 3.0 Shoes Kids, Bright royal/Pulse lime/GUM10, 28 EU",
-      "category": "mode",
-      "price": 22.0,
-      "priceBefore": 50.0,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/31s7LCkS69L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d3651f4692cc69a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:07:54+02:00"
-    },
-    {
-      "id": 313216,
-      "name": "Geox J VANIETT Boy C Sandal, Navy/ROYAL, 35 EU",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 44.95,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/310GeIsqAZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c240165cfc9c7805?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:07:49+02:00"
     }
   ]
 }
