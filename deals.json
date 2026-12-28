@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T22:06:25.251483+00:00",
+  "updated_at": "2026-12-28T22:08:24.305163+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315416,
+      "name": "Just for men for Men Schnurrbart und Bart Hellbraun Farbstoff, eliminiert Grau für ein dickeres und volleres Aussehen – M25",
+      "category": "drogerie",
+      "price": 8.46,
+      "priceBefore": 12.97,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zemEWlYfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3899bac577d0867?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:08:19+02:00"
+    },
+    {
+      "id": 315415,
+      "name": "REG Classic POPLIN Shirt",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 48.31,
+      "discount": 19,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31U6rtz2h0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f5b4a15f5ab2747?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:07:54+02:00"
+    },
+    {
+      "id": 315414,
+      "name": "311 Shaping Skinny Something Else",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 49.36,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31S8r7gEpDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6369fad69783ff9e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:07:49+02:00"
+    },
+    {
+      "id": 315413,
+      "name": "Wrangler Authentics Herren Stretch-Cargohose mit Lockerer Passform Casual Pants, Braunoliv, 38W / 32L",
+      "category": "mode",
+      "price": 26.42,
+      "priceBefore": 49.95,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iU9TdVp3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ec264b617fbb42a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:07:39+02:00"
+    },
     {
       "id": 315412,
       "name": "Beef Tallow Sonnencreme Gesicht, Zinkoxid Sonnencreme mit Feuchtigkeit, 50g | Sonnenschutzcreme mit Grass-Fed Tallow, Nicht Fettend Sonnenschutz, Beruhigend Tal",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/26794643764276d5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:59:29+02:00"
-    },
-    {
-      "id": 231647,
-      "name": "Logitech G G29 Driving Force Rennlenkrad für PS5, PS4, PC, Mac, F1 Simulator",
-      "category": "elektronik",
-      "price": 151.92,
-      "priceBefore": 198.9,
-      "discount": 24,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312--AALpyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/404ece49af41fbb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:59:14+02:00"
-    },
-    {
-      "id": 315159,
-      "name": "Only & Sons Onsbasic Slim O-Neck 2-Pack Noos",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21y5peWryIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/023daf1cfdf6844f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:58:39+02:00"
-    },
-    {
-      "id": 315158,
-      "name": "Makita D-39992 Rundbürste Ø 100 mm, gewellt, verzinkter Stahldraht, 6 mm Rundschaftaufnahme, Drahtbürste zum Entrosten, Entzundern, Aufrauen und Reinigen von St",
-      "category": "werkzeug",
-      "price": 4.4,
-      "priceBefore": 4.85,
-      "discount": 9,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511A34fLyLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c26683aac647010?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:57:14+02:00"
-    },
-    {
-      "id": 315157,
-      "name": "TUBBZ Splash Bath Fizzer Surprise Blue Bathtub – Mini-Sammelfigur, 5 cm | Splash Mini-Vinylfigur – mit Badewannen-Display, ideal zum Sammeln, Ausstellen und Ver",
-      "category": "drogerie",
-      "price": 4.27,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41HqlBxebbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/099d0d7bc6497a22?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:57:04+02:00"
     }
   ]
 }
