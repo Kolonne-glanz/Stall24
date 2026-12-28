@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-28T13:18:24.518583+00:00",
+  "updated_at": "2026-12-28T13:20:49.493842+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314390,
+      "name": "Hundebürste Unterwolle mit Breiten Edelstahlzinken für Kurz- und Langhaar | Tierhaarbürste mit Ergonomischem Griff, für Katzen, Pferde und Kaninchen, ideal zur ",
+      "category": "drogerie",
+      "price": 6.99,
+      "priceBefore": 14.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41z5-zJeuGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c685e878d953fbf7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:20:19+02:00"
+    },
+    {
+      "id": 314389,
+      "name": "adidas Unisex Kinder Seasonal Essentials Tiberio 3 Stripes Tricot Track Suit, black/white/pure ruby, 6-7 Years",
+      "category": "sonstiges",
+      "price": 29.95,
+      "priceBefore": 60.99,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31u6b4AA80L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9895e5d53f1fc96f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:20:19+02:00"
+    },
+    {
+      "id": 314388,
+      "name": "BOSS SW_Hoodie 10280170 01",
+      "category": "mode",
+      "price": 49.78,
+      "priceBefore": 139.95,
+      "discount": 64,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0c730cd933e53ed2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:18:59+02:00"
+    },
+    {
+      "id": 222590,
+      "name": "Old Spice Wolfthorn Deostick für Männer, 6x50 ml, 24/7 Frisch bei täglicher Anwendung, langanhaltender Duft in Parfumqualität, Schutz vor Gerüchen, Ohne Alumini",
+      "category": "drogerie",
+      "price": 9.84,
+      "priceBefore": 17.01,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41X1cbmPPWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7872674020f18ed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:18:54+02:00"
+    },
+    {
+      "id": 157414,
+      "name": "UGREEN 100W USB C Ladegerät 6-Port, 65W Desktop Ladestation, Laptop Charger | platzsparend für Schreibtisch, PPS Schnellladegerät, kompatibel mit MacBook Pro/Ai",
+      "category": "elektronik",
+      "price": 32.27,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31JvdND4kgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bf4e8f4eb97e7be?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:18:49+02:00"
+    },
     {
       "id": 267789,
       "name": "TUUHAW Highwaist Unterhosen Damen Bamboo Underwear Women Panties L 5er Pack | Bequeme Bambus Damenunterwäsche High Waist, Wöchnerinnen Slip, Atmungsaktiv, Weich",
@@ -2384,20 +2454,6 @@
       "updated": "2026-12-28T13:09:19+02:00"
     },
     {
-      "id": 313403,
-      "name": "BOSS SW_Hoodie 10280170 01",
-      "category": "mode",
-      "price": 37.87,
-      "priceBefore": 139.95,
-      "discount": 73,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BvxzMKE+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c7804cfaabff687?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T13:08:59+02:00"
-    },
-    {
       "id": 308848,
       "name": "568 Loose Straight Hard Rain",
       "category": "mode",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/60bbba63cc706fd2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:46:44+02:00"
-    },
-    {
-      "id": 314138,
-      "name": "Sth Big Seamless String Tanga Damen Nahtlose Unterwäsche Frauen Sport Slip | Tanga Damen Nahtlos,Unsichtbar Unterhosen,Baumwollzwickel Ohne Naht Slip,Scalloped ",
-      "category": "mode",
-      "price": 7.49,
-      "priceBefore": 14.99,
-      "discount": 50,
-      "coupon": "SV761QO3",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Lb3D5I-AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/685977336050035c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:45:04+02:00"
-    },
-    {
-      "id": 28543,
-      "name": "KIVY Trinkflasche 1l aus Tritan - Kohlensäure geeignet & Auslaufsicher | Für Sport, Schule & Büro - Sport Trinkflasche Gym - Wasserflasche für Sprudel - Sportfl",
-      "category": "haushalt",
-      "price": 17.99,
-      "priceBefore": 28.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41dZnl9ogbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a966f4973f315893?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:42:29+02:00"
-    },
-    {
-      "id": 57242,
-      "name": "Levi's Herren 511 Slim",
-      "category": "mode",
-      "price": 49.98,
-      "priceBefore": 64.97,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31pqu+ne14L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8cdc33916d445412?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:42:14+02:00"
-    },
-    {
-      "id": 288351,
-      "name": "WRANGLER - Jeans Herren - Regular Fit - Durables - Schwarz",
-      "category": "mode",
-      "price": 38.79,
-      "priceBefore": 59.95,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312fpu3wMxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/841b32713bf653ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:42:09+02:00"
     }
   ]
 }
