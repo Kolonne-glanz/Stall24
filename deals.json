@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:16:24.108218+00:00",
+  "updated_at": "2026-12-28T07:18:26.565654+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313350,
+      "name": "Tommy Hilfiger Damen Tote Bag Tasche Modern mit Branding, Beige (Safari Canvas), Einheitsgröße",
+      "category": "mode",
+      "price": 46.75,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31xxSEYT7LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/236582d42d54ac14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:18:04+02:00"
+    },
+    {
+      "id": 109313,
+      "name": "PUMA Unisex Epic Flip V3 Flip-Flops, Poised Pink-Berry, 42 EU | Reinschlüpfen und den Sommer spüren, leichtes Fußbett aus EVA und strukturierte Sohle für Strand",
+      "category": "mode",
+      "price": 7.5,
+      "priceBefore": 17.95,
+      "discount": 58,
+      "image": "https://m.media-amazon.com/images/I/41i6zpxtjxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16897a88a0acbc12?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:17:19+02:00"
+    },
+    {
+      "id": 313348,
+      "name": "MONDO Toys - Basket Junior - Basketballkorb mit mobiler Basketballanlage Säule | hohe Stabilität | Höhenverstellbar von 165 bis 205 cm - 18294",
+      "category": "sonstiges",
+      "price": 16.34,
+      "priceBefore": 114.09,
+      "discount": 86,
+      "image": "https://m.media-amazon.com/images/I/31M+Fp5Yv7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d394a43fcae4034e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:17:04+02:00"
+    },
+    {
+      "id": 245707,
+      "name": "IronMaxx Protein Adventskalender 2026 | 24 sportliche Überraschungen für Fitness-Fans | High Protein Riegel, Shakes & mehr | Limitierte Fitness-Geschenkidee",
+      "category": "drogerie",
+      "price": 39.99,
+      "priceBefore": 59.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/51GvOuokPPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b65a3903d76fd7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:16:44+02:00"
+    },
     {
       "id": 292510,
       "name": "Pokémon TCG: Mega Evolution – Delta Reign Elite Trainer Box",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/6375bdb88f2895c4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:12:14+02:00"
-    },
-    {
-      "id": 313230,
-      "name": "WINGO Kapodaster für Westerngitarre Akustik E-Gitarre, 10 Plektren Schwarz | Schnellverschluss, Starke Feder, 10 Rutschfeste Plektren",
-      "category": "medien",
-      "price": 12.79,
-      "priceBefore": 15.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/41WWWQFq+aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc07a3dd81945827?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:11:44+02:00"
-    },
-    {
-      "id": 313229,
-      "name": "Inateck 38.5-46.2L Reiserucksack Erweiterbarer Handgepäck Rucksack,Grau | Spritzwassergeschütztes Carry on Kabinenrucksack Flugzeug Backpack, Herren Damen für 1",
-      "category": "elektronik",
-      "price": 39.98,
-      "priceBefore": 49.99,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/413aJucXKdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/650fb28d7a571f70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:11:34+02:00"
-    },
-    {
-      "id": 313228,
-      "name": "Paintersisters Studio Staffelei 147 - für Keilrahmen bis 200 cm, mit großer Ablage für Malutensilien, Atelierstaffelei aus Buchenholz FSC®, Holzstaffelei",
-      "category": "haushalt",
-      "price": 99.95,
-      "priceBefore": 129.95,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/41lnXsHLaXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5fd47fb0ccdc796a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:11:24+02:00"
-    },
-    {
-      "id": 313227,
-      "name": "Brennenstuhl 1153904314 Steckdosenleiste \"Eco-Line\", 4-fach, schwarz",
-      "category": "werkzeug",
-      "price": 12.61,
-      "priceBefore": 19.77,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/21+bbC+LDeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:11:19+02:00"
     }
   ]
 }
