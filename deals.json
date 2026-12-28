@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T08:42:25.418995+00:00",
+  "updated_at": "2026-12-28T08:44:23.700163+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "id": 285,
+      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
+      "category": "haushalt",
+      "price": 149.0,
+      "priceBefore": 319.0,
+      "discount": 53,
+      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:44:19+02:00"
+    },
+    {
+      "id": 313604,
+      "name": "Sodastream FRESH Wassersprudler Starter Set, 2x CO2-Zylinder & 1-L-Flasche | Sprudelwasser-Maschine mit 2x 60L Quick-Connect CO2-Zylindern und 1L FRESH Kunststo",
+      "category": "haushalt",
+      "price": 65.51,
+      "priceBefore": 99.99,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/41o5+agVJ0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d02467062523e80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:43:49+02:00"
+    },
+    {
+      "id": 313603,
+      "name": "Leader Accessories Garderobe Stauraum - 176x30x84cm Hellgraue Holzmaserung | Metall Garderobenständer mit Schuhablage und Sitzbank Standgarderobe für Jacken Män",
+      "category": "haushalt",
+      "price": 24.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31jnZB6iwjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/21e9dfe075d0f8e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:43:34+02:00"
+    },
+    {
+      "id": 300657,
+      "name": "Ninja BlendBoss Mixer mit tragbarem Becher, Sand DB351EUSD1 | Mixgerät mit abnehmbarem Reisebecher, 3 voreingestellte Auto-Modi",
+      "category": "haushalt",
+      "price": 89.9,
+      "priceBefore": 129.99,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/31lHYwQi+UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a418b7b7ada94636?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:42:54+02:00"
+    },
+    {
+      "id": 313601,
+      "name": "Digitalkamera, AutoFocus 4K 64MP Fotokamera mit Dual-Kamera, 16X Digitalzoom Fotoapparat mit 32 GB SD Karte, 2,8\" Großem Bildschirm Kompaktkamera für Teenager E",
+      "category": "elektronik",
+      "price": 19.98,
+      "priceBefore": 45.68,
+      "discount": 56,
+      "image": "https://m.media-amazon.com/images/I/51nG57P6s6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/139a4e171cd7200f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:42:49+02:00"
+    },
+    {
+      "id": 313600,
+      "name": "Purple Dragon Friseurschere Set 6 Zoll Lila Haarschneideschere Set | (Haarschere & Effilierschere) mit 2 Kamm Haar Bart Trimmen Formung Pflege für Männer Frauen",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51brab0xW0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7095068f1ca68c43?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:42:49+02:00"
+    },
     {
       "id": 313599,
       "name": "2 in 1 - Raclette Set für 8 Personen mit heißer Steinplatte mit Pfännchen & Schaber - Rostfrei & Regulierbar (Eckig)",
@@ -50,18 +122,6 @@
       "url": "https://s.pirat.deals/1ace2049f9618c9c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:42:14+02:00"
-    },
-    {
-      "id": 313595,
-      "name": "Digitalkamera, AutoFocus 4K 64MP Fotokamera mit Dual-Kamera, 16X Digitalzoom Fotoapparat mit 32 GB SD Karte, 2,8\" Großem Bildschirm Kompaktkamera Digital Kamera",
-      "category": "elektronik",
-      "price": 18.98,
-      "priceBefore": 45.86,
-      "discount": 59,
-      "image": "https://m.media-amazon.com/images/I/51VulOGj07L._SL500_.jpg",
-      "url": "https://s.pirat.deals/37fa795d38f55acb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:42:04+02:00"
     },
     {
       "id": 313594,
@@ -1370,78 +1430,6 @@
       "url": "https://s.pirat.deals/236367fab20c84d0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T09:11:14+02:00"
-    },
-    {
-      "id": 169575,
-      "name": "NordicTrack Laufband T Serie 10",
-      "category": "sonstiges",
-      "price": 799.0,
-      "priceBefore": 999.0,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/31pwnHnMGrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0271ed1f6dcf630?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:11:14+02:00"
-    },
-    {
-      "id": 303628,
-      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Blau,M | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41tpftwDlFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e39ac7c7972a6ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:10:44+02:00"
-    },
-    {
-      "id": 313483,
-      "name": "Skechers Damen Summits Diamond Dream Slip-InTurnschuhe, Black Mesh/Gunmetal Trim, 37 EU",
-      "category": "mode",
-      "price": 47.99,
-      "priceBefore": 84.95,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/3197tciL5UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d697cfa085ac16e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:10:39+02:00"
-    },
-    {
-      "id": 313482,
-      "name": "Superfit Mädchen BELINDA Rosa 5560",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 29.95,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/21Ndv0KRN8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2591f5bec60ba88e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:10:29+02:00"
-    },
-    {
-      "id": 313481,
-      "name": "TRIXIE Wohn- und Transporttasche Valery, 29 × 31 × 49 cm, schwarz/grau",
-      "category": "sonstiges",
-      "price": 38.99,
-      "priceBefore": 59.99,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/41puds2X30L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9ad325869d99bd7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:10:24+02:00"
-    },
-    {
-      "id": 313480,
-      "name": "Skechers Damen Pop Back UNO, White Durabuck Mint Suede Trim, 37.5 EU",
-      "category": "mode",
-      "price": 47.31,
-      "priceBefore": 89.95,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/31tiXruRz5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1802b424c820aed2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T09:10:14+02:00"
     }
   ]
 }
