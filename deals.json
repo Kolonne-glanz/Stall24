@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T16:34:29.161229+00:00",
+  "updated_at": "2026-12-28T16:36:28.031238+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314881,
+      "name": "Tommy Hilfiger Herren Core Stretch Slim C-neck Tee Mw0mw27539 Kurzarm T-Shirts, Weiß, M EU",
+      "category": "sonstiges",
+      "price": 15.8,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Crid2LuJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f86c7f21a2300a3c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:36:04+02:00"
+    },
+    {
+      "id": 314880,
+      "name": "TZJS Kinderstiefel Jungen Mädchen Warm winterschuhe(Blau,29) | Schneestiefel Winterschuhe mit Wolle Gefüttert,Wasserdicht Rutschfeste Wintersohle,Outdoor-Aktivi",
+      "category": "mode",
+      "price": 10.92,
+      "priceBefore": 26.6,
+      "discount": 59,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bNn2+MOCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb08cfdc0e409d11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T17:35:59+02:00"
+    },
     {
       "id": 314879,
       "name": "XXL 2 in 1 Set Raclette für 8 Personen - Mit Grillplatte & Fondue Topf Funktion - Tischgrill inkl. Pfännchen & Schaber (Fondue Raclette Set)",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/db1a7e4a235c7b8c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T15:39:49+02:00"
-    },
-    {
-      "id": 314629,
-      "name": "G-STAR RAW Herren Rovic Zip 3D Straight Tapered Pant",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 109.95,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31XTh3dgVPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66946fe059c8dbd1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:39:44+02:00"
-    },
-    {
-      "id": 314628,
-      "name": "G-STAR RAW Herren 3301 Slim Jeans",
-      "category": "mode",
-      "price": 39.86,
-      "priceBefore": 119.95,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41kyWNjtRLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d94f1fd3db122b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T15:39:09+02:00"
     }
   ]
 }
