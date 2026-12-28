@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:38:28.605577+00:00",
+  "updated_at": "2026-12-28T22:40:45.011709+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 182915,
+      "name": "Elektrische Luftpumpe, Akku Fahrradpumpe, Tragbarer Reifenfüller mit Memory, 90s Schnellaufpumpen, Auto-Stopp, präzise Druckkontrolle, LED/SOS bei Pannen, 30 Mi",
+      "category": "werkzeug",
+      "price": 16.14,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51-OEKjJHfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d90085baaec5388?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:39:49+02:00"
+    },
     {
       "id": 315451,
       "name": "Rapoo Winterjacke Herren Skijacke mit Kapuze Warme Fleecejacke Jacke Arbeitsjacke mit Multi Taschen Dicke Hardshelljacke Männer Kurz Parka Schwarz 2XL",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/2f6404abbf65562f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:21:49+02:00"
-    },
-    {
-      "id": 296471,
-      "name": "Mattel Jurassic World Hammond Collection Hypsilophodon-Figur | Dinosaurier-Figur mit Premium-Design, realistische Augen, bewegliche Gelenke und Extra-Kiefer, JK",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sLXUvujhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6129742f87392b53?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:21:19+02:00"
     }
   ]
 }
