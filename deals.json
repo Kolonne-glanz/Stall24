@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:24:25.088743+00:00",
+  "updated_at": "2026-12-28T22:26:23.708423+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315440,
+      "name": "Ekouaer Nachthemd Damen Lang Rundhals und Zwei Taschen Weiße Bl.XXL | Langarm, Henley-Ausschnitt mit Spitze, wunderschöner Blumendruck, bodenlang, warm, bequem,",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 29.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41CmT1iFDPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee7565a8aea3a43b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:24:59+02:00"
+    },
     {
       "id": 303783,
       "name": "Withosent Busy Board für Kleinkinder 5-Schichten, Montessori Spielzeug | Tragbar Activity Board, Baby Sensory Board ab 3 4 5 6 Jahre Mädchen Junge, Grundkenntni",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:15:09+02:00"
-    },
-    {
-      "id": 99723,
-      "name": "COMPO Buchsbaum- und Ilex Langzeit-Dünger 2kg",
-      "category": "elektronik",
-      "price": 6.81,
-      "priceBefore": 11.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/611MKakzKcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/21f1e92fc83f61af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:14:34+02:00"
     }
   ]
 }
