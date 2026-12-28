@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T18:14:26.391628+00:00",
+  "updated_at": "2026-12-28T18:16:25.869701+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315082,
+      "name": "Xerteam 400 ml Seifenspender zur Wandmontage, Badezimmer, Handshampoo und Duschgel, Waschmittelbehälter, für Küche, Büro, Hotel und Schule",
+      "category": "haushalt",
+      "price": 3.79,
+      "priceBefore": 5.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Lsqm8EMTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87418147c1b8c60c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:16:04+02:00"
+    },
+    {
+      "id": 227979,
+      "name": "DANISH ENDURANCE Merino Schlauchschal, Multifunktionstuch, Grau, One size | Multifunktionales Bandana, Atmungsaktive & Geruchshemmende Doppellage für Skifahren,",
+      "category": "mode",
+      "price": 19.95,
+      "priceBefore": 32.95,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31r0SjEjVjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2528c4c38cef244a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:15:34+02:00"
+    },
+    {
+      "id": 287664,
+      "name": "adidas Unisex Kinder Adilette Aqua Kids Slipper, Core Black/Ftwr White/Core Black, 34 EU",
+      "category": "mode",
+      "price": 11.0,
+      "priceBefore": 20.0,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59d69432a445308e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:14:54+02:00"
+    },
+    {
+      "id": 226372,
+      "name": "PUMA Unisex Rebound V6 Turnschuhe, Puma White Puma Black Shadow Gray, 43 EU",
+      "category": "mode",
+      "price": 42.95,
+      "priceBefore": 69.95,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31i28+urMOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e8d6c27a77741cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:14:29+02:00"
+    },
     {
       "id": 315078,
       "name": "Plus Size BH ohne Nähte unsichtbarer Schnitt, voll abdeckend & Push-up, mit verstellbaren Trägern, atmungsaktiv und bequem",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/9f4eebb775c8c7ce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:04:44+02:00"
-    },
-    {
-      "id": 314826,
-      "name": "Nattork Eiskunstschuhe, Doppel-Sicherheits-Ankle-Unterstützung, lustige Eiskunstschuhe für den Außenbereich",
-      "category": "sonstiges",
-      "price": 33.99,
-      "priceBefore": 49.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41NI4SdK4QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7122c07b793b8d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:04:34+02:00"
-    },
-    {
-      "id": 314825,
-      "name": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer mit APP, 6D HIFI | 48EQ, 56 Std Spielzeit, In Ear Kopfhörer Kabellose Kopfhörer, 4 ENC Noise Cancelli",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 119.99,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41OKYQHON1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/939e1c09b8580c15?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:03:49+02:00"
-    },
-    {
-      "id": 196134,
-      "name": "PDBEST Magnetische Power Bank für Magsafe 10000mAh Externe Handyakkus | Schnellladen LED-Display 22,5W Wireless Power Bank Mini mit Type-C/USB-A powerbank für i",
-      "category": "elektronik",
-      "price": 17.94,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DsEyf39YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91d0df0fbf788198?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:02:29+02:00"
-    },
-    {
-      "id": 296677,
-      "name": "Ring Intercom Video (neueste Gen.) und Fire TV Stick 4K Plus | Upgrade für deine Gegensprechanlage",
-      "category": "elektronik",
-      "price": 72.99,
-      "priceBefore": 184.98,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21WVzjwMMlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3168d1f94dc7e796?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:01:34+02:00"
     }
   ]
 }
