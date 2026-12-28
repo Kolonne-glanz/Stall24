@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T20:26:53.281343+00:00",
+  "updated_at": "2026-12-28T20:28:23.260353+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312627,
+      "name": "Meta Glasses, Fury AI Glasses, Schwarz, Gläser: Braun mit Farbverlauf | Quadratisch, 12-MP-Kamera, Video in 3K, 6 Mikrofone, Unisex, Standard, anpassbar, Brille",
+      "category": "medien",
+      "price": 199.0,
+      "priceBefore": 309.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31c5-1CqISL._SL500_.jpg",
+      "url": "https://s.pirat.deals/375c53fcad4a1664?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:27:49+02:00"
+    },
+    {
+      "id": 315298,
+      "name": "Sublevel Damen Print-Hoodie Sweatshirt mit Allover Motiv orange XS",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 39.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uy2HbyyqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59fcaaaf6c1d7a14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:27:14+02:00"
+    },
     {
       "id": 315297,
       "name": "OtterBox Defender Pro Pixelsnap Hülle für Pixel 11/Pixel 11 Pro, Schwarz | stoßfest, sturzsicher, extrem robust, Schutzhülle mit Magneten, 7X getestet nach Mili",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/205d4c788ddcc535?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:57:49+02:00"
-    },
-    {
-      "id": 315043,
-      "name": "Beugo Nasenhaar Wachs Set, Nasenhaarentfernung Wachs, Nose Wax Kit | NasenlöCher Entfernen für Herren und Frauen, Nasenwachs mit 100g Wax Perlen, 20 Nasenwachs ",
-      "category": "drogerie",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41E+sKEalEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3769db3b4a58d1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:57:04+02:00"
-    },
-    {
-      "id": 169767,
-      "name": "Ravensburger Puzzle Challenge: Pokémon - 1000 Teile Puzzle für Erwachsene | 1000 Teile Pokémon Puzzle, Hoher Schwierigkeitsgrad, Erwachsenenpuzzle, Geschenk",
-      "category": "spielzeug",
-      "price": 6.99,
-      "priceBefore": 16.99,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61fL1VYyqWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8a94c605202a7ba?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:56:54+02:00"
     }
   ]
 }
