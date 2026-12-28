@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T12:04:35.996626+00:00",
+  "updated_at": "2026-12-28T12:06:27.507254+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295855,
+      "name": "GoveeLife Smart WLAN-Wassermelder Boden, 5 Wassersensoren mit Hub | 550 m Ultra-Reichweite, WLAN-Wassersensor mit Hoch Alarm, E-Mail/App-Push, 5 J. Batterielauf",
+      "category": "werkzeug",
+      "price": 32.29,
+      "priceBefore": 47.49,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31co+nHHT2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/78e6cfd16784c1e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:05:44+02:00"
+    },
+    {
+      "id": 314211,
+      "name": "AIDEAONE Kleider für Mädchen Mädchenkleid Schmetterling Bunte Kleid Kinderkleid Langarm 6-7 Jahre, M",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ZERn5S0AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c394371759e756e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:05:29+02:00"
+    },
     {
       "id": 6414,
       "name": "Oral-B iO Series 10 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, iOSense, Electric Toothbrush mit 7 Putzmodi für Zahnpflege",
@@ -3472,34 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/41nO9f8vpbL._SL500_.jpg",
       "url": "https://s.pirat.deals/fd389768e42e293d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:30:59+02:00"
-    },
-    {
-      "id": 170685,
-      "name": "PawHut Hundekäfig Möbel 2 Türen Große Hunde bis 25 kg 90 x 58 x 65 cm Grau | Kissen, 2 Verriegelungen, Metall Hundebox, Zuhause Indoor, Hundehütte, Beistelltisc",
-      "category": "sonstiges",
-      "price": 37.45,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zqfy38JdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b68f90d12d3d40e1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:30:59+02:00"
-    },
-    {
-      "id": 158137,
-      "name": "PUMA teamLIGA26 Trainingshose",
-      "category": "sonstiges",
-      "price": 11.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31oePHVEDEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d43f0c87503e7801?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:30:59+02:00"
     }
