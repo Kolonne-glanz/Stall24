@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T04:52:32.307183+00:00",
+  "updated_at": "2026-12-28T04:54:22.022379+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313130,
+      "name": "ProGrade Digitaler CFexpress Typ A Mobiler Kartenleser USB-C 3.2 (PGM12) | Übertragungsgeschwindigkeiten von bis zu 10 Gbit/s für schnelle Dateiübertragungen in",
+      "category": "elektronik",
+      "price": 49.49,
+      "priceBefore": 65.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31AAfNUmc-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1be43266958d0d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:53:34+02:00"
+    },
+    {
+      "id": 313129,
+      "name": "Eichhorn Color Kleines Spiele-Center, 7-teilig, ab 12 Monaten | Motorikschleife, Zählrahmen, 5 Steckbausteinen, Birkenholz und MDF, bunt lackiertes Holz, 20 x 2",
+      "category": "spielzeug",
+      "price": 27.04,
+      "priceBefore": 34.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/4194iWUxUpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e9ac9921c850408?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:53:19+02:00"
+    },
+    {
+      "id": 313128,
+      "name": "ENYA XMARI Smarte E-Gitarre set, integrierten Effekten mit 5W-Lautsprecher | Kohlefaser-Korpus, USB-C-Aufnahme, Kopfhörerausgang, 39-Zoll-Komplettset mit Gigbag",
+      "category": "medien",
+      "price": 224.99,
+      "priceBefore": 299.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/41f91YaYTvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9e73f8f585ecd8f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T05:52:54+02:00"
+    },
     {
       "id": 313127,
       "name": "Playstation Sony PS5 DualSense Wireless Controller Weiß",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/a07d4c02b7ff4b4e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T03:06:09+02:00"
-    },
-    {
-      "id": 313009,
-      "name": "Accentra Geschenkset Frauen BATHING RITUALS in schönem Korb, 4tlg. Badeset Geschenk mit Duschgel, Schaumbad, Seife & Netzschwamm – Wellness Set für Frauen & Mäd",
-      "category": "drogerie",
-      "price": 14.58,
-      "priceBefore": 17.66,
-      "discount": 17,
-      "image": "https://m.media-amazon.com/images/I/51MTKG6NJaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9dfc282329b8cab9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:05:14+02:00"
-    },
-    {
-      "id": 106335,
-      "name": "Microsoft Surface Laptop, 13.8\" | Snapdragon X Elite | 16GB RAM, 512GB SSD | 13.8\" LCD Touchscreen | Copilot+ PC | Schwarz | Windows 11 Home | 7. Edition",
-      "category": "elektronik",
-      "price": 949.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/41avMz1OeiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b8bcc4b2174729d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:05:04+02:00"
-    },
-    {
-      "id": 313007,
-      "name": "GAMEMAX RGB 850G Netzteil PC 850W Vollmodulares, 80 Plus Gold, LLC + DC‑DC, ARGB Sync, Japanische Kondensatoren, 140mm ARGB FDB Lüfter, 9 Schutzfunktionen, 10 J",
-      "category": "elektronik",
-      "price": 65.99,
-      "priceBefore": 89.99,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/41emt+flhQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7146574506fd5bbd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T03:04:44+02:00"
     }
   ]
 }
