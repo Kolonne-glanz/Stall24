@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T12:20:59.088027+00:00",
+  "updated_at": "2026-12-28T12:22:25.463182+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314254,
+      "name": "Tommy Hilfiger Herren Hemdjacke Extra Lw Shirt Jacket Leicht, Grün (Eclipse Green), XL",
+      "category": "mode",
+      "price": 39.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31XdjO4fD6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f4cc0ab35acc498?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:21:24+02:00"
+    },
+    {
+      "id": 314253,
+      "name": "Qedertek Solar Bodenleuchten Aussen Garten - 16 Stück 8 LED Solarleuchten Außenleuchte Warmweiß, Led Solar Gartenleuchten Wasserdicht Solarlampen für Garten, Ra",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 48.0,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51tCZfO0KJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49fd6f482816f49e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:21:09+02:00"
+    },
     {
       "id": 124648,
       "name": "Gritin Schlafmaske für Seitenschläfer Damen & Herren 3D Bequem Schlafbrille | Hautfreundlich Lichtblockierend, Ergonomische Augenmaske mit Verstellbar Gummiband",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d309c0852f03dd4c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:45:09+02:00"
-    },
-    {
-      "id": 314000,
-      "name": "PUMA Herren Teamjaws Graphic Jersey Trikots (1er Pack)",
-      "category": "sonstiges",
-      "price": 6.0,
-      "priceBefore": 24.35,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41usqvzLroL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7521148985d237b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:44:34+02:00"
-    },
-    {
-      "id": 313999,
-      "name": "Tommy Hilfiger Damen Jogginghose Sweatpants Lang, Blau (Navy Blazer), XS",
-      "category": "mode",
-      "price": 20.79,
-      "priceBefore": 54.99,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31YOVF19suS._SL500_.jpg",
-      "url": "https://s.pirat.deals/accf757380f011c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:44:29+02:00"
     }
   ]
 }
