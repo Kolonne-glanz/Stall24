@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T07:34:42.258057+00:00",
+  "updated_at": "2026-12-28T07:36:23.579979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "id": 289410,
+      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
+      "category": "drogerie",
+      "price": 20.02,
+      "priceBefore": 54.0,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:36:14+02:00"
+    },
+    {
+      "id": 313393,
+      "name": "Fadlash DIY Wimpernverlängerungsset 0.07 D Curl Mix 8-16mm 100D Fluffy Wispy Einzellaschen Cluster Wimpern Mit Kleber Und Versiegelung Wimpernset Remover Und Pi",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 13.11,
+      "discount": 70,
+      "image": "https://m.media-amazon.com/images/I/51-JHZSWqKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/548b765bf1f95158?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:36:09+02:00"
+    },
+    {
+      "id": 313392,
+      "name": "Tamaris Comfort Damen Slip On Sneaker zum Schlupfen Vegan, Schwarz (Black Uni), 40 EU",
+      "category": "mode",
+      "price": 27.0,
+      "priceBefore": 69.95,
+      "discount": 61,
+      "image": "https://m.media-amazon.com/images/I/31RocYpviJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1251416a95e9ebed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:35:59+02:00"
+    },
+    {
+      "id": 313391,
+      "name": "IBAKOM Blumenmädchenkleid Mädchen Elegant: Schulterfrei Sommerkleid Satin mit Schleife Rücken - Festlich Prinzessinkleid für Hochzeit Geburtstag Party weiß 4-5 ",
+      "category": "mode",
+      "price": 8.54,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31Wn+SAZlIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3c345f663bb96688?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:35:54+02:00"
+    },
     {
       "id": 313390,
       "name": "Kühne Fasskraut 2 Minuten Fix & Fertig Sauerkraut, 425ml",
@@ -892,18 +940,6 @@
       "updated": "2026-12-28T08:02:19+02:00"
     },
     {
-      "id": 313316,
-      "name": "Fadlash DIY Wimpernverlängerungsset 0.07 D Curl Mix 8-16mm 100D Fluffy Wispy Einzellaschen Cluster Wimpern Mit Kleber Und Versiegelung Wimpernset Remover Und Pi",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 12.99,
-      "discount": 69,
-      "image": "https://m.media-amazon.com/images/I/51B3b3pKMSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/94789aa6c7258745?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:01:59+02:00"
-    },
-    {
       "id": 313314,
       "name": "Capslpad Sofabezug Waschbar, rutschfeste Dicke Sofa, BaumwolleWeiß 70x180cm | Für 2 3 4 Sitzer, Ledersofa, Familien mit Kindern und Haustieren, Wohnzimmer, Chai",
       "category": "haushalt",
@@ -1394,54 +1430,6 @@
       "url": "https://s.pirat.deals/38aadb06d9869db0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T07:38:09+02:00"
-    },
-    {
-      "id": 313274,
-      "name": "Cricut Entgitterungsset, 5 teilig Werkzeugset",
-      "category": "haushalt",
-      "price": 18.29,
-      "priceBefore": 29.49,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/315h5InTDLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0160e47683960ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:37:59+02:00"
-    },
-    {
-      "id": 313273,
-      "name": "Skechers Damen Uno Pop Back Sneakers, White Durabuck Mint Suede Trim, 38 EU",
-      "category": "mode",
-      "price": 43.0,
-      "priceBefore": 89.95,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/31tiXruRz5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf93fc9b90612de9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:37:04+02:00"
-    },
-    {
-      "id": 249687,
-      "name": "FALKE Herren Wandersocken TK2 Explore M So Wolle Funktionsmaterial antiblasen dick 1 Paar, Grau Asphalt Melange 3180, 42-43",
-      "category": "sonstiges",
-      "price": 17.95,
-      "priceBefore": 27.0,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/412mMHNCweL._SL500_.jpg",
-      "url": "https://s.pirat.deals/274c90f41190e999?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:37:04+02:00"
-    },
-    {
-      "id": 291955,
-      "name": "Logitech G G923 Racing Wheel und Pedale für PS5, PS4, PC, Mac – Schwarz | TRUEFORCE bis zu 1000 Hz Force Feedback, F1 Simulator für SIM-Racing-Spieler, Playstat",
-      "category": "elektronik",
-      "price": 229.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/316yB3c2O5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/084a23bb772ab692?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T07:36:14+02:00"
     }
   ]
 }
