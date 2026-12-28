@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T18:12:36.014898+00:00",
+  "updated_at": "2026-12-28T18:14:26.391628+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315078,
+      "name": "Plus Size BH ohne Nähte unsichtbarer Schnitt, voll abdeckend & Push-up, mit verstellbaren Trägern, atmungsaktiv und bequem",
+      "category": "mode",
+      "price": 8.41,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41vFdg5d3TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0817068e65c1305?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:12:49+02:00"
+    },
+    {
+      "id": 302046,
+      "name": "Milka Biscoff Tafelschokolade, 90 g (24er-Pack) | Milka Alpenmilchschokolade mit knusprigen Lotus Biscoff-Keksstückchen für einzigartigen Genuss",
+      "category": "lebensmittel",
+      "price": 30.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cUV8LPVSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab54c93baf548ee8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T19:12:49+02:00"
+    },
     {
       "id": 87748,
       "name": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - saftiges Hühnchen pur, 12er Pack (12 x 125 g), getreidefrei mit extra viel Fleisch",
@@ -3056,20 +3084,6 @@
       "updated": "2026-12-28T17:21:04+02:00"
     },
     {
-      "id": 314856,
-      "name": "Plus Size BH ohne Nähte unsichtbarer Schnitt, voll abdeckend & Push-up, mit verstellbaren Trägern, atmungsaktiv und bequem",
-      "category": "mode",
-      "price": 8.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41G7N5hlHsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/856504316652f2ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:21:04+02:00"
-    },
-    {
       "id": 314854,
       "name": "COLDFILL Milchaufschäumer Elektrisch, 400ml, Automatischer Milchschäumer | 8-in-1 für Heiße & Kalte Schäume, Spülmaschinengeeignet, Abnehmbares, Leise, für Capp",
       "category": "haushalt",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/21WVzjwMMlL._SL500_.jpg",
       "url": "https://s.pirat.deals/3168d1f94dc7e796?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T17:01:34+02:00"
-    },
-    {
-      "id": 273361,
-      "name": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz | Homeoffice | 1920 x 1080 | FHD Auflösung | HDMI 2.1 | 4ms | 99% sRGB | AMD FreeSync | Anti-Glare | 2 x 3W Speakers",
-      "category": "elektronik",
-      "price": 88.99,
-      "priceBefore": 129.0,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-gCWkjf7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffefe35124c541e0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T17:01:34+02:00"
     }
