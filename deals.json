@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:48:35.079313+00:00",
+  "updated_at": "2026-12-28T01:50:37.951819+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312992,
+      "name": "IBF 120 cm Schwarz Moderne Schuhbank Schuhschrank Sitzbank mit Stauraum | Farmhouse Design Holz Metall Sitzbank Schuhbank Schuhschrank Stauraum Sitzfläche Flur ",
+      "category": "haushalt",
+      "price": 79.99,
+      "priceBefore": 99.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41Wk-ganMsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fae8ffe28fc1bac7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:49:54+02:00"
+    },
     {
       "id": 312991,
       "name": "Camper Brutus+ Women Mid boot Burgundy 36 (EU)",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/658c4771dd2e8222?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:13:39+02:00"
-    },
-    {
-      "id": 291425,
-      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
-      "category": "spielzeug",
-      "price": 89.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:12:29+02:00"
     }
   ]
 }
