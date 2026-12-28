@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T20:12:25.702497+00:00",
+  "updated_at": "2026-12-28T20:14:36.813723+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 81888,
+      "name": "Rieker Damen Kurzstiefel 52532",
+      "category": "mode",
+      "price": 34.9,
+      "priceBefore": 59.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41u2Fc8Mb1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5679cb7fba002516?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:14:29+02:00"
+    },
+    {
+      "id": 267775,
+      "name": "Elektrische Grillbürste, Kabelloser Grillreiniger mit LED-Licht & Drucksensor, Max 1100RPM, 180Min Laufzeit, 3 Köpfen, Potent Elektrische Grill Reinigungsbürste",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/418UoFux-AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b9cf20482dfbaab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:14:09+02:00"
+    },
     {
       "id": 315282,
       "name": "PH PandaHall 170 Stück 12mm Grün Perlen Set, 10 Stile Glas-Acryl-Perle Runde Strass Perle Craft lose Perlen für Armband Halskette Ohrring DIY Handwerk Beadable ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/4a8615422c49d96e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:49:34+02:00"
-    },
-    {
-      "id": 315026,
-      "name": "Elektrische Grillbürste Akku, 3-Stufen 300-450 U/min, 180° Bürstenkopf, 70-90 Min Laufzeit, 2 Bürstenköpfe, Hitzebeständig bis 200°C, Edelstahlborsten ohne Ablö",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41husOV+1VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a337172fee1c0b56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:47:34+02:00"
-    },
-    {
-      "id": 315025,
-      "name": "Skechers Herren Summits Key Pace Slip-InTurnschuhe, Black Mesh, 48.5 EU",
-      "category": "mode",
-      "price": 47.99,
-      "priceBefore": 84.95,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Wa1be5OXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7f81b09840f2a8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:47:04+02:00"
     }
   ]
 }
