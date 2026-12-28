@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T12:26:34.298319+00:00",
+  "updated_at": "2026-12-28T12:28:25.897615+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314261,
+      "name": "Grebarley Dartpfeile Metallspitze,12 Stück Profi steeldart Pfeile 20/22/24g",
+      "category": "sonstiges",
+      "price": 15.19,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51FPuHoVn+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c09233fe2bec0e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:27:49+02:00"
+    },
+    {
+      "id": 50203,
+      "name": "Soundcore by Anker V20i Open-Ear Kopfhörer verstellbare Ohrhaken, BT 5.4 | komfortabel, Fester Halt, starker Bass, rauschfreie Telefonate, IP55, LED, 36h Akku, ",
+      "category": "elektronik",
+      "price": 35.0,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31EVlj70VkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:27:09+02:00"
+    },
+    {
+      "id": 117483,
+      "name": "16 Staubsaugerbeutel Typ GN für Miele Complete C3, C2, Classic C1 | Ersetzt GN · 24-teiliges Set mit 4 Motor- und 4 Abluftfiltern · Mehrschicht-Mikrofaser hält ",
+      "category": "haushalt",
+      "price": 16.99,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41w3mwzXX1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c8b70ad682f46df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T13:27:04+02:00"
+    },
     {
       "id": 3579,
       "name": "Siddhe V-Ausschnitt Bluse 3/4 Ärmel Damen Oberteile Casual Tunika Tops Arbeit Hemd Longshirt Reißverschluss A-Linie T-Shirt Elegant Business Damenblusen Schwarz",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/b4cb54acc6afd282?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:48:59+02:00"
-    },
-    {
-      "id": 314007,
-      "name": "JACK & JONES Jjerush Bomber Noos Pls - Plus Size | Regular Fit, Einfarbig, Langarm, Normal, Outdoor, Bei max. 30°C im schongang waschen",
-      "category": "sonstiges",
-      "price": 31.49,
-      "priceBefore": 59.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31zSEHMnSKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/748e81b616d454e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:48:09+02:00"
-    },
-    {
-      "id": 314006,
-      "name": "Handcreme für trockene, rissige Hände, Osterkorbfüller, Geschenke für Frauen, Mädchen, Muttertagsgeschenke, Lehrer-Wertschätzungsgeschenke, natürlicher Pflanzen",
-      "category": "drogerie",
-      "price": 2.99,
-      "priceBefore": 5.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rVhjlJ31L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2b146d4913f6c3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:47:24+02:00"
-    },
-    {
-      "id": 16450,
-      "name": "2er-Pack 25W USB C Ladegerät für Samsung/iPhone mit 2M Super Fast Ladekabel | Netzteil Adapter für Samsung Galaxy S26/S25/S24/S23/S22/S21 Ultra/S21+/S20/Note20/",
-      "category": "elektronik",
-      "price": 12.34,
-      "priceBefore": 19.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4157+Ai4OGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9d3c8180cb9edce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T11:47:19+02:00"
     }
   ]
 }
