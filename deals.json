@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T11:14:29.698360+00:00",
+  "updated_at": "2026-12-28T11:16:24.312741+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 191376,
+      "name": "PONY DANCE Thermovorhang Kälteschutz Graue Blickdichte Vorhänge mit Ösen | 2er Set H245 x B140cm, Gardinen Abdunkelnd, für Wohnzimmer Schlafzimmer Guten Schlaf,",
+      "category": "haushalt",
+      "price": 19.76,
+      "priceBefore": 31.95,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PtmIKCUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4982362196f2e06c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T12:15:54+02:00"
+    },
     {
       "id": 314086,
       "name": "Pioneer Camp Herren Jacke Übergangsjacke Steppjacke Packbar für Freizeit Wandern Reisen Lightweight Puffer Jacket(Black;XL)",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/b0070757c90fee0b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T11:00:04+02:00"
-    },
-    {
-      "id": 298006,
-      "name": "SUIDEK Displayport KVM Switch 2 PC 2 Monitore, DP In HDMI Out 4K@60Hz | mit 4 USB- Ports für 2 DP-IN teilen sich 2 HDMI-OUT, inklusive Desktop-Controller und 5V",
-      "category": "elektronik",
-      "price": 23.39,
-      "priceBefore": 39.5,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41MJ+IXSDjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ac931f1abe58af9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:59:39+02:00"
     }
   ]
 }
