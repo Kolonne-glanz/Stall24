@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T20:40:45.675343+00:00",
+  "updated_at": "2026-12-28T20:42:25.101631+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 247189,
+      "name": "CLIDOR Teekanne mit Siebeinsatz - 1,6 Liter, Teekanne mit Stövchen nutzbar | verstärkte Glasstärke für bessere Isolierung, Glasteekanne, Thermo Teezubereiter, r",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51x5a6ZrzlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49e69885a8ad2277?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:41:29+02:00"
+    },
+    {
+      "id": 315325,
+      "name": "Siemens iQ100 Einbauherd Set mit Elektrokochfeld 60 x 60 cm EQ110KAVB | Made in Germany, Schnellaufheizung, Gleichmäßige Hitzeverteilung, Edelstahl",
+      "category": "haushalt",
+      "price": 669.89,
+      "priceBefore": 779.0,
+      "discount": 14,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/317zQhtUVHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0e5ce69c1dd332f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T21:41:19+02:00"
+    },
     {
       "id": 315324,
       "name": "Havaianas Aloha Herren FlipFlop White/White/Green Olive 39 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/cccf23bf4a24b2b8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:10:24+02:00"
-    },
-    {
-      "id": 312231,
-      "name": "GUESS Damen FATEMA2 Sneaker, Beige/braun, 40 EU",
-      "category": "mode",
-      "price": 52.25,
-      "priceBefore": 105.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tb14jwaaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc329bfd6d840002?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:09:54+02:00"
-    },
-    {
-      "id": 290202,
-      "name": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und Nero | Abnehmbarer Deckel, LED Beleuchtung und Classic Design, Boden aus Edelstahl und Schnel",
-      "category": "haushalt",
-      "price": 18.67,
-      "priceBefore": 25.99,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Sy9OUk6JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a750d968651926ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:09:49+02:00"
     }
   ]
 }
