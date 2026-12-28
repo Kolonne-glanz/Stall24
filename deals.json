@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:10:42.041045+00:00",
+  "updated_at": "2026-12-28T19:12:24.966923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315182,
+      "name": "Valery Madelyn Holz Weihnachtsdeko mit LED Lichtern, Skandinavische Hütte Rustikale Weihnachtshaus Dekoration Fensterdeko mit Elch, Baum Winter Hüttenlandschaft",
+      "category": "haushalt",
+      "price": 8.54,
+      "priceBefore": 22.99,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XEX5TC+6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/92e440fe4ad58a55?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:12:14+02:00"
+    },
+    {
+      "id": 300764,
+      "name": "Kopfhörer Kabellos Bluetooth 5.3 In Ear Bluetooth Kopfhörer kabellose USB-C | Bluetooth 5.3-Verbindung, tiefer Bass, klare Anrufe, Dual-LED-Display, USB-C-Ladun",
+      "category": "elektronik",
+      "price": 11.89,
+      "priceBefore": 39.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UmJkabLTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/01a6601e9b232a2f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T20:11:09+02:00"
+    },
     {
       "id": 315180,
       "name": "Turandoss 3Pcs Layered Halskette für Damen Vergoldete Kette Verstellbar | Layering kette Mit Anhänger,Personalisiert Kette Schmuck Wunderschöne Halskette als Ne",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ddcade727aa3cd83?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T18:01:29+02:00"
-    },
-    {
-      "id": 314927,
-      "name": "AIMIBO 4K 5G Wireless Display Adapter – Plug & Play Filme, Shows & Live von Smartphone, Laptop auf Monitor/Projektor, Kompatibel mit i*OS, Android, Windows, Mac",
-      "category": "elektronik",
-      "price": 31.65,
-      "priceBefore": 49.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31FTX6-qahL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e929b13b8122b76?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:01:24+02:00"
-    },
-    {
-      "id": 101537,
-      "name": "Logitech Brio 500 Full-HD-Webcam, 1080p Webcam, USB-C-Kabel, Rosa | USB Webcam mit Doppelmikrofon, Rauschunterdrückung, automatischer Lichtkorrektur und Zeigemo",
-      "category": "elektronik",
-      "price": 81.43,
-      "priceBefore": 119.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31rtJWgpN5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/723b7f04d629b088?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T18:01:24+02:00"
     }
   ]
 }
