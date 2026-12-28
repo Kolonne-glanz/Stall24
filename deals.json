@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T03:02:23.484454+00:00",
+  "updated_at": "2026-12-28T03:04:22.718205+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313054,
+      "name": "Ainostone Tischlampe Kabellos 2 Stück LED Tishcleuchte Aufladbar Akku mit 3 Farbmodi+RGB Stufenlos Dimmbar Nachttischlampe Touch Control IP54 Wasserdicht für Wo",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/41vMBUrgJtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80fc193874e6de8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:03:14+02:00"
+    },
+    {
+      "id": 230559,
+      "name": "LEGO City Feuerwehrboot 60373 | Spielzeug ab 5 Jahren, Jungen & Mädchen, 3 Minifiguren, Jetpack, Feuerwehr-Boot-Spielzeug, Rennboot, Geschenkidee, 144 Teile",
+      "category": "spielzeug",
+      "price": 14.45,
+      "priceBefore": 19.99,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/519xrOKZd9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea59fd175e09c15e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:03:09+02:00"
+    },
+    {
+      "id": 74741,
+      "name": "PHILIPS Kaffeevollautomat LatteGo 2300 Serie, Schwarz, 4 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, Farb-Touch-Display, SilentBr",
+      "category": "haushalt",
+      "price": 399.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/51NpjCjAnnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/276dc2df628bce2c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:03:04+02:00"
+    },
+    {
+      "id": 313051,
+      "name": "fan decor Real Madrid Wandschild aus gebürstetem Aluminium - Offiziell | Offizielles Real Madrid Wappen auf gebürstetem Aluminium, Metall-Optik, 55 x 40 cm, was",
+      "category": "sonstiges",
+      "price": 24.99,
+      "priceBefore": 34.49,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/41Q7z9j1BsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/045325f2296d2e18?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:02:59+02:00"
+    },
     {
       "id": 313050,
       "name": "Reolink 4K Wi-Fi 6 PTZ Überwachungskamera Aussen mit Einstellbar Flutlicht | 3000 Lumen Flutlicht(3000K~6500K), Auto-Tracking-Zoom, Lokaler KI-Videosuche, 270° ",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/84f8c70cc4c92078?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:58:04+02:00"
-    },
-    {
-      "id": 312934,
-      "name": "Suplint Multivitamin für Männer – Vitamin Komplex hochdosiert – 180 Kapseln | Nahrungsergänzungsmittel Männer mit Zink, Selen & B12 – Vitamin A-Z mit D3 & Magne",
-      "category": "drogerie",
-      "price": 15.89,
-      "priceBefore": 21.99,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/51JNHDENtLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/035dbbaf96fd2e10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:56:44+02:00"
-    },
-    {
-      "id": 69647,
-      "name": "Braun Barttrimmer Series 3, Kabelloser Bartschneider Herren, BT3525, Grau | Bart Rasierer mit Ultrascharfer Klinge, Trimmer mit 50 Min. Akku, Bartrasierer, Inkl",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/41IWqsUke+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7dc00504c2e2b8b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:56:19+02:00"
-    },
-    {
-      "id": 2277,
-      "name": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9565, Titan | Bart Rasierer mit 52 Längen, Trimmer mit 180 Min. Akku, Wasserdicht, Inkl. 14 Barbe",
-      "category": "drogerie",
-      "price": 109.99,
-      "priceBefore": 199.99,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/41HnKYUmT2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/327bae8615973e43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:55:59+02:00"
-    },
-    {
-      "id": 60810,
-      "name": "Braun Rasierer Herren Elektrisch Series 6, 62-G1200si, Grau | Kabelloser Elektrorasierer, Barttrimmer, 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. 1 Präzi",
-      "category": "drogerie",
-      "price": 89.99,
-      "priceBefore": 214.99,
-      "discount": 58,
-      "image": "https://m.media-amazon.com/images/I/41mQHdbV4SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/073e9fb74ffc8195?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:54:44+02:00"
     }
   ]
 }
