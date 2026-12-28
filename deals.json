@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T17:52:35.992847+00:00",
+  "updated_at": "2026-12-28T17:54:26.348664+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 42390,
+      "name": "Soehnle Küchenwaage Page Compact 300, Haushaltswaage bis 5 kg (1-g-genau) | Lebensmittelwaage mit Tara-Funktion, LCD-Display, Sensor-Touch, extraflach, Abschalt",
+      "category": "drogerie",
+      "price": 10.99,
+      "priceBefore": 20.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31y-FbGdtbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/455b3fe9d933c2e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:54:14+02:00"
+    },
+    {
+      "id": 195811,
+      "name": "Oral-B iO Series 2 Elektrische Zahnbürste, Grün | Inkl. 1 Aufsteckbürste, Reise-Etui, GUT GETESTET von STIFTUNG WARENTEST, Electric Toothbrush mit 3 Putzmodi fü",
+      "category": "drogerie",
+      "price": 48.92,
+      "priceBefore": 79.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518Dj0upUmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38fba24440c32c68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:53:54+02:00"
+    },
+    {
+      "id": 5830,
+      "name": "Ninja SLUSHi Maschine für Slush, Eis-Cocktails, Frappé, 1,9 L, Stone Gold | Milchshakes & gefrorener Saft, ohne Eis oder Vorbereitungsaufwand, WhisperChill-Tech",
+      "category": "haushalt",
+      "price": 229.99,
+      "priceBefore": 349.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pZG23gjCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ff2d6ae7d3539bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:53:19+02:00"
+    },
+    {
+      "id": 253544,
+      "name": "Basteln Mädchen 5 6 7 8 9 Jahre, Diamond Painting Kinder Baseballkappe Set | Geburtstag Geschenk Mädchen 5-10 Jahr, 3D Schmetterling Bastelset Kinder ab 6+ Jahr",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51kdayBH8wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67034de628cc5ad9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T18:52:44+02:00"
+    },
     {
       "id": 315033,
       "name": "MAGCOMSEN Winter Pullover für Herren Sweatshirts Fleece Baumwolle Sweater | Sportlich&Lässig,Weiches Fleece-Futter, Thermo Crewneck Langarmshirt,Longsleeve Outd",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/01112b1f5e85a13f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T16:43:39+02:00"
-    },
-    {
-      "id": 313546,
-      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Aprikose,M | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 36.99,
-      "discount": 78,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41h5c2iOCtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8bce8a1ac81da547?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:43:34+02:00"
-    },
-    {
-      "id": 186381,
-      "name": "GDOR 1100W Pürierstab, 3 In 1 Stabmixer Edelstahl, Stufenlos Geschwindigkeitseinstellung Hand Blender Mit 2 Schneebesen",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419oExzoStL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14cec96b72f550da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:43:34+02:00"
-    },
-    {
-      "id": 312255,
-      "name": "adidas Unisex Kinder Terrex Ax4R Mid Rain.Rdy Hiking Traxion Kids Shoes, Cblack/Grefou/Greysix, 38 2/3 EU",
-      "category": "mode",
-      "price": 55.25,
-      "priceBefore": 85.0,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3169m0eGP3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce2af424b1580759?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:42:49+02:00"
-    },
-    {
-      "id": 314782,
-      "name": "KADAX Aufbewahrungsbox mit Deckel, 12 x 12 x 10,5 cm, Aufbewahrungskorb | Kunststoffbox für Bad, Küche und Büro, kleine Aufbewahrung Box aus Kunststoff, mini Or",
-      "category": "haushalt",
-      "price": 7.0,
-      "priceBefore": 13.99,
-      "discount": 50,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/418FZKd0feL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c458258b888363e8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T16:41:29+02:00"
     }
   ]
 }
