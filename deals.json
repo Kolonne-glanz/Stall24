@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T23:01:14.525421+00:00",
+  "updated_at": "2026-12-28T23:02:24.586507+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315470,
+      "name": "adidas Unisex Kinder TENSAUR Run 3.0 Shoes Children, Clear Pink/Cloud White/Pulse Magenta, 28 1/2 EU",
+      "category": "mode",
+      "price": 17.5,
+      "priceBefore": 38.0,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311wIrITQeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e18f7b7b0d8f933a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:01:44+02:00"
+    },
+    {
+      "id": 315469,
+      "name": "Handstaubsauger Akku 32000Pa, Autostaubsauger Kabellos, Mini Staubsauger | 1-Knopf-Selbstentleerung & 4-in-1 mit bürstenlosem Motor, 3 Stufen, ideal für Tierhaa",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KFSSCMoGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00b91b5ada474bbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T00:01:39+02:00"
+    },
     {
       "id": 315468,
       "name": "PUMA Unisex Popcat 20 BX Badelatschen, White-Black, 40.5 EU | Schnell reingeschlüpft, sofort entspannt, mit gepolstertem Riemen und weicher, dämpfender Sohle au",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/317c55f52dc55c56?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:34:39+02:00"
-    },
-    {
-      "id": 304331,
-      "name": "Nasenhaartrimmer, wiederaufladbare kabellose Ohr Augenbrauen Trimmen Werkzeug Dual-Edge-Klingen Rasierapparat einfache Reinigung mit Anzeigelampe für Mann Frau ",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21Ko7LlACWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/79e208a207541c6c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:33:49+02:00"
-    },
-    {
-      "id": 782,
-      "name": "Amazon Fire TV Stick 4K Plus | 4K-Streaming in Kinoqualität, Dolby Vision/Atmos, Free- und Live-TV, Finde Serien schneller mit Alexa+",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 84.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31vHh0YX3hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89fa613f17c7b4ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:31:39+02:00"
     }
   ]
 }
