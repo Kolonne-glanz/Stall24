@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T22:26:23.708423+00:00",
+  "updated_at": "2026-12-28T22:28:22.935441+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 231461,
+      "name": "Severin Single-Kochplatte, Campingkocher, Edelstahl, 1.500 W | Stufenloser Drehregler, 18,5cm Heizring, Kontrollleuchte, platzsparend für kleine Küche, Büro ode",
+      "category": "haushalt",
+      "price": 22.39,
+      "priceBefore": 39.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+s6tBmGwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/651771e3732d92df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T23:26:29+02:00"
+    },
     {
       "id": 315440,
       "name": "Ekouaer Nachthemd Damen Lang Rundhals und Zwei Taschen Weiße Bl.XXL | Langarm, Henley-Ausschnitt mit Spitze, wunderschöner Blumendruck, bodenlang, warm, bequem,",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/2059107b4d55ad49?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T20:16:34+02:00"
-    },
-    {
-      "id": 302022,
-      "name": "Hisense WD3S8043BW3 Waschtrockner, ConnectLife, 16 Programme 8 Kg, waschen 5Kg trocknen, 54 Liter 1400 Umin, Dampffunktion, JetWash, Anti-Allergie Program, Auto",
-      "category": "haushalt",
-      "price": 398.05,
-      "priceBefore": 529.0,
-      "discount": 25,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bvr8qZOKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T20:15:09+02:00"
     }
   ]
 }
