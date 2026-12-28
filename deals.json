@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T10:48:22.907765+00:00",
+  "updated_at": "2026-12-28T10:50:41.963938+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298444,
+      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
+      "category": "drogerie",
+      "price": 19.38,
+      "priceBefore": 37.99,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:49:44+02:00"
+    },
+    {
+      "id": 314009,
+      "name": "Rieker Damen Stiefel 45900-60 beige Gr. 40",
+      "category": "mode",
+      "price": 28.4,
+      "priceBefore": 64.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tU43NDcNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/234051c921e817f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:48:59+02:00"
+    },
+    {
+      "id": 293266,
+      "name": "VARTA Batterien 9V, 1 Stück, Longlife Max Power, Alkaline Block-Batterie | 6LP3146/6LR61 mit 9 V, langlebige Blockbatterie, bis 10 Jahre lagerfähig, für Rauchme",
+      "category": "elektronik",
+      "price": 2.49,
+      "priceBefore": 4.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61SNKOVMXCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4cb54acc6afd282?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T11:48:59+02:00"
+    },
     {
       "id": 314007,
       "name": "JACK & JONES Jjerush Bomber Noos Pls - Plus Size | Regular Fit, Einfarbig, Langarm, Normal, Outdoor, Bei max. 30°C im schongang waschen",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/af65d30c36657836?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T10:30:49+02:00"
-    },
-    {
-      "id": 313751,
-      "name": "Tommy Jeans Herren Jeans Hose Austin Slim Fit, Blau (Denim Dark), 28W/32L",
-      "category": "mode",
-      "price": 19.8,
-      "priceBefore": 59.9,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41q1n4+GyML._SL500_.jpg",
-      "url": "https://s.pirat.deals/d1bd4e18e4c76972?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:30:04+02:00"
-    },
-    {
-      "id": 302345,
-      "name": "essence all about matt! fixing compact powder duo, 2er-Set, mattes Finish | Puder mit leichter Deckkraft, 2 Kompaktpuder und Amazon exklusive Puderquaste, trans",
-      "category": "drogerie",
-      "price": 2.27,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41I30lupz9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c41ec2e4484d2d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:30:04+02:00"
-    },
-    {
-      "id": 313749,
-      "name": "Wiha Schraubendreher SoftFinish® electric PlusMinus/Pozidriv (30701) SL/PZ2 x 100 mm VDE geprüft, stückgeprüft, ergonomischer Griff für kraftvolles Drehen, Allr",
-      "category": "werkzeug",
-      "price": 10.24,
-      "priceBefore": 15.46,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21OHpCRR8BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e0908af6a241017?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T10:29:29+02:00"
     }
   ]
 }
