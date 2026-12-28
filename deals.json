@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:20:43.356745+00:00",
+  "updated_at": "2026-12-28T15:22:26.942834+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314743,
+      "name": "Bosch Professional Metallbohrer HSS-G geschliffen (Ø 4,3 mm)",
+      "category": "werkzeug",
+      "price": 3.69,
+      "priceBefore": 4.31,
+      "discount": 14,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31L8jOP0qLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e6a824a3b95d3fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:21:04+02:00"
+    },
     {
       "id": 314742,
       "name": "Tommy Jeans Damen Pufferjacke Midi mit Kapuze, Blau (Dark Blue), M",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/56a38ae92ae47e94?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:52:34+02:00"
-    },
-    {
-      "id": 314485,
-      "name": "Denash KI-Ohrhörer Zur Sprachübersetzung mit Echtzeit-Übersetzung von Angesicht zu Angesicht für Multinationale Meetings, 144 Unterstützte Sprachen, Ergonomisch",
-      "category": "elektronik",
-      "price": 5.55,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31H+jooShZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3cef21a38fee46c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:52:29+02:00"
     }
   ]
 }
