@@ -560,6 +560,16 @@
       user-select: all;
     }
 
+    .deal-abo-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #b45309;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+
     .deal-copy-code {
       padding: 4px 11px;
       border-radius: 8px;
@@ -1206,6 +1216,7 @@
         const oldPrice = parsePrice(d.priceBefore);
         const discount = Number(d.discount || 0);
         const code = getDealCode(d);
+        const isAbo = Boolean(d.subscribeAndSave);
 
         return `
           <div class="deal-card">
@@ -1220,10 +1231,13 @@
                   </div>
                 </div>
               </a>
-              ${code ? `
+              ${(code || isAbo) ? `
                 <div class="deal-code-row">
-                  <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
-                  <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
+                  ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
+                  ${code ? `
+                    <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
+                    <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
+                  ` : ""}
                 </div>
               ` : ""}
             </div>
@@ -1409,8 +1423,6 @@
   </script>
 
   <!-- STALL24 Live-Alert (>= 75%) -->
-  
-
   <script>
     (function () {
       const NTFY_TOPIC = "stall24-deals-75-de-x9k4m2p7";
@@ -1476,7 +1488,7 @@
 
             gain.gain.setValueAtTime(0.001, now + start);
             gain.gain.linearRampToValueToTime(0.45, now + start + 0.02);
-            gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+            gain.gain.exponentialRampToValueToTime(0.001, now + start + dur);
 
             osc.connect(gain);
             gain.connect(ctx.destination);
