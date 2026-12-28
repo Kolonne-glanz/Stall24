@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:30:54.191558+00:00",
+  "updated_at": "2026-12-28T01:32:23.619581+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312973,
+      "name": "Hazet 919-1 Schwenkbare Verlängerung, Innenvierkant 12,5 mm (1/2 Zoll) 45 mm Länge",
+      "category": "werkzeug",
+      "price": 13.49,
+      "priceBefore": 22.66,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/319M5X00PgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ebc8c5b4836e77b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T02:32:19+02:00"
+    },
     {
       "id": 300149,
       "name": "iSinbox Smart Beamer 4K Heimkino mit Netflix, Outdoor Projektor mit 2x15W Dolby Audio, 360° Drehständer,Autofokus,6D Trapezkorrektur,1500 ANSI Projector Mobiler",
@@ -1430,18 +1442,6 @@
       "url": "https://s.pirat.deals/14e36f4f33a5907f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T01:05:59+02:00"
-    },
-    {
-      "id": 312853,
-      "name": "Tamaris Damen Stiefel Leder beige 40",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 79.95,
-      "discount": 64,
-      "image": "https://m.media-amazon.com/images/I/31AnB35ifXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86836bce506426d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T01:05:54+02:00"
     }
   ]
 }
