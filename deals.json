@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-28T07:58:23.077965+00:00",
+  "updated_at": "2026-12-28T08:01:00.400836+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 81459,
+      "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
+      "category": "lebensmittel",
+      "price": 18.82,
+      "priceBefore": 30.24,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/51EBc3DlF4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5e22d2dfa534d987?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:00:44+02:00"
+    },
+    {
+      "id": 313460,
+      "name": "Geox Jungen Jr Federico C Schuhe",
+      "category": "mode",
+      "price": 48.32,
+      "priceBefore": 82.95,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/41hfBBabFkS._SL500_.jpg",
+      "url": "https://s.pirat.deals/7bf3ec4fb0a9c6c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T09:00:14+02:00"
+    },
+    {
+      "id": 313459,
+      "name": "REV AquaForm Ausschalter - Wechselschalter Feuchtraum IP44, Aufputz, grau",
+      "category": "werkzeug",
+      "price": 3.49,
+      "priceBefore": 5.98,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/31cGUCfRK-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9be13a3cf11b4cfd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:59:19+02:00"
+    },
+    {
+      "id": 313458,
+      "name": "EFOGEP Renaissance Kleid Damen, Mittelalter Kleid Off-Shoulder Dunkelgrün S | Glockenärmel, Elastische Taille, Fließender Stoff, Ideal als Kostüm für LARP, Mitt",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 24.26,
+      "discount": 59,
+      "image": "https://m.media-amazon.com/images/I/31AwA7RxbSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/72a60b3a7bfa670c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:58:54+02:00"
+    },
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:58:34+02:00"
+    },
+    {
+      "id": 7159,
+      "name": "Amazon Echo Show 15 (neueste Generation), 15,6-Zoll-Full-HD-Smart-Display | Familien-Organisationszentrale, Integriertes Fire TV, Alexa-Sprachfernbedienung, Kra",
+      "category": "elektronik",
+      "price": 219.99,
+      "priceBefore": 379.99,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/21W9uJYR2hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f284519bcfdb103?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T08:58:34+02:00"
+    },
     {
       "id": 286626,
       "name": "Lichterkette Außen 30M, 300 LEDs Warmweiß Lichterkette Weihnachtsbaum | IP44 Wasserdicht mit 8 Modi und Memory,Weihnachtsbeleuchtung für Innen Außen, Deko Garte",
@@ -1370,78 +1442,6 @@
       "url": "https://s.pirat.deals/ca999aac854968c9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T08:15:59+02:00"
-    },
-    {
-      "id": 410,
-      "name": "OOONO Co-Driver NO1: Warnt vor Tempo-Kontrollen und Gefahren im Straßenverkehr in Echtzeit - Automatisch aktiv nach Verbindung zum Smartphone über Bluetooth",
-      "category": "auto",
-      "price": 26.49,
-      "priceBefore": 49.95,
-      "discount": 47,
-      "image": "https://m.media-amazon.com/images/I/41yXtNN7G8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd47183211079e68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:15:04+02:00"
-    },
-    {
-      "id": 313340,
-      "name": "APART Fashion Damen Satin Abendkleid, Rückenfreies Wickelkleid, Spaghettiträger Maxikleid, Hochzeitsgast-Outfit, tiefes V-Ausschnitt Cocktail Party Kleid, Ballk",
-      "category": "mode",
-      "price": 37.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31MIRW6vjQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70877f798a488dc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:14:59+02:00"
-    },
-    {
-      "id": 308936,
-      "name": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo, Schwarz (Triple Black/Adrenaline Rush), 40",
-      "category": "mode",
-      "price": 27.8,
-      "priceBefore": 79.9,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/41XvXrGp7hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcd3ebe2b02eec68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:14:19+02:00"
-    },
-    {
-      "id": 217870,
-      "name": "Hitster Movies & TV Soundtracks Erweiterung – Partyspiel für Erwachsene | 154 Musikkarten, Party- & Kartenspiel für Erwachsene und Familien, 2 bis 10 Spieler, a",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/51Fi9RKJTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0a8aaf47ac61658?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:13:34+02:00"
-    },
-    {
-      "id": 313337,
-      "name": "Under Armour Herren Charged Pursuit 4 BL Shoes Weiß 44.5",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 65.0,
-      "discount": 65,
-      "image": "https://m.media-amazon.com/images/I/31+N5-HyrfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b66ac78b31784546?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:12:54+02:00"
-    },
-    {
-      "id": 302550,
-      "name": "Powerbank für MagSafe,10000mAh Externe Handyakkus mit Kabel 20W,Grau | Schnellladen Kabelloses Ladegerät mit LED-Anzeige & USB-C EIN/Ausgang, Reise-Essential fü",
-      "category": "elektronik",
-      "price": 27.99,
-      "priceBefore": 109.99,
-      "discount": 75,
-      "image": "https://m.media-amazon.com/images/I/41YYbHWqdEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9aa5a7167150f9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T08:12:49+02:00"
     }
   ]
 }
