@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-28T21:46:37.273969+00:00",
+  "updated_at": "2026-12-28T21:48:24.174292+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315397,
+      "name": "NAME IT Jungen Nmmryan Slim SWE 2472-th Noos Jeanshose, Dark Blue Denim, 98 EU",
+      "category": "mode",
+      "price": 17.65,
+      "priceBefore": 26.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41u0Rx78H0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/887e129c496c22dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:48:09+02:00"
+    },
+    {
+      "id": 315396,
+      "name": "Vlazom Damen Fleece Schlafanzug Lang mit Rundhals Pyjama Set L，Grau | Vordertaschen, Ohne Kapuze, Geeignet für Herbst & Winter, zu Hause Freizeit",
+      "category": "mode",
+      "price": 19.79,
+      "priceBefore": 32.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31lECUtzxGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a18fe70eae03ab9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T22:47:29+02:00"
+    },
     {
       "id": 315395,
       "name": "MELAYR Deckenlampe, 21W LED Deckenleuchte 3 Lichtfarben 3000K/4500K/6500K | Modern Design Lampe Decke mit Memory-Funktion 1650 lm, CRI ≥80, für Schlafzimmer Woh",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5b4c48b6da0d3292?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T19:48:04+02:00"
-    },
-    {
-      "id": 66997,
-      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
-      "category": "spielzeug",
-      "price": 10.49,
-      "priceBefore": 19.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:46:34+02:00"
-    },
-    {
-      "id": 13180,
-      "name": "Govee Smart Glühbirne E27, WLAN LED Lampe RGBWW 800lm,dimmbare,2 Stück | Smart Bulb kompatibel mit Matter, Alexa und Google Assistant, 16 Millionen DIY-Farben,5",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 19.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41f72Gn9vKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78c36a975f685dbf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T19:46:04+02:00"
     }
   ]
 }
