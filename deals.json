@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T13:30:55.327702+00:00",
+  "updated_at": "2026-12-28T13:32:30.338582+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314422,
+      "name": "SUNNYCLUE 1200 Stück Kunststoffperlen Ohne Loch Vasenfüller Großpackung Goldene Und Silberne Highlights Runde Kunst Kunst Make Up Perle Lose Kleine Perle Für Fü",
+      "category": "haushalt",
+      "price": 9.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61vb-osg-mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/17c796f7b6cca88a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:32:19+02:00"
+    },
+    {
+      "id": 313679,
+      "name": "KAISER plastic® Akustikpaneele | Farbe: Eiche | Wandpaneele in verschiedenen Formaten | Deko Wohnzimmer | Wanddeko in Holz | Akustik Paneele Wand | Lamellenwand",
+      "category": "werkzeug",
+      "price": 94.05,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41opU5EbCCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36416d2e487821d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:32:19+02:00"
+    },
+    {
+      "id": 314420,
+      "name": "Denash Seilzugstarter, Praktischer RC-Auto-Seilzugstarter, Auto-Seilzugstarter, RC-Auto-Elektrostart-Reparaturwerkstatt für zu Hause",
+      "category": "spielzeug",
+      "price": 5.07,
+      "priceBefore": 25.32,
+      "discount": 80,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41byh8+fgnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/437b15d0b867cd52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:31:39+02:00"
+    },
     {
       "id": 58020,
       "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/5d19c1949de87a66?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:51:44+02:00"
-    },
-    {
-      "id": 314170,
-      "name": "LIEBESKIND Berlin Shopper M Monogram aus Rindsleder",
-      "category": "mode",
-      "price": 53.6,
-      "priceBefore": 152.61,
-      "discount": 65,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41QkGnHhqCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/25bd5a61aac4ea34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:51:29+02:00"
-    },
-    {
-      "id": 296850,
-      "name": "Tommy Hilfiger Herren Lightweight Packable Puffer Vest Daunenweste, Königsblau/EIS/Marineblau Colorblock, 3X",
-      "category": "mode",
-      "price": 57.23,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Eo0P0Vo+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/965a373f541d9288?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:51:19+02:00"
-    },
-    {
-      "id": 314168,
-      "name": "adidas Unisex Baby Essentials Linear Logo Jogger Track Suit, clear pink/white, 12-18 Months",
-      "category": "sonstiges",
-      "price": 25.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Sy3e752XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2a92b39ae9b57264?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:51:14+02:00"
     }
   ]
 }
