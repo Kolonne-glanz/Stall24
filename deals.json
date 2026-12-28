@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-28T03:32:22.991275+00:00",
+  "updated_at": "2026-12-28T03:34:24.002489+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 26723,
+      "name": "GLACIER FRESH Wasserfilter Kompatibel mit Jura E8, E6, S8, Z8, Z6, 6er Pack",
+      "category": "haushalt",
+      "price": 47.99,
+      "priceBefore": 59.99,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/41z9R264KrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e57d54326540feae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:33:44+02:00"
+    },
+    {
+      "id": 313073,
+      "name": "BOLASEN Nagelkleber Extra Stark für Tips & künstliche Nägel, Schnelltrocknender Nail Glue mit Pinsel, für Nagelreparatur, Strass & Nail Art, langlebiger Halt, 6",
+      "category": "elektronik",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41855KJA8VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ceb6a61c8500bc3a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:33:29+02:00"
+    },
+    {
+      "id": 313074,
+      "name": "Waterdrop Wasserfilter Kompatibel mit Smart, Smart+, 24233, Jura E8, E6 (2) | Kompatibel mit Jura Kaffeevollautomat, mit RFID Filterpatrone, Reduzieren PFAS, PF",
+      "category": "haushalt",
+      "price": 17.99,
+      "priceBefore": 23.99,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/310Bs-XhGoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c07978cd816e3718?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:33:29+02:00"
+    },
+    {
+      "id": 313072,
+      "name": "Permanent Dauerbackfolie für Thermomix TM7 zubehör, 28.5 X 21.5CM Antihaftbeschichtet Backunterlage Wiederverwendbares Premium-Backpapier, Hitzebeständig bis 25",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 5.93,
+      "discount": 16,
+      "image": "https://m.media-amazon.com/images/I/416YxbI891L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a5fe8c287862563?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:33:24+02:00"
+    },
+    {
+      "id": 135126,
+      "name": "GLACIER FRESH Wasserfilter Kompatibel mit Jura E8, E6, S8, Z8, Z6, 4er Pack",
+      "category": "haushalt",
+      "price": 29.57,
+      "priceBefore": 45.99,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/41aiFo46fsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f200e52dcce9248e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T04:32:24+02:00"
+    },
     {
       "id": 313070,
       "name": "Güde Hochdruckreiniger GHD 1800-135 (230 V, 1800 W, 135 bar max. Druck, 468 l/h max. Fördervol., 50°C max. Wassertemp., inkl. 5 m HD-Schlauch, Pistole & Lanze, ",
@@ -1382,66 +1442,6 @@
       "url": "https://s.pirat.deals/8eff6113509081c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T02:13:24+02:00"
-    },
-    {
-      "id": 310776,
-      "name": "FJALLRAVEN Hoja Bike Frame Fold Bag",
-      "category": "sonstiges",
-      "price": 25.46,
-      "priceBefore": 33.89,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/41mvTNGcehL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd97ecec9db96ef0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:12:34+02:00"
-    },
-    {
-      "id": 302682,
-      "name": "Spear & Jackson 4550DF Edelstahl-Grabegabel mit Hartholz-Y-Griff | 4 spiegelpolierte Edelstahlzinken, einteiliger Hartholzstiel, zum Umgraben & Bodenlockern, Tr",
-      "category": "garten",
-      "price": 20.0,
-      "priceBefore": 30.03,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/31mzrH7YyyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e11b9bb29ce11127?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:12:29+02:00"
-    },
-    {
-      "id": 301851,
-      "name": "Calvin Klein Damen Jeans Hose High Rise Skinny Fit, Blau (Denim Medium), 25W/30L",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 34.71,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/315T8zbSmAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfcc606fe003066c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:12:04+02:00"
-    },
-    {
-      "id": 312952,
-      "name": "Champion Damen Shock Absorber S015f-Active Shaped Support Sport-BH, Opaque [NA], Schwarz, 80F",
-      "category": "mode",
-      "price": 30.64,
-      "priceBefore": 44.9,
-      "discount": 32,
-      "image": "https://m.media-amazon.com/images/I/31SqD6IdZtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dff82b8a649853ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:11:14+02:00"
-    },
-    {
-      "id": 312951,
-      "name": "Schiesser Herren Schlafanzug lang - Modern Bonded",
-      "category": "mode",
-      "price": 39.95,
-      "priceBefore": 79.95,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/31V7Ka9bN5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9f99fed8eccc87a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T02:10:04+02:00"
     }
   ]
 }
