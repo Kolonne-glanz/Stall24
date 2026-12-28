@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T05:54:37.051119+00:00",
+  "updated_at": "2026-12-28T05:56:26.026401+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 313206,
+      "name": "TOM TAILOR Rosa Damen Rucksack Backpack Handtasche Klein Mittelblau",
+      "category": "mode",
+      "price": 16.0,
+      "priceBefore": 32.39,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/31L+echgGGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ba760b43099e47f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:56:24+02:00"
+    },
+    {
+      "id": 301519,
+      "name": "Purple Dragon Friseurschere Set 5,5 Zoll Lila Haarschneideschere Set (Haarschere & Effilierschere) mit 2 Kamm Haar Bart Trimmen Formung Pflege für Männer Frauen",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 29.99,
+      "discount": 80,
+      "image": "https://m.media-amazon.com/images/I/51brab0xW0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b683a587422c2a80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:55:29+02:00"
+    },
+    {
+      "id": 313204,
+      "name": "Under Armour Jungen Surge 5 Sneakers Grau 38",
+      "category": "mode",
+      "price": 18.0,
+      "priceBefore": 45.0,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31irqw-r+AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a0c81c73fa80d47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:55:14+02:00"
+    },
+    {
+      "id": 311054,
+      "name": "Jack Wolfskin Damen Parana Pants Wanderhose, Schwarz, 42 EU",
+      "category": "sonstiges",
+      "price": 47.49,
+      "priceBefore": 149.95,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/31M5LpYMvuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44cfce5755ad4df6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T06:54:54+02:00"
+    },
     {
       "id": 313202,
       "name": "JAKO Damen Trainingshose One, Kurzgrößen, schwarz, 19 | Schwarz, 8400DS-800, 19",
@@ -1394,54 +1442,6 @@
       "url": "https://s.pirat.deals/de2d982d89574e7d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T04:52:54+02:00"
-    },
-    {
-      "id": 313086,
-      "name": "greenandco 10 Stück GU10 LED warmweiss, 2.5W 450lm, 36° Abstrahlwinkel | GU 10 LED Leuchtmittel, 230V, 3000K, ersetzt 44W, Energieeffizienzklasse A, flimmerfrei",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/4141kahk5hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85b931cab944ee58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:51:19+02:00"
-    },
-    {
-      "id": 313085,
-      "name": "Chameye 4K 60fps NDI HX3 PTZ-Kamera, KI Auto-Tracking, 20-Fach optischer Zoom, HDMI/USB/3G-SDI/LAN/PoE für Live-Gottesdienste, Bildungs, konferenzen, (NDI-Lizen",
-      "category": "elektronik",
-      "price": 579.0,
-      "priceBefore": 729.0,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/41zvYW85mrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d8cdfcea89ebd077?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:51:19+02:00"
-    },
-    {
-      "id": 313084,
-      "name": "Fjällräven Damen Stina W Jacket, Indigo Blue, M EU",
-      "category": "sonstiges",
-      "price": 152.55,
-      "priceBefore": 229.95,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/412SQ8q6kBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd7d1c5c52e4bd5f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:50:34+02:00"
-    },
-    {
-      "id": 309873,
-      "name": "Helly Hansen Damen W Adore Puffy Parka, Schwarz, M",
-      "category": "sonstiges",
-      "price": 156.85,
-      "priceBefore": 330.0,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/31aidBHhWsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6340728010b2b01f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T04:49:39+02:00"
     }
   ]
 }
