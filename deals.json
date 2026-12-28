@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:40:42.106116+00:00",
+  "updated_at": "2026-12-28T14:42:24.861297+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314634,
+      "name": "Evshine Damen Hausschuhe Winter Plüsch Memory-Schaum,Rosa,39/40EU | Weiche Bequeme Hausschuhe, Robuste Gummisohle, Maschinenwaschbar, Innen-und Außen",
+      "category": "mode",
+      "price": 18.99,
+      "priceBefore": 28.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qgHy91BRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd3553829fb32691?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T15:42:14+02:00"
+    },
     {
       "id": 302410,
       "name": "Milka MMMAX Nussini – Alpenmilch-Schokolade mit feiner Haselnusscreme, Nüssen und knuspriger Waffel – 270 g",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/a127f6f5a5d9a829?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:13:34+02:00"
-    },
-    {
-      "id": 79266,
-      "name": "Logitech G G502 X Plus kabellose Gaming-Maus - Schwarz | 44K-Sensor, 13 Bedienelemente, Lightspeed Wireless, RGB, 130 Std. Akkulaufzeit, USB-C, kabellose Maus f",
-      "category": "elektronik",
-      "price": 92.33,
-      "priceBefore": 149.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Vl5r7CwCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9cc007b7e847a8d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:12:59+02:00"
     }
   ]
 }
