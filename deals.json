@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-28T15:32:23.813228+00:00",
+  "updated_at": "2026-12-28T15:34:24.200147+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314764,
+      "name": "Pentel EnerGel XM BL77 Gelschreiber mit Druckmechanik, schwarz (1 Stück)",
+      "category": "haushalt",
+      "price": 2.29,
+      "priceBefore": 5.48,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21sAyexNP+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/347348c4ee4dc3cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:33:59+02:00"
+    },
+    {
+      "id": 314763,
+      "name": "Tragbarer 4G 5G -Router, SIM -Kartensteckplatz 300 Mbit/S Mobiler Hotspot, Verbinden Sie Bis zu 10 Geräte für Reisereisen, Kompakt und Einfach zu Transportieren",
+      "category": "elektronik",
+      "price": 6.4,
+      "priceBefore": 31.84,
+      "discount": 80,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/212+DF-eKhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0451c9d2de4e115?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:33:54+02:00"
+    },
+    {
+      "id": 314762,
+      "name": "Uniprodo Saunaofen, 4,5 kW, 30 bis 110 °C, inkl. Steuerung | Überhitzungsschutz, einfache Bedienung, Zeitschaltuhr, Wandmontage möglich, Saunagröße 3–6 m³, Time",
+      "category": "werkzeug",
+      "price": 137.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AeqHsAdeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/597994c28f62153b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T16:33:49+02:00"
+    },
     {
       "id": 4562,
       "name": "Anker Kabelloses Ladepad Pad, Qi-Zertifiziert 10W Max für Samsung | Kompatibel mit iPhone 18/17/16/15/14 Serie, AirPods (Ohne Netzteil, Nicht kompatibel mit Mag",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/7b8d2ada57e64b08?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T14:57:09+02:00"
-    },
-    {
-      "id": 314508,
-      "name": "3-Zoll-Saugnapf-Handpumpe, Industrielles Oberflächenreparaturzubehör und Kfz-Reparaturbefestigungen",
-      "category": "werkzeug",
-      "price": 3.95,
-      "priceBefore": 19.76,
-      "discount": 80,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Cnu8ccsGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec1676dccca7854b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:57:04+02:00"
-    },
-    {
-      "id": 314509,
-      "name": "Jack Wolfskin Vojo Tour Texapore MID W",
-      "category": "mode",
-      "price": 32.56,
-      "priceBefore": 157.35,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31V3dUl7N+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/923fbea236589965?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:57:04+02:00"
-    },
-    {
-      "id": 314507,
-      "name": "Copic Sketch Marker | G43 (Pistachio) | Profi-Alkoholmarker | Nachfüllbarer Pinselmarker, mit Doppelspitze | 358 Farben | Leicht mischbar, wischfest + schnell t",
-      "category": "haushalt",
-      "price": 5.55,
-      "priceBefore": 8.2,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21x6SglIJEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0ae090b94864808?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T14:57:04+02:00"
     }
   ]
 }
