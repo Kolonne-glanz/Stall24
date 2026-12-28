@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-28T13:14:31.653548+00:00",
+  "updated_at": "2026-12-28T13:16:23.701521+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314383,
+      "name": "OutPro Herren Skijacke Winterjacke Warme FleecejackeWasserdicht Winddicht Funktions Baumwolljacke Winterjacke Outdoor WandernTibetisch schwarz,M",
+      "category": "mode",
+      "price": 53.99,
+      "priceBefore": 79.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rkKKCz3LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/865cf2c15567631b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:15:54+02:00"
+    },
+    {
+      "id": 314382,
+      "name": "Pokèmon PKW4857 - Battle Action Pikachu 30 cm, interaktive Figur | Über 100+ einzigartige Reaktionen mit Lichtern und Sounds plus Ballwerfer mit Zubehör",
+      "category": "spielzeug",
+      "price": 34.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410yaGzYPUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/193cf15c29ef7bb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:15:49+02:00"
+    },
+    {
+      "id": 314381,
+      "name": "12 Stück Flaschentüten Weihnachten aus Jute, Wein Geschenktüten Set | Elegante Weinflaschen Verpackung mit Anhängern. Perfekte kleine Geschenke und festliche We",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 13.99,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ZA4em7ZwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3284a34d6bdb3f24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:15:24+02:00"
+    },
+    {
+      "id": 314380,
+      "name": "Tischeckenschutz Niedlicher Schreibtischkantenschutz",
+      "category": "haushalt",
+      "price": 3.64,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hIqqPXCnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/804bc24748bbb8fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T14:14:59+02:00"
+    },
     {
       "id": 57326,
       "name": "UGREEN FineTrack S Tracker Kompatibel mit SmartThings (2 Pack) | Smarttag mit 550 Tagen Batterielaufzeit, 7 Tage Verlaufsverfolgung, Bluetooth Tracker für Galax",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/de5349eb8b1b575f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T12:42:04+02:00"
-    },
-    {
-      "id": 314132,
-      "name": "Clearblue Ovulationstest Fortschrittlich & Digital + Schwangerschaftstest | Inklusive 1 Schwangerschaftstest, Ergebnis in 1 Minute, Misst LH und Östrogen (E3G),",
-      "category": "drogerie",
-      "price": 48.22,
-      "priceBefore": 52.99,
-      "discount": 9,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51q0Ee9NS1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/62e6eed50f49a826?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:40:49+02:00"
-    },
-    {
-      "id": 269205,
-      "name": "Ätherische Öle Set 18 x 10 ml, Teebaum, Lavendel, Eukalyptus, Weihrauch, Zitronengras, Rosmarin, Orange, Minze, Zitrone, Bergamotte, Ylang-Ylang, Grapefruit, Ka",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 39.99,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51R+ImQkYxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab4ad91ef1d664d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:40:34+02:00"
-    },
-    {
-      "id": 249578,
-      "name": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g Mäntel (1 Stück), Schwarz (Schwarz), M",
-      "category": "mode",
-      "price": 134.1,
-      "priceBefore": 299.0,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/319huwAPiRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f7f1e955e951c8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:39:24+02:00"
-    },
-    {
-      "id": 731,
-      "name": "Nintendo Switch 2",
-      "category": "medien",
-      "price": 498.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31NOUnDw5KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40176d6ab06e2ac9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T12:38:49+02:00"
     }
   ]
 }
