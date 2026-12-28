@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-28T00:06:24.043224+00:00",
+  "updated_at": "2026-12-28T00:08:23.452815+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 120,
   "deals": [
+    {
+      "id": 312858,
+      "name": "Under Armour Herren Turbulence 3 Shoes Blau 44",
+      "category": "mode",
+      "price": 32.0,
+      "priceBefore": 95.0,
+      "discount": 66,
+      "image": "https://m.media-amazon.com/images/I/31uhJb5kVML._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca111628922eda45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:08:24+02:00"
+    },
+    {
+      "id": 312857,
+      "name": "Calvin Klein Herren Tank Top Badge Muscle aus Baumwolle, Weiß (Bright White), M",
+      "category": "mode",
+      "price": 30.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "image": "https://m.media-amazon.com/images/I/31Sbpvj0pGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44413e92f49e3791?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:07:34+02:00"
+    },
+    {
+      "id": 312856,
+      "name": "Under Armour Herren Rogue 6 Sneakers Schwarz 42.5",
+      "category": "mode",
+      "price": 34.0,
+      "priceBefore": 85.0,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/31BWc-oWpEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14ff4ccedfe7ae8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-28T01:06:34+02:00"
+    },
     {
       "id": 312855,
       "name": "Calvin Klein Herren Gürtel Mono Plaque aus Leder, Schwarz (Black/Pewter), 90 cm",
@@ -1406,42 +1442,6 @@
       "url": "https://s.pirat.deals/4464bc9bf7f635d9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-27T23:46:24+02:00"
-    },
-    {
-      "id": 237115,
-      "name": "ECOVACS T90S PRO Omni Saugroboter mit Wischfunktion, 40.000 Pa,Blast | T90 Upgrade, OZMO Roller 3.0, TruEdge 3.0 Kantenreinigung, ZeroTangle 4.0, Schnellladen m",
-      "category": "haushalt",
-      "price": 549.0,
-      "priceBefore": 799.0,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/349b2414a66a47d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:45:54+02:00"
-    },
-    {
-      "id": 312737,
-      "name": "NAME IT Nmfvix 2P Ls Top",
-      "category": "mode",
-      "price": 10.39,
-      "priceBefore": 21.99,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/31jBoSaDq4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/92f08c2de1911555?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:45:14+02:00"
-    },
-    {
-      "id": 312736,
-      "name": "Clarks Herren Shacre Stiefel, Beeswax, 41 EU",
-      "category": "mode",
-      "price": 57.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "image": "https://m.media-amazon.com/images/I/31wkgjtwqjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/599564a4730bdabe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-27T23:43:04+02:00"
     }
   ]
 }
