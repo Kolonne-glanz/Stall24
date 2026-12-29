@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T21:38:38.738253+00:00",
+  "updated_at": "2026-12-29T21:40:42.661651+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 188372,
+      "name": "Blackview Smartwatch Herren Damen, Bluetooth-Anrufe/LED-Leuchten/2 Armbänder (Kautschuk/Nylon), Sportuhr mit Puls-Schlaf-Schritte-Kalorien-Kilometer-Monitor,350",
+      "category": "elektronik",
+      "price": 19.14,
+      "priceBefore": 29.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41LmXdpicXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d8c169648848e7b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:39:54+02:00"
+    },
     {
       "id": 318131,
       "name": "Veganes Proteinpulver VANILLE - V-PROTEIN 4K Blend, 750g - unglaublich lecker & cremig - aus Sonnenblumen, Soja, Hanfsamen & Kürbiskernen - pflanzliches Eiweißp",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41xiViEJNaL._SL500_.jpg",
       "url": "https://s.pirat.deals/04ae41b1edd6fcd6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:04:34+02:00"
-    },
-    {
-      "id": 316472,
-      "name": "Under Armour Herren Challenger Pique Pants Schwarz L",
-      "category": "sonstiges",
-      "price": 24.97,
-      "priceBefore": 50.0,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/213qNIQML+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d202f95906d3bc2a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:04:34+02:00"
     }
