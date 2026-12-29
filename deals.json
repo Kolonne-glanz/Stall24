@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T01:32:25.522739+00:00",
+  "updated_at": "2026-12-29T01:36:26.623617+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315606,
+      "name": "KS Tools 151.3170 Innen6kant-Winkelstiftschlüssel XL,7/32\"",
+      "category": "werkzeug",
+      "price": 4.49,
+      "priceBefore": 4.64,
+      "discount": 3,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21xba34Q3rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f815b2260678d687?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:35:04+02:00"
+    },
+    {
+      "id": 224911,
+      "name": "Samsung Galaxy S26+ AI Smartphone mit Galaxy AI, Ohne Vertrag, Handy mit Android, 12 GB RAM, 256 GB Speicher, AP Prozessor, 50 MP, Black, 3 Jahre Herstellergara",
+      "category": "elektronik",
+      "price": 987.0,
+      "priceBefore": 0.0,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/316NXUjJfML._SL500_.jpg",
+      "url": "https://s.pirat.deals/787adff39b84eace?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:34:14+02:00"
+    },
     {
       "id": 315604,
       "name": "M METERXITY 1-Set Polierspitze Polierscheibe 0.23 Zoll(6mm) Durchmesser Silikon Spitze Polierset Schleifspitzen Für Schmuck/Knochenprodukte/Jadeschnitzereien Ro",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/9a88c45676e9572f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:02:29+02:00"
-    },
-    {
-      "id": 315355,
-      "name": "IronMaxx 100% Whey Protein Pulver - Stracciatella 900g Dose | zuckerreduziertes, wasserlösliches Eiweißpulver aus Molkenprotein | viele verschiedene Geschmacksr",
-      "category": "drogerie",
-      "price": 35.89,
-      "priceBefore": 44.9,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/5128ApPMsYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23c1ae0d8cd22240?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:01:29+02:00"
-    },
-    {
-      "id": 288754,
-      "name": "2026 maysida 3 in 1 Gartengeräte mit Geräuschen und Lichtern Rose,Spielzeug Rasentrimmer, Spielzeug Heckenschere, Spielzeug Laubbläser",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51jdG9lP4PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0254fe383633b4b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:00:49+02:00"
     }
   ]
 }
