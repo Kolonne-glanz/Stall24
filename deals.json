@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T11:16:27.600090+00:00",
+  "updated_at": "2026-12-29T11:18:22.774865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316700,
+      "name": "Marvmys Damen Strickpullover V-Ausschnitt Rundhals Rippstrick Pulli | Rundhals, V-Neck U-Boot Garantiert Kratzfrei Ultraweich Formstabile Rippstrick-Bündchen Al",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qkuQ5wu4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa5848eb47b082e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:17:09+02:00"
+    },
     {
       "id": 265777,
       "name": "CEYOMUR 4K 68MP Wildkamera mit Bewegungsmelder Nachtsicht, Solar Wildkamera | WLAN Bluetooth Wildkamera mit Handyübertragung App, 5200mAh Akku, 120° Bewegungsme",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3750a6798796dd06?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:39:54+02:00"
-    },
-    {
-      "id": 262643,
-      "name": "MONTUP TV Ständer Höhenverstellbar Für 24-60 Zoll LCD LED OLED Fernseher | Universeller TV Standfuß mit Kabelmanagement bis 40kg, Max.VESA 400x400 mm",
-      "category": "elektronik",
-      "price": 18.98,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31J2gGMdlHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e32d007211ae2314?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:39:14+02:00"
     }
   ]
 }
