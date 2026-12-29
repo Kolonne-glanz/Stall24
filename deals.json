@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:36:32.741695+00:00",
+  "updated_at": "2026-12-29T14:38:25.407939+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317246,
+      "name": "Tamaris Damen Schnürer schwarz 40",
+      "category": "mode",
+      "price": 36.0,
+      "priceBefore": 79.95,
+      "discount": 55,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31a8PM6yfKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6335969b8848f816?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:37:19+02:00"
+    },
     {
       "id": 256791,
       "name": "BOSS T-Shirt + Hosen + Strickjacke Set Baby Boys, Blau, blau, 74",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/64d1695fe3334911?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:56:19+02:00"
-    },
-    {
-      "id": 316258,
-      "name": "Reebok Work Men's 6\" Rapid Response Soft Toe Tactical Boot Black - RB8678",
-      "category": "mode",
-      "price": 38.53,
-      "priceBefore": 386.0,
-      "discount": 90,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31pGXRLu1ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3b49bf11ab42adb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:55:54+02:00"
     }
   ]
 }
