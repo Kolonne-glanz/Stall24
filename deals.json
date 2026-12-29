@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T08:38:28.122384+00:00",
+  "updated_at": "2026-12-29T08:40:57.650686+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 149466,
+      "name": "LIEBESKIND Berlin Armband",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 59.9,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31pGv9k4bkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T09:39:54+02:00"
+    },
     {
       "id": 314138,
       "name": "Sth Big Seamless String Tanga Damen Nahtlose Unterwäsche Frauen Sport Slip | Tanga Damen Nahtlos,Unsichtbar Unterhosen,Baumwollzwickel Ohne Naht Slip,Scalloped ",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41p7Aue8KoL._SL500_.jpg",
       "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:37:34+02:00"
-    },
-    {
-      "id": 53315,
-      "name": "OFFICE PRODUCTS Verpackungsklebeband / 6 Rollen/ 48mm x 46m / Braun/PP-Packband mit Acrylkleber/Verpackungsband Klebeband Paketklebeband",
-      "category": "haushalt",
-      "price": 3.71,
-      "priceBefore": 7.49,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MvOkrNW+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d2aea214beb6d94?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:37:34+02:00"
     }
