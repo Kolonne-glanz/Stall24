@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T02:45:00.900196+00:00",
+  "updated_at": "2026-12-29T02:46:26.210611+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315660,
+      "name": "Google Pixel Watch – Android-Smartwatch mit Aktivitätsaufzeichnung – Smartwatch mit Herzfrequenz-Tracker – Edelstahlgehäuse in Champagne Gold mit Sportarmband i",
+      "category": "elektronik",
+      "price": 258.98,
+      "priceBefore": 429.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319xluiOIXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46cdf905648b0e28?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:45:54+02:00"
+    },
     {
       "id": 315659,
       "name": "VEHEDE Blumen Raum Verdunkelung Vorhänge, Bunte schalldichten Druck Fenster Vorhänge Gardinen mit Ösen für Wohnzimmer H 259 x B 132 cm",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/36e54d66631c8b82?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T23:01:04+02:00"
-    },
-    {
-      "id": 315409,
-      "name": "Beckmann & Rommerskirchen LEO Besteckset 60-tlg, für 12 Personen | Hochwertiges Edelstahl 18/0, hochglanzpoliert, spülmaschinenfest und mit zeitlosem, gradlinig",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Belk6SHgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfb5fab586c2c298?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:59:59+02:00"
     }
   ]
 }
