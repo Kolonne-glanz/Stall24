@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T06:16:25.870186+00:00",
+  "updated_at": "2026-12-29T06:18:39.304824+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 204802,
+      "name": "Polar Pacer Pro GPS Hardloophorloge met Polshartslag | Schlaftracking, Training Load, Erholungsfunktionen, Smartwatch-Funktionen",
+      "category": "sonstiges",
+      "price": 147.99,
+      "priceBefore": 349.9,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/417ExnKXw4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fbab3d13af7c947?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:18:34+02:00"
+    },
+    {
+      "id": 315891,
+      "name": "Rollkragen Fake,Blusenkragen Einsatz Damen,Krageneinsatz,Mode Enger Neck False,Abnehmbare Rollkragen Einsatz,Unterziehrolli,Rollkragen Einsatz Damen für Formell",
+      "category": "mode",
+      "price": 1.0,
+      "priceBefore": 7.98,
+      "discount": 87,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31xRt2uc8RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a553ae74e48a5e1c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:17:49+02:00"
+    },
     {
       "id": 315144,
       "name": "WOLFANG Überwachungskamera Innen 2K, WLAN Kamera Innen mit 360° PTZ, Auto-Tracking & Nachtsicht, Hundekamera mit 2-Wege-Audio, Kompatibel mit Alexa & Google Hom",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3dff3205e0e4c384?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T03:30:49+02:00"
-    },
-    {
-      "id": 315640,
-      "name": "Thermounterwäsche Herren Funktionsunterwäsche Skiunterwäsche 1er Set | Atmungsaktiv, Thermoaktiv, Innenfleece, Weich Thermo Unterwäsche, Thermounterhemd Thermou",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41BkygH6qZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad9d1eb33dc11f4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T03:30:09+02:00"
-    },
-    {
-      "id": 315639,
-      "name": "wirarpa Damen Unterhosen Baumwolle Slips Damen Unterwäsche Hohe Taille Taillenslip Weich Frauen 5er Pack Dunkles Schwarz S",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41zv4QHbSHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91aea8e9bdaed23e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T03:29:24+02:00"
     }
   ]
 }
