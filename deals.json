@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:26:38.308933+00:00",
+  "updated_at": "2026-12-29T22:28:29.548737+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 84254,
+      "name": "Penaten Pflegeöl , sanftes Baby Massage-und Babyöl zur Pflege, 500 ml | Babyöl zur Reinigung und Massage, ohne Parabene und Farbstoffe, für Neugeborene",
+      "category": "drogerie",
+      "price": 2.65,
+      "priceBefore": 3.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ZAglE98LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/374c9bb489b4df3f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:27:59+02:00"
+    },
+    {
+      "id": 318185,
+      "name": "Amazon Essentials Unterhemd Herren Slim Fit Unterhemden mit Rundhalsausschnitt, 6er Pack, Schwarz Kurzarm, XXL",
+      "category": "mode",
+      "price": 16.87,
+      "priceBefore": 25.8,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31IZwnHH-YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/818096a6073ff668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:26:59+02:00"
+    },
     {
       "id": 313669,
       "name": "killtec Damen Funktionsparka/Parka mit Kapuze KOW 165 WMN PRK, 38 | Winterjacke, wasserdicht, atmungsaktiv, winddicht, Teddy-Fleece innen, Taillenregulierung, 2",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a8d64b4e5c3818c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:29:59+02:00"
-    },
-    {
-      "id": 317931,
-      "name": "Amazon Essentials Damen Fit & Flare Denim Minikleid, Schwarz, 38",
-      "category": "mode",
-      "price": 10.75,
-      "priceBefore": 17.0,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41980Qa9A2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/42e3cd4066671dea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:28:29+02:00"
-    },
-    {
-      "id": 293533,
-      "name": "AcclaFit Smartwatch Damen Herren, 1,85\" HD Touch Fitnessuhr mit Telefonfunktion, 140+Sportmodi Smart Watch Fitness Tracker mit Pulsmesser Schlafmonitor Schrittz",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 139.99,
-      "discount": 79,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41gipww+KEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f22dd7770012474e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:27:49+02:00"
     }
   ]
 }
