@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:24:47.520194+00:00",
+  "updated_at": "2026-12-29T14:26:37.462088+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 279593,
+      "name": "Proxxon Steckschlüsselsatz, Schraubersatz mit 1/4\"-Umschaltratsche, Schraubendrehergriff und Magnethalter, 39-teiliges Werkzeug-Set mit Stahlkasten, 23070",
+      "category": "werkzeug",
+      "price": 32.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51vJKoIVOBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80adbbf873f1382b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:26:29+02:00"
+    },
     {
       "id": 293189,
       "name": "SodaStream drink mix Cola, 4er Pack (4 x 440 ml) | Sirup für gesprudeltes Wasser, ergibt bis zu 36L Fertiggetränk",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d8166a8f865868b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:44:04+02:00"
-    },
-    {
-      "id": 316955,
-      "name": "LUDEY Militärstiefel Herren Einsatzstiefel Springerstiefel Bequem Kampfstiefel Tactical Schuhe Dauerhaft Wasserdichte Armeestiefel",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 64.99,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41coczJ-WvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7499b52542b38267?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:43:44+02:00"
     }
   ]
 }
