@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:40:50.684270+00:00",
+  "updated_at": "2026-12-29T23:42:25.813495+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 83306,
+      "name": "SONAX XTREME BrilliantShine Detailer (750 ml) Lackversiegelung | schnelle, schonende und gründliche Lackpflege für zwischendurch",
+      "category": "auto",
+      "price": 8.99,
+      "priceBefore": 17.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qJqfOA6TL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8fb244f48b21a69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:42:14+02:00"
+    },
+    {
+      "id": 50790,
+      "name": "iPhone Ladekabel, [MFi-Zertifiziert] 2er Pack iPhone Ladegerät Apple Ladekabel 2M, USBC Schnellladegerät mit USB C auf Lightning Kabel für i Phone 14 13 12 11 P",
+      "category": "elektronik",
+      "price": 11.04,
+      "priceBefore": 15.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41skkON2jUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e85efc28bfd7ede7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:41:19+02:00"
+    },
     {
       "id": 91107,
       "name": "MUTSAY Tablet 10 Zoll Android 16 Tablets PC mit Schutzhülle Tastatur Maus Stift Kopfhörer Netzteil Kabel 24 GB RAM 64 GB ROM IPS 1280x800 Dual-Kamera 5 MP+8 MP ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/de01b797722e1461?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:16:34+02:00"
-    },
-    {
-      "id": 318010,
-      "name": "Schwartau Extra Weniger Zucker Erdbeere | Zuckerreduzierte Marmelade | 300 g",
-      "category": "lebensmittel",
-      "price": 2.42,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51pa60tttdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b937b59eefd6dbd1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:15:49+02:00"
-    },
-    {
-      "id": 305829,
-      "name": "HOMAVEL 2 Brotbeutel Wiederverwendbar für Hausgemachtes Brot zu Weihnachten | Außenstoff 100% Baumwolle, Bienenwachsauftrag, 43x33cm, Reißverschluss und Rollver",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 9.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51-g-OIdmML._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca1c8fe224c732b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:15:39+02:00"
     }
   ]
 }
