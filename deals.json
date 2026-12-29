@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:21:01.048793+00:00",
+  "updated_at": "2026-12-29T22:22:25.060942+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318179,
+      "name": "Superfit Jungen Sport7 Mini Sneaker, Blau Hellgrün 8000, 23 EU",
+      "category": "mode",
+      "price": 19.89,
+      "priceBefore": 49.95,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319LlDoK7dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f6b81c1bc9aae9b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:21:54+02:00"
+    },
     {
       "id": 53089,
       "name": "Milka Tender Milch, 37 g (21er-Pack) | Biskuit-Rolle mit feiner Milchcrème-Füllung, umhüllt von Alpenmilch-Schokolade",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a9a52d78966237f5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:26:44+02:00"
-    },
-    {
-      "id": 307056,
-      "name": "Klarstein SlimVent Dunstabzugshaube Unterbau, 60 cm Unterbauhaube, 178 m³/h Luftstrom, Energieeffizienz A+, Leise 52 dB, LED-Beleuchtung, Spülmaschinengeeignete",
-      "category": "haushalt",
-      "price": 71.24,
-      "priceBefore": 107.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31qpd+xmSML._SL500_.jpg",
-      "url": "https://s.pirat.deals/68924e302b01d44a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:26:29+02:00"
     }
   ]
 }
