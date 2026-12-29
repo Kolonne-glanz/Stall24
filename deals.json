@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:34:27.066700+00:00",
+  "updated_at": "2026-12-29T23:36:26.378007+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 307428,
+      "name": "Schöffel Damen Pants Ascona, leichte und komfortable Wanderhose für Frauen, vielseitige Outdoor Hose mit optimaler Passform und praktischen Taschen, Dress Blues",
+      "category": "sonstiges",
+      "price": 52.89,
+      "priceBefore": 99.95,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31oCxgpO2gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40d3fe351c5b5692?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:35:29+02:00"
+    },
+    {
+      "id": 318249,
+      "name": "EASINE V10 Saugroboter ohne Wischfunktion 5.000 Pa Staubsauger Roboter | Roboterstaubsauger mit Gyroskop-Navigation, Selbstaufladung, 4 Saugstufen, 0,5L Staubbe",
+      "category": "haushalt",
+      "price": 119.0,
+      "priceBefore": 189.0,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3174l5mLPmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e180e3ea57bf0e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:34:44+02:00"
+    },
     {
       "id": 212607,
       "name": "Beurer KS 19 Pure White digitale Küchenwaage, Tragkraft bis zu 5 kg (1-g-genaue Einteilung), Haushaltswaage mit Sensor-Touch, Lebensmittelwaage inkl. Batterien,",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/85ec829a269ab6d9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:09:59+02:00"
-    },
-    {
-      "id": 303810,
-      "name": "Jennifer Lopez Live Luxe Eau de Parfum, Spray, 100 ml, feiner Duft eines zugelassenen Fachhändlers",
-      "category": "drogerie",
-      "price": 19.71,
-      "priceBefore": 24.49,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31RLZr-DTNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/762ecd679768745b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:09:34+02:00"
-    },
-    {
-      "id": 317999,
-      "name": "Profi Föhn 2000W Haartrockner Ionen – Leise & Kraftvoll, 3 Temperaturstufen mit Kaltluft & Überhitzungsschutz, Klappbarer Reiseföhn mit Diffusor & Stylingdüse f",
-      "category": "drogerie",
-      "price": 31.99,
-      "priceBefore": 89.99,
-      "discount": 64,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41YFxRv8YML._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e2f2173216c4079?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:09:04+02:00"
     }
   ]
 }
