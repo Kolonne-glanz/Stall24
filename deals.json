@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T02:14:26.029537+00:00",
+  "updated_at": "2026-12-29T02:16:27.231015+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 19675,
+      "name": "TOSY Flying Disc – 108 RGB-LEDs, 16 Mio. Farben, sehr hell, Smart-Modi, Auto-Licht, aufladbar, wasserdicht, Weihnachts- & Geburtstagsgeschenk für Kinder & Erwac",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 39.99,
+      "discount": 53,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51hoYgsMbsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d35d16953033adbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:16:14+02:00"
+    },
+    {
+      "id": 315627,
+      "name": "PAUDIN 3‑teiliges Küchenmesserset, CJ14C28N Stahl 63+HRC, Profi‑Messer‑Set | Vielseitiges Messerset mit Kochmesser, Gemüsemesser & Allzweckmesser. perfekt für H",
+      "category": "haushalt",
+      "price": 79.97,
+      "priceBefore": 159.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41V11pKQ9QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86d17e463684d452?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:14:44+02:00"
+    },
     {
       "id": 302265,
       "name": "Schiesser Herren Schlafanzug lang - Modern Bonded",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:27:04+02:00"
-    },
-    {
-      "id": 315377,
-      "name": "Belle Poque Strickjacke Damen Langarm Rundhals mit Zopfmuster cardigan | Gerippter Saum, Mittel Elastisch, Weicher Strickstoff, Knopfleiste, Für Alltag & Beruf,",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 29.99,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41WWLlQuJlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd53f4b34cbc180b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:25:39+02:00"
-    },
-    {
-      "id": 314399,
-      "name": "Jack Wolfskin AZURA PEAK DOWN COAT W RDS Daunenjacke Damen | Winddicht, wasserabweisend, atmungsaktiv, wärmend – Frauen Daunenmantel",
-      "category": "sonstiges",
-      "price": 99.69,
-      "priceBefore": 168.84,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31yj4s8jwpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1d160ff88755d057?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:22:44+02:00"
     }
   ]
 }
