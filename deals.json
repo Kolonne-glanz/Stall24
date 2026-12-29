@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T16:22:23.548877+00:00",
+  "updated_at": "2026-12-29T16:24:29.357922+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304466,
+      "name": "PAULMANN_78953",
+      "category": "haushalt",
+      "price": 9.75,
+      "priceBefore": 16.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41EoBBWoKxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/593ad46f682108ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T17:24:14+02:00"
+    },
+    {
+      "id": 314078,
+      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
+      "category": "elektronik",
+      "price": 28.49,
+      "priceBefore": 49.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31RzTjOWcWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8200fc7784f428d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T17:22:39+02:00"
+    },
     {
       "id": 317503,
       "name": "acer USB C Hub 5 in 1, Tragbarer 4K HDMI Adapter PD 100W | 3X USB A Datenport, USB C auf HDMI Adapter kompatibel mit Laptop, Chromebook, Surface, Galaxybook, Ma",
@@ -2384,23 +2418,6 @@
       "updated": "2026-12-29T16:21:59+02:00"
     },
     {
-      "id": 308474,
-      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 100.0,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315yUl86SLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e19d37d84f7f90b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T16:21:49+02:00"
-    },
-    {
       "id": 54677,
       "name": "Anker Nano 65W USB C Ladegerät, 3-Port PPS Schnellladegerät, iPad Ladegerät | Netzteil USB C, Schnellladen für MacBook Pro, Dell XPS, iPhone 18/17/16/15 Serie, ",
       "category": "elektronik",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0791bfd6bfde78c0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T15:40:49+02:00"
-    },
-    {
-      "id": 17457,
-      "name": "Socheerfull 2K Überwachungskamera Aussen Solar Akku, Kabellose, 2,4GHz | WLAN Kamera mit Integriertem Solarpanel, 360° Rundum-Überwachung, KI-Erkennung, Farbnac",
-      "category": "werkzeug",
-      "price": 31.99,
-      "priceBefore": 49.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41mBOTZJPTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/819d1dece47d9527?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:40:34+02:00"
     }
   ]
 }
