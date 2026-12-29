@@ -1380,8 +1380,14 @@
 
     els.settingsCheckUpdate.addEventListener("click", () => {
       if (window.AndroidBridge && typeof window.AndroidBridge.checkForUpdate === "function") {
-        window.AndroidBridge.checkForUpdate();
-        return;
+        try {
+          els.settingsUpdateStatus.textContent = "Starte App-Update-Check...";
+          window.AndroidBridge.checkForUpdate();
+          return;
+        } catch (err) {
+          console.warn("AndroidBridge.checkForUpdate fehlgeschlagen:", err);
+          els.settingsUpdateStatus.textContent = "App-Bridge fehlgeschlagen, nutze Web-Check...";
+        }
       }
       void checkForAppUpdate();
     });
