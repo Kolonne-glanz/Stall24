@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T06:56:41.745204+00:00",
+  "updated_at": "2026-12-29T06:58:40.363544+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315968,
+      "name": "Vobafe Bluetooth Tastatur 7-Farbiges Beleuchtete Tastatur iPad, QWERTZ DE | mit Telefonhalter, Ultradünn Kabellose Tastatur für iPad/Tablet/Laptop/Smartphone (i",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 15.34,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51LoAONayCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa2157feac558cb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:58:34+02:00"
+    },
+    {
+      "id": 315967,
+      "name": "L'Angelica Lip Balm Cacao & Vitamin E, 4,8 g, 12 Packungen",
+      "category": "drogerie",
+      "price": 10.48,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51mg8gV+WeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3b92a66a526d071?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:57:09+02:00"
+    },
     {
       "id": 189386,
       "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kr",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e13f95c6605196ae?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T05:03:39+02:00"
-    },
-    {
-      "id": 41914,
-      "name": "Epson Expression Home XP-4205 3-in-1-Tinten-Multifunktionsdrucker, Scanner, Kopierer, WLAN, Einzelpatronen, Duplex, 2,4-Zoll-Display, DIN A4, inkl. 3 Monate Rea",
-      "category": "haushalt",
-      "price": 77.14,
-      "priceBefore": 104.99,
-      "discount": 27,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bWfL9fwsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a88e56f2edfe1f0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:03:24+02:00"
-    },
-    {
-      "id": 315714,
-      "name": "Odizli Festliches Kleid Mädchen Kinder Sommer Vintage Spaghettiträger Blumen Stickerei A-Linie Sommerkleid Tüllkleid Hochzeit Einschulung Mädchenkleider Kinderk",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 32.98,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41j12pn9LBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3d00730c5fb116c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:03:14+02:00"
     }
   ]
 }
