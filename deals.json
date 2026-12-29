@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T11:06:26.482808+00:00",
+  "updated_at": "2026-12-29T11:08:50.627640+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 208817,
+      "name": "Beurer GS 400 white Signature Line Glas-/Personenwaage, mit großer Trittfläche aus super weißem Sicherheitsglas, stylischer Schwarz-Display im XL-Format und Tra",
+      "category": "drogerie",
+      "price": 25.3,
+      "priceBefore": 37.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/414ZuxShaRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a65adde23564a03e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:08:24+02:00"
+    },
     {
       "id": 316671,
       "name": "Osram LEDinspect® HEADTORCH 250 - Inspektionsleuchte",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4a6f9f4fab1936e9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:27:59+02:00"
-    },
-    {
-      "id": 316418,
-      "name": "Kellogg's Cerealien - Honey Bsss Pops eine Packung 400g | Honiggeschmack - ohne künstliche Farb-, Aroma-, Süß- und Konservierungsstoffe - vegetarisch",
-      "category": "lebensmittel",
-      "price": 3.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41A0b8Tna3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c462bec75c3bb948?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:27:54+02:00"
     }
   ]
 }
