@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T19:56:27.584041+00:00",
+  "updated_at": "2026-12-29T19:58:24.613965+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317973,
+      "name": "ASICS 1201A759-404 Contend 9 PS Herren Multicolor EU 37",
+      "category": "mode",
+      "price": 32.01,
+      "priceBefore": 90.0,
+      "discount": 64,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41gg-nSX1qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e439988fab6f2ff9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:58:09+02:00"
+    },
+    {
+      "id": 295260,
+      "name": "blauer Däumling Stiefel",
+      "category": "mode",
+      "price": 27.53,
+      "priceBefore": 75.0,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ThPFi0aGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a84627329218b63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:57:14+02:00"
+    },
     {
       "id": 317971,
       "name": "Android Tablet 10 Zoll Gemini AI, 30GB RAM+64GB ROM(2TB TF), 1280*800 HD Display, Octa Core Gaming Tablets, 6000mAh, 5G/2.4G WLAN, Widevine L1, 5+8MP/GMS,GPS-Un",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/13351ba38897c278?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:47:19+02:00"
-    },
-    {
-      "id": 168806,
-      "name": "LEGO Pokémon Bisaflor, Glurak und Turtok 72153 | Bausatz für Erwachsene, 3D Modellbau mit 3 Anime Figuren, DIY Schreibtisch oder Regal Deko, Gaming Geschenk, 68",
-      "category": "spielzeug",
-      "price": 494.92,
-      "priceBefore": 649.99,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/518zys2WcjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37b26dfae7e91c69?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:46:44+02:00"
-    },
-    {
-      "id": 304880,
-      "name": "Fondue Set für 8 Personen - Käse und Schokolade mit praktischen 8x Fonduegabeln (Fondue)",
-      "category": "haushalt",
-      "price": 34.99,
-      "priceBefore": 79.99,
-      "discount": 56,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41iMuNFGO2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/45300e9793257e2d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:45:49+02:00"
     }
   ]
 }
