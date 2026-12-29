@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T13:12:27.576208+00:00",
+  "updated_at": "2026-12-29T13:14:24.276192+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317042,
+      "name": "G-STAR RAW Damen Straight Leg Latzhose, Blau (sun faded cloudburst D24398-D536-G339), S",
+      "category": "mode",
+      "price": 78.2,
+      "priceBefore": 149.95,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Ies3StqqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9d60967bff0667d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:13:44+02:00"
+    },
+    {
+      "id": 317041,
+      "name": "SEAFEW Reisetasche Damen 40x20x25 Ryanair Handgepäck Tasche Sporttasche | Weekender Duffle Bag leicht wasserdicht mit Schuhfach Fitnesstasche für Reise und Gym,",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 22.99,
+      "discount": 57,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41U9w3kfQsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d94abc61b8c0876?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:13:19+02:00"
+    },
     {
       "id": 312699,
       "name": "Xiaomi TV F Pro 50 (127 cm), 4K UHD QLED, Smart TV, Fire OS8, MEMC | Triple Tuner DVB-C/S/S2/T/T2, HDR10.60Hz with 120Hz Game Boost Mode, Voice Control with Ale",
@@ -3931,23 +3965,6 @@
       "updated": "2026-12-29T12:47:34+02:00"
     },
     {
-      "id": 316804,
-      "name": "SEAFEW Reisetasche Damen 40x20x25 Ryanair Handgepäck Tasche Sporttasche | Weekender Duffle Bag leicht wasserdicht mit Schuhfach Fitnesstasche für Reise und Gym,",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 22.99,
-      "discount": 57,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31HIbf3ndGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd626d296a2108bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:47:19+02:00"
-    },
-    {
       "id": 316803,
       "name": "Superfit Mädchen Rush BLAU/ROSA 8020",
       "category": "mode",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2f26546ad81ba1a5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T12:41:24+02:00"
-    },
-    {
-      "id": 303920,
-      "name": "Queenmore Hundemantel Winter Wasserdicht & Winddicht, Verstellbare | Hundejacke mit Warmem Fleece-Innenfutter Und Geschirr, Perfekt für Spazierengehen & Skifahr",
-      "category": "sonstiges",
-      "price": 9.84,
-      "priceBefore": 20.87,
-      "discount": 53,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41t6TZ1b0hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ce759afa260e151?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:41:19+02:00"
     }
   ]
 }
