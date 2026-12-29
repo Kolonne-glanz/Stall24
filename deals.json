@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T07:54:33.314977+00:00",
+  "updated_at": "2026-12-29T07:56:25.617757+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316112,
+      "name": "AUVON Nachtlicht Steckdose mit Bewegungsmelder & Dämmerungssensor, 90° drehbar für blendfreie Orientierung, Auf-/Abwärtslicht separat schaltbar,2er Dimmbar Warm",
+      "category": "haushalt",
+      "price": 16.95,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41q8p5zLIcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7c2cd1d037ef524?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:56:24+02:00"
+    },
+    {
+      "id": 17067,
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 64.99,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73372c7da0c81812?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:55:34+02:00"
+    },
     {
       "id": 316110,
       "name": "Beurer HD 75 Nordic Grey Heizdecke, Wärmedecke hergestellt aus recyceltem Material, kuschelig weich, 6 Temperaturstufen, maschinenwaschbar, Abschaltautomatik, 1",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/524d41756166573a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:06:49+02:00"
-    },
-    {
-      "id": 315858,
-      "name": "Eastpak JR Umhängetasche, 11.5 L - Black (Schwarz)",
-      "category": "mode",
-      "price": 32.03,
-      "priceBefore": 45.0,
-      "discount": 29,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31WSkoZhP4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ecd8eff2aa1fd5e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:06:44+02:00"
-    },
-    {
-      "id": 315859,
-      "name": "Osprey Farpoint Herren-Reiserucksack, 40L, Black | Tragetasche, Laptophülle, persönliche Gegenstände, Arbeit, Schule, Reisen, Handgepäck, Flugfreundlich, Kultur",
-      "category": "sonstiges",
-      "price": 134.99,
-      "priceBefore": 180.0,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31q4WQd5JFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ddad63423f3e324b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:06:44+02:00"
     }
   ]
 }
