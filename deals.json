@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T02:18:26.822330+00:00",
+  "updated_at": "2026-12-29T02:20:52.269500+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 3414,
+      "name": "JACK & JONES Herren Jachuey Trunks 7 pakke Boxershorts, Schwarz, L EU | Baumwolle | Slim fit | Bedruckt | schnell trocknend | Pull-on | Casual-Style | ideal für",
+      "category": "mode",
+      "price": 27.36,
+      "priceBefore": 49.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nt-Jm2PEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:20:24+02:00"
+    },
+    {
+      "id": 315630,
+      "name": "Cuptacc Langarmshirt Damen Rundhals Slim Fit Long Sleeves Top Aprikose S | Schmale Passform,Round Neck,Langarm,Stretchable,Leichte,Crop,Lässige,Trendy,Y2K,Komfo",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Il1ttIr-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/88a1bf4b86d3d8b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:20:14+02:00"
+    },
     {
       "id": 315629,
       "name": "G.I.G.A. DX Damen Softshelljacke mit Kapuze GW 59 WMN SFTSHLL JCKT | Outdoorjacke, wasserabweisend - Wassersäule 10.000 mm, atmungsaktiv, winddicht, kuscheliges",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f15f05505f530b8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:28:49+02:00"
-    },
-    {
-      "id": 315380,
-      "name": "JiAmy Baby Schlafanzug 2er-Pack Neugeborene Baumwolle Langarm Strampler mit Füßen Bekleidung für Baby Junge Mädchen 0-3 Monate Blau",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31CPu3H5gVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/63216e18e7bb3d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:28:34+02:00"
-    },
-    {
-      "id": 105118,
-      "name": "Pritt Klebestift, kinderfreundlicher Kleber für Schule & Büro, 4x11g | 97% natürliche Inhaltsstoffe inkl. Wasser, lösemittelfrei, faltenfreies Kleben, auswaschb",
-      "category": "haushalt",
-      "price": 3.49,
-      "priceBefore": 5.4,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51C+Hdv04dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78f01a82fbb3e9fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:27:09+02:00"
     }
   ]
 }
