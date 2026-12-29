@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T06:36:30.308040+00:00",
+  "updated_at": "2026-12-29T06:38:24.211794+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 26171,
+      "name": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml | Milde Pflegedusche ph-hautneutral",
+      "category": "drogerie",
+      "price": 4.55,
+      "priceBefore": 10.74,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41p7Aue8KoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:37:34+02:00"
+    },
+    {
+      "id": 53315,
+      "name": "OFFICE PRODUCTS Verpackungsklebeband / 6 Rollen/ 48mm x 46m / Braun/PP-Packband mit Acrylkleber/Verpackungsband Klebeband Paketklebeband",
+      "category": "haushalt",
+      "price": 3.71,
+      "priceBefore": 7.49,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41MvOkrNW+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d2aea214beb6d94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:37:34+02:00"
+    },
     {
       "id": 66600,
       "name": "Weber Fisch & Gemüsehalter/Korb - Groß (46 x 28cm), aus Edelstahl, Ideal zum BBQ/Grillen von empfindlichen Grillgut, einfaches Wenden auf dem Grill, spühlmaschi",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/16e4d8ab0c8c9f41?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T04:33:09+02:00"
-    },
-    {
-      "id": 315686,
-      "name": "Razer BlackWidow V3 Tenkeyless (Green Switch) - Mechanische Gaming-Tastatur ohne Ziffernblock (Klickende Mechanische Switches, Kompakt, Voll Programmierbare Tas",
-      "category": "elektronik",
-      "price": 95.0,
-      "priceBefore": 119.99,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41hVcLOXN6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/52b81aa63812227b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T04:33:09+02:00"
-    },
-    {
-      "id": 315684,
-      "name": "Razer Kraken V4 X Pokémon Sylveon - Kabelgebundenes USB Gaming-Headset - Triforce 40-mm-Treiber - Einziehbares Nierenmikrofon - Surround-Sound - Chroma RGB",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 119.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31LU3LDrmlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/404ba81047f68fbd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T04:32:14+02:00"
     }
   ]
 }
