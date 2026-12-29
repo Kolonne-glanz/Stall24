@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T18:44:23.636677+00:00",
+  "updated_at": "2026-12-29T18:46:25.863748+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 6770,
+      "name": "PUMA Unisex Anzarun Lite Sneaker, Black-Black, 43 EU | Leicht und atmungsaktiv, gepolsterte Zwischensohle aus EVA für mühelose Bewegung den ganzen Tag",
+      "category": "mode",
+      "price": 30.95,
+      "priceBefore": 59.95,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/2168IQFHHDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/74963dbe357efe3d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:45:54+02:00"
+    },
     {
       "id": 315145,
       "name": "bella 4 Scheiben Toaster mit Automatischer Abschaltung, Extra Breite Schlitze und Abnehmbare Krümelschublade Sowie Abbruch, Auftau- und Aufwärmfunktion, Edelsta",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/de5b25efd4877ad8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T17:57:49+02:00"
-    },
-    {
-      "id": 311410,
-      "name": "Vorspack Ryanair Handgepäck 40x20x25, Klein 20L Erweiterbar Reiserucksack | Leicht Handgepäck Rucksack mit 15,6 Zoll Laptopfach, für Reisen Arbeit Business",
-      "category": "mode",
-      "price": 12.79,
-      "priceBefore": 20.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41skn0L8vDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/956ec61b038d7a32?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:56:29+02:00"
     }
   ]
 }
