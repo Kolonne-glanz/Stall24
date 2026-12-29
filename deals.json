@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:54:25.441274+00:00",
+  "updated_at": "2026-12-29T20:56:27.199804+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 289610,
+      "name": "Hi-Tie Royal Blue Krawatten für Männer Seidengestreifte Herren Krawatte Blumenanstecker Taschentuch Manschettenknöpfe Set",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 18.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41m5JIodlgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3d0e7226a5ef135?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:56:19+02:00"
+    },
+    {
+      "id": 228571,
+      "name": "Schmidt Spiele 51235 Packesel, Reisespiel | Bring Mich mit Spiel in einer Metalldose",
+      "category": "spielzeug",
+      "price": 4.99,
+      "priceBefore": 7.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51RlTytoAhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45821b09da3f393e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:54:59+02:00"
+    },
     {
       "id": 298285,
       "name": "NAME IT Jungen Nkmvimo Ls Sweat Bru Noos, Pure Cashmere, 158-164",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c6f1c1946833346b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:33:49+02:00"
-    },
-    {
-      "id": 317820,
-      "name": "Euqvunn 【Verbessertes 3-Rillen-Design】 Ergonomisches Memory-Schaum-Kissen – Entlastung für Nacken & Schultern, kühlender Eisseiden-Bezug, 3 Höhen verfügbar, gee",
-      "category": "haushalt",
-      "price": 20.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41w6VL6F2QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3f670b515d37cd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:33:14+02:00"
-    },
-    {
-      "id": 314375,
-      "name": "Play-Doh 5010993981359 Kneten mit Bluey mit 11 Dosen, S",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 17.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Z84i9Q-XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae059640b6c84a8d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:33:09+02:00"
     }
   ]
 }
