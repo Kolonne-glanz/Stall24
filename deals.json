@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:24:45.523201+00:00",
+  "updated_at": "2026-12-29T20:26:28.096954+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7936,
+      "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 9.2,
+      "priceBefore": 16.95,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21h0xc9IObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ddab6a7359696c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:25:39+02:00"
+    },
+    {
+      "id": 235182,
+      "name": "benuta Basic Kunstfell-Teppich Furry - Taupe 160x230 cm - Weicher Wohnzimmerteppich - Anti-Rutsch-Rückseite - Waschbar - Für Fußbodenheizung geeignet",
+      "category": "haushalt",
+      "price": 64.4,
+      "priceBefore": 159.0,
+      "discount": 59,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4189-rRJoJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0663c8d771ab86e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:24:59+02:00"
+    },
     {
       "id": 157744,
       "name": "TENBST Hochwertige Geldbörse Herren, Slim Wallet mit Münzfach & RFID | uxuriöses Leder Portmonee Herren, 8 Fächer für Kreditkarten, Elegantes Kartenetui, edle G",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d097c89201ace914?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:13:04+02:00"
-    },
-    {
-      "id": 280814,
-      "name": "Severin Back- und Toastofen, 9L, inkl. Backblech und Grillrost, 800 W | Temperaturen von 100-220 °C, 60 Min. 60 Min. Timer, Pizza-Ofen, Backen & Pizza, elektris",
-      "category": "haushalt",
-      "price": 41.31,
-      "priceBefore": 69.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41BC+VeQ3bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b235faf516f61abf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:12:19+02:00"
-    },
-    {
-      "id": 94637,
-      "name": "Azzaro Sport Eau de Toilette Herren, zitrisch-aromatischer Duft, 100 ml | Grapefruit trifft auf Muskatellersalbei und Sandelholz, energiegeladener, sportlicher ",
-      "category": "drogerie",
-      "price": 21.89,
-      "priceBefore": 34.0,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31nW7UNaeQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/335e55ab0c31aa71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:12:14+02:00"
     }
   ]
 }
