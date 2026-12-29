@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T19:36:44.262006+00:00",
+  "updated_at": "2026-12-29T19:38:28.107854+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311258,
+      "name": "Missleep Nackenstützkissen, ergonomisches Kissen, Schmetterlingskissen, Zwei Höhen für Seiten-, Rücken- und Bauchschläfer, Memory Foam Kissen mit Kühlbezug, Wei",
+      "category": "haushalt",
+      "price": 41.79,
+      "priceBefore": 69.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41QNoiVelRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/afb27080f264c808?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:38:19+02:00"
+    },
+    {
+      "id": 316429,
+      "name": "Aigle Fleecejacke für Kinder, Mädchen und Jungen | Warm und Bequem, Stehkragen, Leicht, Weiche Fleece für Aktivitäten im Freien, Unisex",
+      "category": "mode",
+      "price": 10.7,
+      "priceBefore": 45.0,
+      "discount": 76,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Ljt5uXZYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d7e23c29d65f38e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:37:39+02:00"
+    },
     {
       "id": 7513,
       "name": "Govee RGBIC LED Stehlampe Wohnzimmer, WiFi Stehlampe 1000lm Dimmbar Schwarz | Arbeiten mit Alexa und Matter, 16 Millionen Farben, 85 Szenenmodi, Musikmodi, DIY-",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/97edd737b38bdfec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:33:49+02:00"
-    },
-    {
-      "id": 317692,
-      "name": "DREAMADE Kinderküche aus Holz mit Kaffeemaschine Eiswürfelmaschine Waschmaschine Mikrowelle, Kinder Küche Spielzeugküche, Spielküche mit 27 TLG. Zubehör für Kin",
-      "category": "spielzeug",
-      "price": 76.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41XZcLyipfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b8ddb16d238940f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:32:19+02:00"
-    },
-    {
-      "id": 220947,
-      "name": "Yankee Candle Duftkerze im Glas (groß) | Green Apple Sorbet | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
-      "category": "haushalt",
-      "price": 24.49,
-      "priceBefore": 34.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419vuB3zCVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc41644be095555e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:31:19+02:00"
     }
   ]
 }
