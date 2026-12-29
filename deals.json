@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:48:44.525125+00:00",
+  "updated_at": "2026-12-29T22:50:47.046162+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 78760,
+      "name": "Doritos Nacho Cheese -Tortilla Nachos mit Käse Geschmack - Herzhafter Snack zum Knabbern aus Mais (20 x 44g)",
+      "category": "lebensmittel",
+      "price": 10.63,
+      "priceBefore": 19.8,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/519xAMFv8YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f37767944bb77f0c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:49:39+02:00"
+    },
+    {
+      "id": 252001,
+      "name": "Sky Trails | Starter Kit | Konstruktionsspielzeug für fantasievolle Strecken & Abenteuer | Baue Deine eigene Welt Kinder ab 7 Jahren | 71969",
+      "category": "spielzeug",
+      "price": 23.15,
+      "priceBefore": 79.99,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41fEAuLdKTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0914c437022c37f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:48:59+02:00"
+    },
     {
       "id": 288881,
       "name": "Kapuzenweste Kinder Fleece Futter Gefüttert Ärmellos Jungen Mädchen | Weste Jungen Mädchen Fleece futter Kapuze, Warmer Winterweste,Ärmellose Winterjacke Kinder",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c493257c843f3dc6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:42:04+02:00"
-    },
-    {
-      "id": 317950,
-      "name": "RC-Drohnen-Drehzahlmesser, LED-Hand-Drehzahlmesser-Licht, Tragbar, Langlebig, ABS für Experimente",
-      "category": "elektronik",
-      "price": 9.48,
-      "priceBefore": 40.03,
-      "discount": 76,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4185nSrcxKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7669bce2b339fb00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:41:09+02:00"
-    },
-    {
-      "id": 138496,
-      "name": "Apple iPhone 18 Pro Funktionsgewebe Case mit MagSafe – Schwarz ​​​​​​​",
-      "category": "elektronik",
-      "price": 59.0,
-      "priceBefore": 69.0,
-      "discount": 14,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dVhrM6msL._SL500_.jpg",
-      "url": "https://s.pirat.deals/61379a9663e0ab79?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:41:09+02:00"
     }
   ]
 }
