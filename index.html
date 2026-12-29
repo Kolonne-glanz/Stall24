@@ -802,13 +802,24 @@
     }
 
     .deal-badge {
-      background: #dc2626;
-      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      color: #dc2626;
+      border: 1.5px solid #dc2626;
       font-size: 0.85rem;
-      font-weight: 700;
-      padding: 5px 10px;
+      font-weight: 800;
+      padding: 4px 10px;
       border-radius: 999px;
       white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .deal-pct-icon {
+      width: 15px;
+      height: 15px;
+      color: #dc2626;
       flex-shrink: 0;
     }
 
@@ -1543,7 +1554,7 @@
       if (typeof raw === "number") return raw === 1;
       if (typeof raw === "string") {
         const v = raw.trim().toLowerCase();
-        if (["true", "1", "yes", "ja", "coupon", "blitzangebot", "lightning", "verkäufer ändern", "verkaufer andern"].includes(v)) {
+        if (["true", "1", "yes", "ja", "coupon", "blitzangebot", "lightning", "verkäufer ändern", "verkaufer andern", "andere verkäufer wählen."].includes(v)) {
           return true;
         }
         if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(v)) {
@@ -1606,11 +1617,11 @@
           const cleaned = raw.trim();
           if (!cleaned) continue;
           if (/^(true|false|null|undefined|none|-)$/i.test(cleaned)) continue;
-          if (/verk[aä]ufer\s*[aä]ndern|seller/i.test(cleaned)) {
-            return "Andere Verkäufer wählen";
+          if (/verk[aä]ufer\s*[aä]ndern|andere\s*verk[aä]ufer|seller/i.test(cleaned)) {
+            return "Andere Verkäufer wählen.";
           }
         } else if (normalizeBoolField(raw)) {
-          return "Andere Verkäufer wählen";
+          return "Andere Verkäufer wählen.";
         }
       }
       return "";
@@ -1838,7 +1849,16 @@
               ` : ""}
             </div>
             <div class="deal-actions">
-              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
+              ${discount ? `
+                <span class="deal-badge">
+                  <svg class="deal-pct-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="7.5" cy="7.5" r="2.6" fill="currentColor"></circle>
+                    <circle cx="16.5" cy="16.5" r="2.6" fill="currentColor"></circle>
+                    <line x1="18.8" y1="5.2" x2="5.2" y2="18.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></line>
+                  </svg>
+                  -${discount}%
+                </span>
+              ` : ""}
               <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="18" cy="5" r="3"></circle>
@@ -2098,8 +2118,8 @@
             osc.frequency.setValueAtTime(freq, now + start);
 
             gain.gain.setValueAtTime(0.001, now + start);
-            gain.gain.linearRampToValueToTime(0.45, now + start + 0.02);
-            gain.gain.exponentialRampToValueToTime(0.001, now + start + dur);
+            gain.gain.linearRampToValueAtTime(0.45, now + start + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
 
             osc.connect(gain);
             gain.connect(ctx.destination);
