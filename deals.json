@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T05:06:40.688091+00:00",
+  "updated_at": "2026-12-29T05:10:40.362665+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315778,
+      "name": "Multipower Protein Layer Bar Energieriegel mit 30% Protein – Fitnessriegel 18 x 50g – Proteinriegel als Sport-Snack – Eiweißriegel mit Caramel Peanut Crunch Ges",
+      "category": "drogerie",
+      "price": 15.95,
+      "priceBefore": 27.6,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Qr3bNf15L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba74d806d576ee50?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:10:34+02:00"
+    },
+    {
+      "id": 308804,
+      "name": "BOSS TS_Structure Logo 10274735 01",
+      "category": "mode",
+      "price": 22.0,
+      "priceBefore": 69.95,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/2146nUOwD+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/45d7c2a6a54203df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:07:09+02:00"
+    },
     {
       "id": 7315,
       "name": "Amazon Echo Dot Max (neueste Generation), Graphit | Lautsprecher mit raumfüllendem Klang, Mit integriertem Smart-Home-Hub, Mit Alexa+ Early Access",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:54:49+02:00"
-    },
-    {
-      "id": 315527,
-      "name": "SALCAR 706W Smart Thermostat Programmierbar Kein Gateway Erforderlich | Energie Sparen WLAN Heizungsthermostat, Smarte Steuerung, Heizkörper Kompatibel mit Alex",
-      "category": "werkzeug",
-      "price": 34.19,
-      "priceBefore": 45.99,
-      "discount": 26,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xIfl3gX2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6b9ce4092245683?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:53:24+02:00"
-    },
-    {
-      "id": 181473,
-      "name": "MONSGA Saugroboter mit Wischfunktion, 5000 Pa Saugkraft, 140 Min.Laufzeit | 3-in-1 Saug and Wischroboter, Anti-Tangle, Teppich-Boost, Laufzeit, App & Alexa Spra",
-      "category": "haushalt",
-      "price": 94.99,
-      "priceBefore": 129.99,
-      "discount": 27,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41igErCCb6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/91ae0cc2103afa45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:52:54+02:00"
     }
   ]
 }
