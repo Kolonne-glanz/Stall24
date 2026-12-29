@@ -1607,10 +1607,10 @@
           if (!cleaned) continue;
           if (/^(true|false|null|undefined|none|-)$/i.test(cleaned)) continue;
           if (/verk[aä]ufer\s*[aä]ndern|seller/i.test(cleaned)) {
-            return "Verkäufer ändern";
+            return "Andere Verkäufer wählen";
           }
         } else if (normalizeBoolField(raw)) {
-          return "Verkäufer ändern";
+          return "Andere Verkäufer wählen";
         }
       }
       return "";
@@ -1829,7 +1829,7 @@
                     <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
                     <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
                   ` : hasCoupon ? `
-                    <span class="deal-code-badge">Coupon</span>
+                    <span class="deal-code-badge">Coupon aktivieren</span>
                   ` : ""}
                   ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
                   ${isLightning ? `<span class="deal-abo-badge">Blitzangebot</span>` : ""}
