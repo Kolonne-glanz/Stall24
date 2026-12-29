@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:48:24.880051+00:00",
+  "updated_at": "2026-12-29T00:50:43.150384+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315592,
+      "name": "De'Longhi - Keramik-Heizlüfter bis 20m² (60m³), 2000W, Weiß/Schwarz | Fernbedienung, Digitale Bedienung, 2 Leistungsstufen, Drehfunktion, Oszillation, Timer 24h",
+      "category": "werkzeug",
+      "price": 98.07,
+      "priceBefore": 125.0,
+      "discount": 22,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31XacCVxCjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41244fbfa3df33dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:48:34+02:00"
+    },
     {
       "id": 270887,
       "name": "Garmin Fenix 9, 51 mm, GPS-Multisport-Smartwatch, Kieselgrau/Titan | AMOLED Display, bis zu 29 Tage Akkulaufzeit, TopoActive Karten, LED-Taschenlampe, 100+ Spor",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/e201e732523efa28?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:52:39+02:00"
-    },
-    {
-      "id": 315342,
-      "name": "557 Western Straight Howdy Partner",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 100.0,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BXj-uTauL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28f8e9f50be2cfa1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:52:09+02:00"
     }
   ]
 }
