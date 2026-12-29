@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T01:26:29.896914+00:00",
+  "updated_at": "2026-12-29T01:28:25.983069+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315604,
+      "name": "M METERXITY 1-Set Polierspitze Polierscheibe 0.23 Zoll(6mm) Durchmesser Silikon Spitze Polierset Schleifspitzen Für Schmuck/Knochenprodukte/Jadeschnitzereien Ro",
+      "category": "elektronik",
+      "price": 5.22,
+      "priceBefore": 5.49,
+      "discount": 5,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31bK-4VIALL._SL500_.jpg",
+      "url": "https://s.pirat.deals/843a96e42a20a9c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:27:34+02:00"
+    },
     {
       "id": 315603,
       "name": "QUARKZMAN 10 Stück Blanko PVC Karten Farbe CR80 30 Mil Plastikkarten Gelb | Blanko ID Karte, Wasserdicht, Für ID Badge, Kreditkarten, Identifikationsabzeichen, ",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/0254fe383633b4b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:00:49+02:00"
-    },
-    {
-      "id": 315353,
-      "name": "2 Stück Brottaschen,Wiederverwendbare Brottaschen aus Bienenwachs für Selbstgebackenes Brot,Breite Sauerteigtasche aus Baumwolle mit Reißverschluss und Tragegri",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51MD9YKBmUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dffa7a04d1063219?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:00:29+02:00"
     }
   ]
 }
