@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T04:18:36.039057+00:00",
+  "updated_at": "2026-12-29T04:20:41.826302+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315726,
+      "name": "PUMA TAD ESS Tee G",
+      "category": "sonstiges",
+      "price": 7.52,
+      "priceBefore": 17.95,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21S-Lw5+wmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6168767287aad72a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:18:59+02:00"
+    },
     {
       "id": 315725,
       "name": "TELEFUNKEN D43U790B2CW Fernseher 43 Zoll VIDAA Smart TV 4K UHD | Dolby Vision HDR | Dolby Audio | 6 Monate HD+ inkl. | 3 x HDMI | 2 x USB | Triple-Tuner DVB-C/-",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/83129bc1cdcdc03b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:11:29+02:00"
-    },
-    {
-      "id": 271441,
-      "name": "HORISUN Damen-Push-up-BH mit V-Ausschnitt, ohne Bügel und mit sanftem Halt | BH mit vorne verstellbaren Trägern, nahtlos und gepolstert – ideal als T-Shirt-BH f",
-      "category": "mode",
-      "price": 36.99,
-      "priceBefore": 45.99,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Ix4ezRjFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c3b3868a7161838f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:10:54+02:00"
     }
   ]
 }
