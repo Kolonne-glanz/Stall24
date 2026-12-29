@@ -269,9 +269,9 @@ def send_ntfy_deal(deal: dict) -> bool:
     if deal.get("lightningDeal"):
         hints.append("Blitzangebot")
     if deal.get("changeSeller"):
-        hints.append("Verkäufer ändern")
+        hints.append("Andere Verkäufer wählen.")
     if deal.get("hasCoupon") and not deal.get("coupon"):
-        hints.append("Coupon")
+        hints.append("Coupon aktivieren")
 
     hints_text = f" | {' · '.join(hints)}" if hints else ""
     coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
