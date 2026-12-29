@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T03:24:30.023219+00:00",
+  "updated_at": "2026-12-29T03:26:28.077684+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315681,
+      "name": "724 High Rise Straight Cast Shadows",
+      "category": "mode",
+      "price": 30.0,
+      "priceBefore": 37.06,
+      "discount": 19,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31E7ywr1iOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/785a8fa0985f00f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T04:25:14+02:00"
+    },
     {
       "id": 252708,
       "name": "Samsung ViewFinity S7 27 Zoll S70H 4K UHD IPS PC-Monitor | 2160p PC Bildschirm, Reaktionszeit 5 ms, HDR10, Eye Saver Mode, Flicker Free, Auto Source Switch+, LS",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e40b7e42a18c3818?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T23:18:09+02:00"
-    },
-    {
-      "id": 58936,
-      "name": "UGREEN USB C Adapter, 10Gbps USB auf USB C Adapter (5er Pack) | Adapter USB C auf USB kompatibel mit iPhone 17 Serie, iPad Air/Pro, Galaxy S26/S25 Serie, Karten",
-      "category": "elektronik",
-      "price": 8.98,
-      "priceBefore": 12.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AHMlUvUQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/33d6191986762211?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T23:18:04+02:00"
     }
   ]
 }
