@@ -75,9 +75,8 @@
     /* Header */
     .header {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      flex-direction: column;
+      gap: 12px;
       margin-bottom: 20px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
@@ -86,9 +85,9 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       min-width: 0;
-      flex: 1;
+      width: 100%;
     }
 
     .logo-wrap {
@@ -117,44 +116,38 @@
     }
 
     .title h1 {
-      font-size: 1.12rem;
+      font-size: 1.2rem;
       font-weight: 800;
       color: var(--text);
       line-height: 1.2;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .title span {
       display: block;
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      margin-top: 2px;
     }
 
     .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      width: 100%;
     }
 
     .theme-btn {
-      width: 40px;
-      height: 40px;
+      width: 100%;
+      height: 42px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--accent-soft);
       color: var(--text);
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
       transition: transform 0.15s ease, background 0.2s ease;
     }
 
@@ -168,42 +161,29 @@
         border-radius: 16px;
       }
 
-      .header {
-        gap: 8px;
-      }
-
-      .brand {
-        gap: 8px;
-      }
-
       .logo-wrap {
-        width: 40px;
-        height: 40px;
-        border-radius: 11px;
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
       }
 
       .title h1 {
-        font-size: 0.98rem;
+        font-size: 1.08rem;
       }
 
       .title span {
-        font-size: 0.68rem;
-      }
-
-      .header-actions {
-        gap: 5px;
+        font-size: 0.72rem;
       }
 
       .theme-btn {
-        width: 35px;
-        height: 35px;
+        height: 38px;
         border-radius: 10px;
-        font-size: 0.98rem;
+        font-size: 1.02rem;
       }
     }
 
     .theme-btn:active {
-      transform: scale(0.92);
+      transform: scale(0.95);
     }
 
     .theme-btn.muted {
@@ -806,7 +786,7 @@
     .deal-badge {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       background: #ffffff;
       color: #dc2626;
       border: 1.5px solid #dc2626;
@@ -815,13 +795,6 @@
       padding: 4px 10px;
       border-radius: 999px;
       white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .deal-pct-icon {
-      width: 15px;
-      height: 15px;
-      color: #dc2626;
       flex-shrink: 0;
     }
 
@@ -1851,16 +1824,7 @@
               ` : ""}
             </div>
             <div class="deal-actions">
-              ${discount ? `
-                <span class="deal-badge">
-                  <svg class="deal-pct-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="7.5" cy="7.5" r="2.6" fill="currentColor"></circle>
-                    <circle cx="16.5" cy="16.5" r="2.6" fill="currentColor"></circle>
-                    <line x1="18.8" y1="5.2" x2="5.2" y2="18.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></line>
-                  </svg>
-                  -${discount}%
-                </span>
-              ` : ""}
+              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
               <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="18" cy="5" r="3"></circle>
