@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T19:42:25.953933+00:00",
+  "updated_at": "2026-12-29T19:44:23.696015+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 191376,
+      "name": "PONY DANCE Thermovorhang Kälteschutz Graue Blickdichte Vorhänge mit Ösen | 2er Set H245 x B140cm, Gardinen Abdunkelnd, für Wohnzimmer Schlafzimmer Guten Schlaf,",
+      "category": "haushalt",
+      "price": 19.76,
+      "priceBefore": 31.95,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41PtmIKCUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4982362196f2e06c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:43:39+02:00"
+    },
+    {
+      "id": 54707,
+      "name": "Anker 20W USB C Ladegerät, Netzteil USB C, PD Schnellladegerät | 2-Port Schnellladen für iPhone 18/17/16/15 Serie, Galaxy, iPad und mehr, inkl. 150cm USB-C Kabe",
+      "category": "elektronik",
+      "price": 9.45,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31MdwGKdumL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3fbccb32fb900eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:42:49+02:00"
+    },
     {
       "id": 167799,
       "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e9d2ec2f479c5bb4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:36:59+02:00"
-    },
-    {
-      "id": 281723,
-      "name": "Eisregen Lichterkette Außen 12.5M+5M, 420 LED Timer mit App & Fernbedienung | 17 Modi IP65 Wasserdichte Lichtervorhang Aussen, Dimmbar Weihnachtsdeko Outdoor fü",
-      "category": "haushalt",
-      "price": 16.99,
-      "priceBefore": 38.99,
-      "discount": 56,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61lXKYcR-JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3205c40cf418786f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:36:09+02:00"
-    },
-    {
-      "id": 254234,
-      "name": "Acer Nitro VG270UP6 Gaming Monitor 27 Zoll (68,6 cm) WQHD, 144Hz | 27 Zoll (68,6 cm Bildschirm) WQHD, 144Hz, 1ms(VRB), HDMI 2.0, DP 1.4, FreeSync, 90% DCI-P3, V",
-      "category": "elektronik",
-      "price": 115.0,
-      "priceBefore": 168.0,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41gl5tvWETL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f6539f92ca46346?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:35:49+02:00"
     }
   ]
 }
