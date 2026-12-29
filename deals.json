@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T06:50:40.215801+00:00",
+  "updated_at": "2026-12-29T06:52:24.431338+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315963,
+      "name": "JJEHILL KNIT CREW NECK NOOS",
+      "category": "mode",
+      "price": 21.15,
+      "priceBefore": 39.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31W-A50U9cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/15f918b44655d89d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:51:54+02:00"
+    },
+    {
+      "id": 315962,
+      "name": "Newshows Strickkleid Damen Herbst Elegant Bodycon Winterkleid Blau,XL | Langarm Elegant Winterkleid Pulloverkleid Bodycon Fishtail Kleider",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41XyvzM3+mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c6e35a4fd3ccd0d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:51:24+02:00"
+    },
     {
       "id": 288301,
       "name": "Signal Zahnpasta Kids 0-6 Jahre 75 ml | milde Kinderzahnpasta speziell für Milchzähne entwickelt",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/aed611858442a4a7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T05:01:49+02:00"
-    },
-    {
-      "id": 315710,
-      "name": "Brother DCP-L3560CDW, 3-in-1 Farb-LED-Drucker, Touchscreen, 26 Seiten/Min. | Touchscreen 8,8 cm, 50-Blatt-ADF, WLAN, LAN und USB, Starttoner für 1.000 Seiten",
-      "category": "haushalt",
-      "price": 369.0,
-      "priceBefore": 556.33,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61Yz5gT78bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2955d19b2b14f4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:01:29+02:00"
-    },
-    {
-      "id": 315709,
-      "name": "Brother MFC-J4550DW, 4-in-1 Tintendrucker, 2 Kassetten, ADF, 20 Seiten/Min. | Display 6,8 cm, 2 Papierkassetten für 400 Blatt, 20-Blatt-ADF, WLAN und USB",
-      "category": "haushalt",
-      "price": 192.44,
-      "priceBefore": 294.12,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Z2RBaDcwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c3746643c7aeac9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:01:19+02:00"
     }
   ]
 }
