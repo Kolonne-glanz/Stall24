@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T05:52:42.850705+00:00",
+  "updated_at": "2026-12-29T05:56:45.296407+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315157,
+      "name": "TUBBZ Splash Bath Fizzer Surprise Blue Bathtub – Mini-Sammelfigur, 5 cm | Splash Mini-Vinylfigur – mit Badewannen-Display, ideal zum Sammeln, Ausstellen und Ver",
+      "category": "drogerie",
+      "price": 4.5,
+      "priceBefore": 9.99,
+      "discount": 55,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41HqlBxebbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/099d0d7bc6497a22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:55:34+02:00"
+    },
+    {
+      "id": 315833,
+      "name": "BOSS NOS Boxer CW 2P",
+      "category": "mode",
+      "price": 26.69,
+      "priceBefore": 43.1,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31i5CArGI1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c0eb635d1da629d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:54:04+02:00"
+    },
     {
       "id": 306670,
       "name": "721 High Rise Skinny Good Find",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f75297d8fcd269af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T01:32:04+02:00"
-    },
-    {
-      "id": 315582,
-      "name": "Revlon Hair Tools Revlon Pro RVDR5212E2 Pro Collection Salon One-Step Warmluftbürste, Schwarz",
-      "category": "drogerie",
-      "price": 29.68,
-      "priceBefore": 52.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CeMjo-IrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5435bc8e5e9e14a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:31:59+02:00"
-    },
-    {
-      "id": 292630,
-      "name": "Pokemon Gem Pack Vol. 7 Booster Display CHN - 18 Packs, 72 Holo-Karten | CBB7C, 18 chinesische Booster à 4 Holo-Karten, insgesamt 72 holografische Karten, Simpl",
-      "category": "spielzeug",
-      "price": 46.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417E5xi5MNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d6e1fd0dc6378d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:31:39+02:00"
     }
   ]
 }
