@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:48:23.908837+00:00",
+  "updated_at": "2026-12-29T23:50:39.867763+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318268,
+      "name": "adidas Unisex Kinder Cushioned Sportswear Ankle 3 Pair Pack Socks, Black/Black/White, 6-7 Years",
+      "category": "sonstiges",
+      "price": 5.0,
+      "priceBefore": 7.49,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/411FaIt12XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf87fb5e7bc42d90?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:49:39+02:00"
+    },
     {
       "id": 6629,
       "name": "LISTERINE Advanced White Mundspülung milder Geschmack, 6 x 500 ml | Mundwasser zur Entfernung hartnäckiger Zahnverfärbungen, weißere Zähne in nur 1 Woche, bekäm",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/570c61b1566730a2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:20:49+02:00"
-    },
-    {
-      "id": 318018,
-      "name": "Belkin Kfz Ladegerät USB C 75W mit einziehbarem 75cm USB-C Kabel – iPhone Auto Ladegerät, kompatibel mit iPhone 17 und 16 Serie, Galaxy S25, AirPods, Tablet, Ma",
-      "category": "elektronik",
-      "price": 22.99,
-      "priceBefore": 34.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31VM2rs0L7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6eae605f0c641e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:19:44+02:00"
     }
   ]
 }
