@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:01:06.558546+00:00",
+  "updated_at": "2026-12-29T23:02:46.901605+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285125,
+      "name": "Coffeefair Flüssigentkalker 750 ml Entkalker für Kaffeemaschinen, Kaffeevollautomaten, Filterkaffeemaschinen & Siebträgermaschinen, für alle Marken",
+      "category": "drogerie",
+      "price": 5.29,
+      "priceBefore": 9.79,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31WokmL4SAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f04de5f415faffe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:01:44+02:00"
+    },
+    {
+      "id": 318219,
+      "name": "Schiesser Damen Maxislip Invisible Soft Taillen-Shapewear, Weiss_166916, 42 EU",
+      "category": "mode",
+      "price": 16.6,
+      "priceBefore": 24.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31sxK1BJlFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/001591f12bbf611e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:01:14+02:00"
+    },
     {
       "id": 189885,
       "name": "GANT Unisex. Shield Wool Beanie - ONE",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/13ade64233fb7038?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:54:09+02:00"
-    },
-    {
-      "id": 7532,
-      "name": "iZEEKER 2,5K Dashcam Auto Vorne, WiFi Mini Auto Kamera mit APP Steuerung | 1440P Dash-Cam Auto mit 24/7 Parküberwachung für Auto, WDR Nachtsicht, 170° Weitwinke",
-      "category": "elektronik",
-      "price": 25.49,
-      "priceBefore": 33.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412+4dXj+kL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c47450bd60173f48?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:53:09+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 12.99,
-      "priceBefore": 20.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:52:44+02:00"
     }
   ]
 }
