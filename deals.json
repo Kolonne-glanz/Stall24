@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T10:42:51.419233+00:00",
+  "updated_at": "2026-12-29T10:44:24.588603+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 172791,
+      "name": "Hasbro Klassisches Tabu Spiel, Partyspiel, Wörterspiel für Erwachsene und Teenager, Ratespiel für 4 und mehr Spieler, ab 13 Jahren, Deutsche Version",
+      "category": "spielzeug",
+      "price": 22.49,
+      "priceBefore": 34.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/512tdS4zcPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f9c7a7c1a41c9a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T11:44:24+02:00"
+    },
     {
       "id": 316620,
       "name": "Nike Herren Lebron IX Basketballschuh, Regal Pink/Multi, 37.5 EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/225611a5799750ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:18:29+02:00"
-    },
-    {
-      "id": 316368,
-      "name": "Cecotec Induktionsplatte mit 1 Zone und 1 Flexzone Bolero Squad I 3001 Flex, 6600W, 9 Stufen, Timer, Booster-Funktion, Touch-Slider-Steuerung, Stop&Go, Kindersi",
-      "category": "haushalt",
-      "price": 126.65,
-      "priceBefore": 183.57,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ndflsG7ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/cfbf17cf856b0024?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:17:49+02:00"
     }
   ]
 }
