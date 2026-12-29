@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:16:25.663125+00:00",
+  "updated_at": "2026-12-29T23:18:32.451757+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 186452,
+      "name": "Lay's Partybox Snacks - 5x Gesalzen, 4x Sour Cream & Onion Geschmack (9 x 150 g)",
+      "category": "lebensmittel",
+      "price": 11.45,
+      "priceBefore": 17.91,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41nw0z2R-aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45b7dc4e6a20f3cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:17:29+02:00"
+    },
+    {
+      "id": 93940,
+      "name": "Christina Aguilera Signature Eau de Parfum für Frauen 50ml | Orientalischer Duft mit Jasmin, Pfingstrose und Vanille für sinnliche Eleganz.",
+      "category": "drogerie",
+      "price": 15.45,
+      "priceBefore": 24.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hMEqiTB+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/907d5b91bfc07980?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:16:44+02:00"
+    },
     {
       "id": 98532,
       "name": "Tommy Hilfiger Kinder Unisex T-Shirt Kurzarm Essential Tee Rundhalsausschnitt, Weiß (White), 14 Jahre",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/89dbbdf308026ab7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:01:34+02:00"
-    },
-    {
-      "id": 261666,
-      "name": "Laitver Taschenlampe LED/UV Aufladbar 2 in 1, 2000L Superhell Taschenlampen | 395nm Mini Schwarzlicht Torch 6 Modi, Zoombar Lange Dauerzeit Wasserdischt, für Be",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 11.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Kap928p0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/091bff51895709e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:01:19+02:00"
-    },
-    {
-      "id": 317982,
-      "name": "Pelican Cargo Case BX140R - LKW-Werkzeugkasten, Dachgepäckträger, Überlandkoffer, Outdoor-wasserdichte Aufbewahrungsbox (schwarz)",
-      "category": "elektronik",
-      "price": 92.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/316nrhpznDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f9a20157592d030?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:00:49+02:00"
     }
   ]
 }
