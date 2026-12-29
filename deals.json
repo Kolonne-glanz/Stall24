@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T07:10:43.634628+00:00",
+  "updated_at": "2026-12-29T07:12:24.148971+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 258673,
+      "name": "Memory Foam Kissen, Ergonomisches Nackenkissen Kopfkissen,Dunkelgrau | für Seiten-, Rücken-und Bauchschläfer",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 39.95,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41va2Y0NZ0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3e8b9888e520f6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:11:19+02:00"
+    },
+    {
+      "id": 315991,
+      "name": "Rieker Damen Y0742 Stiefelette, 42 EU",
+      "category": "mode",
+      "price": 44.95,
+      "priceBefore": 64.95,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ojCxK8bbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b350d65af7d8cf1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:11:09+02:00"
+    },
     {
       "id": 315990,
       "name": "Ryanair Handgepäck Rucksack 40x20x25 Handkabinengepäck Reiserucksack Unter Dem Sitz Handgepäck Rucksack Flugzeug Weekendertasche Wanderrucksack Lässiger Tagesru",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f5b804e4cfa766fa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T05:40:29+02:00"
-    },
-    {
-      "id": 315737,
-      "name": "Armani Exchange Men's Essential, Long Sleeve Padded Side Lettering Logo Jacket, Blue, XL",
-      "category": "mode",
-      "price": 78.6,
-      "priceBefore": 161.2,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31PPzamm9YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ad12dc510d82511?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:39:49+02:00"
-    },
-    {
-      "id": 315736,
-      "name": "2Pcs Top Jaw Slide, Bimini Clamp Boat Hardware aus Edelstahl für aufblasbare kommerzielle Yachten(25mm)",
-      "category": "werkzeug",
-      "price": 4.02,
-      "priceBefore": 20.12,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417nodfR9QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/828253ff36e7ea2b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:39:14+02:00"
     }
   ]
 }
