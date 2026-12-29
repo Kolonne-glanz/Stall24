@@ -1539,7 +1539,33 @@
     }
 
     function getDealCode(deal) {
-      return String(deal?.code ?? deal?.promoCode ?? deal?.coupon ?? "").trim();
+      const raw = deal?.code ?? deal?.promoCode ?? deal?.coupon;
+      if (typeof raw !== "string") return "";
+      const cleaned = raw.trim();
+      if (!cleaned) return "";
+      if (/^(true|false|null|undefined|none|-)$/i.test(cleaned)) return "";
+      return cleaned;
+    }
+
+    function isSubscribeAndSaveDeal(deal) {
+      const raw =
+        deal?.subscribeAndSave ??
+        deal?.isSubscribeAndSave ??
+        deal?.subscribe_and_save ??
+        deal?.sparAbo;
+
+      if (typeof raw === "boolean") return raw;
+      if (typeof raw === "number") return raw === 1;
+      if (typeof raw === "string") {
+        const normalized = raw.trim().toLowerCase();
+        if (["true", "1", "yes", "ja", "spar-abo", "subscribeandsave"].includes(normalized)) {
+          return true;
+        }
+        if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(normalized)) {
+          return false;
+        }
+      }
+      return false;
     }
 
     async function copyText(text, successMsg) {
@@ -1705,7 +1731,7 @@
         const oldPrice = parsePrice(d.priceBefore);
         const discount = Number(d.discount || 0);
         const code = getDealCode(d);
-        const isAbo = Boolean(d.subscribeAndSave);
+        const isAbo = isSubscribeAndSaveDeal(d);
 
         return `
           <div class="deal-card">
