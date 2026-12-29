@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T09:54:39.005418+00:00",
+  "updated_at": "2026-12-29T09:56:30.898817+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316494,
+      "name": "Orthoexpert immun-boost - Vitamin C mit Zink hochdosiert | Abwehrkräfte gezielt unterstützen ¹ | Trinkgranulat/Trinkpulver 7 Beutel",
+      "category": "drogerie",
+      "price": 17.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YtuqqG1JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/04c6dc4f3579a50e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T10:55:54+02:00"
+    },
     {
       "id": 169162,
       "name": "Lindt Schokolade | NUXOR Würfel Vollmilch, 700g Beutel, Großpackung | ca. 54 Würfel, ganze Haselnüsse, Vollmilch Gianduja-Schokolade, zum Teilen & Verschenken, ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/304ae0a0de060157?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T09:54:39+02:00"
-    },
-    {
-      "id": 316244,
-      "name": "Cecotec Waschmaschine 10 kg Bolero DressCode 10980 Direct Drive Steel A | Lederoptik mit Chromdetails, FullColor-Display mit Drehknopf, UV-Licht innen, Spa Care",
-      "category": "werkzeug",
-      "price": 484.17,
-      "priceBefore": 779.0,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41kon8GdadL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb3522e52076cef3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T09:54:29+02:00"
     }
   ]
 }
