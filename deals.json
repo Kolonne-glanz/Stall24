@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T19:14:43.715423+00:00",
+  "updated_at": "2026-12-29T19:16:26.106199+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 302741,
+      "name": "HUAWEI Band 11 Pro Smartwatch, GPS, Legierungsgehäuse, Grün | 1,62″ AMOLED 2000 Nits, Herzfrequenz- & Schlaftracking, SpO2, Wohlbefinden, Bluetooth, 5 ATM, für ",
+      "category": "elektronik",
+      "price": 59.0,
+      "priceBefore": 74.9,
+      "discount": 21,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51w7LblkTDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba730fdc979cc654?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:16:19+02:00"
+    },
     {
       "id": 314480,
       "name": "ergobag Schulranzen-Set cubo Set CyBär Race - Schwarz | Ergonomischer Schulranzen klassisch 5-teilig für die 1. Klasse der Grundschule",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/74327809f3a43013?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:16:29+02:00"
-    },
-    {
-      "id": 317653,
-      "name": "s.Oliver Damen Culotte – Wide Leg, Twill, Bundfalte, High Rise",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 59.99,
-      "discount": 73,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31u2mfHQitL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0282c12dfc7a75b7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:16:24+02:00"
     }
   ]
 }
