@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:52:26.715508+00:00",
+  "updated_at": "2026-12-29T20:54:25.441274+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298285,
+      "name": "NAME IT Jungen Nkmvimo Ls Sweat Bru Noos, Pure Cashmere, 158-164",
+      "category": "mode",
+      "price": 10.99,
+      "priceBefore": 16.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21KCWVlX4bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8056658a3452e54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:53:29+02:00"
+    },
+    {
+      "id": 269253,
+      "name": "Heimfleiss® Bürostuhl Ergonomisch mit Kopfstütze | Schreibtischstuhl | Office Chair Individuell einstellbar & bis 150 kg belastbar | PC Drehstuhl mit Rollen für",
+      "category": "haushalt",
+      "price": 149.98,
+      "priceBefore": 229.95,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41UrDk6EiFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/460d967940467b61?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:52:39+02:00"
+    },
     {
       "id": 288694,
       "name": "Disney Stitch Ring Set 7 Stk. Verstellbare Ringe Kinder - Geschenke für Mädchen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ae059640b6c84a8d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:33:09+02:00"
-    },
-    {
-      "id": 254616,
-      "name": "Automatischer Lockenstab mit Kabel, 12 Temperaturstufen, LED-Display | Timer-Signalton, PTC-Heizung, automatische Abschaltung nach 30 Min., ideal für Anfänger",
-      "category": "drogerie",
-      "price": 34.19,
-      "priceBefore": 59.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21pNqOKrA9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b7e7c68ede59154?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:30:59+02:00"
-    },
-    {
-      "id": 305503,
-      "name": "WORX WX388.9 Akku-Bohrhammer 20V, 2,6 J Schlagenergie, | SDS-Plus Bohrhammer mit Anti-Vibrationsgriff, 3 Funktionen (Bohren, Hammerbohren, Meißeln), ohne Akku &",
-      "category": "werkzeug",
-      "price": 144.49,
-      "priceBefore": 169.99,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41aLvzPrzNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2e0250f3c04d0f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:30:59+02:00"
     }
   ]
 }
