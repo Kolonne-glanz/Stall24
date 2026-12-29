@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:10:59.174995+00:00",
+  "updated_at": "2026-12-29T23:12:29.189448+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318229,
+      "name": "WOLTU Bilderrahmen 15x20, Schwarz, Massivholz Fotorahmen mit Passepartout | Front aus PS-Platte, Posterrahmen zum vertikalen oder horizontalen Aufhängen und Auf",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 11.29,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51O-g0HJzZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/723ce68f861a695f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:11:09+02:00"
+    },
     {
       "id": 232052,
       "name": "Hisense 32A5DS Fernseher 32 Zoll, FHD, QLED, Smart TV, 60Hz, Hi-QLED Colour, Dolby Atmos, Game Mode, Noise Reduction, Hohe Kontraste, Share to TV, HDR10, VIDAA ",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41tObzumE3L._SL500_.jpg",
       "url": "https://s.pirat.deals/7c39c1ebed4add12?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:58:39+02:00"
-    },
-    {
-      "id": 247165,
-      "name": "Metylan Maleracryl, starrer Acryl Dichtstoff, Weiß, 1x300ml | Nicht elastisch für unbewegliche Anschlussfugen, überstreichbar, lösemittelfrei, UV-beständig, inn",
-      "category": "werkzeug",
-      "price": 3.35,
-      "priceBefore": 5.49,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/316diXu7mJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d352996444fa8c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:58:39+02:00"
     }
