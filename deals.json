@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T12:02:30.067709+00:00",
+  "updated_at": "2026-12-29T12:04:25.000419+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 294927,
+      "name": "Calvin Klein Damen Cupsole Sneaker Chunky Laceup aus Leder, Weiß (Bright White/Arctic), 36",
+      "category": "mode",
+      "price": 39.4,
+      "priceBefore": 54.95,
+      "discount": 28,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21dpqT7KplL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88a184432b3208f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:03:49+02:00"
+    },
+    {
+      "id": 316839,
+      "name": "Thrustmaster T598 Servo Base Direct Axial Drive-Lenkradbasis - PS5 & PC | Force-Feedback-Lenkrad-Basis, 5 Nm Drehmoment, Race Dash, kompatibel mit Thrustmaster-",
+      "category": "medien",
+      "price": 302.72,
+      "priceBefore": 399.99,
+      "discount": 24,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41pow-od9nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa7890f31e8d0dcf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:03:44+02:00"
+    },
     {
       "id": 316838,
       "name": "Superfit Jungen Breeze GELB/Weiss 6000",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/55d98c9d2cf29080?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T11:28:34+02:00"
-    },
-    {
-      "id": 216531,
-      "name": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 2 abnehmbare Glasbehälter & Deckel, 1.700 W",
-      "category": "haushalt",
-      "price": 119.0,
-      "priceBefore": 179.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+YsmAMFIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/23bed4987782ee01?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T11:28:34+02:00"
-    },
-    {
-      "id": 316585,
-      "name": "TRIXIE Hunde-Regenmantel Vimy L, Rücken 62 cm, Bauch 78–89 cm – rot | Wasserdichte Regenjacke mit reflektierenden Elementen – bequem und verstellbar, hält bei R",
-      "category": "sonstiges",
-      "price": 20.89,
-      "priceBefore": 29.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/314tyBTTvnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/772ba71b03c401b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T11:27:59+02:00"
     }
   ]
 }
