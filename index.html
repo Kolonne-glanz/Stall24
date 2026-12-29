@@ -1262,7 +1262,8 @@
           return;
         }
         const info = await res.json();
-        const latestVersion = String(info?.version || "").trim();
+        const latestVersion = String(info?.version || info?.versionName || "").trim();
+        const notes = String(info?.notes || "").trim();
         const downloadUrl = sanitizeUrl(info?.apkUrl || info?.url || RELEASES_FALLBACK_URL) || RELEASES_FALLBACK_URL;
 
         if (!latestVersion) {
@@ -1270,12 +1271,15 @@
           return;
         }
 
+        const notesHtml = notes ? ` — <span>${escapeHtml(notes)}</span>` : "";
+
         if (compareVersions(latestVersion, currentVersion) > 0) {
           els.settingsUpdateStatus.innerHTML =
-            `Update verfügbar: <strong>${escapeHtml(latestVersion)}</strong> (aktuell ${escapeHtml(currentVersion)}). <a class="settings-link" href="${escapeHtml(downloadUrl)}" target="_blank" rel="noopener noreferrer">Herunterladen</a>`;
+            `Update verfügbar: <strong>${escapeHtml(latestVersion)}</strong> (aktuell ${escapeHtml(currentVersion)})${notesHtml}. <a class="settings-link" href="${escapeHtml(downloadUrl)}" target="_blank" rel="noopener noreferrer">Herunterladen</a>`;
           showToast(`Update ${latestVersion} verfügbar`);
         } else {
-          els.settingsUpdateStatus.textContent = `App ist aktuell (Version ${currentVersion}).`;
+          els.settingsUpdateStatus.innerHTML =
+            `App ist aktuell (Version ${escapeHtml(currentVersion)})${notesHtml}.`;
           showToast("App ist aktuell");
         }
       } catch {
