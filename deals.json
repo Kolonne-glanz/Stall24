@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T09:44:57.174325+00:00",
+  "updated_at": "2026-12-29T09:46:27.252351+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316464,
+      "name": "Reebok Energen Tech Plus 3 Unisex Laufschuhe, Leichte Running Sneaker für Damen & Herren",
+      "category": "mode",
+      "price": 26.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31+GD2lUc0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5a7a95b35cfd71f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T10:45:49+02:00"
+    },
+    {
+      "id": 283415,
+      "name": "DyMona V18 PRO 7-in-1 Faltbarer Akku Staubsauger Kabellos, 50.000pa,1,4 KG | Ultraleichter,Einfache bedienung,60 dB leise, 50 Min, Anti-Tangle-Bürste, für Hartb",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 129.99,
+      "discount": 23,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41dcZfUzkXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b57a92ca15b73ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T10:45:09+02:00"
+    },
     {
       "id": 42390,
       "name": "Soehnle Küchenwaage Page Compact 300, Haushaltswaage bis 5 kg (1-g-genau) | Lebensmittelwaage mit Tara-Funktion, LCD-Display, Sensor-Touch, extraflach, Abschalt",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/412945a02ff488b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T09:50:19+02:00"
-    },
-    {
-      "id": 316214,
-      "name": "Calvin Klein Women's Lightly Lined Demi 000Qf4081E Black (Black) 30C",
-      "category": "sonstiges",
-      "price": 16.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bn+XhugqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c7d056622f4badc3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T09:50:09+02:00"
-    },
-    {
-      "id": 299857,
-      "name": "Proscenic P20 Akku Staubsauger mit Wischfunktion, 70KPa 70Min 680W | Staubsauger Kabellos mit Wandladestation, Selbststehend, Anti-Tangle, Akkustaubsauger für T",
-      "category": "haushalt",
-      "price": 149.97,
-      "priceBefore": 239.0,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412cnAtkYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffa8688a72691a1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T09:49:34+02:00"
     }
   ]
 }
