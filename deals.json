@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T18:14:34.621152+00:00",
+  "updated_at": "2026-12-29T18:16:25.145006+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 146332,
+      "name": "STABILO - Gefederter Dreikant-Filzstift - Trio Scribbi | 14er Pack",
+      "category": "haushalt",
+      "price": 15.22,
+      "priceBefore": 30.1,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/61hkF9NNPxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e9581dbe9b5eba2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:15:49+02:00"
+    },
+    {
+      "id": 317782,
+      "name": "VILSA Babywasser Naturelle Bio, 6 x 1,00 l Tetra Pak",
+      "category": "lebensmittel",
+      "price": 3.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41x00a+YPgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9cabe0fd40b30556?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:15:14+02:00"
+    },
     {
       "id": 306677,
       "name": "Jsdoin Weihnachtsfenster Lichter 3 Packungen Batteriebetriebene Sterne Weihnachtsleuchten mit 8 Modi & Fernbedienung 45 LED Fenster Warmes Licht für Party Indoo",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/696d66f95e9add4e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T17:31:49+02:00"
-    },
-    {
-      "id": 160063,
-      "name": "Amazon Basics AA-Alkali-Hochleistungsbatterien, 1,5 V, LR6, 10 Jahre lagerfähig, Vorratspack, 100 Stück",
-      "category": "elektronik",
-      "price": 23.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51BJMfuVjzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c74bb713d0c26ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:31:34+02:00"
-    },
-    {
-      "id": 262604,
-      "name": "PONY DANCE Thermovorhang Kälteschutz Kräuselband Gardinen Grau Blickdicht | 2er Set H245 x B140 cm, Verdunklungsvorhänge mit Kräuselband für Schienen, für Wohnz",
-      "category": "haushalt",
-      "price": 17.0,
-      "priceBefore": 29.49,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41A1WoSTGKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9876ac7cc0723705?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:30:59+02:00"
     }
   ]
 }
