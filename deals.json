@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T05:38:28.637315+00:00",
+  "updated_at": "2026-12-29T05:40:39.085865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315207,
+      "name": "Champion RD18 Low B Ps Low Top Jungen Schuhe Weiß Ww001 33.5 EU",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 34.95,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21eXBFh8meL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81e025b1f4076ced?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:39:49+02:00"
+    },
+    {
+      "id": 173761,
+      "name": "GEARLITE UV Schwarzlicht Taschenlampe, Mini UV Lampe für Indoor/Outdoor | 395nm, Zoombare, USB-C Aufladbar, Taschenclip, IP65 Wasserdicht, Bernsteinsuche Geocac",
+      "category": "haushalt",
+      "price": 7.24,
+      "priceBefore": 10.68,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qIuyrsZ1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/71dee23ecbe00097?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:39:04+02:00"
+    },
     {
       "id": 289410,
       "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/04079713f3befa98?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T01:18:09+02:00"
-    },
-    {
-      "id": 240440,
-      "name": "Braun Rasierer Herren Elektrisch Series 7, 71-S1000s, Silber | Kabelloser Elektrorasierer, Trimmer mit 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. Reise-E",
-      "category": "drogerie",
-      "price": 144.27,
-      "priceBefore": 289.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41XFjKFtCtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/517cbd17f2003c57?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:17:19+02:00"
-    },
-    {
-      "id": 268811,
-      "name": "1,96\" Smartwatch Blutdruck & Telefon für Apple Samsung Huawei Xiaom | AI Fitnessuhr, Bluetooth-Anrufe,100+ Sportmodi",
-      "category": "elektronik",
-      "price": 27.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51+r8yjmZEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30527c85b7571883?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:10:59+02:00"
     }
   ]
 }
