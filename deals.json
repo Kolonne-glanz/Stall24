@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T18:08:24.883735+00:00",
+  "updated_at": "2026-12-29T18:10:48.324984+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317772,
+      "name": "Aluminiumoxid-Brenner-Gaslinsen-Set, Keramik-Schweißbecher-Set, Lange Lebensdauer WP-17/18/26 1,6 WIG-Düse für WP-17/18/26 WIG-Schweißbrenner-Schweißgeräte",
+      "category": "werkzeug",
+      "price": 4.32,
+      "priceBefore": 20.0,
+      "discount": 78,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31TY8pAVrcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/973f8baf79a96473?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:10:44+02:00"
+    },
     {
       "id": 317771,
       "name": "Samsung T9 microSD-Karte mit USB-Kartenleser, 256 GB, MB-MH256TB/WW | Speicherkarte, UHS-I U3, Full HD & 4K UHD, 200/130 MB/s Lesen/Schreiben, Für Drohne, Actio",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f53a6fbf5995f689?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T17:29:09+02:00"
-    },
-    {
-      "id": 317521,
-      "name": "Emsa N10308 Clip & Close Color Edition 4-teiliges Frischhaltedosenset, 0,2/0,55/0,8/2,2 Liter, auslaufsicher, hygienisch, spülmaschinen-, mikrowellen- und gefri",
-      "category": "haushalt",
-      "price": 12.51,
-      "priceBefore": 24.49,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dz9rF+zxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69f918259770290f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:28:59+02:00"
     }
   ]
 }
