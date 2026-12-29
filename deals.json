@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:44:23.937757+00:00",
+  "updated_at": "2026-12-29T21:46:28.113864+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 250609,
+      "name": "EASTPAK Out of Office Rucksack 27L Wasserabweisend Laptopfach Tagesrucksack",
+      "category": "mode",
+      "price": 33.5,
+      "priceBefore": 67.0,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41GlWudcaSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1f66c4a83c266c0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:45:09+02:00"
+    },
+    {
+      "id": 232405,
+      "name": "Bresdk Schlafanzug Damen Lang Baumwolle Kuschelige Nachtwäsche Dunkelgrau L | Gestreiftes Schlafanzugoberteile mit Langer Schlafhose und Bündchen; bequem zum Sc",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 34.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31MxZgyhjTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b9a64d2a548f8dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:45:09+02:00"
+    },
     {
       "id": 45684,
       "name": "ONLY Damen Onllive Love S/S O-Neck Top JRS Blouse, Schwarz, M EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b00c53e15170a874?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:08:19+02:00"
-    },
-    {
-      "id": 292586,
-      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 79.99,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efed7647a71add88?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:07:34+02:00"
-    },
-    {
-      "id": 301782,
-      "name": "Fensteraufsatz für Kärcher Dampfreiniger, Fensterdüse mit Mikrofaser Tuch | für Kärcher SC1/ SC2/ SC3/ SC4/ SC5/ SC7/ CTK10/20, Streifenfreie, für Glas, Fenster",
-      "category": "werkzeug",
-      "price": 5.99,
-      "priceBefore": 12.99,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41W7ropujIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a6cf9cf2f507a4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:06:14+02:00"
     }
   ]
 }
