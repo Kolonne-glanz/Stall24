@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T01:18:24.570366+00:00",
+  "updated_at": "2026-12-29T01:20:44.830380+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 272028,
+      "name": "Life is Strange Reunion [PS5]",
+      "category": "medien",
+      "price": 29.45,
+      "priceBefore": 49.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51DgpyqdEcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b6dca03a577ff50?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:19:29+02:00"
+    },
+    {
+      "id": 315601,
+      "name": "WORKPRO 60-teiliger Torx-Bit- und Externe Torx-Einsatzsatz, S2 Bit Satz, 1/4\", 3/8\", 1/2\" Antrieb, T6-T70, TT6-TT70, TP8-TP60, E4-E24, mit Aufbewahrungsbox",
+      "category": "elektronik",
+      "price": 35.99,
+      "priceBefore": 47.99,
+      "discount": 25,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51yND8dPDqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/094ef28763039e70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:19:09+02:00"
+    },
     {
       "id": 315600,
       "name": "Faszin Professionelle Glätteisen, 42mm Breite Titanplatten mit Negativer Ionenfunktion, 30s Schnelles Aufheizen, Echtzeitanzeige der Temperatur, 11 Einstellbare",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/96fe60524cc5cdb9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:00:04+02:00"
-    },
-    {
-      "id": 315351,
-      "name": "Herren Kurzarm Sommer Ärmelloses Shirt, Männer Fitness ärmellos Weste, Washed Sleeveless t-Shirt, Workout, Fitnessstudio, Baumwolle",
-      "category": "mode",
-      "price": 14.24,
-      "priceBefore": 21.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41eubquO4HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed891ebc2dd4129f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:57:09+02:00"
-    },
-    {
-      "id": 298932,
-      "name": "Fisher-Price Simply Senses Spielmatte für Neugeborene | Waschbare Baby-Spielmatte und 6 Aktivitäts-Spielzeuge, Mobile, Sinnesförderung und Motorik, ab 0 Monaten",
-      "category": "spielzeug",
-      "price": 31.49,
-      "priceBefore": 47.23,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41QidRLWxkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/516ed57b9d6f0792?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:57:04+02:00"
     }
   ]
 }
