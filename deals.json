@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T08:10:50.721803+00:00",
+  "updated_at": "2026-12-29T08:12:24.679305+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316147,
+      "name": "Autsel Herren Jacke Leichte Bomberjacke Windbreaker Freizeit Übergangsjacke | Full Zip Up, Outdoorjacke, Frühling, Herbst, Sommer, Casual, Lightweight, Clothing",
+      "category": "mode",
+      "price": 25.59,
+      "priceBefore": 43.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41T38Ts5YTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e56881e3310e148a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T09:11:19+02:00"
+    },
     {
       "id": 144017,
       "name": "MORE Collagen+, Neutral, mit Kollagenhydrolysat, Hyaluronsäure, 300 g | Vitaminen, Mineralstoffen und Glycin, made in Germany",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a553ae74e48a5e1c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:17:49+02:00"
-    },
-    {
-      "id": 315144,
-      "name": "WOLFANG Überwachungskamera Innen 2K, WLAN Kamera Innen mit 360° PTZ, Auto-Tracking & Nachtsicht, Hundekamera mit 2-Wege-Audio, Kompatibel mit Alexa & Google Hom",
-      "category": "werkzeug",
-      "price": 59.99,
-      "priceBefore": 79.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rZL76DEEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82fe2c4c6a566c9e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:15:54+02:00"
     }
   ]
 }
