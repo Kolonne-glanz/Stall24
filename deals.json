@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T13:22:36.619703+00:00",
+  "updated_at": "2026-12-29T13:24:43.684653+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 248099,
+      "name": "Columbia Unisex Whirlibird Watch Cap Beanie Mütze, Collegiate Navy, Einheitsgröße EU",
+      "category": "sonstiges",
+      "price": 11.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41m+qoDbwsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e6731a32ab316cd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:24:04+02:00"
+    },
+    {
+      "id": 310326,
+      "name": "Osprey Daylite Unisex Rucksack, 13L, Concrete Tan, O/S",
+      "category": "sonstiges",
+      "price": 30.99,
+      "priceBefore": 51.9,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31O1XU9QmnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/820a7c045c27b4e5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:23:19+02:00"
+    },
     {
       "id": 270372,
       "name": "JOOP! Homme Eau de Toilette for him, orientalisch-blumig-holziger Duft für den geradlinigen Mann, 30ml (1er Pack)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c26e85701d817702?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T12:47:04+02:00"
-    },
-    {
-      "id": 287231,
-      "name": "PUMA Leadcat Unisex Duschsandalen 2.0 Snow Mountain Blue 39 Blue Jewel Snow Mountain Blue, 39 EU, Blue Jewel Snow Mountain Blue, 39/39.5 EU",
-      "category": "mode",
-      "price": 7.5,
-      "priceBefore": 31.41,
-      "discount": 76,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31sfqUto2ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b27e1522054fdeda?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:46:34+02:00"
-    },
-    {
-      "id": 285275,
-      "name": "Lange Villa Wandleuchte Schwarze ,Wasserdicht Ip65 Aluminium Acryl Außen LED Wandleuchte für Gärten, Terrassen,Schlafzimmer Wohnzimmer Innen ,60cm/20w,Warm ligh",
-      "category": "haushalt",
-      "price": 38.99,
-      "priceBefore": 69.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-YBGuZlqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b20ba6565533b03?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:45:49+02:00"
     }
   ]
 }
