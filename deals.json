@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:40:56.954381+00:00",
+  "updated_at": "2026-12-29T14:42:27.564205+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285653,
+      "name": "Einzugsgeschenke Wohnung Geldgeschenk Verpackungen Einweihungsgeschenk Haus | Geschenk zum Einzug Neues Zuhause, Holzkarte Richtfest Viel Glück Geschenk für Fam",
+      "category": "haushalt",
+      "price": 1.99,
+      "priceBefore": 7.99,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41S4tV3hZuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41f9c761cacf1b05?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:41:39+02:00"
+    },
     {
       "id": 276056,
       "name": "3-teiliges Set Frischhaltedosen, Vorratsdosen mit Deckel Luftdicht, BPA-Frei, Tupperdosen Set, Schüssel mit Deckel, Lunch-Box, Mikrowellengeschirr, Tupperbox, P",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8c3cf37036b8be1f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:57:44+02:00"
-    },
-    {
-      "id": 316999,
-      "name": "CERDÁ LIFE'S LITTLE MOMENTS Jungen zomer jongen bedrukt met motieven van hoofdfiguren Sandalen Sommer Junge mit Motiven von der Hauptfiguren Batman Bedruckt Som",
-      "category": "mode",
-      "price": 16.95,
-      "priceBefore": 34.8,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/316akesz4lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f5731704ca67c110?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:57:29+02:00"
     }
   ]
 }
