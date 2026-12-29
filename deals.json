@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T19:48:34.508523+00:00",
+  "updated_at": "2026-12-29T19:50:47.645567+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 186096,
+      "name": "USB C Ladegerät, 40W 4 Ports USB C Ladegerät Block, Schnellladeblock Dual Port PD3.0+QC Wandstecker Multiport USB Netzteil Kompatibel mit iPhone 17/16/15/14/13/",
+      "category": "elektronik",
+      "price": 9.44,
+      "priceBefore": 13.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ARwq6msGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3473ff63e25023c6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:49:44+02:00"
+    },
+    {
+      "id": 317961,
+      "name": "Smart Mini Beamer 4k Heimkino[Integrierte Netflix-App] VOPLLS Verbesserte Version TOF Autofokus/Trapezkorrektur Projektor, WiFi6 Bluetooth FHD 1080P Beamer Outd",
+      "category": "elektronik",
+      "price": 129.98,
+      "priceBefore": 249.99,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41cuVEaa3vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea7e8b33bf7ed902?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:48:49+02:00"
+    },
     {
       "id": 306643,
       "name": "Botanique Whitening simply Peppermint |Prevents germs and improves Oral & Dental health |Strenghtens teeth| All Natural, Fluoride & SLS free | 100% Vegetarian a",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f19841a75a2f3171?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:42:04+02:00"
-    },
-    {
-      "id": 300749,
-      "name": "GUESS Shopper Amorette 2 in 1 Tote Bag Beige",
-      "category": "mode",
-      "price": 81.5,
-      "priceBefore": 165.0,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31noWXsP2YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b0a4d7e4a0de688?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:41:29+02:00"
-    },
-    {
-      "id": 316987,
-      "name": "Amazon Basics AAA-Alkali-Batterien, Industriequalität, 1,5 V, Langlebig, 5 Jahre lagerfähig, 250 Stück",
-      "category": "elektronik",
-      "price": 26.89,
-      "priceBefore": 38.82,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51nnsmVgVdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f03d451ba4a8051d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:41:29+02:00"
     }
   ]
 }
