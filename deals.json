@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:28:33.138893+00:00",
+  "updated_at": "2026-12-29T23:30:55.817708+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 213181,
+      "name": "Puma teamLIGA26 Shorts",
+      "category": "sonstiges",
+      "price": 15.46,
+      "priceBefore": 22.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/314om6TTN3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b494b9f8284a24c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:30:14+02:00"
+    },
+    {
+      "id": 252443,
+      "name": "Siemens iconicEdition Smarte Waschmaschine 11 kg 1400 UpM WG64F7AZDE | i-Dos Waschmittel-Scan, automatische Waschmitteldosierung, SmartFinish mit Dampfglättung,",
+      "category": "haushalt",
+      "price": 949.99,
+      "priceBefore": 1449.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qNCZq4cnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/081d5d4dfedbc35e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:28:39+02:00"
+    },
     {
       "id": 293766,
       "name": "ZWILLING Cult Besteckset, 12 Personen, Rostfreier Edelstahl, Mattiert | 68-teilig, Mit Servicebesteck, Spülmaschinengeeignet, Silber",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/49fd6f482816f49e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:05:19+02:00"
-    },
-    {
-      "id": 317994,
-      "name": "Odlo Unterhemd Herren Langarm Active F-Dry Light I Funktionsshirt | Atmungsaktive und schnelltrocknende Funktionsunterwäsche für Männer zum Laufen, Radfahren, F",
-      "category": "sonstiges",
-      "price": 29.49,
-      "priceBefore": 49.95,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31fvPPfSvzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec2baba13e6cb245?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:04:39+02:00"
-    },
-    {
-      "id": 317993,
-      "name": "ONVAYA® Teebox aus Holz | Teekiste mit 6 Fächern | Teebeutelbox für ca. 200 Teebeutel | Tee Aufbewahrungsbox | Teebeutelspender aus Bambus | Teebeutel Organizer",
-      "category": "haushalt",
-      "price": 18.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Wfh-jEXfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f602f2aa047ae78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:04:39+02:00"
     }
   ]
 }
