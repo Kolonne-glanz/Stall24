@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T13:31:11.390453+00:00",
+  "updated_at": "2026-12-29T13:32:45.655708+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 82697,
+      "name": "JACK & JONES Herren Jjebradley Light Puffer Collar Noos, Sky Captain, s",
+      "category": "mode",
+      "price": 27.47,
+      "priceBefore": 49.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41689IzfDGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/996597001e6d27c3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:31:39+02:00"
+    },
     {
       "id": 283992,
       "name": "Gründl Wolle Cotton Quick uni Häkelgarn 1 Knäuel 50 g, lindgrün | dünne Wolle zum Häkeln - Strickgarn - Häkelgarn - Glänzend und hautfreundlich - 100% Baumwolle",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/65cc06efbf939c9d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T12:55:09+02:00"
-    },
-    {
-      "id": 316819,
-      "name": "MjAMjAM - Quetschie - Chicks & Friends delikates Hühnchen an fruchtigen Erdbeeren 12 x 125g",
-      "category": "sonstiges",
-      "price": 13.64,
-      "priceBefore": 22.2,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51SUxAAb9zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/53c4d026f9b0dd07?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:54:59+02:00"
     }
   ]
 }
