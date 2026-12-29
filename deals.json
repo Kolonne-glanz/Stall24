@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:30:56.903235+00:00",
+  "updated_at": "2026-12-29T22:32:36.871565+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 301900,
+      "name": "TerraTherm Fußwärmer Pads luftaktiviert, 8h warme Füße, 5, 10 oder 30 Paar | 10 Paar, Zehenwärmer selbstklebend, wohltuende Wärme, Wärmepads Füße",
+      "category": "sonstiges",
+      "price": 12.79,
+      "priceBefore": 15.99,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41r06Ejv58L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fc8eae93d0bd422?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:31:59+02:00"
+    },
     {
       "id": 318190,
       "name": "TORRAS Guardian-Mag für iPhone 18 Pro Max Hülle für MagSafe, Transparent | Starke Magnetkraft, Militärschutz, Anti-Vergilbung, glasklare Handyhülle mit Kamerata",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/df66e058ca95efe8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:31:29+02:00"
-    },
-    {
-      "id": 230109,
-      "name": "Pepe Jeans Damen Venus Jeans, 999schwarz, 31W / 34L",
-      "category": "mode",
-      "price": 44.8,
-      "priceBefore": 89.9,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317TN9-82GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97647c6a02d2564d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:31:09+02:00"
     }
   ]
 }
