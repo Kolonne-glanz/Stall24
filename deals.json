@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T15:36:27.156506+00:00",
+  "updated_at": "2026-12-29T15:38:42.113073+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317414,
+      "name": "Rieker Herren-Sneaker 11211-14 blau / 14 Gr. 45",
+      "category": "mode",
+      "price": 41.5,
+      "priceBefore": 74.95,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VA+ijTElL._SL500_.jpg",
+      "url": "https://s.pirat.deals/923891013a1640a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T16:36:59+02:00"
+    },
+    {
+      "id": 317413,
+      "name": "BEIBYE Zwillingsrollen Hardcase Reisekoffer Koffer Trolleys Hartschale in XL-L-M in 14 Farben (Schwarz, Handgepäck (55cm))",
+      "category": "mode",
+      "price": 19.9,
+      "priceBefore": 29.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41noHwxXH-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/27bfc816db6ad55b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T16:36:54+02:00"
+    },
     {
       "id": 20738,
       "name": "Kneipp Badekristalle Muskel Entspannung - mit naturreinem Tiefensalz der Saline Luisenhall & mit wertvollem Extrakt der Arnika & ätherischen Ölen aus Cabreuva, ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/894d15a757da998a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T15:09:09+02:00"
-    },
-    {
-      "id": 7710,
-      "name": "Sagrotan Kids No-Touch Nachfüller Wildbeeren – Für den automatischen Seifenspender – 5 x 250 ml Handseife",
-      "category": "drogerie",
-      "price": 9.66,
-      "priceBefore": 17.45,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51LqYufpRmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ea8dcbd502f5e99f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:07:34+02:00"
-    },
-    {
-      "id": 317162,
-      "name": "Calvin Klein Kinder Unisex Sweatshirt Logo Regular mit Rundhalsausschnitt, Weiß (White 11-0601 TCX), 8 Jahre",
-      "category": "mode",
-      "price": 15.6,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41FBs++EHSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef8c4d61d57a9252?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:05:34+02:00"
     }
   ]
 }
