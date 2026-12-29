@@ -1134,7 +1134,7 @@
         <h3>App-Informationen</h3>
         <div class="settings-row">
           <span>Version</span>
-          <strong id="settingsVersion">1.0.1</strong>
+          <strong id="settingsVersion">1.0.3</strong>
         </div>
         <div class="settings-row">
           <span>Backend-Schwelle</span>
@@ -1289,7 +1289,7 @@
         const v = String(window.AndroidBridge.getAppVersion() || "").trim();
         if (v) return v;
       }
-      return "1.0.1";
+      return "1.0.3";
     }
 
     function compareVersions(a, b) {
@@ -1543,8 +1543,12 @@
       if (typeof raw === "number") return raw === 1;
       if (typeof raw === "string") {
         const v = raw.trim().toLowerCase();
-        if (["true", "1", "yes", "ja", "coupon", "blitzangebot", "lightning"].includes(v)) return true;
-        if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(v)) return false;
+        if (["true", "1", "yes", "ja", "coupon", "blitzangebot", "lightning", "verkäufer ändern", "verkaufer andern"].includes(v)) {
+          return true;
+        }
+        if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(v)) {
+          return false;
+        }
       }
       return false;
     }
@@ -1563,21 +1567,66 @@
 
     function hasCouponAvailable(deal) {
       if (getDealCode(deal)) return false;
-      return normalizeBoolField(deal?.hasCoupon ?? deal?.coupon);
+      const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
+      return normalizeBoolField(deal?.hasCoupon ?? offers?.hasCoupon ?? deal?.coupon ?? offers?.coupon);
     }
 
     function isLightningDeal(deal) {
+      const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
       return normalizeBoolField(
-        deal?.isLightningDeal ?? deal?.lightningDeal ?? deal?.flashDeal ?? deal?.blitzangebot
+        deal?.lightningDeal ??
+        offers?.lightningDeal ??
+        deal?.isLightningDeal ??
+        offers?.isLightningDeal ??
+        deal?.flashDeal ??
+        offers?.flashDeal ??
+        deal?.blitzangebot ??
+        offers?.blitzangebot
       );
     }
 
+    function getDealSellerHint(deal) {
+      const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
+      const candidates = [
+        deal?.sellerHint,
+        offers?.sellerHint,
+        deal?.sellerNote,
+        offers?.sellerNote,
+        deal?.changeSeller,
+        offers?.changeSeller,
+        deal?.sellerChange,
+        offers?.sellerChange,
+        deal?.switchSeller,
+        offers?.switchSeller,
+        deal?.badgeText,
+        deal?.hint
+      ];
+      for (const raw of candidates) {
+        if (typeof raw === "string") {
+          const cleaned = raw.trim();
+          if (!cleaned) continue;
+          if (/^(true|false|null|undefined|none|-)$/i.test(cleaned)) continue;
+          if (/verk[aä]ufer\s*[aä]ndern|seller/i.test(cleaned)) {
+            return "Verkäufer ändern";
+          }
+        } else if (normalizeBoolField(raw)) {
+          return "Verkäufer ändern";
+        }
+      }
+      return "";
+    }
+
     function isSubscribeAndSaveDeal(deal) {
+      const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
       const raw =
         deal?.subscribeAndSave ??
+        offers?.subscribeAndSave ??
         deal?.isSubscribeAndSave ??
+        offers?.isSubscribeAndSave ??
         deal?.subscribe_and_save ??
-        deal?.sparAbo;
+        offers?.subscribe_and_save ??
+        deal?.sparAbo ??
+        offers?.sparAbo;
 
       if (typeof raw === "boolean") return raw;
       if (typeof raw === "number") return raw === 1;
@@ -1758,6 +1807,7 @@
         const code = getDealCode(d);
         const hasCoupon = hasCouponAvailable(d);
         const isLightning = isLightningDeal(d);
+        const sellerHint = getDealSellerHint(d);
         const isAbo = isSubscribeAndSaveDeal(d);
 
         return `
@@ -1773,16 +1823,17 @@
                   </div>
                 </div>
               </a>
-              ${(code || hasCoupon || isLightning || isAbo) ? `
+              ${(code || hasCoupon || isLightning || sellerHint || isAbo) ? `
                 <div class="deal-code-row">
-                  ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
-                  ${isLightning ? `<span class="deal-abo-badge">Blitzangebot</span>` : ""}
                   ${code ? `
                     <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
                     <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
                   ` : hasCoupon ? `
                     <span class="deal-code-badge">Coupon</span>
                   ` : ""}
+                  ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
+                  ${isLightning ? `<span class="deal-abo-badge">Blitzangebot</span>` : ""}
+                  ${sellerHint ? `<span class="deal-abo-badge">${escapeHtml(sellerHint)}</span>` : ""}
                 </div>
               ` : ""}
             </div>
