@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:24:31.205117+00:00",
+  "updated_at": "2026-12-29T21:26:29.239659+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304587,
+      "name": "Andrea Conti 0349001 Damen Sneaker",
+      "category": "mode",
+      "price": 31.0,
+      "priceBefore": 99.95,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31BjzBi5G8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd426a426601befe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:26:14+02:00"
+    },
+    {
+      "id": 17608,
+      "name": "ULTIMEA 2.1 Soundbar für TV Geräte mit integriertem Subwoofer, APP-Steuerung, 132W All-in-One PC Soundbar für Gaming, TV Lautsprecher mit Verstellbarem Bass, Bl",
+      "category": "elektronik",
+      "price": 59.98,
+      "priceBefore": 98.49,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21nQkSJP6PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/418de95778831860?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:25:39+02:00"
+    },
     {
       "id": 99739,
       "name": "Logitech G G502 HERO High-Performance Gaming-Maus | Hero 25K Sensor, LIGHTSYNC RGB, Gewichtstuning, 11 programmierbare Tasten, Profile, PC/Mac - Schwarz",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f412827ceb13b93?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:59:19+02:00"
-    },
-    {
-      "id": 317866,
-      "name": "adidas Unisex Canvas Tote Bag Handbag, night indigo/ivory, One Size",
-      "category": "sonstiges",
-      "price": 25.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31RuTnOrzAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ea510fb1e161ef8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:58:44+02:00"
-    },
-    {
-      "id": 310246,
-      "name": "Aroma Bass Stimmgerät Gitarren Clip On TFT Farbdisplay Verstellbarer Winkel | Wiederaufladbares Chromatisches Stimmgerät, Schnell & Präzise für Gitarre, Bass, U",
-      "category": "medien",
-      "price": 10.99,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nu7Ga2t1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c357c6e23f5b60a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:57:39+02:00"
     }
   ]
 }
