@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T04:32:35.284432+00:00",
+  "updated_at": "2026-12-29T04:34:43.314669+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315733,
+      "name": "Tommy Hilfiger Herren Blouson Jacke Übergangsjacke, Blau (Wedge Blue), S",
+      "category": "sonstiges",
+      "price": 59.43,
+      "priceBefore": 109.03,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41F1b2cYXYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8b259d8fd8bcdd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:33:04+02:00"
+    },
     {
       "id": 315732,
       "name": "Shrrie Laptop-Rucksack für Damen,16 Zoll Business Arbeits Computer Rucksack mit Laptopfach,Lässiger Tagesrucksack für Büro, Reisen und Uni-Beige",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/c105b4d3348d192f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:21:04+02:00"
-    },
-    {
-      "id": 315481,
-      "name": "RUNNING GIRL Sport-BH Damen, hoher Halt, geformte Cups, eingenähte Polster, High-Impact Lauf- und Trainings-BH(EU_WX3128_Sage Green_M)",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 33.57,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415SJlHIqzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3388f5b6a0482e2b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:18:15+02:00"
     }
   ]
 }
