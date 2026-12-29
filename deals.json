@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:46:46.349047+00:00",
+  "updated_at": "2026-12-29T20:48:29.986145+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318067,
+      "name": "CRAFTYMELODY 620 Stück 10 Farben Lange Röhren Saatperle 9x2mm Glasperlen Metallicfarben Verdrehte Lose Abstandsperlen Schillernde Perlen",
+      "category": "haushalt",
+      "price": 6.99,
+      "priceBefore": 7.79,
+      "discount": 10,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/61N8A2uz2EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/650c72e3fc0a925f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:48:24+02:00"
+    },
+    {
+      "id": 318066,
+      "name": "fovdtaa Herren Outdoor Wanderhose Arbeitshosen Abnehmbar-Trekkinghose, Atmungsaktiv Outdoorhose Arbeit Hosen Schnell Trockend Sommer Funktionshose Grey 28",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31uTgWtHHwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e95b2087386abe37?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:47:24+02:00"
+    },
     {
       "id": 293415,
       "name": "Nilimoph Damen Fleecejacke Fleecepullover Sweatjacke Fleece Jacke Winterjacke mit Durchgehendem Reißverschluss Stehkragen Pullover Warme Damenjacke für Wandern ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e964b0eba969f79d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:30:04+02:00"
-    },
-    {
-      "id": 311643,
-      "name": "Tom Tailor Halskette für Damen, Edelstahl, 42+3 cm, rosefarben, Geschenkidee, Halsschmuck, Halsschmuck, Damenschmuck, 2100624",
-      "category": "mode",
-      "price": 15.15,
-      "priceBefore": 44.99,
-      "discount": 66,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31TPZ0h+kSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bc8812ed0e22379?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:29:24+02:00"
-    },
-    {
-      "id": 199345,
-      "name": "LEGO DUPLO Classic LEGO DUPLO Steinebox 10913 | Spielzeug ab 1 Jahr für Jungen & Mädchen, mit bunten Zahlensteinen, Auto, 2 Minifiguren & Aufbewahrung, Geschenk",
-      "category": "spielzeug",
-      "price": 16.99,
-      "priceBefore": 29.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41aO+mHZxpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/32c400eb777ca3fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:28:39+02:00"
     }
   ]
 }
