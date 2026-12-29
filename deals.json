@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T01:02:40.021000+00:00",
+  "updated_at": "2026-12-29T01:04:54.126790+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 310111,
+      "name": "VOHESEA 12 Stück Dampfreiniger Zubehör für Kärcher SC1/SC2/SC3/SC4/SC5, Dampfreiniger Bürste Set Verlängerte Düse, Gebogene Düse, Rundbürste, Handdüse, Mikrofas",
+      "category": "haushalt",
+      "price": 4.8,
+      "priceBefore": 9.0,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pjwmZPf+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ada7c8649fc5c604?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:03:59+02:00"
+    },
     {
       "id": 313362,
       "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/4c0c6ee98af31651?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:53:49+02:00"
-    },
-    {
-      "id": 83091,
-      "name": "Rii Tastatur Kabelgebunden, PC Tastatur USB für Computer, Laptop, Mac, Windows, macOS, QWERTZ Deutsches Layout– Schwarz",
-      "category": "elektronik",
-      "price": 6.99,
-      "priceBefore": 10.8,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41i1FcD1DaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e201e732523efa28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:52:39+02:00"
     }
   ]
 }
