@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:12:31.370688+00:00",
+  "updated_at": "2026-12-29T22:14:28.019895+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 221229,
+      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
+      "category": "drogerie",
+      "price": 21.5,
+      "priceBefore": 64.0,
+      "discount": 66,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f64145ba72ff85?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:13:39+02:00"
+    },
+    {
+      "id": 216155,
+      "name": "AAOBOSI 165MM Entsafter, 2,5 L für ganze Früchte, 3-in-1 Slow Juicer | BPA-Frei, Höhere Saftausbeute, Einfache Montage & Reinigung, Verstopfungsfreies Design, S",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 169.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ccC-XlhSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b207cab88350f080?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:12:54+02:00"
+    },
     {
       "id": 318166,
       "name": "Echo Dot (5. Generation) | Tiefseeblau + OSRAM SMART+ Smarte Steckdose mit Matter, Funktionert mit Alexa - Smart Home-Einsteigerpaket",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5afc630c1f451d4d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:22:04+02:00"
-    },
-    {
-      "id": 274086,
-      "name": "Pepe Jeans Herren Cash Straight Jeans, 000denim, 30W / 32L",
-      "category": "mode",
-      "price": 40.22,
-      "priceBefore": 95.0,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Lr6Fa5d8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/430ff0a2b9237eec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:21:59+02:00"
-    },
-    {
-      "id": 97665,
-      "name": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes, FTWR White/Core Black/Grey One, 38 EU",
-      "category": "mode",
-      "price": 25.0,
-      "priceBefore": 50.0,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21pjSbqcQgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2b1fabf449c0162?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:21:34+02:00"
     }
   ]
 }
