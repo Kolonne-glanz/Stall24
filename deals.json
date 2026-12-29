@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T11:01:26.644345+00:00",
+  "updated_at": "2026-12-29T11:02:52.202478+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314748,
+      "name": "kinder Mini Friends Knusperkeks, Schokoladen-Spezialität 122 g | Vollmilchschokolade mit knusprigem Keks & Milchfüllung, für Nikolausstiefel, Weihnachtsteller &",
+      "category": "lebensmittel",
+      "price": 1.8,
+      "priceBefore": 3.59,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Es1CfMRaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/642ce4038b6ce4ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:02:19+02:00"
+    },
+    {
+      "id": 301035,
+      "name": "Schiesser Herren Schlafanzug lang mit Bündchen - Nightwear Set",
+      "category": "mode",
+      "price": 34.39,
+      "priceBefore": 59.95,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/316bTo9lEsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93a3bd18a6597ea4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:01:44+02:00"
+    },
     {
       "id": 81837,
       "name": "ONLY Damen Onlkendell Eternal Ankle Black Noos, Schwarz, M / 32L | Skinny Fit, Knöchellang, Casual, Bei max. 30 Grad waschen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/78f01a82fbb3e9fc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:25:44+02:00"
-    },
-    {
-      "id": 316411,
-      "name": "GoPro Point-and-Shoot-Griff (Ergonomisch | Robust | Anpassbar/Für Mission 1-Serie) – Offizielles GoPro-Zubehör",
-      "category": "elektronik",
-      "price": 69.99,
-      "priceBefore": 99.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31MY2kexvfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/541c64f921301aa1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:25:39+02:00"
-    },
-    {
-      "id": 229529,
-      "name": "Mattel Games Skip-Bo Deluxe Kartenspiel Dose, ab 7 Jahren, 2–6 Spieler | Metalldose, farbenblind-freundlich, Kartenspiel für Kinder, Erwachsene & Familienabende",
-      "category": "spielzeug",
-      "price": 10.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/517BlLNMTpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d58b9fa0e5cf0c6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:25:34+02:00"
     }
   ]
 }
