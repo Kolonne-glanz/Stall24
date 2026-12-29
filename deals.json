@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:16:22.999205+00:00",
+  "updated_at": "2026-12-29T22:18:25.347802+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 205148,
+      "name": "MAGCOMSEN Herrenpullover Langarm Warm Fleece Sweatshirt Warm Sweater | Rundhals Casual Tops,Gefütterter Stoff,Warm Baumwolle Pulli,Ohne Kapuze,Laufpullover Für ",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 41.98,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31HJBk51KVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/28cea184967ef132?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:18:09+02:00"
+    },
+    {
+      "id": 314888,
+      "name": "Hüttenschlafsack210 x 115cm, Ultraleicht aus Mikrofaser, 2in1 Reiseschlafsack, Reiseschlafsack atmungsaktiv (Blau, 210 x 115cm)",
+      "category": "sonstiges",
+      "price": 11.99,
+      "priceBefore": 17.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41okVS0nL-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/550578eef9123629?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:16:39+02:00"
+    },
     {
       "id": 216158,
       "name": "Eastpak Reader S+ Reisetasche leicht Handgepäck Wochenend Sport 41L",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0a0d58ad76317b70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:22:34+02:00"
-    },
-    {
-      "id": 317632,
-      "name": "WENKO Luftentfeuchter mit 1000 g Entfeuchter-Granulat, Weiß | für Räume bis 80 m³, kann Schimmel und Gerüchen vorbeugen, ohne Strom, geräuschlos, nachfüllbar, M",
-      "category": "haushalt",
-      "price": 9.95,
-      "priceBefore": 17.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/618f0trU7BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13b80d765af125e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:22:34+02:00"
-    },
-    {
-      "id": 317918,
-      "name": "LUKIUP Herbstdeko Ahornblatt Baum, 45 cm Herbst Dekoration Lichterbaum, Herbst Deko Lichterbaum Herbstblätter Kürbis Deko (B)",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 12.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/512HlHxaAKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6226aec8aa51362?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:22:29+02:00"
     }
   ]
 }
