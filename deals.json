@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:32:26.564473+00:00",
+  "updated_at": "2026-12-29T21:34:40.475905+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 200558,
+      "name": "Gerber Baby-Strampler für Mädchen, 4er-Pack",
+      "category": "mode",
+      "price": 12.38,
+      "priceBefore": 20.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51-fi5JQh4S._SL500_.jpg",
+      "url": "https://s.pirat.deals/a64a0f9c22e0dc98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:34:39+02:00"
+    },
+    {
+      "id": 278565,
+      "name": "TOM TAILOR Damen 1013440 Plussize Slim Fit Jeans Mit Stretch, 10119 - Used Mid Stone Blue Denim, 46 EU",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 49.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nHBkAC7oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46ac39dce20ce1d5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:33:14+02:00"
+    },
     {
       "id": 318126,
       "name": "Leeboom Thermounterwäsche Damen Atmungsaktiv Funktionsunterwäsche Warm und Flexibel Skiunterwäsche Set Mit Innenfleece für zu Hause und Wintersport (Schwarz, S)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:03:09+02:00"
-    },
-    {
-      "id": 317875,
-      "name": "Sallys Mini Tortenring 10 cm - Durchmesser Verstellbar 12-18 cm - Backform aus Rostfreiem Federbandstahl - Innovativer Klemmverschluss - Spülmaschinenfest",
-      "category": "haushalt",
-      "price": 22.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31xAxK+hAbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7cc5525b6b1a91a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:02:34+02:00"
-    },
-    {
-      "id": 227239,
-      "name": "Ninja Thirsti Edelstahl-Wasserflasche & Thermobecher, 530 ml, Tropenblau | Auslaufsicherer Deckel, für kohlensäurehaltige, heiße & kalte Getränke, dreifach isol",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31TnaWT6OJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df381c340d76cd59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:02:19+02:00"
     }
   ]
 }
