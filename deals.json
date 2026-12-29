@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:50:42.951179+00:00",
+  "updated_at": "2026-12-29T21:52:27.539144+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318144,
+      "name": "Denash Smart Health Wristband, Magnetisches Wearable Sport Fitness Tracker, Smart Armband mit Überwachung von Herzfrequenz, Schlaf, Blutsauerstoff, Mehr Als 120",
+      "category": "elektronik",
+      "price": 9.4,
+      "priceBefore": 39.93,
+      "discount": 76,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51WP4Ny0ufL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6245a886b42017b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:51:19+02:00"
+    },
+    {
+      "id": 318143,
+      "name": "adidas Herren Vl Court 3.0 Shoes, Ftwr White/Core Black/Grey One, 40 EU",
+      "category": "mode",
+      "price": 49.44,
+      "priceBefore": 70.0,
+      "discount": 29,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21re2z60JWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad3be5a3926f9f81?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:51:14+02:00"
+    },
     {
       "id": 264621,
       "name": "Skechers Mädchen Uno Lite Lovely Luv Sneaker, Black Synthetic Multi Trim, 36.5 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/fc6c8de12f7399c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:09:54+02:00"
-    },
-    {
-      "id": 176434,
-      "name": "Name IT Mädchen Nmfvalba Ls Sweat Unb Noos, Crystal Pink, 116 EU",
-      "category": "mode",
-      "price": 11.53,
-      "priceBefore": 16.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/314zlr29wfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/acfbb95f897f78f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:09:19+02:00"
-    },
-    {
-      "id": 311980,
-      "name": "Calvin Klein Damen Langarmshirt Woven Label 2X2 Baby Gerippt, Grau (Snow Heather), XS",
-      "category": "mode",
-      "price": 18.98,
-      "priceBefore": 49.9,
-      "discount": 62,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41l0QzFT2EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc3daa87fb288a37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:09:14+02:00"
     }
   ]
 }
