@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:34:40.475905+00:00",
+  "updated_at": "2026-12-29T21:36:40.663462+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314827,
+      "name": "SHOXTR Folienrasierer Herren, Rasierer Herren Elektrisch mit LED-Anzeige, IPX7 Nass-Trockenrasierer mit 3 Flexiblen Klingen, USB-C Ladestation für Gesicht und B",
+      "category": "drogerie",
+      "price": 35.98,
+      "priceBefore": 119.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41JjxykF3iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f4eebb775c8c7ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:36:09+02:00"
+    },
+    {
+      "id": 318129,
+      "name": "2026 Kopfhörer Kabellos Bluetooth 5.4, Bluetooth Kopfhörer mit APP, 6D HIFI | 48EQ, 56 Std Spielzeit, In Ear Kopfhörer Kabellose Kopfhörer, 4 ENC Noise Cancelli",
+      "category": "elektronik",
+      "price": 26.99,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qPandgCFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/737402c131e21fef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:35:24+02:00"
+    },
     {
       "id": 200558,
       "name": "Gerber Baby-Strampler für Mädchen, 4er-Pack",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:04:34+02:00"
-    },
-    {
-      "id": 8012,
-      "name": "Philips AVENT Babyflaschen mit AirFree Ventil, Geschenkset für Neugeborene – 4 Babyflaschen, ultra soft Schnuller und Flaschenbürste, Babys von 0–12 Monaten und",
-      "category": "baby",
-      "price": 35.92,
-      "priceBefore": 58.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Y8QNIMNBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/54ca749640e033a3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:03:14+02:00"
-    },
-    {
-      "id": 125510,
-      "name": "ADERTOS 2 Stücke Wasserkrug 1L Wasserkaraffe Acryl Krug mit Deckel Transparente Wasser Krüge Kunststoff Eistee Krug mit Griff Plastik Getränkekaraffe Tee Karaff",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 15.99,
-      "discount": 13,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/5102VyFUw9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7bdd6244bd3d00?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:03:09+02:00"
     }
   ]
 }
