@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T04:22:35.560575+00:00",
+  "updated_at": "2026-12-29T04:24:41.553967+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315728,
+      "name": "AGI UD858 TURBOJET RGB 32GB Kit 2x16GB DDR5 6000MHz UDIMM PC RAM Noir | Latenz CL30, 288-Pin. Desktop-Arbeitsspeicher kompatibel mit AMD EXPO und Intel XMP. Opt",
+      "category": "elektronik",
+      "price": 595.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315eAK3alfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d5571f3d27500c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:24:34+02:00"
+    },
     {
       "id": 315727,
       "name": "Meross Matter Smart Steckdosen mit Stromverbrauch, WLAN Steckdosen mit Stromzähler für Balkonkraftwerk, funktioniert Apple HomeKit, Alexa und Google, 16A, FFS V",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/30e4826fa00e99d8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:16:34+02:00"
-    },
-    {
-      "id": 315476,
-      "name": "adidas Herren Entrada 26 Sweatshirt, Team Navy Blue 2/White, L",
-      "category": "sonstiges",
-      "price": 30.22,
-      "priceBefore": 45.0,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31JPe8oWwLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/643af3c8e132aa74?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:15:59+02:00"
     }
   ]
 }
