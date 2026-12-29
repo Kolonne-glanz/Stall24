@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:42:27.317516+00:00",
+  "updated_at": "2026-12-29T22:44:27.494582+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 132299,
+      "name": "Cosori Airfryer, neue Generation 2026, Chip Testsieger, TurboBlaze-Tech | NTC-Tech, XL-Heizring, PFAS-freie Keramikbeschichtung, 8,6L, 3 Lüfterstufen, Turbo Tow",
+      "category": "haushalt",
+      "price": 179.99,
+      "priceBefore": 280.96,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41fAQouDlsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6ea9894a4dd9448?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:43:39+02:00"
+    },
     {
       "id": 281363,
       "name": "Vlazom Herren Schlafanzug Lang Flanell Pyjama Set Winter Wärmer Fleece Hausanzug Zweiteiliger Schlafanzug（L，Dunkelgrau）",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/de5b25efd4877ad8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:39:54+02:00"
-    },
-    {
-      "id": 58595,
-      "name": "oneisall Hundeschermaschine mit Staubsauger | 15000Pa Super Saugkraft, Saugt 99.99% der Tierhaare, Leise Schermaschine Hund Katze, mit 6 Pflegewerkzeugen",
-      "category": "drogerie",
-      "price": 75.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41XWtAYsc1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/415876b0e9ce5242?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:39:49+02:00"
     }
   ]
 }
