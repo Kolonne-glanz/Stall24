@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:01:16.116867+00:00",
+  "updated_at": "2026-12-29T00:02:51.508701+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 236665,
+      "name": "Helly Hansen Herren Herren Jacke Dubliner Insulated Jacke, Black, M, 53117",
+      "category": "sonstiges",
+      "price": 110.21,
+      "priceBefore": 170.0,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41t-CylJryL._SL500_.jpg",
+      "url": "https://s.pirat.deals/174cb17d5878d6d2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:02:29+02:00"
+    },
     {
       "id": 238599,
       "name": "EcoFlow Power Bank 10000mAh 45W mit 70cm Integrieterm einziehbarem Kabel | Klein & kompakt, 1x USB-C+1x USB-A, für Reisen, iPhone, Galaxy, X-Guard Sicherheitste",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/a3765cb63013382f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:17:19+02:00"
-    },
-    {
-      "id": 233297,
-      "name": "Bosch Smart Home Raumthermostat II 230V, für kabelgebundene Heizsysteme | Smarte Steuerung für Fußbodenheizungen und Zentralheizungen, Controller II benötigt, A",
-      "category": "werkzeug",
-      "price": 75.0,
-      "priceBefore": 114.95,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41cbgQqXwUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/624405349bd29a1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:15:09+02:00"
     }
   ]
 }
