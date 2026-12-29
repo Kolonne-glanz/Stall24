@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:46:45.175297+00:00",
+  "updated_at": "2026-12-29T00:48:24.880051+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 270887,
+      "name": "Garmin Fenix 9, 51 mm, GPS-Multisport-Smartwatch, Kieselgrau/Titan | AMOLED Display, bis zu 29 Tage Akkulaufzeit, TopoActive Karten, LED-Taschenlampe, 100+ Spor",
+      "category": "sonstiges",
+      "price": 815.0,
+      "priceBefore": 0.0,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vAyqclaUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed3dca2a04b9c4d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:47:09+02:00"
+    },
     {
       "id": 248548,
       "name": "Revlon Salon One-Step Haartrockner und Volumiser für mittleres bis kurzes Haar (One-Step, 2-in-1-Stylinggerät, IONIC- und CERAMIC-Technologie, mehrere Heizstufe",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/28f8e9f50be2cfa1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:52:09+02:00"
-    },
-    {
-      "id": 315341,
-      "name": "Lepro 4.2W E27 LED Warmweiss, 470LM 2700K Glühbirne E27 | Nicht Dimmbar, 180° Abstrahlwinkel E27 Glühbirne, ersetzt 40W Leuchtmittel, G45 glühbirnen, 90% Energi",
-      "category": "haushalt",
-      "price": 9.34,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fIefkPCyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7d0160ecf5731f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:51:19+02:00"
     }
   ]
 }
