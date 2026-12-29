@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T12:06:29.417674+00:00",
+  "updated_at": "2026-12-29T12:08:25.022701+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308347,
+      "name": "Beats Solo Buds Kabellose In-Ear Kopfhörer, 18 Std. Akku - Mattschwarz | Magnetische Ohrhörer & Case, kompatibel mit Apple & Android, integriertes Mikrofon, kom",
+      "category": "elektronik",
+      "price": 49.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21l8RUC6bOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26f20f4871c90a47?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:08:19+02:00"
+    },
+    {
+      "id": 198093,
+      "name": "Mini Backofen 13 Liter 1200 Watt Pizzaofen 65°-230°C Timer aufklappbares Krümelblech Minibackofen Kleiner Oven",
+      "category": "haushalt",
+      "price": 29.9,
+      "priceBefore": 44.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31xrwQmOZBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/966ae9d19452989e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:06:59+02:00"
+    },
     {
       "id": 316844,
       "name": "Tamaris Damen Boots Leder, beige, 41 EU | 1-25056-41 – Pull-on, flache Sohle",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/548ad07974f02676?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T11:31:34+02:00"
-    },
-    {
-      "id": 316593,
-      "name": "Stufenbohrer 4-32 mm HSS - Kegelbohrer Schälbohrer Blechbohrer Metall | 15 Stufen von 4 bis 32 mm - ein Bohrer statt 15 Einzelbohrer",
-      "category": "elektronik",
-      "price": 13.29,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VazgGKAjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3bc5a1840cca7c02?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T11:31:34+02:00"
-    },
-    {
-      "id": 316591,
-      "name": "GXTrust Rhox PC Soundbar mit RGB Beleuchtung 12W (6W RMS), Weiß | Stereo Computer Boxen, USB-Betrieb, 3.5 mm AUX Anschluss, Kleine PC Lautsprecher für Desktop T",
-      "category": "elektronik",
-      "price": 26.02,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51PdXtKtcXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6acf5d225c6e904?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T11:30:59+02:00"
     }
   ]
 }
