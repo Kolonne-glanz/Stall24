@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T14:10:48.769572+00:00",
+  "updated_at": "2026-12-29T14:12:39.734105+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317169,
+      "name": "FRITT Früchte-Mix Maxi-Pack 350g Mini-Streifen | Kirsche, Erdbeere, Orange, zum Teilen",
+      "category": "lebensmittel",
+      "price": 6.74,
+      "priceBefore": 7.99,
+      "discount": 16,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51dYm4wyD9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/379c5b6cc9b89988?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:12:04+02:00"
+    },
+    {
+      "id": 250903,
+      "name": "Tapo C500 WLAN Überwachungskamera Außen, 360° Sichtbereich, 1080p Auflösung, Bewegungserkennung, Nachtsicht bis zu 30 m, Zwei-Wege-Audio",
+      "category": "elektronik",
+      "price": 37.99,
+      "priceBefore": 74.9,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41koq76gIPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc710af9426a59b7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:11:04+02:00"
+    },
     {
       "id": 317167,
       "name": "VEHEDE Bunte Blumen Raum Verdunkelung Vorhänge, Lärmreduzierung Thermal Insulated gedruckt Fenster Gardinen für Schlafzimmer H 214 x B 132 cm",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/fe13d6f343208bf2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:31:44+02:00"
-    },
-    {
-      "id": 297519,
-      "name": "WMF Devil Bratpfanne 18 cm, Eierpfanne Induktion, Cromargan Edelstahl beschichtet, Antihaftbeschichtung, Kunststoffgriff",
-      "category": "haushalt",
-      "price": 24.49,
-      "priceBefore": 29.99,
-      "discount": 18,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31PpDt9sM4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/05bbeb39c3da6115?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:31:14+02:00"
-    },
-    {
-      "id": 316914,
-      "name": "WOLFANG Wildkamera 4K HD, 64MP Full HD WLAN Wildtierkamera mit App | Jagdkamera mit Nachtsicht, Bewegungssensor, IP66 Wasserdicht, 0,1s Auslösezeit für Wildtier",
-      "category": "elektronik",
-      "price": 41.78,
-      "priceBefore": 59.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51i4DzYTRML._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8ff89d33c73c020?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:30:59+02:00"
     }
   ]
 }
