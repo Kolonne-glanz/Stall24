@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T16:16:24.937440+00:00",
+  "updated_at": "2026-12-29T16:18:48.708267+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 104399,
+      "name": "Super Mario Galaxy + Super Mario Galaxy 2 - [Nintendo Switch]",
+      "category": "medien",
+      "price": 47.99,
+      "priceBefore": 69.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51cHtldhK4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5eb89a7358d6975d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T17:18:14+02:00"
+    },
     {
       "id": 317496,
       "name": "jumper 17,6'' Laptop 12GB RAM 512GB SSD für Unternehmen und Studenten | 100% sRGB FHD Display, i3-8109U(bis zu 3,6GHz), Beleuchtetes QWERTZ-Tastatur Notebook Co",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/cd5e58e3eec07c80?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T15:36:09+02:00"
-    },
-    {
-      "id": 317027,
-      "name": "MAGCOMSEN Herren Military Jacke Leicht Übergangsjacke Winddichte Outdoorjacke Herbst Windjacke Baumwolle Fliegerjacke, Schwarz M",
-      "category": "sonstiges",
-      "price": 19.98,
-      "priceBefore": 64.98,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xqaYL+v6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd7309a174b99636?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:36:04+02:00"
     }
   ]
 }
