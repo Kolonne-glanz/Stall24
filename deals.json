@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:34:27.886860+00:00",
+  "updated_at": "2026-12-29T20:36:26.151543+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318052,
+      "name": "Clevich Ganzkörperspiegel 162x50 cm Schwarz, Gewölbter Standspiegel | Alurahmen, Gehärtetes Sicherheitsglas, 2-in-1 zum Hängen oder Anlehnen für Flur Wohnzimmer",
+      "category": "haushalt",
+      "price": 46.74,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51oMhpr93kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b529818e0f86dbb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:35:29+02:00"
+    },
+    {
+      "id": 201623,
+      "name": "Cecotec Klimaanlage Mobil ForceClima 7100, 7.000 BTU, 780 W | Fernbedienung, 15-20 m², 4 Modi, Entfeuchtung 20 l/Tag, Timer 24 Std, R290-Kältemittel, Filter, Fe",
+      "category": "haushalt",
+      "price": 186.9,
+      "priceBefore": 279.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31AB49USXwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9da04e8c5bfea90f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:34:44+02:00"
+    },
     {
       "id": 318050,
       "name": "Sopesil Nachthemd Damen Kurzarm Schlafshirt Kurz Modal Nachthemden Weich Drucken Sommer Nachtwäsche Sleepwear, Schwarz, M",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/48fd1744510ffde7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:21:19+02:00"
-    },
-    {
-      "id": 158030,
-      "name": "Kärcher Glasreiniger-Konzentrat RM 500, 500 ml | streifenfreie Reinigung aller wasserfesten glatten Oberflächen, für Fenster, Spiegel, Glastische und Duschkabin",
-      "category": "werkzeug",
-      "price": 5.45,
-      "priceBefore": 8.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318WpZtODiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e1bfd2c6e394321?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:21:09+02:00"
-    },
-    {
-      "id": 317797,
-      "name": "adidas Unisex Kinder Breaknet Sleek Junior Shoes, core Black/FTWR White/core Black, 38 EU",
-      "category": "mode",
-      "price": 22.04,
-      "priceBefore": 32.22,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21gvOyAP1jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/825dd904018b2bb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:20:19+02:00"
     }
   ]
 }
