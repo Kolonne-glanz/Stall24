@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T05:22:32.180249+00:00",
+  "updated_at": "2026-12-29T05:24:26.205685+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 112336,
+      "name": "Amazon Echo Spot, Weiß | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 44.99,
+      "priceBefore": 119.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31dr+ErAhrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f46b815e1bd9221?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:23:24+02:00"
+    },
     {
       "id": 782,
       "name": "Amazon Fire TV Stick 4K Plus | 4K-Streaming in Kinoqualität, Dolby Vision/Atmos, Free- und Live-TV, Finde Serien schneller mit Alexa+",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/6bec1fddce748532?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T01:08:19+02:00"
-    },
-    {
-      "id": 74834,
-      "name": "Samsung SSD 990, Interne M.2 NVMe SSD Festplatte, 2TB, PCIe 4.0 x4 | Datenspeicher, NVMe 2.0, Bis zu 7.250/6.450 MB/s Lese-/Schreibgeschwindigkeit, Für Arbeit, ",
-      "category": "elektronik",
-      "price": 391.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31YO67hrAiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:07:59+02:00"
     }
   ]
 }
