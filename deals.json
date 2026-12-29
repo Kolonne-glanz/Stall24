@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:06:38.332189+00:00",
+  "updated_at": "2026-12-29T23:08:33.615007+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314986,
+      "name": "PHILIPS LED Classic E27 Lampen, 6er-Pack, 60W, Warmweiß, Energiesparend, Neue Generation",
+      "category": "haushalt",
+      "price": 13.9,
+      "priceBefore": 20.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41rWprWs7NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52c5df8fd603de58?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:08:25+02:00"
+    },
     {
       "id": 154036,
       "name": "Emporio Armani Armband Für Männer Heritage, 18,50 Cm +/-1,00 Cm Silbernes Edelstahlarmband, EGS2435040",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8a84627329218b63?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:57:14+02:00"
-    },
-    {
-      "id": 317971,
-      "name": "Android Tablet 10 Zoll Gemini AI, 30GB RAM+64GB ROM(2TB TF), 1280*800 HD Display, Octa Core Gaming Tablets, 6000mAh, 5G/2.4G WLAN, Widevine L1, 5+8MP/GMS,GPS-Un",
-      "category": "elektronik",
-      "price": 109.99,
-      "priceBefore": 249.99,
-      "discount": 56,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/513q+5ZkLgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d8d52a4dd6f7682?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:56:24+02:00"
     }
   ]
 }
