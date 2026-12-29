@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:01:00.214659+00:00",
+  "updated_at": "2026-12-29T22:02:41.572398+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 172129,
+      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
+      "category": "lebensmittel",
+      "price": 29.73,
+      "priceBefore": 47.84,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:01:39+02:00"
+    },
+    {
+      "id": 54707,
+      "name": "Anker 20W USB C Ladegerät, Netzteil USB C, PD Schnellladegerät | 2-Port Schnellladen für iPhone 18/17/16/15 Serie, Galaxy, iPad und mehr, inkl. 150cm USB-C Kabe",
+      "category": "elektronik",
+      "price": 9.45,
+      "priceBefore": 17.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31MdwGKdumL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3fbccb32fb900eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:01:34+02:00"
+    },
     {
       "id": 287633,
       "name": "Columbia Bora Bora Booney, Safari Sonnenhut für Unisex Erwachsene, Fossil, Größe O/S",
@@ -3370,23 +3404,6 @@
       "updated": "2026-12-29T20:43:39+02:00"
     },
     {
-      "id": 54707,
-      "name": "Anker 20W USB C Ladegerät, Netzteil USB C, PD Schnellladegerät | 2-Port Schnellladen für iPhone 18/17/16/15 Serie, Galaxy, iPad und mehr, inkl. 150cm USB-C Kabe",
-      "category": "elektronik",
-      "price": 9.45,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31MdwGKdumL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3fbccb32fb900eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:42:49+02:00"
-    },
-    {
       "id": 167799,
       "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
       "category": "lebensmittel",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/22ca52655f93fa1f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:11:44+02:00"
-    },
-    {
-      "id": 265165,
-      "name": "PUMA Unisex Flyer Lite 4 Laufschuhe, Black, 44.5 EU | Komfort für tägliche Kilometer, Leichter und reaktionsfreudiger PUMALite Schaum und PROTREAD Grip",
-      "category": "mode",
-      "price": 24.95,
-      "priceBefore": 49.95,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31s2jPzP2QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffe58f4bbfb22975?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:11:29+02:00"
     }
   ]
 }
