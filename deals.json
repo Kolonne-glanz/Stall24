@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T02:02:29.935264+00:00",
+  "updated_at": "2026-12-29T02:04:26.738294+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315623,
+      "name": "Panasonic LUMIX DC-TZ99E-K Kompakte Travel Zoom Kamera, Leica DC-Objektiv, 30-facher Zoom, 24-720mm, 20,3 MP, OIS, 4K 30p Video, 7,6cm klappbarer Monitor, WLAN,",
+      "category": "elektronik",
+      "price": 499.0,
+      "priceBefore": 649.0,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31OJvajB7GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75aed28eff12b359?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:02:59+02:00"
+    },
+    {
+      "id": 315622,
+      "name": "Canon EOS R50 V Digitalkamera, 24,2MP + RF-S 14-30mm F4-6.3 is STM PZ | Kompakte Digitalkamera mit 7,5 cm Touchscreen-LCD, RF-Objektivbajonett mit EF-Adapter; i",
+      "category": "elektronik",
+      "price": 670.37,
+      "priceBefore": 999.0,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/310b6F5KgZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/61921d61ca8c7204?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T03:02:49+02:00"
+    },
     {
       "id": 315621,
       "name": "Canon EOS R10 Spiegellose Kamera Gehäuse 24,2 MP Dual Pixel CMOS AF II 4K Video",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5b482c11d7ced55b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:20:29+02:00"
-    },
-    {
-      "id": 314644,
-      "name": "Yakuza Kiwami 3 & Dark Ties (Switch 2)",
-      "category": "medien",
-      "price": 23.99,
-      "priceBefore": 59.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ZoVKeTunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb9f848342b22c38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:19:49+02:00"
-    },
-    {
-      "id": 315371,
-      "name": "Kräutertee lose | Frische Brise 90 g | Premium Qualität | Glutenfrei | Laktosefrei | Vegan",
-      "category": "lebensmittel",
-      "price": 4.07,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Rf7OOpAoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85a5a7003ab2407c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:19:24+02:00"
     }
   ]
 }
