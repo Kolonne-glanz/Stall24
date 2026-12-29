@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:52:23.183939+00:00",
+  "updated_at": "2026-12-29T23:54:24.714079+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 11777,
+      "name": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Pr",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 149.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb73a00e9bfa0d22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:52:39+02:00"
+    },
     {
       "id": 318269,
       "name": "Eastpak Out of Office Rucksack 27L (44 x 29,5 x 22 cm), Laptopfach 13–15 Zoll, wasserabweisender Schul- & Arbeitsrucksack, robuster Tagesrucksack mit gepolstert",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5c932f0225d6ae47?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:21:14+02:00"
-    },
-    {
-      "id": 10236,
-      "name": "FALARY Sneaker Socken Herren Damen Kurz Baumwolle Schwarz-39-42 | 12 Paar Kurze Socken Sportsocken Halbsocken Socks Unisex",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 49.99,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41jOPBhCNIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2f387c8d2e177ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:21:09+02:00"
     }
   ]
 }
