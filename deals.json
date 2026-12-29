@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T21:42:28.298279+00:00",
+  "updated_at": "2026-12-29T21:44:23.937757+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 45684,
+      "name": "ONLY Damen Onllive Love S/S O-Neck Top JRS Blouse, Schwarz, M EU",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 13.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21s4di4LSHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e301343240c9d43?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:42:54+02:00"
+    },
     {
       "id": 318136,
       "name": "Waschsauger Polsterreiniger 450 W, Fleckenentferner für Sofa und Auto, Weiß | Nasssauger und Teppichreiniger mit 1,8 L Tank, 3,5 kg leicht, reinigt Matratze, Au",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5a6cf9cf2f507a4c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:06:14+02:00"
-    },
-    {
-      "id": 307653,
-      "name": "MSI Pro MP341CQ E12 Curved Professional Monitor 34 Zoll UWQHD | VA Panel 3440x1440, 120 Hz, 1ms, Krümmung 1500R, VESA, HDMI, DisplayPort, Adaptive-Sync",
-      "category": "elektronik",
-      "price": 186.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-w-LLiV-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/53f026081a828ecc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:05:39+02:00"
     }
   ]
 }
