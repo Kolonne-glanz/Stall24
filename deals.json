@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:56:25.221002+00:00",
+  "updated_at": "2026-12-29T23:58:25.281915+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318275,
+      "name": "537 Western Bootcut Throw The Lasso",
+      "category": "mode",
+      "price": 45.68,
+      "priceBefore": 55.06,
+      "discount": 17,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/311AM081DVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/278e3a920de19fc2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:57:34+02:00"
+    },
+    {
+      "id": 244886,
+      "name": "Columbia Pike Lake II Herren-Kapuzenjacke | Warme, isolierte Kapuzenjacke mit wasserabweisendem Außenmaterial; Farbe: Black; Größe: M",
+      "category": "sonstiges",
+      "price": 79.99,
+      "priceBefore": 190.0,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31uMeRXX7qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/292bebd464b0abae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:56:29+02:00"
+    },
     {
       "id": 318273,
       "name": "Novilla Matratzen Topper 120x200 7.5 Höhe Gel Topper Memory Foam MatratzenTopper für Boxspringbett Wohnwagen Schlafsofa Matratzenauflage Bezug Waschbar Oeko-TEx",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3bebbdb263693d08?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:22:44+02:00"
-    },
-    {
-      "id": 11903,
-      "name": "PurKeep Aufbewahrungsbox mit Deckel - 23L × 4 plastikbox mit deckel | Kisten Aufbewahrung mit Deckel, klappbox, Faltbare Aufbewahrungsbehälter für Haus und Büro",
-      "category": "werkzeug",
-      "price": 25.99,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41XBvHXKYzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87bab6b08665de27?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:22:44+02:00"
-    },
-    {
-      "id": 204497,
-      "name": "Amazon Kids Echo Dot (neueste Generation), Krake | Kindgerechte Alexa, Mit brillantem Klang, 1 Jahr Kids+ enthalten, Kindersicherung, Einschlafhilfe",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 114.99,
-      "discount": 52,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/411e8GycVtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f3e2f61c14a01042?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:22:34+02:00"
     }
   ]
 }
