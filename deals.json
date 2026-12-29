@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:18:32.451757+00:00",
+  "updated_at": "2026-12-29T23:20:42.754658+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318235,
+      "name": "Hisense RS5P528STIC Side-by-Side mit Eis-, Crushed-und Wasserspender/ 528L/ Wassertank/ConnectLife/SuperCool/Big Box/Flat Duct/XXL Türfach/BxHxT: 91,1×178,6×61,",
+      "category": "haushalt",
+      "price": 1049.99,
+      "priceBefore": 1749.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31oX9TEtvzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0db4b7727a3133b6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:18:59+02:00"
+    },
     {
       "id": 186452,
       "name": "Lay's Partybox Snacks - 5x Gesalzen, 4x Sour Cream & Onion Geschmack (9 x 150 g)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9e4145f43386f410?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:01:39+02:00"
-    },
-    {
-      "id": 188488,
-      "name": "FAMIVAC Akku Staubsauger Kabellos 60KPa für Tierhaare/Teppiche/Hartböden | Knickrohr, Selbststehend, 50 Min Laufzeit, 120m² Reinigungsfläche, Anti-Tangle-Bürste",
-      "category": "haushalt",
-      "price": 99.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41WlhEFjBHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89dbbdf308026ab7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:01:34+02:00"
     }
   ]
 }
