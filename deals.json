@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T19:50:47.645567+00:00",
+  "updated_at": "2026-12-29T19:52:24.703639+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317963,
+      "name": "THE NORTH FACE Kinder Glacier 1/4 Zip Pullover Sweatshirt, Fermented Clay, 176",
+      "category": "sonstiges",
+      "price": 20.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31iHVBnGOyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d84da82cd44b476a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:51:44+02:00"
+    },
     {
       "id": 186096,
       "name": "USB C Ladegerät, 40W 4 Ports USB C Ladegerät Block, Schnellladeblock Dual Port PD3.0+QC Wandstecker Multiport USB Netzteil Kompatibel mit iPhone 17/16/15/14/13/",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/51e2qSxrSgL._SL500_.jpg",
       "url": "https://s.pirat.deals/8484046e266a20e4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:42:04+02:00"
-    },
-    {
-      "id": 317712,
-      "name": "kwb 10-tlg. Trennscheiben-Set, Ø 125 mm | Dünntrennscheiben | Diamanttrennscheibe | für Metall und Stein |inkl. Gehörschutzstöpsel",
-      "category": "werkzeug",
-      "price": 10.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CSbFNcmvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f19841a75a2f3171?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:42:04+02:00"
     }
