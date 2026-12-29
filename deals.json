@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-29T01:06:26.559792+00:00",
+  "updated_at": "2026-12-29T01:10:43.889558+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315598,
+      "name": "YEYE Made in Nature Satin-Haargummis Set Scrunchie - Feines Gummis ohne Knitterhaar für Pony und Koko, Elegante Haaraccessoire, Modische Premium Gummibänder",
+      "category": "drogerie",
+      "price": 4.9,
+      "priceBefore": 26.99,
+      "discount": 82,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41V8wAM7HGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f7a5479484e77f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:09:54+02:00"
+    },
+    {
+      "id": 315314,
+      "name": "ASUS GT710-SL-2GD5-BRK-EVO GT 710 Grafikkarte, die vollständig lüfterlos in einem Steckplatz erreicht",
+      "category": "elektronik",
+      "price": 93.79,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41w3i5MCdyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b4c5badda189b1d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:08:49+02:00"
+    },
+    {
+      "id": 304890,
+      "name": "Skechers Go Walk 6 - Fabulous View 124569-BKLV, Womens Sneakers,Sports Shoes, Black, 37,5 EU",
+      "category": "mode",
+      "price": 31.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Ze1rnHLcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4dca7606eadc09e4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:07:29+02:00"
+    },
+    {
+      "id": 6338,
+      "name": "Ring Intercom Audio + Ring Innenkamera HD",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21XRUVWDKtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f72e5c61bada9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:06:49+02:00"
+    },
     {
       "id": 310111,
       "name": "VOHESEA 12 Stück Dampfreiniger Zubehör für Kärcher SC1/SC2/SC3/SC4/SC5, Dampfreiniger Bürste Set Verlängerte Düse, Gebogene Düse, Rundbürste, Handdüse, Mikrofas",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/ec234e9d43301a86?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:56:24+02:00"
-    },
-    {
-      "id": 63981,
-      "name": "Braun Multigroom All-in-One Series 5, 13-in-1 Trimmer, AIO5565, Schwarz | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 14 L",
-      "category": "drogerie",
-      "price": 49.99,
-      "priceBefore": 84.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417jSBvbqqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a497f14efa48dec6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:56:19+02:00"
-    },
-    {
-      "id": 43839,
-      "name": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero",
-      "category": "haushalt",
-      "price": 549.0,
-      "priceBefore": 0.0,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8033c830ef249aa3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:55:34+02:00"
-    },
-    {
-      "id": 315345,
-      "name": "Calvin Klein Essential Woven Jogger Lvcktjc14b, Schwarz (Pvh Schwarz), 10 Jahre Kinder",
-      "category": "mode",
-      "price": 16.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CjEFKXtlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a50e58d6970668e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:55:04+02:00"
-    },
-    {
-      "id": 307053,
-      "name": "Calvin Klein Herren Jeans Hose Essential Black Slim Fit, Schwarz (Ck Essential Black), 40W/34L",
-      "category": "mode",
-      "price": 27.17,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31eGkNbZVoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c0c6ee98af31651?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:53:49+02:00"
     }
   ]
 }
