@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T23:32:24.833692+00:00",
+  "updated_at": "2026-12-29T23:34:27.066700+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 212607,
+      "name": "Beurer KS 19 Pure White digitale Küchenwaage, Tragkraft bis zu 5 kg (1-g-genaue Einteilung), Haushaltswaage mit Sensor-Touch, Lebensmittelwaage inkl. Batterien,",
+      "category": "drogerie",
+      "price": 16.99,
+      "priceBefore": 25.49,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ut7i9NA2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/adb3361d273415ad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:33:09+02:00"
+    },
     {
       "id": 318247,
       "name": "Topfset Induktion mit Abnehmbarem Griff, 17-Teiliges Topf- und Pfannenset mit Antihaftbeschichtung, Kochtopf Set mit Deckel für Alle Herdarten, Backofenfest (we",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8e2f2173216c4079?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:09:04+02:00"
-    },
-    {
-      "id": 6131,
-      "name": "SONGMICS KleiderbÜgel Holz, 10er Set, BÜgel aus Massivholz, Einkerbungen im Schulterbereich, rutschfester Hosensteg, um 360° drehbarer Haken, fÜr AnzÜge, Hemden",
-      "category": "haushalt",
-      "price": 12.1,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CBGCjSOvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72fa6233c06ebd38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:08:24+02:00"
     }
   ]
 }
