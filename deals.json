@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T03:10:52.716885+00:00",
+  "updated_at": "2026-12-29T03:12:26.647419+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315673,
+      "name": "Le Creuset Signature Gusseisen-Bräter mit Deckel, Ø 27 cm, Oval, Für alle Herdarten und Induktion geeignet, Volumen: 4,1 l, 4,425 kg, Azure, 21178272202430",
+      "category": "haushalt",
+      "price": 244.49,
+      "priceBefore": 349.0,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31pLP3C5U9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4bcfefe316c4826b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T04:12:14+02:00"
+    },
     {
       "id": 315672,
       "name": "Fotohintergrund Grün 2x3 m, Foto Hintergrund Faltbare, Fotografie Hintergrund Waschbare für Photo, Video, Studio, Fernsehen, Zoom, YouTube",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bf9970389bfaef13?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T23:13:04+02:00"
-    },
-    {
-      "id": 30690,
-      "name": "Falechay Unterhemd Herren Tank Top 3erPack Unterhemden Sportunterhemd WeißL | 100%Gekämmte Baumwolle,Unterhemd Herren,Feinripp ärmellos,Trägershirt,Achselshirts",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 33.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41mR6ViyWTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d725497e1ccbd26d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T23:12:59+02:00"
     }
   ]
 }
