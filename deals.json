@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T18:40:43.405679+00:00",
+  "updated_at": "2026-12-29T18:42:24.553637+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 138353,
+      "name": "IceReco Unterhosen Damen Baumwolle Hohe Taille Slip 5er Pack Schwarz 3XL | High Waist Unterwäsche Frauen Set, Schlüpfer Damen Mehrpack, Kaiserschnitt Underwear ",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41HVkrB5fOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3c0950541b392c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:42:09+02:00"
+    },
+    {
+      "id": 317837,
+      "name": "EZDIY-FAB PCIe 5.1 Adapter-600W 12+4pin,16pin 12VHPWR GPU Stecker,12V-2x6 GPU Adapter,Rechter 90 Grad Winkel-Kompatibel mit RTX 3090Ti,4070Ti,4080,4090 GPUs-STD",
+      "category": "elektronik",
+      "price": 28.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31q2XEG5pJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd13be512283488b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:41:44+02:00"
+    },
     {
       "id": 302807,
       "name": "Fisher-Price Rolli-Roll Panda Spielmatte - Große 3-in-1 Spielmatte zum Mitnehmen, kontrastreiches Muster, Knisterspielzeug und Spiegel, 90% recylcled, FSC-zerti",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6f60a0ab339a5b3f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T17:55:34+02:00"
-    },
-    {
-      "id": 311783,
-      "name": "Calvin Klein Damen Bodycon Kleid Woven Label Ribbed Mini mit Stehkragen, Braun (Mocha Brown), L",
-      "category": "mode",
-      "price": 31.1,
-      "priceBefore": 109.9,
-      "discount": 72,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31pjLP52YPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf23fc6228b7f20f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:54:55+02:00"
-    },
-    {
-      "id": 5830,
-      "name": "Ninja SLUSHi Maschine für Slush, Eis-Cocktails, Frappé, 1,9 L, Stone Gold | Milchshakes & gefrorener Saft, ohne Eis oder Vorbereitungsaufwand, WhisperChill-Tech",
-      "category": "haushalt",
-      "price": 229.99,
-      "priceBefore": 349.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41pZG23gjCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ff2d6ae7d3539bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:52:39+02:00"
     }
   ]
 }
