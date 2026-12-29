@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T03:34:37.929656+00:00",
+  "updated_at": "2026-12-29T03:36:47.554888+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315689,
+      "name": "PH PandaHall 12 Stück Rundstricknadeln Set, 4 Größen Edelstahl-Rundstricknadeln 9 Zoll Länge kurze Nadeln für handgefertigte Socken, Hüte, Häkeltiere, kleine Ru",
+      "category": "haushalt",
+      "price": 4.19,
+      "priceBefore": 24.8,
+      "discount": 83,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qvmTqdkpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46c3014535563f62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T04:35:44+02:00"
+    },
+    {
+      "id": 315688,
+      "name": "FADLASH Wimpernverlängerungs-Set, 40D, 280 Stück, künstliche Wimpern, einzeln, russisches Volumen, 12 – 18 mm, D-Curl, Bond and Seal, Gel-Entferner, Lashenzange",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 14.15,
+      "discount": 72,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51gsxDOoFSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c370466b955cae82?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T04:35:39+02:00"
+    },
     {
       "id": 96505,
       "name": "Razer Barracuda X Phantom Green Edition - Kabelloses Multi-Plattform Gaming Headset (285g, Triforce 40mm Driver, Dual Wireless HyperSpeed and Bluetooth) Phantom",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2c7fa17dbacc3582?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T23:20:29+02:00"
-    },
-    {
-      "id": 315435,
-      "name": "Upgrade4cars Eiskratzer Auto mit Besen Hochwertig & Stabil Kfz Zubehör | Premium Schneebesen | lackschonend & lang | verstellbar mit Bürste | Ideal für Windschu",
-      "category": "auto",
-      "price": 11.97,
-      "priceBefore": 19.95,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/416JspVwubL._SL500_.jpg",
-      "url": "https://s.pirat.deals/795480b35391e207?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T23:20:24+02:00"
-    },
-    {
-      "id": 315436,
-      "name": "ZUGU Case für iPad 10./11. Generation A16 Hülle 10.9 Zoll [Schwarz] | Schlanke Schutzhülle - Praktischer magnetischer 8-Winkel-Ständer - Pencil-Halter - Auto Sl",
-      "category": "elektronik",
-      "price": 59.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41K1CWhSGqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/51386974c553d0cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T23:20:24+02:00"
     }
   ]
 }
