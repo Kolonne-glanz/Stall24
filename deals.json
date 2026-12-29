@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T15:44:24.207871+00:00",
+  "updated_at": "2026-12-29T15:46:25.605679+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317435,
+      "name": "tectake® Raclette-Grill, für 8 Personen, 2in1-Wendeplatte aus Aluminium | antihaftbeschichtet, elektrisch, stufenlose Temperaturregelung, 1300 W, 230 °C, inkl. ",
+      "category": "haushalt",
+      "price": 45.89,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51GDCpMDzHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d4e28fe39eb16c6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T16:45:49+02:00"
+    },
     {
       "id": 124043,
       "name": "Wilkinson Sword Hydro 3 Rasierer Starter-Set, 9 Ersatzklingen",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/c8407a5fdce6e94e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T15:15:44+02:00"
-    },
-    {
-      "id": 305500,
-      "name": "MOVA E50 Pro Ultra Saugroboter, 30.000Pa, 100°C Wasser-Moppreinigung, Weiß | Selbstreinigende Station & Ausfahrbarer Mopp, 12N Anpressdruck, Anti-Verwicklungsbü",
-      "category": "haushalt",
-      "price": 363.34,
-      "priceBefore": 499.0,
-      "discount": 27,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31KiO-FOJvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a07e1059d61308bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:15:39+02:00"
     }
   ]
 }
