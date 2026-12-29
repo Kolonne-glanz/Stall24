@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:20:41.476249+00:00",
+  "updated_at": "2026-12-29T00:22:42.324249+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 264485,
+      "name": "Braun IPL Geräte Haarentfernung Silk·expert Pro 5, PL5140, Weiß/Gold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui Und 2",
+      "category": "drogerie",
+      "price": 382.73,
+      "priceBefore": 559.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41IdXzg+UlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1a3bf6a5b8cf72b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:21:49+02:00"
+    },
+    {
+      "id": 222521,
+      "name": "Cecotec Heißluftfritteuse und Ofen 18L Cecofry FoodCourt 18000 4Pizza+, 9L | 2700W, Pizzaofen 12\" Inklusive Stone, Heißluftfritteuse, Trennwand, Farbbildschirm,",
+      "category": "haushalt",
+      "price": 109.46,
+      "priceBefore": 179.0,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qYTDm2dRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5fcc53bad2798361?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:21:09+02:00"
+    },
     {
       "id": 251628,
       "name": "Philips Series 7000 elektrischer Rasierer für Männer– nass & trocken, SkinIQ-Technologie, selbstschärfende SteelPrecision-Klingen, Trimmer, Reiseetui, Schnellre",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/1b4c5badda189b1d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:35:24+02:00"
-    },
-    {
-      "id": 315312,
-      "name": "Simba Steffi Love Space Fashion – Modepuppe mit futuristischem Outfit & Rucksack zum Öffnen, 29 cm, modisches Rollenspiel für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 5.5,
-      "priceBefore": 7.35,
-      "discount": 25,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41SU3deoSoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e28f7dbfc3f9f365?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:34:44+02:00"
-    },
-    {
-      "id": 274997,
-      "name": "Superfit Weiblich CRYSTAL Rot/Rosa 5000",
-      "category": "mode",
-      "price": 62.77,
-      "priceBefore": 94.95,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3183dPUG7YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffb120b5b6227109?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:34:39+02:00"
     }
   ]
 }
