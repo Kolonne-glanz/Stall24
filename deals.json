@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T04:28:23.973514+00:00",
+  "updated_at": "2026-12-29T04:30:59.136001+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315732,
+      "name": "Shrrie Laptop-Rucksack für Damen,16 Zoll Business Arbeits Computer Rucksack mit Laptopfach,Lässiger Tagesrucksack für Büro, Reisen und Uni-Beige",
+      "category": "mode",
+      "price": 32.43,
+      "priceBefore": 68.99,
+      "discount": 53,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41QcDuVWLeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1403a588649af39a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:30:54+02:00"
+    },
+    {
+      "id": 315731,
+      "name": "512 Slim Taper Fall Into Place",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 120.0,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ylTIkkitL._SL500_.jpg",
+      "url": "https://s.pirat.deals/713191a693f615f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:29:49+02:00"
+    },
     {
       "id": 315730,
       "name": "JewelryWe Gothic Fledermaus Halskette Herren: Punk Rock Große Fledermaus Vampir Anhänger Kette Edelstahl Vintage Tier Halskette Schmuck Silber für Halloween Kar",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3388f5b6a0482e2b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:18:15+02:00"
-    },
-    {
-      "id": 99447,
-      "name": "Railee Ringlicht mit Stativ Handy 6\" Laptop Videokonferenz Licht mit Klemme | 3 Lichtmodi, 10 Helligkeit, Inkl. Handyhalterung & Ständer, Höhenverstellbare, 360",
-      "category": "elektronik",
-      "price": 14.95,
-      "priceBefore": 22.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51GVeP05b9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e915c0bd38c6d1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:18:14+02:00"
-    },
-    {
-      "id": 263204,
-      "name": "Marvel's Wolverine",
-      "category": "medien",
-      "price": 47.95,
-      "priceBefore": 79.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nK0GxKudL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d74f0813cacf154?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:18:09+02:00"
     }
   ]
 }
