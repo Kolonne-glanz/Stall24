@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:38:32.183609+00:00",
+  "updated_at": "2026-12-29T22:40:41.851528+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 255811,
+      "name": "Tommy Hilfiger Damen Gürtel New Danny Belt Ledergürtel, Schwarz (Masters Black), 100 cm",
+      "category": "mode",
+      "price": 27.1,
+      "priceBefore": 49.9,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41E2Kb0HrqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef4f8b241ff62830?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:39:59+02:00"
+    },
     {
       "id": 224165,
       "name": "Xyndyx Höhenverstellbarer Schreibtisch, 80x60 cm, Hochwertige Tischplatte, elektrischer Schreibtisch höhenverstellbar, Computertisch mit Memory Funktion, Weiß",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e573ec87c20fae42?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:33:59+02:00"
-    },
-    {
-      "id": 292494,
-      "name": "Haartrockner mit LED-Display, 160.000 U/min bürstenloser Motor schnelles Trocknen Fön, 500 Millionen negative Ionen Föhn, geräuscharmer Haarföhn für Zuhause, Re",
-      "category": "drogerie",
-      "price": 56.99,
-      "priceBefore": 169.99,
-      "discount": 66,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41zAGmgcF5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/596cfc6f685691a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:33:49+02:00"
     }
   ]
 }
