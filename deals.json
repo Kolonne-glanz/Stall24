@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T05:36:33.244167+00:00",
+  "updated_at": "2026-12-29T05:38:28.637315+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 289410,
+      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
+      "category": "drogerie",
+      "price": 20.02,
+      "priceBefore": 54.0,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:38:19+02:00"
+    },
+    {
+      "id": 315333,
+      "name": "20 Stück Zinngießen Set mit 18 Glücksbringer Silvester Spiele und 2 Löffel | Zinn Gießen Gesunde Alternative Zum Bleigießen für Silvester Deko 2027 Neujahrsgesc",
+      "category": "spielzeug",
+      "price": 7.99,
+      "priceBefore": 18.99,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/616C1wz5btL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4f4f0b9c4bc887e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:36:49+02:00"
+    },
     {
       "id": 301821,
       "name": "Tommy Hilfiger Men 2P Woven Boxer Print UM0UM03915 Boxer, Blue (Ithaca Stripe Sky Blue), XL",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/30527c85b7571883?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T01:10:59+02:00"
-    },
-    {
-      "id": 313106,
-      "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
-      "category": "elektronik",
-      "price": 389.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417k6XyVOoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:09:24+02:00"
-    },
-    {
-      "id": 291425,
-      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
-      "category": "spielzeug",
-      "price": 89.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T01:08:54+02:00"
     }
   ]
 }
