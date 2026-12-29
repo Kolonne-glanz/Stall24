@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:22:27.410605+00:00",
+  "updated_at": "2026-12-29T23:24:25.460128+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 243374,
+      "name": "adidas Herren Essentials Linear Single Jersey Shirt, Black/White, M",
+      "category": "sonstiges",
+      "price": 11.99,
+      "priceBefore": 20.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21aa55vLtvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ac7985756a91465?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:23:29+02:00"
+    },
+    {
+      "id": 306590,
+      "name": "Ollrynns Sport Sonnenbrille Herren Polarisierte Sportbrille für Herren Damen zum Angeln Fahrrad Golfen Laufen UV400 Schutz",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31lJxyr+k1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/32f5e3509fc3a92e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:22:39+02:00"
+    },
     {
       "id": 38753,
       "name": "sanotact Elektrolyte Plus (20 Beutel) • Elektrolyt Pulver für Flüssigkeitshaushalt • Kalium & Magnesium für Elektrolytgleichgewicht • 100% Vegan • Recovery Drin",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0fec8b05bec6f02f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:02:29+02:00"
-    },
-    {
-      "id": 317989,
-      "name": "Denash Russische Tastatur und Maus, 78 Tasten, 2,4 G, Kabellose Tastatur-Maus-Kombination mit Leisem Klicken, Schlankes, Ergonomisches -Set für PC, Laptop, Desk",
-      "category": "elektronik",
-      "price": 8.28,
-      "priceBefore": 42.34,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rhaQ2yN4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/537f5b6de750cd4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:02:24+02:00"
-    },
-    {
-      "id": 317988,
-      "name": "Aoxun Brennholzregal für den Außenbereich mit wasserdichter 600D-Oxford-Abdeckung, Metall-Holzregal für den Außenbereich, Brennholzhalter für Garten und Innenbe",
-      "category": "haushalt",
-      "price": 31.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41uOFaXqqYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c682b4f0a75c6728?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:02:24+02:00"
     }
   ]
 }
