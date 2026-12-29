@@ -1,8 +1,64 @@
 {
-  "updated_at": "2026-12-29T01:38:26.275932+00:00",
+  "updated_at": "2026-12-29T01:42:26.309610+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 286075,
+      "name": "Meross Smart Heizkörperthermostat Matter Over Thread Heizungsthermostat | Thread-Hub erforderlich | kein ABO | Leiser Betrieb | für Apple HomeKit, Alexa, Google",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412JwQoaedL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd75a7913eced660?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:41:34+02:00"
+    },
+    {
+      "id": 292114,
+      "name": "Meross Thermostat Fussbodenheizung Boiler Smart, Kompatibel mit HomeKit | WLAN Thermostat für Fußbodenheizung, kompatibel mit Siri, Alexa und Google Assistant, ",
+      "category": "garten",
+      "price": 55.99,
+      "priceBefore": 69.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41WC+BInjUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b6e2d6f40cc544b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:41:09+02:00"
+    },
+    {
+      "id": 283568,
+      "name": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu Weihnachten & Geburtstag für Ki",
+      "category": "spielzeug",
+      "price": 18.0,
+      "priceBefore": 32.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51O+nYEl49L._SL500_.jpg",
+      "url": "https://s.pirat.deals/95c4e4000e9efc6e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:39:54+02:00"
+    },
+    {
+      "id": 311814,
+      "name": "TOSY Magnet Fidget Spinner Mini – 8 Bausteine, 100+ Formen, 3-in-1 Fidgetspielzeug, 2x2-Puzzle- & Infinity-Würfel, STEM-Geschenk zu Weihnachten & Geburtstag für",
+      "category": "spielzeug",
+      "price": 9.49,
+      "priceBefore": 19.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51JPeI-24+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d08558a9159f6fe8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:39:44+02:00"
+    },
     {
       "id": 315606,
       "name": "KS Tools 151.3170 Innen6kant-Winkelstiftschlüssel XL,7/32\"",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/6e01b4e3f2a7e76e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:06:59+02:00"
-    },
-    {
-      "id": 315359,
-      "name": "LOWA Halbschuh RENEGADE EVO GTX LO navy/stein, 41",
-      "category": "mode",
-      "price": 140.0,
-      "priceBefore": 200.0,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31vCV9F-82L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e59f9c8cee88c54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:04:09+02:00"
-    },
-    {
-      "id": 20323,
-      "name": "Philips Airfryer 2000 Serie Heißluftfritteuse, Schwarz, 4,2L | RapidAir Technologie, Touchscreen, 13 Kochfunktionen, HomeID App (NA229/00)",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 89.0,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31P2PGqx-IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8074a0324a697465?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:04:04+02:00"
-    },
-    {
-      "id": 155500,
-      "name": "Tommy Hilfiger Damen Jeans Hose Como Skinny Fit, Blau (Nos Mid Blue), 30W/33L",
-      "category": "mode",
-      "price": 32.36,
-      "priceBefore": 119.9,
-      "discount": 73,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41T9jQfJkYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4147e7edd2bd06db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:03:59+02:00"
-    },
-    {
-      "id": 315356,
-      "name": "BISSELL Multi-Surface Reinigungsflüssigkeit 3er-Pack à 1 l 2885 | Für BISSELL CrossWave und SpinWave, für die tägliche Reinigung von versiegelten Hartböden und ",
-      "category": "haushalt",
-      "price": 17.99,
-      "priceBefore": 34.99,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nwUZoDl3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a88c45676e9572f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:02:29+02:00"
     }
   ]
 }
