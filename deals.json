@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T16:41:02.367258+00:00",
+  "updated_at": "2026-12-29T16:42:25.722796+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317561,
+      "name": "MALOL Drehstuhl Bürostuhl höhenverstellbar, Schreibtischstuhl mit Rollen, Bürostuhl Ergonomisch mit Armlehnen, 360° drehbar, Office Chair Design für Büro, Homeo",
+      "category": "haushalt",
+      "price": 59.24,
+      "priceBefore": 104.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41EJKJPALLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e172493c13446820?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T17:42:04+02:00"
+    },
+    {
+      "id": 251277,
+      "name": "CMP - Kinderjacke mit Regenkapuze, Schwarz Blau, 152",
+      "category": "sonstiges",
+      "price": 19.99,
+      "priceBefore": 29.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41fZ5I4u6tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c16cbe3fbcb19ab?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T17:41:29+02:00"
+    },
     {
       "id": 310559,
       "name": "TESMED TE-880R Plus TENS, EMS & Massagegerät, Wiederaufladbar | 73 Programme, davon 2 anpassbar, und 8 Elektroden.",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/206221fcfc0897eb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T16:00:14+02:00"
-    },
-    {
-      "id": 16081,
-      "name": "GEEETECH Filament PLA 1.75mm, 3D Drucker PLA Filament 1kg Spool, Schwarz",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/512EIJsSi8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efc367ebb48181d1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T16:00:04+02:00"
-    },
-    {
-      "id": 221968,
-      "name": "Mattel Games Phase 10 Strategiespiel für 2-6 Spieler ab 7 Jahren | Überquere das Spielbrett und baue zehn Phasen in Zugreihenfolge, mit speziellen Aktionsfelder",
-      "category": "spielzeug",
-      "price": 20.0,
-      "priceBefore": 35.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51GRvkzBFvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4bae93c3b2d288e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T15:59:29+02:00"
     }
   ]
 }
