@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T08:26:27.713347+00:00",
+  "updated_at": "2026-12-29T08:28:24.750551+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316174,
+      "name": "Cosphera Retinol Gold Creme - Gesichtscreme mit Hyaluronsäure, 50 ml | Retinol an Gold gebunden, Niacinamid & Sheabutter, ohne Parfum, für trockene & reife Haut",
+      "category": "drogerie",
+      "price": 19.84,
+      "priceBefore": 32.9,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41a-QAbzXnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/74e5d2a9dc187696?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T09:27:54+02:00"
+    },
+    {
+      "id": 316173,
+      "name": "Silvester Deko 2027 – 30 Fotorequisiten in Schwarz-Gold mit Haltestäben | Silvester Foto Requisiten für Gruppenbilder und Fotobox; „Cheers!“-Schild: 16 × 9 cm, ",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 6.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51ELe44-23L._SL500_.jpg",
+      "url": "https://s.pirat.deals/011691e92e372236?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T09:27:49+02:00"
+    },
     {
       "id": 316172,
       "name": "Silvester Deko 2027, 9 Stück Waben Tischdeko Schwarz Gold, Neujahr | 9 verschiedene Papieraufsteller mit Wabenstruktur und festlichen Neujahrsmotiven für eine s",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/9e8e091e546c4f70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:24:49+02:00"
-    },
-    {
-      "id": 308525,
-      "name": "Calvin Klein Herren Lounge Shorts Terry Eu Graphic mit Seitentaschen, Beige (Shadow), XL",
-      "category": "mode",
-      "price": 24.98,
-      "priceBefore": 69.9,
-      "discount": 64,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cFehnigZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/527cd0282b8339be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:23:54+02:00"
-    },
-    {
-      "id": 315914,
-      "name": "Hoka Clifton 11 Laufschuh",
-      "category": "mode",
-      "price": 127.0,
-      "priceBefore": 160.0,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ULGyGZwHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afd5dcc02f2d0de5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:23:34+02:00"
     }
   ]
 }
