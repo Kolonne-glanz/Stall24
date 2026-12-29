@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T03:36:47.554888+00:00",
+  "updated_at": "2026-12-29T03:38:25.312989+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 222402,
+      "name": "Bed Head by TIGI Resurrection Shampoo & Conditioner Set, 2 x 750 ml | Für trockenes, geschädigtes Haar, intensive Feuchtigkeitsreparatur mit Farbschutz für Kraf",
+      "category": "drogerie",
+      "price": 19.92,
+      "priceBefore": 32.5,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41l2HV73svL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a8bfe493d1a0ca7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T04:38:04+02:00"
+    },
     {
       "id": 315689,
       "name": "PH PandaHall 12 Stück Rundstricknadeln Set, 4 Größen Edelstahl-Rundstricknadeln 9 Zoll Länge kurze Nadeln für handgefertigte Socken, Hüte, Häkeltiere, kleine Ru",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a6ef5f40bf65c96b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T23:20:34+02:00"
-    },
-    {
-      "id": 56565,
-      "name": "KOMABLEN Snackbox mit 8 Fächern, Snackteller aus PP Spülmaschinenfest, Snackschale mit Deckel und Griff, Tragbar Snackbox Organizer für Süßigkeiten Obst Keksen ",
-      "category": "haushalt",
-      "price": 7.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KOvoZzZQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2c7fa17dbacc3582?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T23:20:29+02:00"
     }
   ]
 }
