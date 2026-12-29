@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:22:42.324249+00:00",
+  "updated_at": "2026-12-29T00:24:41.310746+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 222509,
+      "name": "Waterpik Advanced Kabellose Munddusche, Testsieger 2026, 3 Druckstufen | 2x effektiver als Zahnseide, 99,9% Plaque-Entfernung, 4 Aufsätze, Induktionsladung, Pre",
+      "category": "drogerie",
+      "price": 72.0,
+      "priceBefore": 99.99,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41tkI88wZSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5e3612fa9254451?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:23:29+02:00"
+    },
     {
       "id": 264485,
       "name": "Braun IPL Geräte Haarentfernung Silk·expert Pro 5, PL5140, Weiß/Gold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui Und 2",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
       "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:35:24+02:00"
-    },
-    {
-      "id": 315314,
-      "name": "ASUS GT710-SL-2GD5-BRK-EVO GT 710 Grafikkarte, die vollständig lüfterlos in einem Steckplatz erreicht",
-      "category": "elektronik",
-      "price": 93.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41w3i5MCdyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b4c5badda189b1d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:35:24+02:00"
     }
