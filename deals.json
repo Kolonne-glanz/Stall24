@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:10:52.630255+00:00",
+  "updated_at": "2026-12-29T00:12:27.082304+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 268811,
+      "name": "1,96\" Smartwatch Blutdruck & Telefon für Apple Samsung Huawei Xiaom | AI Fitnessuhr, Bluetooth-Anrufe,100+ Sportmodi",
+      "category": "elektronik",
+      "price": 27.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51+r8yjmZEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30527c85b7571883?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:10:59+02:00"
+    },
     {
       "id": 313106,
       "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/75481f0b4e870a5c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:33:49+02:00"
-    },
-    {
-      "id": 315307,
-      "name": "OYLCDI Beutelloser Bostaubsauger ohne Beutel,1600W Staubsauger|70dB|Bodenstaubsauger|HEPA Filter Bodendüse für Parkett,Teppich,Fliesen,leistungsstarker Staubsau",
-      "category": "haushalt",
-      "price": 85.49,
-      "priceBefore": 129.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51V1yAXCIYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/499de16c793f23a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:33:14+02:00"
     }
   ]
 }
