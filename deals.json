@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T19:32:34.094924+00:00",
+  "updated_at": "2026-12-29T19:34:24.333657+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7513,
+      "name": "Govee RGBIC LED Stehlampe Wohnzimmer, WiFi Stehlampe 1000lm Dimmbar Schwarz | Arbeiten mit Alexa und Matter, 16 Millionen Farben, 85 Szenenmodi, Musikmodi, DIY-",
+      "category": "haushalt",
+      "price": 53.98,
+      "priceBefore": 89.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ScHWGvpUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e573ec87c20fae42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:33:59+02:00"
+    },
+    {
+      "id": 292494,
+      "name": "Haartrockner mit LED-Display, 160.000 U/min bürstenloser Motor schnelles Trocknen Fön, 500 Millionen negative Ionen Föhn, geräuscharmer Haarföhn für Zuhause, Re",
+      "category": "drogerie",
+      "price": 56.99,
+      "priceBefore": 169.99,
+      "discount": 66,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41zAGmgcF5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/596cfc6f685691a0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T20:33:49+02:00"
+    },
     {
       "id": 231502,
       "name": "GRAEF HB501 Stabmixer, Pürierstab, 800 Watt, 4 Edelstahlklingen, Weiß | Bis 13.000 U/min, 5 Stufen, Turbostufe, Anti-Spritz-Funktion, Inkl. Pürierstab, Zerklein",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/bc41644be095555e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T18:31:19+02:00"
-    },
-    {
-      "id": 8187,
-      "name": "Samsung Galaxy Watch8 Smartwatch mit Galaxy AI, Fitness-Uhr und Fitness-Tracker, Sport Band, Wellness- und Schlaf-Coaching, 40 mm, Bluetooth, Silver, 3 Jahre He",
-      "category": "elektronik",
-      "price": 208.99,
-      "priceBefore": 329.0,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31I3GkjlbWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac24f9581a0a3af0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:30:59+02:00"
-    },
-    {
-      "id": 317690,
-      "name": "Yankee Candle Studio Duftkerze | Mittelgroße Kerze Christmas Cookie | Lang brennende Kerzen: 35-50 Stunden | Stilvoll designtes Glas mit cremefarbenem Wachs | G",
-      "category": "haushalt",
-      "price": 20.98,
-      "priceBefore": 29.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31pnok7gyxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd4e9b21e93700f4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T18:30:59+02:00"
     }
   ]
 }
