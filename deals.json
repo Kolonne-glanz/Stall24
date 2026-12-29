@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:58:42.286177+00:00",
+  "updated_at": "2026-12-29T01:01:20.062030+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313362,
+      "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
+      "category": "werkzeug",
+      "price": 21.0,
+      "priceBefore": 79.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41MWa5NpYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa11b65ab2595fe9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:01:04+02:00"
+    },
     {
       "id": 315592,
       "name": "De'Longhi - Keramik-Heizlüfter bis 20m² (60m³), 2000W, Weiß/Schwarz | Fernbedienung, Digitale Bedienung, 2 Leistungsstufen, Drehfunktion, Oszillation, Timer 24h",
@@ -1150,20 +1164,6 @@
       "url": "https://s.pirat.deals/584bb0e802f6252d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:36:59+02:00"
-    },
-    {
-      "id": 313362,
-      "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
-      "category": "werkzeug",
-      "price": 21.0,
-      "priceBefore": 79.99,
-      "discount": 74,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41MWa5NpYAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa11b65ab2595fe9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:33:54+02:00"
     },
     {
       "id": 175022,
