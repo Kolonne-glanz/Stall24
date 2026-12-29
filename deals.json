@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T08:01:22.332655+00:00",
+  "updated_at": "2026-12-29T08:02:24.694168+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316123,
+      "name": "8721136008785 Rovic padded field jkt",
+      "category": "mode",
+      "price": 135.39,
+      "priceBefore": 187.99,
+      "discount": 28,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41zIz3Bf0uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e367d4fa2b12352?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T09:01:54+02:00"
+    },
     {
       "id": 299095,
       "name": "HyperX Cloud II – Gaming Kopfhörer (für PC/PS4/Mac) rot",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4ecb0f9a6036c363?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:08:29+02:00"
-    },
-    {
-      "id": 315869,
-      "name": "NIKE Herren Black/White Herren Court Vision Low Shoes 43",
-      "category": "mode",
-      "price": 63.0,
-      "priceBefore": 79.99,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31RLrdvdV3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6dd54ab62ba10869?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:08:24+02:00"
     }
   ]
 }
