@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:26:36.143501+00:00",
+  "updated_at": "2026-12-29T00:28:27.947724+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292518,
+      "name": "Nintendo Switch 2 (2026)",
+      "category": "medien",
+      "price": 459.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41lcdvj8MAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/75f6512dd7b4260a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:28:09+02:00"
+    },
+    {
+      "id": 144613,
+      "name": "Milka Alpenmilch-Schokolade, 90 g (25er-Pack) | Klassische Tafelschokolade aus zarter Alpenmilch im Vorratspack",
+      "category": "lebensmittel",
+      "price": 28.24,
+      "priceBefore": 49.75,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51TugNo4NxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f67b59766f31134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:26:44+02:00"
+    },
     {
       "id": 222509,
       "name": "Waterpik Advanced Kabellose Munddusche, Testsieger 2026, 3 Druckstufen | 2x effektiver als Zahnseide, 99,9% Plaque-Entfernung, 4 Aufsätze, Induktionsladung, Pre",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/8b9be569478629cb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:35:29+02:00"
-    },
-    {
-      "id": 210654,
-      "name": "Peppa Pig Peppas fünfköpfige Familie Figurenset, Pink",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 13.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41QiUV9FdML._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ed71e0752d4a34c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:35:29+02:00"
-    },
-    {
-      "id": 289410,
-      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
-      "category": "drogerie",
-      "price": 20.02,
-      "priceBefore": 54.0,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:35:24+02:00"
     }
   ]
 }
