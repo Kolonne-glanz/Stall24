@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T18:01:19.766417+00:00",
+  "updated_at": "2026-12-29T18:02:26.689318+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317754,
+      "name": "Sagrotan No-Touch Nachfüller Aloe Vera, 250 ml",
+      "category": "drogerie",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41gd9FseX6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9577103bb1d0dd51?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:02:19+02:00"
+    },
+    {
+      "id": 145379,
+      "name": "Technoline WT 195 Funkwecker mit Temperaturanzeige | automatischer Zeiteinstellung | Snooze | Nachtlicht mit Lichtsensor | großem LCD-Display | Kalender & Woche",
+      "category": "haushalt",
+      "price": 22.8,
+      "priceBefore": 36.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/411a9gJ3SyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d3d24eceb475887?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T19:01:39+02:00"
+    },
     {
       "id": 273938,
       "name": "BOSS SW_Hoodie 10280170 01",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/50c290e92a06bdb3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T17:21:14+02:00"
-    },
-    {
-      "id": 311643,
-      "name": "Tom Tailor Halskette für Damen, Edelstahl, 42+3 cm, rosefarben, Geschenkidee, Halsschmuck, Halsschmuck, Damenschmuck, 2100624",
-      "category": "mode",
-      "price": 15.15,
-      "priceBefore": 44.99,
-      "discount": 66,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31TPZ0h+kSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bc8812ed0e22379?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:21:09+02:00"
-    },
-    {
-      "id": 301611,
-      "name": "LXMY Arbeitsgürtel Herren,Gürtel Herren,Verstellbarer Nylon Outdoor Gürtel | Keine Metallschnalle, Schneller Pass durch die Flughafensicherheit,Geeignet für Arb",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 11.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/5134t8e4sxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/43d13fac83f75320?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T17:21:09+02:00"
     }
   ]
 }
