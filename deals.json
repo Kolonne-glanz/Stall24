@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:14:45.123501+00:00",
+  "updated_at": "2026-12-29T20:16:27.941785+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318010,
+      "name": "Schwartau Extra Weniger Zucker Erdbeere | Zuckerreduzierte Marmelade | 300 g",
+      "category": "lebensmittel",
+      "price": 2.42,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51pa60tttdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b937b59eefd6dbd1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:15:49+02:00"
+    },
+    {
+      "id": 305829,
+      "name": "HOMAVEL 2 Brotbeutel Wiederverwendbar für Hausgemachtes Brot zu Weihnachten | Außenstoff 100% Baumwolle, Bienenwachsauftrag, 43x33cm, Reißverschluss und Rollver",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 9.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51-g-OIdmML._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca1c8fe224c732b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:15:39+02:00"
+    },
     {
       "id": 318008,
       "name": "Uniexcosm Stillnachthemd Damen Kurzarm Baumwolle Hellgrau L | Umstandsnachthemd V Ausschnitt Mutterschaft Nachthemd Knopfleiste für Schwangere oder Stillende Fr",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/53e21b4c188a3e34?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:03:59+02:00"
-    },
-    {
-      "id": 317759,
-      "name": "Triumph Damen Body Make-Up Illusion Lace Balconette Bra, SCHWARZ, 70D",
-      "category": "mode",
-      "price": 19.49,
-      "priceBefore": 64.95,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31zwMQUILbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e1bd4733250e085d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:03:39+02:00"
-    },
-    {
-      "id": 196134,
-      "name": "PDBEST Magnetische Power Bank für Magsafe 10000mAh Externe Handyakkus | Schnellladen LED-Display 22,5W Wireless Power Bank Mini mit Type-C/USB-A powerbank für i",
-      "category": "elektronik",
-      "price": 17.99,
-      "priceBefore": 35.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31DsEyf39YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91d0df0fbf788198?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:03:09+02:00"
     }
   ]
 }
