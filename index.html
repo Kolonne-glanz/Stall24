@@ -231,7 +231,7 @@
       background: var(--card);
       color: var(--text);
       border-left: 1px solid var(--border);
-      padding: 20px;
+      padding: calc(env(safe-area-inset-top, 0px) + 56px) 20px 24px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -252,14 +252,16 @@
     }
 
     .settings-close {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 1rem;
+      font-size: 1.25rem;
+      font-weight: 700;
       cursor: pointer;
+      flex-shrink: 0;
     }
 
     .settings-box {
@@ -2118,8 +2120,8 @@
             osc.frequency.setValueAtTime(freq, now + start);
 
             gain.gain.setValueAtTime(0.001, now + start);
-            gain.gain.linearRampToValueAtTime(0.45, now + start + 0.02);
-            gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+            gain.gain.linearRampToValueToTime(0.45, now + start + 0.02);
+            gain.gain.exponentialRampToValueToTime(0.001, now + start + dur);
 
             osc.connect(gain);
             gain.connect(ctx.destination);
