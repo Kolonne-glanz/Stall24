@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T22:54:25.387809+00:00",
+  "updated_at": "2026-12-29T22:56:25.724923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312001,
+      "name": "Dickie Toys Volvo DHL Truck FH16 (35 cm) - Spielzeug LKW mit Gabelstapler, Licht & Sound - Großes Kinder LKW Spielzeug ab 3 Jahre, Post-Transporter inkl. Batter",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 17.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41AHokrVEPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27ee17d7229707b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:54:59+02:00"
+    },
+    {
+      "id": 318212,
+      "name": "Diaxilu Fußmatte 40 x 60 cm Innen & Außen, rutschfeste Schmutzfangmatte, Waschbar Fussmatte, Wasserdicht Türmatte, Schmutzfänger Teppich für Eingang, Haustür, P",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 13.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51X4FKLNQML._SL500_.jpg",
+      "url": "https://s.pirat.deals/0314dcb725bf7bff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:54:59+02:00"
+    },
     {
       "id": 318210,
       "name": "NEXT Baby Mädchen Babyschlafanzüge mit Zweiwege-RV, 3er-Pack Pink Brunch 62-68",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:47:44+02:00"
-    },
-    {
-      "id": 108161,
-      "name": "Tavaler Schlauchschal Herren Damen Winter Halswärmer Loop Schal (1, Schwarz)",
-      "category": "mode",
-      "price": 5.93,
-      "priceBefore": 11.98,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/313sULmOQKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e404d2d224ba9b47?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:47:24+02:00"
-    },
-    {
-      "id": 317957,
-      "name": "BY BENYAR Uhren Herren Militär Chronographen Datum Sport Modisch Analoges Quarzwerk Wasserdicht Armbanduhr Design Business Männer Uhren",
-      "category": "mode",
-      "price": 9.4,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51HYQlGPH4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e3062cd7e53e666?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:46:09+02:00"
     }
   ]
 }
