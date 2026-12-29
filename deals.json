@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T04:50:54.820489+00:00",
+  "updated_at": "2026-12-29T04:52:25.841643+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 102805,
+      "name": "PLAYMOBIL | Knights | Große Löwenritterburg | XXL Ritterburg mit Zugbrücke, Geschützen und Falltür | Ritterburg Spielzeug für Kinder ab 4 Jahren | 72112",
+      "category": "spielzeug",
+      "price": 109.0,
+      "priceBefore": 139.99,
+      "discount": 22,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/512KL+c5KWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6855542e6757ed5a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:51:49+02:00"
+    },
     {
       "id": 315757,
       "name": "VTech Marble Rush Ultimate XL100 - Murmelbahn mit 135 Teilen",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/eae912545b304d8b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:29:44+02:00"
-    },
-    {
-      "id": 315506,
-      "name": "Allthemen Herren Steppweste mit Kapuze Leicht Sportweste Winter Casual | Pufferweste Gefüttert, Daunenweste Freizeit, Outdoorweste Warm, Winterwesten Bequem, Di",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 38.99,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31yRzy6SPjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ff4bfc5a13830c6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:29:24+02:00"
     }
   ]
 }
