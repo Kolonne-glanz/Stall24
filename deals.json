@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T10:31:09.048625+00:00",
+  "updated_at": "2026-12-29T10:32:30.842661+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 3277,
+      "name": "Pandapop 2 in 1 Werkzeug Kinder, Rasenmäher Kinder & Laubbläser | Gartenspielzeug Kinder mit Geräusch & Beleuchtung, Outdoor Spielzeug mit Werkzeuggürtel Kinder",
+      "category": "spielzeug",
+      "price": 16.99,
+      "priceBefore": 44.99,
+      "discount": 62,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51juOuWYuTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/548ad07974f02676?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T11:31:34+02:00"
+    },
+    {
+      "id": 316593,
+      "name": "Stufenbohrer 4-32 mm HSS - Kegelbohrer Schälbohrer Blechbohrer Metall | 15 Stufen von 4 bis 32 mm - ein Bohrer statt 15 Einzelbohrer",
+      "category": "elektronik",
+      "price": 13.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VazgGKAjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3bc5a1840cca7c02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T11:31:34+02:00"
+    },
     {
       "id": 316591,
       "name": "GXTrust Rhox PC Soundbar mit RGB Beleuchtung 12W (6W RMS), Weiß | Stereo Computer Boxen, USB-Betrieb, 3.5 mm AUX Anschluss, Kleine PC Lautsprecher für Desktop T",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/021a1e4d216fb59a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:14:19+02:00"
-    },
-    {
-      "id": 316341,
-      "name": "Cecotec Deckenventilator LampAero 600 Natural DarkWood | 20 W DC-Motor, Fernbedienung, Timer 30 Min. bis 2 Std., 3 Geschwindigkeitsstufen, Sommer-/Winterfunktio",
-      "category": "haushalt",
-      "price": 94.0,
-      "priceBefore": 139.9,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41BnWNgXn3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5cde014888e447a8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:14:09+02:00"
-    },
-    {
-      "id": 306892,
-      "name": "Cecotec Cecofry FoodCourt 18000 4Pizza Air Fryer 18L Air Fryer 18000 4Pizza | 2700 W, Backofen 30 cm, Temperatur Max, 230 °C, 9L Trennwand und 200 °C, Sync - Fu",
-      "category": "haushalt",
-      "price": 120.64,
-      "priceBefore": 180.82,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41RyzAPYTjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5fb13b32f9ed021e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:13:49+02:00"
     }
   ]
 }
