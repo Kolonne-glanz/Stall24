@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:06:25.746418+00:00",
+  "updated_at": "2026-12-29T14:08:38.333673+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7710,
+      "name": "Sagrotan Kids No-Touch Nachfüller Wildbeeren – Für den automatischen Seifenspender – 5 x 250 ml Handseife",
+      "category": "drogerie",
+      "price": 9.66,
+      "priceBefore": 17.45,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51LqYufpRmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea8dcbd502f5e99f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:07:34+02:00"
+    },
     {
       "id": 317162,
       "name": "Calvin Klein Kinder Unisex Sweatshirt Logo Regular mit Rundhalsausschnitt, Weiß (White 11-0601 TCX), 8 Jahre",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f5fe8ca4341acc72?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:29:29+02:00"
-    },
-    {
-      "id": 316909,
-      "name": "Geschenke zum 60. Geburtstag für Frauen, Flanell-Wohndecke 130 x 150 cm, Geschenk für eine 60-jährige Frau, Geschenk für Sie aus dem Jahr 1966, Geburtstagsgesch",
-      "category": "haushalt",
-      "price": 6.47,
-      "priceBefore": 9.9,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51FgvN53jTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9485d8c2452dae83?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:29:24+02:00"
     }
   ]
 }
