@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T23:02:46.901605+00:00",
+  "updated_at": "2026-12-29T23:04:33.385954+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 213980,
+      "name": "10-Zoll-LCD-Schreibblock, elektronisches digitales Schreiben und Farbbildschirm-Graffiti-Brett, Geschenke für Kinder und Erwachsene 3, 4, 5, 6, 7, 8 (Rosa)",
+      "category": "haushalt",
+      "price": 12.26,
+      "priceBefore": 19.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51knoQc-X8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4af88dc763b5b79f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:03:59+02:00"
+    },
+    {
+      "id": 299352,
+      "name": "ARTDECO Art Couture Nail Lacquer | Rottöne, Langanhaltender schnelltrocknender Nagellack",
+      "category": "drogerie",
+      "price": 5.96,
+      "priceBefore": 8.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31U9nx9kcxS._SL500_.jpg",
+      "url": "https://s.pirat.deals/51daeaee3c4d4137?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T00:03:55+02:00"
+    },
     {
       "id": 285125,
       "name": "Coffeefair Flüssigentkalker 750 ml Entkalker für Kaffeemaschinen, Kaffeevollautomaten, Filterkaffeemaschinen & Siebträgermaschinen, für alle Marken",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1f7f971b6b9e3b44?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:55:39+02:00"
-    },
-    {
-      "id": 49835,
-      "name": "Onllucy Reg S/S Top JRS Noos | Normal geschnitten fit, Kurzarm, Casual, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 4.25,
-      "priceBefore": 17.99,
-      "discount": 76,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+3o5CprNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00042965e8bcee4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:54:49+02:00"
-    },
-    {
-      "id": 317967,
-      "name": "Cangall Silber Weihnachten Schmuck Set Damen, Sterling Silber Schneeflocke Halskette & Ohrringe Hängend Set, Weihnachts Schmuckset mit Zirkonia, 45cm Silberkett",
-      "category": "mode",
-      "price": 8.1,
-      "priceBefore": 26.98,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414NYxgrDML._SL500_.jpg",
-      "url": "https://s.pirat.deals/13ade64233fb7038?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:54:09+02:00"
     }
   ]
 }
