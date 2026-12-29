@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T07:04:30.710859+00:00",
+  "updated_at": "2026-12-29T07:06:24.668697+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 62897,
+      "name": "Braun Epilierer Damen Silk·épil 9, Ladyshaver, Wasserdicht, 9-041, Silber | mit Schwenkbarem Kopf für Eine Einfache Haarentfernung, Langanhaltend Glatte Haut, I",
+      "category": "drogerie",
+      "price": 109.99,
+      "priceBefore": 171.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KGgGx+AzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a642ef913b5326a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:06:24+02:00"
+    },
+    {
+      "id": 78331,
+      "name": "LEGO Creator 3in1 Magisches Einhorn 31140 | Spielzeug ab 7 Jahren, Mädchen & Jungen, Modellbau mit 3 umbaubaren Tierfiguren: Seepferdchen oder Pfau, Geschenk, 1",
+      "category": "spielzeug",
+      "price": 6.44,
+      "priceBefore": 9.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41iP3DxXmEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/016ad44718720f06?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:04:39+02:00"
+    },
     {
       "id": 306732,
       "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f24038524a3d7963?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T05:22:14+02:00"
-    },
-    {
-      "id": 315726,
-      "name": "PUMA TAD ESS Tee G",
-      "category": "sonstiges",
-      "price": 7.52,
-      "priceBefore": 17.95,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21S-Lw5+wmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6168767287aad72a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:18:59+02:00"
-    },
-    {
-      "id": 315725,
-      "name": "TELEFUNKEN D43U790B2CW Fernseher 43 Zoll VIDAA Smart TV 4K UHD | Dolby Vision HDR | Dolby Audio | 6 Monate HD+ inkl. | 3 x HDMI | 2 x USB | Triple-Tuner DVB-C/-",
-      "category": "elektronik",
-      "price": 194.46,
-      "priceBefore": 269.99,
-      "discount": 28,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51zXFlvw5IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72dd6c3e686809f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T05:16:04+02:00"
     }
   ]
 }
