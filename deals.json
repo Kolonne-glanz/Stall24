@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T07:56:25.617757+00:00",
+  "updated_at": "2026-12-29T07:58:31.050041+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316114,
+      "name": "NatureMark Mikrofaser Spannbettlaken – weich, atmungsaktiv und pflegeleicht – hautfreundlich, schnelltrocknend und formstabil - 90x200 cm, Anthrazit Grau",
+      "category": "haushalt",
+      "price": 5.59,
+      "priceBefore": 8.49,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41cXnzeo7kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c6e4032d742fc66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:57:54+02:00"
+    },
+    {
+      "id": 315085,
+      "name": "Indicode Herren INMassum Rundhals-Strickpullover Stone, L | Klassischer Feinstrickpullover aus weichem Baumwollmix, Herrenpullover, Freizeitpullover, Pullover f",
+      "category": "mode",
+      "price": 25.99,
+      "priceBefore": 49.99,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DCHA+QjLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86172815c1fa0ef0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T08:57:49+02:00"
+    },
     {
       "id": 316112,
       "name": "AUVON Nachtlicht Steckdose mit Bewegungsmelder & Dämmerungssensor, 90° drehbar für blendfreie Orientierung, Auf-/Abwärtslicht separat schaltbar,2er Dimmbar Warm",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7a7044fb2a49c550?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T07:06:54+02:00"
-    },
-    {
-      "id": 315861,
-      "name": "Osprey Hikelite Unisex-Wanderrucksack, 26L, Raven Black | Farbe raven black",
-      "category": "sonstiges",
-      "price": 81.99,
-      "priceBefore": 110.0,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ELdl2vuLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f88d6888b27c2b3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:06:54+02:00"
-    },
-    {
-      "id": 315860,
-      "name": "Street One Slim Leg Melange Hose Mint Leaf 42",
-      "category": "mode",
-      "price": 15.0,
-      "priceBefore": 69.99,
-      "discount": 79,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/314aYEWWzWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/524d41756166573a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T07:06:49+02:00"
     }
   ]
 }
