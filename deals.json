@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T09:36:48.294063+00:00",
+  "updated_at": "2026-12-29T09:38:26.521300+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316443,
+      "name": "PUMA Unisex Kinder Teamrise Jersey Jr Shirt, Puma White-puma Black-puma White, 140 EU",
+      "category": "sonstiges",
+      "price": 7.47,
+      "priceBefore": 14.95,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31EcAUBuBJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bca78baae536c429?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T10:37:39+02:00"
+    },
+    {
+      "id": 316442,
+      "name": "Heißluftfritteuse & Mini-Backofen, 12-in-1, 1700 W, digital | 12 Kochprogramme, 85 % weniger Öl, doppelte Einschübe & spülmaschinenfestes Zubehör. CE-geprüft & ",
+      "category": "haushalt",
+      "price": 66.63,
+      "priceBefore": 97.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41aPPweVfvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5845d0dd8ce41766?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T10:36:59+02:00"
+    },
     {
       "id": 316441,
       "name": "killtec Damen Stepppjacke/Übergangsjacke KOW 224 WMN QLTD JCKT, 40 | Winterjacke mit Kapuze, wasserabweisend, atmungsaktiv, winddicht, Strickbündchen, verstellb",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/392a8f6e7a2a8c16?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T09:37:34+02:00"
-    },
-    {
-      "id": 12342,
-      "name": "nutella & GO! – Knusprige Brot-Sticks und Nuss-Nugat-Creme – Idealer Snack für unterwegs und zwischendurch – 12 x 52 g",
-      "category": "lebensmittel",
-      "price": 12.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+jGBeU-YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e681e4086b9cee76?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T09:36:54+02:00"
-    },
-    {
-      "id": 316192,
-      "name": "Flormar Volume Up Schwarze Mascara mit Silikonbürste, 12 ml | Aufbaubares Volumen & Lifting für kurze, dünne, schwache Wimpern, Definition ohne Klümpchen, Inten",
-      "category": "drogerie",
-      "price": 5.49,
-      "priceBefore": 9.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317RUdZsCbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97748cd043bb632e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T09:36:14+02:00"
     }
   ]
 }
