@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:16:29.634986+00:00",
+  "updated_at": "2026-12-29T00:18:22.961739+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315560,
+      "name": "Waterpik Pulse Munddusche kabellos, Professionelle 99,9% Plaque Entfernung, 2 Intensitätsmodi, Zahnzwischenraumreiniger, 45 Sekunden Wassertankkapazität, 2x Auf",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 59.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uiTdFj9XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/04079713f3befa98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:18:09+02:00"
+    },
+    {
+      "id": 240440,
+      "name": "Braun Rasierer Herren Elektrisch Series 7, 71-S1000s, Silber | Kabelloser Elektrorasierer, Trimmer mit 60 Min. Akku, Wasserdicht, Made in Germany, Inkl. Reise-E",
+      "category": "drogerie",
+      "price": 144.27,
+      "priceBefore": 289.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XFjKFtCtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/517cbd17f2003c57?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:17:19+02:00"
+    },
     {
       "id": 268811,
       "name": "1,96\" Smartwatch Blutdruck & Telefon für Apple Samsung Huawei Xiaom | AI Fitnessuhr, Bluetooth-Anrufe,100+ Sportmodi",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/39f4f8e6dd9ed33f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:34:29+02:00"
-    },
-    {
-      "id": 315309,
-      "name": "Melitta BellaCrema Speciale Ganze Kaffee-Bohnen 1kg, ungemahlen & Barista Classic Crema, Ganze Kaffee-Bohnen 1kg, ungemahlen, Kaffeebohnen für Kaffee-Vollautoma",
-      "category": "lebensmittel",
-      "price": 27.98,
-      "priceBefore": 42.48,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JPFgoaE0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3c6d04854bd51cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:34:14+02:00"
-    },
-    {
-      "id": 131620,
-      "name": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Re",
-      "category": "sonstiges",
-      "price": 499.99,
-      "priceBefore": 889.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75481f0b4e870a5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:33:49+02:00"
     }
   ]
 }
