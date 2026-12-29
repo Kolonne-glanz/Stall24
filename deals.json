@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T04:42:27.744537+00:00",
+  "updated_at": "2026-12-29T04:44:38.266771+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 301067,
+      "name": "Bürste kompatibel mit Dyson V7 V8 V10 V11 V15 V8 Slim, Bodenbürste mit LED-Beleuchtung und Direktantrieb, Bodendüse mit Anti-Haarverwicklung, Leiser Betrieb, Ei",
+      "category": "haushalt",
+      "price": 39.68,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41N-4XsXB7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d8cc6802ef519530?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T05:44:29+02:00"
+    },
     {
       "id": 307218,
       "name": "Levi's 726 Hr Flare Did Good",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8c448170096d2567?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:23:59+02:00"
-    },
-    {
-      "id": 195182,
-      "name": "PAUDIN Messerblock-Set mit 10-tlg. Küchenmesser-Set, integriertem Messerschärfer & Naturholzgriffen, scharfes Messerset für Küche & Alltag, platzsparende Aufbew",
-      "category": "haushalt",
-      "price": 118.99,
-      "priceBefore": 199.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41NLhBUuCtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83460ca7e245233f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:23:49+02:00"
     }
   ]
 }
