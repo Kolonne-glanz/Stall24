@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-29T01:24:25.895077+00:00",
+  "updated_at": "2026-12-29T01:26:29.896914+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315603,
+      "name": "QUARKZMAN 10 Stück Blanko PVC Karten Farbe CR80 30 Mil Plastikkarten Gelb | Blanko ID Karte, Wasserdicht, Für ID Badge, Kreditkarten, Identifikationsabzeichen, ",
+      "category": "haushalt",
+      "price": 5.51,
+      "priceBefore": 6.14,
+      "discount": 10,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uj-WMi5YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/590e5cdc9baae025?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T02:24:39+02:00"
+    },
     {
       "id": 272028,
       "name": "Life is Strange Reunion [PS5]",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/dffa7a04d1063219?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T22:00:29+02:00"
-    },
-    {
-      "id": 309178,
-      "name": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde ",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41B6NqHtT9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/96fe60524cc5cdb9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T22:00:04+02:00"
     }
   ]
 }
