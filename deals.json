@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:02:51.508701+00:00",
+  "updated_at": "2026-12-29T00:04:28.378712+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315538,
+      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 1 Aufsteckbürste, Lade-Reise-Etui, 7",
+      "category": "drogerie",
+      "price": 172.71,
+      "priceBefore": 434.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51l0IuFEbHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b74bf852fcfbdd0b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:04:24+02:00"
+    },
+    {
+      "id": 291525,
+      "name": "Perlen Weihnachtsbaum DIY Set - LED Weihnachtsbaumperlen Bastelsets | 3D Leuchtender Weihnachtsbaum Perlen Bastelset für Bastelliebhaber und Erwachsenen – Festl",
+      "category": "haushalt",
+      "price": 2.99,
+      "priceBefore": 20.99,
+      "discount": 86,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61+J+7VzsAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd1ad7d61331a092?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:04:09+02:00"
+    },
     {
       "id": 236665,
       "name": "Helly Hansen Herren Herren Jacke Dubliner Insulated Jacke, Black, M, 53117",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d7fcab7af496cdad?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:18:14+02:00"
-    },
-    {
-      "id": 315287,
-      "name": "QUARKZMAN 100 Stück Acryl Buchstabenperlen 4x7mm Bunte runde Alphabetperlen | mit goldenem Buchstaben H, Flache Alphabetabstandperlen, für die Schmuckherstellun",
-      "category": "haushalt",
-      "price": 4.54,
-      "priceBefore": 5.91,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51itlM+q+JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6863268f9d1eab8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:17:54+02:00"
-    },
-    {
-      "id": 313292,
-      "name": "Eastpak BENCHMARK Single Federmäppchen",
-      "category": "mode",
-      "price": 7.0,
-      "priceBefore": 14.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/2191iWxVZGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3765cb63013382f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:17:19+02:00"
     }
   ]
 }
