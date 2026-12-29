@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T12:14:28.042645+00:00",
+  "updated_at": "2026-12-29T12:16:24.509390+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316871,
+      "name": "NEXT Jungen Kurzärmelige Slim Fit Hemden Baumwolle, 5er-Pack | Weiß, 164, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme tr",
+      "category": "mode",
+      "price": 12.0,
+      "priceBefore": 40.81,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21z4frCNmhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/338bdbc4687f687e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:15:59+02:00"
+    },
     {
       "id": 316870,
       "name": "EULLA Kinder Jungen Sweatshirt Pullover Activewear Langarm Baumwolle Weltraum Planeten Herbst Winter Oberteile 5 Jahre alt 12# Blau Weltraum Planeten Rakete DE ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/fe738dbf73b66972?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T11:42:29+02:00"
-    },
-    {
-      "id": 316619,
-      "name": "bugatti® - rote Herren Badeshort in Größe L",
-      "category": "mode",
-      "price": 26.9,
-      "priceBefore": 39.9,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+W0vzszdS._SL500_.jpg",
-      "url": "https://s.pirat.deals/f17e281fca09cef1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T11:41:24+02:00"
     }
   ]
 }
