@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T21:52:27.539144+00:00",
+  "updated_at": "2026-12-29T21:54:53.928736+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311339,
+      "name": "INDIA GATE Premium Basmati Reis – Feiner, aromatischer Langkornreis aus Indien, feines Langkorn (1 x 5 kg)",
+      "category": "lebensmittel",
+      "price": 15.99,
+      "priceBefore": 25.05,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51blFI12O8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e88aeea916961ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:53:59+02:00"
+    },
+    {
+      "id": 311176,
+      "name": "LORENZ | Snack-Hits | 8 x 280 g | Knabbermischung",
+      "category": "lebensmittel",
+      "price": 17.76,
+      "priceBefore": 27.6,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/511phExsluL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e293d3003bccb5f4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:52:44+02:00"
+    },
     {
       "id": 318144,
       "name": "Denash Smart Health Wristband, Magnetisches Wearable Sport Fitness Tracker, Smart Armband mit Überwachung von Herzfrequenz, Schlaf, Blutsauerstoff, Mehr Als 120",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/118a8dcbed0611ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:10:54+02:00"
-    },
-    {
-      "id": 237115,
-      "name": "ECOVACS T90S PRO Omni Saugroboter mit Wischfunktion, 40.000 Pa,Blast | T90 Upgrade, OZMO Roller 3.0, TruEdge 3.0 Kantenreinigung, ZeroTangle 4.0, Schnellladen m",
-      "category": "haushalt",
-      "price": 549.0,
-      "priceBefore": 799.0,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41zuJhHWrvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/349b2414a66a47d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:10:39+02:00"
-    },
-    {
-      "id": 317893,
-      "name": "Seidensticker Herren Business-Hemd - Regular Fit - Bügelfrei - Kent Kragen - Langarm - 100% Baumwolle",
-      "category": "mode",
-      "price": 34.88,
-      "priceBefore": 59.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Nu4vBk-eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc6c8de12f7399c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:09:54+02:00"
     }
   ]
 }
