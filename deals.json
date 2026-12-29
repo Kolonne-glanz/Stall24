@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T21:36:40.663462+00:00",
+  "updated_at": "2026-12-29T21:38:38.738253+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318131,
+      "name": "Veganes Proteinpulver VANILLE - V-PROTEIN 4K Blend, 750g - unglaublich lecker & cremig - aus Sonnenblumen, Soja, Hanfsamen & Kürbiskernen - pflanzliches Eiweißp",
+      "category": "drogerie",
+      "price": 13.56,
+      "priceBefore": 19.95,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Xp6THCDGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/18cb64d57c200514?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:38:19+02:00"
+    },
     {
       "id": 314827,
       "name": "SHOXTR Folienrasierer Herren, Rasierer Herren Elektrisch mit LED-Anzeige, IPX7 Nass-Trockenrasierer mit 3 Flexiblen Klingen, USB-C Ladestation für Gesicht und B",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/213qNIQML+L._SL500_.jpg",
       "url": "https://s.pirat.deals/d202f95906d3bc2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:04:34+02:00"
-    },
-    {
-      "id": 26171,
-      "name": "Duschdas Care Duschgel Kokos & Sheabutter 225 ml | Milde Pflegedusche ph-hautneutral",
-      "category": "drogerie",
-      "price": 5.12,
-      "priceBefore": 5.7,
-      "discount": 10,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41p7Aue8KoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc50c9e85493fac3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:04:34+02:00"
     }
