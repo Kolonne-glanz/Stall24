@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T13:14:24.276192+00:00",
+  "updated_at": "2026-12-29T13:16:44.807290+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317044,
+      "name": "LEBKOVL 2000W Leiser Keramik Heizlüfter, Elektrische Heizung mit 70° Oszillation, 3 Betriebsmodi, 12H Timer, Fernbedienung, ECO Energiesparend Elektroheizkörper",
+      "category": "werkzeug",
+      "price": 49.99,
+      "priceBefore": 79.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yBgZTkJqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6816c80c152fc218?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:16:44+02:00"
+    },
+    {
+      "id": 316178,
+      "name": "Wella EIMI Perfect Setting Hitzeschutzspray (150ml) | Volumenspray mit leichtem Halt – pflegendes Föhnspray für einen natürlichen Look mit gesundem Glanz –",
+      "category": "drogerie",
+      "price": 6.45,
+      "priceBefore": 24.6,
+      "discount": 74,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415KEa-XFWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abbade289ee8085a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T14:16:39+02:00"
+    },
     {
       "id": 317042,
       "name": "G-STAR RAW Damen Straight Leg Latzhose, Blau (sun faded cloudburst D24398-D536-G339), S",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7fec1f10a36f5123?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T12:42:04+02:00"
-    },
-    {
-      "id": 316787,
-      "name": "BRAX Damen Style Maine S Summer Lightness Hose",
-      "category": "mode",
-      "price": 22.0,
-      "priceBefore": 99.95,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21LQkSs3fFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3dd35dac849ad51d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:41:44+02:00"
-    },
-    {
-      "id": 191432,
-      "name": "Samsung T9 microSD-Karte, 256 GB, MB-MH256T/WW | Speicherkarte, UHS-I U3, Full HD & 4K UHD, 200/130 MB/s Lesen/Schreiben, Für Drohne, Action-Cam & 360°-Kamera, ",
-      "category": "elektronik",
-      "price": 69.19,
-      "priceBefore": 93.99,
-      "discount": 26,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AR8DoiOKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2f26546ad81ba1a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:41:24+02:00"
     }
   ]
 }
