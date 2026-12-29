@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T06:31:02.615172+00:00",
+  "updated_at": "2026-12-29T06:32:24.778740+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315924,
+      "name": "Bosch Schraubendreher-Set Mixed, 39-teilig | Zubehör Handwerkzeug",
+      "category": "werkzeug",
+      "price": 41.99,
+      "priceBefore": 69.41,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41vX-l4mbKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3f3b87dc2e77859b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T07:32:24+02:00"
+    },
     {
       "id": 315923,
       "name": "TOM TAILOR Damen Jeans 20622022 Alexa Straight, 10282 - Dark Stone Wash Denim, 30W / 34L",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4bcfefe316c4826b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T04:12:14+02:00"
-    },
-    {
-      "id": 315672,
-      "name": "Fotohintergrund Grün 2x3 m, Foto Hintergrund Faltbare, Fotografie Hintergrund Waschbare für Photo, Video, Studio, Fernsehen, Zoom, YouTube",
-      "category": "elektronik",
-      "price": 6.59,
-      "priceBefore": 9.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21zeRvkpLLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db564275566d0041?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T04:06:59+02:00"
     }
   ]
 }
