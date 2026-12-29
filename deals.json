@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:32:25.004535+00:00",
+  "updated_at": "2026-12-29T00:34:25.487421+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 248548,
+      "name": "Revlon Salon One-Step Haartrockner und Volumiser für mittleres bis kurzes Haar (One-Step, 2-in-1-Stylinggerät, IONIC- und CERAMIC-Technologie, mehrere Heizstufe",
+      "category": "drogerie",
+      "price": 51.15,
+      "priceBefore": 69.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pOS4Klu+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f58a462d3537d3c4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:32:49+02:00"
+    },
+    {
+      "id": 294832,
+      "name": "100%Mosel Vlies Tischläufer Eukalyptus Grün (28 cm x 5 m), Sterne Hellgold | Edle Weihnachtsdeko: Sterne im glänzenden Metallic-Folienprint (Champagner); zuschn",
+      "category": "haushalt",
+      "price": 5.49,
+      "priceBefore": 19.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pnr+rfT6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/551122755feb2295?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:32:34+02:00"
+    },
     {
       "id": 297761,
       "name": "Retevis EZTalk 680 DIY Walkie Talkie Kinder, Experimente für Kinder 6+ | Wiederholte Montage, Kinderspielzeug, Spielerisch die Wissenschaft Entdecken, Spielzeug",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/a7d0160ecf5731f8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:51:19+02:00"
-    },
-    {
-      "id": 304570,
-      "name": "501 '90S Cash Out STF",
-      "category": "mode",
-      "price": 45.15,
-      "priceBefore": 83.96,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CJVOg3LOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6b00bd23b3bf1b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:50:59+02:00"
-    },
-    {
-      "id": 315339,
-      "name": "ARA Sneaker Rom Weiss,Beach,Shell Gr. 42",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 119.95,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31pSnvCehtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1b4952529564ca6c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:50:44+02:00"
     }
   ]
 }
