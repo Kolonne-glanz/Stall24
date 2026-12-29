@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:04:25.892106+00:00",
+  "updated_at": "2026-12-29T14:06:25.746418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317162,
+      "name": "Calvin Klein Kinder Unisex Sweatshirt Logo Regular mit Rundhalsausschnitt, Weiß (White 11-0601 TCX), 8 Jahre",
+      "category": "mode",
+      "price": 15.6,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41FBs++EHSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef8c4d61d57a9252?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T15:05:34+02:00"
+    },
     {
       "id": 317161,
       "name": "Cangall Silber Weihnachten Ohrringe Damen, 925 Sterling Silber Weihnachts Ohrstecker, 8mm Süße Schlafen Knorpel Elch Ohrstecker mit Blau Zirkonia, Rose Gold Dam",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9485d8c2452dae83?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T13:29:24+02:00"
-    },
-    {
-      "id": 311451,
-      "name": "Acer MSC100 Micro SD Karte 64GB, UHS-I U3 V30 A1 C10 Speicherkarte, Lesegeschwindigkeit bis zu 100 MB/s, 4K-UHD-Videoaufzeichnung für Dashcam/Überwachungskamera",
-      "category": "elektronik",
-      "price": 13.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31TVETPsGXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8c37469ca682ff3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T13:29:19+02:00"
     }
   ]
 }
