@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T12:44:25.943485+00:00",
+  "updated_at": "2026-12-29T12:46:24.869012+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 305721,
+      "name": "Fiskars X-Series X28 Spaltaxt mit M-Klinge, Länge 71 cm, 1,84 kg | Für Holzscheite mit 20-30 cm Durchmesser, Doppelt gehärtete Stahlklinge/FiberComp-Stiel, Schw",
+      "category": "garten",
+      "price": 61.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41WieZNKrUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d55fc73f3ee383a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:45:04+02:00"
+    },
+    {
+      "id": 316962,
+      "name": "Coleman Skydome 8 Personen Campingzelt XL Blue Nights",
+      "category": "sonstiges",
+      "price": 104.92,
+      "priceBefore": 220.0,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31538ah3O4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5bcb48925e073a2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T13:44:59+02:00"
+    },
     {
       "id": 291695,
       "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c1b3ff7418c4ee7a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T12:24:05+02:00"
-    },
-    {
-      "id": 66376,
-      "name": "HUAWEI Band 11 Pro Smartwatch, GPS, Legierungsgehäuse, Schwarz | 1,62″ AMOLED 2000 Nits, Herzfrequenz- & Schlaftracking, SpO2, Wohlbefinden, Bluetooth, 5 ATM, f",
-      "category": "elektronik",
-      "price": 73.99,
-      "priceBefore": 833.0,
-      "discount": 91,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41s0l0qPtUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f219caccfe68e607?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:23:44+02:00"
-    },
-    {
-      "id": 287210,
-      "name": "Busy Board ab 1 2 jahr Baby Busy Book Montessori Spielzeug für flugreisen | Geschenk Kinder 1 2 3 Jahre Kinderspielzeug Geburtstagsgeschenk für Junge Montessori",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 19.99,
-      "discount": 60,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51rxsyWQEjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e9bb9917db6ae2bb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T12:23:29+02:00"
     }
   ]
 }
