@@ -1,8 +1,36 @@
 {
-  "updated_at": "2026-12-29T00:08:41.157050+00:00",
+  "updated_at": "2026-12-29T00:10:52.630255+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313106,
+      "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
+      "category": "elektronik",
+      "price": 389.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417k6XyVOoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:09:24+02:00"
+    },
+    {
+      "id": 291425,
+      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 89.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T01:08:54+02:00"
+    },
     {
       "id": 315555,
       "name": "LORZOR Geldbörse Herren Echtleder, AirTag Slim Wallet mit TÜV-geprüfter Farbverlauf-Kartenbox, Kartenetui Leder mit Münzfach RFID-Schutz, Portmonee Herren Platz",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/499de16c793f23a7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-28T21:33:14+02:00"
-    },
-    {
-      "id": 186927,
-      "name": "MySims: Cozy Bundle Switch / Switch 2 | Deutsch",
-      "category": "medien",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/512Onb088fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ce0b86f59a80aa4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:33:04+02:00"
-    },
-    {
-      "id": 300406,
-      "name": "Melitta BellaCrema Intenso, Ganze Kaffeebohnen, Stärke 4, 1kg & BellaCrema Speciale, Ganze Kaffeebohnen, Stärke 2, 1kg",
-      "category": "lebensmittel",
-      "price": 28.27,
-      "priceBefore": 42.98,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61OuRI2BlTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2fae5fb42a370341?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-28T21:32:24+02:00"
     }
   ]
 }
