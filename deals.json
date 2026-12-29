@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T11:08:50.627640+00:00",
+  "updated_at": "2026-12-29T11:11:00.202405+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 270397,
+      "name": "Leversic Langarmshirt Damen Gerippt V-Ausschnitt Raglanärmel Oberteil | Basic Elegantes Stretch Oberteil Modisches und Vielseitiges Oberteil für den Alltag Perf",
+      "category": "mode",
+      "price": 5.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/419IEAk9OAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6a4e85eb20cf2ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:09:44+02:00"
+    },
+    {
+      "id": 316673,
+      "name": "Galileo Lab Entdeckungs-Set „Tiere auf unserer Erde - Experimentierkasten & Spielzeug für Kinder ab 8 Jahren von Clementoni 59400",
+      "category": "spielzeug",
+      "price": 16.03,
+      "priceBefore": 39.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/518OggRPyuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96b48c0d4fae9d0d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:09:34+02:00"
+    },
     {
       "id": 208817,
       "name": "Beurer GS 400 white Signature Line Glas-/Personenwaage, mit großer Trittfläche aus super weißem Sicherheitsglas, stylischer Schwarz-Display im XL-Format und Tra",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2d81f2206f7ab341?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:28:34+02:00"
-    },
-    {
-      "id": 233216,
-      "name": "Playshoes Kinder Fleece-Bademantel Morgenmantel, Herzchen, 98/104",
-      "category": "mode",
-      "price": 11.82,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MYIQ9hQJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80ab1a5cc1e94832?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:28:34+02:00"
-    },
-    {
-      "id": 143942,
-      "name": "ültje Mandeln & Erdnüsse, Honig und Salz 200g",
-      "category": "lebensmittel",
-      "price": 2.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51gUMCUlY-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a6f9f4fab1936e9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:27:59+02:00"
     }
   ]
 }
