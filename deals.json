@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T11:18:22.774865+00:00",
+  "updated_at": "2026-12-29T11:21:02.271425+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316702,
+      "name": "VITAMIN B12 hochdosiert - 365 Tabletten mit 500 µg Vit B12 + 200 µg Biofolate® Folsäure - Methylcobalamin, Adenosylcobalamin & Hydroxocobalamin Vitamin B12 - la",
+      "category": "drogerie",
+      "price": 7.96,
+      "priceBefore": 12.95,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41pteN+5AuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7e66d2bb12d2d8e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:20:24+02:00"
+    },
+    {
+      "id": 316701,
+      "name": "Cuptacc Pullover Damen Drop-Schulter Kontrast Locker Tunika Dunkelgrün XL | Rundhalsausschnitt,Loose Fit,Farbblock,Drop Schulter,Langarm,Herbst,Winter,Dünn,Casu",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 24.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31fVmRPAPiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3eb036ad2bae329f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T12:19:39+02:00"
+    },
     {
       "id": 316700,
       "name": "Marvmys Damen Strickpullover V-Ausschnitt Rundhals Rippstrick Pulli | Rundhals, V-Neck U-Boot Garantiert Kratzfrei Ultraweich Formstabile Rippstrick-Bündchen Al",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/29ba090085f33019?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T10:39:59+02:00"
-    },
-    {
-      "id": 608,
-      "name": "BODUM 11889-01S JOYCUP Reisebecher, doppelwandig, 0,25 l, schwarzes Band, Kunststoff, Schwarz",
-      "category": "haushalt",
-      "price": 4.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21z0vfS0hrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fbae7ae89f5fae4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:39:59+02:00"
-    },
-    {
-      "id": 12359,
-      "name": "Anker Smart Ladegerät, Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17, iPad und MacBook, Displayanzeige",
-      "category": "elektronik",
-      "price": 27.98,
-      "priceBefore": 39.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21yu-pFJvrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3750a6798796dd06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T10:39:54+02:00"
     }
   ]
 }
