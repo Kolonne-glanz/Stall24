@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-29T20:18:29.576834+00:00",
+  "updated_at": "2026-12-29T20:20:41.279595+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318018,
+      "name": "Belkin Kfz Ladegerät USB C 75W mit einziehbarem 75cm USB-C Kabel – iPhone Auto Ladegerät, kompatibel mit iPhone 17 und 16 Serie, Galaxy S25, AirPods, Tablet, Ma",
+      "category": "elektronik",
+      "price": 22.99,
+      "priceBefore": 34.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31VM2rs0L7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6eae605f0c641e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:19:44+02:00"
+    },
+    {
+      "id": 300749,
+      "name": "GUESS Shopper Amorette 2 in 1 Tote Bag Beige",
+      "category": "mode",
+      "price": 81.5,
+      "priceBefore": 165.0,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31noWXsP2YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b0a4d7e4a0de688?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T21:18:49+02:00"
+    },
     {
       "id": 306537,
       "name": "Rentier Beleuchtet LED Weihnachtsdeko Innen Weihnachtslichter Tischlampe | Elch Lampe, Leuchtendes Fensterbank Lampe Metall, Weihnachtsbeleuchtung Batteriebetri",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/9e8e091e546c4f70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T19:06:04+02:00"
-    },
-    {
-      "id": 317768,
-      "name": "Regenanzug Kinder Einteiler 134 | Outdoor Regenoverall Matschanzug Winddicht Regenbekleidung Overall Unisex Regenanzug Regen Set Für Kleinkind Rainwear Einteile",
-      "category": "mode",
-      "price": 16.57,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41z2euxQRnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef762a8885309cab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:06:04+02:00"
-    },
-    {
-      "id": 317766,
-      "name": "OLIGHT Oclip Pro Mini EDC Taschenlampe mit Wiederaufladbare(Fortune Snake) | 500lm 120m, Magnetisch, IPX6 wasserdicht, mit LED Rotlicht, Flutlicht und Spotlicht",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 47.95,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nRg6guC-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/756c3db2ca5558a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T19:05:29+02:00"
     }
   ]
 }
