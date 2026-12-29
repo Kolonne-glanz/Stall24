@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:36:42.559435+00:00",
+  "updated_at": "2026-12-29T22:38:32.183609+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 224165,
+      "name": "Xyndyx Höhenverstellbarer Schreibtisch, 80x60 cm, Hochwertige Tischplatte, elektrischer Schreibtisch höhenverstellbar, Computertisch mit Memory Funktion, Weiß",
+      "category": "haushalt",
+      "price": 79.96,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41EVSO1R6uL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc0a91f991959d91?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T23:37:44+02:00"
+    },
     {
       "id": 96048,
       "name": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - [Nintendo Switch 2 - Key Card]",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/596cfc6f685691a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:33:49+02:00"
-    },
-    {
-      "id": 231502,
-      "name": "GRAEF HB501 Stabmixer, Pürierstab, 800 Watt, 4 Edelstahlklingen, Weiß | Bis 13.000 U/min, 5 Stufen, Turbostufe, Anti-Spritz-Funktion, Inkl. Pürierstab, Zerklein",
-      "category": "haushalt",
-      "price": 71.48,
-      "priceBefore": 109.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AwR0sGhaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10983667bcc92939?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:32:24+02:00"
     }
   ]
 }
