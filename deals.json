@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T05:14:38.025994+00:00",
+  "updated_at": "2026-12-29T05:16:25.532988+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 178565,
+      "name": "Kinderkraft XPEDITION2 Kindersitz I-SIZE 40-150cm, 360° drehbar, Grau",
+      "category": "baby",
+      "price": 107.5,
+      "priceBefore": 159.0,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41hv9ZhdRXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30e14c3caa3923a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T06:15:49+02:00"
+    },
     {
       "id": 314147,
       "name": "Uniexcosm Strickkleid Damen Winter Rollkragen Strickpullover Hellgrau M | Weicher Strick Rundhals Lang für Winter Büro Freizeit und gepflegte Alltagslooks",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3a3117032883020c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T00:56:29+02:00"
-    },
-    {
-      "id": 315531,
-      "name": "CIKCar Hutablage Fach passgenau | kompatibel mit Seat Leon (5F) 5-türer/ST/SC 2013-2020",
-      "category": "auto",
-      "price": 27.04,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51icgjKb-BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bbc92b1ce2ec1dc7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T00:56:04+02:00"
     }
   ]
 }
