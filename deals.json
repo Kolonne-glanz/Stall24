@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-29T21:54:53.928736+00:00",
+  "updated_at": "2026-12-29T21:56:29.920542+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311891,
+      "name": "Rosenerde Plantop 45 Liter NEU Blumenerde Rosen-Erde Gärtnerqualität aus Bayern!",
+      "category": "garten",
+      "price": 8.56,
+      "priceBefore": 14.84,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ffo7HVUVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/523002d72e704d41?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-29T22:56:29+02:00"
+    },
     {
       "id": 311339,
       "name": "INDIA GATE Premium Basmati Reis – Feiner, aromatischer Langkornreis aus Indien, feines Langkorn (1 x 5 kg)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/19afb86a6768fab9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T20:10:59+02:00"
-    },
-    {
-      "id": 174657,
-      "name": "BETA NOBLE Ölsprüher zum Kochen, Öl Sprühflasche, Ölspray zum Kochen",
-      "category": "haushalt",
-      "price": 8.92,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414z8QE49aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/118a8dcbed0611ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T20:10:54+02:00"
     }
   ]
 }
