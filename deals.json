@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T02:30:57.554213+00:00",
+  "updated_at": "2026-12-30T02:32:25.624126+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318406,
+      "name": "De'Longhi - Badezimmer-Heizlüfter bis 20m² (60m³), 2000W | Elektroheizung, 2 Leistungsstufen, Silence-Funktion, Tropfschutz IP21, Sommerbelüftung, Kabelaufwickl",
+      "category": "haushalt",
+      "price": 62.0,
+      "priceBefore": 78.09,
+      "discount": 21,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qqKQ+zmiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1e5b3006209139a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:31:34+02:00"
+    },
+    {
+      "id": 117923,
+      "name": "Welldora Komfort Bettdecke 155x220 Ganzjahres | Federn & Daunen extraweich | Bauschige Daunendecke für kuschelige Nächte | 100% Federn & Daunen | Oeko-Tex, RDS ",
+      "category": "haushalt",
+      "price": 84.99,
+      "priceBefore": 99.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41OzQASid8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/98726932b20de0b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:31:09+02:00"
+    },
     {
       "id": 318404,
       "name": "De'Longhi HX65L22 Konvektor, mobiler Heizkörper, schwarzgrau, für bis zu 65m³",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:04:40+02:00"
-    },
-    {
-      "id": 78636,
-      "name": "Vegavero Glycin Pulver 1000g mit Messlöffel, 100% reine Aminosäure Glycine, 333 Portionen à 3g, natürlich süß, leicht löslich, ohne unnötige Zusätze, vegan, Her",
-      "category": "drogerie",
-      "price": 12.38,
-      "priceBefore": 21.9,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41r3ydGpXYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f026229b2eb0da25?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:04:34+02:00"
-    },
-    {
-      "id": 172129,
-      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
-      "category": "lebensmittel",
-      "price": 29.73,
-      "priceBefore": 47.84,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:01:39+02:00"
     }
   ]
 }
