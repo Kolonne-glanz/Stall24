@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:50:49.350477+00:00",
+  "updated_at": "2026-12-30T05:52:25.198064+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318548,
+      "name": "adidas Herren Court Team Bounce 2.0 Shoes, FTWR White/Solar Purple/Solar Lemon, 40 EU",
+      "category": "mode",
+      "price": 62.95,
+      "priceBefore": 90.0,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/317OJf7UZqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1918eb1689bf575?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:51:04+02:00"
+    },
     {
       "id": 307492,
       "name": "SANDISK Optimus GX 7100 NVMe SSD 2 TB (bis zu 7.250/6.900 MB/s sequentielles Lesen/Schreiben, PCIe 4.0, M.2 2280, BiCS TLC 3D CBA NAND, SANDISK Dashboard)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0100d31279faa1a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T01:12:59+02:00"
-    },
-    {
-      "id": 318295,
-      "name": "Instant Heißluftfritteuse Ofen 13L mit XXL Fassungsvermögen, 9 Programmen und Drehspieß - Frittieren, Grillen, Braten, Rösten, Backen, Toasten, Aufwärmen, Dehyd",
-      "category": "haushalt",
-      "price": 85.0,
-      "priceBefore": 149.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41hgZfmsqnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a4910a4ef3cd24e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:12:34+02:00"
     }
   ]
 }
