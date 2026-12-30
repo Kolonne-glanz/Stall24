@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:40:41.418670+00:00",
+  "updated_at": "2026-12-30T04:42:26.122323+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318481,
+      "name": "Rieker Y6280-25",
+      "category": "mode",
+      "price": 65.37,
+      "priceBefore": 79.95,
+      "discount": 18,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ThspZtDbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/891e8d684438dc9f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:41:24+02:00"
+    },
     {
       "id": 318235,
       "name": "Hisense RS5P528STIC Side-by-Side mit Eis-, Crushed-und Wasserspender/ 528L/ Wassertank/ConnectLife/SuperCool/Big Box/Flat Duct/XXL Türfach/BxHxT: 91,1×178,6×61,",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/cedcb8e9a5360c3f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:09:55+02:00"
-    },
-    {
-      "id": 314986,
-      "name": "PHILIPS LED Classic E27 Lampen, 6er-Pack, 60W, Warmweiß, Energiesparend, Neue Generation",
-      "category": "haushalt",
-      "price": 13.9,
-      "priceBefore": 20.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rWprWs7NL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52c5df8fd603de58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:08:25+02:00"
     }
   ]
 }
