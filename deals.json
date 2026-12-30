@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T02:48:43.258479+00:00",
+  "updated_at": "2026-12-30T02:50:41.502736+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 220798,
+      "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
+      "category": "haushalt",
+      "price": 399.98,
+      "priceBefore": 689.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80c8965483fed152?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:49:49+02:00"
+    },
     {
       "id": 318407,
       "name": "NIKE Herren Black/White-Anthracite Herren Flex Train Workout Shoes 38.5",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8ff18e3a416b5401?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:06:09+02:00"
-    },
-    {
-      "id": 318156,
-      "name": "ARA Damen Slipper Lissabon Weiss Gr. 42",
-      "category": "mode",
-      "price": 53.0,
-      "priceBefore": 129.95,
-      "discount": 59,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21FpWOOdIwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c4fcdcfc13c68ab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:05:24+02:00"
     }
   ]
 }
