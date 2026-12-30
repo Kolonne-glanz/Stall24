@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:26:23.629334+00:00",
+  "updated_at": "2026-12-30T00:28:25.234629+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 15266,
+      "name": "SHARP 40HE3745E QLED Fernseher 40 Zoll Smart TV Full HD Auflösung und HDR | Powered by TiVo | Dolby Audio | 3X HDMI | 2X USB | Frameless Design | Triple-Tuner D",
+      "category": "elektronik",
+      "price": 176.15,
+      "priceBefore": 228.99,
+      "discount": 23,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41LskBMgYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a97c113852a4e678?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:26:49+02:00"
+    },
     {
       "id": 292566,
       "name": "Toshiba 32LV3F63DAZ Fernseher 32 Zoll VIDAA Smart TV mit Full HD Auflösung | HDR | 2X HDMI | 1x USB | Bluetooth | Sprachsteuerung | DTS Virtual X | Triple-Tuner",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/67e749163353432a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:34:19+02:00"
-    },
-    {
-      "id": 274153,
-      "name": "camel active Damen Leichte Steppjacke mit Kapuze | Winddichte und wasserabweisende Übergangsjacke mit 2-Wege-Reißverschluss und abnehmbarer Kapuze",
-      "category": "mode",
-      "price": 120.87,
-      "priceBefore": 189.95,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41iS4bzy7WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/791f8874918b3c58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:33:59+02:00"
     }
   ]
 }
