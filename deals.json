@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:34:26.651330+00:00",
+  "updated_at": "2026-12-30T22:36:29.318995+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320691,
+      "name": "OCSOSO Wasserdicht Hundemantel Regenmantel Hund Verstellbare Outdoor Hundejacke für Große Mittelt Hunde Regenmantel mit Klickverschluss Winddichtes Warm Hundeou",
+      "category": "sonstiges",
+      "price": 9.99,
+      "priceBefore": 36.37,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41lJAHlQ3GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13a7769e9c7d7ff1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:36:29+02:00"
+    },
+    {
+      "id": 235304,
+      "name": "LÄSSIG 7-teiliges Schulranzen Set Kinder/School Set Boxy Unique olive",
+      "category": "mode",
+      "price": 161.97,
+      "priceBefore": 269.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ycMMFyxjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3d1bfc2a24ac530?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:35:24+02:00"
+    },
     {
       "id": 320689,
       "name": "CUPENDA Wikinger Kompass Kette 925 Sterlingsilber Vegvisir Wikinger Kompass Anhänger Halskette Nordische Schmuck für Herren Damen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1ca31afa9934928f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:46:59+02:00"
-    },
-    {
-      "id": 320439,
-      "name": "Cecotec Luftglätter AirLisse 2in1 ForceDry Duo Black, 112.000 U/min | 3 Modi zum Trocknen und Glätten, doppelte Heizplatte, Plasmafunktion, 13 m/s Luftstrom, 4 ",
-      "category": "drogerie",
-      "price": 65.99,
-      "priceBefore": 119.0,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/411nPkjfzXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/21068818aeb2a1e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:45:59+02:00"
-    },
-    {
-      "id": 320440,
-      "name": "Cecotec Espressomaschine Cafelizzia Pecan, 1100 W, 1,25 L Wassertank | 20-bar-Pumpe, schwenkbare Dampfdüse für Milchschaum und Heißwasser, Doppelauslauf für 2 T",
-      "category": "haushalt",
-      "price": 56.0,
-      "priceBefore": 88.09,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31mGCxtTFgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68851bedff5eeae8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:45:59+02:00"
     }
   ]
 }
