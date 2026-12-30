@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T18:02:31.098959+00:00",
+  "updated_at": "2026-12-30T18:04:24.882893+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 234138,
+      "name": "STANLEY Multi-Schraubendreher, 34-tlg. Set, STHT0-70885 | Komfortgriff, magnetischer Bithalter, inklusive Aufbewahrungskoffer, Kompaktes Design",
+      "category": "werkzeug",
+      "price": 7.86,
+      "priceBefore": 12.26,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nqx0FnovL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4a87964ff0876f89?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:03:04+02:00"
+    },
+    {
+      "id": 320257,
+      "name": "TATAY Badezimmerregal Quick Fix mit Schrauben Innen- & Außenbereiche | Badezimmerregal Bad | Belastbar bis 30 kg | Schrauben enthalten | Innen- & Außenbereiche ",
+      "category": "haushalt",
+      "price": 29.91,
+      "priceBefore": 43.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31M77E6v8rS._SL500_.jpg",
+      "url": "https://s.pirat.deals/c449fb19e55f0922?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:02:39+02:00"
+    },
     {
       "id": 246873,
       "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/882f88d91b4685d6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:12:14+02:00"
-    },
-    {
-      "id": 320006,
-      "name": "ONLY Damen Onlmarianne Faux Leather Mix Dress OTW, Rosin, L",
-      "category": "mode",
-      "price": 7.62,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31aWs7AT+WL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c75c533567dfeca2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:11:59+02:00"
-    },
-    {
-      "id": 319856,
-      "name": "Remaldety Akku-Stabstaubsauger, 55 kPa & 60 Minuten Akkulaufzeit, Akku-Staubsauger mit 1,6-Liter-Staubbehälter, Anti-Verwicklungssystem, wiederaufladbarer Staub",
-      "category": "haushalt",
-      "price": 99.99,
-      "priceBefore": 299.99,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417vixEU1JL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69442442cdb21dc3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:11:24+02:00"
     }
   ]
 }
