@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T14:06:26.997508+00:00",
+  "updated_at": "2026-12-30T14:08:26.726720+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 263907,
+      "name": "8m Verstellbarer Beistellbettgurt,Seitenbettgurt,Weiß,Sicher und Stabil | Gurt für Babybett – Befestigung für Babybeistellbett zum Andocken an Erwachsenenbett &",
+      "category": "haushalt",
+      "price": 5.98,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ZWRfWIv4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/982dc13a1a1e8bd8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:08:19+02:00"
+    },
+    {
+      "id": 319560,
+      "name": "KIKO Milano Twist 'N Twinkle Holiday Mini Glance Eyes Gift Set Augen-Geschenkset:Mascara mit Maxi-Volumeneffekt, Lidschatten-Stift und Kajalstift",
+      "category": "drogerie",
+      "price": 10.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31BVQ+OWg-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c3f918b1152e3ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:06:59+02:00"
+    },
     {
       "id": 319710,
       "name": "Somersby Blackberry Cider, Dose Einweg (24 x 0.33 L)",
@@ -2554,23 +2588,6 @@
       "updated": "2026-12-30T13:54:04+02:00"
     },
     {
-      "id": 319560,
-      "name": "KIKO Milano Twist 'N Twinkle Holiday Mini Glance Eyes Gift Set Augen-Geschenkset:Mascara mit Maxi-Volumeneffekt, Lidschatten-Stift und Kajalstift",
-      "category": "drogerie",
-      "price": 10.0,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31BVQ+OWg-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c3f918b1152e3ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:53:19+02:00"
-    },
-    {
       "id": 319559,
       "name": "Milky Way - Trinkschokolade (Dolce Gusto Compatible) - 5x 8 Kapseln",
       "category": "lebensmittel",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/419HFtzoY7L._SL500_.jpg",
       "url": "https://s.pirat.deals/2b0289989a95ea72?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:12:04+02:00"
-    },
-    {
-      "id": 91107,
-      "name": "MUTSAY Tablet 10 Zoll Android 16 Tablets PC mit Schutzhülle Tastatur Maus Stift Kopfhörer Netzteil Kabel 24 GB RAM 64 GB ROM IPS 1280x800 Dual-Kamera 5 MP+8 MP ",
-      "category": "elektronik",
-      "price": 85.48,
-      "priceBefore": 129.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41UaoNjsahL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f854798ad9d773ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:12:04+02:00"
     }
