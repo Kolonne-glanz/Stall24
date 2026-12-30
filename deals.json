@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T07:41:02.953277+00:00",
+  "updated_at": "2026-12-30T07:42:26.084213+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318759,
+      "name": "Gabor Ophelio Damen Umhängetasche Crossbody Bag Mittelgroß Beige",
+      "category": "mode",
+      "price": 16.71,
+      "priceBefore": 69.99,
+      "discount": 76,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/419DMJ1KghL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80e7e9e8ff76b4e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:42:14+02:00"
+    },
+    {
+      "id": 318758,
+      "name": "Pepe Jeans Herren Tapered Jeans Stanley Jeans, Weiß (Denim-1CA), 38W / 34L",
+      "category": "mode",
+      "price": 41.9,
+      "priceBefore": 79.0,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21xCEAa8gML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bc414ed9624ee86?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:41:04+02:00"
+    },
     {
       "id": 318757,
       "name": "THE NORTH FACE Jungen Reversible Perrito Hooded Jacke, Stone Slab, 14/16 Jahre",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/98bd75ce0d1d8e71?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T06:11:09+02:00"
-    },
-    {
-      "id": 104399,
-      "name": "Super Mario Galaxy + Super Mario Galaxy 2 - [Nintendo Switch]",
-      "category": "medien",
-      "price": 47.98,
-      "priceBefore": 69.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51cHtldhK4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5eb89a7358d6975d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T06:09:49+02:00"
-    },
-    {
-      "id": 10236,
-      "name": "FALARY Sneaker Socken Herren Damen Kurz Baumwolle Schwarz-39-42 | 12 Paar Kurze Socken Sportsocken Halbsocken Socks Unisex",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 49.99,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41jOPBhCNIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2f387c8d2e177ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T06:09:14+02:00"
     }
   ]
 }
