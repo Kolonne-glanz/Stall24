@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T15:08:29.223922+00:00",
+  "updated_at": "2026-12-30T15:10:39.499357+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 106458,
+      "name": "Clementoni Galileo Lab – Meine ersten Experimente | Spannende Experimente mit Farben, Gewichten und Maßen für kleine Forscher ab 5 Jahren. Spielerisch entdecken",
+      "category": "spielzeug",
+      "price": 13.67,
+      "priceBefore": 22.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51e+JgICSlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/64cccddad23e5fda?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:09:54+02:00"
+    },
+    {
+      "id": 319852,
+      "name": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 52-B1000s, Blau | Kabelloser Elektrorasierer, Trimmer mit 50 Min. Akku, Wasserdicht, Made in Germany",
+      "category": "drogerie",
+      "price": 63.31,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41gtCvyvo6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55096202ed7387a8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:08:39+02:00"
+    },
     {
       "id": 57633,
       "name": "Russell Hobbs Reiskocher 0,4L Mini mit Dampfgarer-Einsatz, 27020-56 | Geeignet für Reis, Quinoa und Couscous, mit Warmhaltefunktion, antihaftbeschichtetem Garto",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c376426e8d5806d2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T14:11:24+02:00"
-    },
-    {
-      "id": 295249,
-      "name": "TOSY Flying Ring – 36 RGB-LEDs, superhell, Weihnachts- & Geburtstagsgeschenk für Kinder & Teenager, Auto-Licht, sicher & weich, wasserdicht, leichtes Pool- & St",
-      "category": "spielzeug",
-      "price": 9.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ccf2757db59dbfbe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:11:19+02:00"
-    },
-    {
-      "id": 319601,
-      "name": "Tommy Jeans Damen Jeans Hose Lucy Slim Mid Rise, Blau (Denim Light), 29W/28L",
-      "category": "mode",
-      "price": 40.0,
-      "priceBefore": 52.36,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31EVt43hlNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/77ecce9fc2cd2a71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:11:14+02:00"
     }
   ]
 }
