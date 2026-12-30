@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:08:23.769630+00:00",
+  "updated_at": "2026-12-30T00:10:40.401737+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308303,
+      "name": "Calvin Klein Herren Jeans Hose Stone Varnish Slim Fit, Blau (Stone Varnish), 30W/32L",
+      "category": "mode",
+      "price": 44.41,
+      "priceBefore": 59.99,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41w2o7KDP3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b5b6d5feac9880e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:10:14+02:00"
+    },
+    {
+      "id": 318286,
+      "name": "Tommy Hilfiger Damen Jeans Hose Luna Mid Rise Flare Stay Black Flared Fit, Schwarz (Stay Black), 30W/30L",
+      "category": "mode",
+      "price": 62.0,
+      "priceBefore": 129.9,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31or+UnNDQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/faf337169f10247c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:09:39+02:00"
+    },
     {
       "id": 302523,
       "name": "Dr. Oetker Springform Ø 26 cm Back-Liebe Emaille – Runde Backform mit schnitt- & kratzfestem Emaille-Boden – 26er Kuchenbackform mit extra hohem Rand in Dunkelb",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3532349e53f9cbd0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:30:44+02:00"
-    },
-    {
-      "id": 310472,
-      "name": "ROBUD Kinderküche aus Holz mit Kaffeemaschine, Eiswürfelmaschine, Grill, Geschirr und Spielzeugessen - Geeignet für Kinder ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 98.97,
-      "priceBefore": 159.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51FeTh8dBDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f64f63a6499f83cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:30:44+02:00"
-    },
-    {
-      "id": 318036,
-      "name": "Phomemo Touchscreen Versandetiketten Drucker, PM64D Label Printer, Weiß | Bluetooth Etikettendrucker DHL, Labeldrucker 4x6, Thermodrucker für Barcode, Kompatibe",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 119.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41it-LNmRML._SL500_.jpg",
-      "url": "https://s.pirat.deals/b390579d26aac5ff?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:30:09+02:00"
     }
   ]
 }
