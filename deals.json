@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T03:42:29.181356+00:00",
+  "updated_at": "2026-12-30T03:44:25.200230+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293069,
+      "name": "Meross Thermostat Heizung Smart, mit Batterien 2-Draht, Matter Over Thread | Kesselthermostat, Home Assistant/Alexa/Homekit, Temperatur/Luftfeuchtigkeit, Hochpr",
+      "category": "elektronik",
+      "price": 79.99,
+      "priceBefore": 106.99,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ApjDbmegL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22bfdb83f619db58?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:42:54+02:00"
+    },
+    {
+      "id": 318450,
+      "name": "GROHE Start Cube, Glas mit Halter fürs Bad, klebbar, ohne Bohren | Zahnputzbecher-Halter zum Kleben oder Bohren, inkl. Schrauben & Dübel, ohne Kleber, verdeckte",
+      "category": "werkzeug",
+      "price": 35.95,
+      "priceBefore": 54.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31bc3j6DzVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa6caa30a86e0598?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:42:34+02:00"
+    },
     {
       "id": 296158,
       "name": "Emporio Armani Herren-Chronograph, Edelstahluhr, 43 mm Gehäusegröße",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/842cfc97057790e2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:41:29+02:00"
-    },
-    {
-      "id": 263409,
-      "name": "Severin Filter-Kaffeemaschine, Thermokanne, Mahlwerk, bis zu 8 Tassen, 1L | Jeweils 3 Aromastärken & Mahlgrade, abnehmbarer Wassertank, LED-Display, intensives ",
-      "category": "haushalt",
-      "price": 139.99,
-      "priceBefore": 154.99,
-      "discount": 10,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31PD6WjjhgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d2c8f30305c1e1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:41:14+02:00"
-    },
-    {
-      "id": 255811,
-      "name": "Tommy Hilfiger Damen Gürtel New Danny Belt Ledergürtel, Schwarz (Masters Black), 100 cm",
-      "category": "mode",
-      "price": 27.1,
-      "priceBefore": 49.9,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41E2Kb0HrqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef4f8b241ff62830?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:39:59+02:00"
     }
   ]
 }
