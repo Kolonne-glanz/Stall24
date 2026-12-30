@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T02:16:26.401454+00:00",
+  "updated_at": "2026-12-30T02:18:24.283577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318383,
+      "name": "CITÉTOILE Hundepullover Strickjacke Rollkragen Ärmellos Grün XL | Weiches Fleece, Atmungsaktiv, Bequem, Ideal für kleine & mittelgroße Hunde, Warme Welpenkleidu",
+      "category": "sonstiges",
+      "price": 15.99,
+      "priceBefore": 31.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41560ZxDh+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6874eb91f418cb63?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:17:34+02:00"
+    },
     {
       "id": 318382,
       "name": "KOTÁNYI BIO Koriander gemahlen, Koriander aus ökologischem Anbau - Dose 400 ccm",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d8c169648848e7b0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:39:54+02:00"
-    },
-    {
-      "id": 318131,
-      "name": "Veganes Proteinpulver VANILLE - V-PROTEIN 4K Blend, 750g - unglaublich lecker & cremig - aus Sonnenblumen, Soja, Hanfsamen & Kürbiskernen - pflanzliches Eiweißp",
-      "category": "drogerie",
-      "price": 13.56,
-      "priceBefore": 19.95,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Xp6THCDGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18cb64d57c200514?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:38:19+02:00"
     }
   ]
 }
