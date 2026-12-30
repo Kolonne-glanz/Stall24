@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T03:56:38.749989+00:00",
+  "updated_at": "2026-12-30T03:58:32.984025+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318461,
+      "name": "Olay Super Cream Nachfüllbare Gesichtsfeuchtigkeitspflege 50ml | mit LSF30 UV-Schutz, 5 Hautvorteile, Ultraleichte Hydration",
+      "category": "drogerie",
+      "price": 19.0,
+      "priceBefore": 27.57,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41RZgQdPsGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a39181da1c74df3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:57:44+02:00"
+    },
+    {
+      "id": 318460,
+      "name": "Olay Te Crema Dia Sin Perfume 50Ml",
+      "category": "drogerie",
+      "price": 17.0,
+      "priceBefore": 26.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31he9E6ozyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e0d841ea1640071?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:57:09+02:00"
+    },
     {
       "id": 318459,
       "name": "ASUS *Upgrade Bundle Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 Gaming Grafikkarte TUF Gaming 1000W Gold Netzteil",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/725ad6a60d771689?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:53:24+02:00"
-    },
-    {
-      "id": 265418,
-      "name": "Ragman Herren Doppelpack - 2 T-Shirts mit Rundhals, Weiß, M",
-      "category": "mode",
-      "price": 31.03,
-      "priceBefore": 35.95,
-      "discount": 14,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/11lOUZgiKdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cc51727b100c7ef6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:51:24+02:00"
-    },
-    {
-      "id": 244707,
-      "name": "Hurtle Kleinkind Laufrad ab 18 Monaten, Lauflernrad mit LED-Lenker | 4 Räder, Balance Bike, Erstes Fahrrad, Stabiles Kleinkindlaufrad, Geschenk für Jungen und M",
-      "category": "spielzeug",
-      "price": 29.29,
-      "priceBefore": 54.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41kX7kmyJlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8114df2be43654ed?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:51:14+02:00"
     }
   ]
 }
