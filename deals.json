@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T20:14:24.933645+00:00",
+  "updated_at": "2026-12-30T20:16:27.622035+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316598,
+      "name": "ZITY Kinder Fleecejacke Leichte Kapuzenjacke Unisex Jungen Mädchen Warme Jacke für 6-15 Jahre Winter Herbst Frühling Jacke für Freizeit Outdoor,Marineblau",
+      "category": "mode",
+      "price": 21.99,
+      "priceBefore": 39.98,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DBnQ8sDOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06092d5aa448bc6d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:14:29+02:00"
+    },
     {
       "id": 320490,
       "name": "Marvel Spidey und Seine Super-Freunde Miles „Spin“ Morales Techno-Racer Spielzeug mit Action-Figur (7,6 cm) und Accessoire, Superhelden-Spielzeug für Kinder ab ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/abbff47516440f50?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:53:24+02:00"
-    },
-    {
-      "id": 320240,
-      "name": "MAMA - Instant Reis Curry Garnelen - Multipack (10 X 80 GR)",
-      "category": "lebensmittel",
-      "price": 17.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bCgWUcKbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4559d5945210cfc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:51:49+02:00"
     }
   ]
 }
