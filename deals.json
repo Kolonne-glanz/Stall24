@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:36:25.881589+00:00",
+  "updated_at": "2026-12-30T21:38:23.171776+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 278283,
+      "name": "DERAYEE 6 Blätter gucken Santa & Rudolph Fenster haftet Schneeflocken statische Aufkleber für Weihnachten Fenster anzuzeigen",
+      "category": "haushalt",
+      "price": 4.98,
+      "priceBefore": 7.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/515Rm4KZObL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea6881e942797a5c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:36:54+02:00"
+    },
     {
       "id": 163288,
       "name": "ROMMELSBACHER Kleinbackofen BG 1055/E, 18 Liter, Edelstahl | 7 Heizarten inkl. Umluft, Temperaturen von 80-230 °C, Doppelverglasung, Innenbeleuchtung, Zeitschal",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d90a9587b01b7269?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:03:04+02:00"
-    },
-    {
-      "id": 320365,
-      "name": "Cecotec Deckenventilator EnergySilence Aero 5600 Classic Iron&Black, 132 cm | LED-Licht 20 W, Fernbedienung, Timer bis 8 Std., 6 Stufen, 40 W DC-Motor, 3 Rotorb",
-      "category": "haushalt",
-      "price": 84.99,
-      "priceBefore": 161.89,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21mA9PLfXJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d00cbcb0ca387546?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:02:44+02:00"
     }
   ]
 }
