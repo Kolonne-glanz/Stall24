@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:04:24.210180+00:00",
+  "updated_at": "2026-12-30T17:06:26.393101+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285315,
+      "name": "LIQUI MOLY Top Tec 4310 0W-30 | 1 L | Motoröl | Art.-Nr.: 3735 | 3735/2361, Top Tec 4310 0W-30",
+      "category": "auto",
+      "price": 18.15,
+      "priceBefore": 27.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/419u3PZn4ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/50869778c6e774b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:06:14+02:00"
+    },
+    {
+      "id": 320157,
+      "name": "G-STAR RAW Damen 3301 High Skinny Jeans",
+      "category": "mode",
+      "price": 27.49,
+      "priceBefore": 54.98,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/313Gt7LpfwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe182db9268e9ff9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:05:19+02:00"
+    },
     {
       "id": 320156,
       "name": "DEHORU 3 Pack Poloshirt Herren Kurzarm Golf T-Shirts(BKBKBK L) | Schnelltrocknend Atmungsaktives Leicht Sport Polohemd für Golf, Tennis, Work and Casual Wear",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3a3b110cc73de3c1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:38:19+02:00"
-    },
-    {
-      "id": 319907,
-      "name": "roba Essbrett aus Holz - Erweiterung & Zubehör für Hochstuhl Sit Up Flex - Kompatibel mit Gurtsystem und Hochstuhlauflagen - Ab 6 Monaten - Anthrazit",
-      "category": "baby",
-      "price": 23.99,
-      "priceBefore": 39.9,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315y0ORIU7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5950b261b6d25c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:38:04+02:00"
-    },
-    {
-      "id": 109669,
-      "name": "roba Tafel, Standtafel drehbar mit Schreibtafel liniert, Maltafel magnetisch, Uhr, ABC, Holz, natur",
-      "category": "baby",
-      "price": 44.0,
-      "priceBefore": 74.9,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41d3PznNQEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3590d92ca7edef08?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:37:44+02:00"
     }
   ]
 }
