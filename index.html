@@ -1082,7 +1082,8 @@
     const BOOKMARKS_KEY = STORAGE_PREFIX + "bookmarks";
     const AFFILIATE_TAG = "stall24-21";
     const UPDATE_MANIFEST_URL = "version.json";
-    const RELEASES_FALLBACK_URL = "https://github.com/kolonne-glanz/Stall24/releases/latest";
+    const RELEASES_FALLBACK_URL = "https://github.com/Kolonne-glanz/Stall24/releases/latest";
+    const APK_LATEST_DOWNLOAD_URL = "https://github.com/Kolonne-glanz/Stall24/releases/latest/download/STALL24-Rabattfinder.apk";
     const DEALS_DEPARTMENT_IDS = { computers: "340844031" };
     const AUTO_REFRESH_MS = 10 * 1000;
     const DEALS_PAGE_SIZE = 20;
@@ -1199,7 +1200,7 @@
 
     async function shareStall24App() {
       const shareText = "Schau dir mal den STALL24 Rabattfinder an – starke Deals & Live-Alarme direkt aufs Handy:";
-      const shareUrl = RELEASES_FALLBACK_URL;
+      const shareUrl = APK_LATEST_DOWNLOAD_URL;
       const title = "STALL24 Rabattfinder";
 
       if (window.AndroidShare && typeof window.AndroidShare.share === "function") {
