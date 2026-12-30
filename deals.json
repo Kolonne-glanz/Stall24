@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:06:26.345637+00:00",
+  "updated_at": "2026-12-30T05:08:26.256346+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318503,
+      "name": "Yizemay Auto Heizung, Tragbarer 12V 200W Autoheizung Defroster Heizlüfter | Standheizung Auto mit Akku Defroster & Heizlüfter Auto für Zigarettenanzünder Heizlü",
+      "category": "auto",
+      "price": 7.99,
+      "priceBefore": 15.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51By7C0rFgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c3d90913ef85dc3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:06:59+02:00"
+    },
     {
       "id": 318502,
       "name": "SOFPLATE Boho Western Armband Aus Türkisfarbenem Leder Für Damen Mehrlagiges Lederarmband Aus Rindsleder Mit Synthetischen Türkisperlen Rustikaler Landhausstil ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0e180e3ea57bf0e3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:34:44+02:00"
-    },
-    {
-      "id": 212607,
-      "name": "Beurer KS 19 Pure White digitale Küchenwaage, Tragkraft bis zu 5 kg (1-g-genaue Einteilung), Haushaltswaage mit Sensor-Touch, Lebensmittelwaage inkl. Batterien,",
-      "category": "drogerie",
-      "price": 16.99,
-      "priceBefore": 25.49,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ut7i9NA2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/adb3361d273415ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:33:09+02:00"
     }
   ]
 }
