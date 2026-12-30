@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T18:22:24.846364+00:00",
+  "updated_at": "2026-12-30T18:24:28.310847+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 196783,
+      "name": "GSW Fleischwolf Größe Nr. 8 – hochwertiger Fleischwolf mit Edelstahl-Messer und -lochscheibe, ideal für Fleisch und Gemüse, inkl. Gebäckvorsatz und Stößel – Alu",
+      "category": "haushalt",
+      "price": 16.17,
+      "priceBefore": 24.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41N03qYRRgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf1af5ef2282c75c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:23:59+02:00"
+    },
+    {
+      "id": 294791,
+      "name": "LIEBESKIND Damenuhr",
+      "category": "mode",
+      "price": 39.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41QOP-jZBQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38939512e610389d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:23:19+02:00"
+    },
     {
       "id": 320288,
       "name": "Paulaner Spezi Erfrischungsgetränk mit Cola und Orange EINWEG (12x0,33l)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f6e5d362354a2699?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:21:29+02:00"
-    },
-    {
-      "id": 162723,
-      "name": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffeemaschinen, 500ml Flasche, DLSC500",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 14.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41pP7XwFQGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9dfc8b8e3e00f6b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:20:24+02:00"
-    },
-    {
-      "id": 317179,
-      "name": "Terra Canis Sensitive Rind mit Zucchini, Kürbis und Oregano, 6er Pack (6 x 800 g)",
-      "category": "sonstiges",
-      "price": 13.29,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SBOW54mUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aaae52ad48a73594?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:19:59+02:00"
     }
   ]
 }
