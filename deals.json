@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T18:24:28.310847+00:00",
+  "updated_at": "2026-12-30T18:26:27.024800+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320292,
+      "name": "Skechers Damen UNO Metallic Love Trainers, Black and Multi Metallic Heart Print Durabuck, 40 EU",
+      "category": "mode",
+      "price": 66.05,
+      "priceBefore": 109.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51zI8qkNIoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba7b3a8d30050cb8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:25:44+02:00"
+    },
+    {
+      "id": 187110,
+      "name": "Beurer HD 150 XXL Nordic Heizdecke, elektrische Wärmedecke mit Abschaltautomatik, 200 x 150 cm, 6 Temperaturstufen, maschinenwaschbar, Kuscheldecke in Felloptik",
+      "category": "drogerie",
+      "price": 74.99,
+      "priceBefore": 129.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/511rBkOxFxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa6c3e61c0aacac4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:25:34+02:00"
+    },
     {
       "id": 196783,
       "name": "GSW Fleischwolf Größe Nr. 8 – hochwertiger Fleischwolf mit Edelstahl-Messer und -lochscheibe, ideal für Fleisch und Gemüse, inkl. Gebäckvorsatz und Stößel – Alu",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7f7a271222350143?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:21:59+02:00"
-    },
-    {
-      "id": 300833,
-      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
-      "category": "elektronik",
-      "price": 7.93,
-      "priceBefore": 13.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/900ea98ea1e31cb0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:21:54+02:00"
-    },
-    {
-      "id": 141496,
-      "name": "Bluetooth Kopfhörer, Kopfhörer Kabellos Bluetooth 5.4, In Ear Kopfhörer mit ENC Noise Cancelling Mic, Kabellose Kopfhörer 50 Std Spielzeit Tiefer Bass mit LED-A",
-      "category": "elektronik",
-      "price": 22.98,
-      "priceBefore": 29.99,
-      "discount": 23,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-JKNNlnOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6e5d362354a2699?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:21:29+02:00"
     }
   ]
 }
