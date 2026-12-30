@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T15:28:36.528858+00:00",
+  "updated_at": "2026-12-30T15:30:53.570670+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319885,
+      "name": "PANTASY Bayerisches Wirtshaus Bauset für Erwachsene mit USB-C-Licht | 3-stöckiges Fachwerk-Modell mit 11 warmweißen Lichtpunkten, USB-C-Anschluss, aufklappbaren",
+      "category": "spielzeug",
+      "price": 127.15,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Po3-hX4qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c8a00b76e71e9fc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:30:49+02:00"
+    },
+    {
+      "id": 10189,
+      "name": "Lenovo Idea Tab Plus | Tablet | AI | 12,1\" | 8GB | 128GB | Android | Rose | 12,1 Zoll 2,5K LCD Display | Touch | MediaTek 6400 | 8GB RAM | 128GB Speicher | Andr",
+      "category": "elektronik",
+      "price": 231.95,
+      "priceBefore": 309.0,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41S2Lh+EdOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a46a7a61b50a44a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:30:09+02:00"
+    },
     {
       "id": 312849,
       "name": "Gardena 2-Wege-Verteiler: Anschlussmöglichkeit für 2 Geräte an den Wasserhahn, passend zu Gardena Bewässerungscomputern & -uhren, Wasserdurchfluss regulier- und",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0d6d3d167905ed30?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T14:28:19+02:00"
-    },
-    {
-      "id": 286202,
-      "name": "Hasbro Beyblade X Victory Grip rechtsdrehendes Starter-Set",
-      "category": "spielzeug",
-      "price": 18.49,
-      "priceBefore": 29.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318hdeU-MZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dcfcc0f557cf90f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:27:49+02:00"
-    },
-    {
-      "id": 309434,
-      "name": "725 High Rise Bootcut Good Find",
-      "category": "mode",
-      "price": 33.95,
-      "priceBefore": 59.98,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31jnRy8qY+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa54e65d8d1443f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:26:49+02:00"
     }
   ]
 }
