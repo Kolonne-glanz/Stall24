@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T01:14:24.012351+00:00",
+  "updated_at": "2026-12-30T01:18:23.130626+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318339,
+      "name": "GORGECRAFT 12 Stück 6cm Weiße Flauschige Pompons Aus Kunstfell Hasen Pompomball Weich Rund Flauschig Strickdekoration Bastelbedarf Für Schlüsselanhänger Hüte Sc",
+      "category": "haushalt",
+      "price": 5.59,
+      "priceBefore": 21.58,
+      "discount": 74,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21-8cQg+BML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1249a1a89b0718e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:18:14+02:00"
+    },
+    {
+      "id": 190086,
+      "name": "Optimum Nutrition Gold Standard Pre-Workout Pulver, 330g, 30 Portionen | Blue Raspberry, 3,4 g Kreatin-Monohydrat, 175 mg Natürliches Koffein, Beta-Alanin, Unte",
+      "category": "drogerie",
+      "price": 19.99,
+      "priceBefore": 32.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41IlR0+Cu8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/61ae3b8faddbcb79?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:16:04+02:00"
+    },
     {
       "id": 297863,
       "name": "Jacobs Kaffeekapseln Espresso Intenso, Intensität 10/12, 10 x 20 Getränke, Nespresso* kompatible Kaffee Kapseln, 200 Kapseln",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ac17132f2daf3fe2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:05:24+02:00"
-    },
-    {
-      "id": 318087,
-      "name": "ONLY Onlorchid Cord Mix Coat Otw | Langarm, Casual, Bei max. 30 grad waschen",
-      "category": "mode",
-      "price": 24.11,
-      "priceBefore": 69.99,
-      "discount": 66,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31bmO0Nw0HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/76abf5e80b505ded?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:03:54+02:00"
-    },
-    {
-      "id": 318086,
-      "name": "Under Armour Herren Tech Graphic Short Schwarz L",
-      "category": "sonstiges",
-      "price": 17.99,
-      "priceBefore": 30.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31xPFIqPj7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1dc86cb5f4316d81?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:03:14+02:00"
     }
   ]
 }
