@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T19:56:42.785088+00:00",
+  "updated_at": "2026-12-30T19:58:27.678031+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306585,
+      "name": "Deconovo Thermovorhang Kälteschutz, Gardinen mit Ösen gegen Kälte, Wärmeisolierend Vorhang Verdunkelung Wohnzimmer, 214x132cm(HöhexBreite), Creme, 1 Stück",
+      "category": "haushalt",
+      "price": 23.03,
+      "priceBefore": 37.49,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51qiAdzjL6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/560f036cad08f05b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:57:09+02:00"
+    },
     {
       "id": 320454,
       "name": "Taoqimiao Kratzbaum, 98cm Katzenbaum Für Wohnungskatzen, Kätzchen MS029SG | Stabiler Kratzbaum mit 4 Kratzsäulen, Kratzbrett, Katzenhaus, Große Liegefläche, Kor",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3775d51ada76dbbb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:31:39+02:00"
-    },
-    {
-      "id": 2038,
-      "name": "Amazon Echo Spot, Schwarz (Packung mit 2) | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 79.98,
-      "priceBefore": 239.98,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dwv1-wIHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cae584a25d034ee9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:30:54+02:00"
     }
   ]
 }
