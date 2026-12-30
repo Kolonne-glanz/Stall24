@@ -1195,6 +1195,7 @@
     const DEALS_PAGE_SIZE = 20;
 
     let toastTimer = null;
+    let updateCheckTimeoutId = null;
     let allDeals = [];
     let visibleDealsCount = DEALS_PAGE_SIZE;
     let knownDealIds = new Set();
@@ -1379,10 +1380,21 @@
     });
 
     els.settingsCheckUpdate.addEventListener("click", () => {
+      if (updateCheckTimeoutId) {
+        clearTimeout(updateCheckTimeoutId);
+        updateCheckTimeoutId = null;
+      }
+
       if (window.AndroidBridge && typeof window.AndroidBridge.checkForUpdate === "function") {
         try {
           els.settingsUpdateStatus.textContent = "Starte App-Update-Check...";
           window.AndroidBridge.checkForUpdate();
+          updateCheckTimeoutId = window.setTimeout(() => {
+            if (els.settingsUpdateStatus.textContent === "Starte App-Update-Check...") {
+              els.settingsUpdateStatus.textContent =
+                "App-Check läuft im Hintergrund (oder ist bereits aktuell).";
+            }
+          }, 2500);
           return;
         } catch (err) {
           console.warn("AndroidBridge.checkForUpdate fehlgeschlagen:", err);
