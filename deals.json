@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:20:41.720105+00:00",
+  "updated_at": "2026-12-30T21:22:40.756168+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 187013,
+      "name": "TOM TAILOR Herren T-Shirt",
+      "category": "mode",
+      "price": 4.03,
+      "priceBefore": 12.99,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31fV0qR2uwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4816cd8e96bee540?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:21:24+02:00"
+    },
+    {
+      "id": 320605,
+      "name": "Gesichtsfarbe Kinderschminke Set,42 Farben Theaterschminke | Komplettset mit 5 Pinseln,Schablonen und Strasssteinenm,Pinselwascher,Farbpalette für Halloween Kar",
+      "category": "drogerie",
+      "price": 8.15,
+      "priceBefore": 13.59,
+      "discount": 40,
+      "coupon": "BJYXXZ14",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51c8uK5aQzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf54315618e806fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:21:04+02:00"
+    },
     {
       "id": 320604,
       "name": "WYTbaby Langarm UV Badeanzug Mädchen Zweiteiler mit UV Shirt und Bikinihosen Rüschen 3-8 Jahre",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5e47f0e6334b39a2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:59:29+02:00"
-    },
-    {
-      "id": 315143,
-      "name": "Turandoss 3Pcs Layered Halskette für Damen Vergoldete Kette Verstellbar | Layering kette Mit Anhänger,Personalisiert Kette Schmuck Geburtstagsgeschenk Neujahrsg",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 15.99,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21HL+c4stHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89a07a1f184115fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:59:24+02:00"
-    },
-    {
-      "id": 320352,
-      "name": "Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4 Kabellose Kopfhörer mit 4 Mic, 2026 Kabellose Kopfhörer 50 Std ENC Noise Cancelling Earbuds Tiefer ",
-      "category": "elektronik",
-      "price": 23.99,
-      "priceBefore": 109.99,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MPCzO16uL._SL500_.jpg",
-      "url": "https://s.pirat.deals/44396a24ea13b2bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:59:19+02:00"
     }
   ]
 }
