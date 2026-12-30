@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:52:26.750357+00:00",
+  "updated_at": "2026-12-30T22:54:52.165471+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320706,
+      "name": "adidas Herren Terrex Anylander Rain.Rdy Hiking Shoes, Core Black/Core Black/Grey Four, 44 EU",
+      "category": "mode",
+      "price": 47.95,
+      "priceBefore": 85.0,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31H6b0yQ+4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed7c4ec1adb5319a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:54:29+02:00"
+    },
+    {
+      "id": 302023,
+      "name": "killtec Schneeanzug Kinder Kesley Mini - Skioverall mit Kapuze - 10.000 mm Wassersäule - Skianzug für Jungen und Mädchen, pflaume, 110/116",
+      "category": "sonstiges",
+      "price": 63.3,
+      "priceBefore": 99.95,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41+54y3zk9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/296d6bdb2d95e2e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:52:39+02:00"
+    },
     {
       "id": 238875,
       "name": "Smartwatch Damen Rund, 1.27\" AMOLED Smart Watch mit Telefonfunktion, Fitnessuhr mit Pulsuhr Schlafmonitor Schrittzähler, 120+ Sportmodi, IP68 Wasserdicht Sportu",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7a7345637d98a41b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:58:39+02:00"
-    },
-    {
-      "id": 306585,
-      "name": "Deconovo Thermovorhang Kälteschutz, Gardinen mit Ösen gegen Kälte, Wärmeisolierend Vorhang Verdunkelung Wohnzimmer, 214x132cm(HöhexBreite), Creme, 1 Stück",
-      "category": "haushalt",
-      "price": 23.03,
-      "priceBefore": 37.49,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51qiAdzjL6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/560f036cad08f05b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:57:09+02:00"
-    },
-    {
-      "id": 320454,
-      "name": "Taoqimiao Kratzbaum, 98cm Katzenbaum Für Wohnungskatzen, Kätzchen MS029SG | Stabiler Kratzbaum mit 4 Kratzsäulen, Kratzbrett, Katzenhaus, Große Liegefläche, Kor",
-      "category": "sonstiges",
-      "price": 31.99,
-      "priceBefore": 49.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/411fZaVY2ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad578a17ef3470b9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:56:29+02:00"
     }
   ]
 }
