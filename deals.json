@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:26:28.076046+00:00",
+  "updated_at": "2026-12-30T04:28:36.959675+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297346,
+      "name": "Elgato 4K Pro, interne Capture Card, 8K60-Passthrough | 4K60 HDR10, HDMI 2.1, bis 1080p240-Aufnahme, VRR, kaum Latenz, für Dual-PC-Setups",
+      "category": "elektronik",
+      "price": 209.99,
+      "priceBefore": 299.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31VkTFNX8AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/740fc3cd434a3523?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:27:54+02:00"
+    },
     {
       "id": 318472,
       "name": "Kiepenkerl Kirsch-Tomatensamen \"Vilma\" 1035241, Gemüsesaat mehrjährig | Kompakter Wuchs, aromatisch- fruchtig, für Hochbeet, Freiland & Topf, Ernte von Juli bis",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5f04de5f415faffe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:01:44+02:00"
-    },
-    {
-      "id": 318219,
-      "name": "Schiesser Damen Maxislip Invisible Soft Taillen-Shapewear, Weiss_166916, 42 EU",
-      "category": "mode",
-      "price": 16.6,
-      "priceBefore": 24.95,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31sxK1BJlFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/001591f12bbf611e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:01:14+02:00"
     }
   ]
 }
