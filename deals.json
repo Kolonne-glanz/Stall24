@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T19:10:41.865938+00:00",
+  "updated_at": "2026-12-30T19:12:42.071454+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306516,
+      "name": "s.Oliver T-Shirt mit Wendepailletten-Dino",
+      "category": "mode",
+      "price": 7.99,
+      "priceBefore": 15.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21TDcOfCE7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c04a2de2286c17d4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:12:14+02:00"
+    },
+    {
+      "id": 273794,
+      "name": "SEVERIN Filter-Kaffeemaschine, 2 Thermokannen, 1.000W, schwarz | 2 Thermokannen (2x8 Tassen), Wasserstandsanzeige, automatische Abschaltung, Schwenkfilter, Trop",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 79.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41FvYoI+luL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c215e6f277b3d1b0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:11:24+02:00"
+    },
     {
       "id": 311394,
       "name": "Monopoly Deal No Mercy Kartenspiel - Die Monopoly Deal Edition ohne Erbarmen - Unterhaltsame Familienspiele für Kinder, Jugendliche und Erwachsene - 2-5 Spieler",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7a499536636eb278?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:48:49+02:00"
-    },
-    {
-      "id": 48071,
-      "name": "effect Energy Drink COCONUT BLUEBERRY - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, tropisch-frischer Kokosnuss-Bl",
-      "category": "lebensmittel",
-      "price": 16.99,
-      "priceBefore": 26.16,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51SsYQfxe-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/80aac3f53bdb3f42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:48:09+02:00"
-    },
-    {
-      "id": 139590,
-      "name": "CMP - Kinderjacke mit fester Kapuze, Schwarz, 140",
-      "category": "sonstiges",
-      "price": 29.99,
-      "priceBefore": 49.95,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31wbXfTHYKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ac6af773306dda1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:46:39+02:00"
     }
   ]
 }
