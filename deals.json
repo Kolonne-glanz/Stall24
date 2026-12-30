@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:36:24.581313+00:00",
+  "updated_at": "2026-12-30T04:38:23.978792+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318235,
+      "name": "Hisense RS5P528STIC Side-by-Side mit Eis-, Crushed-und Wasserspender/ 528L/ Wassertank/ConnectLife/SuperCool/Big Box/Flat Duct/XXL Türfach/BxHxT: 91,1×178,6×61,",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 174.0,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31oX9TEtvzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0db4b7727a3133b6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:36:49+02:00"
+    },
     {
       "id": 318479,
       "name": "Aoihrraan 1,8x1,2m Landmark Backdrop Australien Sydney Opera House Berühmtes Gebäude Meer Küste Stadt Landschaft Fotografie Hintergrund Flitterwochen Jubiläum H",
@@ -4082,23 +4099,6 @@
       "url": "https://s.pirat.deals/64c71dbe6dbd597e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:21:09+02:00"
-    },
-    {
-      "id": 318235,
-      "name": "Hisense RS5P528STIC Side-by-Side mit Eis-, Crushed-und Wasserspender/ 528L/ Wassertank/ConnectLife/SuperCool/Big Box/Flat Duct/XXL Türfach/BxHxT: 91,1×178,6×61,",
-      "category": "haushalt",
-      "price": 1049.99,
-      "priceBefore": 1749.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31oX9TEtvzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0db4b7727a3133b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:18:59+02:00"
     },
     {
       "id": 186452,
