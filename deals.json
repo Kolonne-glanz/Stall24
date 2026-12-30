@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:01:10.995802+00:00",
+  "updated_at": "2026-12-30T00:02:25.762088+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318282,
+      "name": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Schwarz, 8) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schla",
+      "category": "elektronik",
+      "price": 35.99,
+      "priceBefore": 99.99,
+      "discount": 64,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41LFYExGvBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1342eb374cd3082c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:01:19+02:00"
+    },
     {
       "id": 318281,
       "name": "BOSS BoxerBr3P ONE D 10267408",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f919a3b0482961e0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:29:24+02:00"
-    },
-    {
-      "id": 318032,
-      "name": "Paudin 7-teiliges Messerblock Set, scharfe Küchenmesser mit Holzblock | Hochwertiger 5Cr15Mov Edelstahl (56+HRC), Hammerschlagdesign, antihaftend, dauerhaft sch",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 109.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/413pV5yzvfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afd10f531b34b620?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:29:04+02:00"
     }
   ]
 }
