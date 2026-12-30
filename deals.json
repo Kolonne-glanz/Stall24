@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:38:25.177562+00:00",
+  "updated_at": "2026-12-30T23:40:53.892817+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 137150,
+      "name": "Anker 30W Zigarettenanzünder USB C, 2-Port Auto Ladegerät, PowerIQ 3.0 | Kfz Ladegerät für iPhone 18/17/16/15/14/13/12, Galaxy S26/S25/S24, iPad Pro, AirPods un",
+      "category": "elektronik",
+      "price": 8.98,
+      "priceBefore": 14.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wHggXlrRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3d542f5904df680?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:40:39+02:00"
+    },
+    {
+      "id": 100211,
+      "name": "AQUA Carpatica Stilles Natürlich Alkalisch Mineralwasser, PET, 12 x 500ml | Rein aus der Quelle, Natürlich natriumarm, Reich an Elektrolyten, Calcium & Magnesiu",
+      "category": "lebensmittel",
+      "price": 5.07,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51oxyqjBHuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1385e95e3b968576?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:39:04+02:00"
+    },
     {
       "id": 289307,
       "name": "Moritz & Moritz Servierschalen Set mit Dipschalen 21 x 28,5 cm - Tannenbaum Schale - Schiefertablett Keramikschalen Design Tanne - Snackschalen & Dipschalen - W",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/06092d5aa448bc6d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:14:29+02:00"
-    },
-    {
-      "id": 320490,
-      "name": "Marvel Spidey und Seine Super-Freunde Miles „Spin“ Morales Techno-Racer Spielzeug mit Action-Figur (7,6 cm) und Accessoire, Superhelden-Spielzeug für Kinder ab ",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VKg0mveUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9301ce619c9d2ee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:12:14+02:00"
-    },
-    {
-      "id": 307999,
-      "name": "OHAYO Kabellos Bluetooth Kopfhörer, 40H Open-Ear-Kopfhörer, Ohrclip mit Beeindruckender Klang, Bluetooth 6.0, 40H IPX6, iOS & Android",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 49.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41gNaByIceL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4df1c31dd22d087?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:11:19+02:00"
     }
   ]
 }
