@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T11:08:26.087764+00:00",
+  "updated_at": "2026-12-30T11:10:42.275775+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 90370,
+      "name": "Inateck ultradünne Bluetooth-Tastatur, 3 Bluetooth Kanäle, ergonomisch | Große Tasten, kompatibel mit iPad, Windows, Android, iOS, QWERTZ",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 21.99,
+      "discount": 55,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nR6ueYJML._SL500_.jpg",
+      "url": "https://s.pirat.deals/1595e682ccf16308?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:10:39+02:00"
+    },
+    {
+      "id": 218289,
+      "name": "MAGCOMSEN Herren Tanktop T-Shirt Ohne Ärmel Sport Shirt Atmungsaktiv Muskelshirt Herren Leicht Fitness Unterhemd Schnell Trockend Stretch Funktionsshirts für Bo",
+      "category": "mode",
+      "price": 11.99,
+      "priceBefore": 18.98,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/418dDkk1lhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dd7dbe660807783?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:09:09+02:00"
+    },
     {
       "id": 310353,
       "name": "Wireless CarPlay Adapter mit Android Auto, 2-in-1 Mini USB-A/USB-C Dongle für werkseitig kabelgebundene Systeme, Plug & Play, Dualband-WLAN und Auto-Reconnect, ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2f435721890b9ccb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T10:36:14+02:00"
-    },
-    {
-      "id": 319061,
-      "name": "Tefal Heißluftfritteuse Easy Fry Deluxe XL, Air Fryer, 1500 W, 4,2 L für 6 Portionen, 8 automatische Programme, Digitales Display, energiesparend, gesunde Frite",
-      "category": "haushalt",
-      "price": 33.41,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31mHeJ3qBKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6bf5e3460f977256?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T10:36:14+02:00"
-    },
-    {
-      "id": 305606,
-      "name": "Pinboov 12 Stück Putzlappen, 6 Farben Mikrofasertücher, Reinigungstücher | Weich, Saugfähig & Schnelltrocknend, Maschinenwaschbar, 6 Farben je 2 Stück, 30 × 30 ",
-      "category": "haushalt",
-      "price": 4.94,
-      "priceBefore": 8.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51B3mD-holL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9717ea8eef7b6b52?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T10:35:59+02:00"
     }
   ]
 }
