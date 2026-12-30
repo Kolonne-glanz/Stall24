@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:54:22.871933+00:00",
+  "updated_at": "2026-12-30T00:56:26.320492+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 231346,
+      "name": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
+      "category": "sonstiges",
+      "price": 117.0,
+      "priceBefore": 239.9,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89081ae0c1d5223f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:55:44+02:00"
+    },
+    {
+      "id": 318321,
+      "name": "VAYDEER Mouse Jiggler, USB Mausbeweger, Blau | treiberfreies Plug-and-Play, leiser Betrieb, für macOS und Linux, für Homeoffice und PC",
+      "category": "elektronik",
+      "price": 21.59,
+      "priceBefore": 26.99,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41MIdlpaAYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5772d8d8bfde1d3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:55:39+02:00"
+    },
     {
       "id": 293006,
       "name": "SwitchBot Smart Heizkörperthermostat-Set mit Home Climate Panel | App-Steuerung&Bluetooth, Zeitsteuerung, präzise Raumregelung, Fenster-offen-Erkennung, Energie",
@@ -1124,23 +1158,6 @@
       "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:39:54+02:00"
-    },
-    {
-      "id": 231346,
-      "name": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
-      "category": "sonstiges",
-      "price": 117.0,
-      "priceBefore": 239.9,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89081ae0c1d5223f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:39:09+02:00"
     },
     {
       "id": 295874,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f8056658a3452e54?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:53:29+02:00"
-    },
-    {
-      "id": 269253,
-      "name": "Heimfleiss® Bürostuhl Ergonomisch mit Kopfstütze | Schreibtischstuhl | Office Chair Individuell einstellbar & bis 150 kg belastbar | PC Drehstuhl mit Rollen für",
-      "category": "haushalt",
-      "price": 149.98,
-      "priceBefore": 229.95,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41UrDk6EiFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/460d967940467b61?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:52:39+02:00"
     }
   ]
 }
