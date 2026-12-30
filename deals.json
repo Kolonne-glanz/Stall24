@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T23:32:26.357018+00:00",
+  "updated_at": "2026-12-30T23:34:25.548488+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 289780,
+      "name": "Verbatim Pro U3 - 32 GB Micro SDHC Karte mit MicroSD-zu-SD-Adapter - MicroSD-Speicherkarten für Action-Kameras, Camcorder, Smartphones und Tablets, 47041",
+      "category": "elektronik",
+      "price": 9.26,
+      "priceBefore": 16.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41nSiJqcqTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e518ade6ecc9494?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:33:54+02:00"
+    },
     {
       "id": 296298,
       "name": "Lifewit 65L schmaler Wäschekorb mit Deckel, faltbarer Wäschesammler, Beige | Schlanke faltbare Wäschebox mit herausnehmbarem Wäschesack und Tragegriffen für kle",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/39299cb56f31c69f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:10:49+02:00"
-    },
-    {
-      "id": 171680,
-      "name": "Leifheit Fenster- & Rahmenwischer 4in1 Telescope, mit Teleskopstiel | 4in1 System für Scheiben, Rahmen und Ecken, 32 cm Silikonlippe, 3 Reinigungswinkel, Mikrof",
-      "category": "haushalt",
-      "price": 19.98,
-      "priceBefore": 34.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21QtXXO9jKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee426239b0366bf5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:10:44+02:00"
     }
   ]
 }
