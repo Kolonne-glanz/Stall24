@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T05:20:40.290379+00:00",
+  "updated_at": "2026-12-30T05:22:28.685109+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295547,
+      "name": "IronMaxx 100% Vegan Protein Zero - Creamy Chocolate 500g | Veganes Eiweißpulver ohne Zucker | Low Carb Protein Shake, High Protein, laktosefrei, geeignet für Mu",
+      "category": "drogerie",
+      "price": 16.79,
+      "priceBefore": 23.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/519mXjolnwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d584e96bcaf89fe3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:22:19+02:00"
+    },
+    {
+      "id": 286887,
+      "name": "adidas Unisex Terrex Hydroterra Light Sandal, Core Black/Core Black/Grey Four, 46 EU",
+      "category": "mode",
+      "price": 26.76,
+      "priceBefore": 40.0,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21oDySkWGkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/46cbdb00b866fddf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:21:19+02:00"
+    },
     {
       "id": 317650,
       "name": "adidas Unisex Baby LIGHTORAMA Runner Shoes Infants, Grey one/Lucid pink/Lucid Aquamarine, 21 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a8fb244f48b21a69?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:42:14+02:00"
-    },
-    {
-      "id": 50790,
-      "name": "iPhone Ladekabel, [MFi-Zertifiziert] 2er Pack iPhone Ladegerät Apple Ladekabel 2M, USBC Schnellladegerät mit USB C auf Lightning Kabel für i Phone 14 13 12 11 P",
-      "category": "elektronik",
-      "price": 11.04,
-      "priceBefore": 15.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41skkON2jUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e85efc28bfd7ede7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:41:19+02:00"
-    },
-    {
-      "id": 91107,
-      "name": "MUTSAY Tablet 10 Zoll Android 16 Tablets PC mit Schutzhülle Tastatur Maus Stift Kopfhörer Netzteil Kabel 24 GB RAM 64 GB ROM IPS 1280x800 Dual-Kamera 5 MP+8 MP ",
-      "category": "elektronik",
-      "price": 85.48,
-      "priceBefore": 129.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41UaoNjsahL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f854798ad9d773ef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:40:39+02:00"
     }
   ]
 }
