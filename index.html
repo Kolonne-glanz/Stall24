@@ -1199,25 +1199,43 @@
     }
 
     async function shareStall24App() {
-      const shareText = "Schau dir mal den STALL24 Rabattfinder an – starke Deals & Live-Alarme direkt aufs Handy:";
-      const shareUrl = APK_LATEST_DOWNLOAD_URL;
+      const shareText = "Schau dir mal den STALL24 Rabattfinder an – starke Deals & Live-Alarme direkt aufs Handy:\n" + APK_LATEST_DOWNLOAD_URL;
       const title = "STALL24 Rabattfinder";
 
+      try {
+        const res = await fetch("logo.png", { cache: "force-cache" });
+        if (res.ok) {
+          const blob = await res.blob();
+          const file = new File([blob], "STALL24-Logo.png", { type: blob.type || "image/png" });
+
+          if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
+            await navigator.share({
+              title,
+              text: shareText,
+              files: [file]
+            });
+            return;
+          }
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+
       if (window.AndroidShare && typeof window.AndroidShare.share === "function") {
-        window.AndroidShare.share(shareText, shareUrl);
+        window.AndroidShare.share(shareText, APK_LATEST_DOWNLOAD_URL);
         return;
       }
 
       if (navigator.share) {
         try {
-          await navigator.share({ title, text: shareText, url: shareUrl });
+          await navigator.share({ title, text: shareText, url: APK_LATEST_DOWNLOAD_URL });
           return;
         } catch (err) {
           if (err && err.name === "AbortError") return;
         }
       }
 
-      await copyText(`${shareText} ${shareUrl}`, "App-Link kopiert!");
+      await copyText(shareText, "App-Link kopiert!");
     }
 
     async function checkForAppUpdate() {
