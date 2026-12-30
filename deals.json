@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T04:42:26.122323+00:00",
+  "updated_at": "2026-12-30T04:44:26.157089+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318483,
+      "name": "Logitech C920 HD Pro und Logitech for Creators Litra Glow – Die perfekte Lösung für eine beeindruckende Wirkung vor der Kamera, Webcam und Beleuchtung für Video",
+      "category": "elektronik",
+      "price": 109.0,
+      "priceBefore": 149.98,
+      "discount": 27,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31c+zdOhB1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7ccbf31a2abb6866?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:43:34+02:00"
+    },
+    {
+      "id": 318482,
+      "name": "Replay Herren Jeans Anbass Slim-Fit Bio, Medium Blue 009-9 (Blau), 28W/34L",
+      "category": "mode",
+      "price": 43.25,
+      "priceBefore": 97.95,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31FxLn95RPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1b6319ed7091182?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:42:49+02:00"
+    },
     {
       "id": 318481,
       "name": "Rieker Y6280-25",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a9400e830e380442?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:10:39+02:00"
-    },
-    {
-      "id": 318227,
-      "name": "Amazon Essentials Damen Hoher Stiefel mit Zwickel, Schwarz, 40 EU",
-      "category": "mode",
-      "price": 30.29,
-      "priceBefore": 45.85,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31H8yZVz7YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b8b1387a81da733?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:10:24+02:00"
-    },
-    {
-      "id": 136108,
-      "name": "Fehn Activity-Faultier – Motorikspielzeug zum Aufhängen für Babys | Mit spannenden Anhängern zum Greifen & Geräusche erzeugen – für Kleinkinder ab 0 Monaten",
-      "category": "baby",
-      "price": 8.3,
-      "priceBefore": 19.99,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xEUDK7OlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cedcb8e9a5360c3f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:09:55+02:00"
     }
   ]
 }
