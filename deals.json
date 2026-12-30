@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T11:16:23.912413+00:00",
+  "updated_at": "2026-12-30T11:18:26.121398+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315435,
+      "name": "Upgrade4cars Eiskratzer Auto mit Besen Hochwertig & Stabil Kfz Zubehör | Premium Schneebesen | lackschonend & lang | verstellbar mit Bürste | Ideal für Windschu",
+      "category": "auto",
+      "price": 11.97,
+      "priceBefore": 19.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/416JspVwubL._SL500_.jpg",
+      "url": "https://s.pirat.deals/795480b35391e207?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:18:14+02:00"
+    },
     {
       "id": 222620,
       "name": "BROKIG Sportjacke Herren Hoodie Baumwolle Trainingsjacke Dunkelgrau S | Fitness Sport Jacke Herren, Laufjacke Herren mit Reißverschluss Tasche, Men's Cotton Tra",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2dcb05fe1c88939c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T10:41:29+02:00"
-    },
-    {
-      "id": 319071,
-      "name": "Bowers & Wilkins Px7 S3 Over-Ear-Bluetooth-Kopfhörer, Weiß | 24-Bit-Sound, aptX Lossless, adaptives Noise Cancelling, 8 Mikrofone, 30 Std. Akku und Schnellladen",
-      "category": "elektronik",
-      "price": 272.17,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/319gtCrTk9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf81d200090754a2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T10:41:19+02:00"
     }
   ]
 }
