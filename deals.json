@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T19:44:23.981540+00:00",
+  "updated_at": "2026-12-30T19:46:27.053700+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320439,
+      "name": "Cecotec Luftglätter AirLisse 2in1 ForceDry Duo Black, 112.000 U/min | 3 Modi zum Trocknen und Glätten, doppelte Heizplatte, Plasmafunktion, 13 m/s Luftstrom, 4 ",
+      "category": "drogerie",
+      "price": 65.99,
+      "priceBefore": 119.0,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/411nPkjfzXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/21068818aeb2a1e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:45:59+02:00"
+    },
+    {
+      "id": 320440,
+      "name": "Cecotec Espressomaschine Cafelizzia Pecan, 1100 W, 1,25 L Wassertank | 20-bar-Pumpe, schwenkbare Dampfdüse für Milchschaum und Heißwasser, Doppelauslauf für 2 T",
+      "category": "haushalt",
+      "price": 56.0,
+      "priceBefore": 88.09,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31mGCxtTFgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68851bedff5eeae8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:45:59+02:00"
+    },
     {
       "id": 320438,
       "name": "Lico Unisex Fit Indoor V Hallenturnschuh, schwarz grau, 43 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/67ed60ed774819c7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:23:24+02:00"
-    },
-    {
-      "id": 196134,
-      "name": "PDBEST Magnetische Power Bank für Magsafe 10000mAh Externe Handyakkus | Schnellladen LED-Display 22,5W Wireless Power Bank Mini mit Type-C/USB-A powerbank für i",
-      "category": "elektronik",
-      "price": 17.93,
-      "priceBefore": 35.99,
-      "discount": 50,
-      "coupon": "AECBJDS0",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31DsEyf39YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91d0df0fbf788198?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:23:19+02:00"
-    },
-    {
-      "id": 285,
-      "name": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger",
-      "category": "haushalt",
-      "price": 149.0,
-      "priceBefore": 319.0,
-      "discount": 53,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc247e35b3509abd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:22:39+02:00"
     }
   ]
 }
