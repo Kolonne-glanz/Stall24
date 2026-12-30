@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T19:52:26.386403+00:00",
+  "updated_at": "2026-12-30T19:54:25.472693+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320450,
+      "name": "4-in-1 Aroma Diffuser , Diffusor für ätherische Öle, Luftbefeuchter 350ML | Separatem Leisem Aquarium, 7-farbigem Nachtlicht und Timer. Ideal für Zimmer, Büro, ",
+      "category": "werkzeug",
+      "price": 9.99,
+      "priceBefore": 16.13,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41XFHjNAVeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f2dc8adedc7a400?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:53:44+02:00"
+    },
     {
       "id": 13369,
       "name": "Razer Ornata V3 X - Flache Membran-Tastatur mit Razer Chroma RGB QWERTZ | DE-Layout, Schwarz & DeathAdder Essential (2021) - Essentielle Gaming-Maus mit optisch",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8f74821e8ee2a971?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:29:24+02:00"
-    },
-    {
-      "id": 214329,
-      "name": "Rotho Loft rechteckige Vorratsdose 2.25l mit Deckel und Dichtung, Kunststoff (SAN) BPA-frei, transparent/weiss, 2.25l (20.0 x 15.0 x 9.6 cm)",
-      "category": "haushalt",
-      "price": 7.41,
-      "priceBefore": 10.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31NP6hzljIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2fbf92508ea63a48?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:28:44+02:00"
     }
   ]
 }
