@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T07:01:07.601333+00:00",
+  "updated_at": "2026-12-30T07:02:28.132009+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318660,
+      "name": "SWEET VIEW 2 in 1 Ölsprüher zum Kochen 470ml | Glasölflaschen/Olivenöl Sprühflasche für Salat, Grillen und Heißluftfritteuse (Grün, Weiß)",
+      "category": "haushalt",
+      "price": 14.44,
+      "priceBefore": 16.98,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41a+uPAyL4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d60bbc1dc554ff30?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:01:14+02:00"
+    },
     {
       "id": 318659,
       "name": "Osprey Rook Herren-Trekkingrucksack, 50L, Dark Charcoal/Silver Lining",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/1fdcf8c0ebac988b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T03:41:04+02:00"
-    },
-    {
-      "id": 318406,
-      "name": "De'Longhi - Badezimmer-Heizlüfter bis 20m² (60m³), 2000W | Elektroheizung, 2 Leistungsstufen, Silence-Funktion, Tropfschutz IP21, Sommerbelüftung, Kabelaufwickl",
-      "category": "haushalt",
-      "price": 62.0,
-      "priceBefore": 78.09,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41qqKQ+zmiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b1e5b3006209139a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:31:34+02:00"
     }
   ]
 }
