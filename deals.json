@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T13:30:55.521299+00:00",
+  "updated_at": "2026-12-30T13:32:23.788822+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 101096,
+      "name": "Razer Cobra - Leichte kabelgebundene Gaming-Maus mit Chroma RGB (Federleichte 57 g, Optische Maus-Switches der 3. Gen, Chroma-Beleuchtung mit Unterbodenbeleucht",
+      "category": "elektronik",
+      "price": 30.36,
+      "priceBefore": 49.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31a5tpWQwQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/226ac3fd4513ba7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:32:24+02:00"
+    },
+    {
+      "id": 319637,
+      "name": "JACK & JONES Herren Jfwtrent Pu Bright White 19 Noos Sneaker, Bright White, 44 EU",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 59.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/11yCqv9Q8kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38c1fb2458f9c41c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:31:34+02:00"
+    },
     {
       "id": 312252,
       "name": "PLAYMOBIL | My Life | Orthopädie | Liebevolle Behandlung von Patient:innen | Zu über 80 % aus recycelten und biobasierten Materialien | Detailreiches Spielzeug ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5dc8e5352a014e37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T12:42:04+02:00"
-    },
-    {
-      "id": 308058,
-      "name": "TZJS Kinder Stiefel Jungen Mädchen Winterschuhe(Braun Warm,22) | Klassische Baby Klettverschluss Wasserdicht Stiefeletten,Herbstschuhe Winterschuhe übergangssch",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4165poAyHfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/47ed8f400631d3cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:42:04+02:00"
-    },
-    {
-      "id": 319386,
-      "name": "Triumph Damen BH Modern Finesse WP, mit Bügel, Gepolstert, Verstellbare Träger, 85B, Weiß",
-      "category": "mode",
-      "price": 47.99,
-      "priceBefore": 69.95,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41E+l+mKASL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e20dbced654b90ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:40:59+02:00"
     }
   ]
 }
