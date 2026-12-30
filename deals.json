@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T11:06:24.820297+00:00",
+  "updated_at": "2026-12-30T11:08:26.087764+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 310353,
+      "name": "Wireless CarPlay Adapter mit Android Auto, 2-in-1 Mini USB-A/USB-C Dongle für werkseitig kabelgebundene Systeme, Plug & Play, Dualband-WLAN und Auto-Reconnect, ",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 99.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qDdB67qvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee4ac5ffd8c8a649?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:07:34+02:00"
+    },
     {
       "id": 319308,
       "name": "Emporio Armani Montre Pour Homme, Mouvement à Quartz Avec Date à Trois aiguilles et boîtier de 43 mm Avec Bracelet en Acier inoxydable",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9717ea8eef7b6b52?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T10:35:59+02:00"
-    },
-    {
-      "id": 319058,
-      "name": "200STK 30D 0.07D DIY Wimpern Extensions Gemischte 8-16mm mit Wimpernkleber dauerhaft, Wimpern Pinzette Wimpernbürste und Wimpern Remover, Lash Extension Set für",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 18.47,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51z-urNP6OL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac87e105cf797bf8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T10:35:24+02:00"
     }
   ]
 }
