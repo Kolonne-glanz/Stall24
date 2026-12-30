@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T20:18:26.420673+00:00",
+  "updated_at": "2026-12-30T20:20:40.930582+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 5423,
+      "name": "BOSS Bottled Absolu Parfum Intense | Für Herren mit selbstsicherem Auftreten: ein kraftvoller Duft",
+      "category": "drogerie",
+      "price": 55.77,
+      "priceBefore": 145.0,
+      "discount": 62,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31IA2KYhNqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/587c355ca69fdb77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:19:34+02:00"
+    },
     {
       "id": 216531,
       "name": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 2 abnehmbare Glasbehälter & Deckel, 1.700 W",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0d12585e7a2ebf10?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:54:54+02:00"
-    },
-    {
-      "id": 293460,
-      "name": "TRIXIE Hundespielzeug Snack-Snake, Futterspielzeug – 42 cm, grün | Befüllbar mit Leckerlis für langen Spielspaß – belohnt spielerisch und beschäftigt den Hund s",
-      "category": "sonstiges",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31WhYM-R8lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed95a4e143dcb227?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:54:49+02:00"
     }
   ]
 }
