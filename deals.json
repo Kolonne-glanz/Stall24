@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T01:38:24.228333+00:00",
+  "updated_at": "2026-12-30T01:41:01.084571+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318348,
+      "name": "GRV Smartwatch Damen Herren mit Telefonfunktion,1.85\" HD Fitnessuhr | 24/7 SpO2 Herzfrequenz Schlafmonitor Schrittzähler KI-Sprachsteuerung 100+ Sportmodi,IP68 ",
+      "category": "elektronik",
+      "price": 38.99,
+      "priceBefore": 51.99,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YkO6rl5NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59924ac55ce6cd90?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:40:54+02:00"
+    },
     {
       "id": 312553,
       "name": "Emporio Armani Men's Pattern Mix Long Pajamas Blue L",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f1151faf1be8efef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:12:04+02:00"
-    },
-    {
-      "id": 235533,
-      "name": "60000mAh 22.5W Schnellladender Powerbank, für 5-Geräte Externer Akku | 45 % größere Kapazität, mit 3-in-1-Kabel (USB-C & iOS & Micro-USB), LED-Anzeige, für iPho",
-      "category": "elektronik",
-      "price": 28.04,
-      "priceBefore": 32.99,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bGPMPOMKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1881c9106af26d4d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:11:09+02:00"
     }
   ]
 }
