@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:16:30.955571+00:00",
+  "updated_at": "2026-12-30T21:18:29.297999+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292053,
+      "name": "GRUNDIG Kaffeevollautomat KVA 7230 mit Milchsystem, 10 Kaffeespezialitäten, Touchdisplay",
+      "category": "haushalt",
+      "price": 280.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41RCgIY0f-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e98c46bc0d1cbc1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:18:24+02:00"
+    },
+    {
+      "id": 292947,
+      "name": "L'Oréal Paris Lippenstift für ein pudrig mattes Finish und 16 Stunden Halt, Color Riche Intense Volume Matte, Farbe: 633 Le Rosy Confident, 1.8 g",
+      "category": "drogerie",
+      "price": 6.29,
+      "priceBefore": 12.99,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21GfGbuYsjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/606879d0b8b7ae84?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:18:14+02:00"
+    },
     {
       "id": 289604,
       "name": "B.K.Licht - Schreibtischlampe mit Kabelschalter, schwenkbar, drehbar, Tischlampe, Lampe, Nachttischlampe, Tischleuchte, Deko, Bürolampe, Leselampe Bett, Leselic",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/9a3cb0d0beeab090?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:57:49+02:00"
-    },
-    {
-      "id": 285239,
-      "name": "JDY Damen Jdycatia New Ancle Pant Jrs Noos, Schwarz, L / 30L",
-      "category": "mode",
-      "price": 8.24,
-      "priceBefore": 24.99,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21y7GT7qCWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e118289b6a5aafb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:57:14+02:00"
-    },
-    {
-      "id": 319367,
-      "name": "JACK & JONES Jpstbill Drew Chino Noos",
-      "category": "mode",
-      "price": 15.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21scw8IxZJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37b38b7d8668ada9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:57:04+02:00"
     }
   ]
 }
