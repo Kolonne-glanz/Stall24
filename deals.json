@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:32:28.303964+00:00",
+  "updated_at": "2026-12-30T05:34:24.579513+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293447,
+      "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
+      "category": "werkzeug",
+      "price": 14.74,
+      "priceBefore": 29.9,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f1df5e4a473cbe9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:33:14+02:00"
+    },
     {
       "id": 214975,
       "name": "Oral-B iO Series 2 Elektrische Zahnbürste, Doppelpack, Schwarz/Pink | Inkl. 2 Aufsteckbürsten, Reise-Etui, GUT GETESTET von STIFTUNG WARENTEST, Electric Toothbr",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/278e3a920de19fc2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:57:34+02:00"
-    },
-    {
-      "id": 244886,
-      "name": "Columbia Pike Lake II Herren-Kapuzenjacke | Warme, isolierte Kapuzenjacke mit wasserabweisendem Außenmaterial; Farbe: Black; Größe: M",
-      "category": "sonstiges",
-      "price": 79.99,
-      "priceBefore": 190.0,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31uMeRXX7qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/292bebd464b0abae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:56:29+02:00"
     }
   ]
 }
