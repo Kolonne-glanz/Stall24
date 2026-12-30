@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:08:40.519764+00:00",
+  "updated_at": "2026-12-30T03:10:42.148193+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318422,
+      "name": "Schiesser Jungen 3 PACK Boxershorts - 95/5 Baumwolle - Größe 92 bis 140 | Unterwäsche",
+      "category": "mode",
+      "price": 10.74,
+      "priceBefore": 24.95,
+      "discount": 57,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VGL7NuigL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a421748d9b03ca1f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:09:19+02:00"
+    },
     {
       "id": 318421,
       "name": "Guess Amorette - Damen Große Zip Around Geldbörse, Midnight, One Size",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/28cea184967ef132?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:18:09+02:00"
-    },
-    {
-      "id": 314888,
-      "name": "Hüttenschlafsack210 x 115cm, Ultraleicht aus Mikrofaser, 2in1 Reiseschlafsack, Reiseschlafsack atmungsaktiv (Blau, 210 x 115cm)",
-      "category": "sonstiges",
-      "price": 11.99,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41okVS0nL-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/550578eef9123629?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:16:39+02:00"
     }
   ]
 }
