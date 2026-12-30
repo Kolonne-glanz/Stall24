@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T06:36:25.946491+00:00",
+  "updated_at": "2026-12-30T06:38:26.148245+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 93603,
+      "name": "INIU 30W USB C Ladegerät, Dual-Port GaN Schnellladegerät mit 1,5m 60W Kabel | Intelligentem Geräteschutz, GaN-Technologie, für Laptop, iPhone Duo 18 17 Pro Max,",
+      "category": "elektronik",
+      "price": 7.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41csv2gV8RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d85fc2065c48acc9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:38:19+02:00"
+    },
+    {
+      "id": 14649,
+      "name": "Bose QuietComfort Ultra Bluetooth-Earbuds (2. Gen.), kabellose Noise-Cancelling-Earbuds, bis zu 6 Std. Akkulaufzeit, Schutzart IPX4, 360-Grad-Sound, tiefer Bass",
+      "category": "elektronik",
+      "price": 170.52,
+      "priceBefore": 299.95,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31a6qaSN5gL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad159ad047acb3cf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:37:09+02:00"
+    },
     {
       "id": 242385,
       "name": "Wella Professionals FUSION INTENSE Repair Shampoo (250 ml) | Tiefenreinigungsshampoo, Haarshampoo für bessere Kämmbarkeit, Haarpflege - Für kaputtes Haar",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d5834e4cb203a040?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T03:12:14+02:00"
-    },
-    {
-      "id": 43839,
-      "name": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero",
-      "category": "haushalt",
-      "price": 549.0,
-      "priceBefore": 1049.0,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8033c830ef249aa3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:11:24+02:00"
-    },
-    {
-      "id": 296830,
-      "name": "The Adventures of Elliot - The Millenium Tales",
-      "category": "medien",
-      "price": 59.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51X2O5xE1XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c425da4eebc8573?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:11:24+02:00"
     }
   ]
 }
