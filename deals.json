@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T02:02:25.330997+00:00",
+  "updated_at": "2026-12-30T02:04:25.777588+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318364,
+      "name": "Purple Dragon Machete mit Lederscheide 440C Edelstahl Outdoor Messer | Robustes Full Tang Survival Messer mit Holzgriff für Camping, Jagd, Angeln & Wandern, Ges",
+      "category": "haushalt",
+      "price": 24.99,
+      "priceBefore": 49.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41FaD88iH2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a7021230df3ef65f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:03:04+02:00"
+    },
     {
       "id": 7936,
       "name": "PUMA Unisex Liga Cap, Schwarz (Puma Black), Einheitsgröße EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0876a8d9e0417711?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:21:54+02:00"
-    },
-    {
-      "id": 318112,
-      "name": "KidBloom 2 in 1 Werkzeug Kinder, Rasentrimmer Kinder & Laubbläser Kinder | Gartenspielzeug mit Geräusch & Beleuchtung, mit Bauarbeiter Kostüm & Brille & Gesicht",
-      "category": "spielzeug",
-      "price": 20.99,
-      "priceBefore": 38.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/516PK7K7pML._SL500_.jpg",
-      "url": "https://s.pirat.deals/141dd7cc7c69c763?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:21:49+02:00"
     }
   ]
 }
