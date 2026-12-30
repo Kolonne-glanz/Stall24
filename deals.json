@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:04:25.705990+00:00",
+  "updated_at": "2026-12-30T21:06:30.047902+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 271877,
+      "name": "bagsmart Puffer Handtasche Damen Klein Schultertasche mit Kleine Tasche | Leichte Umhängetasche mit Mehreren Tasche Verstellbare Schultergurte, Shoulder Bag Mit",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 26.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31KLdcsaYVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9effd9dae25f722?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:05:24+02:00"
+    },
     {
       "id": 16274,
       "name": "Geemoo Solarleuchten für Außen Garten 6 Stück Solar Fackel Gartenfackeln mit Realistischer Flammeneffekt, IP65 Wasserdicht Solarlampe für Halloween Außen, Hinte",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/1acdd9e0a236c9e4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:50:24+02:00"
-    },
-    {
-      "id": 320335,
-      "name": "Calvin Klein Damen Canvas Sneaker Low Pro aus Baumwoll-Canvas, Weiß (Bright White/Dk Ecru), 38",
-      "category": "mode",
-      "price": 41.0,
-      "priceBefore": 89.9,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21nRfQPyP-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0451235cb1ca7863?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:49:24+02:00"
     }
   ]
 }
