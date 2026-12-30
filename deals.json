@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T10:22:23.630014+00:00",
+  "updated_at": "2026-12-30T10:24:24.301432+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 241932,
+      "name": "Marcel's Green Soap, WC-Reiniger Orange & Jasmin, 750 ml | Vegan, Kloreiniger",
+      "category": "drogerie",
+      "price": 2.49,
+      "priceBefore": 3.79,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31+kXn89kBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eba770dfd88735c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T11:23:29+02:00"
+    },
+    {
+      "id": 297121,
+      "name": "Wiepux Shapewear Damen Body Langarm Bauchweg Bodysuit (Schwarz, XXL) | Elegant Stretch Slim Fit Figurbetont Oberteil Sculpting Bauchweg Bodysuit,Nahtloser Bodys",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 26.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319EE+0oBOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/642bdc7339947eac?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T11:22:39+02:00"
+    },
     {
       "id": 213488,
       "name": "GUESS Seductive Red, Eau de Toilette für Damen, Gourmand Parfüm, 30 ml",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2bea457eb807a494?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T09:54:09+02:00"
-    },
-    {
-      "id": 220798,
-      "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
-      "category": "haushalt",
-      "price": 399.98,
-      "priceBefore": 689.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80c8965483fed152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T09:53:29+02:00"
-    },
-    {
-      "id": 277879,
-      "name": "GOURMET Gold Feine Pastete mit Gemüse, mit Forelle und Tomaten, 12 x 85g | Katzenfutter nass",
-      "category": "sonstiges",
-      "price": 4.49,
-      "priceBefore": 7.8,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xnyVQqGnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e7f3f0b92b29c1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T09:53:04+02:00"
     }
   ]
 }
