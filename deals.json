@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T03:44:25.200230+00:00",
+  "updated_at": "2026-12-30T03:46:27.047340+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318453,
+      "name": "Brüder Mannesmann Werkzeug M 1561 Stecktülle mit Schlauchanschluss, 6 mm",
+      "category": "werkzeug",
+      "price": 0.9,
+      "priceBefore": 2.28,
+      "discount": 61,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31CV5EZViBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9517bfb55c046b94?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:45:59+02:00"
+    },
+    {
+      "id": 303954,
+      "name": "Commichef 5-teiliges Kochgeschirrset aus dreilagigem Edelstahl, inklusive 14 cm, 16 cm, 18 cm, 20 cm Töpfen mit Deckel und 24 cm Bratpfanne, stapelbar",
+      "category": "haushalt",
+      "price": 104.38,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41aqy-CUrbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a353889bfb9bb85?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:45:59+02:00"
+    },
     {
       "id": 293069,
       "name": "Meross Thermostat Heizung Smart, mit Batterien 2-Draht, Matter Over Thread | Kesselthermostat, Home Assistant/Alexa/Homekit, Temperatur/Luftfeuchtigkeit, Hochpr",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b6ea9894a4dd9448?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:43:39+02:00"
-    },
-    {
-      "id": 281363,
-      "name": "Vlazom Herren Schlafanzug Lang Flanell Pyjama Set Winter Wärmer Fleece Hausanzug Zweiteiliger Schlafanzug（L，Dunkelgrau）",
-      "category": "mode",
-      "price": 23.99,
-      "priceBefore": 39.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31tLnXU2yvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1b311cdc02bcd64?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:42:09+02:00"
-    },
-    {
-      "id": 200939,
-      "name": "Paco Home Hochflor Teppich Wohnzimmer rutschfest Fellteppich Shaggy Flauschig Weich Modern Kunstfell Fell Imitat Einfarbig, Grösse:80x150 cm, Farbe:Grau",
-      "category": "haushalt",
-      "price": 11.96,
-      "priceBefore": 19.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Qm9tJnV8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/842cfc97057790e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:41:29+02:00"
     }
   ]
 }
