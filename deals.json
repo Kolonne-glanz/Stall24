@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T16:22:25.634504+00:00",
+  "updated_at": "2026-12-30T16:24:24.570129+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 2364,
+      "name": "UGREEN USB C Ladegerät 30W, 3-Port GaN Netzteil, PD iPhone Chrager | PD Schnellladegerät, tragbar für unterwegs, Kompatibel mit iPhone 18 Pro, 17, iPad, Galaxy ",
+      "category": "elektronik",
+      "price": 10.99,
+      "priceBefore": 15.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21CQRZMNJvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68e581bacf13121d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:23:24+02:00"
+    },
     {
       "id": 283090,
       "name": "Saodimallsu Damen Leichte Pullover V Ausschnitt Herbst Oberteile,Beige,L | Langarm Strickpullover Elegant Feinstrickpullover lässige Pulli Winter Einfarbig Swea",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/72ba7e38a6cba68c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T15:38:19+02:00"
-    },
-    {
-      "id": 319788,
-      "name": "DANISH ENDURANCE Bio-Baumwolle Tennissocken, Herren & Damen, 3 & 6 Paar, Weiß Mehrfarbig Retro (1 x Roter/blauer Streifen, 1 x Schwarzer Streifen, 1 x Grüner/ge",
-      "category": "mode",
-      "price": 19.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31OID2ai7vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62e1f1ac3d26b78f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:37:44+02:00"
     }
   ]
 }
