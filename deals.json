@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T08:24:26.831115+00:00",
+  "updated_at": "2026-12-30T08:26:22.840751+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 309933,
+      "name": "LONTEK Laufband für Zuhause Klappbar mit Steigung | Laufbänder 12KM/H, Treadmill for Home mit 3,0-PS-Motor und LED-Anzeige, Max Belastung 160KG",
+      "category": "sonstiges",
+      "price": 189.99,
+      "priceBefore": 299.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41pv+KgwDPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47aceb63b618e036?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T09:25:44+02:00"
+    },
+    {
+      "id": 99675,
+      "name": "Einhorn Schlüpft Regenbogeneier, 6er Pack Einhorn Geschenke für Mädchen | Ostern Geschenke für Kinder ab 3 Jahren, Einhorn Ei Spielzeug, Geschenk Mädchen 4 ",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 11.98,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410zrOKlvZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df5e53b76bedd326?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T09:24:49+02:00"
+    },
     {
       "id": 318879,
       "name": "KEFITEVD Weste Herren Winter Ärmellose Thermo Taschen Fleeceweste Herbst | Robustes Dunkelblau, Winddicht und Wasserabweisend, Fleecegefüttert, Hoher Kragen mit",
@@ -2384,23 +2418,6 @@
       "updated": "2026-12-30T08:33:04+02:00"
     },
     {
-      "id": 318738,
-      "name": "LONTEK Laufband für Zuhause Klappbar mit Steigung | Laufbänder 12KM/H, Treadmill for Home mit 3,0-PS-Motor und LED-Anzeige, Max Belastung 160KG",
-      "category": "sonstiges",
-      "price": 159.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41pv+KgwDPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/184dad1503da799d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T08:32:59+02:00"
-    },
-    {
       "id": 138277,
       "name": "Bosch Stabmixer CleverMixx, abnehmbarer Mixfuß, Ergonomischer Griff, leichtes Gehäuse, 4-Klingen-Messer, einfache Reinigung, 400 W, weiß/rot, MSM14000",
       "category": "haushalt",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e0914c437022c37f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T07:39:49+02:00"
-    },
-    {
-      "id": 318626,
-      "name": "HELA - Gewürz Ketchup Curry delikat 800 ml - mit 30 % weniger Zuckergehalt, ohne Süßungsmittel - mild-würziger Curry Ketchup - vegan, glutenfrei, ohne Konservie",
-      "category": "lebensmittel",
-      "price": 2.58,
-      "priceBefore": 3.39,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Du2IrtTqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9c0accbb46827df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T07:39:04+02:00"
     }
   ]
 }
