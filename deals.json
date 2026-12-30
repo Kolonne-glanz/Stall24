@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T18:10:39.993691+00:00",
+  "updated_at": "2026-12-30T18:12:42.205314+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 153716,
+      "name": "Vitamin B Komplex 365 Tabletten - B Komplex mit B12 - alle 8 B-Vitamine (B1, B2, B3, B5, B6, B7, B9, B12) + Co-Faktoren Cholin & Myo-Inositol, laborgeprüft mit ",
+      "category": "drogerie",
+      "price": 8.44,
+      "priceBefore": 9.94,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qYiQA01WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/44b1c0d35d342443?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:11:19+02:00"
+    },
     {
       "id": 285290,
       "name": "Zeller 13130 Fußbank, Kiefer ca. 39x19x21cm, Schemel, Fußbank, Holzhocker, Fußhocker",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b0038cdf6aff1d80?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:14:24+02:00"
-    },
-    {
-      "id": 320015,
-      "name": "SEAFEW Reisetasche Damen Sporttasche 40x30x20 Ryanair Handgepäck Tasche | Weekender Bag Schwimmtasche Wasserdicht Travel Duffle Bag Wickeltasche Trainingstasche",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 26.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dvLzAcwLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b41e78b2e5334a4f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:14:19+02:00"
     }
   ]
 }
