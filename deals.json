@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:10:42.148193+00:00",
+  "updated_at": "2026-12-30T03:12:26.853710+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 148987,
+      "name": "Medizinische Kompressionsstrümpfe für Damen und Herren aus 60% Bio-Baumwolle (Beige, M+ (38-40))",
+      "category": "mode",
+      "price": 23.86,
+      "priceBefore": 29.9,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yduZhj8tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0fd2b31c1c3a4dc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:11:19+02:00"
+    },
     {
       "id": 318422,
       "name": "Schiesser Jungen 3 PACK Boxershorts - 95/5 Baumwolle - Größe 92 bis 140 | Unterwäsche",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b14d5159518e1a27?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:18:54+02:00"
-    },
-    {
-      "id": 205148,
-      "name": "MAGCOMSEN Herrenpullover Langarm Warm Fleece Sweatshirt Warm Sweater | Rundhals Casual Tops,Gefütterter Stoff,Warm Baumwolle Pulli,Ohne Kapuze,Laufpullover Für ",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 41.98,
-      "discount": 52,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31HJBk51KVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28cea184967ef132?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:18:09+02:00"
     }
   ]
 }
