@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T17:08:44.868409+00:00",
+  "updated_at": "2026-12-30T17:10:43.820315+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 78379,
+      "name": "Drsaec Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4 | Neue 4 Mic Kabellose Kopfhörer ENC Noise Cancelling Wireless Earbuds 48H Tiefer Bass, IP7 ",
+      "category": "elektronik",
+      "price": 22.79,
+      "priceBefore": 32.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41U70vrWo1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8ad9a1dfd662f24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:09:49+02:00"
+    },
     {
       "id": 8410,
       "name": "LISTERINE Cool Mint Mild Mundspülung, 6 x 500 ml | Antibakterielles Mundwasser mit ätherischen Ölen, bekämpft wirksam Bakterien, zur täglichen Zahnpflege",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b063a47a915d3a31?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:38:59+02:00"
-    },
-    {
-      "id": 319911,
-      "name": "roba Umbauseiten Universal für Kombi-Kinderbetten 70 x 140 cm – zum Umbau zum Juniorbett – bis 50 kg – Weiß",
-      "category": "baby",
-      "price": 46.99,
-      "priceBefore": 69.9,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21eTD7s+QcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/63f690e9b14c4902?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:38:49+02:00"
     }
   ]
 }
