@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T05:10:43.967897+00:00",
+  "updated_at": "2026-12-30T05:12:26.261194+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 231346,
+      "name": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
+      "category": "sonstiges",
+      "price": 117.0,
+      "priceBefore": 239.9,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89081ae0c1d5223f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:11:19+02:00"
+    },
+    {
+      "id": 289469,
+      "name": "DIGITUS LAN Kabel Cat 6 – 5 m – U/UTP Ungeschirmt – Gelb | 1 Gbit/s – PoE++ – AWG 27/7 – LSZH – RJ45 Netzwerkkabel Patchkabel – Kompatibel zu Cat 6A und Cat 5e",
+      "category": "elektronik",
+      "price": 2.78,
+      "priceBefore": 4.79,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31SuvS+0+-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/98bd75ce0d1d8e71?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:11:09+02:00"
+    },
     {
       "id": 104399,
       "name": "Super Mario Galaxy + Super Mario Galaxy 2 - [Nintendo Switch]",
@@ -3098,23 +3132,6 @@
       "updated": "2026-12-30T01:58:09+02:00"
     },
     {
-      "id": 231346,
-      "name": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
-      "category": "sonstiges",
-      "price": 117.0,
-      "priceBefore": 239.9,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89081ae0c1d5223f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:55:44+02:00"
-    },
-    {
       "id": 318321,
       "name": "VAYDEER Mouse Jiggler, USB Mausbeweger, Blau | treiberfreies Plug-and-Play, leiser Betrieb, für macOS und Linux, für Homeoffice und PC",
       "category": "elektronik",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4fb969fde283668f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:39:54+02:00"
-    },
-    {
-      "id": 295874,
-      "name": "Elgato Wave Mic Arm Pro Weiß, Gasfeder-Mikrofonarm | Trägt bis 3 kg, geräuschlose Gasfeder-Verstellung, versteckte Kabelkanäle, gepolsterte Klemme",
-      "category": "elektronik",
-      "price": 149.99,
-      "priceBefore": 199.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/210Z24h8QnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/551ed825478b65b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:38:04+02:00"
     }
   ]
 }
