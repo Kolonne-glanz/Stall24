@@ -163,28 +163,46 @@
     .theme-btn:active { transform: scale(0.95); }
     .theme-btn.muted { opacity: 0.55; background: var(--input-bg); }
 
-    /* Einstellungen-Drawer */
+    /* Einstellungen-Popup (zentriert) */
     .settings-backdrop[hidden] { display: none; }
     .settings-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 23, 0.62);
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(4px);
       display: flex;
-      justify-content: flex-end;
+      justify-content: center;
+      align-items: center;
+      padding: max(16px, env(safe-area-inset-top, 0px)) 16px max(16px, env(safe-area-inset-bottom, 0px));
       z-index: 2000;
+      animation: settingsFadeIn 0.16s ease-out;
+    }
+
+    @keyframes settingsFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
 
     .settings-panel {
-      width: min(360px, 92vw);
-      height: 100%;
+      width: 100%;
+      max-width: 430px;
+      max-height: calc(100dvh - 32px);
       background: var(--card);
       color: var(--text);
-      border-left: 1px solid var(--border);
-      padding: calc(env(safe-area-inset-top, 0px) + 56px) 20px 24px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      padding: 20px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
       gap: 16px;
+      animation: settingsPopIn 0.18s ease-out;
+    }
+
+    @keyframes settingsPopIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
     .settings-header {
@@ -195,16 +213,16 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .settings-header h2 { font-size: 1.05rem; font-weight: 800; }
+    .settings-header h2 { font-size: 1.08rem; font-weight: 800; }
 
     .settings-close {
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 700;
       cursor: pointer;
       flex-shrink: 0;
@@ -1269,13 +1287,22 @@
       els.settingsVersion.textContent = getCurrentAppVersion();
     }
 
-    els.settingsToggle.addEventListener("click", () => {
+    function openSettings() {
       syncSettingsInfo();
       els.settingsBackdrop.hidden = false;
-    });
-    els.settingsClose.addEventListener("click", () => { els.settingsBackdrop.hidden = true; });
+    }
+
+    function closeSettings() {
+      els.settingsBackdrop.hidden = true;
+    }
+
+    els.settingsToggle.addEventListener("click", openSettings);
+    els.settingsClose.addEventListener("click", closeSettings);
     els.settingsBackdrop.addEventListener("click", (e) => {
-      if (e.target === els.settingsBackdrop) els.settingsBackdrop.hidden = true;
+      if (e.target === els.settingsBackdrop) closeSettings();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !els.settingsBackdrop.hidden) closeSettings();
     });
     els.settingsMinDiscount.addEventListener("change", (e) => { changeMinDiscount(e.target.value); });
     els.settingsShareApp.addEventListener("click", () => { void shareStall24App(); });
@@ -1656,11 +1683,6 @@
       } catch {
         showToast("Merkliste konnte nicht gespeichert werden");
       }
-    }
-
-    function isBookmarked(deal) {
-      const key = getDealKey(deal);
-      return loadBookmarks().some(item => getDealKey(item) === key);
     }
 
     function toggleBookmark(deal) {
