@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T14:54:25.022445+00:00",
+  "updated_at": "2026-12-30T14:56:25.962941+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319822,
+      "name": "ROTH Krimi & Bio-Tee-Adventskalender - 24 Bio-Teesorten & 24 Kurzkrimis zum Lesen - Tee Adventskalender für Krimifans, ohne Schokolade",
+      "category": "lebensmittel",
+      "price": 6.95,
+      "priceBefore": 14.99,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51NidHGo1pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9b4c222c3b9058f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:54:49+02:00"
+    },
     {
       "id": 300834,
       "name": "TRIXIE Napf, oval, Pfoten/Fische-Motiv, Keramik, 0,2 l/15 × 10 cm, Diverse",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b78f38d61c7f50fa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:57:14+02:00"
-    },
-    {
-      "id": 319569,
-      "name": "Superfit Mädchen Sparkle Sandale, Beige 4010, 33 EU",
-      "category": "mode",
-      "price": 28.41,
-      "priceBefore": 64.95,
-      "discount": 56,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31IxpR+-OoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5fc49bcef8086480?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:57:09+02:00"
     }
   ]
 }
