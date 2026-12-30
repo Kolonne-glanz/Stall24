@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T15:56:24.759444+00:00",
+  "updated_at": "2026-12-30T15:58:46.423104+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 102238,
+      "name": "Garnier Wahre Schätze Pflegendes Öl-Shampoo Argan- & Camelia-Öl, pflegt intensiv, verleicht Glanz und Geschmeidigkeit, 3 x 250 ml",
+      "category": "drogerie",
+      "price": 6.75,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51BBj99QozL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16908a41ba2c2b69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:58:34+02:00"
+    },
+    {
+      "id": 319970,
+      "name": "TaroKitc Verstellbare Schlittschuhe für Kinder Jungen Mädchen, Kinder Eislaufschuhe mit Komfortables Fußbett & Edelstahlkufen, ideal für Anfänger (M, Rot)",
+      "category": "sonstiges",
+      "price": 39.99,
+      "priceBefore": 65.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/512d-VX5WxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ad658de76f497ee?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:57:09+02:00"
+    },
     {
       "id": 292146,
       "name": "Frelisty Bodycam Körperkamera Mini mit 1800mAh Ladecase, Action Cam,Schwarz | 1.47 \"Display,2.7K 30fps,32GB Speicherkarte,10+ Montagezubehör,Helmkamera,POV,Fahr",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/08513c3ffe711e3b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T15:12:14+02:00"
-    },
-    {
-      "id": 319719,
-      "name": "Philips Hue E27 Filament Lampe | White Ambiance, Alle Weißtöne, 550 lm, Dimmbar, Leuchtmittel für das Hue Lichtsystem, App- und Sprachsteuerung, Smart Home",
-      "category": "haushalt",
-      "price": 24.95,
-      "priceBefore": 34.99,
-      "discount": 29,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31R5KMeg4BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/265bbdd92816a033?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:12:09+02:00"
-    },
-    {
-      "id": 319718,
-      "name": "COMOOKA Einzugsgeschenke Wohnung Brotkorb Stoff Einweihungsgeschenk Haus Brötchen Brot und Salz Geschenk zum Einzug in Haus Neue Wohnung Brottasche Modern",
-      "category": "haushalt",
-      "price": 8.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-tp0u8C+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/11f22a0cf59a43d9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:12:04+02:00"
     }
   ]
 }
