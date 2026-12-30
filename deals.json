@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T06:16:23.901374+00:00",
+  "updated_at": "2026-12-30T06:18:23.768542+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297761,
+      "name": "Retevis EZTalk 680 DIY Walkie Talkie Kinder, Experimente für Kinder 6+ | Wiederholte Montage, Kinderspielzeug, Spielerisch die Wissenschaft Entdecken, Spielzeug",
+      "category": "elektronik",
+      "price": 5.69,
+      "priceBefore": 24.99,
+      "discount": 77,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/518vx9-xlyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0090a8f796fc422f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:17:19+02:00"
+    },
+    {
+      "id": 248703,
+      "name": "Hasbro Gaming Doktor Bibber Bluey Edition Brettspiel für Kinder − elektronisches Spiel mit Geräuschen und All-in-One Tragebox − 2 Spielarten − 1+ Spieler − 10 M",
+      "category": "spielzeug",
+      "price": 27.99,
+      "priceBefore": 34.99,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51er3HMga5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/38620581a6e0f4e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:16:34+02:00"
+    },
     {
       "id": 157022,
       "name": "Ravensburger Paw Patrol Lotti Karotti - Kinderspiel ab 4 Jahre | Spiel für 2-4 Spieler, Spiele-Klassiker mit den Serienhelden aus PAW Patrol, Geschenk für Junge",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/85668636657e14d0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T02:27:29+02:00"
-    },
-    {
-      "id": 318343,
-      "name": "Fußball Hürden, 2pcs Koordinationshürden Agility Trainings Hürden Hürdenset Geschwindigkeit Hürden Höhenverstellbar Sport Agilität Training Hürden Fußball Fußba",
-      "category": "sonstiges",
-      "price": 3.72,
-      "priceBefore": 18.18,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318XID0FasL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2cfe61994af396b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T02:21:59+02:00"
-    },
-    {
-      "id": 265405,
-      "name": "KGORGE Blickdichte Scheibengardinen Küche Modern Schlaufenvorhang Kurz | Grau, H125 x B90 cm, Schlaufenschal 2er Set, Thermovorhang Kälteschutz, Verdunkelung, S",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 16.95,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rAokLoNCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1cdd413bc52b9f93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T02:21:09+02:00"
     }
   ]
 }
