@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:12:23.877000+00:00",
+  "updated_at": "2026-12-30T00:14:40.332285+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 247631,
+      "name": "LEGO Marvel Spider-Man Jagt den Gefängnistransporter 76349 | Superhelden Spielzeug ab 8 Jahren, Jungen & Mädchen, Fahrzeug, 4 Minifiguren inkl. Tombstone & Tara",
+      "category": "spielzeug",
+      "price": 34.99,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/5137Lwj8HFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0100d31279faa1a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:12:59+02:00"
+    },
+    {
+      "id": 318295,
+      "name": "Instant Heißluftfritteuse Ofen 13L mit XXL Fassungsvermögen, 9 Programmen und Drehspieß - Frittieren, Grillen, Braten, Rösten, Backen, Toasten, Aufwärmen, Dehyd",
+      "category": "haushalt",
+      "price": 85.0,
+      "priceBefore": 149.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41hgZfmsqnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a4910a4ef3cd24e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:12:34+02:00"
+    },
     {
       "id": 291422,
       "name": "Logitech G Astro A50 X Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset + Basisstation, PLAYSYNC, Bluetooth, HDMI 2.1 Passthru - Schwarz",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/81f45dc11bc4de7b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:32:44+02:00"
-    },
-    {
-      "id": 302418,
-      "name": "Calvin Klein Low Top",
-      "category": "mode",
-      "price": 34.62,
-      "priceBefore": 129.9,
-      "discount": 73,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31HnF8VYAWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ddc8080a86d17449?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:32:29+02:00"
-    },
-    {
-      "id": 318046,
-      "name": "Junk Food NFL - Tampa Bay Buccaneers - Team Spotlight - Unisex Adult Pullover Fleece Hoodie for Men and Women - Size Medium",
-      "category": "mode",
-      "price": 10.36,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41PFzmdr4HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/05a80af6b9c1f5e2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:32:29+02:00"
     }
   ]
 }
