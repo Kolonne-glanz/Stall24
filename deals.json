@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:24:42.503948+00:00",
+  "updated_at": "2026-12-30T17:26:26.412418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320196,
+      "name": "Überwachungskamera Innen 4K WLAN, Mini Kamera für Zuhause und Büro mit 160° Weitwinkel und Nachtsicht, App-Benachrichtigungen bei Bewegung, Datenspeicherung auf",
+      "category": "werkzeug",
+      "price": 29.99,
+      "priceBefore": 99.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/417zjZeNVRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3748f653820f74d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:25:39+02:00"
+    },
+    {
+      "id": 318080,
+      "name": "Ninja StaySharp Edelstahl-Messerset, 6-teilig, Messerschärfer, Weiß | Integrierter Messerschärfer, Küchen- und Kräuterschere - K62006EUWH",
+      "category": "haushalt",
+      "price": 99.99,
+      "priceBefore": 189.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ZE0yPqaqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d5b956ec217afb7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:25:39+02:00"
+    },
     {
       "id": 320194,
       "name": "MjAMjAM - Snackbox - zartes Hühnerbrustfilet , 40 gm (5er Pack)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d95133660497abc6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:50:04+02:00"
-    },
-    {
-      "id": 319945,
-      "name": "Calvin Klein Damen Lounge Shorts French Terry Badge Logo mit Tunnelzug, Grün (Phantom Green), XS",
-      "category": "mode",
-      "price": 12.33,
-      "priceBefore": 55.99,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xGYXlC+9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/da41c55aab82bea1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:49:49+02:00"
-    },
-    {
-      "id": 319944,
-      "name": "THE SET Damen Schlafanzüge 2er-Pack U-Boot-Ausschnitt Ballonhose L",
-      "category": "mode",
-      "price": 20.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dHnVoZwVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e321811a169602f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:49:44+02:00"
     }
   ]
 }
