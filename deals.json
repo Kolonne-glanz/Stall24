@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T08:42:23.079137+00:00",
+  "updated_at": "2026-12-30T08:44:23.167293+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 1652,
+      "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
+      "category": "drogerie",
+      "price": 9.95,
+      "priceBefore": 17.95,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41LcEkVL5YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca9fd4ab3886a1a1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T09:43:44+02:00"
+    },
+    {
+      "id": 182915,
+      "name": "Elektrische Luftpumpe, Akku Fahrradpumpe, Tragbarer Reifenfüller mit Memory, 90s Schnellaufpumpen, Auto-Stopp, präzise Druckkontrolle, LED/SOS bei Pannen, 30 Mi",
+      "category": "werkzeug",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51-OEKjJHfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3d90085baaec5388?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T09:42:54+02:00"
+    },
     {
       "id": 76227,
       "name": "Samsung T7 microSD-Karte, 512 GB, Speicherkarte, MB-MB512T/WW | Gaming-Speicherkarte, UHS-I U3, Full HD & 4K UHD, 170 MB/s Lesen, Für Smartphone, Tablet & Handh",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1e4bbeb229226225?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T08:07:44+02:00"
-    },
-    {
-      "id": 318669,
-      "name": "Legero Weiblich T4 RUN Schwarz 0100",
-      "category": "mode",
-      "price": 65.55,
-      "priceBefore": 170.0,
-      "discount": 61,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21fF10thyoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6d3ae1a45fcd1a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T08:07:09+02:00"
-    },
-    {
-      "id": 251779,
-      "name": "PUSTEFIX Nachfüllflasche Maxi 1000ml | Seifenblasenlösung zum Nachfüllen | Für alle PUSTEFIX-Spiele | Gebrauchsfertig ohne Mischen und Verdünnen | ab 4 Jahren",
-      "category": "spielzeug",
-      "price": 3.6,
-      "priceBefore": 6.49,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41iFo557XhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67a8a23f2a02ae78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T08:06:59+02:00"
     }
   ]
 }
