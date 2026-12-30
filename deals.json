@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:44:36.606687+00:00",
+  "updated_at": "2026-12-30T05:46:24.630280+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 114666,
+      "name": "Fossil Herren Braun Leder Geldbörse, MLG0800212",
+      "category": "mode",
+      "price": 27.86,
+      "priceBefore": 89.0,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ym0GA-DtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ee1ee4cb9ee96f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:45:09+02:00"
+    },
     {
       "id": 297636,
       "name": "Amazon Echo Dot Kids (5. Gen.), Regenbogenwirbel | Kindgerechte Alexa, Smarter WLAN- und Bluetooth-Lautsprecher, Mit sattem Klang, 1 Jahr Kids+ enthalten",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/46bfa6e175b32390?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T01:11:49+02:00"
-    },
-    {
-      "id": 291420,
-      "name": "Logitech G Astro A50 Lightspeed + Grand Theft Auto VI - PS5 | Kabelloses Gaming-Headset + Basisstation (5. Generation), PRO-G Graphene, 3-System-Umschaltung, US",
-      "category": "elektronik",
-      "price": 278.93,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41BtIIH8vxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ff68c3523a7f312?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:11:29+02:00"
     }
   ]
 }
