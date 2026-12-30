@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T12:42:27.301011+00:00",
+  "updated_at": "2026-12-30T12:44:25.325056+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319539,
+      "name": "JACK & JONES Male Plus Size Chinos Marco Cooper | Regular Fit, Einfarbig, Casual, Bei max. 30°C waschen",
+      "category": "mode",
+      "price": 22.61,
+      "priceBefore": 39.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/318aPT9-k7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f0b6c6d9f3d1892?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:42:59+02:00"
+    },
+    {
+      "id": 5642,
+      "name": "Brennenstuhl Ecolor Steckdosenleiste 4-fach | Mehrfachsteckdose mit Schalter und 1,5m Kabel, schwarz/weiß",
+      "category": "werkzeug",
+      "price": 6.21,
+      "priceBefore": 9.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31oUrcNGciL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2ef9bbff0cb378a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:42:54+02:00"
+    },
     {
       "id": 319537,
       "name": "Amorea Du bist großartig Du bist wichtig Du Machst einen Unterschied Du wirst unglaublich geschätzt Decke für Frau Mann Dankeschön-Geschenk Geburtstag Weihnacht",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/aed611858442a4a7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T12:00:59+02:00"
-    },
-    {
-      "id": 319288,
-      "name": "Aigle PARCOURS 2 VAR – Herren-Gummistiefel, Ermüdungsfrei | wadenhoch mit verstellbarem Riemen, Ideal für Jagd, Arbeit und Landwirtschaft, 100 % wasserdicht",
-      "category": "mode",
-      "price": 101.0,
-      "priceBefore": 190.0,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31JUsDb3qJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c79a97997395df67?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:00:24+02:00"
-    },
-    {
-      "id": 220089,
-      "name": "UGREEN Bluetooth 5.4 Adapter Flugzeug Bluetooth Transmitter Sender Airfly | 19 Std, Bluetooth Splitter für 2 Airpods oder Kopfhörer,Sender für 3,5mm AUX Klinke,",
-      "category": "elektronik",
-      "price": 16.98,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/3174qInekzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac6905fe390cc379?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:00:09+02:00"
     }
   ]
 }
