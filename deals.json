@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T15:16:26.153548+00:00",
+  "updated_at": "2026-12-30T15:18:25.213799+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 139543,
+      "name": "MIULEE Gardinen Leinen mit ösen Halbtransparent Vorhänge Natural 245x140 cm | 2er Set, Leinenoptik Modern Voile Ösenvorhang, für Wohnzimmer Kinderzimmer Raumtei",
+      "category": "haushalt",
+      "price": 19.97,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/512EHe2luNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef7f8fda4c5e1df4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:17:29+02:00"
+    },
+    {
+      "id": 319709,
+      "name": "Aoxun Brennholzregal mit Abdeckung, Brennholzhalter und wasserdichter 600D-Oxford-Abdeckung für Kamin, Terrasse, Brennholzregal für drinnen und draußen, 132 x 3",
+      "category": "haushalt",
+      "price": 19.24,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hoHIzBg+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/639bb4ace5f08915?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:17:19+02:00"
+    },
     {
       "id": 298248,
       "name": "Ruzava 2027 Laptop 15,6 Zoll Win11 Pro Core i3 2,9 GHz 8 GB RAM 256 GB SSD | Computer 1920x1080 HDMI WiFi Notebook mit Beleuchteter Tastatur Nummernblock Finger",
@@ -2656,23 +2690,6 @@
       "updated": "2026-12-30T15:06:09+02:00"
     },
     {
-      "id": 319709,
-      "name": "Aoxun Brennholzregal mit Abdeckung, Brennholzhalter und wasserdichter 600D-Oxford-Abdeckung für Kamin, Terrasse, Brennholzregal für drinnen und draußen, 132 x 3",
-      "category": "haushalt",
-      "price": 19.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31hoHIzBg+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/639bb4ace5f08915?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:05:29+02:00"
-    },
-    {
       "id": 319708,
       "name": "leikefitness Fahrradtrainer, Klappbar Heimtrainer Fitnessfahrrad, Multifunktionale Ergometer Fitnessgerät Sportgerät Zuhause mit 12-Stufiger Widerstand, Pulsmes",
       "category": "sonstiges",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9559dd6a313818c1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T14:21:14+02:00"
-    },
-    {
-      "id": 319614,
-      "name": "FitFlop F-Mode Leder Stiefeletten",
-      "category": "mode",
-      "price": 23.0,
-      "priceBefore": 36.8,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31DcsfimfML._SL500_.jpg",
-      "url": "https://s.pirat.deals/6482cba5e38fa9c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:20:39+02:00"
     }
   ]
 }
