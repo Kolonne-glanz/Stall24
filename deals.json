@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:50:42.755975+00:00",
+  "updated_at": "2026-12-30T23:52:35.464614+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298864,
+      "name": "TECKNET Solarlampen für Außen Garten, Warmweiß & 6 Farben & RGB, Solar Wandleuchte Aussen mit 8 Lichtfarben, Effizientes Laden, IP66 Wasserdicht Solarleuchten f",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 29.99,
+      "discount": 57,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51MJHz3if8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f56135dd1546597?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:51:59+02:00"
+    },
+    {
+      "id": 320751,
+      "name": "vancasso Silbernes Besteckset 24-teilig für 6 Personen, 18/10 Edelstahl, Spülmaschinenfest, Elegante Geschenkbox, Besteckset mit Menügabeln, Menümessern, Menülö",
+      "category": "haushalt",
+      "price": 28.28,
+      "priceBefore": 29.77,
+      "discount": 5,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41O-3hK5bsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8ca8d3d41259bd69?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:51:19+02:00"
+    },
     {
       "id": 146669,
       "name": "Clementoni Mein Stift-Atelier mit über 50 Accessoires | Bastelset zum Stifte selber machen, Kreativspielzeug & Geschenk-Set für Kinder ab 6 Jahren, 59415",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/521bd360458e59ed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:26:19+02:00"
-    },
-    {
-      "id": 308399,
-      "name": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Trip",
-      "category": "mode",
-      "price": 50.99,
-      "priceBefore": 75.0,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31+2J0SIdoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e9dd05eda3dc95f9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:25:44+02:00"
-    },
-    {
-      "id": 239114,
-      "name": "NATURTREU® Guarana Kapseln mit Mate, Grüner Tee, Grüner Kaffee, L-Tyrosin | und B-Vitaminen - Über 100mg Koffein - Koffeintabletten vegan & natürlich - Munterma",
-      "category": "drogerie",
-      "price": 13.29,
-      "priceBefore": 18.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51904mi0FlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7bafef5a52516a73?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:22:34+02:00"
     }
   ]
 }
