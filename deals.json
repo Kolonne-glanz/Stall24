@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T22:20:42.154431+00:00",
+  "updated_at": "2026-12-30T22:22:26.367932+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 12139,
+      "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
+      "category": "medien",
+      "price": 69.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51q6t7N+7tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6fb68fb8e57298b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:22:19+02:00"
+    },
     {
       "id": 209519,
       "name": "Russell Hobbs Reisebügeleisen, 110-240V, Edelstahlsohle, Leichtes Design | Dualspannungsfunktion für weltweite Nutzung, Trocken- und Sprühfunktion, Temperaturre",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
       "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:30:54+02:00"
-    },
-    {
-      "id": 275823,
-      "name": "TCL 98RM7L RGB-Mini LED 98 Zoll Fernseher, 4K Smart TV, Google TV, HDR10+ | 2880 RGB-Farbzonen, 2000 Nits Spitzenhelligkeit, Dolby Vision IQ & Atmos, 2.1 Onkyo ",
-      "category": "elektronik",
-      "price": 1879.0,
-      "priceBefore": 3099.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51hRmyqEQUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3676f3b179fc1bd5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:30:54+02:00"
     }
