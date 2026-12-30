@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T04:04:24.954274+00:00",
+  "updated_at": "2026-12-30T04:06:30.839268+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318464,
+      "name": "ASUS Prime Radeon RX 9070 XT OC Edition Gaming Grafikkarte, 16 GB GDDR6 | AMD Radeon RX 9070 XT, PCIe 5.0, 1x HDMI 2.1b, 3X DisplayPort 2.1a, 2.5-Slot-Design",
+      "category": "elektronik",
+      "price": 810.38,
+      "priceBefore": 989.0,
+      "discount": 18,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VDXyYvjmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91a3c3edb2e89894?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:06:24+02:00"
+    },
+    {
+      "id": 318463,
+      "name": "CORSAIR Vengeance RS DDR5 32GB (2 x 16GB) Bis zu 6000MHz AMD Intel RAM | Arbeitsspeicher für Gaming-PCs, Kompatibel mit AMD EXPO und Intel XMP 3.0, CL38, Weiß, ",
+      "category": "elektronik",
+      "price": 680.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/314Ld09niAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/731132fb29ae0c99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:05:54+02:00"
+    },
     {
       "id": 135643,
       "name": "Giftota Geldgeschenk Hochzeit, LED Flaschenlicht Hochzeitsgeschenke | Hochzeitsgeschenke für Brautpaar, Kreative Geldgeschenke Verpackung, Geschenkideen Geldges",
@@ -546,23 +580,6 @@
       "url": "https://s.pirat.deals/b22d619a6500d3e7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T04:18:19+02:00"
-    },
-    {
-      "id": 304952,
-      "name": "CORSAIR Vengeance RS DDR5 32GB (2 x 16GB) Bis zu 6000MHz AMD Intel RAM | Arbeitsspeicher für Gaming-PCs, Kompatibel mit AMD EXPO und Intel XMP 3.0, CL38, Grau, ",
-      "category": "elektronik",
-      "price": 586.57,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315S0LuJsHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/146e2f23fb4f4b3e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T04:18:14+02:00"
     },
     {
       "id": 301243,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0314dcb725bf7bff?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:54:59+02:00"
-    },
-    {
-      "id": 318210,
-      "name": "NEXT Baby Mädchen Babyschlafanzüge mit Zweiwege-RV, 3er-Pack Pink Brunch 62-68",
-      "category": "mode",
-      "price": 21.0,
-      "priceBefore": 35.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31+9KePuvfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/782b7c3632e602bc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:54:14+02:00"
     }
   ]
 }
