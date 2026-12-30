@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T19:22:24.742311+00:00",
+  "updated_at": "2026-12-30T19:24:24.184613+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320403,
+      "name": "Vanlgs Pilates Kit 13 Stück Home Essentials Workout Kit mit 13\" Ring, 10\" Ball und Widerstandsbänder für Frauen zu Hause, Ausrüstung Set für Anfänger",
+      "category": "sonstiges",
+      "price": 12.93,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Oc0r7XG8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6aadd8b203d5d7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:23:19+02:00"
+    },
+    {
+      "id": 126010,
+      "name": "Xiaomi Portable Electric Air Compressor 2 Elektrische luftpumpe | 150 PSI 6 voreingestellte Modi Geeignet für Auto, Motorräder, Fahrräder, Roller und Bälle, xia",
+      "category": "sonstiges",
+      "price": 39.9,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Z9TQk1nLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/14a49eb3c6391134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:22:39+02:00"
+    },
     {
       "id": 320401,
       "name": "KI Touchscreen Bluetooth Kopfhörer, 2027 In Ear Kopfhörer Kabellos ANC+ENC | Kopfhörer Kabellos Bluetooth 5.4 Tiefer Bass, 48 Std Spielzeit Ohrhörer mit 5 EQ-Mo",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ba8e4719a0821feb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:03:14+02:00"
-    },
-    {
-      "id": 177737,
-      "name": "Cuisinart® Chef’s Classic™ Edelstahl-Topf- und Pfannenset, 11-teilig | Induktionsgeeignet | Töpfe & Pfannen | Aluminiumgekapselter Boden | Cool Grip™ Griffe",
-      "category": "haushalt",
-      "price": 109.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KC7N5sEqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/25156c39a2ce955d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:03:04+02:00"
-    },
-    {
-      "id": 320151,
-      "name": "COMFIER Shiatsu Nacken- und Rückenmassagegerät mit Wärme | 3-stufige Kompression, Massagesitzauflage, Rollen- und Punktmassage, 3 Vibrationsstufen, 15-Minuten-T",
-      "category": "drogerie",
-      "price": 229.99,
-      "priceBefore": 279.99,
-      "discount": 18,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41GfrGIzrBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/028a7288ff31d2ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:00:54+02:00"
     }
   ]
 }
