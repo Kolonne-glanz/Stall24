@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:40:38.970241+00:00",
+  "updated_at": "2026-12-30T00:42:24.329085+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318317,
+      "name": "A ADDTOP Solar Powerbank 20000mAh – Solar Ladegerät mit 22.5W Schnellladung, 3 Ausgänge und 4 faltbaren Solarpanels, Ladegerät Externer Akku für Handys und Tabl",
+      "category": "elektronik",
+      "price": 31.44,
+      "priceBefore": 40.73,
+      "discount": 23,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qknZa4RtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ce5bc9c97926213?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:41:19+02:00"
+    },
+    {
+      "id": 318316,
+      "name": "Triumph Damen Wild Azalea Florale WP Bra, Weiss, 70B",
+      "category": "mode",
+      "price": 19.98,
+      "priceBefore": 64.95,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DSvIZEJEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c24c58cbaf7f7cfd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:40:54+02:00"
+    },
     {
       "id": 171398,
       "name": "Anker Zolo 15W Magnetisches kabelloses Ladepad, Qi2-zertifiziert | MagSafe-kompatibel, für iPhone 18/17 / 16/15 / 14/13 / 12 Serie, AirPods. (Nicht für Pixel, o",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c5199d36ce23ad6d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:50:59+02:00"
-    },
-    {
-      "id": 318067,
-      "name": "CRAFTYMELODY 620 Stück 10 Farben Lange Röhren Saatperle 9x2mm Glasperlen Metallicfarben Verdrehte Lose Abstandsperlen Schillernde Perlen",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 7.79,
-      "discount": 10,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61N8A2uz2EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/650c72e3fc0a925f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:48:24+02:00"
-    },
-    {
-      "id": 318066,
-      "name": "fovdtaa Herren Outdoor Wanderhose Arbeitshosen Abnehmbar-Trekkinghose, Atmungsaktiv Outdoorhose Arbeit Hosen Schnell Trockend Sommer Funktionshose Grey 28",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31uTgWtHHwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e95b2087386abe37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:47:24+02:00"
     }
   ]
 }
