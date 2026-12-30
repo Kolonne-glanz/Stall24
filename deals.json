@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T07:24:35.531475+00:00",
+  "updated_at": "2026-12-30T07:26:27.833813+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295311,
+      "name": "2027 Neueste Laptop 15,6 Zoll Core i3, 12GB RAM, 256 GB SSD, TF Erweitern 1TB,WLAN 6, Bluetooth 5.0, Win 11Pro + office365, 5000-mAh Hintergrundbeleuchteter Tas",
+      "category": "elektronik",
+      "price": 329.99,
+      "priceBefore": 899.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/518msj4Mr+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/028fcf530b8cca02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:26:24+02:00"
+    },
+    {
+      "id": 268071,
+      "name": "Jack and Jones Jjebasic Sweat Crew Neck Noos,Black Fit:REG,M",
+      "category": "mode",
+      "price": 18.5,
+      "priceBefore": 29.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31CfAiA61VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/290712e2f27ab941?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:24:54+02:00"
+    },
     {
       "id": 73350,
       "name": "Power Bank, 26800mAh Schnellladen USB-C, 30% Größere Kapazität, Schwarz | mit 3-in-1 Kabel Dual-LED Taschenlampe, Reise-Essential Externer HandyAkkus für iPhone",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6e77601ba49f05cd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T05:21:04+02:00"
-    },
-    {
-      "id": 318469,
-      "name": "Calvin Klein Damen Jeans Hose Mom Foster Blue Tapered Fit, Blau (Foster Blue), 28W/32L",
-      "category": "mode",
-      "price": 44.0,
-      "priceBefore": 89.9,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31zmvFRMgsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9b4f7242293be5b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T05:12:19+02:00"
-    },
-    {
-      "id": 318468,
-      "name": "Calvin Klein Damen Runner Sneaker Eva Laceup Sock Mix ohne Schnürung, Weiß (Bright White/Crystal Grey), 39",
-      "category": "mode",
-      "price": 27.0,
-      "priceBefore": 109.9,
-      "discount": 75,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31qwu6UDbJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6460134c9b2bb734?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T05:12:14+02:00"
     }
   ]
 }
