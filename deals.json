@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:24:36.202905+00:00",
+  "updated_at": "2026-12-30T00:26:23.629334+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292566,
+      "name": "Toshiba 32LV3F63DAZ Fernseher 32 Zoll VIDAA Smart TV mit Full HD Auflösung | HDR | 2X HDMI | 1x USB | Bluetooth | Sprachsteuerung | DTS Virtual X | Triple-Tuner",
+      "category": "elektronik",
+      "price": 189.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VynAxLK1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea7053fed17887f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:25:34+02:00"
+    },
     {
       "id": 318297,
       "name": "AGO Schimmelentferner 500ml Set, stärker als herkömmliche Sprühreiniger | Zu stark zum Sprühen, hochkonzentriertes Anti Schimmel Mittel für Badezimmer, Fugen & ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/791f8874918b3c58?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:33:59+02:00"
-    },
-    {
-      "id": 202775,
-      "name": "Ninja FrostVault isolierte Kühlbox mit Rollen, bis 68 Dosen, Wolkenweiß | Integrierte Dry-Zone-Schublade für Lagerung bei Kühlschranktemperatur, hält EIS tagela",
-      "category": "garten",
-      "price": 99.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419A5zmMfYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9e9b3a274c28f6b7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:33:54+02:00"
     }
   ]
 }
