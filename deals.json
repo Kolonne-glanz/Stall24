@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T05:31:02.687183+00:00",
+  "updated_at": "2026-12-30T05:32:28.303964+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 214975,
+      "name": "Oral-B iO Series 2 Elektrische Zahnbürste, Doppelpack, Schwarz/Pink | Inkl. 2 Aufsteckbürsten, Reise-Etui, GUT GETESTET von STIFTUNG WARENTEST, Electric Toothbr",
+      "category": "drogerie",
+      "price": 63.99,
+      "priceBefore": 119.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51euJhuhG0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b1108751ebffe02?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:32:19+02:00"
+    },
+    {
+      "id": 266319,
+      "name": "Sakugi Klappbarer 3-Etagen Wäscheständer mit Rutschfesten Füßen, 95cm | Innen & Außen, Platzsparend, Metallrahmen, klein, 73,5 x 29cm, Weiß",
+      "category": "haushalt",
+      "price": 19.98,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41U9EqtZbnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8db35fd372e1f890?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:31:14+02:00"
+    },
     {
       "id": 316319,
       "name": "PANDORA Funkelnde Mond Stern Collier Halskette, Sterlingsilber 45 | Mond- und Sternmotive, Cubic Zirkonia und 2 verstellbare Längen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/292bebd464b0abae?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:56:29+02:00"
-    },
-    {
-      "id": 318273,
-      "name": "Novilla Matratzen Topper 120x200 7.5 Höhe Gel Topper Memory Foam MatratzenTopper für Boxspringbett Wohnwagen Schlafsofa Matratzenauflage Bezug Waschbar Oeko-TEx",
-      "category": "haushalt",
-      "price": 52.99,
-      "priceBefore": 82.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31iln7wqGDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3efb1fe5e9ab44f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:55:49+02:00"
-    },
-    {
-      "id": 318272,
-      "name": "hummel Unisex Slimmer Stadil Low Sneaker | Der HUMMEL SLIMMER STADIL LOW – klassischer Style, moderner Komfort und unverwechselbarer Look für Damen und Herren.",
-      "category": "mode",
-      "price": 23.84,
-      "priceBefore": 64.95,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21AscqewPbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70e4eef24d0e547d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:55:40+02:00"
     }
   ]
 }
