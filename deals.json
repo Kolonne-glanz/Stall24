@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T14:01:03.237371+00:00",
+  "updated_at": "2026-12-30T14:02:25.626903+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312001,
+      "name": "Dickie Toys Volvo DHL Truck FH16 (35 cm) - Spielzeug LKW mit Gabelstapler, Licht & Sound - Großes Kinder LKW Spielzeug ab 3 Jahre, Post-Transporter inkl. Batter",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 17.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41AHokrVEPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27ee17d7229707b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:02:19+02:00"
+    },
+    {
+      "id": 245356,
+      "name": "Ball & Cast Gepolsterte Esszimmerstühle 2er Set, Moderne Küchenstühle mit Metallgestell, Bequemer Leinen gepolsterter Beistellstuhl, Elfenbein",
+      "category": "haushalt",
+      "price": 46.28,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31tKe5TYv6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a95f3695af7f578e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:01:44+02:00"
+    },
     {
       "id": 239775,
       "name": "SFEATRU Camping Air Sleeping Mat, isomatte selbstaufblasend-Grün | Liegekomfort, Schnellaufblasung, Integrierte Fußpumpe, Platzsparend, Verdickt, Robust, Leicht",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/14e030870d47d396?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:09:04+02:00"
-    },
-    {
-      "id": 310345,
-      "name": "adidas Damen Essentials 3-Stripes High Waisted Biker Tights, Black/White, L",
-      "category": "sonstiges",
-      "price": 14.9,
-      "priceBefore": 25.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31JRHu29lbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3270a8add250e934?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:08:29+02:00"
-    },
-    {
-      "id": 176477,
-      "name": "Utopia Bedding Bettwäsche 135x200 cm + 1 Kissenbezug 80x80 cm, Marineblau | Bettbezug Mikrofaser mit Reißverschluss, Oeko-TEX Zertifiziert, Einfache Montage – i",
-      "category": "haushalt",
-      "price": 10.19,
-      "priceBefore": 15.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4157Y4Hrh3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/de12328a9f6e7b53?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:07:39+02:00"
     }
   ]
 }
