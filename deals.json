@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:14:24.307804+00:00",
+  "updated_at": "2026-12-30T21:16:30.955571+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 289604,
+      "name": "B.K.Licht - Schreibtischlampe mit Kabelschalter, schwenkbar, drehbar, Tischlampe, Lampe, Nachttischlampe, Tischleuchte, Deko, Bürolampe, Leselampe Bett, Leselic",
+      "category": "haushalt",
+      "price": 22.18,
+      "priceBefore": 32.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31GRZUzOEpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/926a6c14fb3cd1c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:15:54+02:00"
+    },
+    {
+      "id": 320598,
+      "name": "adidas Herren Entrada 26 Sweat Teamwear Pants, Team Light Grey/White, XL",
+      "category": "sonstiges",
+      "price": 30.49,
+      "priceBefore": 45.0,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21bB4OV9+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4326f12847707fe5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:15:14+02:00"
+    },
     {
       "id": 320597,
       "name": "adidas Men's Boxer Brief (3 Pack) - Active Flex Cotton - Boxershorts 3 Assorted922_4Am004 M",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/37b38b7d8668ada9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:57:04+02:00"
-    },
-    {
-      "id": 252396,
-      "name": "Clementoni Galileo Lab – Natur unter dem Mikroskop, Mikroskop für Kinder | Biologie-Labor für Schulkinder, ideal als Geschenk, Spielzeug für Kinder ab 8 Jahren ",
-      "category": "spielzeug",
-      "price": 16.78,
-      "priceBefore": 24.98,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/511i0VYbkZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0d804fdf20612e3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:55:34+02:00"
-    },
-    {
-      "id": 320344,
-      "name": "Weihnachtslaterne mit Schneegestöber, Briefkasten mit Musik & Licht rot | 2 Leuchtmodi wählbar, Weihnachtsmann-Szene, Wasserfest kein Auslaufen, Kompakt 20x8x7 ",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 17.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51EoU7cV5FL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e484a8dc76f841c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:55:24+02:00"
     }
   ]
 }
