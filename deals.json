@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:50:39.879260+00:00",
+  "updated_at": "2026-12-30T00:52:24.009252+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293006,
+      "name": "SwitchBot Smart Heizkörperthermostat-Set mit Home Climate Panel | App-Steuerung&Bluetooth, Zeitsteuerung, präzise Raumregelung, Fenster-offen-Erkennung, Energie",
+      "category": "haushalt",
+      "price": 66.99,
+      "priceBefore": 89.99,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Snx-AgSpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88f6185378c0790b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:51:39+02:00"
+    },
+    {
+      "id": 318319,
+      "name": "Calvin Klein Damen Vulcanized Sneaker Essential Low Top, Weiß (Triple Bright White), 38",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 69.9,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31GTJeo0BOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b74a7c95ff2f4e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:50:59+02:00"
+    },
     {
       "id": 310270,
       "name": "SONGMICS Bürostuhl ergonomisch, Netzstuhl, bis 150 kg belastbar | Schreibtischstuhl, Computerstuhl, verstellbares Lenden- und Kopfkissen, höhenverstellbar, KIME",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/460d967940467b61?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:52:39+02:00"
-    },
-    {
-      "id": 288694,
-      "name": "Disney Stitch Ring Set 7 Stk. Verstellbare Ringe Kinder - Geschenke für Mädchen",
-      "category": "mode",
-      "price": 5.69,
-      "priceBefore": 15.49,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41YSXLeViEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f87958f8e2e95533?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:51:49+02:00"
-    },
-    {
-      "id": 309550,
-      "name": "Damen Fleecejacke Fleecepullover Sweatjacke Fleece Jacke Winterjacke mit Durchgehendem Reißverschluss Stehkragen Pullover Warme Damenjacke für Wandern und Freiz",
-      "category": "mode",
-      "price": 16.14,
-      "priceBefore": 29.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ycDz9Sk+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eeb994c947b84114?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:51:19+02:00"
     }
   ]
 }
