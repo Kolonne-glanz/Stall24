@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T18:34:32.164885+00:00",
+  "updated_at": "2026-12-30T18:36:26.698635+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 273741,
+      "name": "BOSS SW_Crewneck 10280170 01",
+      "category": "mode",
+      "price": 41.03,
+      "priceBefore": 129.95,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21VdbrnukxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/30c5ca5c00692d70?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:35:19+02:00"
+    },
+    {
+      "id": 320307,
+      "name": "Ergobaby Evolve 3in1-Babywippe für Babys und Kleinkinder von 2,5–11,3 kg – Babywippe mit mehreren Positionen, verstellbaren Höhen, Sicherheitsgurt und Neugebore",
+      "category": "baby",
+      "price": 140.57,
+      "priceBefore": 199.9,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41y9u56F-3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d031b6e7260a861b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:34:54+02:00"
+    },
     {
       "id": 320306,
       "name": "Ergobaby Upsie Sling Hüfttrage für Babys und Kleinkinder 6–48 Monate | Ideal für kurze Tragezeiten - Perfekt für häufiges Hochnehmen und Absetzenvon - Babytrage",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4353beceb66ecabc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:27:49+02:00"
-    },
-    {
-      "id": 313362,
-      "name": "WOLFANG Wildkamera 2K 48MP, 4G LTE Live-Solar-Übertragung Wildkamera mit Handyübertragung-App, Echtzeitalarm, Infrarot-Nachtsicht-Jagdkamera mit 5200 mAh Akku, ",
-      "category": "werkzeug",
-      "price": 21.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MWa5NpYAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa11b65ab2595fe9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:27:24+02:00"
-    },
-    {
-      "id": 320055,
-      "name": "Maybelline New York, SUNKISSER, Multi-Purpose Illuminating Liquid Blush, Blush, Highlighter and Bronzer, Healthy Glow, Tanned Complexion, Glowy Makeup, Shade: D",
-      "category": "drogerie",
-      "price": 7.81,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417Mzusd58L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2a0ed3186020ba41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:27:19+02:00"
     }
   ]
 }
