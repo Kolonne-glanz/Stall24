@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:31:15.062447+00:00",
+  "updated_at": "2026-12-30T21:32:24.267536+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 199549,
+      "name": "NAME IT Nmfdavina Ls Sweat Fleece Bru Noos",
+      "category": "mode",
+      "price": 10.32,
+      "priceBefore": 16.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31cGNnCwbAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f4b7edf1a117d752?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:32:24+02:00"
+    },
     {
       "id": 320613,
       "name": "VERO MODA Female Jacke VMMALOU Regenmantel",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ea7e8b33bf7ed902?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:01:34+02:00"
-    },
-    {
-      "id": 320361,
-      "name": "Reolink 5MP PTZ Überwachungskamera Aussen, 3X Optischer Zoom, Auto-Tracking | 2,4/5GHz WLAN Kamera Outdoor, Automatischer Verfolgung, Personen-/Fahrzeugerkennun",
-      "category": "elektronik",
-      "price": 94.99,
-      "priceBefore": 119.99,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ZNM00PIiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82719f7db24d74cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:01:24+02:00"
     }
   ]
 }
