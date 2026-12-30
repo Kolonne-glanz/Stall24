@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:54:38.837624+00:00",
+  "updated_at": "2026-12-30T21:56:23.718755+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 83199,
+      "name": "Wavytalk Thermobürste Rundbürste Blowout Boost für trockenes Haar Volumen | Für Blowouts, Wellen & Pony-Styling, Ionentechnik senkt Haarschäden, 38 mm, 5 Temper",
+      "category": "drogerie",
+      "price": 42.73,
+      "priceBefore": 64.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31GYr4xV+8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d2a2ddcbab4d2f99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:55:44+02:00"
+    },
     {
       "id": 279375,
       "name": "MARCO Erwachsenen-Buntstifte zum Ausmalen - 48-farbiges professionelles wasserlösliches Mal-Set, Holzstifte in Eisenbox, mit Pinsel & Schärfgerät(48-teiliges wa",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/aca95eab0a945e66?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:18:54+02:00"
-    },
-    {
-      "id": 275378,
-      "name": "HOMECALL Bollerwagen faltbar, 100 L, 120 kg, Breitreifen, Bremse | Collapsible Wagon 2in1 Plattformwagen, 100L, 120kg, Breitreifen, Bremse+Flaschenöffner, Campi",
-      "category": "haushalt",
-      "price": 29.34,
-      "priceBefore": 45.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51-aArTIunL._SL500_.jpg",
-      "url": "https://s.pirat.deals/97bcadd90aa37275?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:18:14+02:00"
     }
   ]
 }
