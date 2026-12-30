@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T22:08:24.876153+00:00",
+  "updated_at": "2026-12-30T22:10:58.882931+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311630,
+      "name": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT WHEAT NUBUCK",
+      "category": "mode",
+      "price": 105.99,
+      "priceBefore": 180.0,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3172CK-TksL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cde1380a3df1ba49?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:08:29+02:00"
+    },
     {
       "id": 314391,
       "name": "KROSER Handgepäck Koffer 55x40x20 - Leicht, Hartschale, Reisekoffer Trolley mit 4 Rädern & Integriertes TSA-Schloss, Robuster Trolley-Koffer mit USB-Anschluss, ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5c5f9f9ec7218e45?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:28:24+02:00"
-    },
-    {
-      "id": 318162,
-      "name": "VTech MagiBook PAW Patrol Lernstufe 2 - Chase Lernfigur, 32 Seiten",
-      "category": "spielzeug",
-      "price": 5.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41U7OXpW88L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d24658be20cec478?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:28:04+02:00"
     }
   ]
 }
