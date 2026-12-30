@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T14:56:25.962941+00:00",
+  "updated_at": "2026-12-30T14:58:25.475649+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319824,
+      "name": "townssilk 100% Seiden-Schlafmaske mit verstellbaren Bändern, bequeme und super weiche Augenmaske ultimative Schlafhilfe, Augenbinde goldener Stern",
+      "category": "drogerie",
+      "price": 5.21,
+      "priceBefore": 7.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41uuWxacgpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2b73bfeee027b33?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:57:39+02:00"
+    },
+    {
+      "id": 289049,
+      "name": "roba Montessori Hausbett 70 x 140 cm – Bodenbett aus FSC-zertifiziertem Bambus – Kinderbett in Hausform ab 12 Monaten – Natur",
+      "category": "baby",
+      "price": 83.99,
+      "priceBefore": 149.9,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51hjdoYXOsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/186fea37074ea296?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:57:04+02:00"
+    },
     {
       "id": 319822,
       "name": "ROTH Krimi & Bio-Tee-Adventskalender - 24 Bio-Teesorten & 24 Kurzkrimis zum Lesen - Tee Adventskalender für Krimifans, ohne Schokolade",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2d8f252c8d33206d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:58:44+02:00"
-    },
-    {
-      "id": 319571,
-      "name": "Danyesth 2K Webcam mit Licht, USB Kamera für PC, Webcam mit Mikrofon | Fixfokus, USB Plug & Play, FOV 80°, Abdeckblende, 2K Webcam mit Stativ für Microsoft Team",
-      "category": "elektronik",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41vF3-4gYkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22090d2a5237ba46?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:57:59+02:00"
-    },
-    {
-      "id": 277950,
-      "name": "MELIUNA 18,5 Zoll Laptop 16GB RAM 256GB SSD AI-Unterstützung | 8000mAh Akku, WiFi6, FHD, 180° Drehung, Vollfunktions Type-C, HDMI, Deutsche Tastatur Ideal für S",
-      "category": "elektronik",
-      "price": 479.98,
-      "priceBefore": 799.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41PkLiS01rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b78f38d61c7f50fa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:57:14+02:00"
     }
   ]
 }
