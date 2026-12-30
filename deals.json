@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:10:58.882931+00:00",
+  "updated_at": "2026-12-30T22:12:25.206575+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298801,
+      "name": "Aioneus USB C Kabel 2m 100W PD 3.0 Schnellladekabel USB C auf USB C Kabel | Nylon Geflochten USB C Ladekabel für iPhone 18 Pro Max/17/16, Samsung Galaxy S25/S26",
+      "category": "elektronik",
+      "price": 4.74,
+      "priceBefore": 7.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Jkk7b3qKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f51081fdb985b10?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:12:14+02:00"
+    },
+    {
+      "id": 320662,
+      "name": "KS Tools 100.4015 Reifenmontagepaste 5 kg, schwarz | zur Montage und Demontage von Gummireifen auf Stahl- oder Aluminiumfelgen, geeignet für PKW, Kleintransport",
+      "category": "werkzeug",
+      "price": 16.49,
+      "priceBefore": 26.06,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415FRSJ3zgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/84946f94fd5c3a37?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:11:14+02:00"
+    },
     {
       "id": 311630,
       "name": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT WHEAT NUBUCK",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ec7367b81e68e5e5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:28:49+02:00"
-    },
-    {
-      "id": 320413,
-      "name": "Langarmshirt Damen Baumwolle Stretch Shirt Elegant Einfarbig Longshirt Langarm V-Ausschnitt Oberteil mit Spitze Slim Fit Unterziehshirt Weiche Damenbluse Teenag",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 19.98,
-      "discount": 50,
-      "coupon": "8U6U8BSQ",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51nrcsbLLFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73a02fb0d8dd27c0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:28:39+02:00"
-    },
-    {
-      "id": 298143,
-      "name": "COSLUS C52 Kabelloser​ Elektrischer Baby Nagelfräser mit LED-Display, Blau | Baby Tragbares Nagelfeilen-Set Zum​ Entfernen von​ Acryl-Gel-Puvlver, Anfängerfreun",
-      "category": "baby",
-      "price": 5.99,
-      "priceBefore": 11.99,
-      "discount": 50,
-      "coupon": "BSC41G1X",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Xu2VgvGiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c5f9f9ec7218e45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:28:24+02:00"
     }
   ]
 }
