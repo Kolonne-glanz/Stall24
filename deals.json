@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:14:24.995329+00:00",
+  "updated_at": "2026-12-30T03:16:28.673339+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 150915,
+      "name": "Sunnecko Damastmesser 20cm, Küchenmesser mit Scharfes Messer | Geschenke Hochwertiges Damast Kochmesser für Profis & Hobbyköche - Scharfes Fleischmesser aus Dam",
+      "category": "haushalt",
+      "price": 21.49,
+      "priceBefore": 36.04,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41drbVnd-OL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f05b217d257cd95f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:15:59+02:00"
+    },
     {
       "id": 189943,
       "name": "GROHE Start, Handtuchhalter 2-armig, schwenkbar, 44cm, zum Bohren | Handtuchstangen 44cm lang, Wandbefestigung, verdeckte Befestigung, inkl. Schrauben & Dübel (",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b22f5c3362dc6a71?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:21:04+02:00"
-    },
-    {
-      "id": 67164,
-      "name": "KPKUE 15.6\" Laptop Bildschirm Erweiterung, FHD Laptop Screen Extender, Laptop Erweiterung 2 Monitore,Triple Screen Laptop Monitor USB-C/USB-A Erweiterung für La",
-      "category": "elektronik",
-      "price": 231.47,
-      "priceBefore": 359.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41YiwdaQSJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aebeb2b9cebe8e10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:20:29+02:00"
     }
   ]
 }
