@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T19:40:44.625375+00:00",
+  "updated_at": "2026-12-30T19:42:24.998952+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 216830,
+      "name": "Tracker Android Smart Tag-4er Pack, Bluetooth Tracker kompatibel mit Google Find Hub APP (NUR Android), Schlüsselfinder für Schlüssel/Geldbörse/Fahrrad/Koffer, ",
+      "category": "elektronik",
+      "price": 25.24,
+      "priceBefore": 29.99,
+      "discount": 16,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415pXnh62xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b3effcef58c9205?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:40:59+02:00"
+    },
     {
       "id": 294599,
       "name": "Heizlüfter Energiesparend, 2000W, PTC Keramik Heizung,LED-Anzeige,70° Oszillation,12-Stunden-Timer,Extrem Leiser,Eco-Modus",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b730255f5d100c61?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:19:44+02:00"
-    },
-    {
-      "id": 320183,
-      "name": "Faith In Nature Natural Fragrance Free Body Wash, Sensitive, Vegan & Cruelty Free, No SLS or Parabens, 5L Refill Pack",
-      "category": "drogerie",
-      "price": 38.73,
-      "priceBefore": 55.58,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41L8seKAbQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62d102eac312e9c4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:19:09+02:00"
     }
   ]
 }
