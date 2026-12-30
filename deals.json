@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T19:31:07.053811+00:00",
+  "updated_at": "2026-12-30T19:32:31.174418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320421,
+      "name": "hauck Alpha+ Hochstuhl aus Buchenholz mitwachsend bis 90 kg, Black | Treppenhochstuhl ab 6 Monaten mit abnehmbarem Schutzbügel, 5-Punkt- und Schrittgurt, Sitz- ",
+      "category": "baby",
+      "price": 73.23,
+      "priceBefore": 109.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/412jQBLw2hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7599916bcb434157?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:31:44+02:00"
+    },
+    {
+      "id": 138563,
+      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
+      "category": "lebensmittel",
+      "price": 11.69,
+      "priceBefore": 20.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:31:34+02:00"
+    },
     {
       "id": 298444,
       "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/80bb8adecfd32728?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:14:24+02:00"
-    },
-    {
-      "id": 193353,
-      "name": "Frosch WASCHPULV.CITRUS 1,35KG (305324)",
-      "category": "haushalt",
-      "price": 8.78,
-      "priceBefore": 13.21,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51A2FmAGpfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/328e08b0f25637ac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:14:24+02:00"
-    },
-    {
-      "id": 34303,
-      "name": "adidas Unisex Kinder Entrada 26 Kids Sweatshirt, White/Black, 5-6 Years",
-      "category": "sonstiges",
-      "price": 22.81,
-      "priceBefore": 40.0,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21H95aGtmIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a0c612fce06fc7f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:13:39+02:00"
     }
   ]
 }
