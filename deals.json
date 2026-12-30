@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T10:38:24.317818+00:00",
+  "updated_at": "2026-12-30T10:40:55.848716+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 283930,
+      "name": "Rolipo Dampfreiniger, Dampfdruck: 4 Bar, Leistung: 2000 W, Tank: Max 2 L, Nutzungsdauer: 40 Minuten, mit Bodenreinigungsset, Düsen und Rundbürste von Böden, Sof",
+      "category": "haushalt",
+      "price": 59.49,
+      "priceBefore": 129.99,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/516r4lyjitL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59b239e5106d362c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T11:39:54+02:00"
+    },
     {
       "id": 148332,
       "name": "VAUDE Fahrradhose Active Bib Pants Herren kurz, atmungsaktiv, blackuni, L | Men’s Active Bib Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5078e071688925df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T10:08:19+02:00"
-    },
-    {
-      "id": 295249,
-      "name": "TOSY Flying Ring – 36 RGB-LEDs, superhell, Weihnachts- & Geburtstagsgeschenk für Kinder & Teenager, Auto-Licht, sicher & weich, wasserdicht, leichtes Pool- & St",
-      "category": "spielzeug",
-      "price": 9.49,
-      "priceBefore": 27.99,
-      "discount": 66,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ccf2757db59dbfbe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T10:07:44+02:00"
     }
   ]
 }
