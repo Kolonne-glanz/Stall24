@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T06:01:00.862128+00:00",
+  "updated_at": "2026-12-30T06:02:25.389882+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318564,
+      "name": "Odizli Kleid Mädchen Festlich Hochzeit Blumenmädchenkleider Grün 7-8 Jahre | Sommer Blumen Spitze Kurzarm Prinzessin A-Linie Tüllkleid, Einschulung Kommunionkle",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31z2FeD-k6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/877b6384986718a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:02:19+02:00"
+    },
+    {
+      "id": 292586,
+      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 79.99,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/efed7647a71add88?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:01:39+02:00"
+    },
     {
       "id": 260772,
       "name": "adidas Unisex Mercedes - Amg Petronas Formula One Team Vl Court Shoes, Core Black/Semi Mint Rush/FTWR White, 38 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d059784a03eddc91?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T01:31:34+02:00"
-    },
-    {
-      "id": 318311,
-      "name": "Bialetti Moka Express Bridgerton 6 Tassen, Griff mit Verbrühschutz, nicht für Induktion geeignet, 6 Tassen (270 ml), Aluminium, Himmelblau, Wit",
-      "category": "haushalt",
-      "price": 47.92,
-      "priceBefore": 59.9,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ezWBc+cRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee3d43f28960c952?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:31:34+02:00"
-    },
-    {
-      "id": 318309,
-      "name": "UGREEN USB 3.0 Verlängerungskabel 5Gbps aus Nylon und Aluminium (0.5M) | USB Verlängerungskabel A auf A USB Extension Cable für USB-Stick Maus Kopfhörer USB Hub",
-      "category": "elektronik",
-      "price": 5.99,
-      "priceBefore": 6.99,
-      "discount": 14,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41LqTkT9IAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e3bdce4e74f092d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:31:29+02:00"
     }
   ]
 }
