@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:04:27.497034+00:00",
+  "updated_at": "2026-12-30T00:06:27.508623+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 302523,
+      "name": "Dr. Oetker Springform Ø 26 cm Back-Liebe Emaille – Runde Backform mit schnitt- & kratzfestem Emaille-Boden – 26er Kuchenbackform mit extra hohem Rand in Dunkelb",
+      "category": "haushalt",
+      "price": 28.55,
+      "priceBefore": 42.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41lSj0X97CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9989ffc3e10213e2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:04:44+02:00"
+    },
     {
       "id": 318284,
       "name": "Clarks Damen Hollyhock Lane Stiefel, Black WLined Leather, 36 EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b390579d26aac5ff?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:30:09+02:00"
-    },
-    {
-      "id": 318035,
-      "name": "LARS NYSØM Salz und Pfeffermühle Set - Pfeffermühle mit Keramikmahlwerk | Manuelle Salz und Pfeffermühle 2 Stück - Pfeffermühle mit Keramikmahlwerk - Langlebige",
-      "category": "haushalt",
-      "price": 29.69,
-      "priceBefore": 41.99,
-      "discount": 29,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ip86BeFEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/74eede162182e4ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:30:04+02:00"
     }
   ]
 }
