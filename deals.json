@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T06:50:43.123032+00:00",
+  "updated_at": "2026-12-30T06:52:24.179316+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318641,
+      "name": "Playshoes Fleece Bademantel Kinder Morgenmantel Surfbrett 98/104",
+      "category": "mode",
+      "price": 12.03,
+      "priceBefore": 23.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41tFkm7osEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bdaec31585e1ca6e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:51:10+02:00"
+    },
+    {
+      "id": 7057,
+      "name": "Autan Multi Insect Pumpspray, Multi-Insektenschutz vor Mücken, Stechfliegen und Zecken, Travel Essentials, 1er Pack (1 x 100 ml)",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 6.99,
+      "discount": 14,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qy899L8IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0c0db997a076429?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:51:09+02:00"
+    },
     {
       "id": 139433,
       "name": "Niorasen Merino Wandersocken Herren Damen, Sommer Outdoor Socken Trekkingsocken, Merinowolle Socken, Sportsocken Laufsocken Tennissocken Arbeitssocken Atmungsak",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T03:24:54+02:00"
-    },
-    {
-      "id": 318387,
-      "name": "SAT Verteiler 3 Fach, SAT Splitter 5-2450 MHz, 3 Wege SAT Verteiler mit F Buchsen und DC Durchgang, für DVB-S, DVB-S2, DVB-C, Kabel TV, UKW, Radio, HDTV, UHD 4K",
-      "category": "elektronik",
-      "price": 7.99,
-      "priceBefore": 47.44,
-      "discount": 83,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41RSr7bK-wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/764ff871f4934b84?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:23:44+02:00"
-    },
-    {
-      "id": 292628,
-      "name": "Pokemon 30th Celebration Greninja ex Card Display Set | Ausgabe zum 30. Jahrestag, inklusive Booster-Pack, Greninja EX Karte, exklusive Kollektion, chinesische ",
-      "category": "spielzeug",
-      "price": 39.0,
-      "priceBefore": 59.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41EHoe7vJeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6df33f6c539537f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:23:44+02:00"
     }
   ]
 }
