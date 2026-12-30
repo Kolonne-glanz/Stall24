@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T06:08:26.554368+00:00",
+  "updated_at": "2026-12-30T06:10:40.282886+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314802,
+      "name": "Wimpern Extensions Set DIY Wimpern Extensions Kit Wimpern Cluster Super Halt Bindung und Dichtung, Wimpern Entferner Remover Wimpernpinzette Wimpern Einzeln für",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 15.99,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51kxH9VIyuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93913803a2a22739?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:09:49+02:00"
+    },
     {
       "id": 318575,
       "name": "Tischläufer Weihnachten, Innen Weihnachtstisch Deko Weihnachtstischläufer | Modernes Weihnachtstischläufer, Weihnachten Tisch Deko für Esstisch, Küche & Outdoor",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/0a269029639d28c1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T01:58:09+02:00"
-    },
-    {
-      "id": 318321,
-      "name": "VAYDEER Mouse Jiggler, USB Mausbeweger, Blau | treiberfreies Plug-and-Play, leiser Betrieb, für macOS und Linux, für Homeoffice und PC",
-      "category": "elektronik",
-      "price": 21.59,
-      "priceBefore": 26.99,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MIdlpaAYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c5772d8d8bfde1d3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T01:55:39+02:00"
     }
   ]
 }
