@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T16:46:47.384332+00:00",
+  "updated_at": "2026-12-30T16:48:28.010304+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 48071,
+      "name": "effect Energy Drink COCONUT BLUEBERRY - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, tropisch-frischer Kokosnuss-Bl",
+      "category": "lebensmittel",
+      "price": 16.99,
+      "priceBefore": 26.16,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51SsYQfxe-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/80aac3f53bdb3f42?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:48:09+02:00"
+    },
     {
       "id": 139590,
       "name": "CMP - Kinderjacke mit fester Kapuze, Schwarz, 140",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5a46a7a61b50a44a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:30:09+02:00"
-    },
-    {
-      "id": 312849,
-      "name": "Gardena 2-Wege-Verteiler: Anschlussmöglichkeit für 2 Geräte an den Wasserhahn, passend zu Gardena Bewässerungscomputern & -uhren, Wasserdurchfluss regulier- und",
-      "category": "garten",
-      "price": 17.99,
-      "priceBefore": 29.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Dlz+qdszL._SL500_.jpg",
-      "url": "https://s.pirat.deals/efb731966f45f5f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:28:39+02:00"
     }
   ]
 }
