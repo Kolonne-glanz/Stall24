@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:02:27.890994+00:00",
+  "updated_at": "2026-12-30T21:04:25.705990+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 16274,
+      "name": "Geemoo Solarleuchten für Außen Garten 6 Stück Solar Fackel Gartenfackeln mit Realistischer Flammeneffekt, IP65 Wasserdicht Solarlampe für Halloween Außen, Hinte",
+      "category": "haushalt",
+      "price": 19.98,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51vUA75FWML._SL500_.jpg",
+      "url": "https://s.pirat.deals/e98bbe58110364fe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:03:14+02:00"
+    },
+    {
+      "id": 315032,
+      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
+      "category": "haushalt",
+      "price": 15.99,
+      "priceBefore": 24.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:02:29+02:00"
+    },
     {
       "id": 278353,
       "name": "Coffee 2030 Filterkaffeemaschine mit Thermoskanne - 12 Tassen, 980W | Isolierkanne aus Edelstahl, Tropfstopp & Abschaltautomatik, 1x4 Kaffeemaschine mit Wassers",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0451235cb1ca7863?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:49:24+02:00"
-    },
-    {
-      "id": 12199,
-      "name": "Calvin Klein Herren Boxershorts, Hüft-Shorts, hochwertige Baumwoll-Unterhosen für Männer, mit Stretch-Anteil, elastischer Bund, 3er Pack, Schwarz (Black 001), M",
-      "category": "mode",
-      "price": 28.41,
-      "priceBefore": 44.9,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31G9ev-itrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b4ec62e843e67b0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:48:54+02:00"
-    },
-    {
-      "id": 6131,
-      "name": "SONGMICS KleiderbÜgel Holz, 10er Set, BÜgel aus Massivholz, Einkerbungen im Schulterbereich, rutschfester Hosensteg, um 360° drehbarer Haken, fÜr AnzÜge, Hemden",
-      "category": "haushalt",
-      "price": 12.1,
-      "priceBefore": 17.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CBGCjSOvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/72fa6233c06ebd38?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:48:54+02:00"
     }
   ]
 }
