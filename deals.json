@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T01:02:25.242030+00:00",
+  "updated_at": "2026-12-30T01:04:24.478489+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 98197,
+      "name": "LEGO Pickup mit Halloweenkürbis 40822 | Spielzeug ab 8 Jahren, Jungen & Mädchen, Halloween Set zum Basteln mit Kürbis & Farmer Minifigur, Deko, Geschenk, 177 Te",
+      "category": "spielzeug",
+      "price": 8.99,
+      "priceBefore": 14.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51K7VhOXk8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b862796e70d6c9e7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:04:09+02:00"
+    },
+    {
+      "id": 20895,
+      "name": "LEGO Schwebender Baby-Elefant 40814 | Bausatz für Erwachsene, Modellbau mit Tierfigur und Zubehör als Zimmerdeko, Geschenkidee zur Geburt für Eltern, 402 Teile",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Rr+sxJ5yL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4be2e1b203b96b3f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:03:59+02:00"
+    },
     {
       "id": 259720,
       "name": "IRONCK Küchenschrank Sideboard mit LED & Steckdose 2AC+1USB+1USB-C, Schwarz | Buffetschrank 2 Schubladen 2 Türen, Küchenbuffet Kaffeebar Schrank für Esszimmer W",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ee8451f8aa36df5a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:57:04+02:00"
-    },
-    {
-      "id": 304477,
-      "name": "Haarlosy IPL Geräte Haarentfernung Laser mit 8℃ Eiskühlsystem, 9 Stufen mit SHR und Schnellmodus für Damen und Herren, IPL Schmerzfreie Haarentfernungsgerät für",
-      "category": "drogerie",
-      "price": 84.99,
-      "priceBefore": 159.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/418Z02QGcYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42eea7500e736ddc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:56:29+02:00"
-    },
-    {
-      "id": 289610,
-      "name": "Hi-Tie Royal Blue Krawatten für Männer Seidengestreifte Herren Krawatte Blumenanstecker Taschentuch Manschettenknöpfe Set",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 18.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41m5JIodlgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3d0e7226a5ef135?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:56:19+02:00"
     }
   ]
 }
