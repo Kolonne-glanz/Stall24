@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:14:25.133697+00:00",
+  "updated_at": "2026-12-30T23:16:21.859687+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295143,
+      "name": "Tefal Ingenio Black Stone 3-teiliges Pfannenset abnehmbarer Griff, 24/28 cm, stapelbar, platzsparend, Pfannenset Induktion mit Antihaftversiegelung, einfache Ha",
+      "category": "haushalt",
+      "price": 49.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31xD-L5d3YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d5de0678c6fe8ae?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:14:44+02:00"
+    },
+    {
+      "id": 6264,
+      "name": "Anker Nano 70W USB C Ladegerät, Laptop Ladegerät, 3-Port-Netzteil | Kompaktes Schnellladegerät für Laptop, MacBook Air, iPhone 18/17/16/15 Serie, iPad, Galaxy, ",
+      "category": "elektronik",
+      "price": 31.0,
+      "priceBefore": 49.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CvcAgc49L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ab0a1c02da395d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:14:29+02:00"
+    },
     {
       "id": 139222,
       "name": "Melitta Barista Espresso, Kaffeebohnen, Stärke 5/5, 1KG - Coffee Roast Level",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/17fc144dbe1237a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:08:20+02:00"
-    },
-    {
-      "id": 1109,
-      "name": "Duschdas 3-in-1 Duschgel & Shampoo Sport 6 x 225 ml | Duschbad mit verwöhnender Duftformel sorgt für einen erfrischenden Start in den Tag",
-      "category": "drogerie",
-      "price": 5.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51j7HbhuoJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2dd24bb44660418?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:08:19+02:00"
-    },
-    {
-      "id": 234740,
-      "name": "Sistema Ultra luftdichte Frischhaltedosen Quadratisch | Vorratsdosen in verschiedenen Größen | Stapelbar | Verschlussclips | Transparent mit schwarzen Akzenten ",
-      "category": "haushalt",
-      "price": 26.99,
-      "priceBefore": 54.29,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51wOuy+R40L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c46f755af7b1b5c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:07:49+02:00"
     }
   ]
 }
