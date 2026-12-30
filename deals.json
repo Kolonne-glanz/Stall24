@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:30:57.842842+00:00",
+  "updated_at": "2026-12-30T03:32:25.981138+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:31:14+02:00"
+    },
     {
       "id": 318437,
       "name": "PATIKIL 3mm Bicone Kristallperlen, 600 Stück Glas facettierte Bicone Glasperlen Set, lose Spacer-Perle für Armband Halskette Ohrringe Windspiele Handwerk Handge",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/374c9bb489b4df3f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:27:59+02:00"
-    },
-    {
-      "id": 318185,
-      "name": "Amazon Essentials Unterhemd Herren Slim Fit Unterhemden mit Rundhalsausschnitt, 6er Pack, Schwarz Kurzarm, XXL",
-      "category": "mode",
-      "price": 16.87,
-      "priceBefore": 25.8,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31IZwnHH-YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/818096a6073ff668?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:26:59+02:00"
     }
   ]
 }
