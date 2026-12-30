@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:01:02.415167+00:00",
+  "updated_at": "2026-12-30T04:02:26.753564+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 135643,
+      "name": "Giftota Geldgeschenk Hochzeit, LED Flaschenlicht Hochzeitsgeschenke | Hochzeitsgeschenke für Brautpaar, Kreative Geldgeschenke Verpackung, Geschenkideen Geldges",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51J0m+qwD8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/97f6bf0117811598?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:01:09+02:00"
+    },
     {
       "id": 318461,
       "name": "Olay Super Cream Nachfüllbare Gesichtsfeuchtigkeitspflege 50ml | mit LSF30 UV-Schutz, 5 Hautvorteile, Ultraleichte Hydration",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/782b7c3632e602bc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:54:14+02:00"
-    },
-    {
-      "id": 285107,
-      "name": "Nitras MOTION TEX PLUS Fleecejacke - windfeste Jacke für Freizeit & Arbeit in Schwarz Größe XL",
-      "category": "mode",
-      "price": 26.15,
-      "priceBefore": 39.9,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415dnupr84L._SL500_.jpg",
-      "url": "https://s.pirat.deals/725ad6a60d771689?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:53:24+02:00"
     }
   ]
 }
