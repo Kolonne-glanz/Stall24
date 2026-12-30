@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T04:51:06.484257+00:00",
+  "updated_at": "2026-12-30T04:52:31.134931+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 309549,
+      "name": "Pokémon-Sammelkartenspiel: Schwert und Schild 9: Strahlende Sterne – 3er Booster Display, Kartenspiel, ab Alter 6, für 2 Spieler, 10 Minuten Spielzeit",
+      "category": "spielzeug",
+      "price": 52.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51dtJckT+vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1435d53c0ca89c34?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:52:24+02:00"
+    },
+    {
+      "id": 318488,
+      "name": "Pokémon Center Erhabene Helden – Top-Trainer-Box, Deutsch | Mega-Entwicklung mit 11 Boosterpacks und 2 holografischen Promokarten von Ns Zekrom, eine Davon mit ",
+      "category": "spielzeug",
+      "price": 220.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41L-qIndxBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2af24ad01fab2776?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:51:44+02:00"
+    },
     {
       "id": 303459,
       "name": "Skechers Damen Flex Appeal 4.0 Trainer , Black Mesh/Trim, 38.5 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/45b7dc4e6a20f3cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:17:29+02:00"
-    },
-    {
-      "id": 98532,
-      "name": "Tommy Hilfiger Kinder Unisex T-Shirt Kurzarm Essential Tee Rundhalsausschnitt, Weiß (White), 14 Jahre",
-      "category": "mode",
-      "price": 18.31,
-      "priceBefore": 29.9,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21lNkcnLxGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdb5984172679612?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:15:14+02:00"
-    },
-    {
-      "id": 217356,
-      "name": "Razer BlackShark V2 X - Multi-Plattform kabelgebundenes Esports-Headset | Triforce 50mm Treiber - Passive Geräuschunterdrückung - 7.1 Surround Sound - Hyperclea",
-      "category": "elektronik",
-      "price": 32.99,
-      "priceBefore": 79.99,
-      "discount": 59,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/413KJUCu1ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/51e3017055985f1c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:14:24+02:00"
     }
   ]
 }
