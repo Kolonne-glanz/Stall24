@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:22:26.367932+00:00",
+  "updated_at": "2026-12-30T22:24:25.984546+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304709,
+      "name": "CAOZITOU Handschuhe Herren,Winterhandschuhe Damen Touchscreen Warme Thermo Fleece",
+      "category": "sonstiges",
+      "price": 8.99,
+      "priceBefore": 14.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51x9ousQyRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef82b2976f130fd2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:23:24+02:00"
+    },
+    {
+      "id": 144613,
+      "name": "Milka Alpenmilch-Schokolade, 90 g (25er-Pack) | Klassische Tafelschokolade aus zarter Alpenmilch im Vorratspack",
+      "category": "lebensmittel",
+      "price": 28.24,
+      "priceBefore": 49.75,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51TugNo4NxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f67b59766f31134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:22:39+02:00"
+    },
     {
       "id": 12139,
       "name": "Grand Theft Auto VI - Xbox Series X/S (Code in der Box)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7599916bcb434157?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:31:44+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 11.69,
-      "priceBefore": 20.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:31:34+02:00"
-    },
-    {
-      "id": 298444,
-      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
-      "category": "drogerie",
-      "price": 19.38,
-      "priceBefore": 37.99,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:30:54+02:00"
     }
   ]
 }
