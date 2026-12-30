@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T20:04:27.281226+00:00",
+  "updated_at": "2026-12-30T20:06:52.616921+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 17038,
+      "name": "BEIBYE Zwillingsrollen 2066 Hartschale Trolley Koffer Reisekoffer Gepäck M-L-XL-Set (Schwarz, M)",
+      "category": "mode",
+      "price": 23.14,
+      "priceBefore": 39.9,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41sAxD7pSaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58f27ae53bf32db2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:06:49+02:00"
+    },
+    {
+      "id": 252376,
+      "name": "EA Sports FC 27 Standard Edition PlayStation4 |Physische Disc I VideoGame |Deutsch",
+      "category": "medien",
+      "price": 36.99,
+      "priceBefore": 79.99,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51WYJaNcKLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a47e61708ee04081?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:04:54+02:00"
+    },
     {
       "id": 273085,
       "name": "Under Armour Herren Foundation Update T-Shirt Weiß L",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/cc3460a448a47ab0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:41:24+02:00"
-    },
-    {
-      "id": 227305,
-      "name": "Cecotec Elektrogrill PerfectSteak 4250 Stand mit 2400 W, Grillrost aus Edelstahl, Ständer mit großer Oberfläche, 3 Höhenstufen und Windschutzpanel, Edelstahl, P",
-      "category": "garten",
-      "price": 29.99,
-      "priceBefore": 54.19,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51eovvKT--L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5625a5c4741cb8a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:41:14+02:00"
-    },
-    {
-      "id": 48499,
-      "name": "ONLY ONLBLUSH MID Flared DNM TAI467 NOOS | Flared fit, Casual, Bei max. 40 grad im schongang waschen",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/316U3FW+K1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/226421296930ba42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:39:54+02:00"
     }
   ]
 }
