@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T14:26:24.388323+00:00",
+  "updated_at": "2026-12-30T14:28:36.688328+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304795,
+      "name": "HUGEAR Teppich Wohnzimmer 200x300cm Beige Grau Waschbarer | Wohnzimmerteppich, Schlafzimmer, Teppiche, Abstrakt, Carpet, Esszimmer, Büroteppich, Groß, Kurzflor",
+      "category": "haushalt",
+      "price": 65.99,
+      "priceBefore": 109.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51VlBQiWaEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d04a937621eabad?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:27:54+02:00"
+    },
+    {
+      "id": 319758,
+      "name": "QZDAFFIC 6 Stück Acryl Ständer Tortenständer Buffet 5x6x7x8X9X10 Inch | Cupcake Ständer mit Hohlen Böden Stapelbar Buffet Zubehör für Geburtstage Hochzeiten Par",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41vUyxIdatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/95d01b5d7d6116e1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:27:29+02:00"
+    },
     {
       "id": 319757,
       "name": "Kühne Rotkohl 2 Minuten, 720ml",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/2e934f7bae4f3278?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:27:34+02:00"
-    },
-    {
-      "id": 269065,
-      "name": "Cecotec Raclette mit elektrischem Grill für 2 Personen Raclette Cheese&Grill 3200 Pocket. 320W, Edelstahl-Finish, Antihaft-Grillplatte, inklusive 2 Pfännchen un",
-      "category": "haushalt",
-      "price": 19.76,
-      "priceBefore": 32.37,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415uzU9VU-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/540a6c7cda45386b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:26:29+02:00"
-    },
-    {
-      "id": 286619,
-      "name": "LORENZ | ErdnußLocken Jumbos | 11 x 150 g | vegan",
-      "category": "lebensmittel",
-      "price": 10.89,
-      "priceBefore": 25.19,
-      "discount": 57,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51crAFMUhiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf0b554ea69f7816?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:25:34+02:00"
     }
   ]
 }
