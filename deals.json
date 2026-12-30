@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:02:26.085833+00:00",
+  "updated_at": "2026-12-30T05:04:26.840306+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318498,
+      "name": "Amazon Basics KFZ-Ladegerät mit USB-C- und USB-A-Anschlüssen, 60W, Schnellladefunktion, Zwei Ladeanschlüsse, Kurzschlussschutz, für Zigarettenanzünder, Schwarz",
+      "category": "elektronik",
+      "price": 5.23,
+      "priceBefore": 7.51,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31fOVmYYZoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3221b0d10ba95309?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:03:39+02:00"
+    },
     {
       "id": 122443,
       "name": "Keonjinn Badezimmer Spiegel Rund Schwarz 50cm | rund wandspiegel badezimmerspiegel badspiegel mit metallrahmen rechteckiger Spiegel für Flur Badezimmer Wohnzimm",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b494b9f8284a24c7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:30:14+02:00"
-    },
-    {
-      "id": 252443,
-      "name": "Siemens iconicEdition Smarte Waschmaschine 11 kg 1400 UpM WG64F7AZDE | i-Dos Waschmittel-Scan, automatische Waschmitteldosierung, SmartFinish mit Dampfglättung,",
-      "category": "haushalt",
-      "price": 949.99,
-      "priceBefore": 1449.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31qNCZq4cnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/081d5d4dfedbc35e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:28:39+02:00"
     }
   ]
 }
