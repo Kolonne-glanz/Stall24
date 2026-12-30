@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:04:22.948373+00:00",
+  "updated_at": "2026-12-30T22:06:24.398268+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 299857,
+      "name": "Proscenic P20 Akku Staubsauger mit Wischfunktion, 70KPa 70Min 680W | Staubsauger Kabellos mit Wandladestation, Selbststehend, Anti-Tangle, Akkustaubsauger für T",
+      "category": "haushalt",
+      "price": 149.97,
+      "priceBefore": 239.0,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/412cnAtkYVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffa8688a72691a1b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:06:14+02:00"
+    },
+    {
+      "id": 314518,
+      "name": "FALARY Unterhosen Damen Schwarz Baumwolle Stretch Hipster 6er Pack L/42 | Atmungsaktive Materialstruktur und Waschbeständig,Bequeme und Weiche Höschen, Nahtfein",
+      "category": "mode",
+      "price": 13.29,
+      "priceBefore": 19.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415R9PGBa7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/db5fef9916448285?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:04:39+02:00"
+    },
     {
       "id": 292497,
       "name": "Grand Theft Auto VI Standard Edition | Xbox Series X|S - Download Code",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/8b526b9e857d82dd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:27:49+02:00"
-    },
-    {
-      "id": 320409,
-      "name": "Tshirt Damen Sommer Kurzarm T-Shirt Basic Rundhals Ringelshirt Rot Weiss | Gestreiftes Shirt Teenager Mädchen Sportshirt Gestreift Matrosen Kostüm Lässige Baumw",
-      "category": "mode",
-      "price": 8.99,
-      "priceBefore": 19.99,
-      "discount": 55,
-      "coupon": "NZYI4YIG",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/5160hUpPTmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ecbae35d2fdecbc3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:27:34+02:00"
-    },
-    {
-      "id": 320408,
-      "name": "Unterhemden Damen, Brigitte Top mit integriertem BH, BH Hemd Damen mit Cups | BH Hemdchen Ohne Bügel, Ärmelloses Breite Träger Tanktops Frauen, Sommer Tops, Sat",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "YEBO9785",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41zZfEKZwTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5937e9c12c9d9361?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:27:19+02:00"
     }
   ]
 }
