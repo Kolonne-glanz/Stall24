@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T13:02:28.608700+00:00",
+  "updated_at": "2026-12-30T13:04:28.318891+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306312,
+      "name": "BOSS Men Paddy 10241663 01 Dark Pink 654 L",
+      "category": "mode",
+      "price": 48.93,
+      "priceBefore": 99.95,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/211Iqg0caUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9180d27ee2ebc90c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:03:54+02:00"
+    },
+    {
+      "id": 137468,
+      "name": "Skechers Mädchen Uno Lite Lovely Luv Sneaker, White Synthetic H. Pink Trim, 27.5 EU",
+      "category": "mode",
+      "price": 23.9,
+      "priceBefore": 40.9,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qGGX5cUtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf5108c3056b2e8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:03:04+02:00"
+    },
     {
       "id": 319263,
       "name": "Soyee Magnetische Bausteine, Magnetbausteine Spielzeug ab 3 4 5 Jahre | 60 Teile Mini Magnetbausteine mit Metallbox, Tragbares Reisespielzeug für Kinder ab 3-8 ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6cabe0229335f17d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T12:22:34+02:00"
-    },
-    {
-      "id": 283415,
-      "name": "DyMona V18 PRO 7-in-1 Faltbarer Akku Staubsauger Kabellos, 50.000pa,1,4 KG | Ultraleichter,Einfache bedienung,60 dB leise, 50 Min, Anti-Tangle-Bürste, für Hartb",
-      "category": "haushalt",
-      "price": 79.99,
-      "priceBefore": 159.99,
-      "discount": 50,
-      "coupon": "50D1FDRO",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41dcZfUzkXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b57a92ca15b73ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:22:19+02:00"
-    },
-    {
-      "id": 319330,
-      "name": "Litherday Nachthemd Damen Kurzarm Baumwolle Schlafshirt Spitze Sleepshirt Kurz V-Ausschnitt Nachtwäsche Nachtkleid Weiche Schlafhemd Rot M",
-      "category": "mode",
-      "price": 4.99,
-      "priceBefore": 7.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318d41ApIUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d4baf4321b6dc59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T12:21:14+02:00"
     }
   ]
 }
