@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T06:44:29.639817+00:00",
+  "updated_at": "2026-12-30T06:46:44.379581+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318636,
+      "name": "WELEDA Bio Wildrose Körperöl - ätherisches Naturkosmetik Hautpflege Massageöl / Pflegeöl mit Jojobaöl & Mandeöl zur Pflege von trockener Haut mit angenehmen Ros",
+      "category": "drogerie",
+      "price": 14.0,
+      "priceBefore": 17.95,
+      "discount": 22,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41q4YBvHc6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2b0b56dfcceb74d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:45:09+02:00"
+    },
+    {
+      "id": 240895,
+      "name": "WISO Steuer 2027 Amazon Exklusiv (für Steuerjahr 2026) Für Windows, Mac, Smartphones und Tablets | 2027 | Aktivierungscode per Email",
+      "category": "medien",
+      "price": 27.99,
+      "priceBefore": 49.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41wkxsOxsZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70e6259e0e2d5f3b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T07:45:04+02:00"
+    },
     {
       "id": 307113,
       "name": "Faszin High-Speed Ionen Föhn mit Diffusor, Leicht | 3 magnetische Aufsätze, 12 Einstellungskombinationen, LED-Anzeige,1,8 m Kabel",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6874eb91f418cb63?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T03:17:34+02:00"
-    },
-    {
-      "id": 318382,
-      "name": "KOTÁNYI BIO Koriander gemahlen, Koriander aus ökologischem Anbau - Dose 400 ccm",
-      "category": "lebensmittel",
-      "price": 3.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31zSy2q3o7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eee36fc6146b3165?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:15:34+02:00"
-    },
-    {
-      "id": 167508,
-      "name": "Amazfit Balance 2 Smartwatch 47mm, 1.5''AMOLED Sapphire Glass, Dualband-GPS | Offline-Karten, 21 Tage Akkulaufzeit, 180+ Sportmodi, HYROX & Golfmodus, Herzfrequ",
-      "category": "elektronik",
-      "price": 227.18,
-      "priceBefore": 299.9,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41LnYn4Xi-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2dee81b8c4847f0c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T03:14:54+02:00"
     }
   ]
 }
