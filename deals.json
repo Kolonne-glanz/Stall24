@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:58:22.569797+00:00",
+  "updated_at": "2026-12-30T01:01:10.240814+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 259720,
+      "name": "IRONCK Küchenschrank Sideboard mit LED & Steckdose 2AC+1USB+1USB-C, Schwarz | Buffetschrank 2 Schubladen 2 Türen, Küchenbuffet Kaffeebar Schrank für Esszimmer W",
+      "category": "haushalt",
+      "price": 76.48,
+      "priceBefore": 89.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KlICJqngL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9116e187a7971154?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:01:04+02:00"
+    },
     {
       "id": 318323,
       "name": "SOFPLATE 1 Box 1000 Stück Kristall Facettierte Perlen 4mm Bicone Kristall Perlen Lose Schlicht Glänzend Transparent ab Farbe Abstandshalter Für Die Schmuckherst",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e3d0e7226a5ef135?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:56:19+02:00"
-    },
-    {
-      "id": 228571,
-      "name": "Schmidt Spiele 51235 Packesel, Reisespiel | Bring Mich mit Spiel in einer Metalldose",
-      "category": "spielzeug",
-      "price": 4.99,
-      "priceBefore": 7.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51RlTytoAhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/45821b09da3f393e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:54:59+02:00"
     }
   ]
 }
