@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T07:11:02.357310+00:00",
+  "updated_at": "2026-12-30T07:12:27.275769+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318679,
+      "name": "Tokokimo Bettwäsche 200x200 3teilig, 2 Kissen mit Reißverschluss, Herz Grün | 1 Bettbezug 200x200, 2 Kissenbezüge 80x80 mit Reißverschluss, Extra Weich & Atmung",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 27.99,
+      "discount": 64,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51wldErpznL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e9fba2c3e39e133c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:12:04+02:00"
+    },
+    {
+      "id": 305358,
+      "name": "Cavva Winterpullover Herren Casual Vintage Rundhals Pullover Zopfmuster | Vintage Zopfmuster Pullover Herren, Rundhals Strickpullover, Strickpulli für Herren Wa",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 33.99,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3170wxYWinL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2eee8fc7338bc69e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T08:11:29+02:00"
+    },
     {
       "id": 318677,
       "name": "Bosch PRO Handwerkzeug – Messer | PRO Universalmesser, einziehbar, 62x19mm",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b30ff8912009bb16?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T04:13:19+02:00"
-    },
-    {
-      "id": 12231,
-      "name": "DJI Osmo 360 Adventure Combo, 360 Grad Kamera | 1-Zoll 360° Aufnahmen, verlängerte Akkulaufzeit mit 3 Akkus, Natives 8K 360° Video, 4K/120fps & 170° Boost Video",
-      "category": "elektronik",
-      "price": 410.0,
-      "priceBefore": 629.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419Mjfgdq5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa462cb0f0298f61?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T04:13:14+02:00"
-    },
-    {
-      "id": 318424,
-      "name": "DJI Avata 2 Fly Smart Combo (drei Akkus), FPV-Drohne mit Kamera 4K | Inkl. Goggles N3 und RC Motion 3, immersiver Flug, mit Propellerschutz, einfache Flips/Roll",
-      "category": "elektronik",
-      "price": 599.0,
-      "priceBefore": 789.0,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41wlMEEa+4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/51de343dc5182cac?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T04:12:44+02:00"
     }
   ]
 }
