@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T14:02:25.626903+00:00",
+  "updated_at": "2026-12-30T14:04:26.267034+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319705,
+      "name": "JACQUELINE de YONG JDYRUE L/S HIGH Neck Dress KNT NOOS | Locker geschnitten fit, Langarm, Kurz, Casual, Bei max. 30 Grad im schongang waschen",
+      "category": "mode",
+      "price": 17.84,
+      "priceBefore": 29.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315dQEXU3XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b472acbd75d0dfd2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T15:03:04+02:00"
+    },
     {
       "id": 312001,
       "name": "Dickie Toys Volvo DHL Truck FH16 (35 cm) - Spielzeug LKW mit Gabelstapler, Licht & Sound - Großes Kinder LKW Spielzeug ab 3 Jahre, Post-Transporter inkl. Batter",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/31F+ELQ8+6L._SL500_.jpg",
       "url": "https://s.pirat.deals/2475b9537a9f3beb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:09:04+02:00"
-    },
-    {
-      "id": 319454,
-      "name": "Damen Thermounterwäsche Set Warme Skiunterwäsche Funktionsunterwäsche | Thermo Unterwäsche Damen Langarm Thermounterhemd Thermounterhose Winter Lange Thermo Ski",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31qFiUjqVVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/14e030870d47d396?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:09:04+02:00"
     }
