@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T16:48:28.010304+00:00",
+  "updated_at": "2026-12-30T16:50:41.759388+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320136,
+      "name": "Only & Sons NOS Onsloom Slim Jog 3631 PIM DNM Noos",
+      "category": "mode",
+      "price": 15.96,
+      "priceBefore": 39.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31pX0X8nlrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/290a5caf84b4411e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:50:24+02:00"
+    },
+    {
+      "id": 312676,
+      "name": "Eichhorn Spiel- und Lauflernwagen, 36 Teile, ab 12 Monaten | Birkenholz, 39 x 25 x 44 cm, Montage in 15 Minuten, Stapel- und Greifspiel",
+      "category": "spielzeug",
+      "price": 15.59,
+      "priceBefore": 20.99,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41oGzwHadoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a499536636eb278?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:48:49+02:00"
+    },
     {
       "id": 48071,
       "name": "effect Energy Drink COCONUT BLUEBERRY - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, tropisch-frischer Kokosnuss-Bl",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/937fc8e3d99b69ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:30:54+02:00"
-    },
-    {
-      "id": 319885,
-      "name": "PANTASY Bayerisches Wirtshaus Bauset für Erwachsene mit USB-C-Licht | 3-stöckiges Fachwerk-Modell mit 11 warmweißen Lichtpunkten, USB-C-Anschluss, aufklappbaren",
-      "category": "spielzeug",
-      "price": 127.15,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Po3-hX4qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1c8a00b76e71e9fc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:30:49+02:00"
-    },
-    {
-      "id": 10189,
-      "name": "Lenovo Idea Tab Plus | Tablet | AI | 12,1\" | 8GB | 128GB | Android | Rose | 12,1 Zoll 2,5K LCD Display | Touch | MediaTek 6400 | 8GB RAM | 128GB Speicher | Andr",
-      "category": "elektronik",
-      "price": 231.95,
-      "priceBefore": 309.0,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41S2Lh+EdOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a46a7a61b50a44a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:30:09+02:00"
     }
   ]
 }
