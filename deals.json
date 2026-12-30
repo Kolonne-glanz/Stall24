@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:38:46.679524+00:00",
+  "updated_at": "2026-12-30T03:40:39.749594+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 3713,
+      "name": "FanttikRide N7 Ultra Kinder Elektroauto, Geräuschlos, Pinguin Schwarz | Kinderauto Elektrisch ab 3 Jahren, Einfache Typ-C-Aufladung, 9 Farbmodi & Digitalanzeige",
+      "category": "spielzeug",
+      "price": 135.99,
+      "priceBefore": 159.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Hc-hy223L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b8477226e2545df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:39:09+02:00"
+    },
     {
       "id": 318444,
       "name": "Street One Melange Hose Shadowed Navy 42",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/69922fe49a259e4e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:33:29+02:00"
-    },
-    {
-      "id": 83792,
-      "name": "Bluetooth Kopfhörer Sport, In Ear Kopfhörer Kabellos Bluetooth 5.4, Laufen | HD Mic, Herausragender Sound, 40 Std Spielzeit, Comfort Fit, Dual LED-Anzeige, IP7 ",
-      "category": "elektronik",
-      "price": 20.74,
-      "priceBefore": 32.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51BJ1bIOenL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c7e541bcf73bf5d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:32:39+02:00"
     }
   ]
 }
