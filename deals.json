@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T13:56:34.264491+00:00",
+  "updated_at": "2026-12-30T13:58:28.711355+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 187110,
+      "name": "Beurer HD 150 XXL Nordic Heizdecke, elektrische Wärmedecke mit Abschaltautomatik, 200 x 150 cm, 6 Temperaturstufen, maschinenwaschbar, Kuscheldecke in Felloptik",
+      "category": "drogerie",
+      "price": 74.99,
+      "priceBefore": 129.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/511rBkOxFxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa6c3e61c0aacac4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:57:14+02:00"
+    },
+    {
+      "id": 308106,
+      "name": "Surfela 6 Stück Spülschwamm Groß Putzschwamm Küchenschwamm Waschbar, 15×9×2cm Schwämme Küche, Spülschwamm Nachhaltig Mikrofaser Doppelseitenschwämme Topfreinige",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 9.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Hr7qg4zSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7631163c454993fb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T14:57:09+02:00"
+    },
     {
       "id": 308104,
       "name": "adidas Unisex Baseball Cap Cotton New Logo, Black/White, OSFL",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b24e13a2ddd59e98?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T13:01:04+02:00"
-    },
-    {
-      "id": 252537,
-      "name": "INIU 240W USB C Kabel, [2 Stück 2m] USB C auf USBC Schnellladekabel Blau | Nylon Geflochten, PD Ladekabel USBC für iPhone 18 17 16 15 Pro Max, MacBook Neo, Sams",
-      "category": "elektronik",
-      "price": 9.49,
-      "priceBefore": 13.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/418rGO2GrmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2cc366ee96b51c28?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:00:59+02:00"
-    },
-    {
-      "id": 313696,
-      "name": "Bügelflicken Jeans, Jeans Flicken zum Aufbügeln, Aufbügelflicken Schwarz | 12pcs Baumwolle Bügelflicken, Jeans Flicken zum Aufbügeln Innen und Außen, Aufbügelfl",
-      "category": "haushalt",
-      "price": 3.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Ne1od50zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27664bd6a15a6ade?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T13:00:59+02:00"
     }
   ]
 }
