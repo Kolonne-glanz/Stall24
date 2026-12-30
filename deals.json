@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:44:26.157089+00:00",
+  "updated_at": "2026-12-30T04:46:23.732507+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318484,
+      "name": "Split Fiction PS5 | Disc | Deutsch+EA Sports FC 26 PS5",
+      "category": "medien",
+      "price": 58.98,
+      "priceBefore": 79.98,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51imABYs05L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fcfa8ec233f71f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:45:39+02:00"
+    },
     {
       "id": 318483,
       "name": "Logitech C920 HD Pro und Logitech for Creators Litra Glow – Die perfekte Lösung für eine beeindruckende Wirkung vor der Kamera, Webcam und Beleuchtung für Video",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/723ce68f861a695f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:11:09+02:00"
-    },
-    {
-      "id": 232052,
-      "name": "Hisense 32A5DS Fernseher 32 Zoll, FHD, QLED, Smart TV, 60Hz, Hi-QLED Colour, Dolby Atmos, Game Mode, Noise Reduction, Hohe Kontraste, Share to TV, HDR10, VIDAA ",
-      "category": "elektronik",
-      "price": 222.0,
-      "priceBefore": 349.0,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41eHvdEjyGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9400e830e380442?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:10:39+02:00"
     }
   ]
 }
