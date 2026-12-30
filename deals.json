@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:48:37.398391+00:00",
+  "updated_at": "2026-12-30T17:50:42.868485+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285862,
+      "name": "Hidkat Winter-Daunenjacke mit Kapuze für Herren, winddichter Thermomantel mit praktischem Klettverschluss",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 89.99,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41wBBvZBS+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/347a6f0c4cc530b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:50:24+02:00"
+    },
+    {
+      "id": 151960,
+      "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
+      "category": "drogerie",
+      "price": 184.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41n2dev8bNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f4e3cc9914dcf96?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:49:34+02:00"
+    },
     {
       "id": 320235,
       "name": "RÖSLE Haken Schöpflöffel, Hochwertige Schöpfkelle mit Hakengriff, Edelstahl 18/10, 8 cm, Spülmaschinengeeignet, Silber",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/eafff38942b4d091?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:06:59+02:00"
-    },
-    {
-      "id": 319985,
-      "name": "PEI-Bauplatte, 315 X 310 Mm Flexible Druckplatte mit Heißem Bett für PLA, PETG, ABS, Kompatibel mit K1 MAX 3D-Druckern, Federstahlaufkleber mit Spezieller Körni",
-      "category": "elektronik",
-      "price": 6.59,
-      "priceBefore": 33.18,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rAly8MbkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11f31aaae3e1344e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:05:29+02:00"
-    },
-    {
-      "id": 66332,
-      "name": "Vitamin D3 K2 VEGAN - 180 Tabletten mit 5000 IE D3 + 200 mcg K2 (MK7) - Vitamin D3 hochdosiert und vegan + Vitamin K2 in MK7-Form - laborgeprüft mit Zertifikat ",
-      "category": "drogerie",
-      "price": 11.52,
-      "priceBefore": 16.95,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41qENy+xuWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b7beb097102cc235?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:04:34+02:00"
     }
   ]
 }
