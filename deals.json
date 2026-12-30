@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:24:38.018684+00:00",
+  "updated_at": "2026-12-30T23:26:26.130449+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320732,
+      "name": "Seachem Alkaline Puffer 70g / 2.5oz",
+      "category": "sonstiges",
+      "price": 9.56,
+      "priceBefore": 56.5,
+      "discount": 83,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DdixA78ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c5be99423bb89692?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:26:04+02:00"
+    },
+    {
+      "id": 230285,
+      "name": "NIVEA Soft Hautpflege-Geschenkset, 4 Produkte | Mit Creme Soft Pflegedusche, Erfrischendes Waschgel, Fresh Natural Deo, Express Body Lotion, Weihnachtsgeschenke",
+      "category": "drogerie",
+      "price": 10.19,
+      "priceBefore": 15.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41iCa-N+hbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b72b3c697928a4d5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:25:39+02:00"
+    },
     {
       "id": 225408,
       "name": "FISCHER Erwachsene Fahrradhelm, Radhelm, Cityhelm Urban Levin, S/M, 52-59cm, grau, mit beleuchtetem Innenring-System",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4f1a65ac89b3eb2c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:09:59+02:00"
-    },
-    {
-      "id": 273856,
-      "name": "Swarovski Una Angelic Halskette, Rundschliff, Weiß, 18K Goldbeschichtet",
-      "category": "mode",
-      "price": 168.49,
-      "priceBefore": 280.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21kaoy37h0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/afaba80bc16265ad?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:09:54+02:00"
-    },
-    {
-      "id": 320129,
-      "name": "Sistema KLIP IT PLUS Frischhaltedosen-Set | 1 L | 4 luftdichte Behälter | Auslaufsicherer Verschluss | Einfache Verschlussclips",
-      "category": "haushalt",
-      "price": 12.99,
-      "priceBefore": 18.69,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MUnshD6XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b61fbcba8e340a1d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:09:39+02:00"
     }
   ]
 }
