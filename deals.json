@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T12:06:27.247840+00:00",
+  "updated_at": "2026-12-30T12:08:23.865295+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 176477,
+      "name": "Utopia Bedding Bettwäsche 135x200 cm + 1 Kissenbezug 80x80 cm, Marineblau | Bettbezug Mikrofaser mit Reißverschluss, Oeko-TEX Zertifiziert, Einfache Montage – i",
+      "category": "haushalt",
+      "price": 10.19,
+      "priceBefore": 15.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4157Y4Hrh3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/de12328a9f6e7b53?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:07:39+02:00"
+    },
     {
       "id": 200843,
       "name": "3 Stück Mikrowellen Eierkocher, Mikrowellen Eierpochierer für 2 Eier mit Decke Antihaftbeschichteter Eierbereiter Für Pochierte Eier, Hitzebeständiger Eierpochi",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41V82ye+GWL._SL500_.jpg",
       "url": "https://s.pirat.deals/08c123b465fd3baf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:21:14+02:00"
-    },
-    {
-      "id": 168576,
-      "name": "Nintendo Super Mario Odyssey - [Nintendo Switch]",
-      "category": "medien",
-      "price": 39.99,
-      "priceBefore": 69.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51vTFPCh22L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a6530b83cf9afd0a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T11:21:14+02:00"
     }
