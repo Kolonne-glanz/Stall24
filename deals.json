@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T02:40:40.389166+00:00",
+  "updated_at": "2026-12-30T02:42:23.975104+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318407,
+      "name": "NIKE Herren Black/White-Anthracite Herren Flex Train Workout Shoes 38.5",
+      "category": "mode",
+      "price": 63.95,
+      "priceBefore": 79.98,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31EAMepqgBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1fdcf8c0ebac988b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:41:04+02:00"
+    },
     {
       "id": 318406,
       "name": "De'Longhi - Badezimmer-Heizlüfter bis 20m² (60m³), 2000W | Elektroheizung, 2 Leistungsstufen, Silence-Funktion, Tropfschutz IP21, Sommerbelüftung, Kabelaufwickl",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5c4fcdcfc13c68ab?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:05:24+02:00"
-    },
-    {
-      "id": 309338,
-      "name": "Gesichtsmaske 102 Stück, Tuchmasken Set mit 17 Typen, Geschenk für Frauen | Feuchtigkeitsspendende Gesichtsmasken mit 17 Frucht & Pflanzenextrakten, Geschenk fü",
-      "category": "drogerie",
-      "price": 17.09,
-      "priceBefore": 29.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51IpCTwHlAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4972cf1d2a6ea4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:04:40+02:00"
     }
   ]
 }
