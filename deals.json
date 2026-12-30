@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:34:24.579513+00:00",
+  "updated_at": "2026-12-30T05:36:23.034776+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 13224,
+      "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Frauen, Auto Zubehör Innenraum Organizer Camp",
+      "category": "elektronik",
+      "price": 15.99,
+      "priceBefore": 23.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41sBM8KA+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/41513ff05fb0ff78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:36:04+02:00"
+    },
     {
       "id": 293447,
       "name": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffic",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/74f328e273bb66e7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:58:34+02:00"
-    },
-    {
-      "id": 318275,
-      "name": "537 Western Bootcut Throw The Lasso",
-      "category": "mode",
-      "price": 45.68,
-      "priceBefore": 55.06,
-      "discount": 17,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/311AM081DVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/278e3a920de19fc2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:57:34+02:00"
     }
   ]
 }
