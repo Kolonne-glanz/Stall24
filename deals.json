@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T20:50:41.496757+00:00",
+  "updated_at": "2026-12-30T20:52:27.391527+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 85384,
+      "name": "BedStory Topper 180x200cm,7,5cm Höhe Matratzentopper aus Gel Memory Foam, H2&H3 Härte Matratzentopper für Boxspringbett Wohnwagen Schlafsofa, mit Abnehmbaren un",
+      "category": "haushalt",
+      "price": 100.99,
+      "priceBefore": 119.99,
+      "discount": 16,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415ABhoNYaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59f6eb3bb84d2380?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:51:09+02:00"
+    },
     {
       "id": 314211,
       "name": "AIDEAONE Kleider für Mädchen Mädchenkleid Schmetterling Bunte Kleid Kinderkleid Langarm 6-7 Jahre, M",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5c330434abd57dce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:39:19+02:00"
-    },
-    {
-      "id": 320314,
-      "name": "Elektrisch für Frauen Persönliche Haarentfernung Gesicht Beine | Trimmer für Bikini, wasserdicht, empfindliche Haut, Achseln, empfindliche Bereiche, Gesicht, Kö",
-      "category": "drogerie",
-      "price": 11.39,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31zHsCZYbqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd3e0226a396a60d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:39:14+02:00"
     }
   ]
 }
