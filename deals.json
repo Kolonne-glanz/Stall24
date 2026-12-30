@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:08:27.289588+00:00",
+  "updated_at": "2026-12-30T21:10:54.532937+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 211551,
+      "name": "Bosch IXO 8 Akkuschrauber - inkl. Bitsatz, Winkel-/Exzentervorsatz und Box, Battery Powered, Akkubetrieben, Grün",
+      "category": "werkzeug",
+      "price": 50.51,
+      "priceBefore": 79.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Ux8l3qXxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4611eeb558394fec?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:09:59+02:00"
+    },
+    {
+      "id": 213321,
+      "name": "Eichhorn Klangbausteine, 12 Teile, ab 1 Jahr | Birkenholz, Verschiedene Klänge, bunt bemalt, 40-mm-Bausteine, Formensortierspiel, Motorikförderung",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41GKZImoGKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ad6bbac362cf2e80?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:09:09+02:00"
+    },
     {
       "id": 254087,
       "name": "Only Women's Onlroyal High Waist Skinny Fit - 1 Medium Blue Denim M / 30L",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6019dd15676cc483?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:51:59+02:00"
-    },
-    {
-      "id": 320338,
-      "name": "Crocs Classic Cozzzy Hausschuh, Milchrosa, Kinder, EU 37-38 | Gemütlicher gefütterter Hausschuh; warmes Innenfutter; leichte Croslite-Sohle; drinnen und draußen",
-      "category": "mode",
-      "price": 20.99,
-      "priceBefore": 39.99,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dMVxKhFCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be927b937df4e444?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:51:14+02:00"
-    },
-    {
-      "id": 130780,
-      "name": "Bonsenkitchen Profi Vakuumbeutel, 100 Beutel 20x30cm | Vakuumierbeutel für alle Vakuumierer & Lebensmittel Vakuumiergerät, Kochfest und Sous Vide Gefrierbeutel,",
-      "category": "haushalt",
-      "price": 13.19,
-      "priceBefore": 19.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31+mdaJW33L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e4cc12ca447a73d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:51:04+02:00"
     }
   ]
 }
