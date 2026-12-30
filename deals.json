@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T05:18:27.682685+00:00",
+  "updated_at": "2026-12-30T05:20:40.290379+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317650,
+      "name": "adidas Unisex Baby LIGHTORAMA Runner Shoes Infants, Grey one/Lucid pink/Lucid Aquamarine, 21 EU",
+      "category": "mode",
+      "price": 17.6,
+      "priceBefore": 50.0,
+      "discount": 65,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41WamJVGPHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1cdb98d74072961?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T06:19:39+02:00"
+    },
     {
       "id": 318510,
       "name": "DICOSMETIC 2 Stück Perlen Schlüsselhalter Schlüsselanhänger Damen Taschen Charm Schlüssel Finder Blaue Glasperlen Taschen Charm Kette mit Ausweis Haltern und Wi",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f854798ad9d773ef?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:40:39+02:00"
-    },
-    {
-      "id": 248110,
-      "name": "Novilla Matratzen Topper 140x200 H2/H3, 5 cm Höhe Kaltschaum, Oeko-TEx | Hochdichter Schaumstoff, atmungsaktiv, stützend, beidseitig bewohnbar, mit Befestigungs",
-      "category": "haushalt",
-      "price": 37.99,
-      "priceBefore": 59.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+zzRE1WwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/398e7c5fe09ea84c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:40:34+02:00"
     }
   ]
 }
