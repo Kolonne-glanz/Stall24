@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T11:44:26.817693+00:00",
+  "updated_at": "2026-12-30T11:46:24.306621+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 141569,
+      "name": "Cuptacc Pullover Damen Herbst Rundhals Oversized Sweatshirt Schwarz XL | Rundhalsausschnitt,Oversized,Farbblock,Drop-Schulter,Langarm,Herbst,Winter,Warm,Casual,",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 24.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315JJarlPDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ef1ff3f489130e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:45:59+02:00"
+    },
+    {
+      "id": 319392,
+      "name": "Epson EH-TW6250 | 4K PRO-UHD-Projektor | 2.800 Lumen | 3LCD | Android TV | 500\"-Projektionsfläche | Einfache Einrichtung mit Trapezkorrektur | Für Zuhause und G",
+      "category": "elektronik",
+      "price": 842.04,
+      "priceBefore": 1299.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31aA8IF+nQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc1103488b10c83c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T12:45:54+02:00"
+    },
     {
       "id": 319391,
       "name": "Schesir Katzenfutter Jelly Thunfisch und Seebarsch Multipack Portionsbeutel 6x50 g (1 x 300 g)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1596303ce96bc50d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T11:03:59+02:00"
-    },
-    {
-      "id": 318697,
-      "name": "bagsmart Puffer Sporttasche Damen Reisetasche Klein mit Nassfach 18L | Gym Tasche Mit Yogamattengurt+abnehmbaren Schultergurt Trainingstasche für Yoga Fitness S",
-      "category": "sonstiges",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MrqPVEjhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/56cff3d7e2bc156e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:03:49+02:00"
-    },
-    {
-      "id": 295189,
-      "name": "NHL 27 Deluxe | Xbox Series X|S - Download Code",
-      "category": "medien",
-      "price": 43.99,
-      "priceBefore": 109.99,
-      "discount": 60,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/517tol9Gv3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/01a3f22322804923?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:03:34+02:00"
     }
   ]
 }
