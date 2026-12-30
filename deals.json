@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:14:45.483797+00:00",
+  "updated_at": "2026-12-30T17:16:26.363323+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292414,
+      "name": "Tefal Dolci Eismaschine – Eiscreme, Gelato, Protein-Eis & Sorbet | auf Knopfdruck, 10 Programme & 1-Step-Perfector, inkl. 3x Tritan-Bechern & Eisportionierer, a",
+      "category": "haushalt",
+      "price": 159.93,
+      "priceBefore": 279.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31yrYaLcaVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d7dc43cf0624a89b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:15:49+02:00"
+    },
+    {
+      "id": 320173,
+      "name": "GUOOTU 2 Er Set Fahrradtasche für Gepäckträger 56L mit Tragegriff und Schultergurt fahrradtasche gepäckträger, gepäckträgertasche, Gepäckträgertasche mit Reflek",
+      "category": "auto",
+      "price": 42.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51lLCi732KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/059e6813ea4669fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:15:49+02:00"
+    },
     {
       "id": 315835,
       "name": "Dekuri 42mm Breites Ionen Glätteisen für Lange und Dicke Haare | Wasserbasierte Keramik, 10 Mio Ionen gegen Frizz, Kein Ziepen, LCD 120-230°C, Schnelles Styling",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6b83895fc81966c6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:41:04+02:00"
-    },
-    {
-      "id": 319922,
-      "name": "Cosori Airfryer, Dual Blaze Twinfry, Flexiblen Kammern, 10L | App Steuerung, Temperatur bis 240 Grad C, Bis zu 45% energiesparend, Warmweiß",
-      "category": "haushalt",
-      "price": 159.99,
-      "priceBefore": 229.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41F8zhGoyCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe775ab59d9bcfa1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:41:04+02:00"
-    },
-    {
-      "id": 116731,
-      "name": "roba Kindersitzgruppe 'Woody' - 2 Kinderstühle & 1 Tisch - Sitzgarnitur/Sitzmöbel für Kinder in Holzdekor & Weiß",
-      "category": "baby",
-      "price": 87.49,
-      "priceBefore": 124.9,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cObhrcZVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/124a6512a2e764c9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:40:44+02:00"
     }
   ]
 }
