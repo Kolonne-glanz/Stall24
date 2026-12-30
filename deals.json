@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:31:12.392466+00:00",
+  "updated_at": "2026-12-30T23:32:26.357018+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 296298,
+      "name": "Lifewit 65L schmaler Wäschekorb mit Deckel, faltbarer Wäschesammler, Beige | Schlanke faltbare Wäschebox mit herausnehmbarem Wäschesack und Tragegriffen für kle",
+      "category": "haushalt",
+      "price": 17.95,
+      "priceBefore": 27.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41uuLUE-hkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b6682959bc64d548?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:31:39+02:00"
+    },
+    {
+      "id": 198524,
+      "name": "Esgreen Taschenlampe LED Aufladbar 1000000 Lumens Langlebige 12H 2 Stück | Verbessertes Gestaltung - Einzelklick, Schnelle USB C Ladung, Dual Button, weißes & r",
+      "category": "haushalt",
+      "price": 19.97,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51RDYrO9NOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ef85bcf0a6d72f14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:31:34+02:00"
+    },
     {
       "id": 320734,
       "name": "TARAINYA Henley Langarmshirt Herren Baumwolle Longslevee Grau blau L | 95% Baumwolle 5% Elasthan, Mittlerer Stretch, Henley 3-Knopfleiste, Kontrastbesatz, Regul",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ee426239b0366bf5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:10:44+02:00"
-    },
-    {
-      "id": 257278,
-      "name": "Sistema TO GO Bento-Box Cubes | 1,65 L | Brotdose für Pause mit Fächern und Snackbox | 2 Stück | Minty Teal & Ocean Blue",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 20.0,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51T0nITdK3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c342ac1d2be5d358?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:10:39+02:00"
-    },
-    {
-      "id": 320484,
-      "name": "Sistema KLIP IT Vorratsdosen | Luftdichte und stapelbare Frischhaltedosen mit Deckel | Pausenbrotdosen und Snackdosen | 28 Teile (14 Dosen und Deckel)",
-      "category": "haushalt",
-      "price": 26.98,
-      "priceBefore": 39.09,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ZZAMuMnaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/69cc49ff40f2a399?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:10:29+02:00"
     }
   ]
 }
