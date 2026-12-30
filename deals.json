@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:56:26.320492+00:00",
+  "updated_at": "2026-12-30T00:58:22.569797+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318323,
+      "name": "SOFPLATE 1 Box 1000 Stück Kristall Facettierte Perlen 4mm Bicone Kristall Perlen Lose Schlicht Glänzend Transparent ab Farbe Abstandshalter Für Die Schmuckherst",
+      "category": "haushalt",
+      "price": 6.49,
+      "priceBefore": 19.6,
+      "discount": 67,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/417-d-sk9rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a269029639d28c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:58:09+02:00"
+    },
     {
       "id": 231346,
       "name": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/45821b09da3f393e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:54:59+02:00"
-    },
-    {
-      "id": 298285,
-      "name": "NAME IT Jungen Nkmvimo Ls Sweat Bru Noos, Pure Cashmere, 158-164",
-      "category": "mode",
-      "price": 10.99,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21KCWVlX4bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8056658a3452e54?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:53:29+02:00"
     }
   ]
 }
