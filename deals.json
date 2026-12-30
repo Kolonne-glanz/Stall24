@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T22:02:28.535533+00:00",
+  "updated_at": "2026-12-30T22:04:22.948373+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292497,
+      "name": "Grand Theft Auto VI Standard Edition | Xbox Series X|S - Download Code",
+      "category": "medien",
+      "price": 79.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51MvKBce3DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ffa4c1d93542830?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:03:29+02:00"
+    },
     {
       "id": 309053,
       "name": "Krups 3MIX 6000 Handmixer, 600 W, präzise Kontrolle, Soft-Touch-Griff, langes Kabel, praktischer Geschwindigkeitsregler, Handrührgerät inkl. Quirle und Knethake",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5937e9c12c9d9361?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:27:19+02:00"
-    },
-    {
-      "id": 224623,
-      "name": "roborock F25 Steam Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 25.000 Pa Staubsauger mit Wischfunktion, 80 Min Laufzeit, 95 °C Selbstreinigung, Dampfsauger",
-      "category": "haushalt",
-      "price": 319.0,
-      "priceBefore": 589.0,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3c4cbf8c9febdf8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:25:39+02:00"
     }
   ]
 }
