@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:12:24.684811+00:00",
+  "updated_at": "2026-12-30T21:14:24.307804+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320597,
+      "name": "adidas Men's Boxer Brief (3 Pack) - Active Flex Cotton - Boxershorts 3 Assorted922_4Am004 M",
+      "category": "mode",
+      "price": 17.92,
+      "priceBefore": 34.95,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/318bfHsKngL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c2a98cd28d5bc00?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:12:59+02:00"
+    },
     {
       "id": 204852,
       "name": "Glacspyg Bluse Damen Elegant Casual Work Shirt Bluse 100% Baumwolle Damen Blusen Sommer Short Shirt Tops Bluse Weiß M",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e484a8dc76f841c9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:55:24+02:00"
-    },
-    {
-      "id": 292408,
-      "name": "Jollein Musselin Tuch Baby - Bloomy - 2er Pack - 115x115cm - 100% Baumwolle - Spucktücher Baby - Oeko-TEX Zertifiziert",
-      "category": "baby",
-      "price": 9.0,
-      "priceBefore": 17.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414w2qQ6HYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0fbb7210b05bb6d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:54:59+02:00"
     }
   ]
 }
