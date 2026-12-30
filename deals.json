@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:48:23.918469+00:00",
+  "updated_at": "2026-12-30T22:50:41.680333+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 50427,
+      "name": "Tristar Handmixer, 5 Geschwindigkeitsstufen, 200 W, Rührbesen & Knethaken | Spülmaschinengeeignete Teile, Auswurftaste, Ergonomischer Griff, 1 m Kabel, MX-4203",
+      "category": "haushalt",
+      "price": 11.17,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41L-cTjOeQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/59526f8d6bd9b860?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:50:29+02:00"
+    },
+    {
+      "id": 467,
+      "name": "BABOR Hydra Plus Ampullen (7 x 2 ml) | Vegane Gesichtspflege mit Hyaluronsäure, Sacchariden & ProVitamin B5 – für einen multidimensionalen Feuchtigkeits-Boost",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 24.9,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/91-GDSfbJeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fe33b2ef4b7f7507?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:49:44+02:00"
+    },
     {
       "id": 201507,
       "name": "Klarstein SleekAir Dunstabzugshaube - 60 cm Kopffreihaube, 717 m³/h Luftdurchsatz, A++ Energieeffizienz, Touch-Bedienfeld, LED-Beleuchtung 2700-6500 K, Abluft &",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/85399cc01182bebc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:54:49+02:00"
-    },
-    {
-      "id": 13369,
-      "name": "Razer Ornata V3 X - Flache Membran-Tastatur mit Razer Chroma RGB QWERTZ | DE-Layout, Schwarz & DeathAdder Essential (2021) - Essentielle Gaming-Maus mit optisch",
-      "category": "elektronik",
-      "price": 56.78,
-      "priceBefore": 89.98,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31b1vVlmCeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/496704006318308e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:51:54+02:00"
-    },
-    {
-      "id": 317059,
-      "name": "MEETOWN WLAN Verstärker, Dualband Repeater mit LAN-Anschluss, AP Modus | WLAN Repeater für zu Hause, Kompatibel Allen Standard-WiFi Routern, WiFi Geräten, Alexa",
-      "category": "elektronik",
-      "price": 44.99,
-      "priceBefore": 72.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/314qWLyvVaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cae39b2b7a6adff1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:51:09+02:00"
     }
   ]
 }
