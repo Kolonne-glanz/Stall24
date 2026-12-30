@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T02:12:56.247981+00:00",
+  "updated_at": "2026-12-30T02:14:38.386535+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318378,
+      "name": "RENPHO Fußmassagegerät, Fussmassagegerät Elektrisch Testsieger mit Wärme | Shiatsu für Ganzen Fuß, 2026 Neu, 3 Luftdruck und Knetstufen, PU-Leder, Geschenke für",
+      "category": "drogerie",
+      "price": 129.99,
+      "priceBefore": 189.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51iToBFOXsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e1c23e391606a287?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:14:24+02:00"
+    },
+    {
+      "id": 318377,
+      "name": "BaByliss Air Style 1000 – All-in-One Warmluftbürste, 1000W Föhnbürste | Hairstyler für Volumizer, Glättbürste und Lockenstab, Anti-Frizz Ionen-Technologie, 4 Au",
+      "category": "drogerie",
+      "price": 43.99,
+      "priceBefore": 79.9,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41FmARwvPbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b56179c583c669a4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:13:44+02:00"
+    },
     {
       "id": 309559,
       "name": "Beurer BM 81 easyLock Oberarm-Blutdruckmessgerät, Manschette ohne Kabel | Manschette mit Drehverschluss, klinisch validiert, sanfte & schnelle Messung, mit App,",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/46ac39dce20ce1d5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:33:14+02:00"
-    },
-    {
-      "id": 318126,
-      "name": "Leeboom Thermounterwäsche Damen Atmungsaktiv Funktionsunterwäsche Warm und Flexibel Skiunterwäsche Set Mit Innenfleece für zu Hause und Wintersport (Schwarz, S)",
-      "category": "mode",
-      "price": 18.98,
-      "priceBefore": 28.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41OCTx61QsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bd15a495459f80b5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:31:04+02:00"
-    },
-    {
-      "id": 297756,
-      "name": "PLEGBLE GPS-Drohne mit 4K-Kamera für Erwachsene, Bürstenlose Motoren | Mini Drohne mit 46 Min. Flugzeit, 600 m Flugreichweite, GPS-Rückkehr, Follow-Me, Spielzeu",
-      "category": "auto",
-      "price": 79.97,
-      "priceBefore": 129.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419bkQTAB6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8d5c36e68267f7c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:30:49+02:00"
     }
   ]
 }
