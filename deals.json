@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:52:34.114719+00:00",
+  "updated_at": "2026-12-30T17:54:37.981351+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292330,
+      "name": "BLONGW 6 Paar Kompressionsstrümpfe Damen Herren Kniestrümpfe Stützstrümpfe | Compression Socks Sport Thrombosestrümpfe für Flug Kompressionssocken Laufen Reisen",
+      "category": "sonstiges",
+      "price": 14.99,
+      "priceBefore": 22.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51zenBvIeYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/620c0508f61dcc14?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:54:09+02:00"
+    },
+    {
+      "id": 320241,
+      "name": "VAUDE Softshell Fahrradjacke Herren Qimsa, wasserdicht & atmungsaktiv | Wasserdichte & atmungsaktive Softshelljacke Herren – reflektierende Details – ideal fürs",
+      "category": "sonstiges",
+      "price": 111.99,
+      "priceBefore": 170.0,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31CMdyFK2rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abbff47516440f50?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:53:24+02:00"
+    },
     {
       "id": 320240,
       "name": "MAMA - Instant Reis Curry Garnelen - Multipack (10 X 80 GR)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f53268b0cba9387?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:08:19+02:00"
-    },
-    {
-      "id": 319990,
-      "name": "Tommy Hilfiger Damen Trenchcoat Nylon Packable Windbreaker, Schwarz (Black), L",
-      "category": "mode",
-      "price": 44.94,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/314wW6-fydL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2dd26a5fcc0a0e66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:07:54+02:00"
-    },
-    {
-      "id": 287137,
-      "name": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan",
-      "category": "drogerie",
-      "price": 23.99,
-      "priceBefore": 51.75,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41EqGijyX+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d370d562c6b03bd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:07:34+02:00"
     }
   ]
 }
