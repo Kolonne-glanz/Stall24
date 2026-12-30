@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T19:36:39.774790+00:00",
+  "updated_at": "2026-12-30T19:38:24.821379+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 176329,
+      "name": "LEGO Opferaltar 40811 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Totenkopf, künstliche Blumen & Speisen als Opfergaben Zubehör, Geschenk, 231 Teile",
+      "category": "spielzeug",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51kuRjEWiZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc43d7df1e863d13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:37:45+02:00"
+    },
+    {
+      "id": 317042,
+      "name": "G-STAR RAW Damen Straight Leg Latzhose, Blau (sun faded cloudburst D24398-D536-G339), S",
+      "category": "mode",
+      "price": 78.2,
+      "priceBefore": 149.95,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Ies3StqqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9d60967bff0667d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T20:37:39+02:00"
+    },
     {
       "id": 125302,
       "name": "STABILO - Druck-Kugelschreiber - pointball | 6er Pack",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/aa1bc53bb312a3f3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T18:17:49+02:00"
-    },
-    {
-      "id": 320178,
-      "name": "SANDISK Crayola USB-C Flash-Laufwerk 128 GB (bis zu 300MB/s lesen, USB 3.2 Gen 1, SANDISK app, für Smartphones, Tablets oder Computern mit Anschluss) Vivid Viol",
-      "category": "elektronik",
-      "price": 27.15,
-      "priceBefore": 45.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31uROJ2VlBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5fa15d0167e69627?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:17:24+02:00"
-    },
-    {
-      "id": 320177,
-      "name": "Body Wash - Wild Rose",
-      "category": "drogerie",
-      "price": 37.39,
-      "priceBefore": 67.26,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51GmbiRVksL._SL500_.jpg",
-      "url": "https://s.pirat.deals/59fea0fda156cd58?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T18:17:14+02:00"
     }
   ]
 }
