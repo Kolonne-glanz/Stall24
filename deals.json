@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T18:28:24.855655+00:00",
+  "updated_at": "2026-12-30T18:30:56.576549+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 291841,
+      "name": "Gritin Nachtlicht, Ideal Geschenke für Weihnachten Dimmbar Nachttischlampe | Aufladbar 4000mAH, Augenpflegend 3 Lichtfarbe, Memory-Funktion, Lange Laufzeit, Dek",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 19.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qB-p42QhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52b5a516c8b07d2f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:30:49+02:00"
+    },
+    {
+      "id": 157744,
+      "name": "TENBST Hochwertige Geldbörse Herren, Slim Wallet mit Münzfach & RFID | uxuriöses Leder Portmonee Herren, 8 Fächer für Kreditkarten, Elegantes Kartenetui, edle G",
+      "category": "mode",
+      "price": 29.98,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41z3mS+K4XL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3bebbdb263693d08?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T19:30:04+02:00"
+    },
     {
       "id": 278239,
       "name": "TOPADRE 30W USB C Ladegerät & Einziehbarem Kabel für iPhone, Kompakt Reisen | 30W GaN Schnellladegerät USBC Ladestecker 2-Port Netzteil (Einziehbares Kabel) für",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0849650e1d3d6879?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T17:26:09+02:00"
-    },
-    {
-      "id": 320045,
-      "name": "THE SET Jungen Oversized-T-Shirts aus schwerem Baumwolljersey, 4er-Pack | Grün/Grau, 104, Standard, Praktische Multipacks",
-      "category": "mode",
-      "price": 16.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21dnK+l2csL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1c69255f998404b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:25:49+02:00"
-    },
-    {
-      "id": 198004,
-      "name": "WATERSY Trinkflasche Edelstahl 500 ml, Thermosflasche BPA-Frei Thermo Trinkflaschen Kalt&Warm Auslaufsicher Metall，Wasserflasche Doppelwandig Sport für Gym, Fah",
-      "category": "haushalt",
-      "price": 8.99,
-      "priceBefore": 14.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+Pdf681GL._SL500_.jpg",
-      "url": "https://s.pirat.deals/385253c627bb9836?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T17:25:44+02:00"
     }
   ]
 }
