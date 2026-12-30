@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:20:44.754700+00:00",
+  "updated_at": "2026-12-30T17:22:26.489737+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 244056,
+      "name": "Vitamin E Kapseln – Bioaktives Vitamin E 179 IE - 210 Kapseln | Stabilster Premium Rohstoff (DL-alpha-Tocopherylacetat) – Für 100 Tage Vollversorgung – Laborgep",
+      "category": "drogerie",
+      "price": 10.19,
+      "priceBefore": 14.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YQyhPplxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5a861c6b0ac8fcff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:21:54+02:00"
+    },
+    {
+      "id": 105992,
+      "name": "Pattex Montagekleber Kleben statt Bohren Wasserresistent, Weiß, 1x340g | Innen & außen einsetzbar, bis zu 120kg/m² Anfangshaftung, alterungs- & witterungsbestän",
+      "category": "werkzeug",
+      "price": 8.94,
+      "priceBefore": 14.54,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41BN-YspxnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb535f94ce6007b5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:20:59+02:00"
+    },
     {
       "id": 157125,
       "name": "WATERSY 1.2L Thermobecher mit 2 Strohhalmen, Trinkbecher Auslaufsicherer Kaffeebecher To Go Vakuum-Isoliert mit BPA frei Schraubdeckel, Trinkflasche Kühlt 12 St",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f1fc8c8dd31e82a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:47:49+02:00"
-    },
-    {
-      "id": 319936,
-      "name": "CORSAIR iCUE LINK RX120 MAX 120mm PWM Dicker Lüfter – Hochstatischer Druck – Liquid Crystal Polymer – Magnetisches Kuppellager – Einzelner Lüfter – Schwarz",
-      "category": "elektronik",
-      "price": 17.0,
-      "priceBefore": 39.9,
-      "discount": 57,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41fHuELW87L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5661bf38eea590b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:47:34+02:00"
-    },
-    {
-      "id": 30053,
-      "name": "Corsair K55 CORE TKL RGB Tenkeyless Gaming-Tastatur – Schwarz | QWERTZ DE, 8-Zonen RGB-Beleuchtung, Leise Membrantasten, Spritzwassergeschützt, Medientasten, 10",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41EJm1StVxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e3372ba84bb583f5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:47:19+02:00"
     }
   ]
 }
