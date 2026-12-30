@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T22:46:33.573034+00:00",
+  "updated_at": "2026-12-30T22:48:23.918469+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 201507,
+      "name": "Klarstein SleekAir Dunstabzugshaube - 60 cm Kopffreihaube, 717 m³/h Luftdurchsatz, A++ Energieeffizienz, Touch-Bedienfeld, LED-Beleuchtung 2700-6500 K, Abluft &",
+      "category": "haushalt",
+      "price": 174.04,
+      "priceBefore": 299.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31SPXvqOzbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2855cd168071ee93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:48:14+02:00"
+    },
+    {
+      "id": 276009,
+      "name": "Fruit of the Loom Jungen T-Shirt, Weiß, 2-3 Jahre (98)",
+      "category": "mode",
+      "price": 3.49,
+      "priceBefore": 5.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21l+Z3mdjoS._SL500_.jpg",
+      "url": "https://s.pirat.deals/81fa7ce1cefb7c3c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T23:47:29+02:00"
+    },
     {
       "id": 320697,
       "name": "PUMA Erwachsene Club II Era Sneakers 43, Misty Pink Rich Cocoa Brown",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/cae39b2b7a6adff1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:51:09+02:00"
-    },
-    {
-      "id": 303964,
-      "name": "ZovioBox Langarmshirt Herren Baumwolle Rundhals Basic Freizeit T-Shirt | Hautfreundlich, Atmungsaktiv Leicht, Komfortabel, Weich, Regular Fit, Moisture Wicking,",
-      "category": "mode",
-      "price": 9.98,
-      "priceBefore": 19.98,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ac9Ts7xBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f4f4d7154be0064?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:50:54+02:00"
-    },
-    {
-      "id": 320446,
-      "name": "BWOLF ARES 100% Baumwolle Arbeitshosen Männer Arbeitshose Herren (Schwarz/Rot, XL)",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.64,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Zzhu6s3sL._SL500_.jpg",
-      "url": "https://s.pirat.deals/559044f20d82a2b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:50:24+02:00"
     }
   ]
 }
