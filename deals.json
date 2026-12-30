@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T04:22:26.063457+00:00",
+  "updated_at": "2026-12-30T04:24:25.873865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318472,
+      "name": "Kiepenkerl Kirsch-Tomatensamen \"Vilma\" 1035241, Gemüsesaat mehrjährig | Kompakter Wuchs, aromatisch- fruchtig, für Hochbeet, Freiland & Topf, Ernte von Juli bis",
+      "category": "garten",
+      "price": 3.69,
+      "priceBefore": 20.89,
+      "discount": 82,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51BHhHgCC5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3515385627c049a9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:23:54+02:00"
+    },
+    {
+      "id": 290365,
+      "name": "LEDVANCE SMART+ MATTER EU-Steckdose Schwarz",
+      "category": "haushalt",
+      "price": 31.09,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yJwjl7djL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fcce96afcc9cf74a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:22:29+02:00"
+    },
     {
       "id": 240675,
       "name": "Sonive Rutschfeste Badematte 50x80 cm, Dicker Badteppich, Beige | Extrem weich, saugstark & maschinenwaschbar für Badezimmer und Dusche",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/001591f12bbf611e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:01:14+02:00"
-    },
-    {
-      "id": 189885,
-      "name": "GANT Unisex. Shield Wool Beanie - ONE",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 60.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51EGiWP6aIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/103b3759e5543d66?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:00:09+02:00"
-    },
-    {
-      "id": 299349,
-      "name": "Reusch Unisex Fingerhandschuhe Winter Glove Warm GORE-TEX 7701 black/white L",
-      "category": "sonstiges",
-      "price": 47.99,
-      "priceBefore": 74.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41daFu5GMsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1165f2829cad81cf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:59:29+02:00"
     }
   ]
 }
