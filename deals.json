@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:32:43.611967+00:00",
+  "updated_at": "2026-12-30T17:34:25.983266+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 245707,
+      "name": "IronMaxx Protein Adventskalender 2026 | 24 sportliche Überraschungen für Fitness-Fans | High Protein Riegel, Shakes & mehr | Limitierte Fitness-Geschenkidee",
+      "category": "drogerie",
+      "price": 39.99,
+      "priceBefore": 59.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51GvOuokPPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b65a3903d76fd7b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:33:09+02:00"
+    },
+    {
+      "id": 320207,
+      "name": "Joma Herren Sweatshirt , 6XS - 3XL - Warm und Atmungsaktiv, Hält die Kälte mit Einem Halben Reißverschluss ab, Rippenbündchen an Ärmeln und Saum - Faraón",
+      "category": "sonstiges",
+      "price": 10.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41unhpEMwPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/872d9e23b5bb6c22?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:33:04+02:00"
+    },
     {
       "id": 320206,
       "name": "CareHabi Glatzenrasierer für Herren mit 7 Köpfen und Magnetkopf, IPX6 | Shaver für Kopf und Bart, Nass- und Trockenrasur, 1200-mAh-Akku, USB-C, LED-Anzeige und ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/65038cf6da028f12?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:52:14+02:00"
-    },
-    {
-      "id": 319957,
-      "name": "Givova Tuta SCUOLA Cotone Terry BLU/Fuxia Tg. 7XS",
-      "category": "sonstiges",
-      "price": 12.7,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31UWph5DgzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18632c24246a38bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:51:49+02:00"
-    },
-    {
-      "id": 319956,
-      "name": "BAUBECK Sägeblatt 150x20 Holz/Alu Kreissägeblatt 150x16 Reduzierring 16/10 | Kreissägeblatt 150x20, Sägeblatt 150 x 10 mm, Kreissägeblatt 150×20, Kreissägeblatt",
-      "category": "werkzeug",
-      "price": 24.0,
-      "priceBefore": 36.9,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51tKvlWtZpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ed14b5be9c4dd9e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:51:34+02:00"
     }
   ]
 }
