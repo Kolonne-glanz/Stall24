@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T16:30:57.156499+00:00",
+  "updated_at": "2026-12-30T16:32:30.747793+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316881,
+      "name": "Beleuchteter Weihnachtsmannmütze Hängeleuchter,Weihnachten Ornamente | Weihnachtsbaum Kronleuchter mit hängenden Anhängern, für Veranda, Eingang, Terrasse, LED-",
+      "category": "haushalt",
+      "price": 4.88,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51a0J2OqgsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/877e4aee98464cdb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:31:54+02:00"
+    },
+    {
+      "id": 43030,
+      "name": "AbleMark Vakuumiergerät für Lebensmittel, 85 kPa & doppelte Schweißnaht | 18-in-1, Folienschweißgerät & Einschweißgerät mit Cutter, Rollenfach, Trocken-/Feucht-",
+      "category": "haushalt",
+      "price": 79.98,
+      "priceBefore": 84.99,
+      "discount": 6,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41576qmqpIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49ad09ef4741f7dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T17:31:09+02:00"
+    },
     {
       "id": 319263,
       "name": "Soyee Magnetische Bausteine, Magnetbausteine Spielzeug ab 3 4 5 Jahre | 60 Teile Mini Magnetbausteine mit Metallbox, Tragbares Reisespielzeug für Kinder ab 3-8 ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/13a92faf41e4a89a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T15:52:44+02:00"
-    },
-    {
-      "id": 311812,
-      "name": "Simba My Music World Girls Rockgitarre – Spielzeug-E-Gitarre für Kinder, mit Lautstärkeregler, integrierten Melodien und Schultergurt, Musikspielzeug, farblich ",
-      "category": "spielzeug",
-      "price": 10.91,
-      "priceBefore": 17.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31-EVl3uSPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a52fedd04a6fc197?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:52:34+02:00"
-    },
-    {
-      "id": 30390,
-      "name": "LOBENSWERK Toilettendeckel mit Absenkautomatik [Einfache Montage] antibakteriell & UV-beständig | Quick-Release-Funktion | Klodeckel, Klobrille, WC Sitz inkl. I",
-      "category": "werkzeug",
-      "price": 39.95,
-      "priceBefore": 59.95,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419zTomja0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e82b4738e4366778?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T15:51:49+02:00"
     }
   ]
 }
