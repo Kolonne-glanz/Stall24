@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T00:02:25.762088+00:00",
+  "updated_at": "2026-12-30T00:04:27.497034+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318284,
+      "name": "Clarks Damen Hollyhock Lane Stiefel, Black WLined Leather, 36 EU",
+      "category": "mode",
+      "price": 41.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31isWQujMtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/875a2c8de09c4b21?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:02:44+02:00"
+    },
+    {
+      "id": 318283,
+      "name": "Tamaris Schnürer Damen sportlich pink,EU 37",
+      "category": "mode",
+      "price": 39.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31IZgw2+ZaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5bcf15fc2abb0cb3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:02:29+02:00"
+    },
     {
       "id": 318282,
       "name": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Schwarz, 8) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schla",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/74eede162182e4ce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:30:04+02:00"
-    },
-    {
-      "id": 302170,
-      "name": "Acer Predator XB253QF3 Gaming Monitor 25 Zoll (62,2 cm) Full HD, 320Hz IUM | 25 Zoll (62,2 cm Bildschirm) Full HD, 320Hz, 1ms(VRB), HDMI 2.0, DP 1.4, höhenverst",
-      "category": "elektronik",
-      "price": 119.9,
-      "priceBefore": 198.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41h4Idb3EsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9bfa30675c32d273?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:29:29+02:00"
-    },
-    {
-      "id": 311781,
-      "name": "COMOOKA Rentier Geweih Haarreif Weihnachten mit Ohren für Reh Kostüm | Rentier Haarreif Weihnachten & Halloween, Geweih Haarreif mit Ohren, Rentier Kopfschmuck ",
-      "category": "spielzeug",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SKNbmg7eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f919a3b0482961e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:29:24+02:00"
     }
   ]
 }
