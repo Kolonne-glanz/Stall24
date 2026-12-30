@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T12:22:26.085206+00:00",
+  "updated_at": "2026-12-30T12:24:24.361344+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 265498,
+      "name": "PUMA Unisex Smash 30 L Sneaker, White-Black-Gold-Frosted Ivory, 42.5 EU | Klare Linien mit Tenniswurzeln, gepolsterter Schuhkragen und Innensohle für bequemen A",
+      "category": "mode",
+      "price": 18.5,
+      "priceBefore": 54.95,
+      "discount": 66,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wo8kVPFgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f83cca8405017896?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:24:14+02:00"
+    },
+    {
+      "id": 294496,
+      "name": "ALL OF SHE 5er Pack High Waisted Slips Damen Seamless Unterhosen Hohe Taille Nahtlose Unterwäsche Frauen Soft Panties Multipack XS-XL",
+      "category": "mode",
+      "price": 11.99,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41s9gb-aPLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bfd76683d41badd5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:22:44+02:00"
+    },
     {
       "id": 319501,
       "name": "JETech Entspiegelte 3D 9H+ Schutzfolie für iPhone 18 Pro/17 Pro, 2 Stück | Gehärtetes Glas, Auto-Align Installationswerkzeug, Vollabdeckung, AR-Beschichtung, St",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ba2eb923774e8264?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T11:46:44+02:00"
-    },
-    {
-      "id": 319251,
-      "name": "s.Oliver Junior Jungen Cordhose – Regular Fit, Straight Leg, Cord",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31YxbNSs-HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dc28ef84455dcc2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:45:14+02:00"
-    },
-    {
-      "id": 21871,
-      "name": "Weber Compact Kettle Holzkohlegrill 57 cm mit Stand und Rädern | Rostbeständige porzellanemaillierte Oberfläche, Ascheauffangschale, 2342 cm² Grillfläche, Schwa",
-      "category": "garten",
-      "price": 80.65,
-      "priceBefore": 95.18,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Qpdt9HihL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e64f188186ba5fd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:45:04+02:00"
     }
   ]
 }
