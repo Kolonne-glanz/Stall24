@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T17:10:43.820315+00:00",
+  "updated_at": "2026-12-30T17:12:25.210780+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 223310,
+      "name": "TCL 65Q6C 65 Zoll QD-Mini LED Fernseher, 4K HDR Premium 1000nits, Smart TV mit Google TV (Dolby Vision IQ & Atmos, Onkyo 2.1 Soundsystem, 144Hz Motion Clarity P",
+      "category": "elektronik",
+      "price": 679.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51SQn0t8c8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d0df85e23bc8f4a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:12:04+02:00"
+    },
+    {
+      "id": 320163,
+      "name": "HAKU Zeitungsständer Zeitungsablage Holz Zeitschriftenkorb Eiche Massivholz - Maße: B 40 x H 30 x T 21 cm, Style: Traditional",
+      "category": "haushalt",
+      "price": 70.33,
+      "priceBefore": 77.52,
+      "discount": 9,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KaTD1fomL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70267387ed146860?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:11:09+02:00"
+    },
     {
       "id": 78379,
       "name": "Drsaec Bluetooth Kopfhörer, In Ear Kopfhörer Kabellos Bluetooth 5.4 | Neue 4 Mic Kabellose Kopfhörer ENC Noise Cancelling Wireless Earbuds 48H Tiefer Bass, IP7 ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/636c86a5f50a25a3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:39:49+02:00"
-    },
-    {
-      "id": 172129,
-      "name": "Milka Choco Minis, Mini Stars, 185 g (16er-Pack) | Schokoladen-Kekse mit Milchcrème und zarter Alpenmilch-Schokolade",
-      "category": "lebensmittel",
-      "price": 26.76,
-      "priceBefore": 47.84,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KxJKZls1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9ebb258f5acf0152?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:39:09+02:00"
-    },
-    {
-      "id": 120281,
-      "name": "roba Puppenhochstuhl, Serie 'Prinzessin Sophie', für Puppen und Babypuppen, rosa/silber mit Krone",
-      "category": "baby",
-      "price": 31.0,
-      "priceBefore": 44.9,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CItI64BhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b063a47a915d3a31?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:38:59+02:00"
     }
   ]
 }
