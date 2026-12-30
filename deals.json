@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T01:18:23.130626+00:00",
+  "updated_at": "2026-12-30T01:20:40.033919+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 258675,
+      "name": "Lefant M280 Saugroboter mit Wischfunktion Roller Kantenreinigung, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp Hebbarer & Ausfahrbarer, Echtzeit-Selbstreinigun",
+      "category": "elektronik",
+      "price": 299.98,
+      "priceBefore": 699.99,
+      "discount": 57,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41kcZC37tFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a56b3ea5f241513e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T02:20:19+02:00"
+    },
     {
       "id": 318339,
       "name": "GORGECRAFT 12 Stück 6cm Weiße Flauschige Pompons Aus Kunstfell Hasen Pompomball Weich Rund Flauschig Strickdekoration Bastelbedarf Für Schlüsselanhänger Hüte Sc",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a9784b9b95bb9fec?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:06:09+02:00"
-    },
-    {
-      "id": 284687,
-      "name": "Einhell Multischleifer TH-OS 1016 | 100 W | 1,6 mm Schwingkreis| bis 24000 U/min | 150 x 100 mm | Staubfangsack | Schleifpapier P120",
-      "category": "werkzeug",
-      "price": 23.88,
-      "priceBefore": 37.95,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41MhszntknL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac17132f2daf3fe2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:05:24+02:00"
     }
   ]
 }
