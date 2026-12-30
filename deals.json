@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T15:18:25.213799+00:00",
+  "updated_at": "2026-12-30T15:20:54.380655+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 164194,
+      "name": "Kneipp Duschbalsam Mandelblüten Hautzart - feuchtigkeitsspendende Duschcreme mit Mandelmilch & Mandelöl für geschmeidige Haut - 200ml",
+      "category": "drogerie",
+      "price": 2.15,
+      "priceBefore": 3.99,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41+nOaYcp2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/06e9eae9eeb2ef8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T16:18:54+02:00"
+    },
     {
       "id": 139543,
       "name": "MIULEE Gardinen Leinen mit ösen Halbtransparent Vorhänge Natural 245x140 cm | 2er Set, Leinenoptik Modern Voile Ösenvorhang, für Wohnzimmer Kinderzimmer Raumtei",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41lhnJgUbUL._SL500_.jpg",
       "url": "https://s.pirat.deals/8010c3a103fdf227?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T14:21:14+02:00"
-    },
-    {
-      "id": 143432,
-      "name": "Schminktisch Set mit LED-Lichtern, Spiegel, 5 Schubladen, mit gepolstertem Hocker, Schminktisch für Mädchen Schlafzimmer (schwarz)",
-      "category": "haushalt",
-      "price": 107.15,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/418OXi5nppL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9559dd6a313818c1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T14:21:14+02:00"
     }
