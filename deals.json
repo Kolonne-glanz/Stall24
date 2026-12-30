@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:54:43.019873+00:00",
+  "updated_at": "2026-12-30T04:56:25.941015+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318490,
+      "name": "TOM TAILOR Henley T-Shirt aus Baumwolle, peachy orange, XXL",
+      "category": "mode",
+      "price": 6.71,
+      "priceBefore": 17.18,
+      "discount": 61,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nQxzc35oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d46259e0c8cbae7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:54:49+02:00"
+    },
     {
       "id": 309549,
       "name": "Pokémon-Sammelkartenspiel: Schwert und Schild 9: Strahlende Sterne – 3er Booster Display, Kartenspiel, ab Alter 6, für 2 Spieler, 10 Minuten Spielzeit",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/27564786b5c4d072?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:21:24+02:00"
-    },
-    {
-      "id": 186452,
-      "name": "Lay's Partybox Snacks - 5x Gesalzen, 4x Sour Cream & Onion Geschmack (9 x 150 g)",
-      "category": "lebensmittel",
-      "price": 11.45,
-      "priceBefore": 17.91,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nw0z2R-aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/45b7dc4e6a20f3cc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:17:29+02:00"
     }
   ]
 }
