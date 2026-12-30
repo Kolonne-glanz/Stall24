@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:34:25.788222+00:00",
+  "updated_at": "2026-12-30T21:36:25.881589+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 163288,
+      "name": "ROMMELSBACHER Kleinbackofen BG 1055/E, 18 Liter, Edelstahl | 7 Heizarten inkl. Umluft, Temperaturen von 80-230 °C, Doppelverglasung, Innenbeleuchtung, Zeitschal",
+      "category": "haushalt",
+      "price": 82.01,
+      "priceBefore": 124.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/411Zf84zeTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b42dbbf0b375da03?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:36:09+02:00"
+    },
+    {
+      "id": 280758,
+      "name": "Canon MAXIFY MB2750 WLAN Multifunktionsdrucker Tintenstrahl mit Scanner A4 | Einfache Bedienung über 7,5-cm-Touchscreen; günstige Druckkosten dank optionaler XL",
+      "category": "haushalt",
+      "price": 118.99,
+      "priceBefore": 179.0,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Znlw+8juL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10100832c0a17453?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:35:29+02:00"
+    },
     {
       "id": 320615,
       "name": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cave Wall), W31/L28",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d00cbcb0ca387546?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:02:44+02:00"
-    },
-    {
-      "id": 304517,
-      "name": "Vancavoo Damen Wintermäntel Lange Winterjacke Warme Steppjacke | Warme lange Jacke Mäntel, SBS-Reißverschluss, Stehkragen, Bequemer Schnitt für Herbst Winter Al",
-      "category": "mode",
-      "price": 42.99,
-      "priceBefore": 72.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ripoYYITL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0f1a762657141e6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:02:19+02:00"
-    },
-    {
-      "id": 306865,
-      "name": "Cecotec Eismaschine mit 1,2 L Kompressor Gelacy 1200 Touch. 110 W, Eiscreme-Maschine, Touchscreen, Kontrollfenster, Entnehmbarer Motor, Eiscreme in 30 Minuten",
-      "category": "haushalt",
-      "price": 104.99,
-      "priceBefore": 302.0,
-      "discount": 65,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ddNMGaW1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b1519e425d4b7abe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:02:09+02:00"
     }
   ]
 }
