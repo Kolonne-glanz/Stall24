@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T21:42:27.678386+00:00",
+  "updated_at": "2026-12-30T21:44:23.717250+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 212392,
+      "name": "Schmidt Spiele 59480 Thomas Kinkade, Disney, Rapunzel, 1000 Teile Puzzle, single, Meerkleurig",
+      "category": "spielzeug",
+      "price": 8.88,
+      "priceBefore": 15.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51cNbhKrIcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67fd75512d42bcf6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:43:39+02:00"
+    },
     {
       "id": 219020,
       "name": "CLEANmaxx Fensterreiniger Set | 7-TLG. Fensterputzer Set für Oberflächen in Haus & Auto - inklusive Fensterabzieher, Fensterwischer, Reiniger, Wischtuch, Eimer ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bad7abeca50e2b13?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:04:39+02:00"
-    },
-    {
-      "id": 320372,
-      "name": "VEVOR Dieselheizung 8 kW 12 V/24 V mit 4 L Tank Tragbarer Lufterhitzer | für Winterfahrten, 10 Temperaturstufen, LCD-Anzeige, Fernbedienung bis 30 m, CO-Alarm, ",
-      "category": "auto",
-      "price": 104.0,
-      "priceBefore": 148.9,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41qc9BpRyJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0ac84fdc8bc1735?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:04:04+02:00"
     }
   ]
 }
