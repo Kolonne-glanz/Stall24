@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T12:26:24.165251+00:00",
+  "updated_at": "2026-12-30T12:28:26.318230+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319508,
+      "name": "naturally Prostata Kapseln 6-fach Komplex – Sägepalmenextrakt, Kürbiskern | Für Männer: Zink für normalen Testosteronspiegel, Selen für Spermabildung, mit Brenn",
+      "category": "drogerie",
+      "price": 19.99,
+      "priceBefore": 27.98,
+      "discount": 29,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41-jjtvAkSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e934f7bae4f3278?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:27:34+02:00"
+    },
+    {
+      "id": 269065,
+      "name": "Cecotec Raclette mit elektrischem Grill für 2 Personen Raclette Cheese&Grill 3200 Pocket. 320W, Edelstahl-Finish, Antihaft-Grillplatte, inklusive 2 Pfännchen un",
+      "category": "haushalt",
+      "price": 19.76,
+      "priceBefore": 32.37,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415uzU9VU-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/540a6c7cda45386b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:26:29+02:00"
+    },
     {
       "id": 286619,
       "name": "LORENZ | ErdnußLocken Jumbos | 11 x 150 g | vegan",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ded0ee305eba31c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T11:49:44+02:00"
-    },
-    {
-      "id": 316219,
-      "name": "BaByliss Lithium Performance Haarschneider für Männer, Dunkelblau/Gold | Kabellose Profi-Leistung, 45 Längeneinstellungen (0,6–28 mm), Lithium-Akku, haarschneid",
-      "category": "drogerie",
-      "price": 47.49,
-      "priceBefore": 89.9,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41xwQj+289L._SL500_.jpg",
-      "url": "https://s.pirat.deals/af269c2cd46b39e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:49:34+02:00"
-    },
-    {
-      "id": 298143,
-      "name": "COSLUS C52 Kabelloser​ Elektrischer Baby Nagelfräser mit LED-Display, Blau | Baby Tragbares Nagelfeilen-Set Zum​ Entfernen von​ Acryl-Gel-Puvlver, Anfängerfreun",
-      "category": "baby",
-      "price": 5.99,
-      "priceBefore": 11.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Xu2VgvGiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c5f9f9ec7218e45?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:47:24+02:00"
     }
   ]
 }
