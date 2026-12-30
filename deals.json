@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T02:08:23.971858+00:00",
+  "updated_at": "2026-12-30T02:10:42.753072+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318366,
+      "name": "Geschenke zum 70. Geburtstag für Frauen, 130 x 150cm Flanell-Wohndecke, Geschenk für eine 70-jährige Frau, Geschenk für Sie aus dem Jahr 1956, Geburtstagsgesche",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 13.99,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/418sVoruNkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf6d6da803adc98c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:10:34+02:00"
+    },
+    {
+      "id": 311392,
+      "name": "One Piece TCG: Die Stärksten Krieger der Welt Booster Box (OP-17) – 24 Packungen",
+      "category": "spielzeug",
+      "price": 265.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51NUQ17X96L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f9b66abf4be0e17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T03:10:34+02:00"
+    },
     {
       "id": 318364,
       "name": "Purple Dragon Machete mit Lederscheide 440C Edelstahl Outdoor Messer | Robustes Full Tang Survival Messer mit Holzgriff für Camping, Jagd, Angeln & Wandern, Ges",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/548c1f5594e26522?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T22:22:49+02:00"
-    },
-    {
-      "id": 299303,
-      "name": "Rollei LUX Compact RGB Kamera Licht, Led Dauerlicht mit 360 Farben und 13 Lichteffekten, Kompackte LED Fotolicht 125g 98 CRI/TLCI mit Integrierter Akku, Fotolic",
-      "category": "elektronik",
-      "price": 18.56,
-      "priceBefore": 34.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31bMiIaE5IL._SL500_.jpg",
-      "url": "https://s.pirat.deals/83f5a8c75b31c802?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:22:04+02:00"
-    },
-    {
-      "id": 288747,
-      "name": "Rollendes Grillkorb Set, Grill zubehör mit Abnehmbarer Holzgriff, Edelstahl 304, GrillZubehör für Outdoor-Grill, Gemüse, Fleisch und Meeresfrüchte am Außengril,",
-      "category": "garten",
-      "price": 15.98,
-      "priceBefore": 24.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412vH6DZ8XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0876a8d9e0417711?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T22:21:54+02:00"
     }
   ]
 }
