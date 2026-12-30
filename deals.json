@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T23:22:28.282852+00:00",
+  "updated_at": "2026-12-30T23:24:38.018684+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 225408,
+      "name": "FISCHER Erwachsene Fahrradhelm, Radhelm, Cityhelm Urban Levin, S/M, 52-59cm, grau, mit beleuchtetem Innenring-System",
+      "category": "sonstiges",
+      "price": 18.31,
+      "priceBefore": 32.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41bntWQV5pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea70e1cc5cab9346?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:23:29+02:00"
+    },
     {
       "id": 22206,
       "name": "Only & Sons ONSWEFT REG. M. Blue 6755 DNM Jeans NOOS | Normal geschnitten fit, Casual, Bei max. 40 grad waschen",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b61fbcba8e340a1d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:09:39+02:00"
-    },
-    {
-      "id": 320479,
-      "name": "Sistema KLIP IT PLUS Schüttdosen fur Müsli/Cornflakes | luftdichter 4,2 l fassender Vorratsbehälter für Lebensmittel | BPA-frei [881450]",
-      "category": "haushalt",
-      "price": 12.99,
-      "priceBefore": 22.79,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-Hsa1kcqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a6cf91c7d84ce9a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:09:19+02:00"
     }
   ]
 }
