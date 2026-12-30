@@ -1,0 +1,17 @@
+name: Silvester ntfy Gruß
+
+on:
+  schedule:
+    - cron: "0 23 31 12 *"
+  workflow_dispatch:
+
+jobs:
+  send-greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ntfy Nachricht senden
+        run: |
+          curl -fsSL -X POST "https://ntfy.sh/stall24-deals-75-de-x9k4m2p7" \
+            -H "Title: STALL24 Rabattfinder" \
+            -H "Tags: fireworks,tada" \
+            -d "STALL24 Rabattfinder wünscht einen guten Rutsch ins neue Jahr!"
