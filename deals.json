@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T12:04:25.623433+00:00",
+  "updated_at": "2026-12-30T12:06:27.247840+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 200843,
+      "name": "3 Stück Mikrowellen Eierkocher, Mikrowellen Eierpochierer für 2 Eier mit Decke Antihaftbeschichteter Eierbereiter Für Pochierte Eier, Hitzebeständiger Eierpochi",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 15.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/515v7Y2Y0WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/566f6083dcd17c67?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:04:39+02:00"
+    },
+    {
+      "id": 163260,
+      "name": "Alvantor Pop-Up-Baldachin Zelt – Vendor Booth Event Zelt – 30,5 x 30,5 cm Pop-Up-Baldachin für kommerzielle Aktivitäten – Camping-Sonnenschutz, Beige",
+      "category": "sonstiges",
+      "price": 109.48,
+      "priceBefore": 222.94,
+      "discount": 51,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41lxD8FP4fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/379eeb0d0fcd3409?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T13:04:34+02:00"
+    },
     {
       "id": 313608,
       "name": "Schiesser Herren Schlafanzug lang mit Bündchen - Nightwear Set",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a6530b83cf9afd0a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T11:21:14+02:00"
-    },
-    {
-      "id": 319198,
-      "name": "JACK & JONES JCOSPEED PUFFER SN JNR",
-      "category": "mode",
-      "price": 41.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315171Yai7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b1b6b7483928632f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:20:29+02:00"
-    },
-    {
-      "id": 319197,
-      "name": "s.Oliver Damen Strickjacke – Relaxed Fit, Feinstrick, Langarm",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31rEpuqg+mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/252710e960a603b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T11:20:24+02:00"
     }
   ]
 }
