@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T03:50:37.374736+00:00",
+  "updated_at": "2026-12-30T03:52:25.229231+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318459,
+      "name": "ASUS *Upgrade Bundle Prime Radeon RX 9070 XT OC Edition 16GB GDDR6 Gaming Grafikkarte TUF Gaming 1000W Gold Netzteil",
+      "category": "elektronik",
+      "price": 936.12,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DBIEKstSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/88f6a08dbc96f053?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:51:49+02:00"
+    },
+    {
+      "id": 318458,
+      "name": "EMOS GoSmart - Smart Home RGB LED-Lampe A60 mit App - E27 - dimmbar, mehrfarbig & Weißtöne - 1050lm - sparsam, 11W (statt 75W Glühbirne) - 20 000 Stunden - ZigB",
+      "category": "haushalt",
+      "price": 9.41,
+      "priceBefore": 10.59,
+      "discount": 11,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41AHbxIjkWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83edd59941ecad7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:51:19+02:00"
+    },
     {
       "id": 318457,
       "name": "Calvin Klein Damen Gürtel Rounded Buckle aus Leder, Schwarz (Ck Black/Antique Nickel), 135 cm",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/8114df2be43654ed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:51:14+02:00"
-    },
-    {
-      "id": 53627,
-      "name": "Tablet 12.2 Zoll mit Schutzhülle, 32GB RAM+256GB ROM, 2400*1600,10000mAh | Android 16 Tablets, Octa-Core T7300, 5+16MP/Gemini AI/Widevine L1/TÜV Rheinland/18W S",
-      "category": "elektronik",
-      "price": 169.99,
-      "priceBefore": 299.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/419oGQPO+QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f44f5dd856fc8891?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:51:14+02:00"
-    },
-    {
-      "id": 78760,
-      "name": "Doritos Nacho Cheese -Tortilla Nachos mit Käse Geschmack - Herzhafter Snack zum Knabbern aus Mais (20 x 44g)",
-      "category": "lebensmittel",
-      "price": 10.63,
-      "priceBefore": 19.8,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/519xAMFv8YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f37767944bb77f0c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:49:39+02:00"
     }
   ]
 }
