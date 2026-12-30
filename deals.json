@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T20:46:26.410507+00:00",
+  "updated_at": "2026-12-30T20:48:31.635312+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 221062,
+      "name": "ONLY and SONS Loom Männer Jeans blau W34L32",
+      "category": "mode",
+      "price": 15.96,
+      "priceBefore": 49.99,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wgJ3lJMaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9f83147126f32eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:48:09+02:00"
+    },
+    {
+      "id": 213744,
+      "name": "KADYBE Tablet 10 Zoll Android Tablets mit Tastatur Stift 16GB +128GB Octa Core Hülle Gesichtsentsperrung 13MP Kamera 7000mAh GPS WiFi 5 Bluetooth 5",
+      "category": "elektronik",
+      "price": 119.98,
+      "priceBefore": 199.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51xrVCw6uuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40b057080b438fb5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T21:47:34+02:00"
+    },
     {
       "id": 320561,
       "name": "2 Stück Damen Satin Seidentuch Halstuch 90 cm Olivgrün für Haar und Hals | Gemustertes Quadrat zum Binden über Haar oder Schultern",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b7d8531e9a0f7a85?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T19:37:45+02:00"
-    },
-    {
-      "id": 229204,
-      "name": "adidas Unisex Kinder Essentials Shirt, Black/White, 13-14 Years",
-      "category": "sonstiges",
-      "price": 10.99,
-      "priceBefore": 18.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31fRAFuapTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d4a864b4c54f7a19?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:37:39+02:00"
-    },
-    {
-      "id": 238604,
-      "name": "ONLY KOGSANDY L/S Stripe Pullover KNT NOOS | Normal geschnitten fit, Langarm, Casual, Bei max. 30 grad im schongang waschen",
-      "category": "mode",
-      "price": 16.99,
-      "priceBefore": 26.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Ae-eiNYIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d837847895b0052?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T19:36:54+02:00"
     }
   ]
 }
