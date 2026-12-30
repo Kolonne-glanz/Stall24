@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T04:32:42.320249+00:00",
+  "updated_at": "2026-12-30T04:34:37.429177+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318479,
+      "name": "Aoihrraan 1,8x1,2m Landmark Backdrop Australien Sydney Opera House Berühmtes Gebäude Meer Küste Stadt Landschaft Fotografie Hintergrund Flitterwochen Jubiläum H",
+      "category": "elektronik",
+      "price": 4.79,
+      "priceBefore": 17.99,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41f2jHJReyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80d47fa620a3d91b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:33:24+02:00"
+    },
     {
       "id": 93940,
       "name": "Christina Aguilera Signature Eau de Parfum für Frauen 50ml | Orientalischer Duft mit Jasmin, Pfingstrose und Vanille für sinnliche Eleganz.",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/52c5df8fd603de58?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:08:25+02:00"
-    },
-    {
-      "id": 154036,
-      "name": "Emporio Armani Armband Für Männer Heritage, 18,50 Cm +/-1,00 Cm Silbernes Edelstahlarmband, EGS2435040",
-      "category": "mode",
-      "price": 85.15,
-      "priceBefore": 139.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31XhSWUaaBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3cca3adb325c0b18?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:05:29+02:00"
     }
   ]
 }
