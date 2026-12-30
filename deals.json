@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T04:56:25.941015+00:00",
+  "updated_at": "2026-12-30T04:58:23.720400+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318492,
+      "name": "Turtle Beach Stealth 700 kabelloses Multiplattform-Gaming-Headset, PS5 & PC | Weiß, PlayStation/PS4, Bluetooth, 60-mm-Dual-Treiber, 80-Std.-Akku, Noise-Cancelli",
+      "category": "medien",
+      "price": 149.0,
+      "priceBefore": 199.99,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31HsiNYt35L._SL500_.jpg",
+      "url": "https://s.pirat.deals/da953fea1dd50830?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:58:24+02:00"
+    },
+    {
+      "id": 318491,
+      "name": "ASUS ProArt PF120 Single Pack PMW-Lüfter | 120 mm, hohe Leistung, 28 mm Rahmen, LCP-Flügel, leiser Betrieb, Präzisionstechnik, Kettenverbinder, Schwarz",
+      "category": "elektronik",
+      "price": 22.0,
+      "priceBefore": 32.9,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41vXttXNMQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/99844328be3466f8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T05:57:24+02:00"
+    },
     {
       "id": 318490,
       "name": "TOM TAILOR Henley T-Shirt aus Baumwolle, peachy orange, XXL",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/32f5e3509fc3a92e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T00:22:39+02:00"
-    },
-    {
-      "id": 38753,
-      "name": "sanotact Elektrolyte Plus (20 Beutel) • Elektrolyt Pulver für Flüssigkeitshaushalt • Kalium & Magnesium für Elektrolytgleichgewicht • 100% Vegan • Recovery Drin",
-      "category": "drogerie",
-      "price": 3.19,
-      "priceBefore": 5.49,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41hrlas7+dL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3be2033bd769a88e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:21:59+02:00"
-    },
-    {
-      "id": 318237,
-      "name": "Puma Softride Enzo 6 Laufschuhe, Unisex, Marineblau, Größe 38",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 74.95,
-      "discount": 52,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31COE8HEoBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/27564786b5c4d072?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T00:21:24+02:00"
     }
   ]
 }
