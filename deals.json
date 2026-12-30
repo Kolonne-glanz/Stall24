@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:20:40.673260+00:00",
+  "updated_at": "2026-12-30T00:22:28.006244+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318297,
+      "name": "AGO Schimmelentferner 500ml Set, stärker als herkömmliche Sprühreiniger | Zu stark zum Sprühen, hochkonzentriertes Anti Schimmel Mittel für Badezimmer, Fugen & ",
+      "category": "haushalt",
+      "price": 19.89,
+      "priceBefore": 22.9,
+      "discount": 13,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41T6BO8zraL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c6ee8b183fbff05?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T01:21:29+02:00"
+    },
     {
       "id": 247631,
       "name": "LEGO Marvel Spider-Man Jagt den Gefängnistransporter 76349 | Superhelden Spielzeug ab 8 Jahren, Jungen & Mädchen, Fahrzeug, 4 Minifiguren inkl. Tombstone & Tara",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9e9b3a274c28f6b7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T21:33:54+02:00"
-    },
-    {
-      "id": 311362,
-      "name": "Tommy Jeans Herren Geldbeutel Daily Ripstop Trifold zum Umhängen, Schwarz (Black), Einheitsgröße",
-      "category": "mode",
-      "price": 18.23,
-      "priceBefore": 44.9,
-      "discount": 59,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/111KEcylpKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81f45dc11bc4de7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T21:32:44+02:00"
     }
   ]
 }
