@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T23:20:41.560308+00:00",
+  "updated_at": "2026-12-30T23:22:28.282852+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 22206,
+      "name": "Only & Sons ONSWEFT REG. M. Blue 6755 DNM Jeans NOOS | Normal geschnitten fit, Casual, Bei max. 40 grad waschen",
+      "category": "mode",
+      "price": 26.99,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31L06bAZ5xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1b75fe7a4c2f3a0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:21:09+02:00"
+    },
+    {
+      "id": 244960,
+      "name": "G-STAR Men's Rovic Zip 3D Regular Tapered Pants Mehrfarben (Dk Black D02190-5126-6484) 30W / 30L",
+      "category": "mode",
+      "price": 79.59,
+      "priceBefore": 109.95,
+      "discount": 28,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31EZFvIeToL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d991da582e7dfea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T00:21:09+02:00"
+    },
     {
       "id": 320727,
       "name": "adidas Unisex Baby Hoops Classic Shoes, FTWWHT/TMVIRE/CBLACK, 27 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7a6cf91c7d84ce9a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:09:19+02:00"
-    },
-    {
-      "id": 320478,
-      "name": "Sistema Microwave-Heat & Eat Frischhaltedosen Set | 4 rechteckige Mikrowellen-Vorratsdosen mit Deckeln (2 x 1,25 l + 2 x 525 ml) | verschließbare Clips und Belü",
-      "category": "haushalt",
-      "price": 16.99,
-      "priceBefore": 24.79,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41eaV9dEzaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4889cb3bcb3e307e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:09:09+02:00"
-    },
-    {
-      "id": 320477,
-      "name": "Cecotec Horizontales Bügeleisen mit IronHero 3000 Sauna i-Pump Pumpe, 3000 Watt, Thermoblock, doppelte Heizung, integrierte Wasserpumpe, Turbo Slide Bügelsohle,",
-      "category": "haushalt",
-      "price": 59.0,
-      "priceBefore": 89.9,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318odwLYZRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a94ab2b1fdcded09?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:08:54+02:00"
     }
   ]
 }
