@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T03:20:39.336926+00:00",
+  "updated_at": "2026-12-30T03:22:24.582419+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318435,
+      "name": "NaroVital Magnesium Komplex hochdosiert mit Magnesium Bisglycinat - 180 vegane 5-Fach Kapseln mit Citrat, Malat & Ascorbat - 432 mg elementares Magnesium für Mu",
+      "category": "drogerie",
+      "price": 18.56,
+      "priceBefore": 24.9,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/418531kKG2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5f4cd158e223576?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:21:29+02:00"
+    },
+    {
+      "id": 231299,
+      "name": "JACK & JONES Herren Jjeemil Knit Roll Neck NoosRollkragenpullover,Dark Grey Melange,XL",
+      "category": "mode",
+      "price": 27.99,
+      "priceBefore": 39.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31I7XiRkW5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2fe8e39ebc21835?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T04:20:59+02:00"
+    },
     {
       "id": 181164,
       "name": "Dekora - Essbare Blumen für Torte aus Zucker - Box mit 7 weißen und 7 rosa Gänseblümchen - Zuckerblumen Tortendeko Geburtstag Essbar",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/06e9eae9eeb2ef8d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-29T23:26:24+02:00"
-    },
-    {
-      "id": 288530,
-      "name": "ZACHVO Kaffeevollautomat mit Milchbehälter, 20 Bar, 15-stufiges Mahlwerk, Touchscreen, PID-Temperaturkontrolle, Automatische Reinigung, 5 Getränke auf Knopfdruc",
-      "category": "haushalt",
-      "price": 269.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41jVq2rMQwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6756c8d034bd4d9b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:25:54+02:00"
-    },
-    {
-      "id": 299283,
-      "name": "AEG AEG Dampfbügelstation ST8-2-8OG 8000 ST8-2-8OG Grün",
-      "category": "haushalt",
-      "price": 149.95,
-      "priceBefore": 329.99,
-      "discount": 55,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31DawLuDEnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/502e3ffc9fb3d8a5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-29T23:25:44+02:00"
     }
   ]
 }
