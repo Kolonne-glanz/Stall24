@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-30T17:26:26.412418+00:00",
+  "updated_at": "2026-12-30T17:28:23.808881+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 12717,
+      "name": "Lancôme La Nuit Trésor Eau de Parfum, verführerischer Damenduft, 30 ml | Geprägt von schwarzer Rose und Vanille-Orchidee, ideal für besondere Anlässe und unverg",
+      "category": "drogerie",
+      "price": 43.5,
+      "priceBefore": 67.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/415ovopVLZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/313a9a8437c81d68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T18:27:09+02:00"
+    },
     {
       "id": 320196,
       "name": "Überwachungskamera Innen 4K WLAN, Mini Kamera für Zuhause und Büro mit 160° Weitwinkel und Nachtsicht, App-Benachrichtigungen bei Bewegung, Datenspeicherung auf",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/fb3b2442928527fb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T16:50:19+02:00"
-    },
-    {
-      "id": 319946,
-      "name": "BOSS Rickert_M 10260292 01",
-      "category": "mode",
-      "price": 23.81,
-      "priceBefore": 98.95,
-      "discount": 76,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31gEoAfOlhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d95133660497abc6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T16:50:04+02:00"
     }
   ]
 }
