@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-30T21:38:23.171776+00:00",
+  "updated_at": "2026-12-30T21:40:42.039155+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297457,
+      "name": "Pegasus Spiele Bomb Busters – Spiel des Jahres 2025",
+      "category": "spielzeug",
+      "price": 19.51,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/515unXa9WhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a76cc471840f1669?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:40:34+02:00"
+    },
+    {
+      "id": 162819,
+      "name": "PG-540XL CL-541XL kompatibel für Canon Druckerpatronen 540 541 für Druckerpatronen Canon 540 541, PG 540 XL CL 541 XL 540XL 541XL Multipack für Pixma MG3650s TS",
+      "category": "elektronik",
+      "price": 32.29,
+      "priceBefore": 57.19,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41HrNDv+EoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/da57ece9a8d77720?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-30T22:39:14+02:00"
+    },
     {
       "id": 278283,
       "name": "DERAYEE 6 Blätter gucken Santa & Rudolph Fenster haftet Schneeflocken statische Aufkleber für Weihnachten Fenster anzuzeigen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/077cbf05b576f0a2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T20:03:14+02:00"
-    },
-    {
-      "id": 320368,
-      "name": "Cecotec Deckenventilator EnergySilence Aero 5230 DarkWood, 132 cm | LED-Licht 18 W, 3 Lichtfarben, Fernbedienung, Timer bis 8 Std., 6 Stufen, 40 W DC-Motor, 3 R",
-      "category": "haushalt",
-      "price": 84.99,
-      "priceBefore": 161.89,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21wz+jziI6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b72ba13d382f4ebb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:03:14+02:00"
-    },
-    {
-      "id": 315152,
-      "name": "Kenwood Titanium Chef Baker - Küchenmaschine 5l+3,5l Schüsseln 1200W Silber | Küchenmaschine, Integrierte Waage, LightLift-rührarm, Edelstahlschüsseln, K-haken,",
-      "category": "haushalt",
-      "price": 348.0,
-      "priceBefore": 390.52,
-      "discount": 11,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31FzDrvWnxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d90a9587b01b7269?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T20:03:04+02:00"
     }
   ]
 }
