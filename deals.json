@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T16:54:26.381480+00:00",
+  "updated_at": "2026-12-31T16:56:21.772008+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316094,
+      "name": "TUUHAW Tunika Damen Langarmshirt Boho Bluse Elegant Rundhals Weinrot L | Tops für Damen, Langarmshirt, Tunika Bluse Elegant Fließend, Spitze Kleidung, Lässig Ou",
+      "category": "mode",
+      "price": 25.49,
+      "priceBefore": 39.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41q+sNfoh1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3d40b65e9c9984a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:54:54+02:00"
+    },
+    {
+      "id": 322006,
+      "name": "Glycolic Acid Body Exfoliating Stick, Glykolsäure Peeling Körper Stick, mit 7% Glycolsäure & 0,5% Salicylsäure, mit Sheabutter für sanftes Körperpeeling bei tro",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 5.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51-rdziQ+9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13c6480a2327c695?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:54:54+02:00"
+    },
     {
       "id": 322004,
       "name": "VAUDE Idris IV 3in1 Parka Herren, wasserdicht & atmungsaktiv, XXL | Wasserdichte Regenjacke für Herren mit Fleece-Innenjacke – Wind- und Regenjacke mit Ceplex A",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/04867cc92df59210?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:29:19+02:00"
-    },
-    {
-      "id": 316164,
-      "name": "Nintendo Luigi's Mansion 3 - [Nintendo Switch] & Switch Online Mitgliedschaft - 3 Monate | Switch Download Code",
-      "category": "medien",
-      "price": 51.98,
-      "priceBefore": 77.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/518hswDOuQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/660aa51509c58718?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:28:39+02:00"
-    },
-    {
-      "id": 206556,
-      "name": "Gaiatop Handwärmer Elektrisch 2er-Pack Taschenwärmer Wiederverwendbar Braun | Elektrische Handwärmer Aufladbar, Süße Geschenke Wichtelgeschenk Für Frauen Männer",
-      "category": "sonstiges",
-      "price": 14.99,
-      "priceBefore": 25.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Edph-QNKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/abcfff3391dfd941?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:28:34+02:00"
     }
   ]
 }
