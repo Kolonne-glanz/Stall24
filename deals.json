@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T23:01:05.467906+00:00",
+  "updated_at": "2026-12-31T23:02:40.909072+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 195983,
+      "name": "DIUWEU Sonnenbrille Herren Polarisiert, UV400 Schutz, Leichter TR-Rahmen, Stylische Sonnenbrillegeeignet Für Autofahrten, Reisen und Outdoor-Sport, Kategorie 3(",
+      "category": "mode",
+      "price": 11.99,
+      "priceBefore": 22.99,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ig7Jr-FcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/546c456da494b54b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:01:44+02:00"
+    },
+    {
+      "id": 322393,
+      "name": "SPAX GIX-B Schnellbauschrauben 3,9 x 35 mm, 1000 St. Gipsplattenschrauben | Grobgewinde Trockenbauschrauben fuer Holz-Unterkonstruktion, Trompetenkopf, phosphat",
+      "category": "werkzeug",
+      "price": 16.64,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41up-WoZNYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ba1df58a90421c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:01:14+02:00"
+    },
     {
       "id": 322392,
       "name": "COSMO DARTS Welle Fit Wellengetriebe normalen Spin Clear Blue 8",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/576c26cdbf3f5b72?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:56:29+02:00"
-    },
-    {
-      "id": 322143,
-      "name": "BOSS Herren Mix&Match Cw Casual Shorts, Black1, L EU",
-      "category": "mode",
-      "price": 27.67,
-      "priceBefore": 39.95,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21hhQbZ-8AL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5c8cb4ff35915618?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:56:24+02:00"
-    },
-    {
-      "id": 316443,
-      "name": "PUMA Unisex Kinder Teamrise Jersey Jr Shirt, Puma White-puma Black-puma White, 140 EU",
-      "category": "sonstiges",
-      "price": 7.47,
-      "priceBefore": 14.95,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31EcAUBuBJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bca78baae536c429?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:54:54+02:00"
     }
   ]
 }
