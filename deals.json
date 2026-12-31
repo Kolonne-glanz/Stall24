@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T15:40:46.973526+00:00",
+  "updated_at": "2026-12-31T15:42:25.467448+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320443,
+      "name": "Frameo WLAN Digitaler Bilderrahmen 10,1 Zoll, HD 1280 * 800 IPS Touchscreen Elektronischer FotoRahmen mit 32GB Speicher, Auto Drehung, Einfache Weitergabe von F",
+      "category": "elektronik",
+      "price": 59.45,
+      "priceBefore": 99.98,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41XK61A6KxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f02ba1a813286aca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:42:04+02:00"
+    },
+    {
+      "id": 57147,
+      "name": "Tommy Hilfiger Herren 3er Pack T-Shirts Kurzarm mit Rundhalsausschnitt, Weiß (White/White/White), S",
+      "category": "mode",
+      "price": 34.85,
+      "priceBefore": 49.9,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3126nu4QKSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c63478a744ab3d4f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:40:54+02:00"
+    },
     {
       "id": 321883,
       "name": "Thunderobot G80TS Controller, TMR-Joystick, Dual-TMR-Trigger, optische Tasten, 1000 Hz Abfragerate, Wireless Gamepad (Weiß)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0b5fb94ff837f426?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T14:41:09+02:00"
-    },
-    {
-      "id": 298444,
-      "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
-      "category": "drogerie",
-      "price": 13.95,
-      "priceBefore": 19.38,
-      "discount": 28,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/416dCCKgEoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/229c7ff9bc7399ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:40:34+02:00"
-    },
-    {
-      "id": 321633,
-      "name": "SPF 50+, 200 ml Brennflüssigkeit",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31nDpQR3fyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/88a30697637d1433?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:39:04+02:00"
     }
   ]
 }
