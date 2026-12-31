@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T00:58:23.805257+00:00",
+  "updated_at": "2026-12-31T01:01:09.210173+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320803,
+      "name": "Fintie Tablet Hülle für 10 10.1 11 Zoll mit Stiftschlaufe & Handschlaufe, | Universal Schutzhülle für 9-11 Zoll Tablet, Multi-Winkel Standhülle, PU-Leder, Allro",
+      "category": "elektronik",
+      "price": 8.86,
+      "priceBefore": 10.99,
+      "discount": 19,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51hWcfjByUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0507ed932c7d249?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:01:04+02:00"
+    },
+    {
+      "id": 210426,
+      "name": "Philips Lumea 9000 IPL-Haarentfernungsgerät - Genieße jahrelang ein Gefühl seidig glatter Haut wie aus dem Salon¹, Anwendung zu Hause, 3 Aufsätze: Körper, Gesic",
+      "category": "drogerie",
+      "price": 375.81,
+      "priceBefore": 499.99,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41S6HrgYNOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58dcf495d2929c6a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:58:49+02:00"
+    },
     {
       "id": 280948,
       "name": "ghd chronos Glätteisen Geschenkset: Smarter Haarglätter & Multistyler | Advanced Glätteisen, zum Glätten, Locken & Wellen, alle Haartypen, 27mm Platten, schnell",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7228c6fb7e3e1a8f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:45:04+02:00"
-    },
-    {
-      "id": 320555,
-      "name": "Handytasche zum Umhängen mit 10 Kartenfächern, Crossbody Bag, Cognacton | Kompakte Unisex-Umhängetasche für Smartphone, Karten und kleine Alltagsgegenstände mit",
-      "category": "mode",
-      "price": 3.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41I64DMAArL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e22b04871df403d1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:45:04+02:00"
-    },
-    {
-      "id": 320552,
-      "name": "Cecotec Tischventilator EnergySilence 800 RetroDesk Green, 20 W | 20 cm Durchmesser, 3 Aerodynamikflügel, neigbar, 2 Geschwindigkeiten, Retro-Design",
-      "category": "haushalt",
-      "price": 32.0,
-      "priceBefore": 49.9,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51jz7xHbCUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd5fbbd77916ee06?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:44:54+02:00"
     }
   ]
 }
