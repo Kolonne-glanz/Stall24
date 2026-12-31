@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:30:52.217235+00:00",
+  "updated_at": "2026-12-31T04:32:25.858935+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320909,
+      "name": "GORGECRAFT 1 Box 2Stk Hemdketten Kragennadeln Für Herren Und Damen Gold/Silber Metall Doppelkette Anstecknadel Kragenstange Quaste Krawattennadeln Verschluss Cl",
+      "category": "haushalt",
+      "price": 3.79,
+      "priceBefore": 23.39,
+      "discount": 84,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31kJrZm5QSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a343925d0dcb5b10?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:31:49+02:00"
+    },
     {
       "id": 320908,
       "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Grün ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/eafe2f6f558d2db5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:01:44+02:00"
-    },
-    {
-      "id": 320655,
-      "name": "Sigg - Tritan Trinkflasche - Total Color Clear ONE Aqua 1 L | Auslaufsichere Wasserflasche, Kohlensäuregeeignet, Spülmaschinenfest, Kratzfest, Sport & Fitness, ",
-      "category": "sonstiges",
-      "price": 14.99,
-      "priceBefore": 20.95,
-      "discount": 28,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/313Pt8lwf2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/87c956af03b9eb1f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:01:24+02:00"
     }
   ]
 }
