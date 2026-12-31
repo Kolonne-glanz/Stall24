@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:54:21.426374+00:00",
+  "updated_at": "2026-12-31T18:56:24.270610+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322143,
+      "name": "BOSS Herren Mix&Match Cw Casual Shorts, Black1, L EU",
+      "category": "mode",
+      "price": 27.67,
+      "priceBefore": 39.95,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21hhQbZ-8AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5c8cb4ff35915618?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:56:24+02:00"
+    },
+    {
+      "id": 316443,
+      "name": "PUMA Unisex Kinder Teamrise Jersey Jr Shirt, Puma White-puma Black-puma White, 140 EU",
+      "category": "sonstiges",
+      "price": 7.47,
+      "priceBefore": 14.95,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31EcAUBuBJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bca78baae536c429?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:54:54+02:00"
+    },
     {
       "id": 322141,
       "name": "killtec Damen Funktionsjacke mit abzippbarer Kapuze KOW 140 WMN JCKT, 42 | Winterjacke, Teddyfleece in Kapuze und Kragen, verstellbare Ärmelabschlüsse, wasserdi",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6739c1861d97b457?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:43:14+02:00"
-    },
-    {
-      "id": 321887,
-      "name": "Sterntaler Baby Socken 3er Pack Wal – Baby- und Kinder-Socken im 3er Pack mit Umschlag, Innenfrottee, Wal-, Rippen- & Anker-Motive, Hellblau, Größe 18",
-      "category": "mode",
-      "price": 5.7,
-      "priceBefore": 11.99,
-      "discount": 52,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317f0Y7lgxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ed7a7c6610f9415d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:42:54+02:00"
-    },
-    {
-      "id": 321886,
-      "name": "MERACH Fitness Trampolin Ø102cm, Klappbar Trampolin für Erwachsene | Rebounder-Trampolin mit Vorinstalliertem 10 mm Bungee-Seile, Leise & Gelenkschonend, 150 kg",
-      "category": "sonstiges",
-      "price": 67.99,
-      "priceBefore": 99.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41LdHHhPoOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/073dc9bd5e907f1c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:42:54+02:00"
     }
   ]
 }
