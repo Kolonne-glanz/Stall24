@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T06:32:26.783522+00:00",
+  "updated_at": "2026-12-31T06:34:25.072251+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 58020,
+      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
+      "category": "spielzeug",
+      "price": 4.44,
+      "priceBefore": 19.99,
+      "discount": 78,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:33:54+02:00"
+    },
+    {
+      "id": 191713,
+      "name": "SEVERIN Filter-Kaffeemaschine, Glaskanne, für bis zu 10 Tassen, 900W, weiß | Spülmaschinengeeigneter Permanentfilter, Warmhalteplatte, automatische Abschaltung,",
+      "category": "haushalt",
+      "price": 21.15,
+      "priceBefore": 39.99,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31WrUYGEX5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/75fbeb2963a8909a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:33:54+02:00"
+    },
     {
       "id": 320987,
       "name": "G-STAR Herren Dakota Regular Straight Jeans, Blau (Worn in Nitrous Cobler D23691-D499-G921), 26W / 32L",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4f857844f1213665?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:30:59+02:00"
-    },
-    {
-      "id": 320733,
-      "name": "JAKO Unisex Longsleeve-Shirt Function, schwarz, L",
-      "category": "sonstiges",
-      "price": 20.0,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31iGG4C42YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af6797a9e52fae47?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:26:29+02:00"
-    },
-    {
-      "id": 320732,
-      "name": "Seachem Alkaline Puffer 70g / 2.5oz",
-      "category": "sonstiges",
-      "price": 9.56,
-      "priceBefore": 56.5,
-      "discount": 83,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41DdixA78ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c5be99423bb89692?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:26:04+02:00"
     }
   ]
 }
