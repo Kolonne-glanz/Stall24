@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T02:46:35.412651+00:00",
+  "updated_at": "2026-12-31T02:48:27.004639+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320868,
+      "name": "LÄSSIG Babydecke Wickeldecke Kuscheldecke kuschelig weich atmungsaktiv/Heavenly soft Blanket Little Mateys Sprinkles spicy orange",
+      "category": "baby",
+      "price": 27.0,
+      "priceBefore": 39.95,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51NCyyig51L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9b85d68a6d4b3e0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:46:54+02:00"
+    },
+    {
+      "id": 320867,
+      "name": "LÄSSIG Kinderkoffer Trolley Reisekoffer mit Teleskopstange und Rollen für Kinder Handgepäck/Trolley Happy Prints karamell",
+      "category": "mode",
+      "price": 62.23,
+      "priceBefore": 89.95,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Iz+bk3MxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/56cba63d154ecbf3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:46:49+02:00"
+    },
     {
       "id": 320866,
       "name": "LÄSSIG Bold Schlampermäppchen Spacy Pencil Case Leaves Caramel | für die Schule, mit praktischen Fächern und Halterungen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/10100832c0a17453?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:35:29+02:00"
-    },
-    {
-      "id": 320615,
-      "name": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cave Wall), W31/L28",
-      "category": "mode",
-      "price": 22.0,
-      "priceBefore": 29.91,
-      "discount": 26,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31w-iWoIqkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b33682d48c404ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:34:19+02:00"
-    },
-    {
-      "id": 199549,
-      "name": "NAME IT Nmfdavina Ls Sweat Fleece Bru Noos",
-      "category": "mode",
-      "price": 10.32,
-      "priceBefore": 16.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cGNnCwbAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4b7edf1a117d752?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:32:24+02:00"
     }
   ]
 }
