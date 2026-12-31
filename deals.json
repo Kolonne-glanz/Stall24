@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:20:41.655639+00:00",
+  "updated_at": "2026-12-31T05:22:21.225580+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 225824,
+      "name": "BONTEC Schreibtisch Höhenverstellbar mit Tastaturablage, bis 15 kg, Weiß | Mobiles Podium und Computer-Workstation auf Rollen, als Laptop-Sitz- oder Stehschreib",
+      "category": "haushalt",
+      "price": 84.97,
+      "priceBefore": 99.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Ifw6ilM+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a0dcaedb4da89e97?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:21:19+02:00"
+    },
     {
       "id": 319752,
       "name": "Teleskop Astronomie Kinder Erwachsene, 70/300 mm für Mond & Landschaft | 15X–150X, FMC-Linsen, 5×24 Sucher & 90° Zenitspiegel, Verstellbares Aluminium-Stativ, F",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a2cc05ff8fb4b789?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:29:29+02:00"
-    },
-    {
-      "id": 320679,
-      "name": "DPKOW Geschenk Mein Erstes Weihnachten Baby Weihnachtsmütze, Nikolausmütze Baby Weihnachtsoutfit Weihnachtskostüm Accessoires, Plüsch Samt Weihnachtsmannmütze W",
-      "category": "spielzeug",
-      "price": 6.99,
-      "priceBefore": 10.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ItiLsvi0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/df9c845b8f0f48f2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:29:24+02:00"
     }
   ]
 }
