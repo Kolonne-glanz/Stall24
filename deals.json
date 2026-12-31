@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:52:42.158148+00:00",
+  "updated_at": "2026-12-31T07:54:20.512754+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 19283,
+      "name": "Lifewit 105L Wäschekorb mit Deckel, faltbarer Wäschesammler, Beige | Große Wäschebox mit entnehmbarem Wäschesack und Tragegriffen, Schmutzwäschebehälter für Sch",
+      "category": "haushalt",
+      "price": 16.12,
+      "priceBefore": 25.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41LUQFTNtvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6eb03e161349f0c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:54:04+02:00"
+    },
+    {
+      "id": 171363,
+      "name": "ONLY NOS Damen ONLBLUSH MID SK ANK RAW JNS REA0918 NOOS Skinny Jeans, per Pack Grau (Grey Denim Grey Denim), 40/L32 (Herstellergröße: L)",
+      "category": "mode",
+      "price": 29.99,
+      "priceBefore": 44.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31aFZhvQ+HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c85b010e9de97b11?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:53:24+02:00"
+    },
     {
       "id": 316584,
       "name": "adidas Unisex Linear Ankle Cushioned 3 Pair Pack Socks, Medium Grey Heather/White/Black, 45-48",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/fb74bdad96b12576?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T02:37:59+02:00"
-    },
-    {
-      "id": 312968,
-      "name": "Meross MINI Smarte Steckdose mit Strommessung 16A, WLAN Steckdose mit Sprachsteuerung, Fernzugriff, Smart Home WiFi Steckdosen kompatibel mit Alexa, Google Home",
-      "category": "elektronik",
-      "price": 31.99,
-      "priceBefore": 39.99,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/411jZitn89L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3fa6499416adf40a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:37:29+02:00"
-    },
-    {
-      "id": 306732,
-      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
-      "category": "drogerie",
-      "price": 159.99,
-      "priceBefore": 499.99,
-      "discount": 68,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:35:04+02:00"
     }
   ]
 }
