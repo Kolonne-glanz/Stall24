@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:44:22.699089+00:00",
+  "updated_at": "2026-12-31T07:46:26.440849+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308292,
+      "name": "Samsung 75 Zoll Crystal UHD U8099H 4K Smart TV mit Vision AI | KI Fernseher mit 4K AI Upscaling, HDR10+, MotionXcelerator, Dynamic Sound Pack, Color Booster, Pu",
+      "category": "elektronik",
+      "price": 659.0,
+      "priceBefore": 1399.0,
+      "discount": 53,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41J15wnmA2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d0ebd79fd644f0d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:45:04+02:00"
+    },
+    {
+      "id": 321079,
+      "name": "Brother DCP-J1460DW, 3-in-1 Tintendrucker, Touchscreen, ADF, 16 Seiten/Min. | Touchscreen 6,8 cm, 20-Blatt-ADF, Papierkassette 150 Blatt, WLAN und USB",
+      "category": "haushalt",
+      "price": 90.62,
+      "priceBefore": 138.88,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wRb17If+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/376767e076249232?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:45:04+02:00"
+    },
     {
       "id": 5423,
       "name": "BOSS Bottled Absolu Parfum Intense | Für Herren mit selbstsicherem Auftreten: ein kraftvoller Duft",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/be6aee06fe7de1ca?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T02:27:59+02:00"
-    },
-    {
-      "id": 306761,
-      "name": "Philips Epilierer Series 2000, kabelgebundener Epilierer für Körper und empfindliche Bereiche, epilieren und rasieren, Haarentferner für Damen, Modell BRE237/00",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 44.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41hLY8zSrvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8eff6113509081c5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:27:44+02:00"
-    },
-    {
-      "id": 320816,
-      "name": "Philips Air Performer 7000 2-in-1 Luftreiniger & Ventilator, Weiß, HEPA | Rotorfreies Design – 70 m² Raumgröße, automatische Luftreinigung, 3-Sekunden-Schnellhe",
-      "category": "haushalt",
-      "price": 329.99,
-      "priceBefore": 429.99,
-      "discount": 23,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cSUf9-9PL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8cdd00e5f05e4c61?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:25:44+02:00"
     }
   ]
 }
