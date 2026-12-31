@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:10:38.740061+00:00",
+  "updated_at": "2026-12-31T11:12:24.817148+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321407,
+      "name": "MOONVALLEY Bio Apple & Cinnamon | Energy Bars I 12 x 50 g | glutenfrei I vegan I Ohne Soja, Nüsse und Palmöl I perfekt für Ausdauersport oder einen aktiven Allt",
+      "category": "lebensmittel",
+      "price": 12.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51oI4hHWemL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eec398eca2acabd6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:12:04+02:00"
+    },
+    {
+      "id": 226713,
+      "name": "SEHMUA 2K Überwachungskamera Aussen Solar 5GHz & 2.4GHz WLAN Kamera,IP66 | 360° PTZ, PIR-Alarm, 100% kabellos, 3MP HD Nachtsicht, Dualband WLAN Kamera überwachu",
+      "category": "werkzeug",
+      "price": 99.99,
+      "priceBefore": 142.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ywH5cN8RL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ae85790ea95b7f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:10:39+02:00"
+    },
     {
       "id": 65660,
       "name": "Inter Link - Kinderschreibtischstuhl - Ergonomischer Drehsessel - Höhenverstellbar - Verchromter Metallfuß- Atmungsaktiver Mesh-Gewebebezug - 360° drehbar - Pin",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1e92bcbf1e446fd1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:31:44+02:00"
-    },
-    {
-      "id": 295978,
-      "name": "Calvin Klein Low Rise Trunk",
-      "category": "mode",
-      "price": 25.33,
-      "priceBefore": 44.9,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Aoq2UyIRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7fd901c2171a011?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:31:34+02:00"
-    },
-    {
-      "id": 269480,
-      "name": "Zulay Kitchen Premium Apfelentkerner - Durable Apfelentkerner Remover aus Edelstahl, Apfelausstecher für birnen, paprika, fuji, honeycrisp, gala & pink lady äpf",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 7.59,
-      "discount": 8,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51UlMr8Un-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb5776be5d74e225?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:30:59+02:00"
     }
   ]
 }
