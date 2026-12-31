@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:44:35.829644+00:00",
+  "updated_at": "2026-12-31T21:46:24.508516+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 54584,
+      "name": "Anker Nano 65W USB C Ladegerät, 3-Port PPS Schnellladegerät, iPad Ladegerät | Netzteil USB C, Schnellladen für MacBook Pro, Dell XPS, iPhone 18/17/16/15 Serie, ",
+      "category": "elektronik",
+      "price": 29.0,
+      "priceBefore": 45.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31kIe9pLXVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c36bd1871ea2afd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:45:54+02:00"
+    },
     {
       "id": 322328,
       "name": "SCT-Adapter, Teleskop-Adapter, SCT-Adapter, 2 Zoll SCT-Adapter, Astronomie-Teleskop-Zubehör, Astronomie-Teleskop-Adapter, für Teleskop-Liebhaber",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/6a47488de027fe65?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:03:49+02:00"
-    },
-    {
-      "id": 179115,
-      "name": "Gritin 3D Schlafmaske für Seitenschläfer Atmungsaktive & Lichtblockierend | Schlafbrille für Herren & Frauen,Verstellbar Gummiband,Ergonomisch Augenmaske für Sc",
-      "category": "drogerie",
-      "price": 5.98,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412zVdio06L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6c9362a973760a1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:03:04+02:00"
     }
   ]
 }
