@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T13:46:26.044990+00:00",
+  "updated_at": "2026-12-31T13:48:25.811242+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 213309,
+      "name": "ETOOLAB Metalldetektor IP68 Spule 30cm 6 Modi & Pinpoint LCD, Teleskopstiel | Rucksack, Schaufel & 2 Alkali-Batterien, Metalldetektor für Erwachsene & Profis mi",
+      "category": "garten",
+      "price": 81.69,
+      "priceBefore": 136.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51e6VvVVjbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c1b3ff7418c4ee7a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:46:34+02:00"
+    },
     {
       "id": 321648,
       "name": "GLEAM Notenständer - 2 in 1 Zweifachnutzung Tischbuchständer Klappbarer Notenhalter mit Tragetasche",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a023d24f998c896d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T12:02:19+02:00"
-    },
-    {
-      "id": 290669,
-      "name": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Inte",
-      "category": "elektronik",
-      "price": 299.99,
-      "priceBefore": 699.99,
-      "discount": 57,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/13ae5a418fafd161?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T12:01:34+02:00"
     }
   ]
 }
