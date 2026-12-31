@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:12:24.817148+00:00",
+  "updated_at": "2026-12-31T11:14:26.267348+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293748,
+      "name": "Hisense RS5P528STFC Side-by-Side mit Eis-, Crushed-und Wasserspender/ 528L/ Wassertank/ConnectLife/SuperCool/Big Box/Flat Duct/XXL Türfach/BxHxT: 91,1×178,6×61,",
+      "category": "haushalt",
+      "price": 1058.99,
+      "priceBefore": 1749.0,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31dES12l8ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b0f89242c1ff612?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:14:19+02:00"
+    },
+    {
+      "id": 182170,
+      "name": "Yankee Candle Duftkerze im Glas (groß) | Cinnamon Stick | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
+      "category": "haushalt",
+      "price": 22.49,
+      "priceBefore": 34.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41N3UeCaDzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/15a6d9e724830fdd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:13:39+02:00"
+    },
     {
       "id": 321407,
       "name": "MOONVALLEY Bio Apple & Cinnamon | Energy Bars I 12 x 50 g | glutenfrei I vegan I Ohne Soja, Nüsse und Palmöl I perfekt für Ausdauersport oder einen aktiven Allt",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0293e41bd76cec45?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:33:09+02:00"
-    },
-    {
-      "id": 208295,
-      "name": "Nutrilovers Slow Juicer NUTRI-PRESS MAX Ganze Früchte entsaften Entsafter | 135 mm XXL-Einwurf, BPA-frei, inkl. Saft-Flasche, Slow Juice Rezeptbuch",
-      "category": "haushalt",
-      "price": 119.4,
-      "priceBefore": 199.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41vkDJvwVHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7eca5d4f4707f4a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:32:24+02:00"
-    },
-    {
-      "id": 321148,
-      "name": "Tamaris Damenuhr – Schmuckbanduhr für Damen rund & eckig - Elegante Armbanduhr mit Schmuckband",
-      "category": "mode",
-      "price": 64.99,
-      "priceBefore": 99.95,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31gy-Mh0tKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1e92bcbf1e446fd1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:31:44+02:00"
     }
   ]
 }
