@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T18:08:36.816011+00:00",
+  "updated_at": "2026-12-31T18:10:41.970058+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322084,
+      "name": "SONGMICS Kleiderbügel Holz, 30er Set, Hosenbügel, schlank, Birkenholz | Bügel platzsparend, 360° drehbarer Haken, für Träger und Jacken, weiß, Cason Kollektion,",
+      "category": "haushalt",
+      "price": 15.6,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41pDrsRDEVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c35f275813b29813?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:09:49+02:00"
+    },
     {
       "id": 317219,
       "name": "Philips Rasierer i9000, Elektrischer Nass-und Trockenrasierer für Herren mit integriertem Trimmer, schwarz, Ladestation und Reiseetui (Modell X9000/10)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/c0e4c20ba3b465cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:14:19+02:00"
-    },
-    {
-      "id": 268462,
-      "name": "Wella EIMI Mistify Me Strong schnelltrocknendes Haarspray (300ml) | Styling-Spray für 24 Stunden zuverlässigen Halt mit natürlicher Bewegung - Leichtes Fixing S",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 30.45,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nxfgix2aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e2b22bbd1ec9c2b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:13:34+02:00"
     }
   ]
 }
