@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:50:38.769788+00:00",
+  "updated_at": "2026-12-31T21:52:21.358646+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 301808,
+      "name": "Kemes Boxershorts Herren 10er Pack aus Baumwolle ohne Kratzenden Zettel Gr. S - 4XL",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41NrJKuymEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7192a43b35793be1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:51:09+02:00"
+    },
+    {
+      "id": 322331,
+      "name": "PUMA Herren Teamliga Jersey Shirt, Puma White-puma Black, XXL EU",
+      "category": "sonstiges",
+      "price": 19.7,
+      "priceBefore": 22.95,
+      "discount": 14,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315leHdzesL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aead031587a12f99?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:50:44+02:00"
+    },
     {
       "id": 322330,
       "name": "Dreo Heizlüfter für Innenräume, 2000W Elektroheizer mit Fernbedienung und Thermostat, 7 Modi, Überhitzungs- & Kippschutz, tragbarer Heizstrahler für den ganzen ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b4ad0ca4cb544756?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:06:14+02:00"
-    },
-    {
-      "id": 213690,
-      "name": "Cecotec Elektrischer Grill Rock?nGrill 2400 UltraRapid, 2400W, RockStone-Beschichtung, 180° Öffnung, Schwimmende Oberplatte, Fettauffangschale, Verstellbare Tem",
-      "category": "haushalt",
-      "price": 44.9,
-      "priceBefore": 66.18,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417m7NJfXVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/172dad9085495574?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:03:49+02:00"
-    },
-    {
-      "id": 299209,
-      "name": "TOSY Picture Cube Iconic Masterpieces: 6-in-1 magnetisches Bilderpuzzle, 80 Blöcke, 480 Flächen/Magnete, 1,6 cm, B041, Nahtlose UV-Kunst, Display-Rahmen, Sammel",
-      "category": "spielzeug",
-      "price": 11.87,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/515BWPctA-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a47488de027fe65?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:03:49+02:00"
     }
   ]
 }
