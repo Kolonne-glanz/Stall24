@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:04:20.701247+00:00",
+  "updated_at": "2026-12-31T22:06:26.930538+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322347,
+      "name": "MAGCOMSEN Herren Pullover Kapuze Winter Hoodie Thermo Sweatshirt | Herren Pullover mit Kapuze,Thermo Winter Hoodie,Weicher Fleece Pullover,Warm Sweatshirt Herre",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.98,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Uy2HszmwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/81eaf2b302f7a882?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:05:24+02:00"
+    },
+    {
+      "id": 153123,
+      "name": "Bresdk Pyjama Damen Lang Baumwolle Schlafanzug Set Nachtwäsche Kariert | Rundhalsausschnitt, seitliche Hosentaschen, lockere Passform, vielseitige Sleepwear für",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Mmv+PyywL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9791d27bb7700622?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:04:39+02:00"
+    },
     {
       "id": 273082,
       "name": "Terra Canis Wild mit Kartoffeln, Apfel und Preiselbeeren, 12er Pack (12 x 400 g)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b98e6cd835236a19?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:18:49+02:00"
-    },
-    {
-      "id": 216708,
-      "name": "KNKA HEPA Luftreiniger für Allergiker, Pollen & Allergene, kompakt, Schwarz | HEPA Air Purifier, 100 m³/h CADR, 4 Stufen, 2/4/8h Timer, warmes Licht, Aromabox, ",
-      "category": "werkzeug",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4146qFZm8XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b947a88997cc8b97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:17:29+02:00"
-    },
-    {
-      "id": 241840,
-      "name": "Logitech MK295 Silent Kabelloses Tastatur-Maus-Set, DEU QWERTZ - Schwarz | SilentTouch Technologie, optische Abtastung, kabellos, weniger Rauschen",
-      "category": "elektronik",
-      "price": 21.59,
-      "priceBefore": 34.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ggFugoiDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/687240f69467e05b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:17:19+02:00"
     }
   ]
 }
