@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:32:32.438993+00:00",
+  "updated_at": "2026-12-31T07:34:21.021933+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320644,
+      "name": "MARCO 36-Farben Ölbuntstifte Buntstifte für Erwachsene & Künstler - Vorgespitzt, Bruchsicher - Premium - Qualität Holz - Set für Malen, Zeichnen, Schule & Kunst",
+      "category": "haushalt",
+      "price": 7.69,
+      "priceBefore": 10.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41nre1XQ-PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2248674bbe229143?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:33:49+02:00"
+    },
+    {
+      "id": 59812,
+      "name": "AVENT Natural Response Geschenkset für Babys: 2x Natural Response Flaschen mit AirFree Ventil 260 ml (ab 1 Monat), 2x ultra air Schnuller (0-6M) (Modell SCD657/",
+      "category": "baby",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41g2TakDQQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/270ac728ffbd1f8a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:33:04+02:00"
+    },
     {
       "id": 299136,
       "name": "JACK & JONES Herren Jjejaxon Jersey Blazer Anzugjacke, Dark Grey Melange/Fit:Slim Fit,48",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1cf192f5acdb83c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T01:50:49+02:00"
-    },
-    {
-      "id": 320795,
-      "name": "Philips Sonicare 4100 – Sonicare Elektrische Zahnbürste für Erwachsene mit 1 x Philips W2 Optimal White Sonic Bürstenkopf in Weiß, schlankem Reiseetui und USB-L",
-      "category": "drogerie",
-      "price": 52.19,
-      "priceBefore": 69.99,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41sL6HsV4xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7e8b28d503138d17?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T01:44:14+02:00"
-    },
-    {
-      "id": 320794,
-      "name": "DIGITUS Kabel-Durchführung mit Bürstenleiste & Kabel-Abfang - 1HE - 19-Zoll - Für Netzwerkschränke & Netzwerkkabel - Schwarz",
-      "category": "elektronik",
-      "price": 12.0,
-      "priceBefore": 17.9,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31VHTKzDfrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/093cc4867fae6cae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T01:43:19+02:00"
     }
   ]
 }
