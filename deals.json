@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:18:26.228963+00:00",
+  "updated_at": "2026-12-31T17:20:40.595289+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322029,
+      "name": "febi bilstein 182716 Zubehörsatz für Bremsbelagsatz, 1 Stück | Kompatibel mit: AUDI A1, A1 Sportback, A3, A3 Cabriolet, A3 Sportback, A4 Allroad B8, A4 B8, A4 B",
+      "category": "auto",
+      "price": 3.96,
+      "priceBefore": 10.0,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/512zKPaPLZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6188e0c95093c311?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:20:34+02:00"
+    },
+    {
+      "id": 224623,
+      "name": "roborock F25 Steam Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 25.000 Pa Staubsauger mit Wischfunktion, 80 Min Laufzeit, 95 °C Selbstreinigung, Dampfsauger",
+      "category": "haushalt",
+      "price": 319.0,
+      "priceBefore": 589.0,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3c4cbf8c9febdf8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:20:24+02:00"
+    },
     {
       "id": 322027,
       "name": "Acer SA100 480GB SATA 6Gb/s 2,5 Zoll SSD – bis zu 560 MB/s Lesen & 500 MB/s Schreiben, interne Festplatte für Laptop PC - stoßfest & leise, ideal als System-Upg",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5e66006db5fda886?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:42:54+02:00"
-    },
-    {
-      "id": 321774,
-      "name": "PUMA Unisex Smash 30 L Sneaker, Black-Gold-Black, 42 EU | Klare Linien mit Tenniswurzeln, gepolsterter Schuhkragen und Innensohle für bequemen Alltag",
-      "category": "mode",
-      "price": 26.95,
-      "priceBefore": 54.95,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31KhouUn5KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e9f2fba8ecad093?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:42:54+02:00"
-    },
-    {
-      "id": 54767,
-      "name": "Oregano Öl Kapseln 6000 mg, 180 Weichkapseln – 2-in-1 Oreganoöl mit Schwarzkümmelöl – Pflanzliche Ölkombination mit Carvacrol & Thymochinon – Ohne Gentechnik – ",
-      "category": "drogerie",
-      "price": 11.29,
-      "priceBefore": 20.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51z81lSL0hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9acc3c02482b21e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:42:49+02:00"
     }
   ]
 }
