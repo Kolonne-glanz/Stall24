@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T23:14:35.015651+00:00",
+  "updated_at": "2026-12-31T23:16:21.335740+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 193542,
+      "name": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cobalt Haze), W30/L30",
+      "category": "mode",
+      "price": 32.54,
+      "priceBefore": 90.0,
+      "discount": 64,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qLOMIfPfS._SL500_.jpg",
+      "url": "https://s.pirat.deals/21df7ece8a932882?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:15:10+02:00"
+    },
     {
       "id": 322401,
       "name": "CMP Mädchen Softshelljacke Für Kinder Soft-Shell Jacke, Schwarz, 140 EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d635d05787274907?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:02:29+02:00"
-    },
-    {
-      "id": 215778,
-      "name": "BARFULKER Beanie Mütze Herren Damen, Warme Wintermütze Strickmütze, Schwarz | Strickmütze, doppellagig, winddicht, atmungsaktiv, elastisch, weich, für outdoor-a",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 15.99,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41odYNrWDwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ec6a5035bffd130?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:01:19+02:00"
     }
   ]
 }
