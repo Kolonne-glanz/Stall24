@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T05:04:33.238151+00:00",
+  "updated_at": "2026-12-31T05:06:27.117001+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320924,
+      "name": "PH PandaHall 6 Stück 316 Rostfreier Stahl Herz Medaillon Schlüsselanhänger Personalisiertes Foto Anhänger Platin Medaillon für Frauen Mama Muttertag Geschenk Sc",
+      "category": "mode",
+      "price": 7.69,
+      "priceBefore": 28.58,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41nulVcUnAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ed4367673847b642?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:05:34+02:00"
+    },
+    {
+      "id": 292947,
+      "name": "L'Oréal Paris Lippenstift für ein pudrig mattes Finish und 16 Stunden Halt, Color Riche Intense Volume Matte, Farbe: 633 Le Rosy Confident, 1.8 g",
+      "category": "drogerie",
+      "price": 6.29,
+      "priceBefore": 12.99,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21GfGbuYsjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/606879d0b8b7ae84?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:05:19+02:00"
+    },
     {
       "id": 7315,
       "name": "Amazon Echo Dot Max (neueste Generation), Graphit | Lautsprecher mit raumfüllendem Klang, Mit integriertem Smart-Home-Hub, Mit Alexa+ Early Access",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/9ce7ff5091ce9ae1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:25:45+02:00"
-    },
-    {
-      "id": 304709,
-      "name": "CAOZITOU Handschuhe Herren,Winterhandschuhe Damen Touchscreen Warme Thermo Fleece",
-      "category": "sonstiges",
-      "price": 8.99,
-      "priceBefore": 14.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51x9ousQyRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef82b2976f130fd2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:23:24+02:00"
-    },
-    {
-      "id": 144613,
-      "name": "Milka Alpenmilch-Schokolade, 90 g (25er-Pack) | Klassische Tafelschokolade aus zarter Alpenmilch im Vorratspack",
-      "category": "lebensmittel",
-      "price": 28.24,
-      "priceBefore": 49.75,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51TugNo4NxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f67b59766f31134?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:22:39+02:00"
     }
   ]
 }
