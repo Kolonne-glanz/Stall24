@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:50:41.584593+00:00",
+  "updated_at": "2026-12-31T05:52:25.647298+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 126462,
+      "name": "Yeewhale COB LED Strip 15m,DC 24V 3000k Warmweiß flexible Dimmbar LED band,COB LED Streifen mit APP Steuerung&Fernbedienung,anwendbar auf Schlafzimmer, Raum,DIY",
+      "category": "haushalt",
+      "price": 42.49,
+      "priceBefore": 49.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41GIFBrowgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0673de3485741685?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:51:14+02:00"
+    },
     {
       "id": 320507,
       "name": "Gemüsehacker und Schneider, Multifunktionaler Alles in 1 Gemüseschneider, Austauschbarer Edelstahl mit Lebensmittelbehälter, Handschutz, Julienne für Kartoffeln",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2855cd168071ee93?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:48:14+02:00"
-    },
-    {
-      "id": 276009,
-      "name": "Fruit of the Loom Jungen T-Shirt, Weiß, 2-3 Jahre (98)",
-      "category": "mode",
-      "price": 3.49,
-      "priceBefore": 5.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21l+Z3mdjoS._SL500_.jpg",
-      "url": "https://s.pirat.deals/81fa7ce1cefb7c3c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:47:29+02:00"
     }
   ]
 }
