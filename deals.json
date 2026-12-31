@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T06:16:24.492874+00:00",
+  "updated_at": "2026-12-31T06:18:24.921917+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 44658,
+      "name": "Philips AVENT Handmilchpumpe - einfaches Abpumpen, mit Natural-Motion Technologie, BPA-frei (Modell SCF430/01) Transparent",
+      "category": "baby",
+      "price": 19.99,
+      "priceBefore": 34.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41N-kKyQe+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/08257a3b1bc6d419?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:18:09+02:00"
+    },
+    {
+      "id": 230459,
+      "name": "Esselte 128424 Archiv-Schachtel Vivida, DIN A4, grün, (B)100 mm",
+      "category": "haushalt",
+      "price": 6.37,
+      "priceBefore": 45.35,
+      "discount": 86,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410JFZrkWML._SL500_.jpg",
+      "url": "https://s.pirat.deals/5cd4e2a586903fed?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:17:44+02:00"
+    },
     {
       "id": 320976,
       "name": "NovorikX 20V Akku-Teleskopheckenschere, 42,5 cm Schnittlänge, 4,0 Ah Akku | 42.5cm Schnittlänge | 3000SPM | 2.4kg | 5-stufiger Schwenkkopf | Klappbar | 4.0Ah Ak",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3ab0a1c02da395d6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:14:29+02:00"
-    },
-    {
-      "id": 139222,
-      "name": "Melitta Barista Espresso, Kaffeebohnen, Stärke 5/5, 1KG - Coffee Roast Level",
-      "category": "lebensmittel",
-      "price": 12.99,
-      "priceBefore": 20.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41HEdfPXfzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a77dc15e3182e71?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:12:59+02:00"
-    },
-    {
-      "id": 320721,
-      "name": "Puma Softride Enzo 5 Laufschuhe, for All Time Red, 42 EU | Komfort bei jedem Schritt, weiche SOFTRIDE Zwischensohle und griffige Außensohle für Lange Tage",
-      "category": "elektronik",
-      "price": 55.99,
-      "priceBefore": 64.95,
-      "discount": 14,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41e5c7t4zEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc5b1619132de15f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:11:14+02:00"
     }
   ]
 }
