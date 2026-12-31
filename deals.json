@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:18:23.609269+00:00",
+  "updated_at": "2026-12-31T22:20:39.112885+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 1856,
+      "name": "InnoNature Bio Lemon Morning Stoffwechsel Drink, 150g, Vegan | Stoffwechseldrink mit Vitamin C aus Zitrone, Ingwer, Acerola und Apfelessig, vegan",
+      "category": "lebensmittel",
+      "price": 21.62,
+      "priceBefore": 30.9,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41AqM4Ct4aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b531a520fbad3005?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:18:49+02:00"
+    },
+    {
+      "id": 96758,
+      "name": "ALPINA KOSMIC Sonnenbrille, black matt, One Size | verspiegelt - 100% UV-Schutz - bruchsicher - ideal für MTB & Trail",
+      "category": "sonstiges",
+      "price": 33.56,
+      "priceBefore": 49.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YfR+c+UsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/04d5fc66b2cea179?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:18:14+02:00"
+    },
     {
       "id": 322357,
       "name": "HANDI-KAFU 12 pcs Yellow Narcissus with Stem Real Natural Dried Pressed Flowers for Resin Art Craft DIY",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/65fcf0c19d61d619?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:30:09+02:00"
-    },
-    {
-      "id": 167222,
-      "name": "Battlefield 6 Standard Edition XBOX Series X | Deutsch",
-      "category": "medien",
-      "price": 15.99,
-      "priceBefore": 79.99,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51OUlPbUTWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef1c62d19c337c23?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:28:34+02:00"
-    },
-    {
-      "id": 6322,
-      "name": "Philips Sonicare DiamondClean elektrische Zahnbürste der 9000er Serie – Schallzahnbürste, sauberere Zähne und Mundpflege mit 4x C3 Premium Plaque Defense-Bürste",
-      "category": "drogerie",
-      "price": 195.0,
-      "priceBefore": 279.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41PvLlVQtvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/398700876d1610b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:28:34+02:00"
     }
   ]
 }
