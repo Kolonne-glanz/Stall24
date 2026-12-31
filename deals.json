@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:26:27.842256+00:00",
+  "updated_at": "2026-12-31T05:28:47.697596+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 212392,
+      "name": "Schmidt Spiele 59480 Thomas Kinkade, Disney, Rapunzel, 1000 Teile Puzzle, single, Meerkleurig",
+      "category": "spielzeug",
+      "price": 8.88,
+      "priceBefore": 15.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51cNbhKrIcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67fd75512d42bcf6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:27:04+02:00"
+    },
     {
       "id": 29854,
       "name": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4bf5b00cf76117ae?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:29:34+02:00"
-    },
-    {
-      "id": 320681,
-      "name": "Alomejor Studentenrucksack, Reißfester, Strapazierfähiger Netzrucksack mit Großer Kapazität, Modisch für Sport Am Strand (Blau)",
-      "category": "mode",
-      "price": 5.86,
-      "priceBefore": 31.01,
-      "discount": 81,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4178ZW8DEgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d204645e18235726?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:29:29+02:00"
     }
   ]
 }
