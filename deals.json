@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:48:21.536505+00:00",
+  "updated_at": "2026-12-31T07:50:39.913673+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 82812,
+      "name": "FanttikRide C9 Pro Elektroroller für Kinder 8-12, 8/12/16 km/h, Schwarz | Bunte Regenbogenlichter, 8 km Reichweite, LED-Anzeige, höhenverstellbar, faltbar, für ",
+      "category": "sonstiges",
+      "price": 132.98,
+      "priceBefore": 195.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31prIpbqvZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68b78f7f0be05ef2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:49:39+02:00"
+    },
+    {
+      "id": 75681,
+      "name": "adidas Herren Sportswear Basic 3 Stripes Tricot Track Suit, Dark Blue, L",
+      "category": "sonstiges",
+      "price": 37.5,
+      "priceBefore": 75.0,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/312RhoVApWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/535770c795b74f44?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:48:59+02:00"
+    },
     {
       "id": 319398,
       "name": "Doppelwandige Kaffeegläser – Thermoglas Doppelwandig für Heiße Getränke – Ideal als Cappuccino Gläser, Latte Macchiato Gläser, Espresso Tassen und Teegläser Dop",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/11f9c1884f20d1c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T02:30:49+02:00"
-    },
-    {
-      "id": 6406,
-      "name": "Braun Multigroom All-in-One Series 7, 13-in-1 Trimmer-Set 7, AIO7565, Blau | Barttrimmer, Nasenhaartrimmer, Haarschneidemaschine für Gesicht, Kopf Und Körper, 1",
-      "category": "drogerie",
-      "price": 89.71,
-      "priceBefore": 129.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41yKPuOw4vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6cf8236f0b6390bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:30:09+02:00"
-    },
-    {
-      "id": 2277,
-      "name": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9565, Titan | Bart Rasierer mit 52 Längen, Trimmer mit 180 Min. Akku, Wasserdicht, Inkl. 14 Barbe",
-      "category": "drogerie",
-      "price": 109.99,
-      "priceBefore": 199.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41HnKYUmT2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/327bae8615973e43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:29:19+02:00"
     }
   ]
 }
