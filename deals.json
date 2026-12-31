@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:40:38.583252+00:00",
+  "updated_at": "2026-12-31T05:42:26.741567+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 33562,
+      "name": "EIGHTREE WLAN Steckdose Outdoor, IP64 Außensteckdose wasserdicht, 2,4GHz | WLAN Steckdose mit Strommessung, kompatibel mit Alexa & Google Home, Zeitschaltuhr St",
+      "category": "elektronik",
+      "price": 25.48,
+      "priceBefore": 29.99,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41DxZeDIfcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d97698aeb32fbd43?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:41:29+02:00"
+    },
     {
       "id": 316105,
       "name": "Real Relax Orthopädisches Hundesofa Wasserdicht mit Waschbarem Bezug | Eierschaum Hundebett mit Rand, Rutschfester Hundekorb für Kleine, Mittelgroße & Große Hun",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f9d8479c11f78a54?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:34:04+02:00"
-    },
-    {
-      "id": 320688,
-      "name": "s.Oliver Herren Hemd – Regular Fit, Button Down-Kragen, kariert",
-      "category": "mode",
-      "price": 20.99,
-      "priceBefore": 39.99,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VCrB7JggL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df3ba5167d864f03?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:33:59+02:00"
     }
   ]
 }
