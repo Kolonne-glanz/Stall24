@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T16:04:20.748986+00:00",
+  "updated_at": "2026-12-31T16:06:26.396996+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:05:24+02:00"
+    },
+    {
+      "id": 321917,
+      "name": "NOTODD Laptop 14 Zoll Core i3 8GB RAM 256GB SSD Win 11 Pro Silver-4 | 5000mAh Notebook 1920x1080 5G WiFi Deutscher Tastaturschutz und kabellose Maus",
+      "category": "elektronik",
+      "price": 249.99,
+      "priceBefore": 999.0,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Dt31PK71L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9dcd13e8d673979?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:04:40+02:00"
+    },
     {
       "id": 313227,
       "name": "Brennenstuhl 1153904314 Steckdosenleiste \"Eco-Line\", 4-fach, schwarz",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/aec8e2328ad4d925?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T14:51:49+02:00"
-    },
-    {
-      "id": 321661,
-      "name": "Desigual JUMPSUIT_F, 5053 DENIM MEDIUM WASH, 9/10",
-      "category": "mode",
-      "price": 21.12,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31iUVHQQJ2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/01acf45686c44d50?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:51:39+02:00"
-    },
-    {
-      "id": 321660,
-      "name": "Panama Jack Damenstiefel, Panama 03 Igloo Trav B2, Schwarz, 38 EU",
-      "category": "mode",
-      "price": 152.33,
-      "priceBefore": 229.0,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41aNtW+FMlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9bb6383f78257f2a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:51:29+02:00"
     }
   ]
 }
