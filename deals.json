@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T20:24:22.557904+00:00",
+  "updated_at": "2026-12-31T20:26:20.405256+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 9763,
+      "name": "Amazon Echo Spot, Schwarz | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 44.99,
+      "priceBefore": 119.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319mv47JHcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be6aee06fe7de1ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:25:34+02:00"
+    },
+    {
+      "id": 322249,
+      "name": "hummel Kinder hmlLogo Set, Weiß, Größe 116",
+      "category": "sonstiges",
+      "price": 7.7,
+      "priceBefore": 27.95,
+      "discount": 72,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31iScQOFNoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f136c0088f05d7b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:24:49+02:00"
+    },
     {
       "id": 45864,
       "name": "UGREEN FineTrack Slim Duo 2 Tracker für iOS & Android mit RFID-Schutz | Smart Tracker mit 5-7 Jahre Batterielebensdauer, IP68, 1,9mm Karte für Brieftasche und G",
@@ -3948,23 +3982,6 @@
       "updated": "2026-12-31T18:02:19+02:00"
     },
     {
-      "id": 9763,
-      "name": "Amazon Echo Spot, Schwarz | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 44.99,
-      "priceBefore": 119.99,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/319mv47JHcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be6aee06fe7de1ca?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:01:29+02:00"
-    },
-    {
       "id": 322011,
       "name": "Brysalis Mini Schraubenzieher Set, Brillen Reparatur Set, Brillenschrauben | Brillenwerkzeug-Set mit Kiste, Brillenreparaturset mit Schrauben, Brillen Reparatur",
       "category": "werkzeug",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2da70089880df9c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:47:19+02:00"
-    },
-    {
-      "id": 105102,
-      "name": "LEGO City Pommes-Truck 60488 | Spielzeug ab 5 Jahren, Jungen & Mädchen, Fahrzeug Modellbau mit Verkaufsbereich, 2 Minifiguren, Zubehör, Geschenk, 216 Teile",
-      "category": "spielzeug",
-      "price": 12.99,
-      "priceBefore": 19.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415K3AZUQBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04045907f3290977?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:46:44+02:00"
     }
   ]
 }
