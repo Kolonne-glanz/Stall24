@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T13:04:23.382710+00:00",
+  "updated_at": "2026-12-31T13:06:24.589572+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295168,
+      "name": "Blink Outdoor 4 Kamera 1080p HD, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bewegu",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 74.99,
+      "discount": 67,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31VsxRNko0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/109a73b105ea15f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:06:14+02:00"
+    },
+    {
+      "id": 22818,
+      "name": "LISEN 54W Zigarettenanzünder USB C, PD&QC3.0 Auto Ladegerät KFZ | 12V USB Adapter Auto Zigarettenanzünder Steckdose 24V für iPhone 18 Pro Max Air, Galaxy S26Ult",
+      "category": "elektronik",
+      "price": 4.92,
+      "priceBefore": 8.99,
+      "discount": 45,
+      "coupon": "X4XDUO3T",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31dX0YOTsSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62f5170a9947a57e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:06:09+02:00"
+    },
     {
       "id": 321577,
       "name": "Snickers Minis Schokoriegel, Karamell & Erdnuss, Großpackung, 227g | Mini-Schokoriegel mit Erdnüssen und Karamell in zarter Milchschokolade — perfekt zum Teilen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/662e569b4eceabf8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:21:29+02:00"
-    },
-    {
-      "id": 321323,
-      "name": "VIVOSUN 2-in-1 Decarboxylator & Kräuter Infusionsgerät für Butter und Öl | Individuelle Zeit- und Temperatursteuerung für präzise Infusionen mit Butter, Öl, Tin",
-      "category": "haushalt",
-      "price": 84.99,
-      "priceBefore": 99.99,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VAKZBETNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/82404a2380b54838?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:21:14+02:00"
-    },
-    {
-      "id": 275482,
-      "name": "WEPLAN Schulrucksack Mädchen Jungen Rucksack Schule Teenager Schultasche | Wasserdicht School Bag, Laptop Rucksack Damen, Schulranzen Travel Backpack Daypacks f",
-      "category": "mode",
-      "price": 9.98,
-      "priceBefore": 25.99,
-      "discount": 62,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31EW6arrLQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3231b1e12a3f6595?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:20:19+02:00"
     }
   ]
 }
