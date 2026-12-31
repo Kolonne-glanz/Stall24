@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T09:06:25.745003+00:00",
+  "updated_at": "2026-12-31T09:08:25.069575+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321205,
+      "name": "Halatool 340g Sphagnum Moos für Pflanzen,Natürliches Langfaser Torfmoos | Moos für Moosstab, Monstera, Orchideen,Terrarien,Fleischfressende Pflanzen,Sukkulenten",
+      "category": "garten",
+      "price": 11.39,
+      "priceBefore": 15.99,
+      "discount": 29,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51PZrUZYlsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/875c2a7e7608ea2c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:08:09+02:00"
+    },
     {
       "id": 321204,
       "name": "bruno banani Man – Eau de Toilette Natural Spray – Herb-aromatisches Herren Parfüm – 1 er Pack (1 x 30ml)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ee958dbd7e0bdd65?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T06:42:49+02:00"
-    },
-    {
-      "id": 33562,
-      "name": "EIGHTREE WLAN Steckdose Outdoor, IP64 Außensteckdose wasserdicht, 2,4GHz | WLAN Steckdose mit Strommessung, kompatibel mit Alexa & Google Home, Zeitschaltuhr St",
-      "category": "elektronik",
-      "price": 25.48,
-      "priceBefore": 29.99,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41DxZeDIfcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d97698aeb32fbd43?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:41:29+02:00"
     }
   ]
 }
