@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T10:02:24.373930+00:00",
+  "updated_at": "2026-12-31T10:04:25.590617+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 276110,
+      "name": "WOLFANG 4K Dashcam Auto Vorne Hinten, WiFi-Dashcammit 3\" IPS-Bildschirm | Dash Cam Auto Kamera, Super-Nachtsicht, Loop-Aufnahme, G-Sensor, 170-Grad-Weitwinkel W",
+      "category": "elektronik",
+      "price": 45.12,
+      "priceBefore": 69.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51X+cdil77L._SL500_.jpg",
+      "url": "https://s.pirat.deals/75977a79f17db6b9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:03:09+02:00"
+    },
+    {
+      "id": 56673,
+      "name": "Uniquesmile Zahnaufhellungsstreifen Testsieger 2024 – Whitening Strips ohne Peroxid – Zahnbleaching schonend zum Zahnschmelz – natürliche Formel – 40 Streifen /",
+      "category": "drogerie",
+      "price": 15.69,
+      "priceBefore": 29.9,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41--4DvujSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2f9b70ed2356c5d7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:02:29+02:00"
+    },
     {
       "id": 17067,
       "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5579d99fe87ad797?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:16:00+02:00"
-    },
-    {
-      "id": 210422,
-      "name": "Braun Smart IPL Haarentfernung Skin i·expert 7, PL7263, Rosegold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui, Venus Ra",
-      "category": "drogerie",
-      "price": 449.09,
-      "priceBefore": 752.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51zCFcYfC9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/47c43e44b3007252?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:16:00+02:00"
-    },
-    {
-      "id": 304810,
-      "name": "Turandoss Kette Mädchen Kinder, Gold Herz Halskette, Kette mit Buchstaben L | Geburtstagsgeschenk für Mädchen Kinder, Herz Kette Mädchen, Personalisierte Gesche",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 12.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21P+QhRV8ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c60846ab6fcf4f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:12:14+02:00"
     }
   ]
 }
