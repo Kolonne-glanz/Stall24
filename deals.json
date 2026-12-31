@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T19:30:52.466799+00:00",
+  "updated_at": "2026-12-31T19:32:35.216862+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 281126,
+      "name": "JACK & JONES JJECORP Logo Tee SS O-Neck NOOS",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 12.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31sJp3DplpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f28e0f3756a38b7d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:31:24+02:00"
+    },
     {
       "id": 61382,
       "name": "VARTA Batterien AA, wiederaufladbar 16 Stück, Power on Demand, 2100 mAh | NI-MH Akku, Baugröße HR6 mit 1,2 V, vorgeladen, sofort einsatzbereit, ohne Memory Effe",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/68bfc5d6c19f9db7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:12:09+02:00"
-    },
-    {
-      "id": 321930,
-      "name": "Tommy Hilfiger Damen Steppjacke Heritage Down Tyra Jacket With Fur Lang, Grün (Classic Khaki), S",
-      "category": "mode",
-      "price": 62.58,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41FCDfh0mHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36c71cbb3cf8841c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:11:59+02:00"
     }
   ]
 }
