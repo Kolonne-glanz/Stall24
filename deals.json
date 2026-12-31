@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:40:40.479270+00:00",
+  "updated_at": "2026-12-31T19:42:26.943798+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 309319,
+      "name": "CALIDA Lovely Nights Bündchen-Pyjama Damen Cascade Blue 52-54 | Schlafanzug mit Bündchen, weiche Single-Jersey-Qualität und bequemer Sitz",
+      "category": "mode",
+      "price": 47.97,
+      "priceBefore": 79.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31JtevGeskL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb393d28ed1b5155?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:41:29+02:00"
+    },
+    {
+      "id": 322194,
+      "name": "Jack Wolfskin Herren Vojo 3 Texapore Mid M, Grey Orange, 45 EU",
+      "category": "mode",
+      "price": 83.99,
+      "priceBefore": 150.0,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31dXOhaqVWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e968fdbb6240ce8d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:41:19+02:00"
+    },
     {
       "id": 322193,
       "name": "4X10Ah Ersatzakku für Makita Akku 18V | Kompatibel mit LXT BL1850B/BL1860B BL1840B BL1830B BL1820B BL1890",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7127e62f95f0dac6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:14:49+02:00"
-    },
-    {
-      "id": 321941,
-      "name": "HUGO Chian",
-      "category": "mode",
-      "price": 77.72,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SxvotVpCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1dfd021a63d1e3af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:14:39+02:00"
-    },
-    {
-      "id": 62756,
-      "name": "YASONIC Duschablage Ohne Bohren Set, 100% Rostfreie Duschregal (2-Teilig) | Große Kapazität Badezimmer Organizer, Badregal Ohne Bohren, Schneller Wasserablauf, ",
-      "category": "haushalt",
-      "price": 13.29,
-      "priceBefore": 19.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41uDZB2M6jL._SL500_.jpg",
-      "url": "https://s.pirat.deals/daab5b9dc72f601c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:14:24+02:00"
     }
   ]
 }
