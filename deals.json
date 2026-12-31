@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:14:31.944885+00:00",
+  "updated_at": "2026-12-31T06:16:24.492874+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320976,
+      "name": "NovorikX 20V Akku-Teleskopheckenschere, 42,5 cm Schnittlänge, 4,0 Ah Akku | 42.5cm Schnittlänge | 3000SPM | 2.4kg | 5-stufiger Schwenkkopf | Klappbar | 4.0Ah Ak",
+      "category": "garten",
+      "price": 28.92,
+      "priceBefore": 110.48,
+      "discount": 74,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31h5tW4Dn0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b63545480db109a7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:15:04+02:00"
+    },
     {
       "id": 320975,
       "name": "Reolink 4K 3G/4G LTE Solar Überwachungskamera mit SIM Karte, KI-Erkennung | Auto-Tracking & Auto-Zoom, Dual-Lens, 8MP PTZ Akku Kamera Outdoor mit 30m Farbnachts",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bc5b1619132de15f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:11:14+02:00"
-    },
-    {
-      "id": 192002,
-      "name": "Ergobaby Metro3 Kinderwagen Buggy mit Liegefunktion, Baby-Buggy ab Geburt bis 22kg (0-4 Jahre), Zusammenklappbar und Autositz Kompatibel, höhenverstellbarer Gri",
-      "category": "baby",
-      "price": 238.0,
-      "priceBefore": 399.9,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AmNkyZtzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0983e7988b78f97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:10:44+02:00"
     }
   ]
 }
