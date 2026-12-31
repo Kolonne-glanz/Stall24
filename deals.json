@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:26:28.204875+00:00",
+  "updated_at": "2026-12-31T04:28:26.190402+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320907,
+      "name": "Bodenaktivator Rasen & Pflanzen - Wurzelaktivator Pflanzendünger | Bodenaktivator Rasen & Wurzelaktivator – effektiver Pflanzendünger ohne Torf, lockert Boden &",
+      "category": "elektronik",
+      "price": 2.49,
+      "priceBefore": 14.99,
+      "discount": 83,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41BuktynyBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2dd69823d1851b24?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:27:04+02:00"
+    },
     {
       "id": 320906,
       "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Schwa",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/87c956af03b9eb1f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:01:24+02:00"
-    },
-    {
-      "id": 320654,
-      "name": "Spindel-Set, 4,5 X 5/8 Zoll, 2-teilige Spindelhalterung, Robuste, Hochfeste Stahllegierung für Go-Kart-Zubehör",
-      "category": "spielzeug",
-      "price": 9.31,
-      "priceBefore": 39.56,
-      "discount": 76,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41RNwR1xhNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/477309c152eb1fdd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:01:09+02:00"
     }
   ]
 }
