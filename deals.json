@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T10:54:21.033304+00:00",
+  "updated_at": "2026-12-31T10:56:25.303093+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 291382,
+      "name": "Heißluftfritteuse Zubehör, Airfryer Zubehör für Ninja Foodi Max Dual Zone AF400EU AF500EU 8.5L-9.5L und Anderen Dual Zone Fritteuse, Faltbar Silikonform Air Fry",
+      "category": "haushalt",
+      "price": 13.98,
+      "priceBefore": 35.99,
+      "discount": 61,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51C39bfSJaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/27dea40271e05676?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:56:19+02:00"
+    },
+    {
+      "id": 9961,
+      "name": "Mugler Alien Pulp Eau de Parfum, Damenparfum, fruchtig-floral, 30 ml | Cremiger Jasmin & luftiger Moschus treffen auf köstlichen Himbeerakkord; nachfüllbarer, s",
+      "category": "drogerie",
+      "price": 43.89,
+      "priceBefore": 72.0,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31D5jlsmnML._SL500_.jpg",
+      "url": "https://s.pirat.deals/055f9740263222f6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:54:49+02:00"
+    },
     {
       "id": 321380,
       "name": "Misolin Hausschuhe Damen Winter Wärme Kordsamt Geschlossen Pantoffeln | Unisex, Weiche Memory-Schaum, Bequeme Plüsch Slippers, Rutschfeste Sohle, Indoor Outdoor",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/fc1dce592a7bf906?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:14:34+02:00"
-    },
-    {
-      "id": 292718,
-      "name": "Wintermütze Herren, Mütze Herren mit Fleecefutter, Beanie Herren Weich & Elastisch, Bequemer Sitz, Strickmütze für Winter, Outdoor, Skifahren, Wandern und Reise",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 10.44,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51DVjKP4lYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ccb8ccc2beeee42?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:14:19+02:00"
-    },
-    {
-      "id": 321120,
-      "name": "800LED Eisregen Lichterkette, 25+5M Erweiterbar Warmweiße Weihnachtsbeleuchtung mit 160 Lichtsträngen, Lichtervorhang mit IP65 Wasserdicht, 8 Leuchtmodi, Timer ",
-      "category": "haushalt",
-      "price": 37.79,
-      "priceBefore": 58.89,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/518nQwG2opL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f7311072798d8313?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:13:44+02:00"
     }
   ]
 }
