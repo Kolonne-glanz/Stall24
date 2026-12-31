@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:56:21.497889+00:00",
+  "updated_at": "2026-12-31T19:58:35.024233+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322216,
+      "name": "Regendusche Duschset ohne Armatur, Edelstahl Duschsystem, Duschgarnitur mit Regendusche, 5 Funktionen Handbrause mit Selbstreinigungsfunktion, 10 Zoll Rundkopfb",
+      "category": "werkzeug",
+      "price": 59.99,
+      "priceBefore": 99.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41+R94GtE-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c5f208ff388f394?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:57:54+02:00"
+    },
+    {
+      "id": 6041,
+      "name": "Braun Rasierer Herren Elektrisch Series 9 Pro+, 9517s, Silber | Elektrorasierer, 5+1 Scherkopfelemente, Barttrimmer mit 60 Min. Akku, Wasserdicht, Made in Germa",
+      "category": "drogerie",
+      "price": 263.86,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41PmdiQCs5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/231a735a2f40f102?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:56:19+02:00"
+    },
     {
       "id": 306732,
       "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/40df23ca90b0df5a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:21:09+02:00"
-    },
-    {
-      "id": 321963,
-      "name": "Donpapa Hausschuhe Damen Herren Plüsch Memory Foam Faux Lammfell Pantoffeln | Winter, Warme Slippers, Flauschige & Bequeme Weiche, Rutschfeste Sohle, Indoor Out",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 21.99,
-      "discount": 9,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41emU2Aii9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe40b09a9d47c50b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:21:09+02:00"
-    },
-    {
-      "id": 952,
-      "name": "Cuisinart FlexPrep® 1,1L Küchenmaschine | All-in-One: Hacken, Raspeln, Pürieren, Schlagen | Edelstahlklinge, Wendescheibe & Schneebesenaufsatz | BladeLock™-Syst",
-      "category": "haushalt",
-      "price": 43.9,
-      "priceBefore": 79.9,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-SpTmgx7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/733fa129c0008920?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:20:19+02:00"
     }
   ]
 }
