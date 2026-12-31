@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T16:44:23.586501+00:00",
+  "updated_at": "2026-12-31T16:46:30.812040+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 256313,
+      "name": "adidas Herren Essentials Linear Single Jersey Shirt, medium Grey Heather/Black, XL",
+      "category": "sonstiges",
+      "price": 11.99,
+      "priceBefore": 20.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31F9J0Bg3oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e0a132c26a2d292?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:45:59+02:00"
+    },
+    {
+      "id": 43509,
+      "name": "IT TAKES TWO - (inkl. kostenloser Update auf PS5 Version) - [Playstation 4]",
+      "category": "medien",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/518WwqLnoaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb886f23f76c9946?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:45:04+02:00"
+    },
     {
       "id": 220485,
       "name": "Novastellara Hoodie Damen Warm Fleece Gefüttert Kapuzenpullover | Warmer Pullover Damen Herbst Winter Elegant Baumwolle mit Sherpa-Futter Gefütterte Fleece Swea",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/69fb77822b8b40c8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:23:49+02:00"
-    },
-    {
-      "id": 321737,
-      "name": "CRAFTYMELODY 100 Stück 10 Stile Cheerleader Charms Cheerleading Serie Tibetischer Stil Legierung Anhänger Antik Silber Charms Gymnastik Sport Charm",
-      "category": "mode",
-      "price": 7.19,
-      "priceBefore": 7.99,
-      "discount": 10,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61u6a+GCTwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/899261201bdc8690?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:23:34+02:00"
-    },
-    {
-      "id": 72885,
-      "name": "AstroAI Fahrradpumpe Elektrische Luftpumpe 150PSI Tragbar Akku Fahrradpumpe | mit alle ventile, Hochspannungsmotor Speziell für Fahrrad, Wiederaufladbare für St",
-      "category": "auto",
-      "price": 15.99,
-      "priceBefore": 28.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41yzuyMqH6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3c43d737a826970?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:23:25+02:00"
     }
   ]
 }
