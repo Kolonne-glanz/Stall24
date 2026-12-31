@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:28:23.120259+00:00",
+  "updated_at": "2026-12-31T22:30:52.910928+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 131129,
+      "name": "NatureMark Gästetücher – 20er Pack (30x50 cm), 100% Baumwolle, Oeko-TEX Zertifiziert, weich, saugfähig und pflegeleicht – Für Bad, Gäste & Spa - Anthrazit Grau",
+      "category": "haushalt",
+      "price": 15.95,
+      "priceBefore": 24.49,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51-cSd6TroL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d5d96adae899b7e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:28:44+02:00"
+    },
+    {
+      "id": 322369,
+      "name": "Brandit MA1 Jacke Oliv/Orange L | Verschiedene Farbvarianten, Größen S bis 7XL",
+      "category": "mode",
+      "price": 49.79,
+      "priceBefore": 74.9,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41+SR9HoQxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4bdd1aec293744dd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:28:44+02:00"
+    },
     {
       "id": 322367,
       "name": "KIEHL'S Ultimate Strength Hand Salve, Feuchtigkeits-Handcreme, 150 ml | Beruhigende Feuchtigkeits-Handcreme mit Pflanzenölen und Wachsen spendet Feuchtigkeit fü",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1f112b0dce2d93a0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:39:54+02:00"
-    },
-    {
-      "id": 243892,
-      "name": "adidas Unisex Adilette Shower Regular Slipper, Ftwr White/Core Black/Ftwr White, 43 EU",
-      "category": "mode",
-      "price": 19.56,
-      "priceBefore": 28.0,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21I49h1VkZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04f9a171b68020e0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:39:49+02:00"
-    },
-    {
-      "id": 301444,
-      "name": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß | Kaffeemaschine mit Mahlwerk, Kaffeemühle mit zwei Bohnenbehältern, Milchaufschäumer, 12 Getränke-Voreinst",
-      "category": "haushalt",
-      "price": 338.8,
-      "priceBefore": 699.0,
-      "discount": 52,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VsYk5-SbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ea411ddeb1d3ce9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:37:34+02:00"
     }
   ]
 }
