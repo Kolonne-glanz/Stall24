@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:10:39.847160+00:00",
+  "updated_at": "2026-12-31T21:12:24.560008+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 109029,
+      "name": "adidas Damen Galaxy 8 Running Shoes, Carbon/Platin met./Wonder Quartz, 40 EU",
+      "category": "mode",
+      "price": 37.99,
+      "priceBefore": 55.0,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31VWoRgIbLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/42e812ddbda03c66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:11:09+02:00"
+    },
+    {
+      "id": 322300,
+      "name": "T-Shirt mit Rundhalsausschnitt",
+      "category": "mode",
+      "price": 4.2,
+      "priceBefore": 12.71,
+      "discount": 67,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31+SR9iYpYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/17252e84c8912613?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:10:44+02:00"
+    },
     {
       "id": 322299,
       "name": "Intex – aufblasbares Planschbecken INTEX Farben + Base 61 x 22 cm-33 L – 57106 NP, Modelle und Farben sortiert, color, 229x152x56 cm",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3e037eae8e5d5e9d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:41:04+02:00"
-    },
-    {
-      "id": 322049,
-      "name": "EMSA Clip & Close Frischhaltedose, rechteckig, 8 L, mit Deckel, Aufbewahrungsbox, 100 Prozent dicht, spülmaschinen-, gefrier-, mikrowellenfest, Transparent, Bla",
-      "category": "haushalt",
-      "price": 13.88,
-      "priceBefore": 19.19,
-      "discount": 28,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31pb5KokKdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/193e1aa71e9722fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:41:04+02:00"
-    },
-    {
-      "id": 8115,
-      "name": "FELIX Soup Tender Strips, Geschmacksvielfalt, 48er Pack (8 x 6 x 48g) | Katzensuppe, Für ausgewachsene Katzen, Zarte Streifen in Brühe, Unterstützt die Flüssigk",
-      "category": "sonstiges",
-      "price": 1.72,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41dw2pPvpnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52961a23492271ab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:40:44+02:00"
     }
   ]
 }
