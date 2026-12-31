@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:50:39.894043+00:00",
+  "updated_at": "2026-12-31T06:52:21.082824+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320997,
+      "name": "Puma Herren ESS No. 1 Logo Crew FL Crew-Sweatshirts, Puma Black,",
+      "category": "sonstiges",
+      "price": 26.97,
+      "priceBefore": 44.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qhCIkUk0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0f654294b9a934bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:51:04+02:00"
+    },
     {
       "id": 288351,
       "name": "WRANGLER - Jeans Herren - Regular Fit - Durables - Schwarz",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bd9b7ec8677b6fc7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:41:29+02:00"
-    },
-    {
-      "id": 137150,
-      "name": "Anker 30W Zigarettenanzünder USB C, 2-Port Auto Ladegerät, PowerIQ 3.0 | Kfz Ladegerät für iPhone 18/17/16/15/14/13/12, Galaxy S26/S25/S24, iPad Pro, AirPods un",
-      "category": "elektronik",
-      "price": 8.98,
-      "priceBefore": 14.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31wHggXlrRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3d542f5904df680?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:40:39+02:00"
     }
   ]
 }
