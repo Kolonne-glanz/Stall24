@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T23:38:23.540828+00:00",
+  "updated_at": "2026-12-31T23:40:39.909683+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322414,
+      "name": "MARCO TOZZI Damen Chelsea Boots aus Leder zum, Braun (MUSCAT), 40 EU",
+      "category": "mode",
+      "price": 42.0,
+      "priceBefore": 69.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31s4hgsayuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f21e2ffb3a669e8c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:38:24+02:00"
+    },
     {
       "id": 289543,
       "name": "Unold 68525 BACKMEISTER Big Black - Schwarz, für bis zu 1.500g Brot, 15 Programme, auch für glutenfreies Brot, Timerfunktion, Waremhaltefunktion, LCD Display",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d76df600474331b5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:12:04+02:00"
-    },
-    {
-      "id": 322163,
-      "name": "PUMA Unisex Leadcat 20 BX Badelatschen, White-Black, 43 EU | Schnell reingeschlüpft, sofort entspannt, mit gepolstertem Riemen und strukturierter Laufsohle",
-      "category": "mode",
-      "price": 16.95,
-      "priceBefore": 27.95,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21OX2e9r0ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/a7f5e7b33ded31b7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:11:14+02:00"
     }
   ]
 }
