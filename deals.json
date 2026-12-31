@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:38:24.476438+00:00",
+  "updated_at": "2026-12-31T21:40:39.743686+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297347,
+      "name": "adidas Unisex Kinder Disney Mickey Mouse Shirt, Light Grey Heather/Off White, 6-7 Years",
+      "category": "sonstiges",
+      "price": 15.96,
+      "priceBefore": 30.0,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ipqrgx8eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24122d53d6d9d04e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:39:14+02:00"
+    },
+    {
+      "id": 238746,
+      "name": "Name IT Unisex Kinder Nmnseli Ls SWE Bru Noos, Dusty Blue, 116 EU",
+      "category": "mode",
+      "price": 10.13,
+      "priceBefore": 14.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319rU9i4pAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f02424a6771e8c1e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:38:24+02:00"
+    },
     {
       "id": 322321,
       "name": "SFreeBo Baby Jungen Mädchen Fleece Kapuzenjacke Niedlich Bärenohren Winterjacke Kinder mit Reißverschluss Winddicht Warme Blau 1-2 Jahre",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f72b88bf3b3074c9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:59:29+02:00"
-    },
-    {
-      "id": 171694,
-      "name": "WMF Classic Line Messerblock mit Messerset 6-teilig, bestückt, 5 Messer, Birkenholz-Block, Spezialklingenstahl, natur, schwarz, silber",
-      "category": "haushalt",
-      "price": 65.63,
-      "priceBefore": 129.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41mh-2YK-2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b53d42d52c60cc8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:58:39+02:00"
-    },
-    {
-      "id": 322070,
-      "name": "Aigle Herren Benyl Gummistiefel, Grün Kaki, 43 EU",
-      "category": "mode",
-      "price": 54.53,
-      "priceBefore": 130.0,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Ac6BxD07L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c0996aae64afa7b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:54:09+02:00"
     }
   ]
 }
