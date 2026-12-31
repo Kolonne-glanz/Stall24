@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T16:56:21.772008+00:00",
+  "updated_at": "2026-12-31T16:58:27.300917+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322008,
+      "name": "GLAMonsplendent Damen Winterparka Lang Warm Gefüttert mit Kapuze Winddicht | Mit fester Kapuze,winddichtem Stoff,robustem Reißverschluss,figurfreundlichem Schni",
+      "category": "mode",
+      "price": 49.99,
+      "priceBefore": 75.0,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31vuhEHfsSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e1820b17f4303b2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:57:14+02:00"
+    },
+    {
+      "id": 303740,
+      "name": "Aquasphere Kaiman- Schwimmbrille, Schwimmbrille, für Erwachsene mit UV-Schutz, Silikondichtung, 180°-Sicht, beschlagfreie und auslaufsichere Gläser für Männer u",
+      "category": "sonstiges",
+      "price": 16.78,
+      "priceBefore": 24.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31X4HGnCgdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9caeecc3c313acce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:57:09+02:00"
+    },
     {
       "id": 316094,
       "name": "TUUHAW Tunika Damen Langarmshirt Boho Bluse Elegant Rundhals Weinrot L | Tops für Damen, Langarmshirt, Tunika Bluse Elegant Fließend, Spitze Kleidung, Lässig Ou",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7c37007b8c885a9c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:30:49+02:00"
-    },
-    {
-      "id": 321753,
-      "name": "Greemotion Gießkanne, Anthrazit, 1,5 l, für Zimmer- und Balkonpflanzen | Formschöne Gießkanne aus Kunststoff mit praktischem Ausguss, für Zimmer-, Balkon- und G",
-      "category": "garten",
-      "price": 7.95,
-      "priceBefore": 11.85,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31bhGD+hplL._SL500_.jpg",
-      "url": "https://s.pirat.deals/168f4ccad1a1b7be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:29:24+02:00"
-    },
-    {
-      "id": 254528,
-      "name": "PUMA CAVEN III Unisex-Sneaker, Schwarz/Weiß/Silber, 5 UK",
-      "category": "mode",
-      "price": 29.95,
-      "priceBefore": 64.95,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31W9L92ABfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04867cc92df59210?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:29:19+02:00"
     }
   ]
 }
