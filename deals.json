@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:44:39.239638+00:00",
+  "updated_at": "2026-12-31T11:46:20.389015+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 717,
+      "name": "Philips Airfryer Dual Basket 3000 Serie Heißluftfritteuse, Schwarz, 9 L | 2 Körbe, RapidAir Plus Technologie, Touchscreen, 12 Kochfunktionen, HomeID App (NA350/",
+      "category": "haushalt",
+      "price": 119.99,
+      "priceBefore": 249.99,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yD4QAlXNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9621fdae551786fd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:45:54+02:00"
+    },
+    {
+      "id": 321451,
+      "name": "mizikuu Lichterkette Aufladbare Batterie Timer, 10M 100 LED Lichterkette Innen Außen Batterie, 3 Timer 8 Modi Merkfunktion IP65 Wasserdicht für Party Hochzeit W",
+      "category": "haushalt",
+      "price": 7.19,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51UiNaYvFcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0ec090b25d3c4aa3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:45:49+02:00"
+    },
     {
       "id": 321450,
       "name": "ECCO Herren MX 820 Schwarz 45 | ECCO FLUIDFORM™ Technologie sorgt für eine natürliche Passform, angenehme Dämpfung.",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b8de56c741973374?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:03:49+02:00"
-    },
-    {
-      "id": 44147,
-      "name": "More Zerup, Holunderblüte, 65 ml, für bis zu 8 l Fertiggetränk | Zuckerfreier Sirup mit u.a. echten Fruchtextrakten, vegan, zero Kalorien - made in Germany",
-      "category": "drogerie",
-      "price": 3.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31iuiRcQZcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/040e2679731216c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:03:49+02:00"
-    },
-    {
-      "id": 321195,
-      "name": "Metzler Briefkasten Anthrazit mit Zeitungsfach, Namensschild mit Gravur | Wandbriefkasten modern, personalisiert · Postkasten Anthrazitgrau RAL 7016 · Einwurf D",
-      "category": "haushalt",
-      "price": 89.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/413ckJXS5eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a48e08771acb0e7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:03:14+02:00"
     }
   ]
 }
