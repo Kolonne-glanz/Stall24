@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:18:24.145436+00:00",
+  "updated_at": "2026-12-31T11:20:42.310731+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321418,
+      "name": "Amazon Basics Mikrofaser-Reinigungstücher, Saugfähig, Fusselfrei, Kratzfrei, 30.5cm x 30.5cm, Grau, 24er-Pack, für Autos, Lastwagen, Boote, Streifenfreies Trock",
+      "category": "auto",
+      "price": 6.67,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51RyF2s1uTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc34dffc96ee9ed7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:20:34+02:00"
+    },
+    {
+      "id": 321417,
+      "name": "LEGAMI - 2er-Set Druckkugelschreiber Free Hugs, Harry Potter | 2 Druckkugelschreiber Harry Potter, Hogwarts-Brief, Sprechender Hut, blaue Tinte",
+      "category": "haushalt",
+      "price": 7.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31n5oWvZahL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd7abf348e01a146?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:18:49+02:00"
+    },
     {
       "id": 15393,
       "name": "VAUDE Kinderrucksack Mädchen Puck – Rosa | Komfortabler Wanderrucksack Kinder 10L – Wetterfester Schul- oder Kindergartenrucksack mit Regenhülle & Lupe – viel S",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6fa28b117b5da574?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:42:09+02:00"
-    },
-    {
-      "id": 109170,
-      "name": "Tefal OptiGrill Waffelplatten, passend für OptiGrill+ und Elite Modell, einfach zubereitetete Belgische Waffeln, inklusive Schöpfkelle, spülmaschinengeeignet, s",
-      "category": "haushalt",
-      "price": 62.99,
-      "priceBefore": 105.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Bc6jvU6ML._SL500_.jpg",
-      "url": "https://s.pirat.deals/20734f3c49682389?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:41:24+02:00"
-    },
-    {
-      "id": 321158,
-      "name": "Vlazom Damen Schlafanzug Lang Zweiteiliger Schlafanzug Winter Pyjama Set V-Ausschnitt Langarm Pyjama Set(XXL,Grau)",
-      "category": "mode",
-      "price": 19.79,
-      "priceBefore": 32.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31KxCA-Ly8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d0a3db47780287cd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:41:14+02:00"
     }
   ]
 }
