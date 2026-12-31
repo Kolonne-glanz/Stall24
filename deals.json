@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:01:17.976280+00:00",
+  "updated_at": "2026-12-31T17:02:26.975746+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 180592,
+      "name": "BOSS Herren 3p Co Tank Top, New - White100, XL EU",
+      "category": "mode",
+      "price": 26.75,
+      "priceBefore": 44.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21qxLay+QEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/966d54fcc0e22da1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:02:19+02:00"
+    },
+    {
+      "id": 9763,
+      "name": "Amazon Echo Spot, Schwarz | Smarter Wecker, Mit sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 44.99,
+      "priceBefore": 119.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319mv47JHcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/be6aee06fe7de1ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:01:29+02:00"
+    },
     {
       "id": 322011,
       "name": "Brysalis Mini Schraubenzieher Set, Brillen Reparatur Set, Brillenschrauben | Brillenwerkzeug-Set mit Kiste, Brillenreparaturset mit Schrauben, Brillen Reparatur",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0f0fdc8503c1b2c3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:33:49+02:00"
-    },
-    {
-      "id": 306033,
-      "name": "Jahetuul Nachthemd Damen Langarm Baumwolle Nachthemden für Damen lang | Schlafshirt Spitze Sleepshirt Winter Nachtwäsche Frauen Nachtkleid mit Knopf",
-      "category": "mode",
-      "price": 12.89,
-      "priceBefore": 18.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+VVC-xB4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a09ad32f967c9829?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:33:14+02:00"
-    },
-    {
-      "id": 102,
-      "name": "WMF Touch Küchenschere 21 cm, Haushaltsschere mit Sägeschliff, Schere Küche, Cromargan Edelstahl, Softgriff, schwarz",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 9.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31wd8ia6bRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b3c2d9a363054d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:33:04+02:00"
     }
   ]
 }
