@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:36:41.775137+00:00",
+  "updated_at": "2026-12-31T06:38:23.227712+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 235304,
+      "name": "LÄSSIG 7-teiliges Schulranzen Set Kinder/School Set Boxy Unique olive",
+      "category": "mode",
+      "price": 161.97,
+      "priceBefore": 269.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ycMMFyxjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3d1bfc2a24ac530?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:36:49+02:00"
+    },
     {
       "id": 178858,
       "name": "FAMIVAC R10 Saugroboter mit Wischfunktion 3-in-1, 6000pa & 160mins Laufzeit | 7,6cm schlank, 50dB leise, Gyroskop-Navigation, saug und wischroboter, Alexa & App",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b6682959bc64d548?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:31:39+02:00"
-    },
-    {
-      "id": 198524,
-      "name": "Esgreen Taschenlampe LED Aufladbar 1000000 Lumens Langlebige 12H 2 Stück | Verbessertes Gestaltung - Einzelklick, Schnelle USB C Ladung, Dual Button, weißes & r",
-      "category": "haushalt",
-      "price": 19.97,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51RDYrO9NOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ef85bcf0a6d72f14?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:31:34+02:00"
     }
   ]
 }
