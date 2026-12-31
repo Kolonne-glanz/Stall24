@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:54:23.675301+00:00",
+  "updated_at": "2026-12-31T05:56:31.304552+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 87734,
+      "name": "Zepath Wiederaufladbare AA Lithium Akkus 1.5V 3000mWh, 8 pcs mit Ladegerät | 8 AA Akkus, 3000mWh Kapazität, konstante 1,5V Spannung, wiederaufladbar, inklusive ",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41lfaZtOoOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26f31b9ba10e0543?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:56:19+02:00"
+    },
     {
       "id": 2904,
       "name": "TOM TAILOR Damen TTALEXA Straight Jeans",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ae4a86c68991e417?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:51:14+02:00"
-    },
-    {
-      "id": 50427,
-      "name": "Tristar Handmixer, 5 Geschwindigkeitsstufen, 200 W, Rührbesen & Knethaken | Spülmaschinengeeignete Teile, Auswurftaste, Ergonomischer Griff, 1 m Kabel, MX-4203",
-      "category": "haushalt",
-      "price": 11.17,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41L-cTjOeQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/59526f8d6bd9b860?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:50:29+02:00"
     }
   ]
 }
