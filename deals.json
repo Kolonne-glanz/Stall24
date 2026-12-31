@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T13:30:56.826705+00:00",
+  "updated_at": "2026-12-31T13:32:22.616352+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321622,
+      "name": "LIUPMWE Poloshirt Herren Langarm Getäfelt T Shirts Männer Hemd T-Shirt Slim Fit Golf Sports,Grau,XL",
+      "category": "mode",
+      "price": 25.98,
+      "priceBefore": 27.88,
+      "discount": 7,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Fe-eiyNHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/148b59f695f37719?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:31:19+02:00"
+    },
     {
       "id": 321621,
       "name": "Dr. Böhm SonnenCarotin: Zellschutz-Komplex mit Beta-Carotin für die Haut, bei erhöhter UV-Belastung & Sonnenempfindlichkeit, 60 Dragees",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/83d80372632994df?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:42:04+02:00"
-    },
-    {
-      "id": 261437,
-      "name": "Lovasy Warm Schlafanzug Herren Lang Winter Fleece,Blau,L | Flauschiger Plüsch Pyjama Set Rundhals Langarm Schlafanzüge für Herren Zweiteiliger Loungewear",
-      "category": "mode",
-      "price": 30.99,
-      "priceBefore": 36.99,
-      "discount": 16,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31mYQ2l7Z4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4cb52e298a5c29da?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:40:49+02:00"
     }
   ]
 }
