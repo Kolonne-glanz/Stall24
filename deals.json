@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:44:19.976529+00:00",
+  "updated_at": "2026-12-31T19:46:25.773947+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 862,
+      "name": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO 77238 | Spielzeug ab 10 Jahren für Jungen & Mädchen, Auto Set mit 2 Rennwagen und 2 Fahrer Minifiguren",
+      "category": "spielzeug",
+      "price": 34.99,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41t67TlBieL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc5035627cf91aa2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:45:49+02:00"
+    },
+    {
+      "id": 312659,
+      "name": "NAME IT Nkfrusitta Ls Bow Blouse | Long Sleeved Top",
+      "category": "mode",
+      "price": 23.95,
+      "priceBefore": 39.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51YH1445IcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92e5c724b5ef49f0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:45:14+02:00"
+    },
     {
       "id": 87785,
       "name": "60PCS Magnetische Bausteine Kinderspielzeug Magnetblöcke Sensorik Spielzeug | Magnetbausteine STEM-Kinderspiele,Vorschul und Kindergarten-Spielzeug, Kleinkindsp",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4053a07c2629c624?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:15:54+02:00"
-    },
-    {
-      "id": 262214,
-      "name": "HUGO Faridali-1_B",
-      "category": "mode",
-      "price": 143.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Et1CIOxEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3331d5d52a4cbcb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:15:19+02:00"
-    },
-    {
-      "id": 176329,
-      "name": "LEGO Opferaltar 40811 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Totenkopf, künstliche Blumen & Speisen als Opfergaben Zubehör, Geschenk, 231 Teile",
-      "category": "spielzeug",
-      "price": 8.99,
-      "priceBefore": 14.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51kuRjEWiZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc43d7df1e863d13?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:15:04+02:00"
     }
   ]
 }
