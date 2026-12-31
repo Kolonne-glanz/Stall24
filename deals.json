@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:58:22.316411+00:00",
+  "updated_at": "2026-12-31T02:01:17.259838+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 288266,
+      "name": "townssilk Seidenkissenbezug 80x80cm – 100% Maulbeerseide, 19mm, beidseitig Seide, Oeko-TEX Zertifiziert, Güteklasse 6A, mit Reißverschluss, 1 Stück,Anthrazit",
+      "category": "haushalt",
+      "price": 32.96,
+      "priceBefore": 51.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KjEosX53L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b0ba48ea5802b221?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:00:54+02:00"
+    },
     {
       "id": 291428,
       "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/c9effd9dae25f722?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:05:24+02:00"
-    },
-    {
-      "id": 16274,
-      "name": "Geemoo Solarleuchten für Außen Garten 6 Stück Solar Fackel Gartenfackeln mit Realistischer Flammeneffekt, IP65 Wasserdicht Solarlampe für Halloween Außen, Hinte",
-      "category": "haushalt",
-      "price": 19.98,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51vUA75FWML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e98bbe58110364fe?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:03:14+02:00"
     }
   ]
 }
