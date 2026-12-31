@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:58:37.079934+00:00",
+  "updated_at": "2026-12-31T23:01:05.467906+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322392,
+      "name": "COSMO DARTS Welle Fit Wellengetriebe normalen Spin Clear Blue 8",
+      "category": "spielzeug",
+      "price": 9.1,
+      "priceBefore": 67.87,
+      "discount": 87,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/217UcjdabFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8b2d0bcb06c6c26?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:00:24+02:00"
+    },
     {
       "id": 1728,
       "name": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 3 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Lase",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bca78baae536c429?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:54:54+02:00"
-    },
-    {
-      "id": 322141,
-      "name": "killtec Damen Funktionsjacke mit abzippbarer Kapuze KOW 140 WMN JCKT, 42 | Winterjacke, Teddyfleece in Kapuze und Kragen, verstellbare Ärmelabschlüsse, wasserdi",
-      "category": "sonstiges",
-      "price": 76.07,
-      "priceBefore": 129.95,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Ut8Gj-vZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a1db71de75d47f78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:52:39+02:00"
     }
   ]
 }
