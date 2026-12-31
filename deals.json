@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T00:26:23.898522+00:00",
+  "updated_at": "2026-12-31T00:28:46.893875+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320780,
+      "name": "Sxhlseller Ersatzmikrofon für, Professionelles Mikrofon mit Klarer Rauschunterdrückung, Mikrofonersatz für G733 Lightspeed Wireless Headset",
+      "category": "medien",
+      "price": 7.58,
+      "priceBefore": 9.85,
+      "discount": 23,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31l7GwgziPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c60207118deda01d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:28:24+02:00"
+    },
+    {
+      "id": 320779,
+      "name": "aosu T2 Pro 3K Überwachungskamera Aussen Akku Solar 5MP Dual-Kamera | 360° PTZ + 170° Weitwinkel, 8X Zoom, KI-Erkennung & Auto-Tracking, Vollfarb-Nachtsicht, Pe",
+      "category": "werkzeug",
+      "price": 129.99,
+      "priceBefore": 199.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41K+ap980WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/64622de59c30fce9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:27:24+02:00"
+    },
     {
       "id": 140586,
       "name": "BEDELITE Musselin Bettwäsche 135x200 2tlg Taupe, 80x80 Kissenbezug | bügelfreies 2 Teilig Bettwäsche-Set mit Reißverschluss atmungsaktiv, weicher Bettbezug Set ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/5a7291fe6e4e06e5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:36:49+02:00"
-    },
-    {
-      "id": 320529,
-      "name": "Mishansha Herren Winterschuhe, Winterstiefel warm gefüttert, Goldbraun 39 | Warme Füße, rutschfest, weiches Futter, griffige Sohle, bequemer Halt, für Alltag, S",
-      "category": "mode",
-      "price": 22.99,
-      "priceBefore": 49.99,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41WvHzAxLKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8855433ca00c25b2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:36:14+02:00"
-    },
-    {
-      "id": 44181,
-      "name": "Kenwood Easy Chop CHP61.100WH Zerkleinerer, elektrischer Mini Universalzerkleinerer mit 2 Geschwindigkeitsstufen, 0,5 l Arbeitsbehälter, 500 Watt, Weiß",
-      "category": "haushalt",
-      "price": 20.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41sMvzQPUIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/503ecf26bee55566?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:36:14+02:00"
     }
   ]
 }
