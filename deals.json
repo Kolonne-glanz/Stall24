@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T13:26:29.460918+00:00",
+  "updated_at": "2026-12-31T13:28:47.911850+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 236044,
+      "name": "PANDORA Bicolor Unendlichkeits-Herz-Charm, Sterlingsilber | Durchbrochenes Herz, Rosévergoldetes inneres Herz, Zwei Unendlichkeitssymbole, Gravur \"Family Is Lov",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 39.0,
+      "discount": 28,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/317o8REhsaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bacf2b260b17218?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:27:49+02:00"
+    },
+    {
+      "id": 321618,
+      "name": "8 Stück LED Zuckerstangen, Zuckerstangen Beleuchtet Außen mit Schneemann-Dekoration, Wasserdicht Warmweißen Zuckerstangen Lichterkette für Garten Weihnachtsdeko",
+      "category": "garten",
+      "price": 7.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51+y2UJu9qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/314ef92aaf30eff5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:27:04+02:00"
+    },
     {
       "id": 268417,
       "name": "Lenovo IdeaCentre Tower PC | Intel Core i5 | 8GB RAM | 512GB SSD | 8.2L | Office | Intel Core i5-13420H | 8GB RAM | 512GB SSD | Intel UHD Grafik | Windows 11 | ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/46bf7727bc2e3f78?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:40:34+02:00"
-    },
-    {
-      "id": 261597,
-      "name": "Power Bank 45W, 26800mAh Schnellladen, 30% Größere Kapazität, Schwarz | USB-C 3-in-1 Kabel, Reise-Essential Externer HandyAkkus für iPhone 18/17/16/15 Pro, Sams",
-      "category": "elektronik",
-      "price": 28.99,
-      "priceBefore": 44.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41aDJOsA56L._SL500_.jpg",
-      "url": "https://s.pirat.deals/38230e6cca58a7d1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:39:59+02:00"
-    },
-    {
-      "id": 68945,
-      "name": "Schneider K15 Kugelschreiber, 50 Stück, Schwarz | Schreibfarbe: schwarz, dokumentenecht, Strichstärke M, Metallclip und Metalldrücker, nachfüllbar, Made in Germ",
-      "category": "haushalt",
-      "price": 11.8,
-      "priceBefore": 23.4,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51jMd2sKgCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8af890ccb11d51a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:39:14+02:00"
     }
   ]
 }
