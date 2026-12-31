@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T20:12:38.766254+00:00",
+  "updated_at": "2026-12-31T20:14:23.157358+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313571,
+      "name": "Amazon Basics Runder Geriffelter Keramik-Pflanztopf mit Entwässerungsloch für Innen- und Außenbereich, für Kräuter, Sukkulenten, Blumen, Zimmerpflanzen, 20.3 cm",
+      "category": "haushalt",
+      "price": 14.45,
+      "priceBefore": 28.36,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/312iRZM3yuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1890282c87fdcdc6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:13:34+02:00"
+    },
+    {
+      "id": 314006,
+      "name": "Handcreme für trockene, rissige Hände, Osterkorbfüller, Geschenke für Frauen, Mädchen, Muttertagsgeschenke, Lehrer-Wertschätzungsgeschenke, natürlicher Pflanzen",
+      "category": "drogerie",
+      "price": 2.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41rVhjlJ31L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f2b146d4913f6c3d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:13:34+02:00"
+    },
     {
       "id": 310855,
       "name": "Buff Stirnbänder Merino Wide Erwachsene Cloud Einheitsgröße",
@@ -3506,23 +3540,6 @@
       "updated": "2026-12-31T18:15:09+02:00"
     },
     {
-      "id": 314006,
-      "name": "Handcreme für trockene, rissige Hände, Osterkorbfüller, Geschenke für Frauen, Mädchen, Muttertagsgeschenke, Lehrer-Wertschätzungsgeschenke, natürlicher Pflanzen",
-      "category": "drogerie",
-      "price": 2.99,
-      "priceBefore": 5.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41rVhjlJ31L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2b146d4913f6c3d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:14:24+02:00"
-    },
-    {
       "id": 322024,
       "name": "Reusch Mütze & Schal Set Kinder | 2-8 Jahre | warm & weich | mit Baumwolle | Beanie mit Fleece & Loop-Schal für Jungen & Mädchen, ideal für Frühling, Herbst & m",
       "category": "mode",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8e586c51d6fc451e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:39:04+02:00"
-    },
-    {
-      "id": 13880,
-      "name": "Logitech G502 X PLUS LIGHTSPEED Kabellose RGB-Gaming-Maus | Optische Maus, LIGHTFORCE Hybridschalter, LIGHTSYNC RGB, Hero 25K Sensor, PC/macOS/Windows - Schwarz",
-      "category": "elektronik",
-      "price": 92.33,
-      "priceBefore": 149.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/313vjNMPw3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f2cfc1870d03a34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:38:24+02:00"
     }
   ]
 }
