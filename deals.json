@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T18:32:28.821129+00:00",
+  "updated_at": "2026-12-31T18:34:19.196763+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322113,
+      "name": "Milka Alles Gute Pralinen 110g | Kleeblattförmige Milka Pralinen aus zartschmelzender Milka Alpenmilch Schokolade, gefüllt mit feiner Kakaocrème",
+      "category": "lebensmittel",
+      "price": 2.62,
+      "priceBefore": 3.69,
+      "discount": 29,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41iklcfv08L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea60b6246ed93949?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:33:04+02:00"
+    },
     {
       "id": 322112,
       "name": "Himalaya Dark Spot Clearing Kurkuma schäumendes Gesichtswaschmittel, 150 ml",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4c41370bf5a3114c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:27:04+02:00"
-    },
-    {
-      "id": 321857,
-      "name": "Odizli Festliches Kleid Mädchen Kinder Sommer Vintage Spaghettiträger Blumen Stickerei A-Linie Sommerkleid Tüllkleid Hochzeit Einschulung Mädchenkleider Kinderk",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 32.98,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Lv8-5Tj9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/baf5fe70d58a26eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:25:39+02:00"
     }
   ]
 }
