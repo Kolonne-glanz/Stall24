@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:38:26.230626+00:00",
+  "updated_at": "2026-12-31T05:40:38.583252+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316105,
+      "name": "Real Relax Orthopädisches Hundesofa Wasserdicht mit Waschbarem Bezug | Eierschaum Hundebett mit Rand, Rutschfester Hundekorb für Kleine, Mittelgroße & Große Hun",
+      "category": "sonstiges",
+      "price": 21.99,
+      "priceBefore": 39.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41JU1LiNPoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/55513f317a0ce217?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:39:54+02:00"
+    },
     {
       "id": 320636,
       "name": "Tom Tailor Ohrstecker für Damen, Sterling Silber 925, mit Süßwasserzuchtperle, 15 mm, silber, Geschenkidee, Ohrschmuck, Damenschmuck, 2100555",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/df3ba5167d864f03?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:33:59+02:00"
-    },
-    {
-      "id": 14145,
-      "name": "Bosch Küchenmaschine Serie 4, 1000W, 3,9L Edelstahlschüssel, MUM58710, rot | extra starker Motor, 7 Geschwindigkeitsstufen, Knethaken mit Schlag und Rührbesen, ",
-      "category": "haushalt",
-      "price": 172.0,
-      "priceBefore": 329.0,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41lu7TWv2bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f4a87405249cc94f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:32:29+02:00"
     }
   ]
 }
