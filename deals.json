@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T08:36:26.758429+00:00",
+  "updated_at": "2026-12-31T08:38:27.398805+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321063,
+      "name": "NIONIK Gaming Stuhl Einsteigermodell, Ergonomischer Computerstuhl mit Verstellbarer Höhe und Rückenlehne, Einfacher Gaming Stuhl für Kinder, Teenager, Erwachsen",
+      "category": "haushalt",
+      "price": 50.99,
+      "priceBefore": 79.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41wAeI1RonL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2153f7cd132fd1b6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:38:19+02:00"
+    },
     {
       "id": 321152,
       "name": "Cavva Pullover Herren Warm Rundhals Pullover Regular Fit Arbeitspullover | Winterpullover Zopfmuster, Rundhals Strickpullover, Elegant Vintage Pullover, Geeigne",
@@ -1515,23 +1532,6 @@
       "url": "https://s.pirat.deals/134a407307d0956a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:37:34+02:00"
-    },
-    {
-      "id": 321063,
-      "name": "NIONIK Gaming Stuhl Einsteigermodell, Ergonomischer Computerstuhl mit Verstellbarer Höhe und Rückenlehne, Einfacher Gaming Stuhl für Kinder, Teenager, Erwachsen",
-      "category": "haushalt",
-      "price": 50.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41wAeI1RonL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2153f7cd132fd1b6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:36:59+02:00"
     },
     {
       "id": 321062,
