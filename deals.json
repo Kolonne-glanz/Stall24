@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:32:26.928718+00:00",
+  "updated_at": "2026-12-31T12:34:24.274319+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 70674,
+      "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 44.99,
+      "discount": 67,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e24f337599ae94a3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:33:59+02:00"
+    },
+    {
+      "id": 173,
+      "name": "Amazon Visa",
+      "category": "sonstiges",
+      "price": 0.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31lLQgprhHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c38ec5d1e1c21c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:33:49+02:00"
+    },
     {
       "id": 15262,
       "name": "Oral-B iO Series 6 Plus Edition Elektrische Zahnbürste/Electric Toothbrush, PLUS 3 Aufsteckbürsten, 5 Putzmodi für Zahnpflege, Reiseetui, Designed by Braun, Gre",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c2fb1777d0c7273d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:52:39+02:00"
-    },
-    {
-      "id": 57326,
-      "name": "UGREEN FineTrack S Tracker Kompatibel mit SmartThings (2 Pack) | Smarttag mit 550 Tagen Batterielaufzeit, 7 Tage Verlaufsverfolgung, Bluetooth Tracker für Galax",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41wkE7Nc07L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4566c565a579f741?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:51:09+02:00"
-    },
-    {
-      "id": 74345,
-      "name": "LISEN 15W für Magsafe Autohalterung Handyhalterung Auto mit Ladefunktion, Mag Safe Ladegerät Auto Lüftung Kfz-Handyhalterung mit Ladefunktion,Ladegerät Magnet f",
-      "category": "elektronik",
-      "price": 16.96,
-      "priceBefore": 19.98,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414yePQ-xVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a99e0f5e7563bfee?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:51:09+02:00"
     }
   ]
 }
