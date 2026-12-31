@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T23:10:56.739157+00:00",
+  "updated_at": "2026-12-31T23:12:37.805140+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322400,
+      "name": "GIWONET Hausschuhe Damen Herren Pantoffeln Frauen Pantoletten Bequeme Slippers Unisex Hündchen Kürbis 37-38 EU=38-39",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41vfSVMMRtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d06a049994b2c66?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:11:14+02:00"
+    },
     {
       "id": 7381,
       "name": "JBL Wave Buds – Kabellose In-Ear Ohrhörer mit IP54 und IPX2 Wasserdichtigkeit – Kraftvoller Bass und 32 Stunden Akkulaufzeit – Schwarz",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2ca121f8c1ae3b0f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:00:54+02:00"
-    },
-    {
-      "id": 158393,
-      "name": "Milka MMMAX Triolade Tafelschokolade, 280 g | Zartschmelzende Schokolade mit einer köstlichen Kombination aus Alpenmilch-, weißer und dunkler Schokolade",
-      "category": "lebensmittel",
-      "price": 3.55,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41EQWd0Fe1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/54b46558e74be3f6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:00:04+02:00"
     }
   ]
 }
