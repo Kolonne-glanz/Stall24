@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:30:52.910928+00:00",
+  "updated_at": "2026-12-31T22:32:25.502000+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 166797,
+      "name": "hauck Hochstuhl Sitzauflage für Alpha+, Beta+ & Arketa, Grey | Weich gepolsterte Hochstuhlauflage für 6 bis 24 Monate, passend für Alpha+, Alpha Fold, Beta+ und",
+      "category": "baby",
+      "price": 24.35,
+      "priceBefore": 39.9,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31q2s8uF-cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/227312c950194b44?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:30:55+02:00"
+    },
     {
       "id": 131129,
       "name": "NatureMark Gästetücher – 20er Pack (30x50 cm), 100% Baumwolle, Oeko-TEX Zertifiziert, weich, saugfähig und pflegeleicht – Für Bad, Gäste & Spa - Anthrazit Grau",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/fdbe002ec4d7f10a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:40:34+02:00"
-    },
-    {
-      "id": 160561,
-      "name": "Suright Nachttischlampe Touch Dimmbar, Tischlampe mit Kabel, Plissierter Stoff-Lampenschirm, Holzsockel, Kleine Lampe für Nachttisch Wohnzimmer Schlafzimmer Gäs",
-      "category": "haushalt",
-      "price": 14.46,
-      "priceBefore": 22.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51gw+JWcGGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f112b0dce2d93a0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:39:54+02:00"
     }
   ]
 }
