@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:26:21.551555+00:00",
+  "updated_at": "2026-12-31T22:28:23.120259+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322367,
+      "name": "KIEHL'S Ultimate Strength Hand Salve, Feuchtigkeits-Handcreme, 150 ml | Beruhigende Feuchtigkeits-Handcreme mit Pflanzenölen und Wachsen spendet Feuchtigkeit fü",
+      "category": "drogerie",
+      "price": 18.56,
+      "priceBefore": 28.0,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hQpNd+8nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d9dce32291a462b1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:27:59+02:00"
+    },
+    {
+      "id": 322366,
+      "name": "24er Set Weihnachtsbaumschmuck Holz Weihnachtsanhänger Mit 4 Motiven | Weihnachtsdeko Holz 10x10 cm: Holz Baumschmuck Für Baum & Fenster, Auch Geschenkanhänger ",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 9.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/517sAHIZs1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f0a4c89faddc1f3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:27:14+02:00"
+    },
     {
       "id": 73775,
       "name": "Shark Detect Clean & Empty Akku-Staubsauger, Anti Hair Wrap, Weiß | Starke Saugkraft, DirtDetect-Technologie, selbstleerende 2-l-Basisstation, 60 Min. Laufzeit,",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/1ea411ddeb1d3ce9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:37:34+02:00"
-    },
-    {
-      "id": 306197,
-      "name": "JdY Damen Jdypisa S/S Print Top JRS Noos T-Shirt, Schwarz, L EU",
-      "category": "mode",
-      "price": 10.6,
-      "priceBefore": 16.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21V8KKSZQaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d131376e1e83fe04?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:36:09+02:00"
-    },
-    {
-      "id": 127930,
-      "name": "Rowenta x Karl Lagerfeld Powerline Haartrockner, 2100 Watt, Ionen-Booster | energiesparender Motor, Kaltlufttaste, 6 Geschwindigkeits-/Temperatureinstellungen, ",
-      "category": "drogerie",
-      "price": 18.56,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+iQLfsohL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a91ad8c47f5c2ddb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:36:04+02:00"
     }
   ]
 }
