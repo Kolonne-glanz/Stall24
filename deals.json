@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T23:08:23.804292+00:00",
+  "updated_at": "2026-12-31T23:10:56.739157+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7381,
+      "name": "JBL Wave Buds – Kabellose In-Ear Ohrhörer mit IP54 und IPX2 Wasserdichtigkeit – Kraftvoller Bass und 32 Stunden Akkulaufzeit – Schwarz",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/312WzWap4vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0eb06f3a9cfba858?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:09:59+02:00"
+    },
+    {
+      "id": 149466,
+      "name": "LIEBESKIND Berlin Armband",
+      "category": "mode",
+      "price": 32.99,
+      "priceBefore": 59.9,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31pGv9k4bkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/edc92d0495d49e62?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:09:09+02:00"
+    },
     {
       "id": 262831,
       "name": "ZITY Hemdjacke Jungen Verdicken Hoodie Karierts Jacke Fleecejacke, ge/L | Jungen Sweatjacke Warm Outdoor Fleecejacke Winter Jacken für Junge mit Brusttasche Kin",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/54b46558e74be3f6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:00:04+02:00"
-    },
-    {
-      "id": 266100,
-      "name": "Severin Kaffeemaschine, mit Glaskanne, für bis zu 10 Tassen | Aromatischer, schneller und leise gebrühter Kaffee mit dem Kaffeebereiter, Filterkaffeemaschine, T",
-      "category": "haushalt",
-      "price": 40.98,
-      "priceBefore": 69.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41hXwPMmMqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f1821df66685ef81?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:59:24+02:00"
-    },
-    {
-      "id": 309400,
-      "name": "SanDisk microSD Express Speicherkarte 256 GB Funktioniert mit Nintendo Switch™ 2 (5,3K, 4K UHD & RAW-Bildaufnahmen, Lesen bis zu 880 MB/s & Schreiben bis zu 650",
-      "category": "elektronik",
-      "price": 50.99,
-      "priceBefore": 90.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VfIuV4GyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5189ad1d9db1934d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:59:19+02:00"
     }
   ]
 }
