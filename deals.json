@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T09:26:25.134756+00:00",
+  "updated_at": "2026-12-31T09:28:24.181810+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 1092,
+      "name": "LISEN 3 in 1 Apple Ladestation【25W & Qi2.2 Schnellladen】Magsafe Ladestation | Faltbares Design, Gute Kühlleistung, Laden Mehrerer Geräte, für iPhone 18 Pro Max/",
+      "category": "elektronik",
+      "price": 25.65,
+      "priceBefore": 39.99,
+      "discount": 36,
+      "coupon": "LTA2T1FE",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41fTLLieXZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5a4cd19213a0eeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:27:14+02:00"
+    },
+    {
+      "id": 205200,
+      "name": "femometer Fieberthermometer für Babys, Kinder und Erwachsene, kontaktloses Stirnthermometer Infrarot Thermometer mit sofortiger genauer Ablesung, Fieberalarm (w",
+      "category": "elektronik",
+      "price": 16.98,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/316BmRfMfkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9eadbeb6536e5a21?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:27:14+02:00"
+    },
     {
       "id": 317204,
       "name": "Schuhtrockner Elektrisch, 250W Schnelltrocknung, Stiefeltrockner mit LED, für Sportschuhe und Stiefel, Weiß",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b2ef9bbff0cb378a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T07:23:20+02:00"
-    },
-    {
-      "id": 228906,
-      "name": "Skechers Damen Go Walk Flex Grand Entry Slip-InTurnschuhe, Rose Textile/Trim, 37 EU",
-      "category": "mode",
-      "price": 71.17,
-      "priceBefore": 84.95,
-      "discount": 16,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41jwAI2chNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b24d7a637fec2103?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T07:21:19+02:00"
-    },
-    {
-      "id": 320980,
-      "name": "BOSS LSShirtRN 3P Classic 10243514",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 59.95,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21+mIeNoMUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86354a236eab50c8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T07:19:34+02:00"
     }
   ]
 }
