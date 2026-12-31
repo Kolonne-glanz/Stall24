@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T13:20:39.921862+00:00",
+  "updated_at": "2026-12-31T13:22:26.528216+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321610,
+      "name": "JAKO Unisex Allwetterjacke Team 2.0, royal, 4XL",
+      "category": "sonstiges",
+      "price": 27.9,
+      "priceBefore": 44.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41snXeiGdJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b46430dd57ffbc5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:21:24+02:00"
+    },
+    {
+      "id": 266048,
+      "name": "25Pcs Stoffbeutel mit Kordelzug,10x15cm Säckchen - Schön Dass Du Da Bist | 10x15cm Stoffsäckchen zum Bemalen，DIY Baumwoll Geschenkbeutel Stoff mit Zugband für G",
+      "category": "drogerie",
+      "price": 3.99,
+      "priceBefore": 4.99,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/414UGlvYw8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab4d469f883838d6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:21:14+02:00"
+    },
     {
       "id": 321414,
       "name": "TOM TAILOR Beca Damen Umhängetasche Crossbody Bag Mittelgroß Blau",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/945cc69db0b41368?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:36:04+02:00"
-    },
-    {
-      "id": 300437,
-      "name": "Set Partygeschirr Kindergeburtstag Geschirrset 12 Personen (Grüne Tiere) | Pappteller Servietten Becher Strohhalme Geburtstagsdeko Mädchen Junge Geburtstagstell",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/5141ww55FUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87348c74eec6fc6e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:36:04+02:00"
-    },
-    {
-      "id": 129312,
-      "name": "Corsair Void v2 Wireless Gaming-Headset – Kohlenstoff | Bluetooth, Dolby Atmos, 70 Stunden Akkulaufzeit, Duale Wireless, Schnelles Aufladen – PC, PS5, PS4, Swit",
-      "category": "elektronik",
-      "price": 78.99,
-      "priceBefore": 119.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Mmq8JG6HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7ba6ca07e44be251?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:35:24+02:00"
     }
   ]
 }
