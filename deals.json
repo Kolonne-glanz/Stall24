@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:10:38.892907+00:00",
+  "updated_at": "2026-12-31T06:12:28.659206+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320975,
+      "name": "Reolink 4K 3G/4G LTE Solar Überwachungskamera mit SIM Karte, KI-Erkennung | Auto-Tracking & Auto-Zoom, Dual-Lens, 8MP PTZ Akku Kamera Outdoor mit 30m Farbnachts",
+      "category": "werkzeug",
+      "price": 319.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ymbfFvP5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4e5a8294bed547e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:11:34+02:00"
+    },
     {
       "id": 291695,
       "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41AmNkyZtzL._SL500_.jpg",
       "url": "https://s.pirat.deals/b0983e7988b78f97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:10:44+02:00"
-    },
-    {
-      "id": 319207,
-      "name": "JACK & JONES Jacdna Beanie Noos",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 12.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31X1ZIWuxuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70ccd9d92bf0cb16?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:10:44+02:00"
     }
