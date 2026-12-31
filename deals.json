@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:14:23.190021+00:00",
+  "updated_at": "2026-12-31T19:16:23.407142+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 289410,
+      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
+      "category": "drogerie",
+      "price": 20.99,
+      "priceBefore": 54.0,
+      "discount": 61,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:15:14+02:00"
+    },
+    {
+      "id": 306235,
+      "name": "Kabelbinder Schwarz 300mm x 4,8mm, 100 Stück, UV-beständig, Starkes Nylon | Starkes Nylon, Zugkraft 18 kg, Selbsthemmend, Je 100 Stück pro Farbe, Für Kabelmanag",
+      "category": "werkzeug",
+      "price": 3.99,
+      "priceBefore": 6.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CbdGP+xCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/585aa684374d697a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:14:29+02:00"
+    },
     {
       "id": 204382,
       "name": "JDY Damen JDYivy Life S/S Dress Jrs Noos L ssiges Kleid, Schwarz, M EU | Normal geschnitten fit, Kurzarm, Casual, Bei max. 40 grad waschen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:03:49+02:00"
-    },
-    {
-      "id": 317999,
-      "name": "Profi Föhn 2000W Haartrockner Ionen – Leise & Kraftvoll, 3 Temperaturstufen mit Kaltluft & Überhitzungsschutz, Klappbarer Reiseföhn mit Diffusor & Stylingdüse f",
-      "category": "drogerie",
-      "price": 31.99,
-      "priceBefore": 89.99,
-      "discount": 64,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41YFxRv8YML._SL500_.jpg",
-      "url": "https://s.pirat.deals/8e2f2173216c4079?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:02:19+02:00"
-    },
-    {
-      "id": 321914,
-      "name": "NAME IT Nmfrose Wide Jeans 8809-Md Tb",
-      "category": "mode",
-      "price": 10.51,
-      "priceBefore": 19.99,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ruFSItM2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cdd8a66d7a297254?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:01:39+02:00"
     }
   ]
 }
