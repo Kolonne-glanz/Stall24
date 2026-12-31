@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:22:20.459918+00:00",
+  "updated_at": "2026-12-31T21:24:24.258218+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 219314,
+      "name": "NUK Perfect Match Babyflaschenset | Ab 0 Monate | Passt sich dem Baby an | 3 Anti-Colic-Babyflaschen und Space-Schnuller | Disneys Winnie Puuh | 4 Stück",
+      "category": "baby",
+      "price": 26.29,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Y9MWG9h4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55c681f0c41923d7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:24:04+02:00"
+    },
+    {
+      "id": 317210,
+      "name": "Smartwatch Herren Militär GPS, 1,43\"AMOLED Fitnessuhr Sportuhr mit 170+ Sportmodi Kompass, 24/7 Herzfrequenz/Schlafmonitor/Schrittzähler, 5ATM Wasserdicht, 2027",
+      "category": "elektronik",
+      "price": 59.99,
+      "priceBefore": 159.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Ee5VHeZhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f485853d6e3c2fc7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:23:29+02:00"
+    },
     {
       "id": 151960,
       "name": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz | Elektrorasierer mit 4+1 Präzisionskopf, Trimmer mit 60 Min. Akku, Wasserdicht, Inkl. Reiseetu",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/92606da0100e725a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:48:04+02:00"
-    },
-    {
-      "id": 264473,
-      "name": "Mixer, Smoothie Maker, 500W Mini Standmixer mit 2x570ml Tritan BPA Freier Flasche, Tragbarer Edelstahl Blender, Geräuscharm, Leicht zu Reinigen 4-Klingen-System",
-      "category": "haushalt",
-      "price": 25.99,
-      "priceBefore": 39.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41A2FSiAzqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96d9789483e9d84f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:47:24+02:00"
-    },
-    {
-      "id": 66323,
-      "name": "Beurer MP 64 Maniküre/Pediküreset, elektrisches Nagelpflegeset mit Akku | 10 Aufsätze zur Nagelpflege für schöne Hände und Füße, mit LED Licht, Einheitsgröße, W",
-      "category": "drogerie",
-      "price": 52.0,
-      "priceBefore": 113.49,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41PAxzRqpPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09ed465cf183ecf3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:45:59+02:00"
     }
   ]
 }
