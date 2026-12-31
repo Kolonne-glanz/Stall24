@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:32:23.226562+00:00",
+  "updated_at": "2026-12-31T21:34:22.959782+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322318,
+      "name": "JACK & JONES Herren Strickpullover Rundhals Basic Langarm Sweater Baumwolle Shirt JJEHILL, Grau (Caviar), L",
+      "category": "mode",
+      "price": 15.03,
+      "priceBefore": 34.99,
+      "discount": 57,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ULhCV7jLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f7b443d9fe99ce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:33:14+02:00"
+    },
     {
       "id": 322317,
       "name": "1 x 30 Stk. Dentek Comfort Clean Zahnseide Sticks, speziell für Backenzähne - Zahnreinigung der hinteren Zahnzwischenräume - Minzgeschmack - Fluorid - Zahnstoch",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/09791bbed1a953fa?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:51:14+02:00"
-    },
-    {
-      "id": 188635,
-      "name": "Clinique High Impact™ Waterproof Mascara | Wasserfeste Wimperntusche für mehr Volumen und Länge | wischfest + sicher für empfindliche Augen, 8 ml",
-      "category": "drogerie",
-      "price": 17.48,
-      "priceBefore": 33.0,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31zyacEnoUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e97e79385983feb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:51:09+02:00"
     }
   ]
 }
