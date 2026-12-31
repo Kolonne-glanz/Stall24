@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T19:18:26.232776+00:00",
+  "updated_at": "2026-12-31T19:20:39.965247+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 4575,
+      "name": "VERO MODA Female Jacke Bomber LLaurel Wreath | Coat",
+      "category": "mode",
+      "price": 22.7,
+      "priceBefore": 39.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21vsaYTCjOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/356814bf7d6d6fbf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:18:54+02:00"
+    },
     {
       "id": 322171,
       "name": "Playshoes Fleece Bademantel Kinder Morgenmantel Surf-Bus 110/116",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/abea97f459f5ed75?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:08:19+02:00"
-    },
-    {
-      "id": 142893,
-      "name": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
-      "category": "mode",
-      "price": 16.98,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414uXIUeK0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/df8ebdc1375d70fb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:06:59+02:00"
     }
   ]
 }
