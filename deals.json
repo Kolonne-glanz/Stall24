@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:02:25.574790+00:00",
+  "updated_at": "2026-12-31T21:04:22.829616+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285282,
+      "name": "Big Bobby Car Classic Little Rocker - Rutschauto im dunklen Rock n‘ Roll-Design mit Breiten, extra leisen Fulda Rädern, mechanischer Hupe, bis 50 kg, für Kinder",
+      "category": "spielzeug",
+      "price": 46.99,
+      "priceBefore": 69.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Ppkxc6apL._SL500_.jpg",
+      "url": "https://s.pirat.deals/12c57f6110d199d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:03:54+02:00"
+    },
     {
       "id": 72718,
       "name": "adidas Damen Workout Essentials 2In1 Shorts, Black, M",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/bc509ca67b777afc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:32:19+02:00"
-    },
-    {
-      "id": 149571,
-      "name": "SMALLRIG RM120 RGB LED Videolicht, 5000mAh, OLED-Bildschirm, 2500K-8500K | 1500Lux@0.3m, Fotolicht, Ganzmetallkamera-Dauerlicht mit 12 Lichteffekte, Cold Shoe M",
-      "category": "elektronik",
-      "price": 56.29,
-      "priceBefore": 67.9,
-      "discount": 17,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41yxDTYtCPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9652b022bd64fc36?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:31:14+02:00"
     }
   ]
 }
