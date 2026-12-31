@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T15:56:26.199255+00:00",
+  "updated_at": "2026-12-31T15:58:24.207899+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 183892,
+      "name": "Bastelset Mädchen 6 7 8 9 10 Jahre, Einhorn Steine Bemalen Set Einhörner Spielzeug ab 5 6 7 Jahre Ostern Geschenke für Mädchen 5 6 7 8 9 10 Jahre Basteln Kinder",
+      "category": "haushalt",
+      "price": 10.97,
+      "priceBefore": 17.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/61PJeow7jKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bb9327f36ca85dd6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:57:54+02:00"
+    },
+    {
+      "id": 294599,
+      "name": "Heizlüfter Energiesparend, 2000W, PTC Keramik Heizung,LED-Anzeige,70° Oszillation,12-Stunden-Timer,Extrem Leiser,Eco-Modus",
+      "category": "werkzeug",
+      "price": 39.98,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41E4LzXY0CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24964581bbb560d7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:57:49+02:00"
+    },
     {
       "id": 231797,
       "name": "Anker 621 magnetische ultraschlanke Powerbank (MagGo), 5000mAh | Mit USB-C Kabel, nur kompatibel mit iPhone 18/17/16/15/14/13 Serie, AirPods und mehr",
@@ -4016,23 +4050,6 @@
       "updated": "2026-12-31T14:52:09+02:00"
     },
     {
-      "id": 183892,
-      "name": "Bastelset Mädchen 6 7 8 9 10 Jahre, Einhorn Steine Bemalen Set Einhörner Spielzeug ab 5 6 7 Jahre Ostern Geschenke für Mädchen 5 6 7 8 9 10 Jahre Basteln Kinder",
-      "category": "haushalt",
-      "price": 10.97,
-      "priceBefore": 17.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61PJeow7jKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb9327f36ca85dd6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:51:59+02:00"
-    },
-    {
       "id": 138111,
       "name": "PHILIPS LED Classic GU10 Lampe, 6er Pack | Warmweißes LED Licht, Reflektor Spot, 355 lm, 50 W, Energiesparende LED Beleuchtung mit langer Nutzlebensdauer, Nicht",
       "category": "haushalt",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/704629356445dd7f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T14:49:24+02:00"
-    },
-    {
-      "id": 321651,
-      "name": "Rab Herren Downjacke - Leichter wasserdichter Mantel mit Kapuze für Wandern und Trekking, Eiche, S",
-      "category": "mode",
-      "price": 100.8,
-      "priceBefore": 220.0,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318atPxIDyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a34326375bd8f1c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:49:09+02:00"
     }
   ]
 }
