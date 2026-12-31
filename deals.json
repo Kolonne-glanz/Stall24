@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:26:27.855730+00:00",
+  "updated_at": "2026-12-31T11:28:37.431116+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321427,
+      "name": "CMP - Latzhosen für Kinder, Schwarz, 116",
+      "category": "sonstiges",
+      "price": 30.49,
+      "priceBefore": 49.95,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31fCpHy8edL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fab79485f42f7df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:27:54+02:00"
+    },
+    {
+      "id": 11574,
+      "name": "Ice-Watch - ICE smart junior 3.0 Find My Blue - Blaue geolokalisierbare verbundene Uhr für Jungen mit Silikonarmband - 024547 (1.75 Zoll)",
+      "category": "mode",
+      "price": 53.06,
+      "priceBefore": 99.0,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41md9XXcdcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7058174d5465a98a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:27:04+02:00"
+    },
     {
       "id": 273580,
       "name": "adidas Unisex Kinder Hoops Mid Classic Shoes, FTWR White/Core Black/Orbit Grey, 38 2/3 EU",
@@ -4186,23 +4220,6 @@
       "updated": "2026-12-31T09:48:49+02:00"
     },
     {
-      "id": 11574,
-      "name": "Ice-Watch - ICE smart junior 3.0 Find My Blue - Blaue geolokalisierbare verbundene Uhr für Jungen mit Silikonarmband - 024547 (1.75 Zoll)",
-      "category": "mode",
-      "price": 53.06,
-      "priceBefore": 99.0,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41md9XXcdcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7058174d5465a98a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:48:09+02:00"
-    },
-    {
       "id": 286168,
       "name": "Amazon Echo Dot (5. Gen.), Anthrazit | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit Alexa+ Early Access",
       "category": "elektronik",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/139a533b645b77db?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:45:49+02:00"
-    },
-    {
-      "id": 287137,
-      "name": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan",
-      "category": "drogerie",
-      "price": 23.99,
-      "priceBefore": 51.75,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41EqGijyX+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4d370d562c6b03bd?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:45:09+02:00"
     }
   ]
 }
