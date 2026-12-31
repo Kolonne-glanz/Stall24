@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:34:25.777715+00:00",
+  "updated_at": "2026-12-31T01:36:24.393223+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306732,
+      "name": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste",
+      "category": "drogerie",
+      "price": 159.99,
+      "priceBefore": 499.99,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4178oU5aStL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a0080bffddb3668?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:35:04+02:00"
+    },
     {
       "id": 212317,
       "name": "ICE-WATCH – Ice smart 2.0 – Runde Roségold-Smartwatch für Damen mit Metallarmband – 023394 (1,20 Zoll)",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/7f010bbbc9954a8e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:57:09+02:00"
-    },
-    {
-      "id": 242215,
-      "name": "Sagrotan Samt-Schaum Schaumseife Kirschblüte & Rose 6 x 250 ml",
-      "category": "drogerie",
-      "price": 2.8,
-      "priceBefore": 2.95,
-      "discount": 5,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41GBkvzz78L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2059107b4d55ad49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:56:19+02:00"
     }
   ]
 }
