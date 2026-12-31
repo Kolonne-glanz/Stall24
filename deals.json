@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:02:26.975746+00:00",
+  "updated_at": "2026-12-31T17:04:43.439687+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312726,
+      "name": "Billabong Podium - Truckerkappe - Männer - One Size - Schwarz",
+      "category": "sonstiges",
+      "price": 14.99,
+      "priceBefore": 25.95,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ZW8U11OPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5d1e8f395f86b98?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:03:59+02:00"
+    },
+    {
+      "id": 312731,
+      "name": "Dnenellr Heizdecke XXL 200 x 180 cm, 6 Heizstufen, Abschaltautomatik | Elektrische Wärmedecke für Bett und Sofa, 1–10-Stunden-Timer, Überhitzungsschutz, Waschba",
+      "category": "drogerie",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YqqXgFQRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58ab35ffb90bb57c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:03:59+02:00"
+    },
     {
       "id": 180592,
       "name": "BOSS Herren 3p Co Tank Top, New - White100, XL EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c4a556b103a59572?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:35:29+02:00"
-    },
-    {
-      "id": 273085,
-      "name": "Under Armour Herren Foundation Update T-Shirt Weiß L",
-      "category": "sonstiges",
-      "price": 13.97,
-      "priceBefore": 26.0,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21FZtvYAxaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f25fdae2983861c7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:35:24+02:00"
-    },
-    {
-      "id": 188126,
-      "name": "Durable Klarsichthüllen A4, Prospekthüllen, 100 Stück, glasklar, 267219 | Dokumentenechte Folien aus Polypropylen, 0,05 mm, oben offen, mit verstärkter Lochung ",
-      "category": "haushalt",
-      "price": 4.58,
-      "priceBefore": 8.19,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31XUaf9Q50L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0f0fdc8503c1b2c3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:33:49+02:00"
     }
   ]
 }
