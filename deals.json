@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T02:06:27.042640+00:00",
+  "updated_at": "2026-12-31T02:08:23.723468+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320842,
+      "name": "HUAWEI Watch FIT 5 Smartwatch, GPS, Sportuhr mit Schlaftracker, Lila | 1,82″ Display, NFC-Zahlung, Sturzerkennung, Gesundheitsmanagement, Bis zu 10 Tage Akku, f",
+      "category": "elektronik",
+      "price": 159.0,
+      "priceBefore": 199.0,
+      "discount": 20,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31cyLzxF9oL._SL500_.jpg",
+      "url": "https://s.pirat.deals/eb7c29a8b2a26089?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:07:54+02:00"
+    },
     {
       "id": 288266,
       "name": "townssilk Seidenkissenbezug 80x80cm – 100% Maulbeerseide, 19mm, beidseitig Seide, Oeko-TEX Zertifiziert, Güteklasse 6A, mit Reißverschluss, 1 Stück,Anthrazit",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/12cf0ba4aa776c70?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:06:54+02:00"
-    },
-    {
-      "id": 271877,
-      "name": "bagsmart Puffer Handtasche Damen Klein Schultertasche mit Kleine Tasche | Leichte Umhängetasche mit Mehreren Tasche Verstellbare Schultergurte, Shoulder Bag Mit",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 26.99,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31KLdcsaYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9effd9dae25f722?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:05:24+02:00"
     }
   ]
 }
