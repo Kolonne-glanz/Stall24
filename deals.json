@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T00:10:38.821897+00:00",
+  "updated_at": "2026-12-31T00:12:26.050274+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320766,
+      "name": "Weihnachtsbaum künstlich 120 cm, Nordmanntanne mit Spritzguss | Premium Tannenbaum – Nordmanntanne mit naturgetreuen PE-Spitzen, dichten Zweigen, Holzständer un",
+      "category": "haushalt",
+      "price": 52.25,
+      "priceBefore": 55.0,
+      "discount": 5,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51vE5XtSvqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c99978bdf0086af1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:11:34+02:00"
+    },
+    {
+      "id": 299688,
+      "name": "SupeDesk Laptop Ständer faltbar,3-in-1 höhen- und winkelverstellbarer Laptopständer Aluminiumlegierung,belüfteter ergonomischer Laptop Stand für 4-16” Laptop/Ta",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ZcGcoP15L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ecd94930b6ba0159?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:10:54+02:00"
+    },
     {
       "id": 247945,
       "name": "BERING Herrenuhr mit Quarzwerk, Blau & Silber, Saphirglas, 40 mm | Silbernes Edelstahlgehäuse | Blaues Milanaise-Armband | Blaues Sunray-Zifferblatt | 3 ATM | 1",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/749542bf337d0e0f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:33:04+02:00"
-    },
-    {
-      "id": 284937,
-      "name": "Proraso Shaving Foam Protective",
-      "category": "drogerie",
-      "price": 4.1,
-      "priceBefore": 6.9,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/319PYcPN8VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28e86210ccf80f61?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:32:59+02:00"
-    },
-    {
-      "id": 320515,
-      "name": "Cecotec Wasserkocher, 1 L Kapazität, Thermosense 500 Schwan, 1200 W, Schnelles Erhitzen, Anti-Kalk-Filter, Frei von BPA und anderen Toxinen, Basis mit 360º Dreh",
-      "category": "haushalt",
-      "price": 32.0,
-      "priceBefore": 54.32,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31lhDvhDVgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d46b2b402d550725?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:32:29+02:00"
     }
   ]
 }
