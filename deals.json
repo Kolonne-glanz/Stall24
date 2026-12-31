@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T11:30:59.466102+00:00",
+  "updated_at": "2026-12-31T11:32:22.924418+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 284024,
+      "name": "Hugo Man Deo Stick 75ml | Aromatischer Deodorant-Stick für Herren mit belebenden Noten von grünem Apfel und Fichtenbalsam",
+      "category": "drogerie",
+      "price": 14.16,
+      "priceBefore": 32.0,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31jfBRubG-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7b7d1d58ae5d1bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:32:19+02:00"
+    },
     {
       "id": 210821,
       "name": "Desigual JERS_Eyes Damen-Sweatshirt, Schwarz, 38",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a6530b83cf9afd0a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:53:29+02:00"
-    },
-    {
-      "id": 321176,
-      "name": "Haarschneider Herren,Barttrimmer,Wiederaufladbar Haarschneidemaschine Profi",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41neXZxHVkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5603bc8f4303c1a6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:52:44+02:00"
     }
   ]
 }
