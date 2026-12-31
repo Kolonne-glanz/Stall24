@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:46:31.440760+00:00",
+  "updated_at": "2026-12-31T04:48:27.535009+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320598,
+      "name": "adidas Herren Entrada 26 Sweat Teamwear Pants, Team Light Grey/White, XL",
+      "category": "sonstiges",
+      "price": 30.49,
+      "priceBefore": 45.0,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21bB4OV9+SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4326f12847707fe5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:48:04+02:00"
+    },
     {
       "id": 320912,
       "name": "MERACH 4-in-1 Heimtrainer Klappbar, Hometrainer Fahrrad mit LCD Monitor und Handpulsmessung, Magnetisches Ergometer Fitnessbikes mit Bequemem Sitzkissen, 16-Stu",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3b57952bb9ee9a1a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:07:39+02:00"
-    },
-    {
-      "id": 299857,
-      "name": "Proscenic P20 Akku Staubsauger mit Wischfunktion, 70KPa 70Min 680W | Staubsauger Kabellos mit Wandladestation, Selbststehend, Anti-Tangle, Akkustaubsauger für T",
-      "category": "haushalt",
-      "price": 149.97,
-      "priceBefore": 239.0,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412cnAtkYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ffa8688a72691a1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:06:14+02:00"
     }
   ]
 }
