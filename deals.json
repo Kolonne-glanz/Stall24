@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:02:42.687791+00:00",
+  "updated_at": "2026-12-31T22:04:20.701247+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 273082,
+      "name": "Terra Canis Wild mit Kartoffeln, Apfel und Preiselbeeren, 12er Pack (12 x 400 g)",
+      "category": "sonstiges",
+      "price": 10.02,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41xvmf7uUUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ff62f13e0c53fd2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:03:49+02:00"
+    },
+    {
+      "id": 217111,
+      "name": "LISEN 128W Zigarettenanzünder USB C Auto Ladegerät Adapter | 2 Einziehbare USB-C-Kabel für Fahrer & Beifahrer 45W 12v USB Adapter Auto für iPhone 17 Pro Max Air",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41wu7KMtJQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/15c5659ca740a1be?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:03:49+02:00"
+    },
     {
       "id": 313073,
       "name": "BOLASEN Nagelkleber Extra Stark für Tips & künstliche Nägel, Schnelltrocknender Nail Glue mit Pinsel, für Nagelreparatur, Strass & Nail Art, langlebiger Halt, 6",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/687240f69467e05b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:17:19+02:00"
-    },
-    {
-      "id": 180401,
-      "name": "Thermaltake Germanium Pro 1000W ATX 3.1 PCIe 5.1 PC Netzteil | RGB | Gen 5.1 12V-2x6 Stecker | ultraleise Smart-Zero-Funktion | 80Plus Gold | Vollmodular | 5 Ja",
-      "category": "elektronik",
-      "price": 81.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bsTDOFokL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c704c2d6728f4c39?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:15:49+02:00"
-    },
-    {
-      "id": 315835,
-      "name": "Dekuri 42mm Breites Ionen Glätteisen für Lange und Dicke Haare | Wasserbasierte Keramik, 10 Mio Ionen gegen Frizz, Kein Ziepen, LCD 120-230°C, Schnelles Styling",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 129.99,
-      "discount": 77,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41dicycYQwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80bb8adecfd32728?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:14:29+02:00"
     }
   ]
 }
