@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T05:52:25.647298+00:00",
+  "updated_at": "2026-12-31T05:54:23.675301+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 2904,
+      "name": "TOM TAILOR Damen TTALEXA Straight Jeans",
+      "category": "mode",
+      "price": 28.17,
+      "priceBefore": 49.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31i+wf30p-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc6a90025925e999?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:53:19+02:00"
+    },
+    {
+      "id": 291841,
+      "name": "Gritin Nachtlicht, Ideal Geschenke für Weihnachten Dimmbar Nachttischlampe | Aufladbar 4000mAH, Augenpflegend 3 Lichtfarbe, Memory-Funktion, Lange Laufzeit, Dek",
+      "category": "haushalt",
+      "price": 5.99,
+      "priceBefore": 19.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31qB-p42QhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52b5a516c8b07d2f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:52:39+02:00"
+    },
     {
       "id": 126462,
       "name": "Yeewhale COB LED Strip 15m,DC 24V 3000k Warmweiß flexible Dimmbar LED band,COB LED Streifen mit APP Steuerung&Fernbedienung,anwendbar auf Schlafzimmer, Raum,DIY",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/59526f8d6bd9b860?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:50:29+02:00"
-    },
-    {
-      "id": 467,
-      "name": "BABOR Hydra Plus Ampullen (7 x 2 ml) | Vegane Gesichtspflege mit Hyaluronsäure, Sacchariden & ProVitamin B5 – für einen multidimensionalen Feuchtigkeits-Boost",
-      "category": "drogerie",
-      "price": 14.99,
-      "priceBefore": 24.9,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/91-GDSfbJeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fe33b2ef4b7f7507?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:49:44+02:00"
-    },
-    {
-      "id": 201507,
-      "name": "Klarstein SleekAir Dunstabzugshaube - 60 cm Kopffreihaube, 717 m³/h Luftdurchsatz, A++ Energieeffizienz, Touch-Bedienfeld, LED-Beleuchtung 2700-6500 K, Abluft &",
-      "category": "haushalt",
-      "price": 174.04,
-      "priceBefore": 299.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31SPXvqOzbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2855cd168071ee93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:48:14+02:00"
     }
   ]
 }
