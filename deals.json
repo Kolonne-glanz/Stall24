@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:12:24.560008+00:00",
+  "updated_at": "2026-12-31T21:14:20.494209+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 33537,
+      "name": "ANDE W23003-3101 Damenjacke Weiß/Schwarz",
+      "category": "sonstiges",
+      "price": 36.32,
+      "priceBefore": 136.95,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31YCpH+lW7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c52481afc01cd9c2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:13:29+02:00"
+    },
+    {
+      "id": 322302,
+      "name": "Hela Gewürz Ketchup Curry leicht scharf (1 x 300 ml) (Die Verpackung kann variieren) (Packung mit 2)",
+      "category": "lebensmittel",
+      "price": 4.58,
+      "priceBefore": 12.86,
+      "discount": 64,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51DGxoeH7EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6776b8a9f24595e4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:12:24+02:00"
+    },
     {
       "id": 109029,
       "name": "adidas Damen Galaxy 8 Running Shoes, Carbon/Platin met./Wonder Quartz, 40 EU",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/abbade289ee8085a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:41:19+02:00"
-    },
-    {
-      "id": 153742,
-      "name": "Die drei ??? Digitaler Tresor von KOSMOS, Schütze deine Geheimnisse mit einem Code und Sprachalarm, Detektiv Spielzeug Set für Kinder ab 8 Jahre, Mini Safe",
-      "category": "spielzeug",
-      "price": 17.99,
-      "priceBefore": 29.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51eNjyqYBfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c95f6a28fda9f6f8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:41:19+02:00"
-    },
-    {
-      "id": 322050,
-      "name": "Floobei Damen Sweatshirt mit Handschuh Valentinstag Lustige Pullover | Rundhals Langarm Pullover mit Herz-Print und Spruch Valentins Freizeit Sweatshirt für Dam",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "coupon": "K3E7EPFV",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41gBZfdF0HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e037eae8e5d5e9d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:41:04+02:00"
     }
   ]
 }
