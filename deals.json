@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:01:02.733644+00:00",
+  "updated_at": "2026-12-31T04:02:35.390610+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 280740,
+      "name": "Amazon Basics Servierwagen mit Rollen, 3 Ebenen, Metall, Anthrazit",
+      "category": "haushalt",
+      "price": 21.95,
+      "priceBefore": 29.69,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41hcAKqaaLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e78c61d81cb9c2a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:01:14+02:00"
+    },
     {
       "id": 320901,
       "name": "Odizli Festliches Kleid Mädchen Kinder Sommer Vintage Spaghettiträger Blumen Stickerei A-Linie Sommerkleid Tüllkleid Hochzeit Einschulung Mädchenkleider Kinderk",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/653da56ae0d00371?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:57:59+02:00"
-    },
-    {
-      "id": 164497,
-      "name": "KS Tools 150.4495 Mobile Werkstatt-Handlampe | knickbar | 3 Watt COB LED | Mobile Werkstatt-Handlampe, klappbar, COB LED, 3 Watt, starke Beleuchtung",
-      "category": "haushalt",
-      "price": 12.59,
-      "priceBefore": 18.92,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317JZZkIAGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c80aeae80306ec7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:56:59+02:00"
     }
   ]
 }
