@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T06:18:24.921917+00:00",
+  "updated_at": "2026-12-31T06:20:41.447321+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320980,
+      "name": "BOSS LSShirtRN 3P Classic 10243514",
+      "category": "mode",
+      "price": 36.0,
+      "priceBefore": 59.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21+mIeNoMUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/86354a236eab50c8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:19:34+02:00"
+    },
+    {
+      "id": 144613,
+      "name": "Milka Alpenmilch-Schokolade, 90 g (25er-Pack) | Klassische Tafelschokolade aus zarter Alpenmilch im Vorratspack",
+      "category": "lebensmittel",
+      "price": 28.24,
+      "priceBefore": 49.75,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51TugNo4NxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f67b59766f31134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:18:49+02:00"
+    },
     {
       "id": 44658,
       "name": "Philips AVENT Handmilchpumpe - einfaches Abpumpen, mit Natural-Motion Technologie, BPA-frei (Modell SCF430/01) Transparent",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c8caa95722104d9f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:16:39+02:00"
-    },
-    {
-      "id": 295143,
-      "name": "Tefal Ingenio Black Stone 3-teiliges Pfannenset abnehmbarer Griff, 24/28 cm, stapelbar, platzsparend, Pfannenset Induktion mit Antihaftversiegelung, einfache Ha",
-      "category": "haushalt",
-      "price": 49.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31xD-L5d3YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d5de0678c6fe8ae?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:14:44+02:00"
-    },
-    {
-      "id": 6264,
-      "name": "Anker Nano 70W USB C Ladegerät, Laptop Ladegerät, 3-Port-Netzteil | Kompaktes Schnellladegerät für Laptop, MacBook Air, iPhone 18/17/16/15 Serie, iPad, Galaxy, ",
-      "category": "elektronik",
-      "price": 31.0,
-      "priceBefore": 49.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41CvcAgc49L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3ab0a1c02da395d6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:14:29+02:00"
     }
   ]
 }
