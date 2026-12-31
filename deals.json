@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:34:24.274319+00:00",
+  "updated_at": "2026-12-31T12:36:24.742069+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 293204,
+      "name": "Akku Staubsauger Kabellos 90Min/650W/55KPa für Tierhaare/Teppiche/Hartböden | Akkustaubsauger mit 1 M Schlauch, Wandladestation, Aromafunktion, Automatikmodus, ",
+      "category": "haushalt",
+      "price": 139.98,
+      "priceBefore": 209.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51Smgw3HH7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/38812d5a40142b45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:36:14+02:00"
+    },
+    {
+      "id": 321529,
+      "name": "Superfit Jungen Maverick BLAU/HELLGRÜN 8000",
+      "category": "mode",
+      "price": 27.95,
+      "priceBefore": 74.95,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21gxBFui2xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6d14375f27fb924e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:35:24+02:00"
+    },
     {
       "id": 70674,
       "name": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/cf44b781221c82f1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:54:04+02:00"
-    },
-    {
-      "id": 321273,
-      "name": "Columbia Men's Fast Trek II Fleece-Jacke, Mit durchgehendem Reißverschluss | Weiche Microfleece-Jacke mit durchgehendem Reißverschluss, vielseitig kombinierbar;",
-      "category": "sonstiges",
-      "price": 36.99,
-      "priceBefore": 65.0,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cMUSwzDJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f00cbe4a170330b1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:52:39+02:00"
-    },
-    {
-      "id": 279934,
-      "name": "Autsel Herren Skijacke Wasserdicht Winddicht Kapuze Warm Fleece Skifahren | Atmungsaktive Winterbekleidung mit Thermofutter & Sturmkapuze für Wintersport & Schn",
-      "category": "mode",
-      "price": 53.29,
-      "priceBefore": 81.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41e8nhVyXPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2fb1777d0c7273d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:52:39+02:00"
     }
   ]
 }
