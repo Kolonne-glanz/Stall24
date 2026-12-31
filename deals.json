@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:28:26.190402+00:00",
+  "updated_at": "2026-12-31T04:30:52.217235+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320908,
+      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Grün ",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 30.96,
+      "discount": 69,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31fqWn0KddL._SL500_.jpg",
+      "url": "https://s.pirat.deals/50e4cb8f5044782a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:28:34+02:00"
+    },
     {
       "id": 320907,
       "name": "Bodenaktivator Rasen & Pflanzen - Wurzelaktivator Pflanzendünger | Bodenaktivator Rasen & Wurzelaktivator – effektiver Pflanzendünger ohne Torf, lockert Boden &",
@@ -19,23 +36,6 @@
       "url": "https://s.pirat.deals/2dd69823d1851b24?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T05:27:04+02:00"
-    },
-    {
-      "id": 320906,
-      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Schwa",
-      "category": "mode",
-      "price": 9.6,
-      "priceBefore": 38.99,
-      "discount": 75,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31xS1B9D10L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8009d8a9514da7db?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T05:25:44+02:00"
     },
     {
       "id": 9479,
