@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:52:31.688987+00:00",
+  "updated_at": "2026-12-31T22:54:23.085588+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295824,
+      "name": "Goldwell StyleSign starkes Haarspray für starken Halt 300 ml | extra trockenes Hairspray, Fixierspray für Volumen und langanhaltende Styles, für alle Haartextur",
+      "category": "drogerie",
+      "price": 10.86,
+      "priceBefore": 21.5,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/314PaEb+6pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ca75f9403f844d9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:52:44+02:00"
+    },
+    {
+      "id": 258554,
+      "name": "Turtle Beach Magma - Membrane RGB Gaming Keyboard, DE-Layout | mit Membrantasten, Advanced Anti-Ghosting, Easy-Shift Technologie, RGB-Beleuchtung, abnehmbare Ha",
+      "category": "elektronik",
+      "price": 37.99,
+      "priceBefore": 59.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410mWgbFnAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16424f0ea2795077?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:52:39+02:00"
+    },
     {
       "id": 220620,
       "name": "KSIPZE Led Streifen 30m, RGB LED Strip mit Fernbedienung Bluetooth App, Dimmbar Farbwechsel led Lichterkette Lichtband Musik Sync, Selbstklebend Leds Kette Leis",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/57499777126f9397?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:51:09+02:00"
-    },
-    {
-      "id": 123521,
-      "name": "LIGE Militär Smartwatch Herren - 1400 mAh/1,85\" HD Großes Touchscreen/Licht | Fitnessuhr mit 110+ Sportmodi, Herz-/Schlaftracking/LED-Licht,2 Armbändern,Sportuh",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51XujEDpVrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e70b10c46edc52f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:50:59+02:00"
-    },
-    {
-      "id": 72382,
-      "name": "Gritin Leselampe Buch Klemme 19 LEDs, Aufladbare Buchlampe mit 3 Lichtfarbe | 5 Helligkeit,Lange Laufzeit Klemmlampe, 360° Flexibel Leselicht für Nachtlesen ins",
-      "category": "haushalt",
-      "price": 9.34,
-      "priceBefore": 15.99,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Yewx7f84L._SL500_.jpg",
-      "url": "https://s.pirat.deals/04211f6cf2925c0f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:48:14+02:00"
     }
   ]
 }
