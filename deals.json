@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T07:22:23.670113+00:00",
+  "updated_at": "2026-12-31T07:24:38.728191+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320205,
+      "name": "Trust Yuno Wiederaufladbare Vertikale Maus, Kabellose Ergonomische Maus | Vorbeugung Gegen Mausarm/Tennisarm (RSI Syndrom) für Rechtshänder, 2.4GHz, 800-2400 DP",
+      "category": "elektronik",
+      "price": 18.1,
+      "priceBefore": 27.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315oXNF8xLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3775d51ada76dbbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:23:24+02:00"
+    },
     {
       "id": 321040,
       "name": "ONLY Damen Onlpower Life Mid Push Sk Dt Rea264 Noos Jeans, Medium Blue Denim, XL / 30L EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ffb3c881558677f1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T01:28:59+02:00"
-    },
-    {
-      "id": 320780,
-      "name": "Sxhlseller Ersatzmikrofon für, Professionelles Mikrofon mit Klarer Rauschunterdrückung, Mikrofonersatz für G733 Lightspeed Wireless Headset",
-      "category": "medien",
-      "price": 7.58,
-      "priceBefore": 9.85,
-      "discount": 23,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31l7GwgziPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c60207118deda01d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T01:28:24+02:00"
     }
   ]
 }
