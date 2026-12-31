@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:50:40.313133+00:00",
+  "updated_at": "2026-12-31T03:52:25.999264+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320900,
+      "name": "Neo Peques Omega 3 & DHA Gummies (30 Einheiten), Nahrungsergänzungsmittel für Kinder ab 3 Jahren, vegane Algenöl-basierte Gummies mit Omega 3, DHA, Cholin & B-V",
+      "category": "drogerie",
+      "price": 11.12,
+      "priceBefore": 12.95,
+      "discount": 14,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51TnsGuq1pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3fef33e6a06b7f92?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:50:59+02:00"
+    },
     {
       "id": 179035,
       "name": "Vitalis KnusperPlus Müsli Honig-Mandel",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4c80aeae80306ec7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:56:59+02:00"
-    },
-    {
-      "id": 320648,
-      "name": "Triumph Damen Sport-BH Triaction Hybrid Lite P EX, ohne Bügel, Gepolstert, 70B, Weiß",
-      "category": "mode",
-      "price": 26.49,
-      "priceBefore": 64.95,
-      "discount": 59,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41quzNSPhYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e597560dfb146845?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:56:29+02:00"
     }
   ]
 }
