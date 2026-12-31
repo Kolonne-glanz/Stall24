@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T23:20:37.688831+00:00",
+  "updated_at": "2026-12-31T23:22:20.573799+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322404,
+      "name": "ProtoArc XK01 Bluetooth Faltbare Tastatur mit Ziffernblock, QWERTZ | 3 Bluetooth 5.1 Kanäle, Wiederaufladbar, für iOS, Android, Windows, MacOS",
+      "category": "elektronik",
+      "price": 41.79,
+      "priceBefore": 49.99,
+      "discount": 16,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41-0lR+rhpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8e76b95891c7ba29?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:20:54+02:00"
+    },
+    {
+      "id": 208070,
+      "name": "MATEIN Reiserucksack Groß Handgepäck für Flugzeug 55x35x25cm für Air France | Rucksack Herren, Arbeitsrucksack Wasserabweisend, Carry-On Damen, Cabin Bag für re",
+      "category": "mode",
+      "price": 26.98,
+      "priceBefore": 42.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41msNsDv9JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ebe9a18ac98846c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:20:29+02:00"
+    },
     {
       "id": 193542,
       "name": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cobalt Haze), W30/L30",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a75db40f1154ec34?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:03:49+02:00"
-    },
-    {
-      "id": 322153,
-      "name": "Xilecam Mini Body Cam mit Magnet Trageband, Tragbare Freihändige Kamera | Bodycam Körperkamera mini für Motorradhelme & Reisen. Freihändige POV-Aufnahmen, kompa",
-      "category": "elektronik",
-      "price": 35.99,
-      "priceBefore": 55.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41-xh6lvHHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b0fce7d02b22330?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:03:09+02:00"
-    },
-    {
-      "id": 285331,
-      "name": "Roces Unisex Paradise/Lama Schlittschuh, Schwarz, 40 EU",
-      "category": "sonstiges",
-      "price": 43.99,
-      "priceBefore": 65.0,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41QgMSylldL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d635d05787274907?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:02:29+02:00"
     }
   ]
 }
