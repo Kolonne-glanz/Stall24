@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T23:46:22.107535+00:00",
+  "updated_at": "2026-12-31T23:48:20.606077+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 279580,
+      "name": "Samsung The Frame LS03HA 4K 65 Zoll (163 cm), UHD Fernseher, Smart TV, 2026 | QLED, Art Mode, Art Store, Glare Free, Austauschbare Rahmen, One Connect Box, Dolb",
+      "category": "elektronik",
+      "price": 1179.0,
+      "priceBefore": 1999.0,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/413ZfJinyJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1b77451582759686?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:46:39+02:00"
+    },
     {
       "id": 7505,
       "name": "Oral-B iO Series 3 Elektrische Zahnbürste, Doppelpack, Schwarz/Rosa | Inkl. 4 Aufsteckbürsten, Reise-Etui Und Ladestation, Electric Toothbrush mit 3 Putzmodi fü",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/b3ccb53ee8250943?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:16:34+02:00"
-    },
-    {
-      "id": 289410,
-      "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
-      "category": "drogerie",
-      "price": 20.99,
-      "priceBefore": 54.0,
-      "discount": 61,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31hL0t49bJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/800ecde8b49c825b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:15:14+02:00"
     }
   ]
 }
