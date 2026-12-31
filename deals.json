@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:50:41.578114+00:00",
+  "updated_at": "2026-12-31T04:52:28.183004+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320914,
+      "name": "Falechay 10 Paar Sneaker Socken Damen 35-38 Kurze Socken Schwarz-Weiß-Grau | Baumwolle,Halbsocken,Sportsocken,Laufsocken,Unisex Sneakersocken",
+      "category": "mode",
+      "price": 10.96,
+      "priceBefore": 49.99,
+      "discount": 78,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/416+O0v9oEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5812034f447a6af5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:51:29+02:00"
+    },
     {
       "id": 320598,
       "name": "adidas Herren Entrada 26 Sweat Teamwear Pants, Team Light Grey/White, XL",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/cde1380a3df1ba49?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:08:29+02:00"
-    },
-    {
-      "id": 314391,
-      "name": "KROSER Handgepäck Koffer 55x40x20 - Leicht, Hartschale, Reisekoffer Trolley mit 4 Rädern & Integriertes TSA-Schloss, Robuster Trolley-Koffer mit USB-Anschluss, ",
-      "category": "mode",
-      "price": 46.19,
-      "priceBefore": 76.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31e+2FVqLJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b57952bb9ee9a1a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:07:39+02:00"
     }
   ]
 }
