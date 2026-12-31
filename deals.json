@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T14:34:30.612682+00:00",
+  "updated_at": "2026-12-31T14:36:39.119085+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314899,
+      "name": "PUMA Bella Donna SD Metallic AC PS Sneaker, Alpine Snow Silver, 44.5 EU Child, Alpine Snow PUMA Silber, 13.5 UK Child",
+      "category": "mode",
+      "price": 14.0,
+      "priceBefore": 54.95,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ZA40j2emL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4a556b103a59572?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:35:29+02:00"
+    },
+    {
+      "id": 273085,
+      "name": "Under Armour Herren Foundation Update T-Shirt Weiß L",
+      "category": "sonstiges",
+      "price": 13.97,
+      "priceBefore": 26.0,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21FZtvYAxaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f25fdae2983861c7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:35:24+02:00"
+    },
     {
       "id": 188126,
       "name": "Durable Klarsichthüllen A4, Prospekthüllen, 100 Stück, glasklar, 267219 | Dokumentenechte Folien aus Polypropylen, 0,05 mm, oben offen, mit verstärkter Lochung ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e6529d2bb19ff6eb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T13:22:34+02:00"
-    },
-    {
-      "id": 218564,
-      "name": "Vitamin D3 + K2 KINDER Tropfen 1000x - mit 650 IE Vitamin D3 vegan + 20 µg Vitamin K2 MK7 (Pharmaquinone®) - ohne Zusatzstoffe - laborgeprüft mit Zertifikat - V",
-      "category": "drogerie",
-      "price": 7.96,
-      "priceBefore": 9.95,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51lE4rX9RaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9f3c6389aab5fea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T13:22:34+02:00"
-    },
-    {
-      "id": 137404,
-      "name": "Puma Herren Performance-Boxershorts, 5er-Pack, X-Large",
-      "category": "mode",
-      "price": 26.32,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31W-1pUT6fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0965dff2a26c5277?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T13:21:59+02:00"
     }
   ]
 }
