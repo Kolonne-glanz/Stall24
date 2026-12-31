@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T17:12:21.158258+00:00",
+  "updated_at": "2026-12-31T17:14:20.885838+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322024,
+      "name": "Reusch Mütze & Schal Set Kinder | 2-8 Jahre | warm & weich | mit Baumwolle | Beanie mit Fleece & Loop-Schal für Jungen & Mädchen, ideal für Frühling, Herbst & m",
+      "category": "mode",
+      "price": 11.5,
+      "priceBefore": 19.95,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41h1YtvwcoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2c673c4ff328c2b4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:13:39+02:00"
+    },
     {
       "id": 322023,
       "name": "Skechers Damen Glide-Step Altus Fast Lane Slip-InTurnschuhe, Black Mesh/Mauve Trim, 38 EU",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/41FE+4d3DIL._SL500_.jpg",
       "url": "https://s.pirat.deals/f9a2814605266d6f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:41:19+02:00"
-    },
-    {
-      "id": 321176,
-      "name": "Haarschneider Herren,Barttrimmer,Wiederaufladbar Haarschneidemaschine Profi",
-      "category": "drogerie",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41neXZxHVkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5603bc8f4303c1a6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:41:19+02:00"
     }
