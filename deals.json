@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:30:56.784925+00:00",
+  "updated_at": "2026-12-31T17:32:44.326025+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 78123,
+      "name": "Magnetische Bausteine Baue Mine Magnet Welt Magnetische Fliesen Spielzeug | Kleinkindspielzeug Outdoor Spielzeug für Jungen und Mädchen ab 3 Jahren, Kreative Ki",
+      "category": "spielzeug",
+      "price": 11.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51GjvqpegSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc509ca67b777afc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:32:19+02:00"
+    },
+    {
+      "id": 149571,
+      "name": "SMALLRIG RM120 RGB LED Videolicht, 5000mAh, OLED-Bildschirm, 2500K-8500K | 1500Lux@0.3m, Fotolicht, Ganzmetallkamera-Dauerlicht mit 12 Lichteffekte, Cold Shoe M",
+      "category": "elektronik",
+      "price": 56.29,
+      "priceBefore": 67.9,
+      "discount": 17,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yxDTYtCPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9652b022bd64fc36?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:31:14+02:00"
+    },
     {
       "id": 303816,
       "name": "PUMA Kinder Smash v2 SD V PS Sneaker, Peacoat-White, 32 EU | Weiches Wildleder mit Klettverschluss, griffige Gummisohle für Komfort und Stil bei jedem Schritt",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/137e29e0990559c8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:46:34+02:00"
-    },
-    {
-      "id": 321785,
-      "name": "JP 1880 Herren Slip schwarz XXL | Große Größen, Übergrößen, Menswear, L-8XL, Mid-Pants FLEXNAMIC®, Homewear",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/413sWQf7U3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d4dd60a476e3e75c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:46:14+02:00"
-    },
-    {
-      "id": 321784,
-      "name": "heekpek Mini Puffer Rucksack Damen, leichter City und Tagesrucksack Klein | Leichter gesteppter Mini-Rucksack mit wasserabweisendem Nylon und verstecktem Rücken",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31gTMyD-z7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d9ad8e95d554a29?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:45:54+02:00"
     }
   ]
 }
