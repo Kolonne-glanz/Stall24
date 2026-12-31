@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:28:21.081438+00:00",
+  "updated_at": "2026-12-31T19:30:52.466799+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 61382,
+      "name": "VARTA Batterien AA, wiederaufladbar 16 Stück, Power on Demand, 2100 mAh | NI-MH Akku, Baugröße HR6 mit 1,2 V, vorgeladen, sofort einsatzbereit, ohne Memory Effe",
+      "category": "elektronik",
+      "price": 26.99,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ba3xBBvXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0633f9fad34c795c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:29:29+02:00"
+    },
+    {
+      "id": 410,
+      "name": "OOONO Co-Driver NO1: Warnt vor Tempo-Kontrollen und Gefahren im Straßenverkehr in Echtzeit - Automatisch aktiv nach Verbindung zum Smartphone über Bluetooth",
+      "category": "auto",
+      "price": 26.99,
+      "priceBefore": 49.95,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yXtNN7G8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd47183211079e68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:29:19+02:00"
+    },
     {
       "id": 71176,
       "name": "Calvin Klein CK ONE Shower Gel 200ml",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/36c71cbb3cf8841c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:11:59+02:00"
-    },
-    {
-      "id": 321929,
-      "name": "Tommy Hilfiger Damen Pufferjacke Down Funnel Jacket Kurz, Schwarz (Black), XL",
-      "category": "mode",
-      "price": 76.51,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31032MnnZRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81830ca73e79f833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:11:39+02:00"
-    },
-    {
-      "id": 59812,
-      "name": "AVENT Natural Response Geschenkset für Babys: 2x Natural Response Flaschen mit AirFree Ventil 260 ml (ab 1 Monat), 2x ultra air Schnuller (0-6M) (Modell SCD657/",
-      "category": "baby",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41g2TakDQQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/270ac728ffbd1f8a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:11:19+02:00"
     }
   ]
 }
