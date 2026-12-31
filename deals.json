@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:52:25.172360+00:00",
+  "updated_at": "2026-12-31T20:54:24.087295+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 47324,
+      "name": "De'Longhi Siebträgermaschine Classic EM450.M, Espressomaschine mit professionellem Milchaufschäumer, Vollmetallgehäuse, 15 Bar, 1,7 l Wassertank, Edelstahl/Meta",
+      "category": "haushalt",
+      "price": 121.7,
+      "priceBefore": 179.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4147wNhEOCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/01218052af6ccb78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:52:44+02:00"
+    },
     {
       "id": 164529,
       "name": "folia 8920 - Faltblätter 20 x 20 cm, 70 g/qm, 100 Blatt sortiert in 10 intensiven Farben - ideal zum Papierfalten und für andere kreative Bastelarbeiten",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/6188e0c95093c311?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:20:34+02:00"
-    },
-    {
-      "id": 224623,
-      "name": "roborock F25 Steam Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 25.000 Pa Staubsauger mit Wischfunktion, 80 Min Laufzeit, 95 °C Selbstreinigung, Dampfsauger",
-      "category": "haushalt",
-      "price": 319.0,
-      "priceBefore": 589.0,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d3c4cbf8c9febdf8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:20:24+02:00"
     }
   ]
 }
