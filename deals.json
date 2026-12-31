@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:18:22.998966+00:00",
+  "updated_at": "2026-12-31T21:20:37.104700+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 203965,
+      "name": "Anker 240W USB C auf USB C kabel PD 3.1 [1m] | USB C Ladekabel für iPhone 18 Pro Max/iPhone Air/17/16 Serie, Samsung Galaxy S25/S26, MacBook Pro/Air und iPad Pr",
+      "category": "elektronik",
+      "price": 8.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wXRuv8jEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d36a75cbf1e0a9d5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:18:49+02:00"
+    },
     {
       "id": 315751,
       "name": "PAW PATROL Fahrzeug Set Pup Squad Racers, ab 3 Jahre | 6-teiliges Geschenkset | Mini-Flitzer im Hosentaschen-Format | 6 cm lang, 5 cm hoch",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/6a3b56ce0aac3aeb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:42:59+02:00"
-    },
-    {
-      "id": 304572,
-      "name": "kids4ever Kinder Hoodie 3D Blau Geometry Gedruckt Kapuzenpullover Lässige Mädchen Jungen Pullover Kapuzenpulli Langarm Kapuze ​Pulli Winter Kapuzen Sweatshirt m",
-      "category": "mode",
-      "price": 12.74,
-      "priceBefore": 29.99,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bOFjHMLCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96a370a8e49c4f68?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:42:44+02:00"
     }
   ]
 }
