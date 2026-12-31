@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T20:50:41.171267+00:00",
+  "updated_at": "2026-12-31T20:52:25.172360+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 164529,
+      "name": "folia 8920 - Faltblätter 20 x 20 cm, 70 g/qm, 100 Blatt sortiert in 10 intensiven Farben - ideal zum Papierfalten und für andere kreative Bastelarbeiten",
+      "category": "spielzeug",
+      "price": 3.99,
+      "priceBefore": 6.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41SBhHcRuSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9c6f07e5391c034?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:51:34+02:00"
+    },
+    {
+      "id": 322279,
+      "name": "heekpek Herren Lang Winterjacke Fleece Wende-Parka Wasserabweisend | Winterjacke Herren mit Kapuze Warme Fleece Zwei-Seiten-Tragbar, Taschen, Outdoor Wintermant",
+      "category": "mode",
+      "price": 24.99,
+      "priceBefore": 44.64,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CEsmal0UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e69e4b02fa08dc38?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:51:14+02:00"
+    },
     {
       "id": 322278,
       "name": "WADEO LKW Hupe 12V 118db, Super Laut Autohupe mit Kompressor, Lufthorn Drucklufthorn Kit für alle 12 V Fahrzeug, PKW, Zug, Boot, Auto, Van (Schwarz)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d3c4cbf8c9febdf8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:20:24+02:00"
-    },
-    {
-      "id": 322027,
-      "name": "Acer SA100 480GB SATA 6Gb/s 2,5 Zoll SSD – bis zu 560 MB/s Lesen & 500 MB/s Schreiben, interne Festplatte für Laptop PC - stoßfest & leise, ideal als System-Upg",
-      "category": "elektronik",
-      "price": 59.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31eIHKj6bhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b82c12437a9abfab?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:16:34+02:00"
-    },
-    {
-      "id": 312741,
-      "name": "CHAOKE Liegeergometer für Zuhause mit 16-stufigem Magnetwiderstand | Heimtrainer Fahrrad mit Smart-App und Herzfrequenzsensoren, verstellbare Rückenlehne. Leise",
-      "category": "sonstiges",
-      "price": 199.99,
-      "priceBefore": 309.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41OUQ2h85yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/854bbca46074c0d4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:15:09+02:00"
     }
   ]
 }
