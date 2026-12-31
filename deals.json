@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T09:14:22.975225+00:00",
+  "updated_at": "2026-12-31T09:16:23.996548+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321218,
+      "name": "SOFPLATE 1 Schachtel 5 Designs 5er Pack Totenkopf Schlüsselanhänger Halloween Taschenanhänger Aus Metalllegierung Silberfarben Skelett Hand Form Gothic Punk Kla",
+      "category": "haushalt",
+      "price": 5.19,
+      "priceBefore": 19.1,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41h+j4rOEaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/35cf8f7e4d7be043?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:16:04+02:00"
+    },
+    {
+      "id": 321217,
+      "name": "Briefkarte HD A6 dunkelblau",
+      "category": "elektronik",
+      "price": 7.69,
+      "priceBefore": 46.99,
+      "discount": 84,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21yOYmFDLNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/61fd2bb821607de5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:15:24+02:00"
+    },
     {
       "id": 307363,
       "name": "NEXT Baby Jungen Schlafstrampler ohne Fuß 4er-Pack Streifen 62-68",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3b57952bb9ee9a1a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T06:57:49+02:00"
-    },
-    {
-      "id": 300467,
-      "name": "by Amazon Tomaten in Stückchen, 400 g",
-      "category": "lebensmittel",
-      "price": 0.78,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KeNJnqoKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/851857292155f6bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:57:04+02:00"
-    },
-    {
-      "id": 87734,
-      "name": "Zepath Wiederaufladbare AA Lithium Akkus 1.5V 3000mWh, 8 pcs mit Ladegerät | 8 AA Akkus, 3000mWh Kapazität, konstante 1,5V Spannung, wiederaufladbar, inklusive ",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41lfaZtOoOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26f31b9ba10e0543?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:56:19+02:00"
     }
   ]
 }
