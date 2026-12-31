@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T23:02:40.909072+00:00",
+  "updated_at": "2026-12-31T23:04:20.025414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322395,
+      "name": "Build Your Brand Herren T-Shirt Round Neck, Männer Basic T-Shirt mit Rundhalsausschnit, Regular Fit, Baumwolle, Forest green, XL",
+      "category": "mode",
+      "price": 5.41,
+      "priceBefore": 8.9,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31VXEGcDvwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/98c953691689eb25?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:02:24+02:00"
+    },
     {
       "id": 195983,
       "name": "DIUWEU Sonnenbrille Herren Polarisiert, UV400 Schutz, Leichter TR-Rahmen, Stylische Sonnenbrillegeeignet Für Autofahrten, Reisen und Outdoor-Sport, Kategorie 3(",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d48ff056e449d73e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:57:14+02:00"
-    },
-    {
-      "id": 146256,
-      "name": "ALD187R für Grundig Fernbedienung für Grundig Fernbedienung Fernseher | für Grundig Smart tv Fernbedienung,für Fernbedienung Grundig Fernseher HomeX TV Edition ",
-      "category": "elektronik",
-      "price": 7.89,
-      "priceBefore": 12.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41mLhauQ6iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/576c26cdbf3f5b72?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:56:29+02:00"
     }
   ]
 }
