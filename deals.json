@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:10:45.518861+00:00",
+  "updated_at": "2026-12-31T01:12:27.336600+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320805,
+      "name": "Steinel LED-Strahler XLED Home 2, 13,7 W Flutlicht, weiß | Voll schwenkbar, 1550 lm, für Einfahrt, Hof und Garten",
+      "category": "haushalt",
+      "price": 65.75,
+      "priceBefore": 94.99,
+      "discount": 31,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/211NXxyaveL._SL500_.jpg",
+      "url": "https://s.pirat.deals/991c24ac4a57589d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:11:04+02:00"
+    },
     {
       "id": 19384,
       "name": "ESN Flexpresso Protein Coffee - Coffee Flavor - 30 Portionen - 908 g | Proteinpulver aus Whey-Isolat & -Konzentrat mit echtem Kaffee - hoher Proteingehalt (23 g",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/51e+JgICSlL._SL500_.jpg",
       "url": "https://s.pirat.deals/64cccddad23e5fda?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:45:04+02:00"
-    },
-    {
-      "id": 267995,
-      "name": "Cecotec Zentrifugalentsafter für Obst und Gemüse mit 19000 U/min, 650 W Maximalleistung, Titanbeschichtung auf der Scheibe, XL Einfüllschacht, Weiß, 500 ml Behä",
-      "category": "haushalt",
-      "price": 37.0,
-      "priceBefore": 54.19,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41N5rWA-bLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7228c6fb7e3e1a8f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:45:04+02:00"
     }
