@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:24:27.886364+00:00",
+  "updated_at": "2026-12-31T18:26:25.379801+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322104,
+      "name": "Smartwatch Damen mit 7 Armbändern & Geschenkbox, 1,83\" HD Fitness Tracker | Bluetooth Anrufe, Pulsmesser SpO2 Schlafmonitor Schrittzähler, 120+ Sportmodi, Sport",
+      "category": "elektronik",
+      "price": 39.99,
+      "priceBefore": 139.99,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41pW5PcbAnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/206b6a91c2a0e7bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:24:59+02:00"
+    },
+    {
+      "id": 207009,
+      "name": "Deconovo Vorhang Kräuselband Thermovorhang Kälteschutz Gardinen Dunkelgrau | 2er Set, H 245 x B 140 cm, Verdunkelungsvorhänge, Thermovorhang, Schlafzimmer, Blic",
+      "category": "haushalt",
+      "price": 19.95,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51ioZuClovL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd1a604258e3b5df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:24:59+02:00"
+    },
     {
       "id": 277137,
       "name": "Steiff Unisex Baby Babyschuh Baby Wellness, einfarbig",
@@ -121,23 +155,6 @@
       "url": "https://s.pirat.deals/b98e6cd835236a19?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:18:49+02:00"
-    },
-    {
-      "id": 249140,
-      "name": "Smartwatch Damen mit 7 Armbändern & Geschenkbox, 1,83\" HD Fitness Tracker | Bluetooth Anrufe, Pulsmesser SpO2 Schlafmonitor Schrittzähler, 120+ Sportmodi, Sport",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/410HU9PThXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/19702c79828be95f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:18:04+02:00"
     },
     {
       "id": 216708,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/28b4ec3fcdbf8170?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:21:24+02:00"
-    },
-    {
-      "id": 321848,
-      "name": "Tommy Hilfiger Damen T-Shirt Kurzarm Heritage Rundhalsausschnitt, Blau (Desert Sky), M",
-      "category": "sonstiges",
-      "price": 20.6,
-      "priceBefore": 49.9,
-      "discount": 59,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31vVOANuD6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7c0c64a913eb296?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:20:59+02:00"
     }
   ]
 }
