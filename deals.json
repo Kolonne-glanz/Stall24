@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T10:04:25.590617+00:00",
+  "updated_at": "2026-12-31T10:06:27.088892+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 220626,
+      "name": "Name It Theo Slim 1507-cl Jeans 6 Years | Jeans",
+      "category": "mode",
+      "price": 19.63,
+      "priceBefore": 32.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31U68RZzV7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/13111466ba783ce1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:06:09+02:00"
+    },
     {
       "id": 276110,
       "name": "WOLFANG 4K Dashcam Auto Vorne Hinten, WiFi-Dashcammit 3\" IPS-Bildschirm | Dash Cam Auto Kamera, Super-Nachtsicht, Loop-Aufnahme, G-Sensor, 170-Grad-Weitwinkel W",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/2a8c71c6adf33a07?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:16:34+02:00"
-    },
-    {
-      "id": 321030,
-      "name": "Under Armour Jungen Rogue 6 Sneakers Schwarz 36.5",
-      "category": "mode",
-      "price": 29.0,
-      "priceBefore": 69.0,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/3171W4doq3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5579d99fe87ad797?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:16:00+02:00"
     }
   ]
 }
