@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:38:23.617183+00:00",
+  "updated_at": "2026-12-31T11:40:41.660258+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321445,
+      "name": "OMEWEE Sportkleider Damen Tenniskleid mit Integrierten BH und Shorts Ärmelloses Golf Kleider Rückenfreies Yoga Athletic Trainingskleid mit Taschen Marineblau S",
+      "category": "mode",
+      "price": 9.86,
+      "priceBefore": 34.33,
+      "discount": 71,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31rGDLfSKEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/492f8692c0619e5b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:39:54+02:00"
+    },
+    {
+      "id": 310633,
+      "name": "Schiesser Mädchen Schlafanzug kurz - Größe 140 bis 176",
+      "category": "mode",
+      "price": 17.97,
+      "priceBefore": 29.95,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31FB3h61W1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d72dd4a2a11918a6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:39:14+02:00"
+    },
     {
       "id": 304185,
       "name": "SFreeBo Weihnachten Baby Outfit Junge Babykleidung Jungen Gestreiftes Langarm 3PCS Neugeborene Baby Kleidung für jungen 3-6 monate",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/39789b883b09bdd9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:00:59+02:00"
-    },
-    {
-      "id": 321188,
-      "name": "Wmcaps Mütze mit LED Licht und Schal Set, Fleece Wintermütze mit Licht | Rundum-Wärme, Weiches Fleecefutter, Ultrahell LED-Leuchte, ideal für kalte Gassi-Runden",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 18.99,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31lBbUewxqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3341346db42ba3be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:00:14+02:00"
-    },
-    {
-      "id": 321187,
-      "name": "Durex Intense Kondome – Für komfortablen Sitz, safer sex und hervorragende Gleitfähigkeit mit Noppen, Rippen & viel Desirex-Gel, anatomische Easy-On-Form – 10er",
-      "category": "drogerie",
-      "price": 8.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/513c2p49uAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10150fa257bb91ce?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:59:24+02:00"
     }
   ]
 }
