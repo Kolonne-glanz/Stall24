@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:01:09.210173+00:00",
+  "updated_at": "2026-12-31T01:02:23.044456+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 19384,
+      "name": "ESN Flexpresso Protein Coffee - Coffee Flavor - 30 Portionen - 908 g | Proteinpulver aus Whey-Isolat & -Konzentrat mit echtem Kaffee - hoher Proteingehalt (23 g",
+      "category": "drogerie",
+      "price": 34.35,
+      "priceBefore": 53.9,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/412uTYXgtPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8468d3813ff4f274?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:01:59+02:00"
+    },
     {
       "id": 320803,
       "name": "Fintie Tablet Hülle für 10 10.1 11 Zoll mit Stiftschlaufe & Handschlaufe, | Universal Schutzhülle für 9-11 Zoll Tablet, Multi-Winkel Standhülle, PU-Leder, Allro",
@@ -2875,23 +2892,6 @@
       "url": "https://s.pirat.deals/2251db5a3dd8b561?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:51:19+02:00"
-    },
-    {
-      "id": 19384,
-      "name": "ESN Flexpresso Protein Coffee - Coffee Flavor - 30 Portionen - 908 g | Proteinpulver aus Whey-Isolat & -Konzentrat mit echtem Kaffee - hoher Proteingehalt (23 g",
-      "category": "drogerie",
-      "price": 34.35,
-      "priceBefore": 53.9,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/412uTYXgtPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8468d3813ff4f274?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:51:14+02:00"
     },
     {
       "id": 320634,
