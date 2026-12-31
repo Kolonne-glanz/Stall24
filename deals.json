@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:20:42.487090+00:00",
+  "updated_at": "2026-12-31T04:22:29.749054+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 9479,
+      "name": "NUOZA Bauchweg Unterhosen Damen Unterwäsche Frauen Schlüpfer Damenslips XL | Weiß Schlüpfer Hohe Taille, Bauch Weg Taillenslip, Wochenbett Slips Damen Schwarz, ",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 39.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41W+MxmGN6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca11cb256fc8f45c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:21:09+02:00"
+    },
     {
       "id": 318922,
       "name": "Tischläufer Weihnachten, Innen Weihnachtstisch Deko Weihnachtstischläufer | Modernes Weihnachtstischläufer, Weihnachten Tisch Deko für Esstisch, Küche & Outdoor",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/348bf35eb2ab33eb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:00:59+02:00"
-    },
-    {
-      "id": 306704,
-      "name": "Air Tracker Smart Tag 4 Pack, Schlüsselfinder Kompatibel mit Apple Wo ist? APP (Nur iOS), Bluetooth Key Finder für Gepäck/Taschen/Brieftasche, IP68 Wasserdicht,",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 99.99,
-      "discount": 70,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41LVptfm+7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a9932c085b646a40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:00:14+02:00"
     }
   ]
 }
