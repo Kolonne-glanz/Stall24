@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:38:20.599141+00:00",
+  "updated_at": "2026-12-31T22:40:39.124525+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 287530,
+      "name": "ART.MAS Arbeitshose Latzhose Classic – Robuste Arbeitslatzhose aus Polyester/Baumwolle (270 g/m²), 10 Taschen, Kniepolstertaschen, Graphit Orange",
+      "category": "mode",
+      "price": 16.53,
+      "priceBefore": 24.9,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31J4S00+gKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0eb60b7a4fc4c81?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:39:59+02:00"
+    },
+    {
+      "id": 133847,
+      "name": "Heizlüfter Energiesparend Leise, 2000W PTC Keramik Heizlüfter, Schwarz | ECO Energiesparender Heizlüfter Leise 30 dB, Heizlüfter mit Timer 24h, 90°Oszillation, ",
+      "category": "werkzeug",
+      "price": 49.99,
+      "priceBefore": 84.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31QXGjTXtoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3ae1219539f6eb9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:39:09+02:00"
+    },
     {
       "id": 322376,
       "name": "Grabie Radierbare Gelschreiber 0,7 mm, 9 Farben Stifte:Rustic Reverie | Wärmeempfindliche Tinte, sauberes Radieren, flüssiges Schreiben, Drehmechanismus, Zeichn",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ad490d3a2193be82?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:45:49+02:00"
-    },
-    {
-      "id": 322127,
-      "name": "PUMA Flyer Runner Unisex Turnschuh , Puma Black Puma Black Puma White, 40.5 EU",
-      "category": "mode",
-      "price": 25.6,
-      "priceBefore": 49.95,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/313QeteC4wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6df6ee38a2f8ba6a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:45:14+02:00"
-    },
-    {
-      "id": 322126,
-      "name": "Gardena Ventilbox V3 | einfacher EIN- und Ausbau, mit Kindersicherung, Kabellos, Automatikfunktion",
-      "category": "garten",
-      "price": 44.74,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/413bK6q2iwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/115e2123ef5ae18a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:45:04+02:00"
     }
   ]
 }
