@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:14:23.656514+00:00",
+  "updated_at": "2026-12-31T07:16:24.817551+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321030,
+      "name": "Under Armour Jungen Rogue 6 Sneakers Schwarz 36.5",
+      "category": "mode",
+      "price": 29.0,
+      "priceBefore": 69.0,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3171W4doq3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5579d99fe87ad797?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:16:00+02:00"
+    },
+    {
+      "id": 210422,
+      "name": "Braun Smart IPL Haarentfernung Skin i·expert 7, PL7263, Rosegold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui, Venus Ra",
+      "category": "drogerie",
+      "price": 449.09,
+      "priceBefore": 752.99,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51zCFcYfC9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/47c43e44b3007252?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:16:00+02:00"
+    },
     {
       "id": 304810,
       "name": "Turandoss Kette Mädchen Kinder, Gold Herz Halskette, Kette mit Buchstaben L | Geburtstagsgeschenk für Mädchen Kinder, Herz Kette Mädchen, Personalisierte Gesche",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f015d1691c8024d8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T01:15:59+02:00"
-    },
-    {
-      "id": 26,
-      "name": "Shadowhawk Taschenlampe Led 500,000 Lumen, Extrem Hell Taschenlampe USB Aufladbar Taktische Taschenlampen Mit holster XHP70.2, IP67 Wasserdicht 5 Lichtmodi für ",
-      "category": "werkzeug",
-      "price": 17.96,
-      "priceBefore": 22.99,
-      "discount": 22,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51aOCHaYWvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/826da27362f9af95?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T01:15:54+02:00"
-    },
-    {
-      "id": 313106,
-      "name": "DJI Osmo Pocket 3 Standard Mehrere Zubehörteile Bundle | vlog Kamera 4K mit 1-Zoll-CMOS und 4K/120 fps Video, 3-Achsen-Stabilisierung, digital Kamera, schnelles",
-      "category": "elektronik",
-      "price": 389.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417k6XyVOoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/144a175b067482ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T01:15:14+02:00"
     }
   ]
 }
