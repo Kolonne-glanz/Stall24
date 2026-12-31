@@ -1,24 +1,41 @@
 {
-  "updated_at": "2026-12-31T05:18:23.979652+00:00",
+  "updated_at": "2026-12-31T05:20:41.655639+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
     {
-      "id": 320931,
-      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Hellr",
-      "category": "mode",
-      "price": 9.6,
-      "priceBefore": 38.99,
-      "discount": 75,
+      "id": 319752,
+      "name": "Teleskop Astronomie Kinder Erwachsene, 70/300 mm für Mond & Landschaft | 15X–150X, FMC-Linsen, 5×24 Sucher & 90° Zenitspiegel, Verstellbares Aluminium-Stativ, F",
+      "category": "elektronik",
+      "price": 49.99,
+      "priceBefore": 99.99,
+      "discount": 50,
       "coupon": "",
-      "hasCoupon": true,
+      "hasCoupon": false,
       "subscribeAndSave": false,
       "changeSeller": false,
       "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31hdTWaPRsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e97b4037a64852ef?tag=pirate-deals-21",
+      "image": "https://m.media-amazon.com/images/I/310H+c+ywwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d6e889e6eb0df7e?tag=pirate-deals-21",
       "source": "piratedeals.de",
-      "updated": "2026-12-31T06:18:09+02:00"
+      "updated": "2026-12-31T06:19:39+02:00"
+    },
+    {
+      "id": 320932,
+      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Aprik",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 44.97,
+      "discount": 79,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41zHQKVYSAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/885ff442aa233df5?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:19:24+02:00"
     },
     {
       "id": 250754,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/df9c845b8f0f48f2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:29:24+02:00"
-    },
-    {
-      "id": 102624,
-      "name": "DEATH STRANDING 2: ON THE BEACH",
-      "category": "medien",
-      "price": 37.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Y+vT9gX6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5047f15013e287a2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:27:29+02:00"
     }
   ]
 }
