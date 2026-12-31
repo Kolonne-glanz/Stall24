@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:18:25.572748+00:00",
+  "updated_at": "2026-12-31T12:20:42.784962+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321504,
+      "name": "Figarge Strickmütze Damen Slouch Beanie Mütze Street Style Slouch Strickmütze mit Warmem Grobstrick Wintermützen Klassische Weiche Beanie Hut (DE/NL/SE/PL, Alph",
+      "category": "mode",
+      "price": 2.99,
+      "priceBefore": 10.99,
+      "discount": 73,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Mml7MZM+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/55c875892d9f6595?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:20:29+02:00"
+    },
+    {
+      "id": 316319,
+      "name": "PANDORA Funkelnde Mond Stern Collier Halskette, Sterlingsilber 45 | Mond- und Sternmotive, Cubic Zirkonia und 2 verstellbare Längen",
+      "category": "mode",
+      "price": 39.0,
+      "priceBefore": 75.0,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31XqYh-63zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5a63f906dced937?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:18:54+02:00"
+    },
     {
       "id": 7404,
       "name": "Govee Bluetooth Thermometer Hygrometer Innen, Digitale Thermometer 1 Stück | Präzise Temperatur Luftfeuchtigkeitsmesser mit App, Taupunkt/VPD, Benachrichtigungs",
@@ -1804,23 +1838,6 @@
       "url": "https://s.pirat.deals/7acd775d7130a25d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T12:06:04+02:00"
-    },
-    {
-      "id": 316319,
-      "name": "PANDORA Funkelnde Mond Stern Collier Halskette, Sterlingsilber 45 | Mond- und Sternmotive, Cubic Zirkonia und 2 verstellbare Längen",
-      "category": "mode",
-      "price": 39.0,
-      "priceBefore": 75.0,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31XqYh-63zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b5a63f906dced937?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T12:03:49+02:00"
     },
     {
       "id": 321395,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a8269119b36aa2af?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:36:04+02:00"
-    },
-    {
-      "id": 321247,
-      "name": "Maacie Winter Umstandsmantel aus Baumwolle Alltags-Outdoor-Umstandsjacke | Abnehmbare Einsätze,große Taschen und eine mit Fell gefütterte Kapuze machen es geeig",
-      "category": "mode",
-      "price": 59.99,
-      "priceBefore": 99.99,
-      "discount": 40,
-      "coupon": "5JG9S2NG",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ay4ibCOeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/77e00f77f3e701ec?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:35:19+02:00"
     }
   ]
 }
