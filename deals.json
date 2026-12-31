@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:52:21.358646+00:00",
+  "updated_at": "2026-12-31T21:54:20.896438+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 278077,
+      "name": "Sterntaler Hausschuh aus Wollfilz, braun, Größe 23 | Hausschuh aus Wollfilz mit Sterntaler Logo, praktischem Klettverschluss und rutschfester, biegsamer Sohle",
+      "category": "mode",
+      "price": 19.54,
+      "priceBefore": 29.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31w+-n5PlsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa8f658001b9187c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:52:39+02:00"
+    },
     {
       "id": 301808,
       "name": "Kemes Boxershorts Herren 10er Pack aus Baumwolle ohne Kratzenden Zettel Gr. S - 4XL",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/e12cdabb3517cdfe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:06:24+02:00"
-    },
-    {
-      "id": 294742,
-      "name": "SIMIYA Damen Thermounterwäsche Set Innenfleece Ultraleicht Winter 1er 2er | Warme Thermounterwäsche langes Oberteil U Ausschnitt Skiunterwäsche(Schwarz,S)",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ffNJQP1vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4ad0ca4cb544756?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:06:14+02:00"
     }
   ]
 }
