@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:36:26.995618+00:00",
+  "updated_at": "2026-12-31T11:38:23.617183+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304185,
+      "name": "SFreeBo Weihnachten Baby Outfit Junge Babykleidung Jungen Gestreiftes Langarm 3PCS Neugeborene Baby Kleidung für jungen 3-6 monate",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 21.99,
+      "discount": 55,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41wdcgznBIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ec3a824e89f7210?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:37:39+02:00"
+    },
+    {
+      "id": 33975,
+      "name": "Tamaris Damenuhr mit Lederband – Runde Schlichte Armbanduhr für Damen 36 mm - Armbanduhr - Roségold und Lederband Grau",
+      "category": "mode",
+      "price": 35.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31zDTpRbN9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/60d0e6ad98d2b8bd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:37:34+02:00"
+    },
     {
       "id": 309427,
       "name": "CURSOR Walking Pad, Laufband mit Steigung 10km/h Laufband Für Zuhause 159kg | Laufband für Zuhause Klappbar mit Handläufen, 3,0HP Motor, Treadmill for Home",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/10150fa257bb91ce?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:59:24+02:00"
-    },
-    {
-      "id": 321185,
-      "name": "Twentee Bio Matcha Pulver, Ceremonial Grade aus Japan (Kagoshima), 100% Natürlich Grüntee Pulver, Traditioneller Japanischer Matcha für Teezeremonie, Matcha Lat",
-      "category": "lebensmittel",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Cgg16yPKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6a9c89f57c28e13e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:58:34+02:00"
-    },
-    {
-      "id": 264687,
-      "name": "LOVEVOOK Rucksack Damen, 15,6 Zoll Laptop Schulrucksack Mädchen Teenager mit Laptopfach, Wasserdichter Schultasche Daypack Elegant für Schule Uni Reise Arbeit, ",
-      "category": "mode",
-      "price": 16.39,
-      "priceBefore": 32.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41897NHqx4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7f47983a8f04f044?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:57:04+02:00"
     }
   ]
 }
