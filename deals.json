@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:54:24.173806+00:00",
+  "updated_at": "2026-12-31T11:56:25.966438+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 242104,
+      "name": "Philips Ersatzscherkopf für elektrische Rasierer der Series 7000 & 5000 (Modell SH71/50), Rostfreier Edelstahl",
+      "category": "drogerie",
+      "price": 26.99,
+      "priceBefore": 49.99,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41yDSQIBfbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3cc7c5cfa395defd?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:55:34+02:00"
+    },
+    {
+      "id": 65846,
+      "name": "MERRIMAC Slipper Memory-Schaum rutschfest Schwarz, 43-44 EU | Maschinenwaschbar, Atmungsaktiv, Leicht, Für Drinnen Und Draußen, Langlebig, Mehrere Farben",
+      "category": "mode",
+      "price": 17.99,
+      "priceBefore": 27.99,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/511gsZ8JkiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b79d530c9b0d082?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:54:54+02:00"
+    },
     {
       "id": 295793,
       "name": "mimixiong Babydecke - 100% Babydecke Baumwolle - atmungsaktive Baby Decke - Kuscheldecke Baby Geschenk Junge & Mädchen (Beige)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/bdaec31585e1ca6e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:10:34+02:00"
-    },
-    {
-      "id": 321209,
-      "name": "WORK IDEA Herren Slim-Fit Stretch Arbeitsjacke: Strategisch verstärkt– professionelle Eleganz mit modernem Komfort",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31FyLKltpyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e384bbac89e64b40?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:09:59+02:00"
-    },
-    {
-      "id": 321208,
-      "name": "Kidpop Toast Vierradfahrzeug Kinder laufwagen, Beige | Konvertierbares Fahrzeug, dreifacher Anti-Kipprahmen, Abnehmbarer Sitz, lebensmittelechter Korb, geeignet",
-      "category": "spielzeug",
-      "price": 47.6,
-      "priceBefore": 79.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41j3BeD2awL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2dd6e86e6db8f0d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:09:54+02:00"
     }
   ]
 }
