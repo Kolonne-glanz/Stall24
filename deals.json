@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T04:58:25.720397+00:00",
+  "updated_at": "2026-12-31T05:01:03.820933+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320917,
+      "name": "Old Mother Hubbard Classic Crunchy Natural Dog Treats, P-Nuttier Small Biscuits, 20-Ounce Bag by",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 49.93,
+      "discount": 62,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41ReflsXGJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cf9107e86e130358?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:59:19+02:00"
+    },
+    {
+      "id": 320916,
+      "name": "CABODYALS 2 m Rosa Kunstfell Stoffrolle Chenille Stäbchen Flauschige Flauschige Streifen Zotteliges Wickelband Für Winter Und Weihnachten Girlandenbesatz Zum Nä",
+      "category": "haushalt",
+      "price": 8.69,
+      "priceBefore": 15.45,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319WSiMOrnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2cfc1cc051d8c076?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:58:59+02:00"
+    },
     {
       "id": 285000,
       "name": "Sanitas 273.22 SHK 28 Heizkissen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/052149e998bb5ad5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:15:10+02:00"
-    },
-    {
-      "id": 298801,
-      "name": "Aioneus USB C Kabel 2m 100W PD 3.0 Schnellladekabel USB C auf USB C Kabel | Nylon Geflochten USB C Ladekabel für iPhone 18 Pro Max/17/16, Samsung Galaxy S25/S26",
-      "category": "elektronik",
-      "price": 4.74,
-      "priceBefore": 7.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Jkk7b3qKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f51081fdb985b10?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:12:14+02:00"
-    },
-    {
-      "id": 320662,
-      "name": "KS Tools 100.4015 Reifenmontagepaste 5 kg, schwarz | zur Montage und Demontage von Gummireifen auf Stahl- oder Aluminiumfelgen, geeignet für PKW, Kleintransport",
-      "category": "werkzeug",
-      "price": 16.49,
-      "priceBefore": 26.06,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415FRSJ3zgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/84946f94fd5c3a37?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:11:14+02:00"
     }
   ]
 }
