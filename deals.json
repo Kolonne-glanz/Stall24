@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:46:26.351842+00:00",
+  "updated_at": "2026-12-31T01:48:23.284706+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 262662,
+      "name": "Superfit Jungen Maverick GRAU/Weiss 2000",
+      "category": "mode",
+      "price": 27.95,
+      "priceBefore": 74.95,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/216JqsK6F+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f821d39fee5b7f9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:46:54+02:00"
+    },
     {
       "id": 320835,
       "name": "Low Loose to The Bone",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/8589c2622865e900?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:01:19+02:00"
-    },
-    {
-      "id": 302299,
-      "name": "Remington Elektrischer Folienrasierer F4, Nass- und Trockenrasierer | 100% Wasserdicht, Comfort Detailtrimmer, 3-Tage-Bart-Styleraufsatz mit Schutzkappe, Modell",
-      "category": "drogerie",
-      "price": 32.9,
-      "priceBefore": 59.99,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41ojTV7emiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa3abadd577e8637?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:00:59+02:00"
     }
   ]
 }
