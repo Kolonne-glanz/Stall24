@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T01:56:42.982188+00:00",
+  "updated_at": "2026-12-31T01:58:22.316411+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 291428,
+      "name": "Bandai ONE PIECE IB-09 - Illustration Box Vol. 9-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 79.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51SE+1TZ6EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bec1fddce748532?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:57:34+02:00"
+    },
+    {
+      "id": 291425,
+      "name": "Bandai ONE PIECE IB-10 - Illustration Box Vol. 10-4 Booster (2 OP17 + 2 OP18) - 2 Promo Karten - EN - mit LMS Trading Grußkarte",
+      "category": "spielzeug",
+      "price": 99.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/610R7QDCj6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/165eaabe2367976f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:56:44+02:00"
+    },
     {
       "id": 320838,
       "name": "Odizli Festliches Kleid Mädchen Kinder Sommer Vintage Spaghettiträger Blumen Stickerei A-Linie Sommerkleid Tüllkleid Hochzeit Einschulung Mädchenkleider Kinderk",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e98bbe58110364fe?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:03:14+02:00"
-    },
-    {
-      "id": 315032,
-      "name": "bella 2-Scheiben-Toaster mit extra breiten Toastschlitzen und herausnehmbarem Krümelfach – 6 Bräunungsstufen, Abschaltautomatik und Aufwärmfunktion – Toastbrot,",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 24.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41yIiQL8xJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/071c52231e49f32f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:02:29+02:00"
-    },
-    {
-      "id": 278353,
-      "name": "Coffee 2030 Filterkaffeemaschine mit Thermoskanne - 12 Tassen, 980W | Isolierkanne aus Edelstahl, Tropfstopp & Abschaltautomatik, 1x4 Kaffeemaschine mit Wassers",
-      "category": "haushalt",
-      "price": 29.95,
-      "priceBefore": 54.95,
-      "discount": 45,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41p+aaH5VtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/34cf3aa747b8cef4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:01:44+02:00"
     }
   ]
 }
