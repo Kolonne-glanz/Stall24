@@ -1,8 +1,59 @@
 {
-  "updated_at": "2026-12-31T09:28:24.181810+00:00",
+  "updated_at": "2026-12-31T09:30:53.657531+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 140052,
+      "name": "Lamicall Tablet Ständer, Tablet Halterung Tisch, Tabletständer Schreibtisch | [360° Drehbar & Faltbar] Verstellbarer iPad Ständer Tablethalterung, iPad Halter f",
+      "category": "elektronik",
+      "price": 13.94,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Ua3RJQA0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/295db020c62ef37e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:29:29+02:00"
+    },
+    {
+      "id": 321239,
+      "name": "Lelepet Hundemantel für den Winter, Warme Hundejacke mit integriertem Geschirr, Winddicht Mantel mit Fleece Gefüttert für Hunde, Reflektierende Hundeweste für K",
+      "category": "sonstiges",
+      "price": 9.99,
+      "priceBefore": 21.66,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41dIz9zXhjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/32b6e66ca5f3405c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:28:49+02:00"
+    },
+    {
+      "id": 118361,
+      "name": "UGREEN USB WLAN Stick für PC AX900 WiFi 6 WLAN Adapter Netzwerkadapter | Eingebauter Treiber – einfache Installation. OFDMA+MU-MIMO, WPA2-PSK, 2,4G/5GHz DualBan",
+      "category": "elektronik",
+      "price": 8.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31mpFdX5ZgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a10143dbe361e84?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:28:34+02:00"
+    },
     {
       "id": 1092,
       "name": "LISEN 3 in 1 Apple Ladestation【25W & Qi2.2 Schnellladen】Magsafe Ladestation | Faltbares Design, Gute Kühlleistung, Laden Mehrerer Geräte, für iPhone 18 Pro Max/",
@@ -257,23 +308,6 @@
       "url": "https://s.pirat.deals/d6fd9a2f4790dd2a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:17:29+02:00"
-    },
-    {
-      "id": 321222,
-      "name": "Lelepet Hundemantel für den Winter, Warme Hundejacke mit integriertem Geschirr, Winddicht Mantel mit Fleece Gefüttert für Hunde, Reflektierende Hundeweste für K",
-      "category": "sonstiges",
-      "price": 9.99,
-      "priceBefore": 21.16,
-      "discount": 53,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41dIz9zXhjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3899a4c2139af5c2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:17:24+02:00"
     },
     {
       "id": 321221,
@@ -1819,23 +1853,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/51pkaZkMRKL._SL500_.jpg",
       "url": "https://s.pirat.deals/69bdeafab681289f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:19:04+02:00"
-    },
-    {
-      "id": 118361,
-      "name": "UGREEN USB WLAN Stick für PC AX900 WiFi 6 WLAN Adapter Netzwerkadapter | Eingebauter Treiber – einfache Installation. OFDMA+MU-MIMO, WPA2-PSK, 2,4G/5GHz DualBan",
-      "category": "elektronik",
-      "price": 8.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31mpFdX5ZgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3a10143dbe361e84?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:19:04+02:00"
     },
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d6eca30539373e37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T07:24:49+02:00"
-    },
-    {
-      "id": 5642,
-      "name": "Brennenstuhl Ecolor Steckdosenleiste 4-fach | Mehrfachsteckdose mit Schalter und 1,5m Kabel, schwarz/weiß",
-      "category": "werkzeug",
-      "price": 6.2,
-      "priceBefore": 9.99,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31oUrcNGciL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2ef9bbff0cb378a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T07:23:20+02:00"
     }
   ]
 }
