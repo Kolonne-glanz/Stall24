@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T15:11:05.614586+00:00",
+  "updated_at": "2026-12-31T15:12:25.584537+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321827,
+      "name": "Ekouaer Herren Pyjama Lang Schlafanzug Set Baumwolle Rundhals Langarm Shirt mit Tasche Pyjamahose Zweiteilig Nachtwäsche Dunkelblau L",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 30.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41S7RrCivEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c33c3eff9de2b68c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:12:09+02:00"
+    },
+    {
+      "id": 286702,
+      "name": "BOUTOP 60W [Apple MFi Zertifiziert] Lightning auf USB C Adapter für Schnelles Laden Kompatibel mit iPhone 17/16/15 Pro Max, MacBook, iPad Air/Pro - [1 Stück, Ro",
+      "category": "elektronik",
+      "price": 3.99,
+      "priceBefore": 4.74,
+      "discount": 16,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31V3IRmAnJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c37a558a9ec3e951?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:11:09+02:00"
+    },
     {
       "id": 147422,
       "name": "GOURMETmaxx Eierkocher für bis zu 7 Eier | Elektrischer und energiesparender Egg Cooker für individeulle Härtegrade | Inkl. Messbecher mit Ei-Pick für perfekte ",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/bcc76eb20b56c4ed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T14:03:14+02:00"
-    },
-    {
-      "id": 17067,
-      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
-      "category": "drogerie",
-      "price": 34.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73372c7da0c81812?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:03:04+02:00"
-    },
-    {
-      "id": 321574,
-      "name": "Santalina Glückskerze Duftkerze mit versteckter Botschaft – Sweet Candy Berry, 450 g Sojawachs im Glas, Holzdocht mit Knistern, Aromatherapie Kerze, Geschenk fü",
-      "category": "haushalt",
-      "price": 14.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41BsChP9jzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/18f5f598978fc385?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:02:19+02:00"
     }
   ]
 }
