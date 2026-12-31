@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:58:24.514875+00:00",
+  "updated_at": "2026-12-31T21:00:56.883292+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304225,
+      "name": "Lomadox Badmöbel Hängeschrank Wandschrank Wotan Eiche Nb. Nb., 1-türig, B/H/T ca. 35/75/22 cm",
+      "category": "haushalt",
+      "price": 92.6,
+      "priceBefore": 157.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41nIg7w+tJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c06bb05b2d834ea?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:58:39+02:00"
+    },
     {
       "id": 306465,
       "name": "Blink Outdoor 4 Kamera mit Batterie-Erweiterungspack, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Verlängerte Batterielaufzeit, Zwei-Wege-Audio, Nac",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/62efeda6b49af4ac?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:24:54+02:00"
-    },
-    {
-      "id": 322033,
-      "name": "AShanlan Plüsch Bettwäsche 200x200 cm Warm Winterbettwäsche Set Braun | Winter Bettbezug mit 2 Kissenbezug 80x80 cm, Cashmere Touch, Flauschig Teddy Fleece, Oek",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51d5UNIfK9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/83652f5b763c1b1b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:23:24+02:00"
     }
   ]
 }
