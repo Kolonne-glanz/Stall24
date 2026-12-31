@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T00:28:46.893875+00:00",
+  "updated_at": "2026-12-31T00:30:52.523420+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320782,
+      "name": "BaByliss Cosmos Haartrockner – 2100W Leichter Föhn mit Diffusor, Silber | Leistungsstarker, Schlanke haarföhn, Anti-Frizz Ionen-Technologie, 3 Heiz- & 2 Geschwi",
+      "category": "drogerie",
+      "price": 32.0,
+      "priceBefore": 49.9,
+      "discount": 36,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41XTdaYJGgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5af35a955755dd13?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:29:14+02:00"
+    },
+    {
+      "id": 169195,
+      "name": "KitchenAid Wasserkocher 1,7L Temperaturwahl Empire Rot | Grüner Tee, Kräutertee oder Filterkaffee punktgenau erhitzt; Familienkapazität, Kalkfilter und langlebi",
+      "category": "haushalt",
+      "price": 128.52,
+      "priceBefore": 199.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41eGMQ1vDpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffb3c881558677f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:28:59+02:00"
+    },
     {
       "id": 320780,
       "name": "Sxhlseller Ersatzmikrofon für, Professionelles Mikrofon mit Klarer Rauschunterdrückung, Mikrofonersatz für G733 Lightspeed Wireless Headset",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/be1783fc3bd5c595?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:38:24+02:00"
-    },
-    {
-      "id": 215049,
-      "name": "Vitabay Vitamin D3 Depot 20.000 I.E. – 120 vegane Tabletten aus Flechten | 1 Tablette alle 20 Tage (entspricht 1.000 I.E. bzw. 25 µg täglich) – laborgeprüft",
-      "category": "drogerie",
-      "price": 9.44,
-      "priceBefore": 15.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414EZhMt-0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/11078c8e7e333bdc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:36:49+02:00"
-    },
-    {
-      "id": 299278,
-      "name": "Amazon Echo Time (neu), Graphit | Smarter Wecker, Personalisierbare Uhren-Designs, Geräuschlandschaften, Smart-Home-Hub, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 104.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21R1FIH+VwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5a7291fe6e4e06e5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:36:49+02:00"
     }
   ]
 }
