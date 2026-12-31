@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:52:28.183004+00:00",
+  "updated_at": "2026-12-31T04:54:27.212860+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 285000,
+      "name": "Sanitas 273.22 SHK 28 Heizkissen",
+      "category": "drogerie",
+      "price": 25.83,
+      "priceBefore": 68.99,
+      "discount": 63,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41IrhJgjOtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fbe0935b0b3d248?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:53:19+02:00"
+    },
     {
       "id": 320914,
       "name": "Falechay 10 Paar Sneaker Socken Damen 35-38 Kurze Socken Schwarz-Weiß-Grau | Baumwolle,Halbsocken,Sportsocken,Laufsocken,Unisex Sneakersocken",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/84946f94fd5c3a37?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:11:14+02:00"
-    },
-    {
-      "id": 311630,
-      "name": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT WHEAT NUBUCK",
-      "category": "mode",
-      "price": 105.99,
-      "priceBefore": 180.0,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/3172CK-TksL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cde1380a3df1ba49?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:08:29+02:00"
     }
   ]
 }
