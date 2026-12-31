@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T16:50:51.382205+00:00",
+  "updated_at": "2026-12-31T16:52:23.556414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322001,
+      "name": "MUSTANG Herren Style Tramper Straight Jeans Mittelblau 40W / 34L",
+      "category": "mode",
+      "price": 25.6,
+      "priceBefore": 89.99,
+      "discount": 72,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ZVmhFNQzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3efc7d2055ab525a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:51:59+02:00"
+    },
+    {
+      "id": 322000,
+      "name": "11.5 Zoll Ringlicht mit Stativ und Handyhalter, 40 RGB-Modi, 13 Helligkeit | Tisch LED Ring Light Kamera Handystativhalter mit Ringleuchte für YouTube, Selfie, ",
+      "category": "elektronik",
+      "price": 28.49,
+      "priceBefore": 30.39,
+      "discount": 6,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51cTlRgxmiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/222ed3ca1f39098d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T17:51:14+02:00"
+    },
     {
       "id": 312387,
       "name": "NICI Kuscheltier Hase 20cm - braun - 62676 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Gesche",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/dbaba43a48a54781?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:27:04+02:00"
-    },
-    {
-      "id": 66997,
-      "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
-      "category": "spielzeug",
-      "price": 10.49,
-      "priceBefore": 19.99,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/13d46d77ec77a833?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:26:54+02:00"
-    },
-    {
-      "id": 321745,
-      "name": "Erima Damen Leichtathletik Laufjacke (8060703), schwarz/weiß, 36",
-      "category": "sonstiges",
-      "price": 17.64,
-      "priceBefore": 32.9,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41KaaTk3BeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d623f7a3c0533365?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:26:29+02:00"
     }
   ]
 }
