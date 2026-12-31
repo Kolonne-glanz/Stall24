@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T09:01:03.748642+00:00",
+  "updated_at": "2026-12-31T09:02:24.871438+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 284514,
+      "name": "Aseniza Schlafanzug Herren Lang Pyjama Baumwolle Winter Männer Grau,XL | Weicher Langarm Nachtwäsche Zweiteilige Pyjamas mit Langarmshirt und Schlafanzughose",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 32.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ESFCO61EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3758a4a26ec906ba?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:02:24+02:00"
+    },
+    {
+      "id": 315907,
+      "name": "Lefant M210 PRO Omni Saugroboter mit Wischfunktion & Rollenmopp, 20.000 Pa | 100% Anti-Verhedderung,20 cm selbstreinigende Walze,Kaltlufttrocknung, dToF-Navigat",
+      "category": "elektronik",
+      "price": 178.49,
+      "priceBefore": 399.99,
+      "discount": 55,
+      "coupon": "7L1OELDG",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41r8p1VkERL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f78bed91a49372e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:02:14+02:00"
+    },
     {
       "id": 321190,
       "name": "Rieker Herren Schnürer 11001-25 grau Gr. 43",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/630d60ca69f6c70b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T06:14:34+02:00"
-    },
-    {
-      "id": 320926,
-      "name": "Austausch des Mikrofongitters, Kompakter Mesh-Mikrofongitterkopf mit Integrierter Schaumstoff-Windschutzscheibe, Rostfreie Geräuschreduzierung für SM58LC (Rot)",
-      "category": "elektronik",
-      "price": 2.18,
-      "priceBefore": 16.31,
-      "discount": 87,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/517mqy-gE5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0418521e5b4052de?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:11:29+02:00"
-    },
-    {
-      "id": 271500,
-      "name": "Columbia 2086944cb Powder Lite Ii Hooded Jac Schwarz S EU",
-      "category": "sonstiges",
-      "price": 64.9,
-      "priceBefore": 150.0,
-      "discount": 57,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41XS1+0KYAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93ea92cbc8fe6953?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:11:29+02:00"
     }
   ]
 }
