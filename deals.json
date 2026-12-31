@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:14:26.384651+00:00",
+  "updated_at": "2026-12-31T03:16:26.618562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295249,
+      "name": "TOSY Flying Ring – 36 RGB-LEDs, superhell, Weihnachts- & Geburtstagsgeschenk für Kinder & Teenager, Auto-Licht, sicher & weich, wasserdicht, leichtes Pool- & St",
+      "category": "spielzeug",
+      "price": 9.49,
+      "priceBefore": 27.99,
+      "discount": 66,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51hz22qMFuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ccf2757db59dbfbe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:15:04+02:00"
+    },
     {
       "id": 218657,
       "name": "FLANUR Heizlüfter 1500W PTC-Keramik, energiesparend, ECO-Modus,40cm,Schwarz | Mit Thermostat, Überhitzungs- und Kippschutz, geräuscharm, Timer, 70° Oszillation,",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ff14a0d9430aadb9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:52:39+02:00"
-    },
-    {
-      "id": 320637,
-      "name": "JUANKIKI 4 Paar Creolen Gold Für Frauen",
-      "category": "mode",
-      "price": 9.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/319JtScHSYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b819cd07c486618f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:52:04+02:00"
     }
   ]
 }
