@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:58:24.911621+00:00",
+  "updated_at": "2026-12-31T13:01:07.714460+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 241044,
+      "name": "Elizabeth Arden White Tea Pure Indulgence Parfümierte Körpercreme 400 ml | Körpercreme mit Sheabutter und White Tea Extrakt, spendet Feuchtigkeit und hinterläss",
+      "category": "drogerie",
+      "price": 18.0,
+      "priceBefore": 29.0,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31IXtGytqFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3210ffdaa8a7752?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:00:59+02:00"
+    },
+    {
+      "id": 321568,
+      "name": "CRAFTYMELODY Wandkunstdrucke Zum Thema „Retro Lesethema“ 9er Set Vintage Buchposter Wanddekoration Straßenkunst Heimkunstwerke Für Die Heimdekoration 8x10(1) cm",
+      "category": "haushalt",
+      "price": 4.19,
+      "priceBefore": 20.67,
+      "discount": 80,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51lGjI5gfiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/577bec18eb64387f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:58:39+02:00"
+    },
     {
       "id": 321567,
       "name": "s.Oliver Herren Strickjacke – Regular Fit, Stehkragen, Reißverschluss",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3a500451e002fc9b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:17:14+02:00"
-    },
-    {
-      "id": 321313,
-      "name": "Gymnastikstange Kinder mit 5 Höhenstufen, Faltbare Reckstange Indoor | Turnreck mit Ringen & Handschützer, Werkzeuglose Montage, Rutschfest und Kippsicher Bis 6",
-      "category": "sonstiges",
-      "price": 44.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41slp5SHsjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9887a1fd90f5758e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:16:54+02:00"
-    },
-    {
-      "id": 321312,
-      "name": "Ekouaer Damen Morgenmantel Lang Kimono Dressing Gown Marineblau M | mit Innerer Riemen & verstellbaren Bindegürtel, 2 Seitentaschen, leichtes Lounge Robe, Badem",
-      "category": "mode",
-      "price": 8.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31DaQjQ7MlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80a747f9f374fc59?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:15:49+02:00"
     }
   ]
 }
