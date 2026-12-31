@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T12:52:38.234521+00:00",
+  "updated_at": "2026-12-31T12:54:23.284632+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 82812,
+      "name": "FanttikRide C9 Pro Elektroroller für Kinder 8-12, 8/12/16 km/h, Schwarz | Bunte Regenbogenlichter, 8 km Reichweite, LED-Anzeige, höhenverstellbar, faltbar, für ",
+      "category": "sonstiges",
+      "price": 119.68,
+      "priceBefore": 195.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31prIpbqvZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68b78f7f0be05ef2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:53:19+02:00"
+    },
     {
       "id": 321561,
       "name": "Tommy Hilfiger Herren Badeshorts Medium Drawstring Mittellang, Rot (Daring Scarlet), S",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/39649a8f3c5a20c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:13:34+02:00"
-    },
-    {
-      "id": 321306,
-      "name": "Ekouaer Damen Morgenmantel Lang Kimono Dressing Gown Dunkelgrau 2XL | mit Innerer Riemen & verstellbaren Bindegürtel, 2 Seitentaschen, leichtes Lounge Robe, Bad",
-      "category": "mode",
-      "price": 8.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31p+NuMu5KL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68834097f997b77e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:12:59+02:00"
     }
   ]
 }
