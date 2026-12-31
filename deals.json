@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:24:23.430562+00:00",
+  "updated_at": "2026-12-31T11:26:27.855730+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 273580,
+      "name": "adidas Unisex Kinder Hoops Mid Classic Shoes, FTWR White/Core Black/Orbit Grey, 38 2/3 EU",
+      "category": "mode",
+      "price": 32.5,
+      "priceBefore": 50.0,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21VpiI+88dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9d1496390c32b17?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:25:39+02:00"
+    },
+    {
+      "id": 182235,
+      "name": "MORE Chunky Flavour, Blueberry Cheesecake, 150 g | Geschmackspulver zum Süßen, ohne viel Zucker und Kalorien, mit Inulin und Laktase - made in Germany",
+      "category": "drogerie",
+      "price": 8.72,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/414rESvnsJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10a22d085cf2bdb4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:24:49+02:00"
+    },
     {
       "id": 311258,
       "name": "Missleep Nackenstützkissen, ergonomisches Kissen, Schmetterlingskissen, Zwei Höhen für Seiten-, Rücken- und Bauchschläfer, Memory Foam Kissen mit Kühlbezug, Wei",
@@ -3217,23 +3251,6 @@
       "updated": "2026-12-31T10:24:49+02:00"
     },
     {
-      "id": 182235,
-      "name": "MORE Chunky Flavour, Blueberry Cheesecake, 150 g | Geschmackspulver zum Süßen, ohne viel Zucker und Kalorien, mit Inulin und Laktase - made in Germany",
-      "category": "drogerie",
-      "price": 8.72,
-      "priceBefore": 9.68,
-      "discount": 10,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414rESvnsJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10a22d085cf2bdb4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:23:19+02:00"
-    },
-    {
       "id": 24699,
       "name": "COOLJOYA Magnetische Bausteine, Magnetbausteine Spielzeug ab 2 3 4 5 Jahre | Magnetspiel STEM Montessori Spielzeug ab 2 3 4 5 Jahre, Magnete Kinder, Ostern Gesc",
       "category": "spielzeug",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/4d370d562c6b03bd?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:45:09+02:00"
-    },
-    {
-      "id": 285239,
-      "name": "JDY Damen Jdycatia New Ancle Pant Jrs Noos, Schwarz, L / 30L",
-      "category": "mode",
-      "price": 8.24,
-      "priceBefore": 24.99,
-      "discount": 67,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21y7GT7qCWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e118289b6a5aafb8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:44:24+02:00"
     }
   ]
 }
