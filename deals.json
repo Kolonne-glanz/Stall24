@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:01:06.672737+00:00",
+  "updated_at": "2026-12-31T12:02:24.142522+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 100404,
+      "name": "Maxi-Cosi Emerald 360 S i-Size, ISOFIX Autositz, 40–150 cm, Tonal Black | Baby Autositz, 0–12 Jahre, 360° FlexiSpin-Drehung, 4 Liegepositionen, G-CELL Seitenauf",
+      "category": "baby",
+      "price": 279.99,
+      "priceBefore": 429.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31gLyXLXb3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b3562201f32f8eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:01:44+02:00"
+    },
+    {
+      "id": 321471,
+      "name": "SIMPEX Läufer Teppich Braun 80x250 cm Waschbarer Kurzflor Teppich, rutschfest & weich, modernes einfarbiges Design für Schlafzimmer, Küche & Flur",
+      "category": "haushalt",
+      "price": 24.56,
+      "priceBefore": 28.9,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/516E+gCp4kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d67999c65111d76d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:01:09+02:00"
+    },
     {
       "id": 277517,
       "name": "TwoduYoo Kawaii Federmäppchen aus Silikon, Wasserdicht, Ausziehbar bis 22cm | Süßes Kawaii-Federmäppchen aus 100% Silikon. Wasserdicht, leicht zu reinigen & fle",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/61fd2bb821607de5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:15:24+02:00"
-    },
-    {
-      "id": 307363,
-      "name": "NEXT Baby Jungen Schlafstrampler ohne Fuß 4er-Pack Streifen 62-68",
-      "category": "mode",
-      "price": 26.0,
-      "priceBefore": 44.0,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41Na2LuPjzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6529d2bb19ff6eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:13:44+02:00"
-    },
-    {
-      "id": 321215,
-      "name": "6er Vorratspack Kuschelweich Weichspüler 1000ml Glücksmoment",
-      "category": "drogerie",
-      "price": 13.73,
-      "priceBefore": 26.99,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41IPytVAI5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ef6fa093ea0477d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:13:34+02:00"
     }
   ]
 }
