@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T13:40:39.994542+00:00",
+  "updated_at": "2026-12-31T13:42:27.350547+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 281185,
+      "name": "6-Minuten® Abreisskalender 2027 täglich – Achtsamkeitskalender 2027 – 365 Glücksimpulse & Sprüche im Tageskalender – Abreißkalender zum Aufstellen oder Aufhänge",
+      "category": "haushalt",
+      "price": 11.99,
+      "priceBefore": 24.9,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51lQ2tLOs2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8bf5f7873cfd862e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:42:04+02:00"
+    },
+    {
+      "id": 37811,
+      "name": "PUMA CLOUDSPUN Tee - REG, T-Shirts, 525776",
+      "category": "sonstiges",
+      "price": 33.34,
+      "priceBefore": 34.95,
+      "discount": 5,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31V0w4YGSoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b5fb94ff837f426?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:41:09+02:00"
+    },
     {
       "id": 298444,
       "name": "Vitabay Omega 3 Vegan – 1100 mg Algenöl pro Tagesdosis – 120 Kapseln | DHA 600mg & 300mg EPA – 2 Kapseln täglich – mit Vitamin E – Laborgeprüft in Deutschland –",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/055f9740263222f6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:54:49+02:00"
-    },
-    {
-      "id": 321380,
-      "name": "Misolin Hausschuhe Damen Winter Wärme Kordsamt Geschlossen Pantoffeln | Unisex, Weiche Memory-Schaum, Bequeme Plüsch Slippers, Rutschfeste Sohle, Indoor Outdoor",
-      "category": "mode",
-      "price": 18.93,
-      "priceBefore": 30.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51OGnDQB2oL._SL500_.jpg",
-      "url": "https://s.pirat.deals/74edfafee1bbbce6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:51:54+02:00"
-    },
-    {
-      "id": 192901,
-      "name": "Brandit Bronx Winterjacke Schwarz M | Brusttaschen mit Klettverschluss, Seitentaschen mit Druckknöpfen, Ärmeltasche, verstellbare Kapuze, Alltagskleidung",
-      "category": "mode",
-      "price": 48.74,
-      "priceBefore": 99.9,
-      "discount": 51,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31Kmdtzvm7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/12159ffb16e74b4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:51:14+02:00"
     }
   ]
 }
