@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:20:40.595289+00:00",
+  "updated_at": "2026-12-31T17:22:36.343779+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314026,
+      "name": "G-STAR RAW Herren 3301 Slim Jeans",
+      "category": "mode",
+      "price": 46.28,
+      "priceBefore": 99.95,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31UMBJBe6kL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3787e75d20ce429?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:21:54+02:00"
+    },
+    {
+      "id": 252531,
+      "name": "Severin Duo-Waffeleisen, antihaftbeschichtet, 1.200 W, Timing | Zwei klassische Herzwaffeln, Herzwaffeleisen im Slim-Design, schwarz, 2106",
+      "category": "haushalt",
+      "price": 33.31,
+      "priceBefore": 54.99,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31KWSF+i49L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a17eb6d4690a4cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:21:29+02:00"
+    },
     {
       "id": 322029,
       "name": "febi bilstein 182716 Zubehörsatz für Bremsbelagsatz, 1 Stück | Kompatibel mit: AUDI A1, A1 Sportback, A3, A3 Cabriolet, A3 Sportback, A4 Allroad B8, A4 B8, A4 B",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/b1d05e7d322db417?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:43:34+02:00"
-    },
-    {
-      "id": 321776,
-      "name": "Gildan Herren Ultra Cotton T-Shirt - Braun - Klein",
-      "category": "mode",
-      "price": 19.97,
-      "priceBefore": 98.87,
-      "discount": 80,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/415R3vWDxKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87880a412fddab41?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:43:19+02:00"
-    },
-    {
-      "id": 321775,
-      "name": "adidas Unisex-Child Aqua Adilette Sandal, Core Black/Cloud White/Core Black, 29 EU",
-      "category": "mode",
-      "price": 7.98,
-      "priceBefore": 20.0,
-      "discount": 60,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e66006db5fda886?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:42:54+02:00"
     }
   ]
 }
