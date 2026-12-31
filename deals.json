@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T05:36:27.745345+00:00",
+  "updated_at": "2026-12-31T05:38:26.230626+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320636,
+      "name": "Tom Tailor Ohrstecker für Damen, Sterling Silber 925, mit Süßwasserzuchtperle, 15 mm, silber, Geschenkidee, Ohrschmuck, Damenschmuck, 2100555",
+      "category": "mode",
+      "price": 20.29,
+      "priceBefore": 49.99,
+      "discount": 59,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21NvQnlCtJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/562b4c2b8aa10d78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:37:34+02:00"
+    },
+    {
+      "id": 284076,
+      "name": "YESWEL Fahrradhandschuhe Herren Winter, Thermo Winterhandschuhe Touchscreen | wasserabweisend, Winddicht, 3M Thermo-Futter, Silikon-Grip, Reflektor, vorgeformte",
+      "category": "sonstiges",
+      "price": 5.99,
+      "priceBefore": 14.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CDCiiG38L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dd4aaacd249e1cc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:36:49+02:00"
+    },
     {
       "id": 319121,
       "name": "Cuisinart Solo Scoops Ice Cream Maker | Hausgemachtes Gelato & Eismaschine in 25 Minuten | Sorbet Maker | Frozen Yogurt Maker | Kompakt, platzsparend | 475ml Rü",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f4a87405249cc94f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:32:29+02:00"
-    },
-    {
-      "id": 85109,
-      "name": "Falechay Sneaker Socken Damen 39-42 Füsslinge Herren 8 Paar Schwarz Weiß | Unsichtbare Socken,No Show Socken,Anti Rutsch,Invisible,Unisex,Footies,mit Silikonpad",
-      "category": "mode",
-      "price": 10.41,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31fm3cdFNYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec12f3b4e75fa571?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:32:29+02:00"
-    },
-    {
-      "id": 320685,
-      "name": "Ekouaer Damen 2 Pack Langarmshirt Thermo Tops Schwarz+Weiß XL | figurbetont, dehnbar, weicher Thermostoff mit Micro-Fleece, ausreichend lang zur Bauchabdeckung",
-      "category": "mode",
-      "price": 14.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+kL+H57SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6664fa1a811f5778?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:31:49+02:00"
     }
   ]
 }
