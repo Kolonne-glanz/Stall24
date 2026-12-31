@@ -1666,7 +1666,6 @@
       return String(deal?.id ?? deal?.url ?? deal?.name ?? "");
     }
 
-    /* Merkliste-Logik (localStorage) */
     function loadBookmarks() {
       try {
         const raw = localStorage.getItem(BOOKMARKS_KEY);
@@ -1928,10 +1927,14 @@
         const params = new URLSearchParams(window.location.search);
         const requestedDealId = params.get("deal");
         if (requestedDealId) {
+          try {
+            window.history.replaceState({}, "", window.location.pathname);
+          } catch (_) {}
           const matched = data.deals.find(d => String(d.id) === String(requestedDealId));
-          if (matched && matched.url) {
-            const target = getDealTargetUrl(matched);
-            if (target) { window.location.replace(target); return; }
+          const target = matched ? getDealTargetUrl(matched) : "";
+          if (target) {
+            window.location.assign(target);
+            return;
           }
         }
 
