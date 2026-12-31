@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:30:49.244465+00:00",
+  "updated_at": "2026-12-31T21:32:23.226562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322317,
+      "name": "1 x 30 Stk. Dentek Comfort Clean Zahnseide Sticks, speziell für Backenzähne - Zahnreinigung der hinteren Zahnzwischenräume - Minzgeschmack - Fluorid - Zahnstoch",
+      "category": "drogerie",
+      "price": 1.99,
+      "priceBefore": 2.09,
+      "discount": 5,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41s-0yaeNrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/21f33470d801130c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:31:19+02:00"
+    },
+    {
+      "id": 16450,
+      "name": "2er-Pack 25W USB C Ladegerät für Samsung/iPhone mit 2M Super Fast Ladekabel | Netzteil Adapter für Samsung Galaxy S26/S25/S24/S23/S22/S21 Ultra/S21+/S20/Note20/",
+      "category": "elektronik",
+      "price": 12.34,
+      "priceBefore": 19.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/4157+Ai4OGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9d3c8180cb9edce?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:30:54+02:00"
+    },
     {
       "id": 198093,
       "name": "Mini Backofen 13 Liter 1200 Watt Pizzaofen 65°-230°C Timer aufklappbares Krümelblech Minibackofen Kleiner Oven",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4e97e79385983feb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:51:09+02:00"
-    },
-    {
-      "id": 114597,
-      "name": "Fokky Fitnessbänder Widerstandsbänder mit 5 Stufen | Resistance Bands mit Türanker,2*Griffen,Übungsanleitung&Tragebeutel, Gymnastikband Klimmzugband für Muskela",
-      "category": "sonstiges",
-      "price": 20.96,
-      "priceBefore": 30.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ASK+EmlVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/902372b143c15faa?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:51:04+02:00"
-    },
-    {
-      "id": 322064,
-      "name": "Timezone Cargohose Herren mit Gürtel BenitoTZ Loose Fit Cargo Hose Taschen Baumwolle, Farbe:Dark Grey (9889), Größe:40W / 30L",
-      "category": "mode",
-      "price": 79.98,
-      "priceBefore": 99.95,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317UZbZQOQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b1e30a79ca605d0?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:50:54+02:00"
     }
   ]
 }
