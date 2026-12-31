@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T19:48:26.498958+00:00",
+  "updated_at": "2026-12-31T19:50:39.431562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320613,
+      "name": "VERO MODA Female Jacke VMMALOU Regenmantel",
+      "category": "mode",
+      "price": 15.96,
+      "priceBefore": 49.99,
+      "discount": 68,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31w3xqDSRlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9ddca75a836dd59?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:49:39+02:00"
+    },
     {
       "id": 254637,
       "name": "HOMRELEXA Matratze 90x200, Taschenfederkernmatratze mit 26 cm Höhe, H3 | Gel Memory Schaumstoff, 7-Zonen Orthopädische Matratze, Atmungsaktiv, Druckentlastend, ",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5191eb0bd198053f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:16:49+02:00"
-    },
-    {
-      "id": 174657,
-      "name": "BETA NOBLE Ölsprüher zum Kochen, Öl Sprühflasche, Ölspray zum Kochen",
-      "category": "haushalt",
-      "price": 8.91,
-      "priceBefore": 10.99,
-      "discount": 19,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/414z8QE49aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/118a8dcbed0611ea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:16:19+02:00"
     }
   ]
 }
