@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T10:01:06.232256+00:00",
+  "updated_at": "2026-12-31T10:02:24.373930+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 17067,
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 64.99,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73372c7da0c81812?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:01:34+02:00"
+    },
+    {
+      "id": 300721,
+      "name": "HORISUN Damen-Push-up-BH mit V-Ausschnitt, ohne Bügel und mit sanftem Halt | BH mit vorne verstellbaren Trägern, nahtlos und gepolstert – ideal als T-Shirt-BH f",
+      "category": "mode",
+      "price": 17.25,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/319twKAkU1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/31bf6ff9181b7cd8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:01:19+02:00"
+    },
     {
       "id": 187180,
       "name": "Severin Doppel-Kochplatte für Küche, Büro oder Camping, Kleine Herdplatte mit Stufenloser Temperatureinstellung, 2.500 W, DK 1042, Silber",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/8c60846ab6fcf4f1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:12:14+02:00"
-    },
-    {
-      "id": 255077,
-      "name": "Gillette Venus Comfortglide Spa Breeze Rasierer Damen, Rosa | Inkl. 1 Nassrasierer, 4 Rasierklingen für Damenrasierer Und Rutschfestes Und Ergonomisches Handstü",
-      "category": "drogerie",
-      "price": 9.77,
-      "priceBefore": 15.99,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41wFdKEgpYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/866cdaec6e96b526?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:11:59+02:00"
-    },
-    {
-      "id": 300133,
-      "name": "Bürostuhl Ergonomischer Computerstuhl 150KG Belastbarkeit Chefsessel Verstellbare Kopfstütze Flip-up Armlehnen/110° Wippfunktion Chefsessel mit Hoher Rückenlehn",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 119.99,
-      "discount": 83,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51kYzGQ+0lL._SL500_.jpg",
-      "url": "https://s.pirat.deals/561a1ba5adb01e4c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:11:29+02:00"
     }
   ]
 }
