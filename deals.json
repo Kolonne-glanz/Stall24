@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T00:34:40.853565+00:00",
+  "updated_at": "2026-12-31T00:36:38.572384+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 219436,
+      "name": "Arendo - Stabmixer Edelstahl 1500 Watt Set - Pürierstab - stufenlose Geschwindigkeit - Turbotaste – 4-flügeliges Messer - 800 ml Messbecher – Schneebesen",
+      "category": "haushalt",
+      "price": 34.93,
+      "priceBefore": 49.95,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/412EoETnXpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3c3c458f53655a31?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T01:36:14+02:00"
+    },
     {
       "id": 271594,
       "name": "Nachtlicht Kinder, 16 Farben 5 Helligkeit Einhorn Nachtlicht Baby Stilllicht, 1200Mah Nachttischlampe Kinder, Einhorn Geschenke FüR Mädchen,Babyzimmer Deko Kawa",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5f420808f9369913?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:39:54+02:00"
-    },
-    {
-      "id": 320534,
-      "name": "Pop Up Ablaufgarnitur Waschbecken G1 1/4 Schwarz mit Überlauf | Große Druckkappe für schnelles Öffnen – der Ablauf lässt sich durch Drücken schließen und wieder",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/318oyBJO8qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4286efdd8b3c80af?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:38:39+02:00"
     }
   ]
 }
