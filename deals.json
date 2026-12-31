@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:26:25.379801+00:00",
+  "updated_at": "2026-12-31T18:28:25.440920+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 233590,
+      "name": "Soyee Magnetische Bausteine Kinderspielzeug Magnetbausteine Magnetspielzeuge Magnetische Fliesen Magnetsteine Kinder STEM Lernen Sensorische Spielzeug für 3+ Ja",
+      "category": "spielzeug",
+      "price": 17.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/519Ia9KGNgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fab017aff8a1032?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:27:04+02:00"
+    },
+    {
+      "id": 322105,
+      "name": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle (Erhältlich in Big & Tall), Marineblau, M",
+      "category": "mode",
+      "price": 11.4,
+      "priceBefore": 19.1,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31P17+Bwb1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa47e86eedeca473?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:26:29+02:00"
+    },
     {
       "id": 322104,
       "name": "Smartwatch Damen mit 7 Armbändern & Geschenkbox, 1,83\" HD Fitness Tracker | Bluetooth Anrufe, Pulsmesser SpO2 Schlafmonitor Schrittzähler, 120+ Sportmodi, Sport",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d99364209bfa612c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:21:59+02:00"
-    },
-    {
-      "id": 321850,
-      "name": "BOSS C_Padilena",
-      "category": "mode",
-      "price": 96.72,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31e5rRVjayL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0eaad7104361433?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:21:34+02:00"
-    },
-    {
-      "id": 282654,
-      "name": "BOSS, Jungen, Set mit Kapuze aus Sweatstoff, Schwarz, 5 Jahre",
-      "category": "mode",
-      "price": 92.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31R8tRjG2XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/28b4ec3fcdbf8170?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:21:24+02:00"
     }
   ]
 }
