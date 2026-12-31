@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T20:16:25.099176+00:00",
+  "updated_at": "2026-12-31T20:18:27.386906+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 239519,
+      "name": "MySimaa Wischmopp Bodenwischer mit Waschbaren Pads, 2-in-1-Bodenwischer mit Sprühfunktion, 360° Rotations Wischer, 400ml Sprühwischer, Trocken- & Nasswischer Sp",
+      "category": "haushalt",
+      "price": 12.91,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41MBMG7862L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa264c29960c5659?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:18:04+02:00"
+    },
+    {
+      "id": 322241,
+      "name": "Gillette Labs Herren Rasierer + 1 Rasierklingen-Nachfüllpackung, mit Peelingstab, Geschenk für Männer, inklusive Premium Magnetständer, Black & Gold Edition",
+      "category": "drogerie",
+      "price": 27.96,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/418liRbIKpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/509e0ae83d0fb0e6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:16:34+02:00"
+    },
     {
       "id": 322240,
       "name": "OLYCRAFT 170 Stück Alphabet Füllanhänger 26 Stile Buchstaben Formen Nageldesign Deko Goldene Buchstaben Harz Füller Legierung Harze Füllaccessoires für DIY Bast",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/58b30755e5580869?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:41:29+02:00"
-    },
-    {
-      "id": 125302,
-      "name": "STABILO - Druck-Kugelschreiber - pointball | 6er Pack",
-      "category": "haushalt",
-      "price": 9.6,
-      "priceBefore": 14.7,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/61i5HPCN0ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/801f69e038dd7329?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:41:24+02:00"
-    },
-    {
-      "id": 321987,
-      "name": "235 X 235 Mm Großes Druckbett mit Strukturierter PEI-Beschichtung für PLA, PETG, ABS, TPU, HPS, PA CF, HOLZ, Kompatibel mit Ender 3 V3, Ender 3 V3 KE, Ender 3 V",
-      "category": "elektronik",
-      "price": 5.36,
-      "priceBefore": 24.91,
-      "discount": 78,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31X06mBYrhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86bf4f512d07c462?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:40:44+02:00"
     }
   ]
 }
