@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:46:25.773947+00:00",
+  "updated_at": "2026-12-31T19:48:26.498958+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 254637,
+      "name": "HOMRELEXA Matratze 90x200, Taschenfederkernmatratze mit 26 cm Höhe, H3 | Gel Memory Schaumstoff, 7-Zonen Orthopädische Matratze, Atmungsaktiv, Druckentlastend, ",
+      "category": "elektronik",
+      "price": 119.99,
+      "priceBefore": 179.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qGKEJ4WoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/13f4b17c36eb1dbb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:47:29+02:00"
+    },
+    {
+      "id": 70661,
+      "name": "Pelikan Filzstifte Colorella Duo,10 Farben im Kunststoff-Etui, 10 Stück | Fasermaler",
+      "category": "haushalt",
+      "price": 3.05,
+      "priceBefore": 5.09,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41XQRaNnf9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c719886014d7298?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:47:24+02:00"
+    },
     {
       "id": 862,
       "name": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO 77238 | Spielzeug ab 10 Jahren für Jungen & Mädchen, Auto Set mit 2 Rennwagen und 2 Fahrer Minifiguren",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/118a8dcbed0611ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:16:19+02:00"
-    },
-    {
-      "id": 238821,
-      "name": "Magnetische Bausteine Spielzeug ab 3 jahre, Sensorik spielzeug für kinder | Magnetbausteine für Kleinkinder, Magnetspielzeug Montessori Lernspiele Kinderspiel",
-      "category": "spielzeug",
-      "price": 16.94,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51QuteEqj+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a081e5e4aa9e56b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:16:14+02:00"
-    },
-    {
-      "id": 321947,
-      "name": "Rieker Damen Z7361-00 Stiefel / 00 Gr. 40",
-      "category": "mode",
-      "price": 47.61,
-      "priceBefore": 89.95,
-      "discount": 47,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21qRL2DjspL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4053a07c2629c624?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:15:54+02:00"
     }
   ]
 }
