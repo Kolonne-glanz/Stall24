@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T08:32:25.010515+00:00",
+  "updated_at": "2026-12-31T08:34:21.774314+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 247852,
+      "name": "deuter Dreamlite L - Large Kunstfaser Schlafsack",
+      "category": "sonstiges",
+      "price": 61.97,
+      "priceBefore": 100.0,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31+xNy+sclL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0293e41bd76cec45?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:33:09+02:00"
+    },
     {
       "id": 208295,
       "name": "Nutrilovers Slow Juicer NUTRI-PRESS MAX Ganze Früchte entsaften Entsafter | 135 mm XXL-Einwurf, BPA-frei, inkl. Saft-Flasche, Slow Juice Rezeptbuch",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5732710d3e74739d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T03:59:44+02:00"
-    },
-    {
-      "id": 320884,
-      "name": "instax mini 12™ Mint-Green",
-      "category": "elektronik",
-      "price": 70.97,
-      "priceBefore": 89.99,
-      "discount": 21,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31jDRqPv85L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b0ce1da16412a04?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T03:58:24+02:00"
     }
   ]
 }
