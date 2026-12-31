@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T21:46:24.508516+00:00",
+  "updated_at": "2026-12-31T21:48:20.641793+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322330,
+      "name": "Dreo Heizlüfter für Innenräume, 2000W Elektroheizer mit Fernbedienung und Thermostat, 7 Modi, Überhitzungs- & Kippschutz, tragbarer Heizstrahler für den ganzen ",
+      "category": "werkzeug",
+      "price": 84.38,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41gHUj2G85L._SL500_.jpg",
+      "url": "https://s.pirat.deals/636dd8e5a3f74a09?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:48:04+02:00"
+    },
     {
       "id": 54584,
       "name": "Anker Nano 65W USB C Ladegerät, 3-Port PPS Schnellladegerät, iPad Ladegerät | Netzteil USB C, Schnellladen für MacBook Pro, Dell XPS, iPhone 18/17/16/15 Serie, ",
@@ -1430,23 +1447,6 @@
       "url": "https://s.pirat.deals/df54db9bfd37010f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T21:22:34+02:00"
-    },
-    {
-      "id": 197132,
-      "name": "Dreo Heizlüfter für Innenräume, 2000W Elektroheizer mit Fernbedienung und Thermostat, 7 Modi, Überhitzungs- & Kippschutz, tragbarer Heizstrahler für den ganzen ",
-      "category": "werkzeug",
-      "price": 88.82,
-      "priceBefore": 109.99,
-      "discount": 19,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41lb4fG5PYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2843a1355a51cc9f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T21:21:24+02:00"
     },
     {
       "id": 211542,
