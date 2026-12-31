@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:26:35.778090+00:00",
+  "updated_at": "2026-12-31T21:28:42.281642+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 266237,
+      "name": "ECCO Damen ELAINA COMBAT BOOT Dark Clay 42 | Leichte Sohle mit Dämpfung und Flexibilität dank innovativer ECCO FLUIDFORM™ Direct Comfort Technologie.",
+      "category": "mode",
+      "price": 70.95,
+      "priceBefore": 140.0,
+      "discount": 49,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31GR5ctyMWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97a0d5becd1a1783?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:27:59+02:00"
+    },
+    {
+      "id": 295566,
+      "name": "2 Stück Spritzgebäckvorsatz, Modell 5 Spritzgebäckvorsatz 430 Edelstahl | 8 Formen, für Fleischwolf mit Verbindungsring Gebäckvorsatz Spritzgebäckaufsatz, für W",
+      "category": "haushalt",
+      "price": 4.99,
+      "priceBefore": 8.99,
+      "discount": 44,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41TxvX40JfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/104174e5b02c9d4c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:26:29+02:00"
+    },
     {
       "id": 219314,
       "name": "NUK Perfect Match Babyflaschenset | Ab 0 Monate | Passt sich dem Baby an | 3 Anti-Colic-Babyflaschen und Space-Schnuller | Disneys Winnie Puuh | 4 Stück",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3877fa6d72d21082?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:50:19+02:00"
-    },
-    {
-      "id": 125486,
-      "name": "LEGO Editions Cristiano Ronaldo – Fußball-Highlights 43012 | Spielzeug ab 10 Jahren, Jungen & Mädchen, 3D Modellbau mit Minifigur zum Sammeln, Kinderzimmer Deko",
-      "category": "spielzeug",
-      "price": 20.65,
-      "priceBefore": 29.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51J2i5B3lEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/612aa248d51ae615?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:49:34+02:00"
-    },
-    {
-      "id": 322061,
-      "name": "HAZET Rollbandmaß 2154N-5, Euro-Normklasse II, Länge 5000 mm, Breite 19 mm | Länge 5000 mm, Breite 19 mm, 256 g, L x B: 5000 mm x 19 mm, Antrieb 290020 Messwerk",
-      "category": "werkzeug",
-      "price": 7.48,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41fPoeFDpEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/92606da0100e725a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:48:04+02:00"
     }
   ]
 }
