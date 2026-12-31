@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T10:14:24.457547+00:00",
+  "updated_at": "2026-12-31T10:16:27.517883+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321312,
+      "name": "Ekouaer Damen Morgenmantel Lang Kimono Dressing Gown Marineblau M | mit Innerer Riemen & verstellbaren Bindegürtel, 2 Seitentaschen, leichtes Lounge Robe, Badem",
+      "category": "mode",
+      "price": 8.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31DaQjQ7MlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80a747f9f374fc59?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:15:49+02:00"
+    },
+    {
+      "id": 321311,
+      "name": "CLALER Herren Boxershorts Modal Unterhosen Männer 6er Pack | Retroshorts UnterwäSche Atmungsaktiv Underpants Bequeme Underwear Trunks",
+      "category": "mode",
+      "price": 14.27,
+      "priceBefore": 29.99,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31yVZKfrYoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce027c389bb1ecd6?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:15:14+02:00"
+    },
     {
       "id": 321310,
       "name": "JDY Damen JDYjusty L/S Stripe Knt Noos Jumper Pullover, Schwarz, L EU | Knit Fit, Langarm, Casual, Bei max. 30 grad waschen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/0a7824097e9091b4?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:31:44+02:00"
-    },
-    {
-      "id": 195009,
-      "name": "Melitta BellaCrema Decaf, Kaffeebohnen, Entkoffeiniert, Stärke 3/5, 1KG | Vollmundig und ausgewogen, mittlere Röstung, geeignet für Vollautomaten",
-      "category": "lebensmittel",
-      "price": 17.98,
-      "priceBefore": 21.49,
-      "discount": 16,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VorZ5AV9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/92775826538fdbef?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:31:04+02:00"
-    },
-    {
-      "id": 320240,
-      "name": "MAMA - Instant Reis Curry Garnelen - Multipack (10 X 80 GR)",
-      "category": "lebensmittel",
-      "price": 17.95,
-      "priceBefore": 25.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41bCgWUcKbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4559d5945210cfc?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:30:54+02:00"
     }
   ]
 }
