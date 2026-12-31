@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:30:54.154863+00:00",
+  "updated_at": "2026-12-31T03:32:23.386979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320897,
+      "name": "Godox V480 C V480C TTL Kamera Flash Speedlite Kompatibel mit Canon Kameras | Touch Screen Flash Speedlight,2.4G GN50 HSS 1/8000s,1.7s Recycling Time, 650 Full-P",
+      "category": "elektronik",
+      "price": 154.0,
+      "priceBefore": 175.0,
+      "discount": 12,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41fHbzXFQBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/649ff9966a85b48b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:31:14+02:00"
+    },
     {
       "id": 320896,
       "name": "NICENEEDED 24 STK Weihnachts-Press-On-Nägel, lange quadratische rot-weiße Schneeflocken-Kunstnägel, Winter French Volldeckungs-Falschnägel für Frauen DIY Weihna",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d2a2ddcbab4d2f99?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:55:44+02:00"
-    },
-    {
-      "id": 279375,
-      "name": "MARCO Erwachsenen-Buntstifte zum Ausmalen - 48-farbiges professionelles wasserlösliches Mal-Set, Holzstifte in Eisenbox, mit Pinsel & Schärfgerät(48-teiliges wa",
-      "category": "haushalt",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51kiuAq9TWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42eb1881f067520d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:54:19+02:00"
     }
   ]
 }
