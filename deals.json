@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T05:22:21.225580+00:00",
+  "updated_at": "2026-12-31T05:24:23.677856+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 29854,
+      "name": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und",
+      "category": "haushalt",
+      "price": 169.99,
+      "priceBefore": 249.99,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/318U9CYf4DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cc2bc977b84df33e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:23:24+02:00"
+    },
     {
       "id": 225824,
       "name": "BONTEC Schreibtisch Höhenverstellbar mit Tastaturablage, bis 15 kg, Weiß | Mobiles Podium und Computer-Workstation auf Rollen, als Laptop-Sitz- oder Stehschreib",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/4178ZW8DEgL._SL500_.jpg",
       "url": "https://s.pirat.deals/d204645e18235726?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:29:29+02:00"
-    },
-    {
-      "id": 160955,
-      "name": "BROKIG Laufhose Herren Kurz 2 in 1 Gym Hose Sport Shorts Dunkelgrau M | Kurze Sporthose Herren mit Innenhose, Outdoor Running Shorts Men, Laufshorts Herren mit ",
-      "category": "mode",
-      "price": 25.61,
-      "priceBefore": 49.99,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41VwqfNMRPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2cc05ff8fb4b789?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:29:29+02:00"
     }
