@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T03:01:02.556664+00:00",
+  "updated_at": "2026-12-31T03:02:41.613990+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315728,
+      "name": "AGI UD858 TURBOJET RGB 32GB Kit 2x16GB DDR5 6000MHz UDIMM PC RAM Noir | Latenz CL30, 288-Pin. Desktop-Arbeitsspeicher kompatibel mit AMD EXPO und Intel XMP. Opt",
+      "category": "elektronik",
+      "price": 595.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315eAK3alfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1d5571f3d27500c1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:02:14+02:00"
+    },
+    {
+      "id": 320886,
+      "name": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL36 PC Memory | 288-Pin UDIMM DRAM Desktop Arbeitsspeicher, unterstützt Intel XMP 3.0/AMD EXPO, CL36-40-40-",
+      "category": "elektronik",
+      "price": 594.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31nipi3H5JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3a445b80dcd7db8c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:01:49+02:00"
+    },
     {
       "id": 320885,
       "name": "instax mini 12™ Clay-White",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/562b4c2b8aa10d78?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:51:59+02:00"
-    },
-    {
-      "id": 320635,
-      "name": "Elektrische Luftpumpe, Akku-Kompressor mit Auto-Stopp, 150 PSI (10,3 bar) | Elektrische Fahrradpumpe mit digitalem Manometer, LED-Licht und Powerbank, auch für ",
-      "category": "sonstiges",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41jdEogUV0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2251db5a3dd8b561?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:51:19+02:00"
-    },
-    {
-      "id": 320634,
-      "name": "BOSS Men Tee 10256064 01 Open Blue 491 4XL",
-      "category": "mode",
-      "price": 44.95,
-      "priceBefore": 59.95,
-      "discount": 25,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21WtFCb6E9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4afc40bce0c4079a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:51:14+02:00"
     }
   ]
 }
