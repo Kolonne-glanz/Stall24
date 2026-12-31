@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T02:42:27.619976+00:00",
+  "updated_at": "2026-12-31T02:44:24.486058+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 13703,
+      "name": "LÄSSIG Kinder Brotdose Edelstahl Lunchbox mit Trennwand Adventure Tipi | Für Kindergarten und Schule, mit herausnehmbarer Trennung, robust, bruchfest, spülmasch",
+      "category": "baby",
+      "price": 12.48,
+      "priceBefore": 22.95,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31h4PSCLWaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aee1b585ad5688f1?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:43:59+02:00"
+    },
     {
       "id": 320862,
       "name": "BenQ GW2790CE 27 Zoll 1080p FHD 144 Hz IPS Eye-Care-Monitor für das Homeoffice, USB-C, 1080 x 1920, Visual Optimizer, flimmerfrei, Low Blue Light, ultraschmaler",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/237ecf348f0d1c03?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:26:24+02:00"
-    },
-    {
-      "id": 320610,
-      "name": "Naturino Lauflernschuhe aus Veloursleder, Puderrosa 20",
-      "category": "mode",
-      "price": 53.33,
-      "priceBefore": 79.2,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21Ws895B4bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09a2ec1ad3dc391b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:26:14+02:00"
     }
   ]
 }
