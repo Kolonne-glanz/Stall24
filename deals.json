@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T03:40:41.808122+00:00",
+  "updated_at": "2026-12-31T03:42:29.806140+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320898,
+      "name": "ULTIMEA 9.1 Vollkabellose Soundbar, Dolby Atmos, 8'' Kabelloser Subwoofer | 594W Surroundsystem, THX-abgestimmt, 4 kabellose Surround-Lautsprecher, HDMI eARC, A",
+      "category": "elektronik",
+      "price": 474.99,
+      "priceBefore": 999.99,
+      "discount": 53,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ejf7CSCxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/937ac771c5d0d421?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T04:41:14+02:00"
+    },
     {
       "id": 320897,
       "name": "Godox V480 C V480C TTL Kamera Flash Speedlite Kompatibel mit Canon Kameras | Touch Screen Flash Speedlight,2.4G GN50 HSS 1/8000s,1.7s Recycling Time, 650 Full-P",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/cf7318149a0bb0b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:56:29+02:00"
-    },
-    {
-      "id": 83199,
-      "name": "Wavytalk Thermobürste Rundbürste Blowout Boost für trockenes Haar Volumen | Für Blowouts, Wellen & Pony-Styling, Ionentechnik senkt Haarschäden, 38 mm, 5 Temper",
-      "category": "drogerie",
-      "price": 42.73,
-      "priceBefore": 64.99,
-      "discount": 34,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31GYr4xV+8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2a2ddcbab4d2f99?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:55:44+02:00"
     }
   ]
 }
