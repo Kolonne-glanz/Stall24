@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T15:22:26.703470+00:00",
+  "updated_at": "2026-12-31T15:24:24.358704+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317287,
+      "name": "BOSS Trunk 5P Essential 10267407 01",
+      "category": "mode",
+      "price": 35.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21yrhytNgzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5038f08cd6808bf4?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:24:09+02:00"
+    },
+    {
+      "id": 321853,
+      "name": "JACK & JONES Herren Jjebasic Zip Hood Noos Ps Cardigan Sweater, Schwarz, 5XL EU",
+      "category": "mode",
+      "price": 20.8,
+      "priceBefore": 59.99,
+      "discount": 65,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31dTB+3lrNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/97a6b2f895bb1290?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:22:44+02:00"
+    },
     {
       "id": 301428,
       "name": "THE NORTH FACE NF0A87HE5A2 W SIGNAL 2.5L DRYVENT Jacket Damen Galactic Blue-Deep Teal Größe S",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/eae8b70cbc1efa3a?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T14:18:24+02:00"
-    },
-    {
-      "id": 321603,
-      "name": "schleich ELDRADOR | Dschungelgreifvogel 70854 | 15 x 15 x 12 cm | Spielfigur ab 6 Jahren | detailgetreue Monster Sammelfigur | robustes Spielzeug zum Spielen un",
-      "category": "spielzeug",
-      "price": 7.79,
-      "priceBefore": 12.07,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41kke1pzEvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dcba0b5c6810cd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:18:14+02:00"
-    },
-    {
-      "id": 321602,
-      "name": "Cirorld Bambus Sneaker Socken Damen Herren 39-42 43-46,6 Paar Atmungsaktive Kurze Socken, Antibakteriell und Geruchshemmend Sportsocken,Feuchtigkeitsaufnahme un",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 14.99,
-      "discount": 53,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41SeZbabHPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ceebe9a16f1d8f2c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T14:16:39+02:00"
     }
   ]
 }
