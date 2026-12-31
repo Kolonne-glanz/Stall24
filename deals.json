@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:14:19.949122+00:00",
+  "updated_at": "2026-12-31T22:16:22.009977+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 277213,
+      "name": "Aiidoits Bürostuhl, Bürostuhl Ergonomisch, mit Segmentierter Rückenlehne, | Schreibtischstuhl Adaptiver Lendenstütze und 90°klappbaren Armlehnen, Schreibtischse",
+      "category": "haushalt",
+      "price": 97.99,
+      "priceBefore": 139.99,
+      "discount": 30,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41l3HEH19qL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b07012ba066d505d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:15:09+02:00"
+    },
+    {
+      "id": 286168,
+      "name": "Amazon Echo Dot (5. Gen.), Anthrazit | Smarter WLAN- und Bluetooth-Lautsprecher, Mit gigantischem, sattem Klang, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 89.99,
+      "discount": 61,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/318fBoBngzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e08562f92496e9c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:14:29+02:00"
+    },
     {
       "id": 322354,
       "name": "adidas Mädchen Essentials Shirt, Halo Mint/White, 9-10 Years",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6fab017aff8a1032?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:27:04+02:00"
-    },
-    {
-      "id": 322105,
-      "name": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle (Erhältlich in Big & Tall), Marineblau, M",
-      "category": "mode",
-      "price": 11.4,
-      "priceBefore": 19.1,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31P17+Bwb1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa47e86eedeca473?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:26:29+02:00"
-    },
-    {
-      "id": 207009,
-      "name": "Deconovo Vorhang Kräuselband Thermovorhang Kälteschutz Gardinen Dunkelgrau | 2er Set, H 245 x B 140 cm, Verdunkelungsvorhänge, Thermovorhang, Schlafzimmer, Blic",
-      "category": "haushalt",
-      "price": 19.95,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ioZuClovL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd1a604258e3b5df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:24:59+02:00"
     }
   ]
 }
