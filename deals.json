@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T06:04:26.258689+00:00",
+  "updated_at": "2026-12-31T06:06:22.899764+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318436,
+      "name": "Dove Men+Care 3-in-1 Pflegedusche Clean Comfort 6 x 400 ml | Duschgel für Körper, Gesicht und Haar mit 24H Pflege Effekt",
+      "category": "drogerie",
+      "price": 14.43,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31b8RQuDgtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6b9f7f0eeedbb61b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:06:04+02:00"
+    },
+    {
+      "id": 25299,
+      "name": "Zewa bewährt - 48 Rollen - Das erste Toilettenpapier mit Strohanteil - 3lagig",
+      "category": "drogerie",
+      "price": 19.98,
+      "priceBefore": 30.6,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51v9w352tLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b5ebbde225cd560f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:05:19+02:00"
+    },
     {
       "id": 243429,
       "name": "Dell 15 Laptop - AMD Ryzen 5 130, 8GB DDR5, 512GB SSD | 15'' FHD entspiegelt, Radeon Grafik, Wi-Fi 6, Deutsch QWERTZ Tastatur (Netzteil separat erhältlich)",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/beda2cf8f1aaa8c8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:04:44+02:00"
-    },
-    {
-      "id": 288608,
-      "name": "PUMA Herren Mens Short Length Swim Badebekleidung, Schwarz, S EU",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31KjtiXFXqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1cf2502d4b058632?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:04:40+02:00"
-    },
-    {
-      "id": 94810,
-      "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (1M)",
-      "category": "elektronik",
-      "price": 5.99,
-      "priceBefore": 9.39,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/416X2DmqlVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/317c55f52dc55c56?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:01:24+02:00"
     }
   ]
 }
