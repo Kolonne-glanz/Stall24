@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:58:40.288227+00:00",
+  "updated_at": "2026-12-31T08:00:58.039087+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313889,
+      "name": "NULAS Messerset mit Messerblock, 15-teilig, Messerschärfer, Schwarz | Beschichtete Edelstahlklingen, rutschfeste Griffe und 6 Steakmesser für tägliches Kochen u",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41a6Y7EQXqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6019dd15676cc483?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:00:54+02:00"
+    },
+    {
+      "id": 251926,
+      "name": "adidas Unisex Kinder Adilette Aqua Kids Slipper, Core Black/Ftwr White/Core Black, 38 EU",
+      "category": "mode",
+      "price": 7.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9486b9dae88a2058?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:00:24+02:00"
+    },
     {
       "id": 240492,
       "name": "Smartwatch Damen mit Telefonfunktion, 1,27-Zoll AMOLED-HD Voll-Touchscreen Smartwatch, 120+ Sportmodi, IP68 Wasserdicht Fitness Tracker mit Herzfrequenz, Schlaf",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/920788e5f8adffed?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T03:21:14+02:00"
-    },
-    {
-      "id": 320843,
-      "name": "4smile künstlicher Weihnachtsbaum 220 cm, PE/PVC-Spritzguss | Naturgreuer Weihnachtsbaum wie echt, Weihnachtsbaum künstlich mit Standfuß, 10 Jahre Verlässlichke",
-      "category": "haushalt",
-      "price": 97.53,
-      "priceBefore": 114.74,
-      "discount": 15,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ruJt5BcwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a4753d1e0514b7f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T03:11:04+02:00"
-    },
-    {
-      "id": 320842,
-      "name": "HUAWEI Watch FIT 5 Smartwatch, GPS, Sportuhr mit Schlaftracker, Lila | 1,82″ Display, NFC-Zahlung, Sturzerkennung, Gesundheitsmanagement, Bis zu 10 Tage Akku, f",
-      "category": "elektronik",
-      "price": 159.0,
-      "priceBefore": 199.0,
-      "discount": 20,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31cyLzxF9oL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb7c29a8b2a26089?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T03:07:54+02:00"
     }
   ]
 }
