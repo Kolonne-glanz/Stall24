@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T07:38:27.086768+00:00",
+  "updated_at": "2026-12-31T07:40:39.744692+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318751,
+      "name": "Tera Geldkassette Kassenlade abschließbar Münzfach: 4 Scheinfächer 8 Münzfächer, 41 x 41,6 x 11,3 cm mit Einsatz RJ12 Schlüssel für Registrierkasse Kasse Superm",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 49.99,
+      "discount": 70,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/513U0TVfytL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f24616ce090a7c72?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:39:49+02:00"
+    },
+    {
+      "id": 321067,
+      "name": "GORGECRAFT 5 m X 15mm Goldfolien Washi Tape Selbstklebendes Dekoband | Masking Washi Tapes Glänzende Metallic Tapes Papier Masking Tapes Selbstklebende Bänder Z",
+      "category": "elektronik",
+      "price": 3.89,
+      "priceBefore": 21.18,
+      "discount": 82,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/413Q4W3wFPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4d7ada08376cd54?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:38:29+02:00"
+    },
     {
       "id": 321066,
       "name": "FanttikRide N10 Classic Kinder Elektroauto ab 3 Jahren, Rosa | Kinderauto Elektrisch, Blinkende Räder, Bluetooth, EIN-klick-Wischmopp, Kippschutz, Einfache USB-",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/450fe0708dd891c5?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T02:13:44+02:00"
-    },
-    {
-      "id": 320806,
-      "name": "D 5715 Therma Care Pro 2300 | Schnelles Trocknen Durch Ionenpflege Und Keramikring, 3 Heiz- Und 2 Gebläsestufen Mit Abkühlstufe",
-      "category": "drogerie",
-      "price": 26.99,
-      "priceBefore": 42.99,
-      "discount": 37,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/310bYXCv9LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3847186f5d64334e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:13:04+02:00"
-    },
-    {
-      "id": 320805,
-      "name": "Steinel LED-Strahler XLED Home 2, 13,7 W Flutlicht, weiß | Voll schwenkbar, 1550 lm, für Einfahrt, Hof und Garten",
-      "category": "haushalt",
-      "price": 65.75,
-      "priceBefore": 94.99,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/211NXxyaveL._SL500_.jpg",
-      "url": "https://s.pirat.deals/991c24ac4a57589d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T02:11:04+02:00"
     }
   ]
 }
