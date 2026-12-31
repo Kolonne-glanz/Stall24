@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T02:22:28.479405+00:00",
+  "updated_at": "2026-12-31T02:24:25.112737+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 167539,
+      "name": "Samsung Galaxy Watch9 AI Smartwatch 40mm, Minimalistisches Design, Cream | Snapdragon Wear Elite, Bluetooth, 390 mAh Akku, Schlaf-/Gesundheits-Coach, 3 Jahre He",
+      "category": "elektronik",
+      "price": 245.83,
+      "priceBefore": 409.0,
+      "discount": 40,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31r+RkrvwCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/57532f2ec7ddd746?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:23:59+02:00"
+    },
+    {
+      "id": 320848,
+      "name": "FACKELMANN Wokpfanne 28cm Statement – Keramik beschichteter Wok - Pfanne aus Aluminium mit Antihaft-Beschichtung, Wabenbodenstruktur – Für alle Herdarten inklus",
+      "category": "haushalt",
+      "price": 26.13,
+      "priceBefore": 39.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/317uSk2BHHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df05d5fbf60f93ff?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:23:14+02:00"
+    },
     {
       "id": 320847,
       "name": "Fitbit Versa 3 / Sense Sport Band Accessory, Melone/Rose",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6c2a98cd28d5bc00?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:12:59+02:00"
-    },
-    {
-      "id": 204852,
-      "name": "Glacspyg Bluse Damen Elegant Casual Work Shirt Bluse 100% Baumwolle Damen Blusen Sommer Short Shirt Tops Bluse Weiß M",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 13.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41E8rMt7+yL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e1f0859b6d2beb5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:12:14+02:00"
-    },
-    {
-      "id": 320595,
-      "name": "Naturino Sneakers aus Leder und Stoff mit Glitzer, weiß-Rosa 26",
-      "category": "mode",
-      "price": 54.78,
-      "priceBefore": 90.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21FpoJqH72L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e2f65a7ce89adfd3?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:11:24+02:00"
     }
   ]
 }
