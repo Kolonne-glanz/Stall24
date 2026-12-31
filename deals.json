@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T02:10:44.039699+00:00",
+  "updated_at": "2026-12-31T02:12:25.668442+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320843,
+      "name": "4smile künstlicher Weihnachtsbaum 220 cm, PE/PVC-Spritzguss | Naturgreuer Weihnachtsbaum wie echt, Weihnachtsbaum künstlich mit Standfuß, 10 Jahre Verlässlichke",
+      "category": "haushalt",
+      "price": 97.53,
+      "priceBefore": 114.74,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51ruJt5BcwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a4753d1e0514b7f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:11:04+02:00"
+    },
     {
       "id": 320842,
       "name": "HUAWEI Watch FIT 5 Smartwatch, GPS, Sportuhr mit Schlaftracker, Lila | 1,82″ Display, NFC-Zahlung, Sturzerkennung, Gesundheitsmanagement, Bis zu 10 Tage Akku, f",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ad6bbac362cf2e80?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:09:09+02:00"
-    },
-    {
-      "id": 254087,
-      "name": "Only Women's Onlroyal High Waist Skinny Fit - 1 Medium Blue Denim M / 30L",
-      "category": "mode",
-      "price": 9.56,
-      "priceBefore": 29.95,
-      "discount": 68,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31UB7bd1GsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/12cf0ba4aa776c70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:06:54+02:00"
     }
   ]
 }
