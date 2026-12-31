@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:04:27.094670+00:00",
+  "updated_at": "2026-12-31T11:06:24.987095+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 237605,
+      "name": "Online 20x kompatible LAMY Patronen blau, Universal-Tintenpatronen, für alle gängigen Füller, Ersatz-Patronen, löschbar, auswaschbar, auch Tintenpatronen-Roller",
+      "category": "haushalt",
+      "price": 6.53,
+      "priceBefore": 9.99,
+      "discount": 35,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YhIE1qNYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/653ee1812ca2db2a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:06:09+02:00"
+    },
+    {
+      "id": 164498,
+      "name": "Govee Bluetooth Thermometer Hygrometer Innen, Digitale Thermometer 2 Stück | Präzise Temperatur Luftfeuchtigkeitsmesser mit App, Taupunkt/VPD, Benachrichtigungs",
+      "category": "garten",
+      "price": 22.79,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41BNgo+jX7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7acd775d7130a25d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:06:04+02:00"
+    },
     {
       "id": 316319,
       "name": "PANDORA Funkelnde Mond Stern Collier Halskette, Sterlingsilber 45 | Mond- und Sternmotive, Cubic Zirkonia und 2 verstellbare Längen",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7ab244a77fe95350?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:25:34+02:00"
-    },
-    {
-      "id": 321138,
-      "name": "GP A76F-2C10 Alkaline Batterie AG13/LR44 (1.5V, 10er Pack) Blister",
-      "category": "elektronik",
-      "price": 2.29,
-      "priceBefore": 6.54,
-      "discount": 65,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51iEKCuFmoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e50edc461b2fb23b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:24:49+02:00"
-    },
-    {
-      "id": 7315,
-      "name": "Amazon Echo Dot Max (neueste Generation), Graphit | Lautsprecher mit raumfüllendem Klang, Mit integriertem Smart-Home-Hub, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 129.99,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315gy0GawAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5078e071688925df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:23:19+02:00"
     }
   ]
 }
