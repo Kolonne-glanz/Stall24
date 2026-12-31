@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:54:23.085588+00:00",
+  "updated_at": "2026-12-31T22:56:22.261309+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322388,
+      "name": "Kaps Winter-Einlegesohlen aus Lammfell, 3 Paar Schuheinlagen, weiches Borstenhaar, Kontur aus Baumwolle, Arctic Einlegesohlen für Herren und Damen Schuhe, schön",
+      "category": "drogerie",
+      "price": 5.99,
+      "priceBefore": 21.28,
+      "discount": 72,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41COATUrA-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/360e0a018b242a18?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:54:24+02:00"
+    },
     {
       "id": 295824,
       "name": "Goldwell StyleSign starkes Haarspray für starken Halt 300 ml | extra trockenes Hairspray, Fixierspray für Volumen und langanhaltende Styles, für alle Haartextur",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/9748d89031c14ab6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:51:14+02:00"
-    },
-    {
-      "id": 263231,
-      "name": "Navahoo Damen Winter-Steppjacke Flüsterfee 14 mit großer Kapuze | Länge: hüftlang | Wärmegrad 3 von 3 – warm gefüttert | wind- und wasserabweisend",
-      "category": "mode",
-      "price": 69.95,
-      "priceBefore": 119.95,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41nBffAmfJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/57499777126f9397?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:51:09+02:00"
     }
   ]
 }
