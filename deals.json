@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:16:23.981046+00:00",
+  "updated_at": "2026-12-31T04:20:42.487090+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318922,
+      "name": "Tischläufer Weihnachten, Innen Weihnachtstisch Deko Weihnachtstischläufer | Modernes Weihnachtstischläufer, Weihnachten Tisch Deko für Esstisch, Küche & Outdoor",
+      "category": "haushalt",
+      "price": 1.99,
+      "priceBefore": 10.44,
+      "discount": 81,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41njYknzRbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/20746c06f915c500?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:18:49+02:00"
+    },
     {
       "id": 320903,
       "name": "deleyCON 3-Fach Steckdosenleiste Flachstecker Schalter 1,4m - Weiß | Mehrfachsteckdose, Stromleiste für Innenbereich, EIN/AUS Schalter, Flachkontakt-Stecker, Ro",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/a9932c085b646a40?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:00:14+02:00"
-    },
-    {
-      "id": 2904,
-      "name": "TOM TAILOR Damen TTALEXA Straight Jeans",
-      "category": "mode",
-      "price": 28.17,
-      "priceBefore": 49.99,
-      "discount": 44,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31i+wf30p-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc6a90025925e999?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:57:59+02:00"
     }
   ]
 }
