@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T08:22:18.977150+00:00",
+  "updated_at": "2026-12-31T08:24:44.343569+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7315,
+      "name": "Amazon Echo Dot Max (neueste Generation), Graphit | Lautsprecher mit raumfüllendem Klang, Mit integriertem Smart-Home-Hub, Mit Alexa+ Early Access",
+      "category": "elektronik",
+      "price": 54.99,
+      "priceBefore": 129.99,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/315gy0GawAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5078e071688925df?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:23:19+02:00"
+    },
+    {
+      "id": 314871,
+      "name": "Ekouaer Damen Schlafanzug Lang Zweiteiler Hausanzug Schwarz M | Rundhals mit „X“-Nähte, Ärmel- und Beinabschlüsse, Brusttasche, Taschen & Kordelzug; garngefärbt",
+      "category": "mode",
+      "price": 19.19,
+      "priceBefore": 28.99,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31drJYk10IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f42bd7a0793d912a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:22:39+02:00"
+    },
     {
       "id": 81459,
       "name": "OREO Golden, Knusprige Weizenkekse mit Vanillecreme, 154 g (16er-Pack) | Knusprige Kekse mit cremiger Füllung, vegetarisch, ideal für Snacks und Feiern",
@@ -3438,23 +3472,6 @@
       "updated": "2026-12-31T06:05:19+02:00"
     },
     {
-      "id": 7315,
-      "name": "Amazon Echo Dot Max (neueste Generation), Graphit | Lautsprecher mit raumfüllendem Klang, Mit integriertem Smart-Home-Hub, Mit Alexa+ Early Access",
-      "category": "elektronik",
-      "price": 54.99,
-      "priceBefore": 129.99,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/315gy0GawAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5078e071688925df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T06:03:59+02:00"
-    },
-    {
       "id": 5137,
       "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
       "category": "elektronik",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/af91949e49a9db89?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T03:51:29+02:00"
-    },
-    {
-      "id": 255991,
-      "name": "Sony WI-C310 kabelloser Bluetooth In-Ohr Kopfhörer (15 Stunden Akkulaufzeit, Voice Assistent, magnetische Ohrstöpsel, Behind-the-neck Design, integrierte Headse",
-      "category": "elektronik",
-      "price": 25.59,
-      "priceBefore": 49.9,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31vRx9KXIHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/51b6c6351e0941df?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T03:51:09+02:00"
     }
   ]
 }
