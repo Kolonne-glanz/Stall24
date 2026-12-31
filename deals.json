@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:04:21.505785+00:00",
+  "updated_at": "2026-12-31T18:06:31.427099+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 237567,
+      "name": "Marvel Spidey und Seine Super-Freunde Water-Webs Seifenblasen-Starter, elektronisches Rollenspielzeug",
+      "category": "spielzeug",
+      "price": 5.15,
+      "priceBefore": 24.99,
+      "discount": 79,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410CQOLy5sL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e12cdabb3517cdfe?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:06:24+02:00"
+    },
+    {
+      "id": 294742,
+      "name": "SIMIYA Damen Thermounterwäsche Set Innenfleece Ultraleicht Winter 1er 2er | Warme Thermounterwäsche langes Oberteil U Ausschnitt Skiunterwäsche(Schwarz,S)",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 29.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31ffNJQP1vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b4ad0ca4cb544756?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:06:14+02:00"
+    },
     {
       "id": 213690,
       "name": "Cecotec Elektrischer Grill Rock?nGrill 2400 UltraRapid, 2400W, RockStone-Beschichtung, 180° Öffnung, Schwimmende Oberplatte, Fettauffangschale, Verstellbare Tem",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/c33c3eff9de2b68c?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:12:09+02:00"
-    },
-    {
-      "id": 286702,
-      "name": "BOUTOP 60W [Apple MFi Zertifiziert] Lightning auf USB C Adapter für Schnelles Laden Kompatibel mit iPhone 17/16/15 Pro Max, MacBook, iPad Air/Pro - [1 Stück, Ro",
-      "category": "elektronik",
-      "price": 3.99,
-      "priceBefore": 4.74,
-      "discount": 16,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31V3IRmAnJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c37a558a9ec3e951?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:11:09+02:00"
-    },
-    {
-      "id": 147422,
-      "name": "GOURMETmaxx Eierkocher für bis zu 7 Eier | Elektrischer und energiesparender Egg Cooker für individeulle Härtegrade | Inkl. Messbecher mit Ei-Pick für perfekte ",
-      "category": "haushalt",
-      "price": 16.99,
-      "priceBefore": 24.99,
-      "discount": 32,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31aNmtSZSML._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcdca39705647761?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:10:39+02:00"
     }
   ]
 }
