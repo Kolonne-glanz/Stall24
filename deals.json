@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:12:22.843454+00:00",
+  "updated_at": "2026-12-31T18:14:19.242900+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316261,
+      "name": "Authmic Akku Staubsauger, 50000Pa Staubsauger Kabellos, Kabelloser Staubsauger mit Touchscreen, 50Mins, 1.6L, H13 HEPA, Anti-Tangle-Bürste, für Hartböden/Teppic",
+      "category": "haushalt",
+      "price": 94.99,
+      "priceBefore": 149.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51ZoMTrwblL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f25fbd41110e9eb7?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:13:39+02:00"
+    },
+    {
+      "id": 279318,
+      "name": "Cillso Smartwatch Herren Damen, 1,83\" HD-Touchscreen Smart Watch mit Telefonfunktion, 110+ Sportmodi Sportuhr mit Pulsmesser Schlafmonitor Schrittzähler, IP68 W",
+      "category": "elektronik",
+      "price": 14.99,
+      "priceBefore": 27.99,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41P1x8O09ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/20211bdf33b8522f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:12:54+02:00"
+    },
     {
       "id": 202733,
       "name": "Set aus AVENT 4-in-1 Dampfgarer mit Mixer Premium, Babynahrungszubereiter, spülmaschinenfest, Modell SCF883/01 + Philips AVENT Aufbewahrungssystem für Muttermil",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/aeefe31d356e4c8f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:17:19+02:00"
-    },
-    {
-      "id": 321835,
-      "name": "Xiaomi REDMI Note 17 Pro Max 5G, Smartphone 8+512 GB, Green, 9210 mAh Akku | Snapdragon® 6 Gen 5, 50MP Kamera mit OIS, 100W HyperCharge, Staub und Wasserschutz ",
-      "category": "elektronik",
-      "price": 450.92,
-      "priceBefore": 649.9,
-      "discount": 31,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+3v5FOvKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcf696c1b1768ba7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:15:49+02:00"
-    },
-    {
-      "id": 321834,
-      "name": "The North Face Damen Plus Fleece T-Shirt, TNF Schwarz, XL",
-      "category": "mode",
-      "price": 86.36,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21GABOD3YjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0875e899bbbf8d2?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:15:09+02:00"
     }
   ]
 }
