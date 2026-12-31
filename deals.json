@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T05:16:26.752450+00:00",
+  "updated_at": "2026-12-31T05:18:23.979652+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320931,
+      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Hellr",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 38.99,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hdTWaPRsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e97b4037a64852ef?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:18:09+02:00"
+    },
+    {
+      "id": 250754,
+      "name": "Hitster Bingo – Partyspiel für Erwachsene, Musik‑Bingo mit Disco‑Kugel (DE) | Songs scannen, Erinnerungen erleben – 225 Partys, Freunde, Familie – Feriengeschen",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 34.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51QGLuLmwzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3edd92d0b8e5a252?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T06:16:34+02:00"
+    },
     {
       "id": 320929,
       "name": "Amazon Echo Time (neu), Korallenrosa | Smarter Wecker, Personalisierbare Uhren-Designs, Geräuschlandschaften, Smart-Home-Hub, Mit Alexa+ Early Access",
@@ -359,23 +393,6 @@
       "url": "https://s.pirat.deals/a343925d0dcb5b10?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T05:31:49+02:00"
-    },
-    {
-      "id": 320908,
-      "name": "OMEWEE Sommerkleid Damen Sexy Ärmellos Spaghettiträger Freizeitkleid Korsett Blumen Lang Kleid Sommer Böhmisch Maxikleid A-Linie Strandkleider mit Schlitz Grün ",
-      "category": "mode",
-      "price": 9.6,
-      "priceBefore": 30.96,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31fqWn0KddL._SL500_.jpg",
-      "url": "https://s.pirat.deals/50e4cb8f5044782a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T05:28:34+02:00"
     },
     {
       "id": 320907,
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/5047f15013e287a2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:27:29+02:00"
-    },
-    {
-      "id": 289337,
-      "name": "BEWOS Messerset 7-teilig, Küchenmesser Set aus Edelstahl mit 5 Messern, Schärfstab und Sparschäler, spülmaschinenfest, ergonomischer Griff, Schwarz",
-      "category": "haushalt",
-      "price": 10.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51PYren6HwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc60b7932bbf5607?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:27:19+02:00"
     }
   ]
 }
