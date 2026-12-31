@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:22:27.478128+00:00",
+  "updated_at": "2026-12-31T11:24:23.430562+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311258,
+      "name": "Missleep Nackenstützkissen, ergonomisches Kissen, Schmetterlingskissen, Zwei Höhen für Seiten-, Rücken- und Bauchschläfer, Memory Foam Kissen mit Kühlbezug, Wei",
+      "category": "haushalt",
+      "price": 43.99,
+      "priceBefore": 69.99,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41QNoiVelRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/afb27080f264c808?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:23:24+02:00"
+    },
+    {
+      "id": 148247,
+      "name": "Tangle Teezer Ultimate Detangler Haarbürste – Für Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufige Borsten Reduzieren Haarbruch & En",
+      "category": "drogerie",
+      "price": 10.76,
+      "priceBefore": 17.0,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CWGG+pqoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/237e53e22488fa64?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:22:39+02:00"
+    },
     {
       "id": 1665,
       "name": "Penaten natürliches Baby Puder, 100 g | Puder mit Aloe & Vitamin E, Puder auf Basis von Maisstärke, pflegt sanft Babyhaut, frisches und trockenes Hautgefühl",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e118289b6a5aafb8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:44:24+02:00"
-    },
-    {
-      "id": 311484,
-      "name": "TOM TAILOR Damen Winter-Puffer-Jacke",
-      "category": "mode",
-      "price": 69.99,
-      "priceBefore": 139.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/4113Dm++lML._SL500_.jpg",
-      "url": "https://s.pirat.deals/e7db2130239d2d70?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:43:39+02:00"
-    },
-    {
-      "id": 160231,
-      "name": "Rowenta Silence Steam Pro Dampfbügelstation, 2800 W, Dauerdampfmenge 150 g/Min, extra Dampfstoß 620 g/min, Eco-Funktion, 1300 ml abnehmbarer Wassertank, Schwarz",
-      "category": "haushalt",
-      "price": 299.99,
-      "priceBefore": 459.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/410XtgpDEkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02e95e2027913930?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:43:39+02:00"
     }
   ]
 }
