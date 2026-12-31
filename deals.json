@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T15:04:19.902276+00:00",
+  "updated_at": "2026-12-31T15:06:22.935451+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 261224,
+      "name": "Koffer Organizer Reise Kleidertaschen 8 Sets/7 Farben Travel Gep?ck Organisatoren enthalten wasserdichte Schuh-Aufbewahrungsbeutel Bequeme Kompressions Beutel f",
+      "category": "haushalt",
+      "price": 10.99,
+      "priceBefore": 26.99,
+      "discount": 59,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41VpW12Zr9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6107a557537da11d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T16:04:44+02:00"
+    },
     {
       "id": 321809,
       "name": "ASUS ROG Swift PG27UCWM 27 Zoll 4K 240Hz Tandem OLED Gaming Monitor | TrueBlack Glossy, Dual-Mode (4K @240 Hz, FHD @480 Hz), 0,03ms, Custom Kühlkörper, GaNFET-T",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/af4353ff269c2cf6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T13:51:14+02:00"
-    },
-    {
-      "id": 321429,
-      "name": "NUOBESTY 12 Burgerkörbe aus Kunststoff, 27 x 17,5 x 3,5 cm, Schwarz | Servierkörbe in Bootsform für Pommes, Snacks und Fingerfood, geeignet für Restaurant, Imbi",
-      "category": "haushalt",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51w8neD6FZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30c83cfd62d8748b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T13:50:19+02:00"
     }
   ]
 }
