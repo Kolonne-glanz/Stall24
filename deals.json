@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T17:42:24.806481+00:00",
+  "updated_at": "2026-12-31T17:44:42.749243+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322055,
+      "name": "Gezu Decke Kuscheldecke Kaninchen Plüsch Kaffee 180x200cm Super Weiche Wohndecke Dick Flanell Luxus Decke Couchdecke Warme Überwurfdecke Sofadecke Vielseitig Bl",
+      "category": "haushalt",
+      "price": 32.0,
+      "priceBefore": 63.99,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41CETbvB+mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6a3b56ce0aac3aeb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:42:59+02:00"
+    },
+    {
+      "id": 304572,
+      "name": "kids4ever Kinder Hoodie 3D Blau Geometry Gedruckt Kapuzenpullover Lässige Mädchen Jungen Pullover Kapuzenpulli Langarm Kapuze ​Pulli Winter Kapuzen Sweatshirt m",
+      "category": "mode",
+      "price": 12.74,
+      "priceBefore": 29.99,
+      "discount": 58,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41bOFjHMLCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96a370a8e49c4f68?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T18:42:44+02:00"
+    },
     {
       "id": 320401,
       "name": "KI Touchscreen Bluetooth Kopfhörer, 2027 In Ear Kopfhörer Kabellos ANC+ENC | Kopfhörer Kabellos Bluetooth 5.4 Tiefer Bass, 48 Std Spielzeit Ohrhörer mit 5 EQ-Mo",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/ad578a17ef3470b9?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T15:59:20+02:00"
-    },
-    {
-      "id": 47985,
-      "name": "Brennenstuhl Bremounta Steckdosenleiste 4-Fach mit Schalter | Mehrfachsteckdose mit 90 Grad Steckdosen, Steckerleiste mit Befestigungsmöglichkeit und 1,5m Kabel",
-      "category": "werkzeug",
-      "price": 7.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31fUO2sHyBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f614a82deb7aa3c6?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:57:04+02:00"
-    },
-    {
-      "id": 219766,
-      "name": "Logitech MK120 Kabelgebundenes Set mit Tastatur und Maus für Windows | Italienisches QWERTY-Layout - Schwarz",
-      "category": "elektronik",
-      "price": 13.0,
-      "priceBefore": 22.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41qrl2N9l7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0b4c0bd593b5a84?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T15:54:59+02:00"
     }
   ]
 }
