@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T01:20:41.551792+00:00",
+  "updated_at": "2026-12-31T01:22:39.867236+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320815,
+      "name": "Remington Damenrasierer Compact smooth&silky WSF4810, angewinkelter Scherkopf, Nass- und Trockenanwendungen, weiß/lila",
+      "category": "drogerie",
+      "price": 16.0,
+      "priceBefore": 28.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Xh+NAGYOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a64c101d7d376189?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:22:34+02:00"
+    },
+    {
+      "id": 320814,
+      "name": "Rieker Herren B1340 Schnürschuh",
+      "category": "mode",
+      "price": 56.5,
+      "priceBefore": 74.95,
+      "discount": 25,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31mREJ2PM7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/dabd6435ad83a396?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:20:54+02:00"
+    },
     {
       "id": 301851,
       "name": "Calvin Klein Damen Jeans Hose High Rise Skinny Fit, Blau (Denim Medium), 25W/30L",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f6ff5055c492c96d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:48:59+02:00"
-    },
-    {
-      "id": 221062,
-      "name": "ONLY and SONS Loom Männer Jeans blau W34L32",
-      "category": "mode",
-      "price": 15.96,
-      "priceBefore": 49.99,
-      "discount": 68,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31wgJ3lJMaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9f83147126f32eb?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:48:09+02:00"
-    },
-    {
-      "id": 213744,
-      "name": "KADYBE Tablet 10 Zoll Android Tablets mit Tastatur Stift 16GB +128GB Octa Core Hülle Gesichtsentsperrung 13MP Kamera 7000mAh GPS WiFi 5 Bluetooth 5",
-      "category": "elektronik",
-      "price": 119.98,
-      "priceBefore": 199.0,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51xrVCw6uuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/40b057080b438fb5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:47:34+02:00"
     }
   ]
 }
