@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T06:54:39.616940+00:00",
+  "updated_at": "2026-12-31T06:56:22.404090+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 153799,
+      "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
+      "category": "lebensmittel",
+      "price": 16.54,
+      "priceBefore": 39.96,
+      "discount": 59,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410wiDuAb7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ab697d23ad3242bf?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:55:34+02:00"
+    },
+    {
+      "id": 201507,
+      "name": "Klarstein SleekAir Dunstabzugshaube - 60 cm Kopffreihaube, 717 m³/h Luftdurchsatz, A++ Energieeffizienz, Touch-Bedienfeld, LED-Beleuchtung 2700-6500 K, Abluft &",
+      "category": "haushalt",
+      "price": 174.04,
+      "priceBefore": 299.99,
+      "discount": 42,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31SPXvqOzbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2855cd168071ee93?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:54:49+02:00"
+    },
     {
       "id": 314375,
       "name": "Play-Doh 5010993981359 Kneten mit Bluey mit 11 Dosen, S",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/82b338e2482e8aa2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:46:39+02:00"
-    },
-    {
-      "id": 320744,
-      "name": "SOLY HUX Damen Rock Maxirock Leoparden Casualrock mit Schlitz Leicht Sommer Röcke Boho Freizeitrock Hohe Taille Partyrock Braun XL",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 31.99,
-      "discount": 69,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41l0B5S3G1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4519f871c79afbd9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:43:04+02:00"
-    },
-    {
-      "id": 320743,
-      "name": "Tommy Hilfiger Herren Gürtel New Denton 3,5 cm Belt Ledergürtel, Braun (Dark Tan), 115 cm",
-      "category": "mode",
-      "price": 22.0,
-      "priceBefore": 49.9,
-      "discount": 56,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31SiKiLP+iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/79a0012ae80ea595?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:42:19+02:00"
     }
   ]
 }
