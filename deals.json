@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:22:21.121133+00:00",
+  "updated_at": "2026-12-31T18:24:27.886364+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 277137,
+      "name": "Steiff Unisex Baby Babyschuh Baby Wellness, einfarbig",
+      "category": "mode",
+      "price": 14.89,
+      "priceBefore": 27.95,
+      "discount": 47,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51J-yK5DIXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/68d6e3e27b99a335?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:24:09+02:00"
+    },
+    {
+      "id": 130134,
+      "name": "Leitz Büro Locher aus Metall, Für 30 Blatt, Anschlagschiene mit Formatangaben, Die Nummer 1 am Markt, Ergonomisches Design, schwarz, 50080095",
+      "category": "haushalt",
+      "price": 6.0,
+      "priceBefore": 12.99,
+      "discount": 54,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41xL4bautBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b14d758bf6aae15?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:22:44+02:00"
+    },
     {
       "id": 306499,
       "name": "Irdcomps Schlafanzug Herren Pyjama Kurz Shorty Sommer Baumwolle Nachtwäsche Set Kurzarm Männer Schlafanzüge Navyblau 4XL",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/e7c0c64a913eb296?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:20:59+02:00"
-    },
-    {
-      "id": 321847,
-      "name": "Wattepads, 30 St – Marke DM Deutschland – Kompatibel mit Ebelin – Baumwolle, 30 Stück",
-      "category": "drogerie",
-      "price": 3.99,
-      "priceBefore": 6.99,
-      "discount": 43,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31PF0JL-EPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36c94d064e473e78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:20:29+02:00"
-    },
-    {
-      "id": 305860,
-      "name": "Pyrex 406B000 Bräter rechteckig, Glas, transparent, 27 x 17 cm",
-      "category": "haushalt",
-      "price": 6.3,
-      "priceBefore": 15.0,
-      "discount": 58,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31h6s3AsmkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d2ef169457d65ff7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:20:19+02:00"
     }
   ]
 }
