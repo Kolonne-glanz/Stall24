@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:14:19.242900+00:00",
+  "updated_at": "2026-12-31T18:16:27.237178+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 180401,
+      "name": "Thermaltake Germanium Pro 1000W ATX 3.1 PCIe 5.1 PC Netzteil | RGB | Gen 5.1 12V-2x6 Stecker | ultraleise Smart-Zero-Funktion | 80Plus Gold | Vollmodular | 5 Ja",
+      "category": "elektronik",
+      "price": 81.61,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41bsTDOFokL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c704c2d6728f4c39?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:15:49+02:00"
+    },
+    {
+      "id": 315835,
+      "name": "Dekuri 42mm Breites Ionen Glätteisen für Lange und Dicke Haare | Wasserbasierte Keramik, 10 Mio Ionen gegen Frizz, Kein Ziepen, LCD 120-230°C, Schnelles Styling",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 129.99,
+      "discount": 77,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41dicycYQwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80bb8adecfd32728?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:14:29+02:00"
+    },
     {
       "id": 316261,
       "name": "Authmic Akku Staubsauger, 50000Pa Staubsauger Kabellos, Kabelloser Staubsauger mit Touchscreen, 50Mins, 1.6L, H13 HEPA, Anti-Tangle-Bürste, für Hartböden/Teppic",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/7bf7d4892612d755?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:17:29+02:00"
-    },
-    {
-      "id": 321837,
-      "name": "Niksa Radlerhose Herren mit 5D-Gel-Sitzpolster – Atmungsaktive & Schnelltrockende Fahrradhose für Herren mit 3 Taschen | Radunterhose für Mountainbike, Rennrad ",
-      "category": "mode",
-      "price": 17.98,
-      "priceBefore": 29.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/417ZYyL1vWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b34116d864f0b77?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:17:24+02:00"
-    },
-    {
-      "id": 320568,
-      "name": "Winter Schal Damen Karierter Geschenke für Frauen Geschenkbox | Weich Warm Langer Kaschmirgefühl Winterschal Damenschal Fransen für Teenager Mädchen Geburtstags",
-      "category": "mode",
-      "price": 7.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51TzTBune1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/aeefe31d356e4c8f?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:17:19+02:00"
     }
   ]
 }
