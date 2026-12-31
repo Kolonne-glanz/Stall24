@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T08:50:50.377036+00:00",
+  "updated_at": "2026-12-31T08:52:25.390785+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321175,
+      "name": "WRANGLER - Jeans Herren - Regular Straight Fit - Greensboro - Eisenblau",
+      "category": "mode",
+      "price": 52.48,
+      "priceBefore": 79.95,
+      "discount": 34,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31hhAwG4SCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2fb6e0577b48098b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T09:51:09+02:00"
+    },
     {
       "id": 321174,
       "name": "Thermoshirt Damen Rollkragen Langarm, Stehkragen Ski Fleece Thermopullover | Innenfleece Warme, Atmungsaktiv Schnelltrocknend, Stretch Skiing Unterziehrolli, Tu",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3373fe8a9c02b680?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T05:41:09+02:00"
-    },
-    {
-      "id": 320911,
-      "name": "JewelryWe Schmuck 2pcs Maske Choker Halskette Set Damen Schwarz Gothic Spitze Maskerade Augenmaske mit Rot Rose Blume Venezianische Maske Halsband Kropfband Ket",
-      "category": "spielzeug",
-      "price": 4.99,
-      "priceBefore": 19.96,
-      "discount": 75,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41QYAMP2XuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a48e24470dbbad97?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T05:39:59+02:00"
     }
   ]
 }
