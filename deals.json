@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:06:31.427099+00:00",
+  "updated_at": "2026-12-31T18:08:36.816011+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 317219,
+      "name": "Philips Rasierer i9000, Elektrischer Nass-und Trockenrasierer für Herren mit integriertem Trimmer, schwarz, Ladestation und Reiseetui (Modell X9000/10)",
+      "category": "drogerie",
+      "price": 189.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41aN1IqwyXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06ee04f5eadaa1eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:08:19+02:00"
+    },
+    {
+      "id": 322082,
+      "name": "Hose Damen Sommer Casual Baumwolle Leinen Stoffhose Einfarbig Freizeithose Stretch Leicht Leinenhose Straight Leg Hose und Taschen (Z dunkelgrau, S)",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 33.99,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31wl2+7oMZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/63670c882789d6bc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:07:39+02:00"
+    },
     {
       "id": 237567,
       "name": "Marvel Spidey und Seine Super-Freunde Water-Webs Seifenblasen-Starter, elektronisches Rollenspielzeug",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6e2b22bbd1ec9c2b?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:13:34+02:00"
-    },
-    {
-      "id": 225703,
-      "name": "GOURMET Gold Feine Pastete, mit Huhn, 12 x 85g | Katzenfutter nass",
-      "category": "sonstiges",
-      "price": 4.86,
-      "priceBefore": 7.8,
-      "discount": 38,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41QFSWpT3LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78f052b8785b0342?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:12:49+02:00"
-    },
-    {
-      "id": 321827,
-      "name": "Ekouaer Herren Pyjama Lang Schlafanzug Set Baumwolle Rundhals Langarm Shirt mit Tasche Pyjamahose Zweiteilig Nachtwäsche Dunkelblau L",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 30.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41S7RrCivEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c33c3eff9de2b68c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:12:09+02:00"
     }
   ]
 }
