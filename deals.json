@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T14:04:43.664670+00:00",
+  "updated_at": "2026-12-31T14:06:25.786126+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308407,
+      "name": "hummel Kinder hmlLogo Set, Blau, Größe 152",
+      "category": "sonstiges",
+      "price": 16.99,
+      "priceBefore": 27.95,
+      "discount": 39,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31vnKhZ+wgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58987876dac5ad0c?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:06:09+02:00"
+    },
+    {
+      "id": 321700,
+      "name": "G-STAR Judee Low Waist Loose Jeans Damen, Blau (Worn in Mountain Dusk Destroyed D22889-D499-G816), 23W/32L",
+      "category": "mode",
+      "price": 12.92,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41hO3smpdwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c65b0fd37966da7a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:04:44+02:00"
+    },
     {
       "id": 273856,
       "name": "Swarovski Una Angelic Halskette, Rundschliff, Weiß, 18K Goldbeschichtet",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/4b14d758bf6aae15?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T12:42:54+02:00"
-    },
-    {
-      "id": 321447,
-      "name": "Lelepet Warmer Hundemantel Große Hunde, Winter Hundejacke Wasserdicht Reflektierend Schneeanzug für Hunde, Winddichte Hundebekleidung mit Klettverschluss Hundep",
-      "category": "sonstiges",
-      "price": 9.99,
-      "priceBefore": 21.73,
-      "discount": 54,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41is2QlQG4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e711314ae1d59be?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T12:42:24+02:00"
-    },
-    {
-      "id": 321446,
-      "name": "LOVEVOOK Rucksack Damen, 17 Zoll Laptop Rucksack Schulrucksack Mädchen Teenager mit Laptopfach, Wasserdichter Schultasche Daypack für Schule Uni Reisen Arbeit, ",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AbsGP6mpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67cb800b4f0fdbc1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T12:40:59+02:00"
     }
   ]
 }
