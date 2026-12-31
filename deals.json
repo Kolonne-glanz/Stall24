@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:42:25.362345+00:00",
+  "updated_at": "2026-12-31T20:44:25.482232+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 245962,
+      "name": "Febreze Bad Lufterfrischer Vanile, 8 Stück | Bekämpft und verhindert Badgerüche kontinuierlich und sorgt für lang anhaltende Frische.",
+      "category": "drogerie",
+      "price": 19.99,
+      "priceBefore": 31.9,
+      "discount": 37,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51CqYXa1leL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a8ad30ea4eb51e9?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:42:14+02:00"
+    },
     {
       "id": 219436,
       "name": "Arendo - Stabmixer Edelstahl 1500 Watt Set - Pürierstab - stufenlose Geschwindigkeit - Turbotaste – 4-flügeliges Messer - 800 ml Messbecher – Schneebesen",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/eda4c0a3bcf953e6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:04:44+02:00"
-    },
-    {
-      "id": 312726,
-      "name": "Billabong Podium - Truckerkappe - Männer - One Size - Schwarz",
-      "category": "sonstiges",
-      "price": 14.99,
-      "priceBefore": 25.95,
-      "discount": 42,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31ZW8U11OPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5d1e8f395f86b98?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:03:59+02:00"
     }
   ]
 }
