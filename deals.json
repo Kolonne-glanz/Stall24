@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T14:54:23.182817+00:00",
+  "updated_at": "2026-12-31T14:56:25.951177+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 219766,
+      "name": "Logitech MK120 Kabelgebundenes Set mit Tastatur und Maus für Windows | Italienisches QWERTY-Layout - Schwarz",
+      "category": "elektronik",
+      "price": 13.0,
+      "priceBefore": 22.99,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41qrl2N9l7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0b4c0bd593b5a84?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:54:59+02:00"
+    },
+    {
+      "id": 217742,
+      "name": "Reolink 4K PTZ Überwachungskamera Innen, 2,4/5 GHz Wi-Fi 6, Baby Monitor | 2,4/5 GHz Wi-Fi 6, Indoor Kamera für Kids & Hunde, 3X Optischer Zoom, Auto-Tracking, ",
+      "category": "werkzeug",
+      "price": 65.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31KVIM2JJtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/372e71a091489877?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T15:54:49+02:00"
+    },
     {
       "id": 321797,
       "name": "[Offiziell lizenzierte App] Smart Beamer 4K Heimkino, VISSPL 3D Dolby Audio und Autofokus Outdoor Projektor Handy, WiFi6 Bluetooth Video Projektor mit 360° Dreh",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f32e757ef670f779?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T13:46:24+02:00"
-    },
-    {
-      "id": 312387,
-      "name": "NICI Kuscheltier Hase 20cm - braun - 62676 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Gesche",
-      "category": "spielzeug",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/3130CReIKNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/be0afc428052693d?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T13:45:54+02:00"
-    },
-    {
-      "id": 307501,
-      "name": "Turtle Beach Recon 70 Multiplattform-Gaming-Headset mit Kabel, PS5/PC/XBOX | Schwarz, PlayStation/PS4/XBOX Series X|S/Xbox One/Mobil, Flip-to-Mute-Mikrofon, 40-",
-      "category": "medien",
-      "price": 18.99,
-      "priceBefore": 34.99,
-      "discount": 46,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31UXgBMnRGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75657331bbd67ba8?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T13:45:49+02:00"
     }
   ]
 }
