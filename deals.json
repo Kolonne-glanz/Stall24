@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:10:42.653579+00:00",
+  "updated_at": "2026-12-31T20:12:38.766254+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 310855,
+      "name": "Buff Stirnbänder Merino Wide Erwachsene Cloud Einheitsgröße",
+      "category": "sonstiges",
+      "price": 18.99,
+      "priceBefore": 27.95,
+      "discount": 32,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31V1ymE02PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/800f29a85ebfbbb2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:12:14+02:00"
+    },
     {
       "id": 158446,
       "name": "102 Magnetische Bausteine mit 2 Puppen 2 Treppen Magnetbausteine ab 3 Jahre | Prinzessin Magnetspiel für Kinder ab 3-8 Jahren, Magnete Kinderspielzeug STEM Sens",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/6f2cfc1870d03a34?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:38:24+02:00"
-    },
-    {
-      "id": 32910,
-      "name": "Baby Einstein, 4 in 1 Kickin' Tunes Spieldecke mit 70+ Geräuschen, 25+ Minuten Musik, Erlebnisdecke mit Klavier und Lichtern, Spielmatte mit Spielbogen abnehmba",
-      "category": "baby",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Gu4DsOSKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0cf981f3e14be8b4?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:36:59+02:00"
     }
   ]
 }
