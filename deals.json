@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:42:28.279231+00:00",
+  "updated_at": "2026-12-31T21:44:35.829644+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322328,
+      "name": "SCT-Adapter, Teleskop-Adapter, SCT-Adapter, 2 Zoll SCT-Adapter, Astronomie-Teleskop-Zubehör, Astronomie-Teleskop-Adapter, für Teleskop-Liebhaber",
+      "category": "elektronik",
+      "price": 4.75,
+      "priceBefore": 24.72,
+      "discount": 81,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41H6sPv2L9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/03851b97ba9273f2?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:42:04+02:00"
+    },
+    {
+      "id": 255706,
+      "name": "Yaheetech Bürostuhl Ergonomisch mit atmungsaktivem Netzrücken Schwarz | Höhenverstellbarer Schreibtischstuhl Verstellbare Armlehnen Kopfstütze und Lendenstütze ",
+      "category": "haushalt",
+      "price": 66.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31H28hHofYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37381642f5cb1ebc?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:42:04+02:00"
+    },
     {
       "id": 143780,
       "name": "ONLY ONLBLUSH Life MID Skinny REA12187 NOOS",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/f6c9362a973760a1?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:03:04+02:00"
-    },
-    {
-      "id": 32797,
-      "name": "KIVY Gewürzgläser mit Streueinsatz - 24x 120ml + 240 Etiketten - Luftdicht | Wasserfeste Etiketten - Luftdichte Gewürzgläser Eckig - Gewürzstreuer Glas - Spice ",
-      "category": "haushalt",
-      "price": 29.73,
-      "priceBefore": 49.99,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51D+S09ajeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e592d27c3bbfc328?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:01:34+02:00"
-    },
-    {
-      "id": 322075,
-      "name": "HUNTER Keramik-Napf LUND, Farbe: grau, Keramiknapf mit Silikonrand, sicherer Stand, edles Design, pflegeleicht & spülmaschinenfest, Größe: 550 ml",
-      "category": "sonstiges",
-      "price": 10.39,
-      "priceBefore": 15.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21cWKsyq7aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/afab1361ac304608?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:00:54+02:00"
     }
   ]
 }
