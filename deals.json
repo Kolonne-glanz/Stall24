@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:32:20.917860+00:00",
+  "updated_at": "2026-12-31T20:34:20.794744+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292887,
+      "name": "Rabanne Pure XS for Her Eau de Parfum 50 ml",
+      "category": "drogerie",
+      "price": 49.99,
+      "priceBefore": 85.0,
+      "discount": 41,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/417BbKd4W8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f26c00f1342ef3ca?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:32:29+02:00"
+    },
     {
       "id": 66042,
       "name": "ivoler Nie Vergilbung Klar Hülle für iPhone 17 6,3 Zoll, mit 2 Stück Panzer Schutz Glas, Militärischer Schutz Stoßfest Transparent Schutzhülle Durchsichtige Cas",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/21Ko7LlACWL._SL500_.jpg",
       "url": "https://s.pirat.deals/79e208a207541c6c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:53:19+02:00"
-    },
-    {
-      "id": 300859,
-      "name": "BULLET-Darts Dartscheibe mit Offiziellen Turniermaßen - Aus Sisal mit extra dünner Stahlspinne - Dartscheibe Steeldarts - Ø45cm - 4CM Dicke - Für Profi und Hobb",
-      "category": "sonstiges",
-      "price": 17.9,
-      "priceBefore": 34.9,
-      "discount": 49,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Lv+VxuWFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/351cfe11287e4165?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:53:19+02:00"
     }
