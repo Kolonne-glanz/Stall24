@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T18:20:43.866426+00:00",
+  "updated_at": "2026-12-31T18:22:21.121133+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306499,
+      "name": "Irdcomps Schlafanzug Herren Pyjama Kurz Shorty Sommer Baumwolle Nachtwäsche Set Kurzarm Männer Schlafanzüge Navyblau 4XL",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41-vQbc0nlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8dd72f963f6c936d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:21:09+02:00"
+    },
+    {
+      "id": 322099,
+      "name": "COOFANDY Herren Hemd Kurzarm Sommer Freizeithemd Regular Fit Casual Strand Hemd mit Karierte Hemdleiste Braun XXXL",
+      "category": "mode",
+      "price": 24.99,
+      "priceBefore": 33.99,
+      "discount": 26,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41c9OzzxqmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02524040b285d94b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T19:20:44+02:00"
+    },
     {
       "id": 184722,
       "name": "Ionen-Haartrockner 110000 U/min, leise 50dB, 4 Heiz- & 2 Stufen | 500 Mio. Anionen gegen Frizz, Schnelltrocknung in 2 Min, leiser 50dB Betrieb, 1350W, hitzebest",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/d2ef169457d65ff7?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T16:20:19+02:00"
-    },
-    {
-      "id": 8810,
-      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 169.98,
-      "discount": 41,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/216-WyS0N-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b748a424beb1243?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:18:59+02:00"
-    },
-    {
-      "id": 321844,
-      "name": "U Power Herren Boss L S1p Fo Sr Work Shoes, Blau Schwarz, 39 EU",
-      "category": "mode",
-      "price": 40.86,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/317qaWRFP3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/46564ce7420dde4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T16:18:54+02:00"
     }
   ]
 }
