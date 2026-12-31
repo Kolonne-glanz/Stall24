@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T09:20:38.925471+00:00",
+  "updated_at": "2026-12-31T09:22:25.943093+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 227305,
+      "name": "Cecotec Elektrogrill PerfectSteak 4250 Stand mit 2400 W, Grillrost aus Edelstahl, Ständer mit großer Oberfläche, 3 Höhenstufen und Windschutzpanel, Edelstahl, P",
+      "category": "garten",
+      "price": 29.99,
+      "priceBefore": 54.19,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51eovvKT--L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5625a5c4741cb8a0?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:21:49+02:00"
+    },
+    {
+      "id": 321227,
+      "name": "Quiksilver Men's Everyday Volley 15\" Blazing Yellow L",
+      "category": "sonstiges",
+      "price": 14.49,
+      "priceBefore": 30.0,
+      "discount": 52,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31weumyow2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8915098d3ff14853?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:21:14+02:00"
+    },
     {
       "id": 312695,
       "name": "Das fünfte Element [Blu-ray]",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/cf7318149a0bb0b2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T07:08:19+02:00"
-    },
-    {
-      "id": 318436,
-      "name": "Dove Men+Care 3-in-1 Pflegedusche Clean Comfort 6 x 400 ml | Duschgel für Körper, Gesicht und Haar mit 24H Pflege Effekt",
-      "category": "drogerie",
-      "price": 14.43,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31b8RQuDgtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b9f7f0eeedbb61b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T07:06:04+02:00"
-    },
-    {
-      "id": 243429,
-      "name": "Dell 15 Laptop - AMD Ryzen 5 130, 8GB DDR5, 512GB SSD | 15'' FHD entspiegelt, Radeon Grafik, Wi-Fi 6, Deutsch QWERTZ Tastatur (Netzteil separat erhältlich)",
-      "category": "elektronik",
-      "price": 491.33,
-      "priceBefore": 729.0,
-      "discount": 33,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41AdZxmQt0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c1e449ee7af68c65?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T07:03:49+02:00"
     }
   ]
 }
