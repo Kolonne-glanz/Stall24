@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T19:34:38.694838+00:00",
+  "updated_at": "2026-12-31T19:36:25.872248+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 99675,
+      "name": "Einhorn Schlüpft Regenbogeneier, 6er Pack Einhorn Geschenke für Mädchen | Ostern Geschenke für Kinder ab 3 Jahren, Einhorn Ei Spielzeug, Geschenk Mädchen 4 ",
+      "category": "haushalt",
+      "price": 11.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/410zrOKlvZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df5e53b76bedd326?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:35:19+02:00"
+    },
     {
       "id": 322188,
       "name": "Finish Spülmaschinen-Pflegeset - Klarspüler 800ml, Spezial-Salz 1,2kg, Maschinentiefenreiniger 250ml",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/d9c57d678dcbb1c2?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:13:39+02:00"
-    },
-    {
-      "id": 223416,
-      "name": "Ersatzrasierkopf für Glatzen Rasierer, kensen 6D Kopfrasierer Schwimmender | Rasierkopf Magnetische Austauschbarer Ersatz-Scherkopf Nass und Trocken",
-      "category": "drogerie",
-      "price": 13.91,
-      "priceBefore": 19.99,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ZAqI+IivL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9bfb1a85426ff2bf?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:13:34+02:00"
     }
   ]
 }
