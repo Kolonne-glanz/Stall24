@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T19:16:23.407142+00:00",
+  "updated_at": "2026-12-31T19:18:26.232776+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322171,
+      "name": "Playshoes Fleece Bademantel Kinder Morgenmantel Surf-Bus 110/116",
+      "category": "mode",
+      "price": 16.18,
+      "priceBefore": 25.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51X319ae91L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2621520223679eb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:16:39+02:00"
+    },
+    {
+      "id": 241014,
+      "name": "BEDSURE Sherpa Kuscheldecke Flauschig 150x200 - Sofadecke, Türkis | Dicke Wolldecke, Weich Tagesdecke, Geschenke für Frauen, Warm Wohndecke für Couch, Schlafzim",
+      "category": "haushalt",
+      "price": 17.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41NGIRDkNXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3ccb53ee8250943?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T20:16:34+02:00"
+    },
     {
       "id": 289410,
       "name": "JOOP! Wow! - Eau de Toilette für Männer - Holzig mit Noten von Kardamom, Bergamotte, Veilchenblatt, Geranie, Vetiver, Balsamtanne, Vanille, Tonkabohne - Mittler",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/df8ebdc1375d70fb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T17:06:59+02:00"
-    },
-    {
-      "id": 321917,
-      "name": "NOTODD Laptop 14 Zoll Core i3 8GB RAM 256GB SSD Win 11 Pro Silver-4 | 5000mAh Notebook 1920x1080 5G WiFi Deutscher Tastaturschutz und kabellose Maus",
-      "category": "elektronik",
-      "price": 249.99,
-      "priceBefore": 999.0,
-      "discount": 75,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Dt31PK71L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9dcd13e8d673979?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:04:40+02:00"
-    },
-    {
-      "id": 313227,
-      "name": "Brennenstuhl 1153904314 Steckdosenleiste \"Eco-Line\", 4-fach, schwarz",
-      "category": "werkzeug",
-      "price": 12.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/21+bbC+LDeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db412694af1eda9b?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T17:03:49+02:00"
     }
   ]
 }
