@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:40:39.124525+00:00",
+  "updated_at": "2026-12-31T22:42:23.496064+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322379,
+      "name": "TN248XL TN248 MFC-L3760CDW Toner für Brother MFC-L3740CDW DCP-L3560CDW | Kompatibel für TN-248XL TN-248 TN 248XL 248 MFC-L3740CDWE DCP-L3520CDW DCP-L3520CDWE MF",
+      "category": "elektronik",
+      "price": 46.93,
+      "priceBefore": 55.29,
+      "discount": 15,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51DZSxUs6ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/3bf58952449020e3?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:41:09+02:00"
+    },
     {
       "id": 287530,
       "name": "ART.MAS Arbeitshose Latzhose Classic – Robuste Arbeitslatzhose aus Polyester/Baumwolle (270 g/m²), 10 Taschen, Kniepolstertaschen, Graphit Orange",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/f78bed91a49372e3?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:45:54+02:00"
-    },
-    {
-      "id": 161720,
-      "name": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Hand Warmers Wandern Gadgets Jagd Zubehör ",
-      "category": "sonstiges",
-      "price": 14.99,
-      "priceBefore": 29.99,
-      "discount": 50,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31eLi7I40iL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad490d3a2193be82?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:45:49+02:00"
     }
   ]
 }
