@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T13:14:25.661136+00:00",
+  "updated_at": "2026-12-31T13:16:20.428013+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 220493,
+      "name": "Emsa Travel Mug Classic Thermobecher, 360 ml, Isolierbecher hält 4h heiß, 8h kalt, 100 Prozent dicht, auslaufsicher, Quick-Press-Verschluss, 360 Grad-Trinköffnu",
+      "category": "haushalt",
+      "price": 15.86,
+      "priceBefore": 34.99,
+      "discount": 55,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21SiSzrkIIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/42a0806dbadf2134?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:15:09+02:00"
+    },
+    {
+      "id": 321598,
+      "name": "KNIPEX Kombizange verchromt isoliert, 03 06 180 T | Mit Mehrkomponenten-Hüllen, VDE-geprüft; mit integrierter isolierter Befestigungsöse zum Anbringen einer Abs",
+      "category": "werkzeug",
+      "price": 20.94,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3182Y+immpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e93c2d0dcfc18f2e?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T14:14:34+02:00"
+    },
     {
       "id": 239519,
       "name": "MySimaa Wischmopp Bodenwischer mit Waschbaren Pads, 2-in-1-Bodenwischer mit Sprühfunktion, 360° Rotations Wischer, 400ml Sprühwischer, Trocken- & Nasswischer Sp",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/6c4ba32317c951e6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T11:31:34+02:00"
-    },
-    {
-      "id": 19595,
-      "name": "OXMO Olivia Damen Sweathose, S, INS BL Mel (7989915)",
-      "category": "mode",
-      "price": 38.95,
-      "priceBefore": 49.95,
-      "discount": 22,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41oaeTn0VcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd67d1e3d1a85714?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:31:14+02:00"
-    },
-    {
-      "id": 40759,
-      "name": "ONLY ONLBLUSH MID Flared DNM TAI021 NOOS | Flared fit, Casual, Bei max. 40 grad im schongang waschen",
-      "category": "mode",
-      "price": 31.99,
-      "priceBefore": 49.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31H6rBIVmrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8d4a824ab821cbea?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T11:30:54+02:00"
     }
   ]
 }
