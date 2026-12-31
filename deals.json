@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T07:04:24.898773+00:00",
+  "updated_at": "2026-12-31T07:06:23.885505+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321010,
+      "name": "Silikon Backmatte mit Druckknöpfen, Dauerbackfolie für Backblech, Antihaft Dauerbackmatte, Auslaufsichere Silikon-Backmatte mit Schnappverschluss, Sili-kon Back",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 35.99,
+      "discount": 75,
+      "coupon": "",
+      "hasCoupon": true,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41dlKokVJAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a81ade672b32b5d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T08:06:14+02:00"
+    },
     {
       "id": 292718,
       "name": "Wintermütze Herren, Mütze Herren mit Fleecefutter, Beanie Herren Weich & Elastisch, Bequemer Sitz, Strickmütze für Winter, Outdoor, Skifahren, Wandern und Reise",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/139ba4326ff5752e?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:54:09+02:00"
-    },
-    {
-      "id": 297433,
-      "name": "BEWOS Besteck Set für12 Personen - 60 Teilig Essbesteck Set inkl. Messer, Gabel, Löffel, Besteck Edelstahl Spiegelpoliert, Spülmaschinenfest",
-      "category": "haushalt",
-      "price": 36.54,
-      "priceBefore": 49.99,
-      "discount": 27,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51ZS-TexkIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9f7fd803d7e7ec4e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:53:54+02:00"
     }
   ]
 }
