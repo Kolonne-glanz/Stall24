@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T10:44:34.472884+00:00",
+  "updated_at": "2026-12-31T10:46:27.954481+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 257273,
+      "name": "O'NEAL ELEMENT Glove RACEWEAR Fahrrad-Handschuhe MTB & MX schwarz Größe M | VelourGrip für sicheren Halt, ergonomische Finger, atmungsaktives Mesh, TPR-Fingerpr",
+      "category": "auto",
+      "price": 17.95,
+      "priceBefore": 26.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41Mii6pCDvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df73d6dcf5704a92?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:45:14+02:00"
+    },
+    {
+      "id": 321371,
+      "name": "LEUCHTTURM1917 342922 Notizbuch Medium (A5), Hardcover, liniert, marine | 251 nummerierte Seiten, Fadenheftung, säurefrei, 2 Lesebändchen, Falttasche",
+      "category": "haushalt",
+      "price": 16.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31R0d82jNsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f206bd97f8ae7d8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T11:45:04+02:00"
+    },
     {
       "id": 321370,
       "name": "Lelepet Hundemantel für den Winter, Warme Hundejacke mit integriertem Geschirr, Winddicht Mantel mit Fleece Gefüttert für Hunde, Reflektierende Hundeweste für K",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3e8af52c0f2744c8?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:05:19+02:00"
-    },
-    {
-      "id": 321109,
-      "name": "CALIDA Cotton Special Pyjama Damen Fragrant Lilac 40-42 | Langer Schlafanzug, weiche Single-Jersey-Qualität und komfortable Passform",
-      "category": "mode",
-      "price": 41.97,
-      "priceBefore": 69.95,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31dtGYIIj5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e8dcf740f9fbf978?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:04:39+02:00"
-    },
-    {
-      "id": 61473,
-      "name": "LEGO City F1 Rennfahrer mit McLaren Rennauto 60442 | Spielzeug ab 6 Jahren, Jungen & Mädchen, Formel 1 Rennwagen-Modell & Minifigur, kleines Geschenk, Motorspor",
-      "category": "spielzeug",
-      "price": 9.82,
-      "priceBefore": 12.99,
-      "discount": 24,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51l6MMRAkJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1247cf9a8d0bee6e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:03:49+02:00"
     }
   ]
 }
