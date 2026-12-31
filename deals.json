@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:34:25.072251+00:00",
+  "updated_at": "2026-12-31T06:36:41.775137+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 178858,
+      "name": "FAMIVAC R10 Saugroboter mit Wischfunktion 3-in-1, 6000pa & 160mins Laufzeit | 7,6cm schlank, 50dB leise, Gyroskop-Navigation, saug und wischroboter, Alexa & App",
+      "category": "haushalt",
+      "price": 109.99,
+      "priceBefore": 199.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51mLUOc58wL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83849622e51d7c52?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:36:04+02:00"
+    },
     {
       "id": 58020,
       "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/ef85bcf0a6d72f14?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:31:34+02:00"
-    },
-    {
-      "id": 320734,
-      "name": "TARAINYA Henley Langarmshirt Herren Baumwolle Longslevee Grau blau L | 95% Baumwolle 5% Elasthan, Mittlerer Stretch, Henley 3-Knopfleiste, Kontrastbesatz, Regul",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.98,
-      "discount": 40,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41zKseqBtML._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f857844f1213665?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:30:59+02:00"
     }
   ]
 }
