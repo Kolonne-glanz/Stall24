@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T02:36:40.080612+00:00",
+  "updated_at": "2026-12-31T02:39:49.397330+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312121,
+      "name": "deuter Futura Pro 36 Wanderrucksack",
+      "category": "sonstiges",
+      "price": 104.98,
+      "priceBefore": 210.0,
+      "discount": 50,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41YPQUmc-fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8c748636f2e6089b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:39:19+02:00"
+    },
+    {
+      "id": 320855,
+      "name": "mobumeia Leinwand Beamer Faltbarer 100zoll 16:9 HD Projektor Leinwand | Tragbare Beamer Leinwand mit Haken, Anti-Falten Doppelseitige Projector Screen für Heimk",
+      "category": "elektronik",
+      "price": 11.89,
+      "priceBefore": 14.99,
+      "discount": 21,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31xeAKUUsSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fc71a42eb6f1fb6b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T03:39:14+02:00"
+    },
     {
       "id": 288718,
       "name": "HAKU Zeitungsständer Zeitschriftenkorb Zeitungsablage weiß, Metall - Maße: B 35 x H 26 x T 10 cm, Style: Modern",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/3a55c90728eea596?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T22:19:54+02:00"
-    },
-    {
-      "id": 285000,
-      "name": "Sanitas 273.22 SHK 28 Heizkissen",
-      "category": "drogerie",
-      "price": 25.83,
-      "priceBefore": 68.99,
-      "discount": 63,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41IrhJgjOtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fbe0935b0b3d248?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:18:59+02:00"
-    },
-    {
-      "id": 92414,
-      "name": "Vktaliphar 15 Paar Sneaker Socken Damen und Herren, Baumwolle Sneakersocken Atmungsaktiv, Kurze Halbsocken Unisex taglie 36-42",
-      "category": "mode",
-      "price": 5.39,
-      "priceBefore": 8.99,
-      "discount": 40,
-      "coupon": "W0U7IPIC",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41oaIazhY3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/78b00817d1517fe9?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T22:18:49+02:00"
     }
   ]
 }
