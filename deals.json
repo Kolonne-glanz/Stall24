@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T23:26:21.266590+00:00",
+  "updated_at": "2026-12-31T23:28:21.167579+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304532,
+      "name": "JACK & JONES Männlich Jjeemil Knit Neck Noos Rollkragenpullover, Grau (Dark Grey Melange Dark Grey Melange), L EU",
+      "category": "mode",
+      "price": 26.72,
+      "priceBefore": 39.99,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31I7XiRkW5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/28ea54cfaaa1018b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:27:54+02:00"
+    },
+    {
+      "id": 287382,
+      "name": "Puma Herren Teamgoal Casuals Hoody Pullover, Puma Navy-Puma White, L EU",
+      "category": "sonstiges",
+      "price": 25.81,
+      "priceBefore": 49.95,
+      "discount": 48,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31Bu208YpfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/90d2fc1900d22b28?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-01T00:27:09+02:00"
+    },
     {
       "id": 322404,
       "name": "ProtoArc XK01 Bluetooth Faltbare Tastatur mit Ziffernblock, QWERTZ | 3 Bluetooth 5.1 Kanäle, Wiederaufladbar, für iOS, Android, Windows, MacOS",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/195ea9d939a06bf0?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T20:07:34+02:00"
-    },
-    {
-      "id": 322155,
-      "name": "Tommy Jeans Herren Poloshirt Tipped Regular Fit, Grau (Ice Grey Heather), M",
-      "category": "mode",
-      "price": 20.07,
-      "priceBefore": 74.9,
-      "discount": 73,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31tJbF0UpzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/240c45665303ae78?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:06:09+02:00"
-    },
-    {
-      "id": 240003,
-      "name": "Tommy Hilfiger Herren 3er Pack Boxershorts Trunks aus Baumwolle mit Stretch, Schwarz (Black/Black/Black), L",
-      "category": "mode",
-      "price": 27.74,
-      "priceBefore": 39.9,
-      "discount": 30,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41+or06y0CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a75db40f1154ec34?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T20:03:49+02:00"
     }
   ]
 }
