@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T11:08:25.339985+00:00",
+  "updated_at": "2026-12-31T11:10:38.740061+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 65660,
+      "name": "Inter Link - Kinderschreibtischstuhl - Ergonomischer Drehsessel - Höhenverstellbar - Verchromter Metallfuß- Atmungsaktiver Mesh-Gewebebezug - 360° drehbar - Pin",
+      "category": "haushalt",
+      "price": 45.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41KGgeVoGPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee00b3a0443f6951?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:10:34+02:00"
+    },
+    {
+      "id": 102536,
+      "name": "OZERO Winter Beanie Mütze,Thermo Strickmütze Laufmützen Wintermütze für Herren und Damen, Grau(Dicker Faden), 2",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 24.99,
+      "discount": 60,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51j9GBz7nRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b08ddf65a7ee5f78?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T12:09:49+02:00"
+    },
     {
       "id": 66997,
       "name": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/eb5776be5d74e225?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T09:30:59+02:00"
-    },
-    {
-      "id": 320976,
-      "name": "NovorikX 20V Akku-Teleskopheckenschere, 42,5 cm Schnittlänge, 4,0 Ah Akku | 42.5cm Schnittlänge | 3000SPM | 2.4kg | 5-stufiger Schwenkkopf | Klappbar | 4.0Ah Ak",
-      "category": "garten",
-      "price": 28.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": true,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31h5tW4Dn0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b63545480db109a7?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:30:04+02:00"
-    },
-    {
-      "id": 321144,
-      "name": "Flexible PVC-Autorennbahn für Kinder, 5M Rampe mit 6 Autos | Autorennbahn flexibel Doppelspur Rennstrecke, Rennwagen Rennspiel Spielzeug drinnen & draußen, Gesc",
-      "category": "spielzeug",
-      "price": 9.39,
-      "priceBefore": 25.99,
-      "discount": 64,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/517eY+TWF0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/49c4eb247be50146?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T09:29:24+02:00"
     }
   ]
 }
