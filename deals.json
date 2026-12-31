@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T22:22:23.461555+00:00",
+  "updated_at": "2026-12-31T22:24:23.508988+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 73775,
+      "name": "Shark Detect Clean & Empty Akku-Staubsauger, Anti Hair Wrap, Weiß | Starke Saugkraft, DirtDetect-Technologie, selbstleerende 2-l-Basisstation, 60 Min. Laufzeit,",
+      "category": "haushalt",
+      "price": 219.0,
+      "priceBefore": 399.99,
+      "discount": 45,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/3137h-laGCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b64afc46a4c954e8?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:22:44+02:00"
+    },
+    {
+      "id": 29094,
+      "name": "Ipflin Elektrische Auto Luftpumpe 150PSI,4 Voreingestellte Modi für, LED | Akku Fahrradpumpe,Akku Kompressor mit LED-Anzeige/Licht - 4 Voreingestellte Modi für ",
+      "category": "werkzeug",
+      "price": 25.63,
+      "priceBefore": 44.96,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/51w-TZV6dvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9fd916c1a7d83f77?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T23:22:39+02:00"
+    },
     {
       "id": 127661,
       "name": "Calvin Klein Herren Windbreaker Jacke Hi-Neck mit Kapuze, Grün (Gothic Olive), XXL",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/a91ad8c47f5c2ddb?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T19:36:04+02:00"
-    },
-    {
-      "id": 194963,
-      "name": "Gardena Premium SuperFLEX Schlauch 13 mm (1/2 Zoll), 20 m, aus PVC-Spiralgewebe, bis 35 bar, für die Gartenbewässerung",
-      "category": "garten",
-      "price": 32.49,
-      "priceBefore": 49.99,
-      "discount": 35,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51JswuB4FzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4301bd1ab261068?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:35:24+02:00"
-    },
-    {
-      "id": 322113,
-      "name": "Milka Alles Gute Pralinen 110g | Kleeblattförmige Milka Pralinen aus zartschmelzender Milka Alpenmilch Schokolade, gefüllt mit feiner Kakaocrème",
-      "category": "lebensmittel",
-      "price": 2.62,
-      "priceBefore": 3.69,
-      "discount": 29,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41iklcfv08L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ea60b6246ed93949?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T19:33:04+02:00"
     }
   ]
 }
