@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T06:22:23.255377+00:00",
+  "updated_at": "2026-12-31T06:24:24.931222+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 5642,
+      "name": "Brennenstuhl Ecolor Steckdosenleiste 4-fach | Mehrfachsteckdose mit Schalter und 1,5m Kabel, schwarz/weiß",
+      "category": "werkzeug",
+      "price": 6.2,
+      "priceBefore": 9.99,
+      "discount": 38,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31oUrcNGciL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2ef9bbff0cb378a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T07:23:20+02:00"
+    },
     {
       "id": 228906,
       "name": "Skechers Damen Go Walk Flex Grand Entry Slip-InTurnschuhe, Rose Textile/Trim, 37 EU",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/1233580608d0a25f?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T00:18:09+02:00"
-    },
-    {
-      "id": 320726,
-      "name": "2027 Neuestes Tablet 10 Zoll Android 17 Widevine L1 32GB RAM+128GB ROM(2TB） | Gemini AI GMS 8-Core,Elterliche Kontrolle 8000 mAh,5G WLAN 6 BT 5.0 stoßfeste Hüll",
-      "category": "elektronik",
-      "price": 119.99,
-      "priceBefore": 229.99,
-      "discount": 48,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51MjXWgyUpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e745482f53d5bd6e?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T00:17:29+02:00"
     }
   ]
 }
