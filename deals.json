@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T09:44:26.454259+00:00",
+  "updated_at": "2026-12-31T09:46:30.047479+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321261,
+      "name": "JMIERR Baumwolle Polo Sweatshirt Herren Casual Pullover Grün M | Fleece-gefüttert Polo Sweatshirt, Baumwolle bequem, Manschetten, Saum, Maschinenwasche",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.95,
+      "discount": 33,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/414QcftSORL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5c6cf9224193115?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T10:44:29+02:00"
+    },
     {
       "id": 153799,
       "name": "Milka OREO Schokoladenriegel, Alpenmilch mit Keksstücken, 37 g (36er-Pack) | Alpenmilchschokolade mit Keksstücken & Milchcremefüllung, 36 einzeln verpackte Rieg",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/31nqx0FnovL._SL500_.jpg",
       "url": "https://s.pirat.deals/4a87964ff0876f89?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T08:00:49+02:00"
-    },
-    {
-      "id": 229529,
-      "name": "Mattel Games Skip-Bo Deluxe Kartenspiel Dose, ab 7 Jahren, 2–6 Spieler | Metalldose, farbenblind-freundlich, Kartenspiel für Kinder, Erwachsene & Familienabende",
-      "category": "spielzeug",
-      "price": 10.79,
-      "priceBefore": 16.99,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/517BlLNMTpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d58b9fa0e5cf0c6?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T08:00:49+02:00"
     }
