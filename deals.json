@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T01:24:24.746141+00:00",
+  "updated_at": "2026-12-31T01:26:27.033513+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320816,
+      "name": "Philips Air Performer 7000 2-in-1 Luftreiniger & Ventilator, Weiß, HEPA | Rotorfreies Design – 70 m² Raumgröße, automatische Luftreinigung, 3-Sekunden-Schnellhe",
+      "category": "haushalt",
+      "price": 329.99,
+      "priceBefore": 429.99,
+      "discount": 23,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31cSUf9-9PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8cdd00e5f05e4c61?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T02:25:44+02:00"
+    },
     {
       "id": 320815,
       "name": "Remington Damenrasierer Compact smooth&silky WSF4810, angewinkelter Scherkopf, Nass- und Trockenanwendungen, weiß/lila",
@@ -4233,23 +4250,6 @@
       "lightningDeal": false,
       "image": "https://m.media-amazon.com/images/I/31y8DikB8yL._SL500_.jpg",
       "url": "https://s.pirat.deals/402e912d6e4fcf8c?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T21:48:59+02:00"
-    },
-    {
-      "id": 54424,
-      "name": "Samsung OLED S95H 4K 65 Zoll (163 cm), UHD Fernseher, Smart TV, 2026 | Glare Free, Ultimate Gaming Pack mit 165 Hz, NVIDIA G-SYNC, AMD FreeSync Premium, Dolby A",
-      "category": "elektronik",
-      "price": 1698.0,
-      "priceBefore": 2769.0,
-      "discount": 39,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41aw8yBnuXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6ff5055c492c96d?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T21:48:59+02:00"
     }
