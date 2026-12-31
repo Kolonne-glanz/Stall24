@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T21:08:22.225906+00:00",
+  "updated_at": "2026-12-31T21:10:39.847160+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 322299,
+      "name": "Intex – aufblasbares Planschbecken INTEX Farben + Base 61 x 22 cm-33 L – 57106 NP, Modelle und Farben sortiert, color, 229x152x56 cm",
+      "category": "garten",
+      "price": 6.52,
+      "priceBefore": 12.0,
+      "discount": 46,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41msDabN6FL._SL500_.jpg",
+      "url": "https://s.pirat.deals/49adea6b273d69bb?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:09:49+02:00"
+    },
+    {
+      "id": 237078,
+      "name": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 6 Portionen, 2 abnehmbare Glasbehälter & De",
+      "category": "haushalt",
+      "price": 119.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/41SCMfnJ9fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5a6806a0d13f9fa?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T22:09:04+02:00"
+    },
     {
       "id": 285284,
       "name": "Hosenträger Herren Breit 3.8cm mit 4 Kunststoffclips für Outdoor Schwarz | Elastisch Hosenträger Herren Extra Stark Verstellbar Suspenders Anti-rutsch für Arbei",
@@ -4218,40 +4252,6 @@
       "url": "https://s.pirat.deals/52961a23492271ab?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:40:44+02:00"
-    },
-    {
-      "id": 322047,
-      "name": "BEDSURE Kuscheldecke 150x200 Zimmer Deko - Tagesdecke, Himmelblau | Geschenke für Frauen, Weich Sofadecke & Wolldecke, Warme Grobe Korddecke für Couch, Schlafzi",
-      "category": "haushalt",
-      "price": 16.72,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/51Fsn04NEmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8eb990c9d860e93?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:38:19+02:00"
-    },
-    {
-      "id": 221824,
-      "name": "LED Gartenstecker Schneeflocken 5er Set Kaltweiß Timer Außen | Garten Deko Beleuchtung, Weihnachten Advent Winter, Schnee Stern Leuchtstäbe, für Außen, Batterie",
-      "category": "garten",
-      "price": 7.99,
-      "priceBefore": 16.95,
-      "discount": 53,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/41p4dzqOPUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/17b45fa8eaeb4f11?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:37:44+02:00"
     }
   ]
 }
