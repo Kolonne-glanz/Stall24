@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:32:25.858935+00:00",
+  "updated_at": "2026-12-31T04:34:26.637543+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 320910,
+      "name": "STANLEY 1913 IceFlow Flip Straw 2.0 Jug 1.9L - Rose Quartz | Kühlt 20 Std. - 4 Tage eisgekühlt - Auslaufsicher - BPA-frei - Spülmaschinenfest",
+      "category": "sonstiges",
+      "price": 42.48,
+      "priceBefore": 75.0,
+      "discount": 43,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/21obBMlEDgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/47297668d1aa7b2b?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T05:33:49+02:00"
+    },
     {
       "id": 320909,
       "name": "GORGECRAFT 1 Box 2Stk Hemdketten Kragennadeln Für Herren Und Damen Gold/Silber Metall Doppelkette Anstecknadel Kragenstange Quaste Krawattennadeln Verschluss Cl",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/3ffa4c1d93542830?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-30T23:03:29+02:00"
-    },
-    {
-      "id": 309053,
-      "name": "Krups 3MIX 6000 Handmixer, 600 W, präzise Kontrolle, Soft-Touch-Griff, langes Kabel, praktischer Geschwindigkeitsregler, Handrührgerät inkl. Quirle und Knethake",
-      "category": "haushalt",
-      "price": 44.99,
-      "priceBefore": 69.9,
-      "discount": 36,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31IIzQ6eP2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eafe2f6f558d2db5?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-30T23:01:44+02:00"
     }
   ]
 }
