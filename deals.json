@@ -1,8 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:36:24.742069+00:00",
+  "updated_at": "2026-12-31T12:38:24.373568+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 319398,
+      "name": "Doppelwandige Kaffeegläser – Thermoglas Doppelwandig für Heiße Getränke – Ideal als Cappuccino Gläser, Latte Macchiato Gläser, Espresso Tassen und Teegläser Dop",
+      "category": "haushalt",
+      "price": 8.0,
+      "priceBefore": 17.99,
+      "discount": 56,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31jhQ9pzwWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d9632ad3d5ff205a?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:37:39+02:00"
+    },
+    {
+      "id": 321531,
+      "name": "Trespass Kinder Button Regenanzug, Red, 3/4 Jahre",
+      "category": "sonstiges",
+      "price": 11.18,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/31xFi5WKC7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ab2a43163053a0d?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T13:36:54+02:00"
+    },
     {
       "id": 293204,
       "name": "Akku Staubsauger Kabellos 90Min/650W/55KPa für Tierhaare/Teppiche/Hartböden | Akkustaubsauger mit 1 M Schlauch, Wandladestation, Aromafunktion, Automatikmodus, ",
@@ -2197,23 +2231,6 @@
       "updated": "2026-12-31T12:07:44+02:00"
     },
     {
-      "id": 319398,
-      "name": "Doppelwandige Kaffeegläser – Thermoglas Doppelwandig für Heiße Getränke – Ideal als Cappuccino Gläser, Latte Macchiato Gläser, Espresso Tassen und Teegläser Dop",
-      "category": "haushalt",
-      "price": 8.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31jhQ9pzwWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9632ad3d5ff205a?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T12:07:34+02:00"
-    },
-    {
       "id": 192335,
       "name": "Hama USB-Hub 4 Ports, USB-A, USB-C-Anschluss, Aluminium, Ultra Slim | USB-Adapter Silber für Büro, Home Office, 4X USB-A für Maus, Tastatur, Externe Festplatte,",
       "category": "elektronik",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/cb67857210b825ea?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T10:56:19+02:00"
-    },
-    {
-      "id": 314840,
-      "name": "Philips Hue Discover Flutlicht, Schwarz | White and Colour Ambiance Licht, Smart-LED, 2.050 lm, IP44, Benötigt Hue Bridge, Smart Home",
-      "category": "haushalt",
-      "price": 119.35,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/31FuUqBy6EL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf44b781221c82f1?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T10:54:04+02:00"
     }
   ]
 }
