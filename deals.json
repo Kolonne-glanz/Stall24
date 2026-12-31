@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:54:24.087295+00:00",
+  "updated_at": "2026-12-31T20:56:22.510995+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 58020,
+      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
+      "category": "spielzeug",
+      "price": 4.0,
+      "priceBefore": 19.99,
+      "discount": 80,
+      "coupon": "",
+      "hasCoupon": false,
+      "subscribeAndSave": false,
+      "changeSeller": false,
+      "lightningDeal": false,
+      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c8b1d8deb34ed17f?tag=pirate-deals-21",
+      "source": "piratedeals.de",
+      "updated": "2026-12-31T21:54:54+02:00"
+    },
     {
       "id": 47324,
       "name": "De'Longhi Siebträgermaschine Classic EM450.M, Espressomaschine mit professionellem Milchaufschäumer, Vollmetallgehäuse, 15 Bar, 1,7 l Wassertank, Edelstahl/Meta",
@@ -4235,23 +4252,6 @@
       "url": "https://s.pirat.deals/7a17eb6d4690a4cc?tag=pirate-deals-21",
       "source": "piratedeals.de",
       "updated": "2026-12-31T18:21:29+02:00"
-    },
-    {
-      "id": 322029,
-      "name": "febi bilstein 182716 Zubehörsatz für Bremsbelagsatz, 1 Stück | Kompatibel mit: AUDI A1, A1 Sportback, A3, A3 Cabriolet, A3 Sportback, A4 Allroad B8, A4 B8, A4 B",
-      "category": "auto",
-      "price": 3.96,
-      "priceBefore": 10.0,
-      "discount": 60,
-      "coupon": "",
-      "hasCoupon": false,
-      "subscribeAndSave": false,
-      "changeSeller": false,
-      "lightningDeal": false,
-      "image": "https://m.media-amazon.com/images/I/512zKPaPLZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6188e0c95093c311?tag=pirate-deals-21",
-      "source": "piratedeals.de",
-      "updated": "2026-12-31T18:20:34+02:00"
     }
   ]
 }
