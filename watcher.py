@@ -208,6 +208,7 @@ def fetch_piratedeals_api(now: str):
         f"[API] ok={payload.get('ok')} | geliefert={len(items)} "
         f"| total={payload.get('total')} | ts={payload.get('ts')}"
     )
+    print("[RAW_TOP]", [(i.get("id"), i.get("dateTime"), i.get("updatedAt")) for i in items[:3]])
 
     deals = []
     for item in items:
@@ -322,7 +323,7 @@ def main():
         previous_keys.update(deal_keys(d))
 
     raw_deals = fetch_piratedeals_api(now)
-    combined_deals = raw_deals + previous_deals
+    combined_deals = raw_deals
     deals = deduplicate_deals(combined_deals)
     deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
     deals = deals[:MAX_DEALS]
