@@ -33,44 +33,15 @@ RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
 
 
-def to_bool(val) -> bool:
-    if isinstance(val, bool):
-        return val
-    if isinstance(val, (int, float)):
-        return val == 1
-    if isinstance(val, str):
-        return val.strip().lower() in ("true", "1", "yes", "ja")
-    return False
-
-
-def clean_code(val) -> str:
-    if not isinstance(val, str):
-        return ""
-    cleaned = re.sub(r"\s+", " ", val).strip()
-    if not cleaned:
-        return ""
-    if cleaned.lower() in ("true", "false", "null", "undefined", "none", "-"):
-        return ""
-    return cleaned
-
-
 def parse_price(raw_price) -> float:
     if raw_price is None:
         return 0.0
-    if isinstance(raw_price, (int, float)):
-        return float(raw_price)
-    text = re.sub(r"[^0-9.,]", "", str(raw_price).strip())
-    if not text:
+    text = str(raw_price).replace(",", ".")
+    cleaned = re.sub(r"[^0-9.]", "", text)
+    if not cleaned:
         return 0.0
-    if "," in text and "." in text:
-        if text.rfind(",") > text.rfind("."):
-            text = text.replace(".", "").replace(",", ".")
-        else:
-            text = text.replace(",", "")
-    elif "," in text:
-        text = text.replace(",", ".")
     try:
-        return float(text)
+        return float(cleaned)
     except ValueError:
         return 0.0
 
@@ -133,7 +104,7 @@ def load_existing_deals(path: str) -> list:
         return []
 
 
-def extract_offer_flags(item: dict) -> dict:
+def extract_coupon_and_abo(item: dict) -> tuple[str, bool]:
     offers_raw = item.get("offers")
     offers_list = []
 
@@ -142,51 +113,44 @@ def extract_offer_flags(item: dict) -> dict:
     elif isinstance(offers_raw, list):
         offers_list = [o for o in offers_raw if isinstance(o, dict)]
 
-    sources = offers_list + [item]
-
-    coupon = ""
-    for src in sources:
-        for key in ("code", "promoCode", "voucher", "discountCode", "coupon"):
-            candidate = clean_code(src.get(key))
-            if candidate:
-                coupon = candidate
-                break
-        if coupon:
+    coupon_raw = ""
+    for offer in offers_list:
+        coupon_raw = (
+            offer.get("code")
+            or offer.get("coupon")
+            or offer.get("promoCode")
+            or offer.get("voucher")
+            or offer.get("discountCode")
+            or ""
+        )
+        if str(coupon_raw or "").strip():
             break
 
-    has_coupon = False
-    if not coupon:
-        has_coupon = any(
-            to_bool(src.get(key))
-            for src in sources
-            for key in ("hasCoupon", "coupon")
+    if not str(coupon_raw or "").strip():
+        coupon_raw = (
+            item.get("coupon")
+            or item.get("code")
+            or item.get("promoCode")
+            or item.get("voucher")
+            or item.get("discountCode")
+            or ""
         )
 
-    subscribe_and_save = any(
-        to_bool(src.get(key))
-        for src in sources
-        for key in ("subscribeAndSave", "sparAbo", "isSubscribeAndSave", "abo")
+    coupon = re.sub(r"\s+", " ", str(coupon_raw or "")).strip()
+
+    subscribe_and_save = bool(
+        item.get("subscribeAndSave")
+        or item.get("sparAbo")
+        or item.get("isSubscribeAndSave")
+        or any(
+            o.get("subscribeAndSave")
+            or o.get("sparAbo")
+            or o.get("isSubscribeAndSave")
+            for o in offers_list
+        )
     )
 
-    change_seller = any(
-        to_bool(src.get(key))
-        for src in sources
-        for key in ("changeSeller", "sellerChange", "switchSeller")
-    )
-
-    lightning_deal = any(
-        to_bool(src.get(key))
-        for src in sources
-        for key in ("lightningDeal", "isLightningDeal", "flashDeal", "blitzangebot", "lightning")
-    )
-
-    return {
-        "coupon": coupon,
-        "hasCoupon": has_coupon,
-        "subscribeAndSave": subscribe_and_save,
-        "changeSeller": change_seller,
-        "lightningDeal": lightning_deal,
-    }
+    return coupon, subscribe_and_save
 
 
 def fetch_piratedeals_api(now: str):
@@ -217,7 +181,7 @@ def fetch_piratedeals_api(now: str):
         price = parse_price(item.get("price"))
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
-        flags = extract_offer_flags(item)
+        coupon, subscribe_and_save = extract_coupon_and_abo(item)
 
         deals.append({
             "id": item.get("id"),
@@ -226,11 +190,8 @@ def fetch_piratedeals_api(now: str):
             "price": price,
             "priceBefore": price_before,
             "discount": discount,
-            "coupon": flags["coupon"],
-            "hasCoupon": flags["hasCoupon"],
-            "subscribeAndSave": flags["subscribeAndSave"],
-            "changeSeller": flags["changeSeller"],
-            "lightningDeal": flags["lightningDeal"],
+            "coupon": coupon,
+            "subscribeAndSave": subscribe_and_save,
             "image": image,
             "url": resolved_url,
             "source": "piratedeals.de",
@@ -262,20 +223,9 @@ def send_ntfy_deal(deal: dict) -> bool:
 
     price_text = f"{deal['price']:.2f} €" if deal["price"] > 0 else "Preis prüfen"
     before_text = f" (statt {deal['priceBefore']:.2f} €)" if deal["priceBefore"] > 0 else ""
-
-    hints = []
-    if deal.get("subscribeAndSave"):
-        hints.append("Spar-Abo")
-    if deal.get("lightningDeal"):
-        hints.append("Blitzangebot")
-    if deal.get("changeSeller"):
-        hints.append("Verkäufer ändern")
-    if deal.get("hasCoupon") and not deal.get("coupon"):
-        hints.append("Coupon")
-
-    hints_text = f" | {' · '.join(hints)}" if hints else ""
     coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
-    body = f"{deal['name']}\n{price_text}{before_text}{hints_text}{coupon_text}"
+    abo_text = " | Spar-Abo" if deal.get("subscribeAndSave") else ""
+    body = f"{deal['name']}\n{price_text}{before_text}{abo_text}{coupon_text}"
 
     safe_title = re.sub(r"[^\x20-\x7E]", "", f"STALL24: -{deal['discount']}%").strip() or "STALL24 Deal"
     headers = {
@@ -335,14 +285,10 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    code_count = sum(1 for d in deals if d.get("coupon"))
-    coupon_flag_count = sum(1 for d in deals if d.get("hasCoupon"))
-    seller_count = sum(1 for d in deals if d.get("changeSeller"))
-    lightning_count = sum(1 for d in deals if d.get("lightningDeal"))
+    coupon_count = sum(1 for d in deals if d.get("coupon"))
     print(
         f"[DONE] {len(deals)} Live-Deals gespeichert | "
-        f"{code_count} mit Code | {coupon_flag_count} mit Coupon | "
-        f"{seller_count} Verkäufer ändern | {lightning_count} Blitzangebot | "
+        f"{coupon_count} mit Code | "
         f"{len(hot_new_deals)} neue >= {ALERT_MIN_DISCOUNT}% | "
         f"{sent} ntfy-Pushes gesendet."
     )
