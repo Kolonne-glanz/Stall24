@@ -104,9 +104,9 @@ def resolve_amazon_url(url: str) -> str:
                 if "amazon." in final_url.lower():
                     return final_url
         except Exception:
-            return ""
+            return candidate
 
-    return ""
+    return candidate
 
 
 def deal_keys(deal) -> list:
@@ -209,6 +209,8 @@ def fetch_piratedeals_api(now: str):
         f"| total={payload.get('total')} | ts={payload.get('ts')}"
     )
     print("[RAW_TOP]", [(i.get("id"), i.get("dateTime"), i.get("updatedAt")) for i in items[:3]])
+    if items:
+        print("[SAMPLE_LINK]", items[0].get("link"), "|", items[0].get("shortLink"))
 
     deals = []
     skipped_source = 0
