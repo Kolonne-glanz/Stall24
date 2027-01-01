@@ -21,7 +21,7 @@ jobs:
       - name: Wächter starten
         env:
           #NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          RESOLVE_REDIRECTS: "0"
+          RESOLVE_REDIRECTS: "1"
           MIN_DISCOUNT: "75"
         run: python watcher.py
 
