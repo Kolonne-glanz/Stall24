@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T22:26:20.263503+00:00",
+  "updated_at": "2027-01-01T22:28:19.368422+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 100,
+  "count": 108,
   "deals": [
     {
       "id": 159570,
@@ -1402,6 +1402,118 @@
       "url": "https://piratedeals.de/deal/deal64159?alt=1",
       "source": "piratedeals.de",
       "updated": "2026-09-28T17:41:25+02:00"
+    },
+    {
+      "id": 133527,
+      "name": "Dünne Geldbörsen-Tracker-Karte (nur iOS), Tracking Card mit Apple Find My, GPS Tracker, Unterstützt Kabelloses Laden, 10 Jahre Batterielaufzeit für Wallet, Reis",
+      "category": "elektronik",
+      "price": 28.79,
+      "priceBefore": 129.99,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51P4tToXzRL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal133527?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T15:51:55+02:00"
+    },
+    {
+      "id": 111508,
+      "name": "Love Moschino JA10517G0NIH0556, Damen-Pumps, Bordeaux, 36 EU, Bordeaux, 36 EU",
+      "category": "mode",
+      "price": 54.01,
+      "priceBefore": 220.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LyFSCzsNL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal111508?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T15:40:05+02:00"
+    },
+    {
+      "id": 155171,
+      "name": "Art 1658 Sofia Damenstiefel, Leder, Größe 36, Leder, 36 EU",
+      "category": "mode",
+      "price": 33.33,
+      "priceBefore": 156.9,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41X-nZ27PUL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155171?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:29:20+02:00"
+    },
+    {
+      "id": 155169,
+      "name": "Art 1167 Marina, Unisex-Stiefel für Erwachsene, kaki, 43 EU",
+      "category": "mode",
+      "price": 59.87,
+      "priceBefore": 239.95,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41diXzPLTnL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155169?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:29:05+02:00"
+    },
+    {
+      "id": 151398,
+      "name": "Art Damen 1397 York Oxford-Stiefel, Kastanienbraun, 40 EU",
+      "category": "mode",
+      "price": 48.2,
+      "priceBefore": 203.9,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31s82dq413L._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal151398?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:28:50+02:00"
+    },
+    {
+      "id": 155167,
+      "name": "Ellesse, Hose, Jogginghose, (2 bis 7 Jahre), Kinder, Junge, Mädchen, Pants, Jogging, Legging, Chino, Short, Sport, Winter, Fleece, Warm, Atmungsaktiv, Modell SJ",
+      "category": "mode",
+      "price": 15.79,
+      "priceBefore": 58.9,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31r+6p5XAqL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155167?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:28:40+02:00"
+    },
+    {
+      "id": 155155,
+      "name": "ART 1373 York Plateau für Damen, Bordeaux 01, 41 EU",
+      "category": "mode",
+      "price": 31.88,
+      "priceBefore": 130.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31agaENYabL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155155?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:24:25+02:00"
+    },
+    {
+      "id": 155156,
+      "name": "Art Unisex 1595 Ontario Sneaker, Marineblau, 39 EU",
+      "category": "mode",
+      "price": 40.13,
+      "priceBefore": 155.9,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31SB-lYWEpL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155156?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T13:24:25+02:00"
     }
   ]
 }
