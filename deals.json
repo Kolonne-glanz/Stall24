@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T22:42:18.564851+00:00",
+  "updated_at": "2027-01-01T22:44:18.879697+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440&page=1",
-  "count": 115,
+  "count": 123,
   "deals": [
     {
       "id": 157550,
@@ -1612,6 +1612,118 @@
       "url": "https://piratedeals.de/deal/deal153585?alt=1",
       "source": "piratedeals.de",
       "updated": "2026-09-27T11:50:55+02:00"
+    },
+    {
+      "id": 152990,
+      "name": "RosyWing Strickkleid Damen Pulloverkleid Minikleid Winterkleid Casual Elegant Hohe Strickkleider Elastizität Langarm Kleider Herbst Winter (Schwarz,M)",
+      "category": "mode",
+      "price": 9.98,
+      "priceBefore": 36.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41IAJoBvb5L._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal152990?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T11:34:30+02:00"
+    },
+    {
+      "id": 153521,
+      "name": "Gil Bret Damen Jacke",
+      "category": "mode",
+      "price": 64.22,
+      "priceBefore": 219.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gL7eyJZTL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153521?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T10:57:50+02:00"
+    },
+    {
+      "id": 153418,
+      "name": "New Era Kinder MLB League Essential 9Forty Basecap",
+      "category": "sonstiges",
+      "price": 15.21,
+      "priceBefore": 58.94,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31w5B3GguIL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153418?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:44:00+02:00"
+    },
+    {
+      "id": 148885,
+      "name": "NEXT Damen Standard Sandaletten-Strumpfhose 5 Denier, transparent Hellbraun XL",
+      "category": "mode",
+      "price": 4.0,
+      "priceBefore": 14.0,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31SZBNvQ3OL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal148885?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:43:55+02:00"
+    },
+    {
+      "id": 153415,
+      "name": "Roxy Jet Ski - Insulated Snow Jacket for Women - Isolierte Schneejacke - Frauen - M - Beige.",
+      "category": "mode",
+      "price": 51.99,
+      "priceBefore": 178.48,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41DHoYvMQgL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153415?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:43:35+02:00"
+    },
+    {
+      "id": 153408,
+      "name": "BAKER BY TED BAKER Baby Jungen Bedruckter Strampelanzug Marineblau numeric_62-numeric_68",
+      "category": "mode",
+      "price": 6.0,
+      "priceBefore": 26.0,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ESzMQ0CnL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153408?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:42:55+02:00"
+    },
+    {
+      "id": 153409,
+      "name": "BAKER BY TED BAKER Mädchen T-Shirt mit Spitzenbesatz und Shorts im 2-teiligen Set Blau numeric_158",
+      "category": "mode",
+      "price": 8.0,
+      "priceBefore": 30.0,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uEUanBwOL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153409?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:42:55+02:00"
+    },
+    {
+      "id": 153407,
+      "name": "NEXT Herren Gerade Passform Straight Fit Chinoshorts mit Stretch",
+      "category": "mode",
+      "price": 8.0,
+      "priceBefore": 32.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21ou0SPeIRL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal153407?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-27T09:42:45+02:00"
     }
   ]
 }
