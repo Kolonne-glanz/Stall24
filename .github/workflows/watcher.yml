@@ -1,47 +1,50 @@
 name: STALL24 Preis-Wächter
 
 on:
-  workflow_dispatch: # Zum manuellen Testen per Klick
+workflow_dispatch: # Zum manuellen Testen per Klick
 
 permissions:
-  contents: write
+contents: write
 
 jobs:
-  check-prices:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Repository auschecken
-        uses: actions/checkout@v4
+check-prices:
+runs-on: ubuntu-latest
+steps:
+- name: Repository auschecken
+uses: actions/checkout@v4
 
-      - name: Python einrichten
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+- name: Python einrichten
+uses: actions/setup-python@v5
+with:
+python-version: "3.11"
 
-      - name: API-Felder prüfen
-        run: |
-          python -c '
-          import json, urllib.request
-          req = urllib.request.Request(
-              "https://piratedeals.de/api.php?all=1&range=1440",
-              headers={"User-Agent": "Mozilla/5.0"}
-          )
-          data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
-          deals = data.get("deals") or []
-          print("keys:", sorted({k for d in deals[:30] for k in d.keys()}))
-          print("count:", len(deals), "top3:", [(d.get("id"), d.get("source"), d.get("dateTime")) for d in deals[:3]])
-          '
+- name: API-Felder prüfen
+run: |
+         python -c '
+         import json, urllib.request
+         req = urllib.request.Request(
+             "https://piratedeals.de/api.php?all=1&range=1440",
+             headers={"User-Agent": "Mozilla/5.0"}
+         )
+         data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+         deals = data.get("deals") or []
+         print("keys:", sorted({k for d in deals[:30] for k in d.keys()}))
+         for d in deals:
+             if str(d.get("id")) == "313646" or "odoland" in str(d.get("title", "")).lower():
+                 print(json.dumps(d, ensure_ascii=False))
+         '
 
-      - name: Wächter starten
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          RESOLVE_REDIRECTS: "0"
+     - name: Wächter starten
+env:
+NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+RESOLVE_REDIRECTS: "0"
+          MIN_DISCOUNT: "75"
           MIN_DISCOUNT: "60"
-        run: python watcher.py
+run: python watcher.py
 
-      - name: deals.json aktualisieren
-        run: |
-          git config user.name "stall24-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add deals.json
-          git diff --cached --quiet || (git commit -m "Update deals.json" && git push)
+- name: deals.json aktualisieren
+run: |
+         git config user.name "stall24-bot"
+         git config user.email "bot@users.noreply.github.com"
+         git add deals.json
+         git diff --cached --quiet || (git commit -m "Update deals.json" && git push)
