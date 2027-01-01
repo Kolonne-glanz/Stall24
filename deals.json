@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T22:22:19.337860+00:00",
+  "updated_at": "2027-01-01T22:24:19.310898+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 107,
+  "count": 115,
   "deals": [
     {
       "id": 160308,
@@ -1500,6 +1500,118 @@
       "url": "https://piratedeals.de/deal/deal156169?alt=1",
       "source": "piratedeals.de",
       "updated": "2026-09-29T07:48:00+02:00"
+    },
+    {
+      "id": 156165,
+      "name": "killtec Herren Steppjacke/Funktionsjacke in Daunenoptik mit Kapuze KOW 1 MN QLTD JCKT, gebranntes rot, M, 41837-000",
+      "category": "sonstiges",
+      "price": 37.9,
+      "priceBefore": 169.97,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gAiHizhyL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal156165?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-29T07:46:55+02:00"
+    },
+    {
+      "id": 156158,
+      "name": "Skechers Herren Skx_2 Academy Tf Mens Turf Soccer - Lightweight, Precise Control Turnschuhe, Red Synthetic/Black Trim, 37.5 EU",
+      "category": "mode",
+      "price": 27.57,
+      "priceBefore": 94.95,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tWJeKQXLL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal156158?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-29T07:44:55+02:00"
+    },
+    {
+      "id": 156156,
+      "name": "HUGO Hutanda-1-W_B 10278977 01",
+      "category": "mode",
+      "price": 20.8,
+      "priceBefore": 100.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311zbKY7tML._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal156156?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-29T07:44:20+02:00"
+    },
+    {
+      "id": 156149,
+      "name": "NEXT Homeware Gästehandtuch aus 100% ägyptischer Baumwolle Blau Mais 4 FACE",
+      "category": "haushalt",
+      "price": 7.0,
+      "priceBefore": 28.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/517IUTZmfbL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal156149?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-29T07:40:55+02:00"
+    },
+    {
+      "id": 156018,
+      "name": "Smartwatch Damen Herren, 1,85\" HD-Display Smart Watch mit Telefonfunktion, 140+ Sportmodi Fitness Tracker mit Schrittzähler, Vatertagsgeschenk Geschenke für Pap",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 139.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qGiv7A8uL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal156018?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-29T06:05:10+02:00"
+    },
+    {
+      "id": 154229,
+      "name": "Puma Herren Liga Baselayer Short Tight Hose, Black, XXL (Packung mit 2)",
+      "category": "sonstiges",
+      "price": 23.99,
+      "priceBefore": 79.9,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uvbh-u-BL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal154229?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T21:15:00+02:00"
+    },
+    {
+      "id": 155720,
+      "name": "Urban Classics Herren Pullover Warm Up Pull Over, Wht/Multicolor, Größe: L",
+      "category": "mode",
+      "price": 8.3,
+      "priceBefore": 39.9,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311diSdEB9L._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155720?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T21:04:45+02:00"
+    },
+    {
+      "id": 155704,
+      "name": "JACK & JONES Jjedover Slub Tee Ss Noos",
+      "category": "mode",
+      "price": 5.17,
+      "priceBefore": 17.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21LySHcQeWL._SL500_.jpg",
+      "url": "https://piratedeals.de/deal/deal155704?alt=1",
+      "source": "piratedeals.de",
+      "updated": "2026-09-28T20:52:25+02:00"
     }
   ]
 }
