@@ -5,7 +5,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-OUTPUT_FILE = "deals.json"
+OUTPUT_FILE = "deals_test.json"
 API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
 NTFY_BASE_URL = "https://ntfy.sh"
 
