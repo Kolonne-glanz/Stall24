@@ -25,6 +25,7 @@ SHORT_REDIRECT_DOMAINS = (
     "amzn.eu",
     "s.pirat.deals",
     "pirate.deals",
+    "piratedeals.de",
 )
 
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
@@ -65,9 +66,10 @@ def resolve_amazon_url(url: str) -> str:
     if "amazon." in lower or "amzn." in lower:
         return candidate
 
+    if not RESOLVE_REDIRECTS:
+        return candidate
+
     if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
-        if not RESOLVE_REDIRECTS:
-            return candidate
         try:
             req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
             with urllib.request.urlopen(req, timeout=10) as resp:
@@ -75,9 +77,9 @@ def resolve_amazon_url(url: str) -> str:
                 if "amazon." in final_url.lower():
                     return final_url
         except Exception:
-            return ""
+            return candidate
 
-    return ""
+    return candidate
 
 
 def deal_keys(deal) -> list:
@@ -165,7 +167,7 @@ def fetch_piratedeals_api(now: str):
     deals = []
     for item in items:
         source = (item.get("source") or "").strip().lower()
-        if source != "amazon":
+        if source and source not in ("amazon", "piratedeals", "piratedeals.de"):
             continue
 
         raw_link = item.get("link") or item.get("shortLink") or ""
