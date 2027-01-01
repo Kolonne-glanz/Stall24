@@ -5,7 +5,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-OUTPUT_FILE = "deals_test.json"
+OUTPUT_FILE = "deals.json"
 API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
 NTFY_BASE_URL = "https://ntfy.sh"
 
@@ -20,16 +20,8 @@ HEADERS = {
     "Referer": "https://piratedeals.de/",
 }
 
-SHORT_REDIRECT_DOMAINS = (
-    "amzn.to",
-    "amzn.eu",
-    "s.pirat.deals",
-    "pirate.deals",
-)
-
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
-RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
 
 
@@ -83,30 +75,6 @@ def parse_timestamp(ts_str: str) -> float:
         return datetime.fromisoformat(normalized).timestamp()
     except ValueError:
         return 0.0
-
-
-def resolve_amazon_url(url: str) -> str:
-    candidate = (url or "").strip()
-    if not candidate:
-        return ""
-
-    lower = candidate.lower()
-    if "amazon." in lower or "amzn." in lower:
-        return candidate
-
-    if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
-        if not RESOLVE_REDIRECTS:
-            return candidate
-        try:
-            req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                final_url = (resp.geturl() or "").strip()
-                if "amazon." in final_url.lower():
-                    return final_url
-        except Exception:
-            return ""
-
-    return ""
 
 
 def deal_keys(deal) -> list:
@@ -204,9 +172,8 @@ def fetch_piratedeals_api(now: str):
         if source != "amazon":
             continue
 
-        raw_link = item.get("link") or item.get("shortLink") or ""
-        resolved_url = resolve_amazon_url(raw_link)
-        if not resolved_url:
+        link = str(item.get("link") or item.get("shortLink") or "").strip()
+        if not link:
             continue
 
         title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()[:160]
@@ -232,7 +199,7 @@ def fetch_piratedeals_api(now: str):
             "changeSeller": flags["changeSeller"],
             "lightningDeal": flags["lightningDeal"],
             "image": image,
-            "url": resolved_url,
+            "url": link,
             "source": "piratedeals.de",
             "updated": str(item.get("dateTime") or now),
         })
