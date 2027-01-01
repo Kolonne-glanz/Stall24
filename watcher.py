@@ -20,6 +20,14 @@ HEADERS = {
     "Referer": "https://piratedeals.de/",
 }
 
+SHORT_REDIRECT_DOMAINS = (
+    "amzn.to",
+    "amzn.eu",
+    "s.pirat.deals",
+    "pirate.deals",
+    "piratedeals.de",
+)
+
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -77,6 +85,28 @@ def parse_timestamp(ts_str: str) -> float:
         return 0.0
 
 
+def resolve_amazon_url(url: str) -> str:
+    candidate = (url or "").strip()
+    if not candidate:
+        return ""
+
+    lower = candidate.lower()
+    if "amazon." in lower:
+        return candidate
+
+    if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
+        try:
+            req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                final_url = (resp.geturl() or "").strip()
+                if "amazon." in final_url.lower():
+                    return final_url
+        except Exception:
+            return ""
+
+    return ""
+
+
 def deal_keys(deal) -> list:
     keys = []
     deal_id = deal.get("id")
@@ -95,7 +125,11 @@ def load_existing_deals(path: str) -> list:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         items = data.get("deals") if isinstance(data, dict) else []
-        return items if isinstance(items, list) else []
+        # Nur Deals behalten, die schon eine echte Amazon-URL haben
+        return [
+            d for d in (items if isinstance(items, list) else [])
+            if "amazon." in str(d.get("url") or "").lower()
+        ]
     except Exception as exc:
         print(f"[WARN] Konnte bestehende {path} nicht lesen: {exc}")
         return []
@@ -172,8 +206,9 @@ def fetch_piratedeals_api(now: str):
         if source != "amazon":
             continue
 
-        link = str(item.get("link") or item.get("shortLink") or "").strip()
-        if not link:
+        raw_link = item.get("link") or item.get("shortLink") or ""
+        resolved_url = resolve_amazon_url(raw_link)
+        if not resolved_url:
             continue
 
         title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()[:160]
@@ -199,8 +234,8 @@ def fetch_piratedeals_api(now: str):
             "changeSeller": flags["changeSeller"],
             "lightningDeal": flags["lightningDeal"],
             "image": image,
-            "url": link,
-            "source": "piratedeals.de",
+            "url": resolved_url,
+            "source": "amazon",
             "updated": str(item.get("dateTime") or now),
         })
 
@@ -294,7 +329,6 @@ def main():
 
     payload = {
         "updated_at": now,
-        "source": API_URL,
         "count": len(deals),
         "deals": deals,
     }
