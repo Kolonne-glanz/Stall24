@@ -190,13 +190,24 @@ def extract_offer_flags(item: dict) -> dict:
 
 
 def fetch_piratedeals_api(now: str):
-    req = urllib.request.Request(API_URL, headers=HEADERS)
+    cache_bust = int(datetime.now(timezone.utc).timestamp())
+    sep = "&" if "?" in API_URL else "?"
+    url = f"{API_URL}{sep}_={cache_bust}"
+
+    req_headers = dict(HEADERS)
+    req_headers["Cache-Control"] = "no-cache"
+    req_headers["Pragma"] = "no-cache"
+
+    req = urllib.request.Request(url, headers=req_headers)
     with urllib.request.urlopen(req, timeout=25) as resp:
         raw = resp.read().decode("utf-8", errors="replace")
         payload = json.loads(raw)
 
     items = payload.get("deals") or []
-    print(f"[API] ok={payload.get('ok')} | geliefert={len(items)}")
+    print(
+        f"[API] ok={payload.get('ok')} | geliefert={len(items)} "
+        f"| total={payload.get('total')} | ts={payload.get('ts')}"
+    )
 
     deals = []
     for item in items:
@@ -218,6 +229,7 @@ def fetch_piratedeals_api(now: str):
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
         flags = extract_offer_flags(item)
+        updated_ts = str(item.get("updatedAt") or item.get("dateTime") or now)
 
         deals.append({
             "id": item.get("id"),
@@ -234,10 +246,13 @@ def fetch_piratedeals_api(now: str):
             "image": image,
             "url": resolved_url,
             "source": "piratedeals.de",
-            "updated": str(item.get("dateTime") or now),
+            "updated": updated_ts,
         })
 
     deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
+    if deals:
+        top = deals[0]
+        print(f"[TOP] id={top['id']} | updated={top['updated']} | {top['name'][:60]}")
     return deals[:MAX_DEALS]
 
 
