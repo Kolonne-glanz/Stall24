@@ -25,11 +25,11 @@ SHORT_REDIRECT_DOMAINS = (
     "amzn.eu",
     "s.pirat.deals",
     "pirate.deals",
-    "piratedeals.de",
 )
 
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
+RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
 
 
@@ -91,10 +91,12 @@ def resolve_amazon_url(url: str) -> str:
         return ""
 
     lower = candidate.lower()
-    if "amazon." in lower:
+    if "amazon." in lower or "amzn." in lower:
         return candidate
 
     if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
+        if not RESOLVE_REDIRECTS:
+            return candidate
         try:
             req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
             with urllib.request.urlopen(req, timeout=10) as resp:
@@ -125,11 +127,7 @@ def load_existing_deals(path: str) -> list:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         items = data.get("deals") if isinstance(data, dict) else []
-        # Nur Deals behalten, die schon eine echte Amazon-URL haben
-        return [
-            d for d in (items if isinstance(items, list) else [])
-            if "amazon." in str(d.get("url") or "").lower()
-        ]
+        return items if isinstance(items, list) else []
     except Exception as exc:
         print(f"[WARN] Konnte bestehende {path} nicht lesen: {exc}")
         return []
@@ -235,7 +233,7 @@ def fetch_piratedeals_api(now: str):
             "lightningDeal": flags["lightningDeal"],
             "image": image,
             "url": resolved_url,
-            "source": "amazon",
+            "source": "piratedeals.de",
             "updated": str(item.get("dateTime") or now),
         })
 
@@ -271,9 +269,9 @@ def send_ntfy_deal(deal: dict) -> bool:
     if deal.get("lightningDeal"):
         hints.append("Blitzangebot")
     if deal.get("changeSeller"):
-        hints.append("Andere Verkäufer wählen.")
+        hints.append("Verkäufer ändern")
     if deal.get("hasCoupon") and not deal.get("coupon"):
-        hints.append("Coupon aktivieren")
+        hints.append("Coupon")
 
     hints_text = f" | {' · '.join(hints)}" if hints else ""
     coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
@@ -329,6 +327,7 @@ def main():
 
     payload = {
         "updated_at": now,
+        "source": API_URL,
         "count": len(deals),
         "deals": deals,
     }
