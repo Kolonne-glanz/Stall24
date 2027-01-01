@@ -25,9 +25,9 @@ jobs:
           MIN_DISCOUNT: "60"
         run: python watcher.py
 
-      - name: deals_test.json aktualisieren
+      - name: deals.json aktualisieren
         run: |
           git config user.name "stall24-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add deals_test.json
-          git diff --cached --quiet || (git commit -m "Update deals_test.json" && git push)
+          git add deals.json
+          git diff --cached --quiet || (git commit -m "Update deals.json" && git push)
