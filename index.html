@@ -1259,15 +1259,40 @@
       return 0;
     }
 
+    function invokeNativeShare(text, url, imageUrl) {
+      const share = window.AndroidShare;
+      if (!share) return false;
+
+      if (imageUrl && typeof share.shareDeal === "function" && share.shareDeal.length >= 3) {
+        try {
+          share.shareDeal(text, url, imageUrl);
+          return true;
+        } catch (_) {}
+      }
+
+      if (typeof share.share === "function") {
+        try {
+          share.share(text, url);
+          return true;
+        } catch (_) {}
+      }
+
+      if (typeof share.shareDeal === "function") {
+        try {
+          share.shareDeal(text, url);
+          return true;
+        } catch (_) {}
+      }
+
+      return false;
+    }
+
     async function shareStall24App() {
       const introText = "Schau dir mal den STALL24 Rabattfinder an – starke Deals & Live-Alarme direkt aufs Handy:";
       const shareUrl = APK_LATEST_DOWNLOAD_URL;
       const title = "STALL24 Rabattfinder";
 
-      if (window.AndroidShare && typeof window.AndroidShare.share === "function") {
-        window.AndroidShare.share(introText, shareUrl);
-        return;
-      }
+      if (invokeNativeShare(introText, shareUrl, "")) return;
 
       if (navigator.share) {
         try {
@@ -1689,16 +1714,7 @@
       const shareText = `STALL24 Deal: ${name}${priceText}${discountText}${codeText}`;
       const title = `${name}${priceText}${discountText}`;
 
-      if (window.AndroidShare) {
-        if (typeof window.AndroidShare.shareDeal === "function") {
-          window.AndroidShare.shareDeal(shareText, shareUrl, imageUrl);
-          return;
-        }
-        if (typeof window.AndroidShare.share === "function") {
-          window.AndroidShare.share(shareText, shareUrl);
-          return;
-        }
-      }
+      if (invokeNativeShare(shareText, shareUrl, imageUrl)) return;
 
       if (navigator.share) {
         try {
@@ -1909,7 +1925,10 @@
       allDeals = newDealsList;
       knownDealIds = new Set(allDeals.map(getDealKey));
       if (updatedAt) {
-        els.dealsUpdated.textContent = `Stand: ${new Date(updatedAt).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
+        const parsedDate = new Date(updatedAt);
+        if (!Number.isNaN(parsedDate.getTime())) {
+          els.dealsUpdated.textContent = `Stand: ${parsedDate.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
+        }
       }
       renderLiveDeals();
     }
@@ -1973,7 +1992,9 @@
         }
         const data = await res.json();
         updateLiveStatus(true);
-        if (!data.deals || data.deals.length === 0) return;
+        const rawDeals = Array.isArray(data?.deals) ? data.deals : [];
+        const validDeals = rawDeals.filter(d => d && (d.name || d.title) && (d.url || d.link || d.dealUrl || d.amazonUrl));
+        if (validDeals.length === 0) return;
 
         const params = new URLSearchParams(window.location.search);
         const requestedDealId = params.get("deal");
@@ -1981,7 +2002,7 @@
           try {
             window.history.replaceState({}, "", window.location.pathname);
           } catch (_) {}
-          const matched = data.deals.find(d => String(d.id) === String(requestedDealId));
+          const matched = validDeals.find(d => String(d.id) === String(requestedDealId));
           const target = matched ? getDealTargetUrl(matched) : "";
           if (target) {
             window.location.assign(target);
@@ -1991,17 +2012,17 @@
 
         if (!hasLoadedOnce) {
           hasLoadedOnce = true;
-          applyNewDeals(data.deals, data.updated_at);
+          applyNewDeals(validDeals, data.updated_at);
           els.liveDealsSection.hidden = false;
           return;
         }
 
-        const newCount = data.deals.filter(d => !knownDealIds.has(getDealKey(d))).length;
+        const newCount = validDeals.filter(d => !knownDealIds.has(getDealKey(d))).length;
         const sectionTop = els.liveDealsSection.getBoundingClientRect().top;
         const userScrolledDown = sectionTop < -120;
 
         if (newCount > 0 && userScrolledDown) {
-          pendingNewDeals = data.deals;
+          pendingNewDeals = validDeals;
           pendingUpdatedAt = data.updated_at || "";
           els.newDealsBanner.textContent = newCount === 1
             ? "1 neuer Deal verfügbar ↑"
@@ -2010,7 +2031,7 @@
           return;
         }
 
-        applyNewDeals(data.deals, data.updated_at);
+        applyNewDeals(validDeals, data.updated_at);
         els.liveDealsSection.hidden = false;
       } catch {
         updateLiveStatus(false);
@@ -2062,10 +2083,11 @@
       }
 
       function extractDiscountPercent(title, message) {
-        const match = /(\d{1,2})\s*%/.exec(`${title || ""} ${message || ""}`);
+        const match = /(\d{1,3})\s*%/.exec(`${title || ""} ${message || ""}`);
         if (!match) return null;
         const val = parseInt(match[1], 10);
-        return Number.isNaN(val) ? null : val;
+        if (Number.isNaN(val) || val < 0 || val > 100) return null;
+        return val;
       }
 
       function updateButton() {
@@ -2145,7 +2167,7 @@
         }
 
         let title = rawTitle;
-        if (!title || /^neuer\s+75%\s+deal$/i.test(title)) {
+        if (!title || /^neuer\s+\d{1,3}%\s+deal$/i.test(title)) {
           title = discount !== null ? `STALL24: Neuer ${discount}% Deal!` : "STALL24: Top-Deal!";
         }
 
