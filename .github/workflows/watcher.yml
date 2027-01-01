@@ -29,9 +29,7 @@ jobs:
           data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
           deals = data.get("deals") or []
           print("keys:", sorted({k for d in deals[:30] for k in d.keys()}))
-          for d in deals:
-              if str(d.get("id")) == "313646" or "odoland" in str(d.get("title", "")).lower():
-                  print(json.dumps(d, ensure_ascii=False))
+          print("count:", len(deals), "top3:", [(d.get("id"), d.get("source"), d.get("dateTime")) for d in deals[:3]])
           '
 
       - name: Wächter starten
