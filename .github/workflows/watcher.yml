@@ -21,8 +21,11 @@ jobs:
       - name: Wächter starten
         env:
           #NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          API_URL: "https://piratedeals.de/api.php?per=100&sort=neu&range=1440"
           RESOLVE_REDIRECTS: "1"
           MIN_DISCOUNT: "75"
+          MAX_AGE_HOURS: "48"
+          KEEP_HISTORY: "0"
         run: python watcher.py
 
       - name: deals.json aktualisieren
