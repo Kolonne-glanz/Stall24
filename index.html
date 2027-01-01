@@ -152,57 +152,70 @@
     }
 
     @media (max-width: 400px) {
-      body { padding: 10px; }
-      .app { padding: 14px; border-radius: 16px; }
-      .logo-wrap { width: 42px; height: 42px; border-radius: 12px; }
-      .title h1 { font-size: 1.08rem; }
-      .title span { font-size: 0.72rem; }
-      .theme-btn { height: 38px; border-radius: 10px; font-size: 1.02rem; }
+      body {
+        padding: 10px;
+      }
+
+      .app {
+        padding: 14px;
+        border-radius: 16px;
+      }
+
+      .logo-wrap {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+      }
+
+      .title h1 {
+        font-size: 1.08rem;
+      }
+
+      .title span {
+        font-size: 0.72rem;
+      }
+
+      .theme-btn {
+        height: 38px;
+        border-radius: 10px;
+        font-size: 1.02rem;
+      }
     }
 
-    .theme-btn:active { transform: scale(0.95); }
-    .theme-btn.muted { opacity: 0.55; background: var(--input-bg); }
+    .theme-btn:active {
+      transform: scale(0.95);
+    }
 
-    /* Einstellungen-Popup (zentriert) */
-    .settings-backdrop[hidden] { display: none; }
+    .theme-btn.muted {
+      opacity: 0.55;
+      background: var(--input-bg);
+    }
+
+    /* Einstellungen-Drawer */
+    .settings-backdrop[hidden] {
+      display: none;
+    }
+
     .settings-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 23, 0.72);
-      backdrop-filter: blur(4px);
+      background: rgba(2, 6, 23, 0.62);
       display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: max(16px, env(safe-area-inset-top, 0px)) 16px max(16px, env(safe-area-inset-bottom, 0px));
+      justify-content: flex-end;
       z-index: 2000;
-      animation: settingsFadeIn 0.16s ease-out;
-    }
-
-    @keyframes settingsFadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
     }
 
     .settings-panel {
-      width: 100%;
-      max-width: 430px;
-      max-height: calc(100dvh - 32px);
+      width: min(360px, 92vw);
+      height: 100%;
       background: var(--card);
       color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-      padding: 20px;
+      border-left: 1px solid var(--border);
+      padding: calc(env(safe-area-inset-top, 0px) + 56px) 20px 24px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
       gap: 16px;
-      animation: settingsPopIn 0.18s ease-out;
-    }
-
-    @keyframes settingsPopIn {
-      from { opacity: 0; transform: translateY(10px) scale(0.97); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
     .settings-header {
@@ -213,16 +226,19 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .settings-header h2 { font-size: 1.08rem; font-weight: 800; }
+    .settings-header h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
 
     .settings-close {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       font-weight: 700;
       cursor: pointer;
       flex-shrink: 0;
@@ -235,7 +251,11 @@
       border: 1px solid var(--border);
     }
 
-    .settings-box h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; }
+    .settings-box h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
 
     .settings-row {
       display: flex;
@@ -246,43 +266,42 @@
       margin-bottom: 8px;
     }
 
-    .settings-row:last-child { margin-bottom: 0; }
-    .settings-row span { color: var(--muted); }
-    .settings-link { color: var(--accent); font-weight: 700; text-decoration: none; }
-    .settings-link:hover { text-decoration: underline; }
-    .settings-actions { display: grid; gap: 8px; margin-top: 10px; }
-    .settings-note { font-size: 0.78rem; color: var(--muted); line-height: 1.45; margin-top: 8px; }
+    .settings-row:last-child {
+      margin-bottom: 0;
+    }
 
-    .live-status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
+    .settings-row span {
       color: var(--muted);
     }
 
-    .live-status-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #94a3b8;
-      flex-shrink: 0;
+    .settings-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
     }
 
-    .live-status-pill.online { color: #16a34a; }
-    .live-status-pill.online .live-status-dot {
-      background: #22c55e;
-      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.22);
+    .settings-link:hover {
+      text-decoration: underline;
     }
 
-    .live-status-pill.offline { color: #dc2626; }
-    .live-status-pill.offline .live-status-dot {
-      background: #ef4444;
-      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.22);
+    .settings-actions {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .settings-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.45;
+      margin-top: 8px;
     }
 
     /* Form */
-    .field { margin-bottom: 16px; }
+    .field {
+      margin-bottom: 16px;
+    }
+
     label.field-label {
       display: block;
       font-size: 0.85rem;
@@ -313,10 +332,19 @@
     }
 
     input[type="number"]::-webkit-inner-spin-button,
-    input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-    input[type="number"] { -moz-appearance: textfield; }
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
 
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
 
     /* Dual Range Slider with STALL24 Logo Thumbs */
     .discount-head {
@@ -389,7 +417,10 @@
       transition: transform 0.15s ease;
     }
 
-    .range-slider input[type="range"]::-webkit-slider-thumb:active { cursor: grabbing; transform: scale(1.12); }
+    .range-slider input[type="range"]::-webkit-slider-thumb:active {
+      cursor: grabbing;
+      transform: scale(1.12);
+    }
 
     .range-slider input[type="range"]::-moz-range-thumb {
       pointer-events: auto;
@@ -407,7 +438,12 @@
     }
 
     /* Quick Presets */
-    .presets { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    .presets {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
     .preset-btn {
       padding: 8px 4px;
       border-radius: 10px;
@@ -421,7 +457,11 @@
     }
 
     .preset-btn.active,
-    .preset-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .preset-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
 
     /* Toggles */
     .toggle-row {
@@ -435,11 +475,30 @@
       margin-bottom: 18px;
     }
 
-    .toggle-text strong { display: block; font-size: 0.9rem; }
-    .toggle-text span { font-size: 0.78rem; color: var(--muted); }
+    .toggle-text strong {
+      display: block;
+      font-size: 0.9rem;
+    }
 
-    .switch { position: relative; display: inline-block; width: 48px; height: 26px; flex-shrink: 0; }
-    .switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
     .switch-slider {
       position: absolute;
       inset: 0;
@@ -448,6 +507,7 @@
       border-radius: 999px;
       transition: 0.2s;
     }
+
     .switch-slider::before {
       content: "";
       position: absolute;
@@ -459,8 +519,14 @@
       border-radius: 50%;
       transition: 0.2s;
     }
-    .switch input:checked + .switch-slider { background-color: var(--accent); }
-    .switch input:checked + .switch-slider::before { transform: translateX(22px); }
+
+    .switch input:checked + .switch-slider {
+      background-color: var(--accent);
+    }
+
+    .switch input:checked + .switch-slider::before {
+      transform: translateX(22px);
+    }
 
     /* Buttons */
     .btn-primary {
@@ -476,17 +542,32 @@
       box-shadow: 0 6px 16px rgba(0, 82, 204, 0.25);
       transition: background 0.15s ease, transform 0.1s ease;
     }
-    .btn-primary:hover { background: var(--accent-hover); }
-    .btn-primary:active { transform: scale(0.98); }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
 
     .btn-deals {
       margin-top: 10px;
       background: #ea580c;
       box-shadow: 0 6px 16px rgba(234, 88, 12, 0.25);
     }
-    .btn-deals:hover { background: #c2410c; }
 
-    .btn-secondary-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+    .btn-deals:hover {
+      background: #c2410c;
+    }
+
+    .btn-secondary-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
     .btn-secondary {
       padding: 11px 6px;
       border-radius: 12px;
@@ -497,49 +578,12 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .btn-secondary:hover { border-color: var(--accent); }
 
-    /* Merkliste */
-    .bookmarks-section {
-      margin-top: 20px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+    .btn-secondary:hover {
+      border-color: var(--accent);
     }
 
-    .bookmarks-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-
-    .bookmarks-head h2 {
-      font-size: 0.95rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--text);
-    }
-
-    .btn-clear-bookmarks {
-      padding: 5px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--input-bg);
-      color: var(--muted);
-      font-size: 0.74rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .btn-clear-bookmarks:hover {
-      border-color: #dc2626;
-      color: #dc2626;
-    }
-
-    /* Live Top-Deals */
+    /* Live Top-Deals (aus deals.json) */
     .live-deals {
       margin-top: 20px;
       padding-top: 16px;
@@ -556,10 +600,25 @@
       gap: 8px;
     }
 
-    .live-deals h2 span { font-size: 0.72rem; font-weight: 500; color: var(--muted); }
+    .live-deals h2 span {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
 
-    .deals-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
-    .deals-controls select { padding: 9px 10px; font-size: 0.82rem; font-weight: 600; border-radius: 10px; }
+    .deals-controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .deals-controls select {
+      padding: 9px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 10px;
+    }
 
     .alert-threshold-row {
       display: flex;
@@ -573,7 +632,12 @@
       margin-bottom: 12px;
     }
 
-    .alert-threshold-row label { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+    .alert-threshold-row label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
     .alert-threshold-row select {
       width: auto;
       min-width: 112px;
@@ -585,8 +649,9 @@
 
     .deal-card {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
       padding: 13px 14px;
       border-radius: 14px;
       background: var(--input-bg);
@@ -595,17 +660,20 @@
       margin-bottom: 10px;
       transition: border-color 0.15s ease;
     }
-    .deal-card:hover { border-color: var(--accent); }
+
+    .deal-card:hover {
+      border-color: var(--accent);
+    }
 
     .deal-main {
-      width: 100%;
+      flex: 1;
       min-width: 0;
     }
 
     .deal-link {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       min-width: 0;
       text-decoration: none;
       color: inherit;
@@ -646,53 +714,29 @@
     }
 
     .deal-price {
-      font-size: 0.92rem;
-      font-weight: 800;
+      font-size: 0.88rem;
+      font-weight: 700;
       color: var(--text);
-      white-space: nowrap;
     }
 
     .deal-old-price {
       font-size: 0.8rem;
       color: var(--muted);
       text-decoration: line-through;
-      white-space: nowrap;
-    }
-
-    .deal-badge {
-      display: inline-flex;
-      align-items: center;
-      background: #dc2626;
-      color: #ffffff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 6px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .deal-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      width: 100%;
     }
 
     .deal-code-row {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
+      margin-top: 8px;
       flex-wrap: wrap;
-      flex: 1;
-      min-width: 0;
     }
 
     .deal-code-badge {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       color: var(--accent);
       background: var(--accent-soft);
       border: 1px dashed var(--accent);
@@ -712,57 +756,52 @@
     }
 
     .deal-copy-code {
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 8px;
       border: 1px solid var(--accent);
       background: var(--card);
       color: var(--text);
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
-      white-space: nowrap;
       transition: background 0.15s ease, transform 0.1s ease;
     }
-    .deal-copy-code:hover { background: var(--accent-soft); }
-    .deal-copy-code:active { transform: scale(0.94); }
 
-    .deal-btn-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-      margin-left: auto;
+    .deal-copy-code:hover {
+      background: var(--accent-soft);
     }
 
-    .deal-bookmark {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--muted);
-      font-size: 1.1rem;
-      line-height: 1;
-      cursor: pointer;
+    .deal-copy-code:active {
+      transform: scale(0.94);
+    }
+
+    .deal-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .deal-badge {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      transition: all 0.15s ease;
-    }
-    .deal-bookmark:hover { border-color: #eab308; color: #eab308; }
-    .deal-bookmark.saved {
-      background: rgba(250, 204, 21, 0.16);
-      border-color: #eab308;
-      color: #ca8a04;
-    }
-    [data-theme="dark"] .deal-bookmark.saved {
-      color: #facc15;
+      gap: 4px;
+      background: #ffffff;
+      color: #dc2626;
+      border: 1.5px solid #dc2626;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .deal-share {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--text);
@@ -773,17 +812,24 @@
       justify-content: center;
       transition: border-color 0.15s ease, transform 0.1s ease;
     }
+
     .deal-share svg {
-      width: 16px;
-      height: 16px;
+      width: 18px;
+      height: 18px;
       stroke: currentColor;
       fill: none;
       stroke-width: 2;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
-    .deal-share:hover { border-color: var(--accent); }
-    .deal-share:active { transform: scale(0.92); }
+
+    .deal-share:hover {
+      border-color: var(--accent);
+    }
+
+    .deal-share:active {
+      transform: scale(0.92);
+    }
 
     .btn-load-more {
       width: 100%;
@@ -798,10 +844,19 @@
       cursor: pointer;
       transition: transform 0.1s ease, background 0.15s ease;
     }
-    .btn-load-more:active { transform: scale(0.98); }
 
-    .deals-empty { text-align: center; font-size: 0.86rem; color: var(--muted); padding: 18px 8px; }
+    .btn-load-more:active {
+      transform: scale(0.98);
+    }
 
+    .deals-empty {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding: 18px 8px;
+    }
+
+    /* Schwebende Meldung für neue Deals beim Scrollen */
     .new-deals-banner {
       position: fixed;
       top: 14px;
@@ -822,9 +877,20 @@
       z-index: 1000;
       white-space: nowrap;
     }
-    .new-deals-banner.show { transform: translateX(-50%) translateY(0); opacity: 1; pointer-events: auto; }
 
-    .footer-note { margin-top: 16px; text-align: center; font-size: 0.75rem; color: var(--muted); line-height: 1.45; }
+    .new-deals-banner.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .footer-note {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
 
     .toast {
       position: fixed;
@@ -842,7 +908,11 @@
       pointer-events: none;
       z-index: 3000;
     }
-    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
   </style>
 </head>
 <body>
@@ -978,16 +1048,6 @@
       </div>
     </form>
 
-    <!-- Merkliste -->
-    <section class="bookmarks-section" id="bookmarksSection" hidden>
-      <div class="bookmarks-head">
-        <h2>★ <span id="bookmarksTitle">Merkliste (0)</span></h2>
-        <button type="button" id="clearBookmarksBtn" class="btn-clear-bookmarks">Alle leeren ✕</button>
-      </div>
-      <div id="bookmarksList"></div>
-    </section>
-
-    <!-- Live Top-Deals -->
     <section class="live-deals" id="liveDealsSection" hidden>
       <h2>Live Top-Deals <span id="dealsUpdated"></span></h2>
       <div class="deals-controls">
@@ -1047,7 +1107,7 @@
           </select>
         </div>
         <div class="settings-row">
-          <span>Push Benachrichtigung aktuell</span>
+          <span>Gespeicherte Schwelle</span>
           <strong id="settingsStorageVal">60%</strong>
         </div>
         <div class="settings-actions">
@@ -1059,18 +1119,11 @@
       <div class="settings-box">
         <h3>App-Informationen</h3>
         <div class="settings-row">
-          <span>Live-Feed:</span>
-          <span id="liveStatusPill" class="live-status-pill" aria-live="polite">
-            <span id="liveStatusText">Prüfe…</span>
-            <span class="live-status-dot" aria-hidden="true"></span>
-          </span>
-        </div>
-        <div class="settings-row">
           <span>Version</span>
           <strong id="settingsVersion">1.0.3</strong>
         </div>
         <div class="settings-row">
-          <span>Niedrigster Push-Wert</span>
+          <span>Backend-Schwelle</span>
           <strong>ab 60%</strong>
         </div>
         <div class="settings-row">
@@ -1078,7 +1131,6 @@
           <a class="settings-link" href="mailto:STALL24@mail.de">STALL24@mail.de</a>
         </div>
         <div class="settings-actions">
-          <button type="button" id="settingsShareApp" class="btn-primary">STALL24 Rabattfinder an Freunde empfehlen</button>
           <button type="button" id="settingsCheckUpdate" class="btn-secondary">Auf Update überprüfen</button>
         </div>
         <p class="settings-note" id="settingsUpdateStatus">
@@ -1114,20 +1166,13 @@
       settingsClose: document.getElementById("settingsClose"),
       settingsMinDiscount: document.getElementById("settingsMinDiscount"),
       settingsStorageVal: document.getElementById("settingsStorageVal"),
-      liveStatusPill: document.getElementById("liveStatusPill"),
-      liveStatusText: document.getElementById("liveStatusText"),
       settingsVersion: document.getElementById("settingsVersion"),
       settingsTestPush: document.getElementById("settingsTestPush"),
       settingsRefreshDeals: document.getElementById("settingsRefreshDeals"),
-      settingsShareApp: document.getElementById("settingsShareApp"),
       settingsCheckUpdate: document.getElementById("settingsCheckUpdate"),
       settingsUpdateStatus: document.getElementById("settingsUpdateStatus"),
       toast: document.getElementById("toast"),
       presets: document.querySelectorAll(".preset-btn"),
-      bookmarksSection: document.getElementById("bookmarksSection"),
-      bookmarksTitle: document.getElementById("bookmarksTitle"),
-      bookmarksList: document.getElementById("bookmarksList"),
-      clearBookmarksBtn: document.getElementById("clearBookmarksBtn"),
       liveDealsSection: document.getElementById("liveDealsSection"),
       liveDealsList: document.getElementById("liveDealsList"),
       dealsUpdated: document.getElementById("dealsUpdated"),
@@ -1140,12 +1185,12 @@
 
     const STORAGE_PREFIX = "stall24_";
     const MIN_DISCOUNT_KEY = STORAGE_PREFIX + "min_discount";
-    const BOOKMARKS_KEY = STORAGE_PREFIX + "bookmarks";
     const AFFILIATE_TAG = "stall24-21";
     const UPDATE_MANIFEST_URL = "version.json";
-    const RELEASES_FALLBACK_URL = "https://github.com/Kolonne-glanz/Stall24/releases/latest";
-    const APK_LATEST_DOWNLOAD_URL = "https://github.com/Kolonne-glanz/Stall24/releases/latest/download/STALL24-Rabattfinder.apk";
-    const DEALS_DEPARTMENT_IDS = { computers: "340844031" };
+    const RELEASES_FALLBACK_URL = "https://github.com/kolonne-glanz/Stall24/releases/latest";
+    const DEALS_DEPARTMENT_IDS = {
+      computers: "340844031"
+    };
     const AUTO_REFRESH_MS = 10 * 1000;
     const DEALS_PAGE_SIZE = 20;
 
@@ -1158,18 +1203,6 @@
     let pendingUpdatedAt = "";
     let hasLoadedOnce = false;
     let pollingIntervalId = null;
-
-    function updateLiveStatus(isOnline) {
-      if (!els.liveStatusPill || !els.liveStatusText) return;
-      els.liveStatusPill.classList.remove("online", "offline");
-      if (isOnline) {
-        els.liveStatusPill.classList.add("online");
-        els.liveStatusText.textContent = "Verbunden";
-      } else {
-        els.liveStatusPill.classList.add("offline");
-        els.liveStatusText.textContent = "Offline";
-      }
-    }
 
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
@@ -1259,53 +1292,6 @@
       return 0;
     }
 
-    function invokeNativeShare(text, url, imageUrl) {
-      const share = window.AndroidShare;
-      if (!share) return false;
-
-      if (imageUrl && typeof share.shareDeal === "function" && share.shareDeal.length >= 3) {
-        try {
-          share.shareDeal(text, url, imageUrl);
-          return true;
-        } catch (_) {}
-      }
-
-      if (typeof share.share === "function") {
-        try {
-          share.share(text, url);
-          return true;
-        } catch (_) {}
-      }
-
-      if (typeof share.shareDeal === "function") {
-        try {
-          share.shareDeal(text, url);
-          return true;
-        } catch (_) {}
-      }
-
-      return false;
-    }
-
-    async function shareStall24App() {
-      const introText = "Schau dir mal den STALL24 Rabattfinder an – starke Deals & Live-Alarme direkt aufs Handy:";
-      const shareUrl = APK_LATEST_DOWNLOAD_URL;
-      const title = "STALL24 Rabattfinder";
-
-      if (invokeNativeShare(introText, shareUrl, "")) return;
-
-      if (navigator.share) {
-        try {
-          await navigator.share({ title, text: introText, url: shareUrl });
-          return;
-        } catch (err) {
-          if (err && err.name === "AbortError") return;
-        }
-      }
-
-      await copyText(`${introText}\n${shareUrl}`, "App-Link kopiert!");
-    }
-
     async function checkForAppUpdate() {
       const currentVersion = getCurrentAppVersion();
       els.settingsVersion.textContent = currentVersion;
@@ -1313,7 +1299,9 @@
       els.settingsCheckUpdate.disabled = true;
 
       try {
-        const res = await fetch(`${UPDATE_MANIFEST_URL}?t=${Date.now()}`, { cache: "no-store" });
+        const res = await fetch(`${UPDATE_MANIFEST_URL}?t=${Date.now()}`, {
+          cache: "no-store"
+        });
         if (!res.ok) {
           els.settingsUpdateStatus.innerHTML =
             `Keine <code>version.json</code> gefunden. <a class="settings-link" href="${escapeHtml(RELEASES_FALLBACK_URL)}" target="_blank" rel="noopener noreferrer">Releases öffnen</a>`;
@@ -1331,6 +1319,7 @@
         }
 
         const notesHtml = notes ? ` — <span>${escapeHtml(notes)}</span>` : "";
+
         if (compareVersions(latestVersion, currentVersion) > 0) {
           els.settingsUpdateStatus.innerHTML =
             `Update verfügbar: <strong>${escapeHtml(latestVersion)}</strong> (aktuell ${escapeHtml(currentVersion)})${notesHtml}. <a class="settings-link" href="${escapeHtml(downloadUrl)}" target="_blank" rel="noopener noreferrer">Herunterladen</a>`;
@@ -1351,29 +1340,25 @@
 
     function syncSettingsInfo() {
       updateMinDiscountUI();
-      updateLiveStatus(navigator.onLine);
       els.settingsVersion.textContent = getCurrentAppVersion();
     }
 
-    function openSettings() {
+    els.settingsToggle.addEventListener("click", () => {
       syncSettingsInfo();
       els.settingsBackdrop.hidden = false;
-    }
+    });
 
-    function closeSettings() {
+    els.settingsClose.addEventListener("click", () => {
       els.settingsBackdrop.hidden = true;
-    }
+    });
 
-    els.settingsToggle.addEventListener("click", openSettings);
-    els.settingsClose.addEventListener("click", closeSettings);
     els.settingsBackdrop.addEventListener("click", (e) => {
-      if (e.target === els.settingsBackdrop) closeSettings();
+      if (e.target === els.settingsBackdrop) els.settingsBackdrop.hidden = true;
     });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !els.settingsBackdrop.hidden) closeSettings();
+
+    els.settingsMinDiscount.addEventListener("change", (e) => {
+      changeMinDiscount(e.target.value);
     });
-    els.settingsMinDiscount.addEventListener("change", (e) => { changeMinDiscount(e.target.value); });
-    els.settingsShareApp.addEventListener("click", () => { void shareStall24App(); });
 
     els.settingsTestPush.addEventListener("click", async () => {
       const minDisc = getSavedMinDiscount();
@@ -1420,23 +1405,35 @@
     });
 
     updateMinDiscountUI();
-    updateLiveStatus(navigator.onLine);
 
     function updateSliderUI() {
       let minV = parseInt(els.minDiscount.value, 10);
       let maxV = parseInt(els.maxDiscount.value, 10);
-      if (minV > maxV - 5) { minV = maxV - 5; els.minDiscount.value = minV; }
-      if (maxV < minV + 5) { maxV = minV + 5; els.maxDiscount.value = maxV; }
+      if (minV > maxV - 5) {
+        minV = maxV - 5;
+        els.minDiscount.value = minV;
+      }
+      if (maxV < minV + 5) {
+        maxV = minV + 5;
+        els.maxDiscount.value = maxV;
+      }
       els.discountLabel.textContent = `${minV}% – ${maxV}%`;
       els.sliderFill.style.left = `${minV}%`;
       els.sliderFill.style.width = `${maxV - minV}%`;
+
       els.presets.forEach(btn => {
         btn.classList.toggle("active", parseInt(btn.dataset.min, 10) === minV && maxV === 100);
       });
     }
 
-    els.minDiscount.addEventListener("input", () => { updateSliderUI(); saveState(); });
-    els.maxDiscount.addEventListener("input", () => { updateSliderUI(); saveState(); });
+    els.minDiscount.addEventListener("input", () => {
+      updateSliderUI();
+      saveState();
+    });
+    els.maxDiscount.addEventListener("input", () => {
+      updateSliderUI();
+      saveState();
+    });
 
     els.presets.forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1471,7 +1468,9 @@
     fieldIds.forEach(id => {
       const el = els[id];
       el.addEventListener("change", saveState);
-      if (el.type === "text" || el.type === "number") el.addEventListener("input", saveState);
+      if (el.type === "text" || el.type === "number") {
+        el.addEventListener("input", saveState);
+      }
     });
 
     function showToast(msg) {
@@ -1583,22 +1582,38 @@
     function isLightningDeal(deal) {
       const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
       return normalizeBoolField(
-        deal?.lightningDeal ?? offers?.lightningDeal ?? deal?.isLightningDeal ?? offers?.isLightningDeal ??
-        deal?.flashDeal ?? offers?.flashDeal ?? deal?.blitzangebot ?? offers?.blitzangebot
+        deal?.lightningDeal ??
+        offers?.lightningDeal ??
+        deal?.isLightningDeal ??
+        offers?.isLightningDeal ??
+        deal?.flashDeal ??
+        offers?.flashDeal ??
+        deal?.blitzangebot ??
+        offers?.blitzangebot
       );
     }
 
     function getDealSellerHint(deal) {
       const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
       const candidates = [
-        deal?.sellerHint, offers?.sellerHint, deal?.sellerNote, offers?.sellerNote,
-        deal?.changeSeller, offers?.changeSeller, deal?.sellerChange, offers?.sellerChange,
-        deal?.switchSeller, offers?.switchSeller, deal?.badgeText, deal?.hint
+        deal?.sellerHint,
+        offers?.sellerHint,
+        deal?.sellerNote,
+        offers?.sellerNote,
+        deal?.changeSeller,
+        offers?.changeSeller,
+        deal?.sellerChange,
+        offers?.sellerChange,
+        deal?.switchSeller,
+        offers?.switchSeller,
+        deal?.badgeText,
+        deal?.hint
       ];
       for (const raw of candidates) {
         if (typeof raw === "string") {
           const cleaned = raw.trim();
-          if (!cleaned || /^(true|false|null|undefined|none|-)$/i.test(cleaned)) continue;
+          if (!cleaned) continue;
+          if (/^(true|false|null|undefined|none|-)$/i.test(cleaned)) continue;
           if (/verk[aä]ufer\s*[aä]ndern|andere\s*verk[aä]ufer|seller/i.test(cleaned)) {
             return "Andere Verkäufer wählen.";
           }
@@ -1612,15 +1627,25 @@
     function isSubscribeAndSaveDeal(deal) {
       const offers = deal?.offers && typeof deal.offers === "object" ? deal.offers : {};
       const raw =
-        deal?.subscribeAndSave ?? offers?.subscribeAndSave ?? deal?.isSubscribeAndSave ?? offers?.isSubscribeAndSave ??
-        deal?.subscribe_and_save ?? offers?.subscribe_and_save ?? deal?.sparAbo ?? offers?.sparAbo;
+        deal?.subscribeAndSave ??
+        offers?.subscribeAndSave ??
+        deal?.isSubscribeAndSave ??
+        offers?.isSubscribeAndSave ??
+        deal?.subscribe_and_save ??
+        offers?.subscribe_and_save ??
+        deal?.sparAbo ??
+        offers?.sparAbo;
 
       if (typeof raw === "boolean") return raw;
       if (typeof raw === "number") return raw === 1;
       if (typeof raw === "string") {
         const normalized = raw.trim().toLowerCase();
-        if (["true", "1", "yes", "ja", "spar-abo", "subscribeandsave"].includes(normalized)) return true;
-        if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(normalized)) return false;
+        if (["true", "1", "yes", "ja", "spar-abo", "subscribeandsave"].includes(normalized)) {
+          return true;
+        }
+        if (["false", "0", "no", "nein", "", "null", "undefined", "none", "-"].includes(normalized)) {
+          return false;
+        }
       }
       return false;
     }
@@ -1643,7 +1668,9 @@
 
       const minD = parseInt(els.minDiscount.value, 10);
       const maxD = parseInt(els.maxDiscount.value, 10);
-      if (minD > 0 || maxD < 100) params.set("pct-off", `${minD}-${maxD}`);
+      if (minD > 0 || maxD < 100) {
+        params.set("pct-off", `${minD}-${maxD}`);
+      }
 
       const rh = [];
       if (els.prime.checked) rh.push("p_85:2470955031");
@@ -1660,7 +1687,10 @@
         showToast("Min- und Max-Preis getauscht");
       }
 
-      if (minP !== "" || maxP !== "") rh.push(`p_36:${minP}-${maxP}`);
+      if (minP !== "" || maxP !== "") {
+        rh.push(`p_36:${minP}-${maxP}`);
+      }
+
       if (rh.length) params.set("rh", rh.join(","));
       return applyAffiliateTag(`${els.domain.value}?${params.toString()}`);
     }
@@ -1669,7 +1699,10 @@
       const base = els.domain.value.replace(/\/s$/, "/deals");
       const minD = parseInt(els.minDiscount.value, 10);
       const maxD = parseInt(els.maxDiscount.value, 10);
-      const rangeFilters = { percentOff: { min: minD, max: maxD } };
+
+      const rangeFilters = {
+        percentOff: { min: minD, max: maxD }
+      };
 
       let minP = els.minPrice.value !== "" ? Math.round(parseFloat(els.minPrice.value)) : null;
       let maxP = els.maxPrice.value !== "" ? Math.round(parseFloat(els.maxPrice.value)) : null;
@@ -1689,24 +1722,37 @@
         if (maxP !== null) rangeFilters.price.max = maxP;
       }
 
-      const stateObj = { rangeRefinementFilters: rangeFilters };
-      const deptId = DEALS_DEPARTMENT_IDS[els.category.value];
-      if (deptId) stateObj.refinementFilters = { departments: [deptId] };
+      const stateObj = {
+        rangeRefinementFilters: rangeFilters
+      };
 
-      const encoded = encodeURIComponent(JSON.stringify(JSON.stringify({ state: stateObj, version: 1 })));
+      const deptId = DEALS_DEPARTMENT_IDS[els.category.value];
+      if (deptId) {
+        stateObj.refinementFilters = {
+          departments: [deptId]
+        };
+      }
+
+      const widgetObj = {
+        state: stateObj,
+        version: 1
+      };
+
+      const encoded = encodeURIComponent(JSON.stringify(JSON.stringify(widgetObj)));
       return applyAffiliateTag(`${base}?ref_=nav_cs_gb&discounts-widget=${encoded}`);
     }
 
     async function shareDeal(deal) {
       const baseUrl = window.location.origin + window.location.pathname;
       const dealId = deal.id ? String(deal.id) : "";
-      const shareUrl = dealId ? `${baseUrl}?deal=${encodeURIComponent(dealId)}` : baseUrl;
+      const shareUrl = dealId
+        ? `${baseUrl}?deal=${encodeURIComponent(dealId)}`
+        : baseUrl;
 
       const name = String(deal.name || "Deal").trim();
       const price = parsePrice(deal.price);
       const discount = Number(deal.discount || 0);
       const code = getDealCode(deal);
-      const imageUrl = sanitizeUrl(deal.image);
 
       const priceText = price > 0 ? ` für ${price.toFixed(2).replace(".", ",")} €` : "";
       const discountText = discount > 0 ? ` (-${discount}%)` : "";
@@ -1714,7 +1760,10 @@
       const shareText = `STALL24 Deal: ${name}${priceText}${discountText}${codeText}`;
       const title = `${name}${priceText}${discountText}`;
 
-      if (invokeNativeShare(shareText, shareUrl, imageUrl)) return;
+      if (window.AndroidShare && typeof window.AndroidShare.share === "function") {
+        window.AndroidShare.share(shareText, shareUrl);
+        return;
+      }
 
       if (navigator.share) {
         try {
@@ -1732,158 +1781,10 @@
       return String(deal?.id ?? deal?.url ?? deal?.name ?? "");
     }
 
-    function loadBookmarks() {
-      try {
-        const raw = localStorage.getItem(BOOKMARKS_KEY);
-        const list = raw ? JSON.parse(raw) : [];
-        return Array.isArray(list) ? list : [];
-      } catch {
-        return [];
-      }
-    }
-
-    function saveBookmarks(list) {
-      try {
-        localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(list));
-      } catch {
-        showToast("Merkliste konnte nicht gespeichert werden");
-      }
-    }
-
-    function toggleBookmark(deal) {
-      const key = getDealKey(deal);
-      let list = loadBookmarks();
-      const exists = list.some(item => getDealKey(item) === key);
-      if (exists) {
-        list = list.filter(item => getDealKey(item) !== key);
-        showToast("Aus Merkliste entfernt");
-      } else {
-        list.unshift(deal);
-        showToast("Zur Merkliste hinzugefügt ★");
-      }
-      saveBookmarks(list);
-      renderBookmarks();
-      renderLiveDeals();
-    }
-
-    function createDealCardHtml(d, idx, saved) {
-      const safeUrl = getDealTargetUrl(d);
-      const safeImage = sanitizeUrl(d.image);
-      const safeName = escapeHtml(d.name || "Deal");
-      const price = parsePrice(d.price);
-      const oldPrice = parsePrice(d.priceBefore);
-      const discount = Number(d.discount || 0);
-      const code = getDealCode(d);
-      const hasCoupon = hasCouponAvailable(d);
-      const isLightning = isLightningDeal(d);
-      const sellerHint = getDealSellerHint(d);
-      const isAbo = isSubscribeAndSaveDeal(d);
-      const hasBadges = Boolean(code || hasCoupon || isLightning || sellerHint || isAbo);
-
-      return `
-        <div class="deal-card">
-          <div class="deal-main">
-            <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
-              ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
-              <div class="deal-info">
-                <strong>${safeName}</strong>
-                <div class="deal-meta">
-                  <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
-                  ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
-                  ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
-                </div>
-              </div>
-            </a>
-          </div>
-          <div class="deal-footer">
-            <div class="deal-code-row">
-              ${hasBadges ? `
-                ${code ? `
-                  <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
-                  <button type="button" class="deal-copy-code" data-code-index="${idx}">Kopieren</button>
-                ` : hasCoupon ? `
-                  <span class="deal-code-badge">Coupon aktivieren</span>
-                ` : ""}
-                ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
-                ${isLightning ? `<span class="deal-abo-badge">Blitzangebot</span>` : ""}
-                ${sellerHint ? `<span class="deal-abo-badge">${escapeHtml(sellerHint)}</span>` : ""}
-              ` : ""}
-            </div>
-            <div class="deal-btn-row">
-              <button type="button" class="deal-bookmark ${saved ? "saved" : ""}" data-bookmark-index="${idx}" title="${saved ? "Aus Merkliste entfernen" : "Merken"}" aria-label="${saved ? "Aus Merkliste entfernen" : "Merken"}">
-                ${saved ? "★" : "☆"}
-              </button>
-              <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="18" cy="5" r="3"></circle>
-                  <circle cx="6" cy="12" r="3"></circle>
-                  <circle cx="18" cy="19" r="3"></circle>
-                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                </svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    function bindCardActions(container, list) {
-      container.querySelectorAll(".deal-copy-code").forEach(btn => {
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const i = Number(btn.dataset.codeIndex);
-          const code = getDealCode(list[i]);
-          if (code) copyText(code, `Code ${code} kopiert!`);
-        });
-      });
-
-      container.querySelectorAll(".deal-bookmark").forEach(btn => {
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const i = Number(btn.dataset.bookmarkIndex);
-          const deal = list[i];
-          if (deal) toggleBookmark(deal);
-        });
-      });
-
-      container.querySelectorAll(".deal-share").forEach(btn => {
-        btn.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const i = Number(btn.dataset.dealIndex);
-          const deal = list[i];
-          if (deal) shareDeal(deal);
-        });
-      });
-    }
-
-    function renderBookmarks() {
-      const list = loadBookmarks();
-      if (list.length === 0) {
-        els.bookmarksSection.hidden = true;
-        els.bookmarksList.innerHTML = "";
-        return;
-      }
-
-      els.bookmarksSection.hidden = false;
-      els.bookmarksTitle.textContent = `Merkliste (${list.length})`;
-      els.bookmarksList.innerHTML = list.map((d, idx) => createDealCardHtml(d, idx, true)).join("");
-      bindCardActions(els.bookmarksList, list);
-    }
-
-    els.clearBookmarksBtn.addEventListener("click", () => {
-      saveBookmarks([]);
-      renderBookmarks();
-      renderLiveDeals();
-      showToast("Merkliste geleert");
-    });
-
     function getFilteredSortedDeals() {
       const minDisc = Number(els.dealMinDiscount.value || 0);
       const sortMode = els.dealSort.value;
+
       const filtered = allDeals.filter(d => Number(d.discount || 0) >= minDisc);
 
       if (sortMode === "discount") {
@@ -1904,12 +1805,81 @@
         return;
       }
 
-      const savedKeys = new Set(loadBookmarks().map(getDealKey));
-      els.liveDealsList.innerHTML = visible
-        .map((d, idx) => createDealCardHtml(d, idx, savedKeys.has(getDealKey(d))))
-        .join("");
+      els.liveDealsList.innerHTML = visible.map((d, idx) => {
+        const safeUrl = getDealTargetUrl(d);
+        const safeImage = sanitizeUrl(d.image);
+        const safeName = escapeHtml(d.name || "Deal");
+        const price = parsePrice(d.price);
+        const oldPrice = parsePrice(d.priceBefore);
+        const discount = Number(d.discount || 0);
+        const code = getDealCode(d);
+        const hasCoupon = hasCouponAvailable(d);
+        const isLightning = isLightningDeal(d);
+        const sellerHint = getDealSellerHint(d);
+        const isAbo = isSubscribeAndSaveDeal(d);
 
-      bindCardActions(els.liveDealsList, visible);
+        return `
+          <div class="deal-card">
+            <div class="deal-main">
+              <a class="deal-link" href="${escapeHtml(safeUrl || "#")}" target="_blank" rel="noopener noreferrer">
+                ${safeImage ? `<img class="deal-thumb" src="${escapeHtml(safeImage)}" alt="${safeName}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                <div class="deal-info">
+                  <strong>${safeName}</strong>
+                  <div class="deal-meta">
+                    <span class="deal-price">${price.toFixed(2).replace(".", ",")} €</span>
+                    ${oldPrice > price ? `<span class="deal-old-price">${oldPrice.toFixed(2).replace(".", ",")} €</span>` : ""}
+                  </div>
+                </div>
+              </a>
+              ${(code || hasCoupon || isLightning || sellerHint || isAbo) ? `
+                <div class="deal-code-row">
+                  ${code ? `
+                    <span class="deal-code-badge">Code: ${escapeHtml(code)}</span>
+                    <button type="button" class="deal-copy-code" data-code-index="${idx}">Code kopieren</button>
+                  ` : hasCoupon ? `
+                    <span class="deal-code-badge">Coupon aktivieren</span>
+                  ` : ""}
+                  ${isAbo ? `<span class="deal-abo-badge">Spar-Abo</span>` : ""}
+                  ${isLightning ? `<span class="deal-abo-badge">Blitzangebot</span>` : ""}
+                  ${sellerHint ? `<span class="deal-abo-badge">${escapeHtml(sellerHint)}</span>` : ""}
+                </div>
+              ` : ""}
+            </div>
+            <div class="deal-actions">
+              ${discount ? `<span class="deal-badge">-${discount}%</span>` : ""}
+              <button type="button" class="deal-share" data-deal-index="${idx}" title="Deal teilen" aria-label="Deal teilen">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      els.liveDealsList.querySelectorAll(".deal-copy-code").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.codeIndex);
+          const code = getDealCode(visible[i]);
+          if (code) copyText(code, `Code ${code} kopiert!`);
+        });
+      });
+
+      els.liveDealsList.querySelectorAll(".deal-share").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const i = Number(btn.dataset.dealIndex);
+          const deal = visible[i];
+          if (deal) shareDeal(deal);
+        });
+      });
 
       const remaining = filtered.length - visible.length;
       if (remaining > 0) {
@@ -1925,17 +1895,25 @@
       allDeals = newDealsList;
       knownDealIds = new Set(allDeals.map(getDealKey));
       if (updatedAt) {
-        const parsedDate = new Date(updatedAt);
-        if (!Number.isNaN(parsedDate.getTime())) {
-          els.dealsUpdated.textContent = `Stand: ${parsedDate.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
-        }
+        els.dealsUpdated.textContent = `Stand: ${new Date(updatedAt).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}`;
       }
       renderLiveDeals();
     }
 
-    els.dealSort.addEventListener("change", () => { visibleDealsCount = DEALS_PAGE_SIZE; renderLiveDeals(); });
-    els.dealMinDiscount.addEventListener("change", () => { visibleDealsCount = DEALS_PAGE_SIZE; renderLiveDeals(); });
-    els.loadMoreDealsBtn.addEventListener("click", () => { visibleDealsCount += DEALS_PAGE_SIZE; renderLiveDeals(); });
+    els.dealSort.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.dealMinDiscount.addEventListener("change", () => {
+      visibleDealsCount = DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
+
+    els.loadMoreDealsBtn.addEventListener("click", () => {
+      visibleDealsCount += DEALS_PAGE_SIZE;
+      renderLiveDeals();
+    });
 
     els.newDealsBanner.addEventListener("click", () => {
       if (pendingNewDeals) {
@@ -1958,7 +1936,9 @@
       window.open(buildDealsUrl(), "_blank", "noopener,noreferrer");
     });
 
-    els.copyBtn.addEventListener("click", async () => { await copyText(buildUrl(), "Link kopiert!"); });
+    els.copyBtn.addEventListener("click", async () => {
+      await copyText(buildUrl(), "Link kopiert!");
+    });
 
     els.resetBtn.addEventListener("click", () => {
       els.keyword.value = "";
@@ -1976,53 +1956,44 @@
     });
 
     async function loadLiveDeals() {
-      if (!navigator.onLine) {
-        updateLiveStatus(false);
-        return;
-      }
-
       try {
         const res = await fetch(`deals.json?t=${Date.now()}&r=${Math.random().toString(36).slice(2)}`, {
           cache: "no-store",
-          headers: { "Cache-Control": "no-cache", "Pragma": "no-cache" }
+          headers: {
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache"
+          }
         });
-        if (!res.ok) {
-          updateLiveStatus(false);
-          return;
-        }
+        if (!res.ok) return;
         const data = await res.json();
-        updateLiveStatus(true);
-        const rawDeals = Array.isArray(data?.deals) ? data.deals : [];
-        const validDeals = rawDeals.filter(d => d && (d.name || d.title) && (d.url || d.link || d.dealUrl || d.amazonUrl));
-        if (validDeals.length === 0) return;
+        if (!data.deals || data.deals.length === 0) return;
 
         const params = new URLSearchParams(window.location.search);
         const requestedDealId = params.get("deal");
         if (requestedDealId) {
-          try {
-            window.history.replaceState({}, "", window.location.pathname);
-          } catch (_) {}
-          const matched = validDeals.find(d => String(d.id) === String(requestedDealId));
-          const target = matched ? getDealTargetUrl(matched) : "";
-          if (target) {
-            window.location.assign(target);
-            return;
+          const matched = data.deals.find(d => String(d.id) === String(requestedDealId));
+          if (matched && matched.url) {
+            const target = getDealTargetUrl(matched);
+            if (target) {
+              window.location.replace(target);
+              return;
+            }
           }
         }
 
         if (!hasLoadedOnce) {
           hasLoadedOnce = true;
-          applyNewDeals(validDeals, data.updated_at);
+          applyNewDeals(data.deals, data.updated_at);
           els.liveDealsSection.hidden = false;
           return;
         }
 
-        const newCount = validDeals.filter(d => !knownDealIds.has(getDealKey(d))).length;
+        const newCount = data.deals.filter(d => !knownDealIds.has(getDealKey(d))).length;
         const sectionTop = els.liveDealsSection.getBoundingClientRect().top;
         const userScrolledDown = sectionTop < -120;
 
         if (newCount > 0 && userScrolledDown) {
-          pendingNewDeals = validDeals;
+          pendingNewDeals = data.deals;
           pendingUpdatedAt = data.updated_at || "";
           els.newDealsBanner.textContent = newCount === 1
             ? "1 neuer Deal verfügbar ↑"
@@ -2031,17 +2002,16 @@
           return;
         }
 
-        applyNewDeals(validDeals, data.updated_at);
+        applyNewDeals(data.deals, data.updated_at);
         els.liveDealsSection.hidden = false;
       } catch {
-        updateLiveStatus(false);
+        // deals.json noch leer oder nicht erreichbar
       }
     }
 
     function startLiveDealsSync() {
       if (pollingIntervalId) clearInterval(pollingIntervalId);
       loadState();
-      renderBookmarks();
       loadLiveDeals();
       pollingIntervalId = setInterval(loadLiveDeals, AUTO_REFRESH_MS);
     }
@@ -2050,17 +2020,10 @@
 
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") {
-        updateLiveStatus(navigator.onLine);
         loadLiveDeals();
       }
     });
-    window.addEventListener("online", () => {
-      updateLiveStatus(true);
-      loadLiveDeals();
-    });
-    window.addEventListener("offline", () => {
-      updateLiveStatus(false);
-    });
+    window.addEventListener("online", loadLiveDeals);
   </script>
 
   <!-- STALL24 Live-Alert (60% - 95% per App-Schwelle) -->
@@ -2083,11 +2046,10 @@
       }
 
       function extractDiscountPercent(title, message) {
-        const match = /(\d{1,3})\s*%/.exec(`${title || ""} ${message || ""}`);
+        const match = /(\d{1,2})\s*%/.exec(`${title || ""} ${message || ""}`);
         if (!match) return null;
         const val = parseInt(match[1], 10);
-        if (Number.isNaN(val) || val < 0 || val > 100) return null;
-        return val;
+        return Number.isNaN(val) ? null : val;
       }
 
       function updateButton() {
@@ -2114,8 +2076,12 @@
         try {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
           if (!AudioContextClass) return null;
-          if (!audioCtx) audioCtx = new AudioContextClass();
-          if (audioCtx.state === "suspended") await audioCtx.resume();
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === "suspended") {
+            await audioCtx.resume();
+          }
           return audioCtx;
         } catch (_) {
           return null;
@@ -2138,9 +2104,11 @@
             const gain = ctx.createGain();
             osc.type = "triangle";
             osc.frequency.setValueAtTime(freq, now + start);
+
             gain.gain.setValueAtTime(0.001, now + start);
             gain.gain.linearRampToValueAtTime(0.45, now + start + 0.02);
             gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+
             osc.connect(gain);
             gain.connect(ctx.destination);
             osc.start(now + start);
@@ -2158,43 +2126,58 @@
         const rawTitle = (data.title || "").trim();
         const body = data.message || "Neues Schnäppchen gefunden.";
         const clickUrl = data.click || window.location.href;
+
         const discount = extractDiscountPercent(rawTitle, body);
         const minDiscount = getMinDiscount();
-
         if (discount !== null && discount < minDiscount) {
           if (typeof loadLiveDeals === "function") loadLiveDeals();
           return;
         }
 
         let title = rawTitle;
-        if (!title || /^neuer\s+\d{1,3}%\s+deal$/i.test(title)) {
+        if (!title || /^neuer\s+75%\s+deal$/i.test(title)) {
           title = discount !== null ? `STALL24: Neuer ${discount}% Deal!` : "STALL24: Top-Deal!";
         }
 
         void playAlertSound();
-        if (typeof showToast === "function") showToast(title);
+
+        if (typeof showToast === "function") {
+          showToast(title);
+        }
 
         if ("Notification" in window && Notification.permission === "granted") {
-          const n = new Notification(title, { body, icon: ICON_URL, tag: data.id || undefined });
+          const n = new Notification(title, {
+            body,
+            icon: ICON_URL,
+            tag: data.id || undefined
+          });
           n.onclick = function () {
             window.open(clickUrl, "_blank", "noopener,noreferrer");
             n.close();
           };
         }
 
-        if (typeof loadLiveDeals === "function") loadLiveDeals();
+        if (typeof loadLiveDeals === "function") {
+          loadLiveDeals();
+        }
       }
 
       function connectStream() {
-        if (eventSource) { eventSource.close(); eventSource = null; }
+        if (eventSource) {
+          eventSource.close();
+          eventSource = null;
+        }
+
         eventSource = new EventSource(`https://ntfy.sh/${NTFY_TOPIC}/sse`);
 
         eventSource.onmessage = function (event) {
           try {
             const data = JSON.parse(event.data);
             if (data.event !== "message" || !data.id) return;
+
             if (localStorage.getItem(SEEN_KEY) === data.id) return;
             localStorage.setItem(SEEN_KEY, data.id);
+
             showDealNotification(data);
           } catch (err) {
             console.warn("STALL24 Alert-Fehler:", err);
@@ -2202,7 +2185,10 @@
         };
 
         eventSource.onerror = function () {
-          if (eventSource) { eventSource.close(); eventSource = null; }
+          if (eventSource) {
+            eventSource.close();
+            eventSource = null;
+          }
           clearTimeout(reconnectTimer);
           reconnectTimer = setTimeout(connectStream, 5000);
         };
@@ -2211,14 +2197,19 @@
       async function onActivateClick() {
         await unlockAudio();
         if ("Notification" in window && Notification.permission === "default") {
-          try { await Notification.requestPermission(); } catch (_) {}
+          try {
+            await Notification.requestPermission();
+          } catch (_) {}
         }
         updateButton();
         void playAlertSound();
         connectStream();
       }
 
-      if (btn) btn.addEventListener("click", onActivateClick);
+      if (btn) {
+        btn.addEventListener("click", onActivateClick);
+      }
+
       updateButton();
       connectStream();
     })();
