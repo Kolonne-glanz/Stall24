@@ -211,14 +211,18 @@ def fetch_piratedeals_api(now: str):
     print("[RAW_TOP]", [(i.get("id"), i.get("dateTime"), i.get("updatedAt")) for i in items[:3]])
 
     deals = []
+    skipped_source = 0
+    skipped_url = 0
     for item in items:
         source = (item.get("source") or "").strip().lower()
-        if source != "amazon":
+        if "amazon" not in source:
+            skipped_source += 1
             continue
 
         raw_link = item.get("link") or item.get("shortLink") or ""
         resolved_url = resolve_amazon_url(raw_link)
         if not resolved_url:
+            skipped_url += 1
             continue
 
         title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()[:160]
@@ -250,6 +254,10 @@ def fetch_piratedeals_api(now: str):
             "updated": updated_ts,
         })
 
+    print(
+        f"[FILTER] amazon_kept={len(deals)} | skipped_source={skipped_source} "
+        f"| skipped_url={skipped_url}"
+    )
     deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
     if deals:
         top = deals[0]
@@ -331,6 +339,10 @@ def main():
     deals = deduplicate_deals(combined_deals)
     deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
     deals = deals[:MAX_DEALS]
+
+    if not deals and previous_deals:
+        print("[WARN] Nach Merge 0 Deals — behalte bestehende deals.json unverändert.")
+        return
 
     hot_new_deals = [
         d for d in deals
