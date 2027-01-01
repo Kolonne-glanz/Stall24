@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 OUTPUT_FILE = "deals.json"
-API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
+API_URL = "https://piratedeals.de/api.php?all=1&range=1440&page=1"
 NTFY_BASE_URL = "https://ntfy.sh"
 
 HEADERS = {
@@ -162,7 +162,10 @@ def fetch_piratedeals_api(now: str):
         payload = json.loads(raw)
 
     items = payload.get("deals") or []
-    print(f"[API] ok={payload.get('ok')} | geliefert={len(items)}")
+    print(
+        f"[API] ok={payload.get('ok')} | geliefert={len(items)} | "
+        f"total={payload.get('total')} | ts={payload.get('ts')}"
+    )
 
     deals = []
     for item in items:
