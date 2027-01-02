@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T10:56:20.836076+00:00",
+  "updated_at": "2027-01-02T10:58:19.342706+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324454,
+      "name": "Waterdrop 10UA Untertisch-Wasserfiltersystem, 11.000 Gallonen Kapazität | Reduziert PFOA/PFOS, Blei, Chlor, Schlechten Geschmack und Geruch, NSF/ANSI 42 Zertifi",
+      "category": "haushalt",
+      "price": 55.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410aGFR5TgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/36aeaaca1fd45b31",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:57:04+02:00"
+    },
+    {
+      "id": 322991,
+      "name": "Kosmos EXIT - Das Spiel: Die DREI ??? und das Haus der Rätsel | Level: Einsteiger, EXIT Game für 1 bis 4 Spieler ab 10 Jahre, Escape Room Spiel für zu Hause mit",
+      "category": "spielzeug",
+      "price": 9.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51nFtmTBqQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/42c082b6757d2727",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:56:19+02:00"
+    },
     {
       "id": 256586,
       "name": "MONSGA Akku Staubsauger Kabellos 65KPa/70Min mit Ladestation, Duftfunktion | 550W Staubsauger Akku, 7-Stufige Filterung, Anti-Tangle-Bürste, LED-Licht, 1,5L Sta",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/52f2c99602901bb4",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:45:59+02:00"
-    },
-    {
-      "id": 1092,
-      "name": "LISEN 3 in 1 Apple Ladestation【25W & Qi2.2 Schnellladen】Magsafe Ladestation | Faltbares Design, Gute Kühlleistung, Laden Mehrerer Geräte, für iPhone 18 Pro Max/",
-      "category": "elektronik",
-      "price": 25.65,
-      "priceBefore": 39.99,
-      "discount": 36,
-      "coupon": "LTA2T1FE",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fTLLieXZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5a4cd19213a0eeb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:45:19+02:00"
-    },
-    {
-      "id": 190748,
-      "name": "Swarovski Imber Emily, Weiss, Rhodiniert",
-      "category": "mode",
-      "price": 80.0,
-      "priceBefore": 129.0,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Ype-sGqrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/255cdf3420ff5a2b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:44:24+02:00"
     }
   ]
 }
