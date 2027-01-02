@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T17:54:19.353584+00:00",
+  "updated_at": "2027-01-02T17:58:36.510054+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325145,
+      "name": "Ohrstöpsel zum Schlafen, 45dB Wiederverwendbare Ohrstöpsel für Konzentration, Schnarchen, Reisen, Konzerte, Silikon Gehörschutz ohrstöpsel mit 8 Paar Ohrstöpsel",
+      "category": "drogerie",
+      "price": 15.99,
+      "priceBefore": 49.99,
+      "discount": 68,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31IbmsYSzbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ea42ba12210867e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:57:04+02:00"
+    },
+    {
+      "id": 100464,
+      "name": "Peppa Pig Peppas großes Familienauto Spielset, Rot",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 24.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/411tqGustzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e283182d79618a13",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:56:29+02:00"
+    },
+    {
+      "id": 303757,
+      "name": "Intenso 2 TB Externe SSD Premium - Portable USB 3.2 Gen 1x1 Festplatte | Schneller externer Speicher bis 500 MB/s, kompaktes Design in Anthrazit für Laptop, PC ",
+      "category": "elektronik",
+      "price": 191.0,
+      "priceBefore": 289.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41y71wQJ0xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d210bf1edfa8e89",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:55:39+02:00"
+    },
+    {
+      "id": 287558,
+      "name": "Disney Stitch Mädchen Winter Accessoires, Kinder Mütze, Handschuhe, Schal - Wähle aus Sets, Geschenke für Kinder (Blau Stitch 2-Teilig)",
+      "category": "mode",
+      "price": 5.19,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41oGPqulTXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/76b85ad384ee792e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:54:59+02:00"
+    },
     {
       "id": 325141,
       "name": "MONSGA Akku Staubsauger Kabellos, 50KPa/50Mins/120m² Kabelloser Staubsauger | 1,7KG Leicht Akkustaubsauger,LED Grünem Licht, Selbststehend, Anti-Tangle-Bürste, ",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/7a5714122245c654",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:06:04+02:00"
-    },
-    {
-      "id": 178135,
-      "name": "TOM TAILOR Denim Herren T-Shirt mit Logo-Print aus Bio-Baumwolle 10668 - Sky Captain Blue XL",
-      "category": "mode",
-      "price": 7.76,
-      "priceBefore": 12.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31F6K4gZEIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/252846b28fb1d52d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:05:09+02:00"
-    },
-    {
-      "id": 206752,
-      "name": "TCL Gaming Monitor 25G54 25 Zoll Mini-LED Monitor, Full-HD-Auflösung, 144Hz, IPS-Panel, 450 Nits, VESA Display HDR 400, 93 % DCI-P3 Farbraum, TÜV Rheinland-Zert",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 199.0,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51aLM4ppcfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22d4bf5003148232",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:03:49+02:00"
-    },
-    {
-      "id": 3705,
-      "name": "LEGO Creator 3in1 Retro Kamera 31147 | Spielzeug ab 8 Jahren, Jungen & Mädchen, mit Spielzeug-Videokamera & TV-Set, Schreibtischdeko, Fotografie Geschenk, 261 T",
-      "category": "spielzeug",
-      "price": 14.76,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/5192vUqmsML._SL500_.jpg",
-      "url": "https://s.pirat.deals/38ec38c1c50149c3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:03:49+02:00"
-    },
-    {
-      "id": 31733,
-      "name": "STABILO - Dreikant-Buntstift - Trio dick | 12er Pack",
-      "category": "haushalt",
-      "price": 5.09,
-      "priceBefore": 9.9,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61Y2aHTlIqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1855afd428cc5fe3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:03:04+02:00"
     }
   ]
 }
