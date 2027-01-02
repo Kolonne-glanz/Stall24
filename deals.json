@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:24:19.680868+00:00",
+  "updated_at": "2027-01-02T14:26:18.931656+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323901,
+      "name": "KitchenAid Bakeware Muffinform 12 Mulden, Keramik-Antihaft | 0,8 mm aluminierter Stahl, Keramik-Antihaft, Ofen 230 °C, spülmaschinengeeignet",
+      "category": "haushalt",
+      "price": 20.5,
+      "priceBefore": 32.9,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31o4SIM2ZJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d79bc15bcbe929a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:24:49+02:00"
+    },
     {
       "id": 292971,
       "name": "ARUQO Lichtwecker mit Sonnenaufgang-Simulation, Tageslichtwecker mit 7 Wecktönen, White Noise, 30 sanfte Klänge für Schlafzimmer Dimmbarer Wecker mit Licht Gesc",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/02b1c6567cfddc02",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:09:49+02:00"
-    },
-    {
-      "id": 324567,
-      "name": "EZILIF Grillabdeckung Wetterfest Grill Abdeckhaube Oxford-Stoff Gasgrill Abdeckhaube mit Reflexstreifen Grillhaube Schutzhülle für Brinkmann, Char Broil, Weber ",
-      "category": "garten",
-      "price": 8.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410rgVO8XyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6fd4114c26b0e59c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:09:04+02:00"
     }
   ]
 }
