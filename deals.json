@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T18:34:18.654955+00:00",
+  "updated_at": "2027-01-02T18:36:21.030779+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 33542,
+      "name": "Wizard 30-Jahre-Edition",
+      "category": "spielzeug",
+      "price": 12.6,
+      "priceBefore": 19.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61bRdHpq6tL._SL500_.jpg",
+      "url": "https://s.pirat.deals/763bf6e24bcb4857",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:35:29+02:00"
+    },
+    {
+      "id": 131241,
+      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, AKC200, Farbe: Schwarz / S",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 20.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cmC4DvvnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4304aab94cb46ae6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:34:39+02:00"
+    },
+    {
+      "id": 325184,
+      "name": "Lange nicht gesehen. Kriminalroman aus dem 87. Polizeirevier",
+      "category": "medien",
+      "price": 5.97,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UWpVtX9UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d86c9da46622c96d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:34:34+02:00"
+    },
     {
       "id": 217960,
       "name": "Rieker Damen Stiefel 78292-00 schwarz Gr. 38",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/1f265c20b9934770",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:27:54+02:00"
-    },
-    {
-      "id": 221228,
-      "name": "Old Spice Super Mario Galaxy Movie Special Edition 3-in-1 1000ml - Sorted | Duschgel für Haar, Gesicht und Körper, langanhaltende Frische, Duft in Parfumqualitä",
-      "category": "drogerie",
-      "price": 6.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4109PxrXLpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b21f0ea96eeed79",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:27:49+02:00"
-    },
-    {
-      "id": 306163,
-      "name": "DURACELL Plus 9V Alkaline-Blockbatterie (4 Stück) 6LR61 | 100% Lebensdauer garantiert – Zuverlässigkeit für Alltagsgeräte – 0% Plastik – 5 Jahre Lagerung",
-      "category": "elektronik",
-      "price": 7.8,
-      "priceBefore": 15.99,
-      "discount": 51,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41cdGp6By7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6493dea34bef4ef3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:26:19+02:00"
-    },
-    {
-      "id": 324922,
-      "name": "3 Pack Gelstifte Zur Zahnfleischpflege, Praktische Stiftform Für Zuhause, Büro Und Unterwegs, Ideal Für Die Mundpflege Nach Dem Essen, Auf Reisen Oder Bei Empfi",
-      "category": "drogerie",
-      "price": 2.99,
-      "priceBefore": 4.59,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41PM7Zb+91L._SL500_.jpg",
-      "url": "https://s.pirat.deals/868a59282acc4eb3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:25:44+02:00"
     }
   ]
 }
