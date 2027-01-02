@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:42:33.383436+00:00",
+  "updated_at": "2027-01-02T10:44:17.274776+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 102986,
+      "name": "Hasbro Gaming Looping Louie, lustiges Gesellschaftsspiel für 2 bis 4 Spieler ab 4 Jahren und für die ganze Familie, Geschicklichkeitsspielzeug an, und als Wicht",
+      "category": "spielzeug",
+      "price": 19.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51XSmcicqZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/beb38d729ddd6178",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:42:49+02:00"
+    },
     {
       "id": 220798,
       "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/91b016935d509203",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:27:09+02:00"
-    },
-    {
-      "id": 324177,
-      "name": "Frameo WLAN Digitaler Bilderrahmen 10,1 Zoll, HD 1280 * 800 IPS Touchscreen Elektronischer FotoRahmen mit 32GB Speicher, Auto Drehung, Einfache Weitergabe von F",
-      "category": "elektronik",
-      "price": 59.97,
-      "priceBefore": 99.98,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41q9Dv5sDOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/62a621edeea32503",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:26:19+02:00"
     }
   ]
 }
