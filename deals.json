@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T08:24:33.714281+00:00",
+  "updated_at": "2027-01-02T08:26:18.093337+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308474,
+      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 100.0,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315yUl86SLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e19d37d84f7f90b3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:24:55+02:00"
+    },
     {
       "id": 257278,
       "name": "Sistema TO GO Bento-Box Cubes | 1,65 L | Brotdose für Pause mit Fächern und Snackbox | 2 Stück | Minty Teal & Ocean Blue",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/9a95ae83059b39fc",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:01:04+02:00"
-    },
-    {
-      "id": 309059,
-      "name": "Air Tracker Tag Android Smart Tag, Schlüsselfinder KeyFinder kompatibel mit Google Mein Gerät Finden APP (Android NUR), Bluetooth Key Finder für Gepäck/Taschen/",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41gBQKQA6mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11ec71c4bfb011a8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:00:54+02:00"
     }
   ]
 }
