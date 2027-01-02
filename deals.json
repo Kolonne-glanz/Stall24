@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T15:58:18.416813+00:00",
+  "updated_at": "2027-01-02T16:01:17.702577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324984,
+      "name": "JACK & JONES Jprblucalvin Ss Tee FST",
+      "category": "mode",
+      "price": 3.92,
+      "priceBefore": 14.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312w4R8rDjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7c022276cbf4054",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:00:59+02:00"
+    },
+    {
+      "id": 127245,
+      "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange Sherbet | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
+      "category": "sonstiges",
+      "price": 27.5,
+      "priceBefore": 55.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/212OFuEq5LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1af2ed915a5e473a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:00:54+02:00"
+    },
+    {
+      "id": 324982,
+      "name": "DEGGE Akku Schneefräse - 2X 3.0Ah / 20V / 30 cm Elektrischer Schneeschieber | Schneehöhe 15 cm, Wurfweite 8 cm, 90° Einstellbar, Schneeschaufel mit Akku und Lad",
+      "category": "garten",
+      "price": 136.97,
+      "priceBefore": 199.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41xzeF2zL+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ec3d49b682e8813",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:00:49+02:00"
+    },
+    {
+      "id": 324981,
+      "name": "Rise of the Ronin™",
+      "category": "medien",
+      "price": 25.35,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41t5RMaZ9eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9f181aac778cd705",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:59:19+02:00"
+    },
+    {
+      "id": 29993,
+      "name": "Power Bank 27000mAh, Ultra Kompakte Powerbank Schnellladen mit 3-in-1 Kabel | Externer Akku mit LED Display für Reisen und Alltag, 3 Ports für iPhone 18/17/16 S",
+      "category": "elektronik",
+      "price": 21.83,
+      "priceBefore": 35.22,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ShwryO2ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a62c4368c22d5b2c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:58:24+02:00"
+    },
     {
       "id": 324979,
       "name": "NEXT Mädchen Dalmatiner Schlafanzüge mit weitem Bein, 2er-Pack Grey/Ecru 140",
@@ -1458,20 +1528,6 @@
       "url": "https://s.pirat.deals/22f6291f0bd0bdc0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:53:29+02:00"
-    },
-    {
-      "id": 127245,
-      "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange Sherbet | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
-      "category": "sonstiges",
-      "price": 27.5,
-      "priceBefore": 55.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/212OFuEq5LL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1af2ed915a5e473a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:53:19+02:00"
     },
     {
       "id": 306996,
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/e6dbd1d0660e2c49",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:45:54+02:00"
-    },
-    {
-      "id": 137481,
-      "name": "Soehnle Digitale Küchenwaage Roma Silver, bis 5 kg Tragkraft | Haushaltswaage mit abnehmbarem Wiegeteller aus Sicherheitsglas, Backwaage mit großer LCD-Anzeige,",
-      "category": "haushalt",
-      "price": 14.55,
-      "priceBefore": 25.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RGM1pzrlS._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa0a72d9f1fef3f7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:45:49+02:00"
-    },
-    {
-      "id": 324727,
-      "name": "CHILLOUTS Tocoa Hat - Pork Pie Hut Herren/Damen, 100% Polyester, Unisex Sommer Trendhut, Crushable, Adjustable, blau, L-XL",
-      "category": "mode",
-      "price": 20.99,
-      "priceBefore": 34.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CslLsaXqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/028bcb77e29e17c0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:42:14+02:00"
-    },
-    {
-      "id": 302327,
-      "name": "Beurer BM 28 Oberarm-Blutdruckmessgerät mit Arrhythmie-Erkennung und farbigem Risikoindikator, mit Manschettensitzkontrolle, für Oberarmumfänge von 22-42 cm",
-      "category": "drogerie",
-      "price": 28.14,
-      "priceBefore": 45.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51ZkugO6y8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/da518478e6ee5d8f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:42:14+02:00"
-    },
-    {
-      "id": 281158,
-      "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
-      "category": "haushalt",
-      "price": 34.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41jdt9UtGNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/607cef7b2997c4db",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:42:04+02:00"
     }
   ]
 }
