@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:04:35.818186+00:00",
+  "updated_at": "2027-01-02T16:06:34.718219+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 280018,
+      "name": "RCB Mountainbike für Erwachsene Damen und Herren, 26/27,5\" Gravelbike,21-Gang Schaltsystem, Aluminiumrahmen, All-Terrain Fahrrad mit Scheibenbremsen, 150 kg Tra",
+      "category": "sonstiges",
+      "price": 299.98,
+      "priceBefore": 499.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41De1+9dHxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bfe65fc2f3da7f2f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:05:24+02:00"
+    },
+    {
+      "id": 197339,
+      "name": "Niorasen Kuschelsocken Damen Flauschige Warme Socken mit Geschenkbox 5 Paar | Weiche Haussocken für kalte Wintertage; bequem als Bettsocken, Schlafsocken oder f",
+      "category": "mode",
+      "price": 8.49,
+      "priceBefore": 18.99,
+      "discount": 55,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51I86lQV96L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e81e5841e43cc87",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:05:19+02:00"
+    },
+    {
+      "id": 324988,
+      "name": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Schwarz, 9) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schla",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LFYExGvBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8fe3d76c7ffbfc6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:05:19+02:00"
+    },
     {
       "id": 281158,
       "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ba6a8eba7d8c8861",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:50:19+02:00"
-    },
-    {
-      "id": 323911,
-      "name": "sanotact B-Komplex + Magnesium + Vitamin D3 (60 Tabletten) • Hochdosierte B-Vitamine mit Depot & Langzeitwirkung • 100% Vegan • Vitamin B1, B2, B6, B12, D3, Bio",
-      "category": "drogerie",
-      "price": 2.62,
-      "priceBefore": 3.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41TXQ14mBaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/369cb3c97379913f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:49:34+02:00"
-    },
-    {
-      "id": 324734,
-      "name": "32000 Stück Glitzersteine Bedazzler Kit, 42 Farben 3mm Jelly Strasssteine, Harz Strasssteine Set mit 3 Kleber Pinzette Stift, für DIY Nägel, Kleidung, Basteln, ",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 10.99,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51egwxufx2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4dc2723163628ec5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:49:19+02:00"
-    },
-    {
-      "id": 7191,
-      "name": "Melitta BellaCrema Speciale, Kaffeebohnen, Stärke 3/5, 1KG - Coffee Roast Level",
-      "category": "lebensmittel",
-      "price": 13.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41oHDrNK-DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab6acc7aaf999de9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:48:04+02:00"
     }
   ]
 }
