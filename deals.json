@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T06:36:18.565964+00:00",
+  "updated_at": "2027-01-02T06:38:18.575731+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 17067,
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 64.99,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OT5YgZ7xL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73372c7da0c81812",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:37:49+02:00"
+    },
+    {
+      "id": 6423,
+      "name": "WOLFBOX MegaFlow 50 Electric Air Duster, 110000 RPM, Cordless, 3-Gang | Mit Akku, für Computer, Tastatur, Haus, Outdoor, Auto, 0,45 Pfund, Schlüsselband, 4 Düse",
+      "category": "haushalt",
+      "price": 39.99,
+      "priceBefore": 49.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uiaeC4acL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e4b4e00a88ef7ab",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:37:34+02:00"
+    },
+    {
+      "id": 174657,
+      "name": "BETA NOBLE Ölsprüher zum Kochen, Öl Sprühflasche, Ölspray zum Kochen",
+      "category": "haushalt",
+      "price": 8.91,
+      "priceBefore": 11.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414z8QE49aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/118a8dcbed0611ea",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:36:19+02:00"
+    },
     {
       "id": 324039,
       "name": "Home Hero 8-Tlg Steakmesser-Set Schwarz aus Edelstahl Gezahnt | Scharfe gezackte Steakmesser aus rostfreiem Edelstahl mit Antihaftbeschichtung & ergonomischem P",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/90f3ce836dec5fec",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:30:04+02:00"
-    },
-    {
-      "id": 323789,
-      "name": "Tom Tailor Herren 1051920 Jacke, 10668-Sky Captain Blue, S",
-      "category": "mode",
-      "price": 28.13,
-      "priceBefore": 89.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31xM3VG-jKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a88de9cf9d5021e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:29:24+02:00"
-    },
-    {
-      "id": 266044,
-      "name": "Skechers Damen Uno Night Shades Trainers, Hot Pink Durabuck, 41 EU",
-      "category": "mode",
-      "price": 54.27,
-      "priceBefore": 89.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Rm2y2sxiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa4b95bc81eccff9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:27:59+02:00"
-    },
-    {
-      "id": 306465,
-      "name": "Blink Outdoor 4 Kamera mit Batterie-Erweiterungspack, nur Zusatzkamera | Kabellose smarte Überwachungskamera, Verlängerte Batterielaufzeit, Zwei-Wege-Audio, Nac",
-      "category": "elektronik",
-      "price": 33.99,
-      "priceBefore": 104.98,
-      "discount": 68,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21QD9QGPSKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dddc1c2a80b03d47",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:25:39+02:00"
     }
   ]
 }
