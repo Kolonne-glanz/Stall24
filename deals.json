@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T07:10:32.635916+00:00",
+  "updated_at": "2027-01-02T07:12:18.157108+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306889,
+      "name": "BOSS SW_Crewneck 10280170 01",
+      "category": "mode",
+      "price": 38.82,
+      "priceBefore": 129.95,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31-ECoy2FOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2231f9e123ba782",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:12:14+02:00"
+    },
+    {
+      "id": 90455,
+      "name": "Samsung Magnet Wireless Charger 25 Watt EP-P2900B für Smartphones und kompatible Ladecases verschiedener Hersteller, Qi2-Support, Schwarz",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 44.9,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21A69wgPFgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1039042edae7b736",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:12:14+02:00"
+    },
+    {
+      "id": 324067,
+      "name": "Tommy Hilfiger Herren Court Sneaker Basket Low Top, Weiß (White), 39",
+      "category": "mode",
+      "price": 77.98,
+      "priceBefore": 99.9,
+      "discount": 22,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21raZX6D+fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c79a4ab8afc4be91",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:11:14+02:00"
+    },
     {
       "id": 324066,
       "name": "MAGCOMSEN Thermo Hoodie Herren Kapuzenpullover Winter Pullover | Thermo Hoodie Herren Winter,Gefütterter Kapuzenpullover,Baumwolle Pullover,Warm Hoodie,Schwarz ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/02d3a4e965d33edb",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:54:14+02:00"
-    },
-    {
-      "id": 130369,
-      "name": "Brandson - Heizlüfter 2000 Watt - groß und stark - mit Fernbedienung - Preisträger 2025 - energiesparend leise - mit Thermostat Oszillation - Bad Kinderzimmer W",
-      "category": "werkzeug",
-      "price": 39.4,
-      "priceBefore": 56.85,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ciHTwZ1xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9552ab4a2f8d802e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:51:49+02:00"
-    },
-    {
-      "id": 323815,
-      "name": "adidas Herren Dropset Base Training Shoes, Dash Grey/Olive Four/Warm Gold, 44 EU",
-      "category": "mode",
-      "price": 44.95,
-      "priceBefore": 65.0,
-      "discount": 31,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21FwrXFtKJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb5a99d0ac3e82e2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:51:05+02:00"
-    },
-    {
-      "id": 205562,
-      "name": "Hama Smartwatch mit GPS, Wasserschutz IP68, Telefonfunktion schwarz | AMOLED Touch Display, Sprachsteuerung, Sportmodi, Schlaftracker, Herzfrequenzmessung, What",
-      "category": "mode",
-      "price": 65.9,
-      "priceBefore": 149.0,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41A94LYyGBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/31c11d54f1bf17ab",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:51:04+02:00"
     }
   ]
 }
