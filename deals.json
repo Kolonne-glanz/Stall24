@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:52:19.376816+00:00",
+  "updated_at": "2027-01-02T17:54:19.353584+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325141,
+      "name": "MONSGA Akku Staubsauger Kabellos, 50KPa/50Mins/120m² Kabelloser Staubsauger | 1,7KG Leicht Akkustaubsauger,LED Grünem Licht, Selbststehend, Anti-Tangle-Bürste, ",
+      "category": "elektronik",
+      "price": 69.99,
+      "priceBefore": 118.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Qb+z34ITL._SL500_.jpg",
+      "url": "https://s.pirat.deals/862329d2eeb56e41",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:53:29+02:00"
+    },
+    {
+      "id": 291907,
+      "name": "FILA Kinder Unisex Sneaker DISRUPTOR mit Plateausohle",
+      "category": "mode",
+      "price": 28.63,
+      "priceBefore": 80.0,
+      "discount": 64,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416ZDf5EoWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/075e05931e230d0f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:52:44+02:00"
+    },
     {
       "id": 316773,
       "name": "JETech Schutzfolie für iPhone 18 Pro/17 Pro, 3 Stück | 9H Gehärtetes Glas Displayschutzfolie, HD Klar, Kratzschutz, Einfache Installationshilfe",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/1855afd428cc5fe3",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:03:04+02:00"
-    },
-    {
-      "id": 236044,
-      "name": "PANDORA Bicolor Unendlichkeits-Herz-Charm, Sterlingsilber | Durchbrochenes Herz, Rosévergoldetes inneres Herz, Zwei Unendlichkeitssymbole, Gravur \"Family Is Lov",
-      "category": "mode",
-      "price": 28.0,
-      "priceBefore": 39.0,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/317o8REhsaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bacf2b260b17218",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:01:34+02:00"
-    },
-    {
-      "id": 11268,
-      "name": "Elden Ring - Standard Edition [PlayStation 5], Sprache ‏- Deutsch",
-      "category": "medien",
-      "price": 34.97,
-      "priceBefore": 39.99,
-      "discount": 13,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51ye3mnByQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb3b39f2bd2d61bc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:00:54+02:00"
     }
   ]
 }
