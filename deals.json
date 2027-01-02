@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:50:36.411691+00:00",
+  "updated_at": "2027-01-02T15:52:20.697865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324969,
+      "name": "SOCCX Damen Jeans RO:My Regular Fit | Bequeme Stretch Denim mit geradem Bein, mittlerer Bundhöhe & formstabilem Alltag, Büro & City-Looks | Darker Blue, 28 32",
+      "category": "mode",
+      "price": 40.0,
+      "priceBefore": 79.95,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21zCd7VFC0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f10310f9feb2fe0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:51:14+02:00"
+    },
+    {
+      "id": 145880,
+      "name": "Severin Eierkocher für 3 Eier mit elektronischer Kochzeitüberwachung | inkl. Messbecher mit Eierstecher, Eier Kocher für ideale Härtestufe, Edelstahl-gebürstet/",
+      "category": "haushalt",
+      "price": 23.39,
+      "priceBefore": 39.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31VKVOxeQcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9beb84bb1ab3769e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:51:14+02:00"
+    },
+    {
+      "id": 205217,
+      "name": "Trivial Pursuit Brettspiel (2026) | aktualisierte Features, Gemeinschafts- und Team-Optionen | unterhaltsame Quiz-Partyspiele | 1 bis 6 oder mehr Spieler | 45 M",
+      "category": "spielzeug",
+      "price": 20.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41oSRo297jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85121b403fffec04",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:50:19+02:00"
+    },
     {
       "id": 299463,
       "name": "Fanttik B10 Pro Elektrische Staubgebläse, Electric Air Duster-Grau | 110000 U/min bürstenloser Motor, 3-Gang einstellbare Mini-Gebläse mit Ein-Knopf-Booster für",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/80adbbf873f1382b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:27:49+02:00"
-    },
-    {
-      "id": 82230,
-      "name": "MATEIN Ryanair Handgepäck 40x30x20, Handgepäck Rucksack Flugzeug Herren 24L | Reiserucksack Damen, Rucksack Handgepäck Flugzeug, Ryanair Rucksack Herren 40x30x2",
-      "category": "mode",
-      "price": 19.93,
-      "priceBefore": 29.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Mnl8zBFnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1ef16add5c553861",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:27:09+02:00"
-    },
-    {
-      "id": 324709,
-      "name": "Glamorise Große Größen Plusgröße Wonderwire-BH mit Vorderverschluss und Bügel Nr. 1245",
-      "category": "mode",
-      "price": 24.82,
-      "priceBefore": 57.9,
-      "discount": 57,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Ff5FRa3fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2b18a3441aba7059",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:26:24+02:00"
-    },
-    {
-      "id": 324708,
-      "name": "Lico Unisex Matera Sneaker, Marine/Türkis/Rosa, 41 EU",
-      "category": "mode",
-      "price": 15.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41E5iryj4fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/426f0c839245a51f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:26:04+02:00"
     }
   ]
 }
