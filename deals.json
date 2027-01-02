@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T13:26:18.409532+00:00",
+  "updated_at": "2027-01-02T13:28:32.964452+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 279593,
+      "name": "Proxxon Steckschlüsselsatz, Schraubersatz mit 1/4\"-Umschaltratsche, Schraubendrehergriff und Magnethalter, 39-teiliges Werkzeug-Set mit Stahlkasten, 23070",
+      "category": "werkzeug",
+      "price": 32.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51vJKoIVOBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80adbbf873f1382b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:27:49+02:00"
+    },
+    {
+      "id": 82230,
+      "name": "MATEIN Ryanair Handgepäck 40x30x20, Handgepäck Rucksack Flugzeug Herren 24L | Reiserucksack Damen, Rucksack Handgepäck Flugzeug, Ryanair Rucksack Herren 40x30x2",
+      "category": "mode",
+      "price": 19.93,
+      "priceBefore": 29.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Mnl8zBFnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1ef16add5c553861",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:27:09+02:00"
+    },
+    {
+      "id": 324709,
+      "name": "Glamorise Große Größen Plusgröße Wonderwire-BH mit Vorderverschluss und Bügel Nr. 1245",
+      "category": "mode",
+      "price": 24.82,
+      "priceBefore": 57.9,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Ff5FRa3fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b18a3441aba7059",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:26:24+02:00"
+    },
+    {
+      "id": 324708,
+      "name": "Lico Unisex Matera Sneaker, Marine/Türkis/Rosa, 41 EU",
+      "category": "mode",
+      "price": 15.13,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41E5iryj4fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/426f0c839245a51f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:26:04+02:00"
+    },
     {
       "id": 324706,
       "name": "Rieker Herren B6740 Mode-Stiefel, schwarz, 43 EU",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/3532349e53f9cbd0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:00:54+02:00"
-    },
-    {
-      "id": 282512,
-      "name": "COOFANDY Herren T Shirt Langarm 100% Baumwolle Rundhals Shirt Weinrot XL | Weiches Baumwollshirt, Einfarbiges Basic T-Shirt, Für Sommer und Alltag, Ideal zum La",
-      "category": "mode",
-      "price": 14.24,
-      "priceBefore": 19.98,
-      "discount": 29,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41c5fYH342L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e9f3a8a6476bc15f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:00:54+02:00"
-    },
-    {
-      "id": 318802,
-      "name": "BEWOS Steakbesteck Set für 6 Personen-30 teilig Essbesteck Set inkl. Messer, Gabel, Löffel,Besteck Set Edelstahl Spiegelpoliert, Spülmaschinenfest",
-      "category": "haushalt",
-      "price": 18.04,
-      "priceBefore": 32.99,
-      "discount": 45,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RopYl0iUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4ab567d38540652",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:00:49+02:00"
-    },
-    {
-      "id": 135121,
-      "name": "Laufband für Zuhause, 1-12 km/h Walking Pad mit 9% Steigung, 2.75 HP Klappbares Laufband mit App, Walking Pad Klappbar mit LED-Anzeige, 12 Programmen, Bis 160KG",
-      "category": "sonstiges",
-      "price": 189.99,
-      "priceBefore": 299.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Vm6SK+CpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e22c4de76bbac5e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:00:14+02:00"
-    },
-    {
-      "id": 324457,
-      "name": "Luofanfei Samt Fleece Winter Bettwäsche 135x200 Grün Warme Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weiche ",
-      "category": "haushalt",
-      "price": 9.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51xJc1GWLPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9b76f41b3e2994b1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:59:59+02:00"
     }
   ]
 }
