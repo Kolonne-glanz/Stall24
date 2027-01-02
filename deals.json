@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T04:30:47.881522+00:00",
+  "updated_at": "2027-01-02T04:34:19.433886+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323996,
+      "name": "JACK&JONES Herren JPRCCCITY Hood Jacket Jacke, Dark Navy, M",
+      "category": "mode",
+      "price": 19.75,
+      "priceBefore": 35.63,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31GYNGeZiML._SL500_.jpg",
+      "url": "https://s.pirat.deals/bf718e93c2719f80",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:33:04+02:00"
+    },
+    {
+      "id": 323995,
+      "name": "TORRAS Ostand Q1 Guardian für iPhone 12 Hülle/iPhone 12 Pro Hülle für MagSafe (Nr.1 Magnetkraft, Unsichtbarer Ständer, Militärischer Schutz) Stoßfest Handyhülle",
+      "category": "elektronik",
+      "price": 27.18,
+      "priceBefore": 31.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XwWb0tApL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f503a07dd5d99a9e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:31:24+02:00"
+    },
     {
       "id": 323994,
       "name": "MIULEE Weihnachten Kissenbezug Weihnachtstag 2er Set Kurz Wolle und Samt Kissenbezüge Deko Luxuriöses Winter Zierkissenbezug für Sofa Schlafzimmer Wohnzimmer, W",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5d210bf1edfa8e89",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:44:29+02:00"
-    },
-    {
-      "id": 306034,
-      "name": "VAUDE Rosemoor wattierter Parka Herren, wasserdicht & winddicht, warm, XL | Wattierter Wintermantel mit PrimaLoft Isolierung – Wasserdicht & Winddicht – ideal f",
-      "category": "sonstiges",
-      "price": 153.99,
-      "priceBefore": 240.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31FreAk5hEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/069f62439efa77d8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:42:14+02:00"
-    },
-    {
-      "id": 157966,
-      "name": "MALACASA Speiseteller 6er Set, 26 cm flache Teller aus weißem Porzellan | LEAH Essteller 6 Personen für Hauptgerichte, Steaks, Frühstück und Salate, spülmaschin",
-      "category": "haushalt",
-      "price": 39.96,
-      "priceBefore": 44.99,
-      "discount": 11,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DgRZRBYJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8755376a4ad0c307",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:41:04+02:00"
     }
   ]
 }
