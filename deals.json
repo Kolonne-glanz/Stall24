@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T17:32:31.650625+00:00",
+  "updated_at": "2027-01-02T17:34:19.311838+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325123,
+      "name": "JACK & JONES Jjeaustin Polo Ss 3Pk Mp",
+      "category": "mode",
+      "price": 12.17,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31WLQr8tsVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85204d9ed7c31bad",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:33:49+02:00"
+    },
+    {
+      "id": 81923,
+      "name": "G3 Ferrari G10006 Pizza Äußern Vergnügen, Ofen Pizza, 33.5 x 20 x 35 (L x H x P) cm, 1200 W, 400°C, Rot",
+      "category": "haushalt",
+      "price": 64.54,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VzXDweZRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7737d6b190f89973",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:33:49+02:00"
+    },
+    {
+      "id": 240993,
+      "name": "Rieker N3271 Damen - Sneaker blau Kombi, 42 EU",
+      "category": "mode",
+      "price": 47.27,
+      "priceBefore": 69.95,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31b0-Be27IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f5e3851ce70bec1c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:32:29+02:00"
+    },
     {
       "id": 323750,
       "name": "New Era MLB The League 9Forty Verstellbare Basecap Toronto Blue Jays - Offizielle Teamfarben",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/9bf89f8bf58e8b0b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:48:14+02:00"
-    },
-    {
-      "id": 262358,
-      "name": "BOSS C_Tanessa-D 10267071 01",
-      "category": "mode",
-      "price": 14.07,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/219KPXhxuCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4fc1023bf6b67cc2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:47:39+02:00"
-    },
-    {
-      "id": 324867,
-      "name": "JACK & JONES Jjcorp Graphic Tee Ss O-Neck | Relaxed Fit, Logo, Kurzarm, Casual, Bei max. 40°C waschen",
-      "category": "mode",
-      "price": 4.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RBAGziiXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2bf0000d68c958e2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:47:09+02:00"
-    },
-    {
-      "id": 324866,
-      "name": "Fjällräven Fleeceweste Övik Lite Deep Forest, S",
-      "category": "sonstiges",
-      "price": 63.41,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314SgkC847L._SL500_.jpg",
-      "url": "https://s.pirat.deals/51dfd703c828501c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:46:54+02:00"
     }
   ]
 }
