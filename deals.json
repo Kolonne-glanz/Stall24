@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T13:34:18.227701+00:00",
+  "updated_at": "2027-01-02T13:36:19.731909+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 127245,
+      "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange Sherbet | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
+      "category": "sonstiges",
+      "price": 27.5,
+      "priceBefore": 55.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/212OFuEq5LL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1af2ed915a5e473a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:35:24+02:00"
+    },
+    {
+      "id": 241919,
+      "name": "HAPBEAR Yogamatte XXL Kork- Extra Groß Yoga Matte Rutschfestes 183 x 92 cm- 6 Mm Dicke Dämpfungsauflage, 100% Natürliche & Dauerhaft korkmatte Für Yoga & Pilate",
+      "category": "sonstiges",
+      "price": 36.85,
+      "priceBefore": 59.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Ak5E8sXIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/199eea9847d546e0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:34:44+02:00"
+    },
     {
       "id": 292335,
       "name": "Tribesigns runder Beistelltisch, 2 Ebenen, moderner Nachttisch, kleiner Beistelltisch mit Stauraum für das Sofa, Nachttisch mit Metallrahmen für das Wohnzimmer ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/bba7251c434655f0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:06:59+02:00"
-    },
-    {
-      "id": 120413,
-      "name": "TidyTrove 2 Stück Küchen Organizer Unter Waschbecken Regal 31x33,5x16cm | 38x 33,5X 20cm, Spülschrank, Badezimmer, Mehrzweck, Schrankorganizer, Platzsparend, Sc",
-      "category": "haushalt",
-      "price": 12.72,
-      "priceBefore": 19.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51GRWhiBDVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d31ed4d898ce0420",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:06:59+02:00"
-    },
-    {
-      "id": 324468,
-      "name": "COOFANDY Herren Hemd Langarm Freizeithemd Regular Fit Casual Sommerhemd Kariertes Herrenhemden Hellgrün L",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 26.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41DyTE6QJVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/def63ab7469b5481",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:05:24+02:00"
     }
   ]
 }
