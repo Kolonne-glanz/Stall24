@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T07:00:54.251751+00:00",
+  "updated_at": "2027-01-02T07:04:20.367063+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324061,
+      "name": "KOCHWERK elektrischer Fleischwolf mit verschiedenen Aufsätzen | verarbeitet bis zu 2000g/min | Hackfleisch, Kibbeh, Churros, Wurst & mehr auf Knopfdruck | leich",
+      "category": "haushalt",
+      "price": 50.99,
+      "priceBefore": 81.34,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Rc98UGf3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4678762f8e7ad513",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:02:29+02:00"
+    },
+    {
+      "id": 166828,
+      "name": "Kühne Rote Bete Scheiben, 370ml",
+      "category": "lebensmittel",
+      "price": 1.01,
+      "priceBefore": 1.79,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zabwWavbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8394bc397a82b7c8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:02:19+02:00"
+    },
+    {
+      "id": 324059,
+      "name": "Skechers Damen Go Walk Flex Grand Entry Turnschuhe, Black Textile/Trim, 40.5 EU",
+      "category": "mode",
+      "price": 45.99,
+      "priceBefore": 84.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cn1PhRVGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b22792606b87fac1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:01:34+02:00"
+    },
+    {
+      "id": 6302,
+      "name": "Senner ® MotoPro Gehörschutz - Ohrstöpsel Motorrad und Motorsport, leicht zu tragen, vermindert Windgeräusche, SNR 17 dB, mit Alubehälter, wiederverwendbar, Lär",
+      "category": "drogerie",
+      "price": 19.51,
+      "priceBefore": 28.95,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41adFhTq4cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f4757b5ff9ac0cc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:00:54+02:00"
+    },
     {
       "id": 324057,
       "name": "BRAX Herren Style Pepe Ultralight Pique Polohemd",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/6ed8db5018ed1f8a",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:45:49+02:00"
-    },
-    {
-      "id": 1092,
-      "name": "LISEN 3 in 1 Apple Ladestation【25W & Qi2.2 Schnellladen】Magsafe Ladestation | Faltbares Design, Gute Kühlleistung, Laden Mehrerer Geräte, für iPhone 18 Pro Max/",
-      "category": "elektronik",
-      "price": 25.65,
-      "priceBefore": 39.99,
-      "discount": 36,
-      "coupon": "LTA2T1FE",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fTLLieXZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5a4cd19213a0eeb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:45:24+02:00"
-    },
-    {
-      "id": 323807,
-      "name": "ZETTLER Monatsterminkalender 1M/1S 2027: Wandkalender A4 30 x 21 cm, 1 Monat pro Seite, 16 Blatt, Drahtkammbindung mit Aufhänger, Wochenzählung, Vor- & Folgemon",
-      "category": "haushalt",
-      "price": 3.45,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416pI+gL9QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b5af7c027a5649a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:43:49+02:00"
-    },
-    {
-      "id": 298174,
-      "name": "TRIXIE Napf, flach, Katze/Pfoten, Keramik, 0,2 l/ø 15 cm, weiß",
-      "category": "sonstiges",
-      "price": 3.99,
-      "priceBefore": 5.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21rl6KofRqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7745b507d755c93c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:41:29+02:00"
-    },
-    {
-      "id": 323805,
-      "name": "CASO Kitchen Energy Design Küchenwaage, Testsieger Haus & Garten Test, batterielose Nutzung durch kinetische Energie, bis 5 kg in 1 g-Schritten",
-      "category": "haushalt",
-      "price": 27.9,
-      "priceBefore": 29.99,
-      "discount": 7,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41lOjdngUgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/20976f10d537cb0b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:41:04+02:00"
     }
   ]
 }
