@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:12:20.915655+00:00",
+  "updated_at": "2027-01-02T02:14:18.670787+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 148,
+  "count": 156,
   "deals": [
     {
       "id": 138618,
@@ -2074,6 +2074,118 @@
       "url": "https://www.amazon.de/s?k=Allthemen+Herren+Leinenanzug+Kurzarm+Sommer+Hemd+Shorts+Set%2C+Schwarz%2C+M",
       "source": "piratedeals.de",
       "updated": "2026-09-15T06:06:56+02:00"
+    },
+    {
+      "id": 135666,
+      "name": "YOUTHUP Sakko Herren Leichter Regular Fit Anzug Jacke für Männer Freizeit Jackett Blazer, Marine, M",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 38.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41EENrugDzL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=YOUTHUP+Sakko+Herren+Leichter+Regular+Fit+Anzug+Jacke+f%C3%BCr+M%C3%A4nner+Freizeit+Jackett+Blazer%2C+Marine%2C+M",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T05:45:31+02:00"
+    },
+    {
+      "id": 135669,
+      "name": "Allthemen Herren Leinenanzug Kurzarm Sommer Hemd Shorts Set, Schwarz, L",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 34.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hpIzrPb0L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Allthemen+Herren+Leinenanzug+Kurzarm+Sommer+Hemd+Shorts+Set%2C+Schwarz%2C+L",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T05:45:31+02:00"
+    },
+    {
+      "id": 135629,
+      "name": "Headset Bluetooth 6.1 mit CVC8.0 Geräuschunterdrückung Dual Mikrofon 11,34g",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 69.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41TKNtVT9SL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Headset+Bluetooth+6.1+mit+CVC8.0+Ger%C3%A4uschunterdr%C3%BCckung+Dual+Mikrofon+11%2C34g",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T04:07:01+02:00"
+    },
+    {
+      "id": 135615,
+      "name": "FALARY Herren Slip Baumwolle Unterhosen Männer 6er Pack Schwarz",
+      "category": "mode",
+      "price": 14.97,
+      "priceBefore": 49.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415n7iylWkL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=FALARY+Herren+Slip+Baumwolle+Unterhosen+M%C3%A4nner+6er+Pack+Schwarz",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T03:14:36+02:00"
+    },
+    {
+      "id": 135534,
+      "name": "Allthemen Herren Hemd Zweiteilig Kurzarm Sommerhemd Button Down Jacquard Hawaiihemd Blumenmuster Hemd und Shorts Set Schwarz XL",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 36.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51BhcIS9ypL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Allthemen+Herren+Hemd+Zweiteilig+Kurzarm+Sommerhemd+Button+Down+Jacquard+Hawaiihemd+Blumenmuster+Hem",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T00:11:26+02:00"
+    },
+    {
+      "id": 135523,
+      "name": "Allthemen Herren Leinenanzug Kurzarm Sommer Hemd Shorts Set, Weiß, M",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 34.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21Nh7iOfrCL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Allthemen+Herren+Leinenanzug+Kurzarm+Sommer+Hemd+Shorts+Set%2C+Wei%C3%9F%2C+M",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T00:09:11+02:00"
+    },
+    {
+      "id": 131709,
+      "name": "Levi's Damen Addison Belt APPAREL_BELT, Browns, 80",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 40.0,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51VrW2MEIsL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Levi%27s+Damen+Addison+Belt+APPAREL_BELT%2C+Browns%2C+80",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T23:34:51+02:00"
+    },
+    {
+      "id": 106075,
+      "name": "Tommy Hilfiger Herren Sneaker 6 Pack Ecom, Schwarz, 43-46 EU",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 35.9,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311oTM4psVL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Sneaker+6+Pack+Ecom%2C+Schwarz%2C+43-46+EU",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T23:06:21+02:00"
     }
   ]
 }
