@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:48:19.182340+00:00",
+  "updated_at": "2027-01-02T05:50:52.989606+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 174200,
+      "name": "Logitech K120 Kabelgebundene Tastatur für Windows | USB Plug & Play, Volle Größe, Spritzwassergeschützt, Gekrümmte Leertaste, PC/Laptop, QWERTZ-Layout - Schwarz",
+      "category": "elektronik",
+      "price": 8.9,
+      "priceBefore": 14.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3134ophYGBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bd89a38b982a46e5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:48:49+02:00"
+    },
     {
       "id": 131241,
       "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, AKC200, Farbe: Schwarz / S",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/59facd8c0cfe8b0a",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:03:04+02:00"
-    },
-    {
-      "id": 315751,
-      "name": "PAW PATROL Fahrzeug Set Pup Squad Racers, ab 3 Jahre | 6-teiliges Geschenkset | Mini-Flitzer im Hosentaschen-Format | 6 cm lang, 5 cm hoch",
-      "category": "spielzeug",
-      "price": 19.92,
-      "priceBefore": 29.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51-JgQTW4qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a41a868dea801009",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:01:34+02:00"
     }
   ]
 }
