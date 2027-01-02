@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:16:20.421512+00:00",
+  "updated_at": "2027-01-02T02:18:19.975654+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 164,
+  "count": 172,
   "deals": [
     {
       "id": 138618,
@@ -2298,6 +2298,118 @@
       "url": "https://www.amazon.de/s?k=Amazon+Essentials+Herren+Relaxed-Fit-Strickjacke+aus+Baumwollmischung%2C+Haferbeige+Meliert%2C+M",
       "source": "piratedeals.de",
       "updated": "2026-09-14T17:02:36+02:00"
+    },
+    {
+      "id": 135127,
+      "name": "MIROL Maxikleid für Damen, figurbetont, Stehkragen, Seitenschlitz, Herbst, Lange Ärmel, gerüscht, langes Kleid, Schwarz, X-Groß",
+      "category": "mode",
+      "price": 13.22,
+      "priceBefore": 57.6,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FIEN6I3xL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=MIROL+Maxikleid+f%C3%BCr+Damen%2C+figurbetont%2C+Stehkragen%2C+Seitenschlitz%2C+Herbst%2C+Lange+%C3%84rmel%2C+ger%C3%BCscht%2C+la",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T17:01:11+02:00"
+    },
+    {
+      "id": 134953,
+      "name": "Tommy Hilfiger Herren Flip Flops Leather Beach Sandal mit Fransen, Schwarz (Black), 40",
+      "category": "mode",
+      "price": 9.93,
+      "priceBefore": 46.74,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21xcELlnAtL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Flip+Flops+Leather+Beach+Sandal+mit+Fransen%2C+Schwarz+%28Black%29%2C+40",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T16:50:31+02:00"
+    },
+    {
+      "id": 135110,
+      "name": "COOFANDY Poloshirt Herren Langarm Polo Shirt Langarmshirt Schwarz 4XL",
+      "category": "mode",
+      "price": 11.97,
+      "priceBefore": 52.44,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31j5Ra7UWPL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=COOFANDY+Poloshirt+Herren+Langarm+Polo+Shirt+Langarmshirt+Schwarz+4XL",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T16:50:31+02:00"
+    },
+    {
+      "id": 134988,
+      "name": "TOM TAILOR Hybrid-Lightweight Weste",
+      "category": "mode",
+      "price": 17.49,
+      "priceBefore": 79.99,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311KuXkVSXL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=TOM+TAILOR+Hybrid-Lightweight+Weste",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T16:49:26+02:00"
+    },
+    {
+      "id": 134986,
+      "name": "Slim Jeans Ulw Mocha Jeans,",
+      "category": "mode",
+      "price": 18.25,
+      "priceBefore": 75.01,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31VAIb1QU6L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Slim+Jeans+Ulw+Mocha+Jeans%2C",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T14:35:21+02:00"
+    },
+    {
+      "id": 134985,
+      "name": "JACK & JONES Herren Jorinwood Bomber Jacket, Chocolate Torte, s",
+      "category": "mode",
+      "price": 20.66,
+      "priceBefore": 99.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31cntv-puyL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JACK+%26+JONES+Herren+Jorinwood+Bomber+Jacket%2C+Chocolate+Torte%2C+s",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T14:35:11+02:00"
+    },
+    {
+      "id": 134982,
+      "name": "Tommy Hilfiger Herren Poloshirt Kurzarm Hidden Placket mit Knopfleiste, Schwarz (Black), S",
+      "category": "mode",
+      "price": 21.64,
+      "priceBefore": 74.52,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Gi8dPtEpL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Poloshirt+Kurzarm+Hidden+Placket+mit+Knopfleiste%2C+Schwarz+%28Black%29%2C+S",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T14:34:46+02:00"
+    },
+    {
+      "id": 134978,
+      "name": "s.Oliver Poloshirt",
+      "category": "mode",
+      "price": 11.97,
+      "priceBefore": 52.44,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31jrqCITsqL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=s.Oliver+Poloshirt",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T14:34:21+02:00"
     }
   ]
 }
