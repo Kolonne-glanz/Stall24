@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T14:12:19.794153+00:00",
+  "updated_at": "2027-01-02T14:14:18.095866+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316125,
+      "name": "MARC JACOBS The Canvas Medium Tote Bag",
+      "category": "mode",
+      "price": 151.9,
+      "priceBefore": 225.0,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31x+00KzmjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/352bb021b9c8da30",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:13:49+02:00"
+    },
+    {
+      "id": 324802,
+      "name": "Lelepet Hundejacke Große Hunde, Wasserdichter Hundemantel Winter Warme Hundejacke, Outdoor Fleece Hundepullover für Kaltes Wetter, Hunde Outfit Winterweste Haus",
+      "category": "sonstiges",
+      "price": 9.99,
+      "priceBefore": 36.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41V5Lipj31L._SL500_.jpg",
+      "url": "https://s.pirat.deals/93f600752d619037",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:13:34+02:00"
+    },
+    {
+      "id": 251926,
+      "name": "adidas Unisex Kinder Adilette Aqua Kids Slipper, Core Black/Ftwr White/Core Black, 38 EU",
+      "category": "mode",
+      "price": 7.98,
+      "priceBefore": 20.0,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9486b9dae88a2058",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:12:49+02:00"
+    },
+    {
+      "id": 324801,
+      "name": "Arcade1Up Ms. PAC MAN Classic SE Arcade-Spielautomat – 1,22 Meter Gehäuse, 13 Klassische Videospiele, 39,62 cm IPS-Display, einfache Montage, perfekt für Gaming",
+      "category": "spielzeug",
+      "price": 299.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Lx4vdQB3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0eda2691b9cc93d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:12:49+02:00"
+    },
     {
       "id": 290072,
       "name": "Einhell Multischleifer TE-OS 1320 | 130 W | 2 mm Schwingkreis| bis 24000 U/min | 150 x 100 mm | Staubfangbox | 3x Schleifpapier",
@@ -1922,20 +1978,6 @@
       "updated": "2027-01-02T13:52:34+02:00"
     },
     {
-      "id": 251926,
-      "name": "adidas Unisex Kinder Adilette Aqua Kids Slipper, Core Black/Ftwr White/Core Black, 38 EU",
-      "category": "mode",
-      "price": 7.98,
-      "priceBefore": 20.0,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9486b9dae88a2058",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:51:14+02:00"
-    },
-    {
       "id": 213625,
       "name": "Linkind 12V MR16 LED GU5.3 Strahler 5W=50W 2700K Warmweiß 36° 460lm 5 Stück | 36° Mittelstrahler, CRI 80, 12V AC/DC, nicht dimmbar, 15.000 Std., Schienenstrahle",
       "category": "haushalt",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/26501f8dce8878bd",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:01:19+02:00"
-    },
-    {
-      "id": 5860,
-      "name": "Samsung Galaxy Tab A11+, AI Tablet, 11 Zoll Display, 90 Hz Bildwiederholrate, 128 GB Speicher, 6 GB RAM, Android, Dolby Atmos Quad-Lautsprecher, Silver, 3 Jahre",
-      "category": "elektronik",
-      "price": 329.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41X79thVveL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f69ccc34e5411d1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:01:09+02:00"
-    },
-    {
-      "id": 287603,
-      "name": "DUOEASE Basic Langarmshirt Damen, Longsleeve, Slim Fit, Rundhals, Weiß | Rippshirt aus 92% Viskose und 8% Elastan. Weich und dehnbar, Solo zu Jeans oder unter e",
-      "category": "mode",
-      "price": 12.98,
-      "priceBefore": 23.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xU7DkLNCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc7aad58914aca5f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:59:29+02:00"
-    },
-    {
-      "id": 153135,
-      "name": "Coswind Kuh Hausschuhe Damen Herren Plüsch Winter Warme Weiche Pantoffeln | Flauschige Slippers, Bequeme&Leichte&Kuschel, Rutschfeste, Geschlossen, Lustige Schu",
-      "category": "mode",
-      "price": 16.93,
-      "priceBefore": 28.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xp0-uwBVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab30c9b5f391e1be",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:59:24+02:00"
     }
   ]
 }
