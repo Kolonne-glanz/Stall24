@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:20:32.728460+00:00",
+  "updated_at": "2027-01-02T15:22:17.980061+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 162080,
+      "name": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 24.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414uXIUeK0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b9c7a547a7815c4e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:21:59+02:00"
+    },
+    {
+      "id": 255842,
+      "name": "Tukio® Air Tracker Tag 4er Pack, Schlüsselfinder für Apple Wo ist?(Nur iOS) | [MFi-Zertifiziert] Mini Koffer Tracker, Austauschbarer Akku, 100 dB Alarm, Air Sma",
+      "category": "elektronik",
+      "price": 21.42,
+      "priceBefore": 39.99,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GWcQTJHyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/70ae5088b8faaa8d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:21:49+02:00"
+    },
+    {
+      "id": 324916,
+      "name": "Konstsmide Micro LED Lichterkette, 600 warm weiße Dioden, 24V Außentrafo, schwarzes Kabel - 3646-110",
+      "category": "haushalt",
+      "price": 83.77,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41CQ06DfKnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e1688479b8aad5e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:20:54+02:00"
+    },
     {
       "id": 33542,
       "name": "Wizard 30-Jahre-Edition",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/6c8fde5663056d9a",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:45:54+02:00"
-    },
-    {
-      "id": 178761,
-      "name": "effect Energy Drink BLACK ACAI - Tray mit 24 Dosen, 24x0,33l | Koffeinhaltiges Erfrischungsgetränk mit B-Vitaminen, vegan, mit fruchtig-exotischem Acai Geschmac",
-      "category": "lebensmittel",
-      "price": 18.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417lKXpGFtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dbad29e7ac371a8f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:45:49+02:00"
-    },
-    {
-      "id": 324005,
-      "name": "Shark SmoothStyle Warmluftbürste mit Glättungskamm, 3 Stufen, Silk | Nasshaar-Modus, Trockenhaar-Modus, für alle Haartypen - HT202EU",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 99.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41l4KzxIM1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/26ffa10834abff4d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:44:24+02:00"
-    },
-    {
-      "id": 324652,
-      "name": "Lustige Fahrrad Socken Herren 43-46 Weihnachtsgeschenke für Radfahrer Männ | Fun Herrensocken Gelb Fahrrad Papa Ehemann Geschenk Weihnachten Geburtstags Männert",
-      "category": "mode",
-      "price": 5.99,
-      "priceBefore": 9.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bFeG0FwGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/af9b1f71e41d3182",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:44:24+02:00"
     }
   ]
 }
