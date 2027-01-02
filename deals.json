@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T05:04:17.926651+00:00",
+  "updated_at": "2027-01-02T05:06:37.813131+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324006,
+      "name": "18-in-1 Barttrimmer Herren, Kabellose Haarschneidemaschine mit Profi-T-Klinge aus Edelstahl, für Bart, Haar, Nase, Ohren & Körper, Kammaufsätze 1–16 mm, Digital",
+      "category": "drogerie",
+      "price": 25.99,
+      "priceBefore": 39.79,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bahQ7GKiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9a2671352255baf1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:06:04+02:00"
+    },
+    {
+      "id": 324005,
+      "name": "Shark SmoothStyle Warmluftbürste mit Glättungskamm, 3 Stufen, Silk | Nasshaar-Modus, Trockenhaar-Modus, für alle Haartypen - HT202EU",
+      "category": "drogerie",
+      "price": 39.99,
+      "priceBefore": 99.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41l4KzxIM1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/26ffa10834abff4d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:04:44+02:00"
+    },
     {
       "id": 324004,
       "name": "Lyinda Munddusche, 320 ml Wassertank, kabellos, 4 Modi, USB-C, IPX7 | Großer 320-ml-Wassertank, USB-C-Schnellladung und 5 Multifunktionsdüsen für flexible Mundp",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ab39bb78106a5ff4",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:50:19+02:00"
-    },
-    {
-      "id": 323753,
-      "name": "Tamiya 35065 - 1:35 WWII Deutsche SdKfz.171 Panther A (2), Panzer, Camo, Erdton",
-      "category": "spielzeug",
-      "price": 15.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41APSd9oiSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d82df18b982ce1a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:49:44+02:00"
-    },
-    {
-      "id": 323752,
-      "name": "CELESTA Spannbettlaken 180x200cm 100% Baumwolle, Oeko-TEX Zertifiziert | Matratzenhöhe bis 25 cm, Bettlaken mit Rundumgummizug, atmungsaktiv & weich, 100% Baumw",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41KUkVyIVqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/410f4b8be7ad4c50",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:49:39+02:00"
     }
   ]
 }
