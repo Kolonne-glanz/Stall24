@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:26:18.931656+00:00",
+  "updated_at": "2027-01-02T14:28:17.389220+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 227511,
+      "name": "COSORI 2L Airfryer, Mini-Heißluftfritteuse, Energiesparend, Geräuscharm | PFAS-freie Keramikbeschichtug, Mini-Airfryer für 2 Person, ideal für Camping, Reisen u",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 109.9,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HO6QyOktL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd8b4601369c4031",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:26:29+02:00"
+    },
+    {
+      "id": 323899,
+      "name": "BOSS Herren Paddy Curved Polohemd, Dunkelblau, XL EU",
+      "category": "mode",
+      "price": 59.95,
+      "priceBefore": 99.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21bxMlnd3eL._SL500_.jpg",
+      "url": "https://s.pirat.deals/407a8979678fe370",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:26:24+02:00"
+    },
+    {
+      "id": 273646,
+      "name": "Schiesser Herren Schlafanzug kurz Rundhals - Nightwear Set",
+      "category": "mode",
+      "price": 33.81,
+      "priceBefore": 49.95,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gaa0NTv6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/70e295d8e4085041",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:26:24+02:00"
+    },
     {
       "id": 323901,
       "name": "KitchenAid Bakeware Muffinform 12 Mulden, Keramik-Antihaft | 0,8 mm aluminierter Stahl, Keramik-Antihaft, Ofen 230 °C, spülmaschinengeeignet",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/85c0cdc8444637f9",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:11:09+02:00"
-    },
-    {
-      "id": 263215,
-      "name": "OIOYCLG 12000 Bunte Morandi Perlen für Armbänder, Selber Machen Perlen Set für Kinder & Erwachsene,Anhänger & Schmuckzubehör | Letterperlen, Muscheln, Gold-Elem",
-      "category": "haushalt",
-      "price": 6.74,
-      "priceBefore": 12.79,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Esi5ltPJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e4f9864169ce87f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:10:34+02:00"
-    },
-    {
-      "id": 8858,
-      "name": "UGREEN CAT 8 LAN Kabel 40Gbps Netzwerkkabel Ethernet Kabel(2M) | geschirmtes Internet Kabel 2M für Gaming, Flach Nylon Patchkabel mit vergoldetem RJ45 Stecker f",
-      "category": "elektronik",
-      "price": 5.59,
-      "priceBefore": 8.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417iKO-O79L._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d06682d5c4eb9ac",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:10:34+02:00"
-    },
-    {
-      "id": 297930,
-      "name": "Lichterkette Weihnachtsbaum mit Ring, 2M 280 LED Christbaumbeleuchtung, Weihnachtsbeleuchtung mit 8 Stränge,8 Modi,IP45, Weihnachtsbaum Lichterketten mit Timer,",
-      "category": "haushalt",
-      "price": 5.31,
-      "priceBefore": 15.99,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Jw-wq5mEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/02b1c6567cfddc02",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:09:49+02:00"
     }
   ]
 }
