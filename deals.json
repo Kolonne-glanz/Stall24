@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T14:56:23.446387+00:00",
+  "updated_at": "2027-01-02T14:58:18.386637+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 166826,
+      "name": "Swarovski Una Angelic Armband, Rund, Weiss, Rhodiniert",
+      "category": "mode",
+      "price": 115.35,
+      "priceBefore": 179.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Z8O4+A0bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9ab9efec2c1d2d9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:57:59+02:00"
+    },
+    {
+      "id": 199357,
+      "name": "STABILO - Premium-Filzstift - Pen 68 | 30er Rollerset",
+      "category": "haushalt",
+      "price": 23.31,
+      "priceBefore": 34.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61iLOFrUMVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d241e04b53065727",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:57:49+02:00"
+    },
     {
       "id": 210238,
       "name": "Braun Rasierer Herren Elektrisch Series 9 PRO+, 9690cce, Schwarz | Elektrorasierer, 5+1 Scherkopfelemente, Trimmer mit 60 Min. Akku, Wasserdicht, Made in German",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/80b4c69e20ca69b1",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:27:29+02:00"
-    },
-    {
-      "id": 324619,
-      "name": "PUMA Unisex Kinder Teamliga Jersey Jr Shirt, Electric Blue Lemonade-puma White, 164 EU",
-      "category": "sonstiges",
-      "price": 10.36,
-      "priceBefore": 17.95,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31+KgVgKHPS._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e373f423cc2cd05",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:25:39+02:00"
-    },
-    {
-      "id": 324618,
-      "name": "Marvel Spider-Man: Brand New Day Schmetter-Action Hulk, Action-Figur (29,9 cm), Superhelden-Spielzeug für Kinder, ab 4 Jahren",
-      "category": "spielzeug",
-      "price": 23.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nSwbYhO8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3c3b0ce3e1d18cb4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:25:34+02:00"
     }
   ]
 }
