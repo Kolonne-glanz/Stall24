@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:24:33.858871+00:00",
+  "updated_at": "2027-01-02T13:26:18.409532+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324706,
+      "name": "Rieker Herren B6740 Mode-Stiefel, schwarz, 43 EU",
+      "category": "mode",
+      "price": 43.2,
+      "priceBefore": 89.95,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31r4YPdGzVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9bc5b6b6da376620",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:25:39+02:00"
+    },
+    {
+      "id": 323943,
+      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 54.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48a2e233fc23efdb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:25:39+02:00"
+    },
+    {
+      "id": 324705,
+      "name": "Ugly Stik Ugly Tuff Spincast Rolle Größe 10 3 Edelstahl Kugellager System Teflon Twin Cam Drag Max 4,6 kg Schwarz",
+      "category": "sonstiges",
+      "price": 12.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VjWBQgDmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e9d555c2267d581",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:24:39+02:00"
+    },
     {
       "id": 105597,
       "name": "WOLTU Bücherregal mit 4 Fächern, Würfelregal Selbsttragend, Weiß | Nordisches Holzlager, Selbsttragend mit Kippschutz für Schlafzimmer Wohnzimmer Arbeitszimmer ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/9b76f41b3e2994b1",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:59:59+02:00"
-    },
-    {
-      "id": 233148,
-      "name": "DURACELL Plus AAA Alkaline-Batterien (24 Stück) 1.5V, LR03 | Bis zu 100% längere Lebensdauer mit Power Boost Actives - Gaming-Controller, Digitalkameras – 0% Pl",
-      "category": "elektronik",
-      "price": 16.79,
-      "priceBefore": 25.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51mBk9TWhpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e35d97e8c49dd3be",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:59:19+02:00"
-    },
-    {
-      "id": 324454,
-      "name": "Waterdrop 10UA Untertisch-Wasserfiltersystem, 11.000 Gallonen Kapazität | Reduziert PFOA/PFOS, Blei, Chlor, Schlechten Geschmack und Geruch, NSF/ANSI 42 Zertifi",
-      "category": "haushalt",
-      "price": 55.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410aGFR5TgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/36aeaaca1fd45b31",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:57:04+02:00"
-    },
-    {
-      "id": 322991,
-      "name": "Kosmos EXIT - Das Spiel: Die DREI ??? und das Haus der Rätsel | Level: Einsteiger, EXIT Game für 1 bis 4 Spieler ab 10 Jahre, Escape Room Spiel für zu Hause mit",
-      "category": "spielzeug",
-      "price": 9.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nFtmTBqQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/42c082b6757d2727",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:56:19+02:00"
     }
   ]
 }
