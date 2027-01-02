@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T13:06:20.163114+00:00",
+  "updated_at": "2027-01-02T13:08:18.375529+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 245149,
+      "name": "Bulk Sportdrink Pulver, Waldbeere, 500 g | Sportpulver, hoher Kohlenhydratgehalt, isotonisch, Elektrolyte, BCAAs, Isotonisches Sportgetränk",
+      "category": "drogerie",
+      "price": 3.49,
+      "priceBefore": 4.37,
+      "discount": 20,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31xvCLMXhoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea7f361c018f0eaa",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:07:04+02:00"
+    },
+    {
+      "id": 74946,
+      "name": "adidas Unisex Baseball Lightweights Metal Hat, Black, M-L",
+      "category": "sonstiges",
+      "price": 10.8,
+      "priceBefore": 18.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3132qBHpSUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c6dbe6321fc001c0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:06:54+02:00"
+    },
     {
       "id": 7404,
       "name": "Govee Bluetooth Thermometer Hygrometer Innen, Digitale Thermometer 1 Stück | Präzise Temperatur Luftfeuchtigkeitsmesser mit App, Taupunkt/VPD, Benachrichtigungs",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/34407e31f35a2fe1",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:46:39+02:00"
-    },
-    {
-      "id": 308240,
-      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 244.63,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f4380d7ad9384fc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:46:34+02:00"
-    },
-    {
-      "id": 35760,
-      "name": "by Amazon Cola, 24 x 330ml",
-      "category": "lebensmittel",
-      "price": 7.83,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41K3Twh2FLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ea271f78c6c87ce",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:46:34+02:00"
     }
   ]
 }
