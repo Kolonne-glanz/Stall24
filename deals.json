@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T03:01:00.835587+00:00",
+  "updated_at": "2027-01-02T03:04:38.378608+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 193197,
+      "name": "oscaurt Kosmetiktasche Damen Cord Kulturbeutel Groß Kosmetikbeutel mit Fächern Makeup Tasche Kosmetik Cosmetic Bag Waschtasche für Travel",
+      "category": "mode",
+      "price": 5.3,
+      "priceBefore": 10.99,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41F5r+ec6GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f77d99033273da86",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T04:03:19+02:00"
+    },
+    {
+      "id": 323985,
+      "name": "COMFIER Ultra-Slim Shiatsu Rückenmassagegerät mit Wärme | 4D Massagekissen mit 20 beweglichen Massageköpfen für den ganzen Rücken, für Büro, Homeoffice, Zuhause",
+      "category": "drogerie",
+      "price": 79.98,
+      "priceBefore": 89.99,
+      "discount": 11,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410DdKBcZ9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/468442ebefcb99ce",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T04:01:04+02:00"
+    },
     {
       "id": 297930,
       "name": "Lichterkette Weihnachtsbaum mit Ring, 2M 280 LED Christbaumbeleuchtung, Weihnachtsbeleuchtung mit 8 Stränge,8 Modi,IP45, Weihnachtsbaum Lichterketten mit Timer,",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/d97bc520f348fe84",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:36:14+02:00"
-    },
-    {
-      "id": 322155,
-      "name": "Tommy Jeans Herren Poloshirt Tipped Regular Fit, Grau (Ice Grey Heather), M",
-      "category": "mode",
-      "price": 20.07,
-      "priceBefore": 74.9,
-      "discount": 73,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tJbF0UpzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/240c45665303ae78",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:35:29+02:00"
-    },
-    {
-      "id": 316078,
-      "name": "Jeasona Kuschelsocken Damen 35-38 Warme Wollsocken Geschenke für Frauen | 5 Paar Dicke Thermosocken Flauschige Haussocken Wintersocken Geschenkbox für Mama Freu",
-      "category": "mode",
-      "price": 6.99,
-      "priceBefore": 14.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51e2qSxrSgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8484046e266a20e4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:33:59+02:00"
     }
   ]
 }
