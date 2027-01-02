@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:38:19.217988+00:00",
+  "updated_at": "2027-01-02T17:40:35.558664+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 102407,
+      "name": "RENPHO Personenwaage Digital Testsieger 2026, Personenwaage bis 250 kg | körperwaage mit extra großer Plattform 33 x 30 cm,große LED-Anzeige, höchste Genauigkei",
+      "category": "drogerie",
+      "price": 22.27,
+      "priceBefore": 34.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41YE3uoDZ1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e8c83ff7cc53db2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:39:54+02:00"
+    },
+    {
+      "id": 272030,
+      "name": "CELESTA Spannbettlaken 180x200cm 100% Baumwolle, Oeko-TEX Zertifiziert | Matratzenhöhe bis 25 cm, Bettlaken mit Rundumgummizug, atmungsaktiv & weich, 100% Baumw",
+      "category": "haushalt",
+      "price": 9.49,
+      "priceBefore": 13.49,
+      "discount": 30,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41rbcdQtX4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/047d26e194c3bac7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:39:14+02:00"
+    },
     {
       "id": 320196,
       "name": "Überwachungskamera Innen 4K WLAN, Mini Kamera für Zuhause und Büro mit 160° Weitwinkel und Nachtsicht, App-Benachrichtigungen bei Bewegung, Datenspeicherung auf",
@@ -224,20 +252,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/41AyYYgLNgL._SL500_.jpg",
       "url": "https://s.pirat.deals/feb507ab814434ce",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T18:26:24+02:00"
-    },
-    {
-      "id": 323752,
-      "name": "CELESTA Spannbettlaken 180x200cm 100% Baumwolle, Oeko-TEX Zertifiziert | Matratzenhöhe bis 25 cm, Bettlaken mit Rundumgummizug, atmungsaktiv & weich, 100% Baumw",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41KUkVyIVqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/410f4b8be7ad4c50",
       "source": "piratedeals.de",
       "updated": "2027-01-02T18:26:24+02:00"
     },
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/972700f618ccaaeb",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:51:49+02:00"
-    },
-    {
-      "id": 324872,
-      "name": "Timezone Cargohose Herren mit Gürtel BenitoTZ Loose Fit Cargo Hose Taschen Baumwolle, Farbe:Khaki (4137), Größe:30W / 36L",
-      "category": "mode",
-      "price": 79.98,
-      "priceBefore": 99.95,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XOXt5xs4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b237ea01b0a95373",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:51:14+02:00"
     }
   ]
 }
