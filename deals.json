@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T15:40:35.188743+00:00",
+  "updated_at": "2027-01-02T15:42:17.781807+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324955,
+      "name": "TOCOL für iPhone 15 Pro Hülle, Kompatibel mit MagSafe, Dunkellila | Vollständiger Kameraschutz Handyhülle, Eingebauter Magnetring Case, Militärschutz Stoßfest K",
+      "category": "elektronik",
+      "price": 13.59,
+      "priceBefore": 15.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dFx68VJQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/feb746feb19bd43a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:41:19+02:00"
+    },
+    {
+      "id": 322824,
+      "name": "Qhot Mikrofon Handy Kabellos für iPhone & Android, 2er Set Lavalier Mikrofon Ansteckmikrofon USB-C & Lightning, DSP Rauschunterdrückung, 10 Std Akku, Plug & Pla",
+      "category": "medien",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pg+dZo+NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfd0d155a97d8535",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:40:34+02:00"
+    },
     {
       "id": 222521,
       "name": "Cecotec Heißluftfritteuse und Ofen 18L Cecofry FoodCourt 18000 4Pizza+, 9L | 2700W, Pizzaofen 12\" Inklusive Stone, Heißluftfritteuse, Trennwand, Farbbildschirm,",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/31eee798b8cd1844",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:11:29+02:00"
-    },
-    {
-      "id": 324693,
-      "name": "HOBIBEAR Kinder Breite Barfußschuhe für Jungen Mädchen Outdoor Trail Running Minimalist Walking Schuhe(EU 23,Grün)",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 39.99,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51AREv14LYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d921bab31d979f4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:11:24+02:00"
-    },
-    {
-      "id": 299283,
-      "name": "AEG AEG Dampfbügelstation ST8-2-8OG 8000 ST8-2-8OG Grün",
-      "category": "haushalt",
-      "price": 149.95,
-      "priceBefore": 329.99,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DawLuDEnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/502e3ffc9fb3d8a5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:11:24+02:00"
     }
   ]
 }
