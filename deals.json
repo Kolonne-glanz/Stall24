@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T06:40:32.618766+00:00",
+  "updated_at": "2027-01-02T06:42:20.762540+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324046,
+      "name": "SmartAI V5 Akku Staubsauger Selbststehend, 55 kPa, 600 W, 80 Min | Kabelloser Staubsauger Mit Auto-Modus, HEPA-Filter Und Anti-Tangle-System Für Teppiche, Hartb",
+      "category": "haushalt",
+      "price": 113.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Jp-kz6+WL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40996dcef6f8b35e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:42:14+02:00"
+    },
+    {
+      "id": 324045,
+      "name": "Der Rose 4 Stück Kunstpflanze Hängend für Zimmer Deko Wohnzimmer Wanddeko | Künstliche Pflanzen mit dichter Blattstruktur Natürlichem Hängeeffekt Pflegefrei ohn",
+      "category": "haushalt",
+      "price": 16.98,
+      "priceBefore": 19.98,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51P2x8ebw9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0cd5cbcd8e8bd6a9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:40:54+02:00"
+    },
     {
       "id": 193787,
       "name": "Fossil Halskette Für Männer, Braun, Silber Echtleder Halskette, JF84068040",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/9c961f087bf59b89",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:31:54+02:00"
-    },
-    {
-      "id": 323793,
-      "name": "JURGA Tiefgrund LF Grundierung 5L (25-50m²) | Für Wand & Boden, Tiefengrund für Rigips Gipskarton Beton Estrich Putz SB-Platten",
-      "category": "werkzeug",
-      "price": 18.1,
-      "priceBefore": 18.8,
-      "discount": 4,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51XW3y8oOoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ab809876a659f0c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:31:04+02:00"
-    },
-    {
-      "id": 221229,
-      "name": "JOOP! HOMME Eau de Parfum für Herren, holzig-orientalischer Duft mit Tonkabohne und Sandelholz für charismatische Männer, 75ml",
-      "category": "drogerie",
-      "price": 21.5,
-      "priceBefore": 64.0,
-      "discount": 66,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31eDHcUurfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/52f64145ba72ff85",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:30:54+02:00"
     }
   ]
 }
