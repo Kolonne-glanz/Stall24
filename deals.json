@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T09:38:19.049869+00:00",
+  "updated_at": "2027-01-02T09:40:33.797767+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323662,
+      "name": "CalorCore Beheizbare Weste, Heizweste für Herren Damen mit 15 Heizzonen 3 Einstellbar Temperatur Elektrische Beheizte Weste, Heizjacke Wärmeweste, Beheizbare Ja",
+      "category": "mode",
+      "price": 39.99,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51mUSJgINgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ce5027f43ae4bbbf",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:40:34+02:00"
+    },
+    {
+      "id": 324268,
+      "name": "NESTLÉ NESQUIK KNUSPER-FRÜHSTÜCK, Schoko Cerealien mit Vollkorn, +20% GRATIS, 1er Pack (1x450g)",
+      "category": "lebensmittel",
+      "price": 2.89,
+      "priceBefore": 3.79,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ZhJlssCWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4206d1b26de9e359",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:39:49+02:00"
+    },
+    {
+      "id": 209705,
+      "name": "FLOWood 6 Stück Solar Bodenleuchten Aussen,Warmweiß,IP65 Wasserdicht | Solarlampen für Außen mit 8 LEDs, 8–10h Laufzeit,Edelstahl/ABS/PP, für Garten, Rasen, Auf",
+      "category": "haushalt",
+      "price": 15.98,
+      "priceBefore": 23.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51f2iij+GFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/911cfc273615a3f0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:38:29+02:00"
+    },
     {
       "id": 208929,
       "name": "Levi's Herren 2-Pack Crewneck Graphic Tee T-Shirt, Sportswear White/Mineral Black, S",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/f503a07dd5d99a9e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T05:31:24+02:00"
-    },
-    {
-      "id": 323994,
-      "name": "MIULEE Weihnachten Kissenbezug Weihnachtstag 2er Set Kurz Wolle und Samt Kissenbezüge Deko Luxuriöses Winter Zierkissenbezug für Sofa Schlafzimmer Wohnzimmer, W",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 18.99,
-      "discount": 74,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51cyvtl5WQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a45b03c8d69d9feb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T05:24:04+02:00"
-    },
-    {
-      "id": 323993,
-      "name": "Rieker Z3950-00",
-      "category": "mode",
-      "price": 68.93,
-      "priceBefore": 109.95,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zVvLPpZ6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ecf9be98778d237a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T05:21:24+02:00"
-    },
-    {
-      "id": 43646,
-      "name": "NGK Zündkerze B8ES, 2411 | Yellow Box | 1 Stück",
-      "category": "auto",
-      "price": 2.09,
-      "priceBefore": 2.27,
-      "discount": 8,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415brhYn2CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1bd413fda00e095d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T05:11:29+02:00"
     }
   ]
 }
