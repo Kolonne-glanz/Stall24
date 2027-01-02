@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:20:34.805136+00:00",
+  "updated_at": "2027-01-02T02:22:18.995075+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 181,
+  "count": 188,
   "deals": [
     {
       "id": 138618,
@@ -2536,6 +2536,104 @@
       "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Pufferjacke+Shine+Cropped%2C+Schwarz+%28Black%29%2C+2XS",
       "source": "piratedeals.de",
       "updated": "2026-09-14T12:09:31+02:00"
+    },
+    {
+      "id": 134746,
+      "name": "Calvin Klein Damen Bodycon Kleid Logo Elastic Strappy Slim Fit, Schwarz (Ck Black), XXS",
+      "category": "mode",
+      "price": 22.96,
+      "priceBefore": 102.33,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31eQr2QxFpL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Bodycon+Kleid+Logo+Elastic+Strappy+Slim+Fit%2C+Schwarz+%28Ck+Black%29%2C+XXS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:53:46+02:00"
+    },
+    {
+      "id": 133683,
+      "name": "Calvin Klein Jeans Herren LS NYLON ZIP OFF HOOD DOWN PUFFE LV04RD531G Weste, Blau (Ink), XL, Blau (Tinten), XL",
+      "category": "mode",
+      "price": 44.94,
+      "priceBefore": 189.9,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Q2uTv7vaL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Jeans+Herren+LS+NYLON+ZIP+OFF+HOOD+DOWN+PUFFE+LV04RD531G+Weste%2C+Blau+%28Ink%29%2C+XL%2C+Blau+%28T",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:52:46+02:00"
+    },
+    {
+      "id": 134730,
+      "name": "Calvin Klein Damen Bikini Oberteil Bralette mit Cut-Out, Blau (Storm Blue), 1XL",
+      "category": "mode",
+      "price": 19.32,
+      "priceBefore": 75.0,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ar9RxpxuL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Bikini+Oberteil+Bralette+mit+Cut-Out%2C+Blau+%28Storm+Blue%29%2C+1XL",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:45:11+02:00"
+    },
+    {
+      "id": 125047,
+      "name": "Calvin Klein Damen Tank Top Monologo Strappy Slim Fit, Türkis (Cloud Blue), 3XL",
+      "category": "mode",
+      "price": 9.59,
+      "priceBefore": 45.8,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31w-vIVKwqL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Tank+Top+Monologo+Strappy+Slim+Fit%2C+T%C3%BCrkis+%28Cloud+Blue%29%2C+3XL",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:44:36+02:00"
+    },
+    {
+      "id": 134721,
+      "name": "Calvin Klein Damen T-Shirt Kurzarm Logo Neckline Slim Fit, Weiß (Brilliant White), XXS",
+      "category": "mode",
+      "price": 7.32,
+      "priceBefore": 30.11,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gsjz5xBpL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+T-Shirt+Kurzarm+Logo+Neckline+Slim+Fit%2C+Wei%C3%9F+%28Brilliant+White%29%2C+XXS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:40:46+02:00"
+    },
+    {
+      "id": 134703,
+      "name": "Calvin Klein Damen Demi-Cups BH Lift Stretch, Grau (Blue Performance), 80F",
+      "category": "mode",
+      "price": 9.52,
+      "priceBefore": 37.51,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eCqrbLyWL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Demi-Cups+BH+Lift+Stretch%2C+Grau+%28Blue+Performance%29%2C+80F",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:36:46+02:00"
+    },
+    {
+      "id": 134701,
+      "name": "The North Face Damen Altamesa 300 Traillaufschuhe, White Ash/Calacatta, 37",
+      "category": "mode",
+      "price": 68.4,
+      "priceBefore": 230.12,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Vl6pLWX1L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=The+North+Face+Damen+Altamesa+300+Traillaufschuhe%2C+White+Ash%2FCalacatta%2C+37",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:35:11+02:00"
     }
   ]
 }
