@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T09:58:17.807800+00:00",
+  "updated_at": "2027-01-02T10:00:58.033249+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 226441,
+      "name": "Anker MagGo 15W Magsafe Ladegerät kompatibel, 2-in-1 Induktive Ladestation | Qi2 Wireless Charger für iPhone 18/17/16/15/14/13/12, AirPods Pro, Mit 1,5m USB C K",
+      "category": "elektronik",
+      "price": 34.98,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41J20ob05VL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a8c5f5b09ad49b3a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:58:34+02:00"
+    },
     {
       "id": 292971,
       "name": "ARUQO Lichtwecker mit Sonnenaufgang-Simulation, Tageslichtwecker mit 7 Wecktönen, White Noise, 30 sanfte Klänge für Schlafzimmer Dimmbarer Wecker mit Licht Gesc",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/0fa50be0c1f4cc4d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T07:18:09+02:00"
-    },
-    {
-      "id": 324031,
-      "name": "AOUIA für Samsung Galaxy S25 Ultra Hülle mit 2 Stück Panzerglas, Kameraschutz, Ringständer 360°, Militärstandard Stoßfest Handyhülle für Samsung S25 Ultra, Schw",
-      "category": "elektronik",
-      "price": 8.66,
-      "priceBefore": 12.39,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41mv2ywXdXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5e49a2a11b07229e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:15:49+02:00"
     }
   ]
 }
