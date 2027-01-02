@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T13:54:37.881104+00:00",
+  "updated_at": "2027-01-02T13:56:18.384464+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324746,
+      "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers Black/LT Ivory 24_EU",
+      "category": "mode",
+      "price": 14.48,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412GOvZSxDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d945ccebc504434",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:56:04+02:00"
+    },
+    {
+      "id": 324745,
+      "name": "Geox JUNIOR J Loftus Girl B Aqua/White 25_EU",
+      "category": "mode",
+      "price": 15.37,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21wTTTMSKJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/26ab6f19faa252a6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:55:54+02:00"
+    },
+    {
+      "id": 324744,
+      "name": "Geox JUNIOR J MIKIROSHI Girl Sneakers White/Navy 31_EU",
+      "category": "mode",
+      "price": 17.73,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31VO6WxCpiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c0012d43f27128e8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:55:39+02:00"
+    },
+    {
+      "id": 218482,
+      "name": "Oral-B Pro Kids 3+ König der Löwen Elektrische Zahnbürste Kinder, Weiß/Rot | Inkl. 1 Aufsteckbürste, Kinderzahnbürste Elektrisch ab 3 Jahren, 2 Putzmodi für Zah",
+      "category": "drogerie",
+      "price": 14.67,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dGt5REpEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/476a26cc79785c29",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:54:59+02:00"
+    },
     {
       "id": 283568,
       "name": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu Weihnachten & Geburtstag für Ki",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f51752c079aa0637",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:28:39+02:00"
-    },
-    {
-      "id": 254555,
-      "name": "TOM TAILOR Jungen Kinder Tom Skinny Fit Jeans",
-      "category": "mode",
-      "price": 20.18,
-      "priceBefore": 35.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Dxlv2r7+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7dc4077dab652012",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:27:14+02:00"
-    },
-    {
-      "id": 309400,
-      "name": "SanDisk microSD Express Speicherkarte 256 GB Funktioniert mit Nintendo Switch™ 2 (5,3K, 4K UHD & RAW-Bildaufnahmen, Lesen bis zu 880 MB/s & Schreiben bis zu 650",
-      "category": "elektronik",
-      "price": 50.99,
-      "priceBefore": 90.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41VfIuV4GyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5189ad1d9db1934d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:24:49+02:00"
-    },
-    {
-      "id": 324493,
-      "name": "LeSB 5pcs 24k Gold Bio-collagen Face Facial Mask + 5pairs Gold Powder Eye Mask + 5pcs Gold Lip Mask (5sets/package)",
-      "category": "drogerie",
-      "price": 4.99,
-      "priceBefore": 9.99,
-      "discount": 50,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Lt6jzso7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8a44cb9c32a30d79",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:24:34+02:00"
-    },
-    {
-      "id": 265625,
-      "name": "Anybear Stabmixer 1100W, Kupfermotor & Edelstahlgehäuse | Vollkupfermotor, Edelstahlgehäuse, Anti-Kratz-Klinge, 15 Stufen & Turbo. Ideal Für Smoothies, Suppen &",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 99.0,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GZu7cf84L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c03873276e114f68",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:23:29+02:00"
     }
   ]
 }
