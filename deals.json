@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T10:52:20.505622+00:00",
+  "updated_at": "2027-01-02T10:54:18.201459+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324450,
+      "name": "Steingut Geschirrset 6-tlg. Teller Groß 6 Personen Manhattan spülmaschinen-, mikrowellen- & ofenfest, Cooles Urbanes Steingut Speiseteller Set, Stylisches Esste",
+      "category": "haushalt",
+      "price": 29.95,
+      "priceBefore": 49.95,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41X3bjxUIXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b036e209378b2636",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:54:14+02:00"
+    },
+    {
+      "id": 231287,
+      "name": "Lindt Schokolade | Feinherb Pralinés, 200g Schachtel, Pralinen Geschenk | 19 Pralinen in 6 Sorten, Dunkle Schokolade, Orange, Haselnuss, Himbeer-Caramel, Confis",
+      "category": "lebensmittel",
+      "price": 9.28,
+      "priceBefore": 13.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pvTO3SE6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fe9bc9f04cb3d0f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:54:09+02:00"
+    },
+    {
+      "id": 324448,
+      "name": "TOSY Picture Cube Dog Stories: 6-in-1 magnetisches Bilderpuzzle, 80 Blöcke, 480 Puzzleflächen, 1,6 cm, B123, Nahtlose UV-Kunst, Display-Rahmen, Sammelstück, STE",
+      "category": "spielzeug",
+      "price": 10.68,
+      "priceBefore": 29.99,
+      "discount": 64,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518PnRKkDJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a80e12da049ee149",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:53:19+02:00"
+    },
+    {
+      "id": 24007,
+      "name": "Ninja CRISPi PRO XL Glas-Heißluftfritteuse, 5 Funktionen, Moosgrün | Voreingestellte Zubereitungsfunktionen, CleanCrisp-Glasbehälter (5,7 l & 2,3 l), Aufbewahru",
+      "category": "haushalt",
+      "price": 183.77,
+      "priceBefore": 249.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XlQFllY6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/155eee919aec9fa4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:52:39+02:00"
+    },
     {
       "id": 324446,
       "name": "WATSABRO Winterhandschuhe für Herren & Damen, Fahrradhandschuhe Winter-L | Mit Plüsch-Futter, Touchscreen-fähig, Wasserabweisend & Winddicht, Rutschfest für Rad",
@@ -3308,20 +3364,6 @@
       "updated": "2027-01-02T09:54:34+02:00"
     },
     {
-      "id": 24007,
-      "name": "Ninja CRISPi PRO XL Glas-Heißluftfritteuse, 5 Funktionen, Moosgrün | Voreingestellte Zubereitungsfunktionen, CleanCrisp-Glasbehälter (5,7 l & 2,3 l), Aufbewahru",
-      "category": "haushalt",
-      "price": 183.77,
-      "priceBefore": 249.99,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XlQFllY6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/155eee919aec9fa4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:53:24+02:00"
-    },
-    {
       "id": 9352,
       "name": "LEBENSKOMPASS 5 Minuten Achtsamkeitstagebuch Tagebuch für Erwachsene | 5 Minuten Achtsamkeit in Buchform, ein Geschenk für bewusste Alltagsmomente",
       "category": "haushalt",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/7a7fcc26062b044c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:42:59+02:00"
-    },
-    {
-      "id": 324196,
-      "name": "Falechay 3er Pack Unterhemd Herren Tanktop Ärmellos Schwarz-Marine-Olive5XL | 100% Gekämmte Baumwolle,Muskelshirts,Slim Fit,Fitness,Feinripp,Tank Top Männer,Spo",
-      "category": "mode",
-      "price": 16.98,
-      "priceBefore": 39.99,
-      "discount": 58,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sB2faPlUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/546ef5ab31c1741d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:41:24+02:00"
-    },
-    {
-      "id": 215007,
-      "name": "STABILO - Premium-Filzstift - Pen 68 | 10er Pack, hellgrün",
-      "category": "werkzeug",
-      "price": 2.9,
-      "priceBefore": 11.84,
-      "discount": 76,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511bQ6bodAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c86ac3a6c3e9507c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:39:19+02:00"
-    },
-    {
-      "id": 324193,
-      "name": "Ulla Popken Damen BH zartes Lavendel 100G | Große Größen, Plus Size, Bügel-BH, Blütenspitze",
-      "category": "mode",
-      "price": 17.72,
-      "priceBefore": 35.99,
-      "discount": 51,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31quTw+g4aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0d84295d0d9dd0e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:39:14+02:00"
     }
   ]
 }
