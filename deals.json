@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T16:26:19.125796+00:00",
+  "updated_at": "2027-01-02T16:28:39.516572+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 111378,
+      "name": "Clementoni Harry Potter Terrarium - Set mit Zubehör | für ein Miniatur Ökosystem - Spielzeug zum Aufziehen von Pflanzen - Baukasten für Potterheads ab 7 Jahren,",
+      "category": "spielzeug",
+      "price": 12.99,
+      "priceBefore": 22.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51wz29vYXbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1fd29e655af08bd2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:27:59+02:00"
+    },
+    {
+      "id": 181164,
+      "name": "Dekora - Essbare Blumen für Torte aus Zucker - Box mit 7 weißen und 7 rosa Gänseblümchen - Zuckerblumen Tortendeko Geburtstag Essbar",
+      "category": "lebensmittel",
+      "price": 5.28,
+      "priceBefore": 15.0,
+      "discount": 65,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41MErTCloZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b2539161ecb990b0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:27:29+02:00"
+    },
+    {
+      "id": 129183,
+      "name": "Turtle Beach Vulcan II TKL mechanische RGB-Gaming-Tastatur DE layout | Schwarz, mechanische Titan Switch PC-Gaming-Tastatur mit AIMO RGB-Beleuchtung und eloxier",
+      "category": "medien",
+      "price": 50.41,
+      "priceBefore": 99.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ro7UBsi0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/32dfd5328db5e000",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:27:19+02:00"
+    },
+    {
+      "id": 325011,
+      "name": "Weihnachtsbeleuchtung Fenster,Weihnachts-Fensterlichter,Weihnachten Deko | LED Weihnachtsbeleuchtung,Weihnachtsdeko Fenster Beleuchtet,Warmweißes Fensterlicht,f",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 16.99,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51XQrvTJwFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/79b65c1d0a5b5340",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:26:19+02:00"
+    },
     {
       "id": 308217,
       "name": "WMF Gourmet Vierkantreibe, 8 x 24 cm, Reibe Edelstahl, 4 Reibeflächen, ideal als Kartoffelreibe, Gemüsehobel, Cromargan, spülmaschinengeeignet",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f85bbc1678a8b59f",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:01:19+02:00"
-    },
-    {
-      "id": 309059,
-      "name": "Air Tracker Tag Android Smart Tag, Schlüsselfinder KeyFinder kompatibel mit Google Mein Gerät Finden APP (Android NUR), Bluetooth Key Finder für Gepäck/Taschen/",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 29.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41gBQKQA6mL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11ec71c4bfb011a8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:00:49+02:00"
-    },
-    {
-      "id": 324761,
-      "name": "Geox JUNIOR Girl J ECLYPER Girl A Sneakers White/Lilac 31_EU",
-      "category": "mode",
-      "price": 20.03,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CXSxkVg+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/948b71047be9166c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:00:39+02:00"
-    },
-    {
-      "id": 309363,
-      "name": "MAGCOMSEN Sweatshirt Herren Thermo Pullover Winter Fleecepullover Rundhals | Langarm Sweatshirt, dünnes Fleecefutter, Warmer Arbeitspullover für Freizeit, Allta",
-      "category": "mode",
-      "price": 14.98,
-      "priceBefore": 40.99,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31LGn9ooOBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37d80d4cbbad40f2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:00:09+02:00"
-    },
-    {
-      "id": 324759,
-      "name": "Xilence XPF120.R 120mm leiser Gehäuselüfter, 3PIN/4PIN male, 120x120x25mm | einfacher Einbau, 300mm Kabellänge, Hydro Bearing, guter Luftdurchsatz und kühlender",
-      "category": "elektronik",
-      "price": 2.63,
-      "priceBefore": 6.42,
-      "discount": 59,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Qy9zTcLdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e555ef3d3ed0a780",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:00:09+02:00"
     }
   ]
 }
