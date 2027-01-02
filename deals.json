@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T05:40:47.183920+00:00",
+  "updated_at": "2027-01-02T05:44:18.149479+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324016,
+      "name": "Estrellique Silber Anxiety Fidget Rings, 925 Sterling Silber Angst Ring, 7 Kugeln Spinner Ring für Anxiety Damen Man Mädchen, Kreuz Anti-Angst-Ring, Offen Einst",
+      "category": "mode",
+      "price": 3.15,
+      "priceBefore": 4.89,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iCSeas5HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/96e37681a1448c46",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:42:49+02:00"
+    },
+    {
+      "id": 324015,
+      "name": "Rieker X6361 Damen - Stiefel & Stiefeletten blau, 40 EU",
+      "category": "mode",
+      "price": 35.2,
+      "priceBefore": 64.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31JQjn63o-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/1adf4c9da86229a4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:40:59+02:00"
+    },
     {
       "id": 324014,
       "name": "Estrellique Silber Ohrstecker Mit Zirkonia - 925 Sterling Silber, 4mm Herz Design, Hypoallergen Knorpel Schlafen - Geschenke für Frauen Und Mädchen",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/4904e88b413f8da1",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:01:34+02:00"
-    },
-    {
-      "id": 323764,
-      "name": "WRANGLER - Jeans Herren - Relaxed Fit - Foundation - Blackened Indigo",
-      "category": "mode",
-      "price": 63.99,
-      "priceBefore": 74.95,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Di5QSHdbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6be95525e977c141",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:01:14+02:00"
-    },
-    {
-      "id": 323763,
-      "name": "NAME IT Boy Jeans Slim Fit Sweat",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 29.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31WzeJ0s0pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae6b43c506e7b892",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:56:29+02:00"
     }
   ]
 }
