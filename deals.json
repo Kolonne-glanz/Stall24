@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T13:36:19.731909+00:00",
+  "updated_at": "2027-01-02T13:38:18.069793+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316998,
+      "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
+      "category": "haushalt",
+      "price": 66.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412qyUk-P0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd384f962295bbe8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:37:44+02:00"
+    },
+    {
+      "id": 324721,
+      "name": "BODUM BARISTA Elektrischer Milchaufschäumer 300 ml – Edelstahl mit Antihaft Innenbeschichtung – Für Cappuccino, Latte, Flat White & Heiße Schokolade – Zwei Aufs",
+      "category": "haushalt",
+      "price": 39.95,
+      "priceBefore": 59.9,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21tOvTFzwiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0a6fb25f104153cf",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:36:54+02:00"
+    },
     {
       "id": 127245,
       "name": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange Sherbet | Kühlt 11 Std. - 48 Std. eisgekühlt - Mit Strohhalm, Griff und Deckel - Spülmaschinenfe",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ae0eac7504ed907b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:08:19+02:00"
-    },
-    {
-      "id": 235112,
-      "name": "LÄSSIG Unique Slim Schulranzen Set 7-teilig Grundschule, Pink | 7-teiliges Schulranzen Set für die Grundschule, 21 l, ergonomisch, inklusive Federmäppchen, Turn",
-      "category": "mode",
-      "price": 153.74,
-      "priceBefore": 269.95,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41uQ82+pG5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5e666b58bd6a0a7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:06:59+02:00"
-    },
-    {
-      "id": 97457,
-      "name": "LEGO Creator 3in1 Retro-Spielkonsole 31380 | Spielzeug ab 8 Jahren, Jungen & Mädchen, 3 Bauoptionen: Konsole, Computer oder Spielautomat, Geschenk für Kinder, 2",
-      "category": "spielzeug",
-      "price": 11.39,
-      "priceBefore": 19.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51exhQCrarL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bba7251c434655f0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:06:59+02:00"
     }
   ]
 }
