@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T18:04:18.533320+00:00",
+  "updated_at": "2027-01-02T18:06:19.772131+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 307714,
+      "name": "JACK & JONES JPRFRANCO Suit PS NOOS",
+      "category": "mode",
+      "price": 68.99,
+      "priceBefore": 159.99,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nSBujqQOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f32254bad80163d6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:06:09+02:00"
+    },
+    {
+      "id": 325152,
+      "name": "uvex oyo style Kinderfahrradhelm, dino blue matt, 50-54 cm | mit Plug-in LED nachrüstbar - individuelle Größenanpassung - Polycarbonat-Schale mit EPS-Kern",
+      "category": "sonstiges",
+      "price": 39.95,
+      "priceBefore": 59.95,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41nx+ayxgnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0c92f590d802c7de",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:05:29+02:00"
+    },
+    {
+      "id": 868,
+      "name": "roborock H60 Hub Ultra Akku Staubsauger mit Absaugstation, 210AW/90 Min Eco | Staubsauger kabellos, kabelloser Staubsauger testsieger 2025, Anti-Tangle Bürste f",
+      "category": "haushalt",
+      "price": 238.0,
+      "priceBefore": 349.0,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VpIO4E0GL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3404357570ec1211",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:04:54+02:00"
+    },
     {
       "id": 297041,
       "name": "NICI Kuscheltier Hase 20cm - Hellrosa - 62677 | Stofftier aus weichem Plüsch, niedliches Plüschtier zum Kuscheln und Spielen, für Kinder & Erwachsene, tolle Ges",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/f8434baec87b6d27",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:12:49+02:00"
-    },
-    {
-      "id": 96910,
-      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
-      "category": "drogerie",
-      "price": 9.9,
-      "priceBefore": 16.97,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e01b4e3f2a7e76e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:12:04+02:00"
-    },
-    {
-      "id": 189658,
-      "name": "CECIPA Niederdruck Armatur Küche, 360° Drehbare Küchenarmatur Niederdruck | Wasserhahn für Boiler mit 3xG3/8 Anschluessen, Spültischarmatur Edelstahl 304, Armat",
-      "category": "werkzeug",
-      "price": 37.99,
-      "priceBefore": 52.99,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21R0DEyot3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/81a19915ba6df98c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:10:49+02:00"
-    },
-    {
-      "id": 6367,
-      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
-      "category": "drogerie",
-      "price": 277.67,
-      "priceBefore": 409.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51RPSKOr05L._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd6741305f176390",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:10:29+02:00"
     }
   ]
 }
