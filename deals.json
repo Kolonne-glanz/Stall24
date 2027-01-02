@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T16:22:19.897500+00:00",
+  "updated_at": "2027-01-02T16:24:18.187979+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 303208,
+      "name": "BOSS Herren Gürtel Ledergürtel Echt Leder Business Gürtel Connio, Farbe:Braun, GröÃŸe:85 Cm, Artikel:-202 Dark Brown",
+      "category": "mode",
+      "price": 31.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21rWLRh0SvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d34aeed614ce7eca",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:23:19+02:00"
+    },
     {
       "id": 303513,
       "name": "VOCIC Z11 Rollator faltbar und leicht mit Sitz,Max 172kg,Schmal für wohnung | Rollatoren leicht klappbar für Senioren, Sitz & Griff – Ergonomisch & Höhenverstel",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/89453ede3bde37b1",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:58:34+02:00"
-    },
-    {
-      "id": 324754,
-      "name": "Calvin Klein Mädchen Jeans Hose Andrew Blue Wash Flared Fit, Blau (Andrew Wash), 6 Jahre",
-      "category": "mode",
-      "price": 10.85,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JBub4tHkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a55d10b63a10489b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:58:04+02:00"
     }
   ]
 }
