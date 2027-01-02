@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T09:22:18.725973+00:00",
+  "updated_at": "2027-01-02T09:24:32.404490+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 295332,
+      "name": "ZWILLING Twin Classic Kochtopf-Set 5-teilig, Induktion, Edelstahl | Rostfrei, Ergonomische Griffe, Schüttrand, Innenskala",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 279.0,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41My+HRWcYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/648f106ef234eca3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:24:04+02:00"
+    },
+    {
+      "id": 272038,
+      "name": "DISSA Memory Foam Nackenkissen Ergonomisches Kissen Seitenschläferkissen | Nackenstützkissen Orthopädisches Kopfkissen mit 2 Höhen, atmungsaktivem, waschbarem B",
+      "category": "haushalt",
+      "price": 37.89,
+      "priceBefore": 56.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41rRIVYOoXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37dfedf7f0553f5b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:24:04+02:00"
+    },
+    {
+      "id": 5906,
+      "name": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with A",
+      "category": "elektronik",
+      "price": 549.0,
+      "priceBefore": 999.0,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7e3e4efec5b85f09",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:22:44+02:00"
+    },
+    {
+      "id": 186972,
+      "name": "Bosch Hochdruckreiniger UniversalAquatak 125 | 125 bar Druck; 1500W; 360 l/h; inkl. 3-in-1-Düse, Schaumdüse, Hochdruckpistole, Wasserfilter, 5m Kabel & Schlauch",
+      "category": "werkzeug",
+      "price": 89.99,
+      "priceBefore": 159.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51l+Ijy4tdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df54db9bfd37010f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:22:39+02:00"
+    },
+    {
+      "id": 324237,
+      "name": "Skechers Mädchen UNO Lite Metallic Joy Sneaker, White Synthetic, 28.5 EU",
+      "category": "mode",
+      "price": 25.46,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41akq84gygL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c23bac8b99be78e1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:22:34+02:00"
+    },
     {
       "id": 25477,
       "name": "bedrop Manuka Propolis Halsspray/Mundspray I Propolis, Anis und echter Manuka-Honig MGO 500+ I Deutsche Herstellung I 30ml",
@@ -1782,20 +1852,6 @@
       "updated": "2027-01-02T08:42:54+02:00"
     },
     {
-      "id": 272038,
-      "name": "DISSA Memory Foam Nackenkissen Ergonomisches Kissen Seitenschläferkissen | Nackenstützkissen Orthopädisches Kopfkissen mit 2 Höhen, atmungsaktivem, waschbarem B",
-      "category": "haushalt",
-      "price": 37.89,
-      "priceBefore": 56.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rRIVYOoXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37dfedf7f0553f5b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:41:24+02:00"
-    },
-    {
       "id": 324106,
       "name": "BOSS Men Westart 10234591 02 Open Green 370 XL",
       "category": "mode",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/376d8524e68fa8a1",
       "source": "piratedeals.de",
       "updated": "2027-01-02T01:31:14+02:00"
-    },
-    {
-      "id": 323968,
-      "name": "rom&nd Better Than Eyes ㅣKorean Makeup LidschattenpaletteㅣIntensives und langanhaltendes Finishㅣmatt und SchimmerndㅣWarm Neutralsㅣ6.5 g (M02 DRY BUCKWHEAT FLOWE",
-      "category": "drogerie",
-      "price": 8.66,
-      "priceBefore": 18.29,
-      "discount": 53,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41vNOy5EHxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68bbd3f9bde6b9d9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:23:29+02:00"
-    },
-    {
-      "id": 75248,
-      "name": "KNKA Luftentfeuchter 25L/Tag Luftentfeuchter Elektrisch Drei Betriebsmodi | Entfeuchter Elektrisch Mit 4,0L Wassertank, leistungsstarker und leiser Entfeuchtung",
-      "category": "haushalt",
-      "price": 149.97,
-      "priceBefore": 189.99,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41XP4mq1uXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1fac213c746867b3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:21:09+02:00"
-    },
-    {
-      "id": 123915,
-      "name": "WOLTU Briefkasten, mit Zeitungsfach und Schloss, 30,5x33,5x9 cm, Anthrazit | Postkasten, Sichtfenster, Namensschild, Wandbriefkasten abschließbar, mit 2 Schlüss",
-      "category": "haushalt",
-      "price": 21.99,
-      "priceBefore": 24.99,
-      "discount": 12,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/311hDwTQy3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/634897725db3b958",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:10:54+02:00"
-    },
-    {
-      "id": 306477,
-      "name": "Ergonomisches Nackenstützkissen Memory Foam Kopfkissen Schmetterlingsform | Zwei Liegehöhen mit 9/11 cm 5 Komfortzonen für Seiten, Rücken und Bauchlage, waschba",
-      "category": "haushalt",
-      "price": 56.99,
-      "priceBefore": 259.99,
-      "discount": 78,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414Qlg5IUyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/def7e05b7d18de8d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:00:59+02:00"
     }
   ]
 }
