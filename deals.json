@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:20:34.733793+00:00",
+  "updated_at": "2027-01-02T05:22:19.500630+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324010,
+      "name": "ODYS Q27 PRO-X 27 Zoll WQHD Curved Gaming Monitor, 180 Hz | 1ms MPRT, 1500R Krümmung, FreeSync kompatibel, HDR-Unterstützung, Eye Care, 2x HDMI 2.1, 2x Displayp",
+      "category": "elektronik",
+      "price": 144.99,
+      "priceBefore": 189.99,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41po3idlIBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc7acff3ff8fba0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:21:09+02:00"
+    },
     {
       "id": 1926,
       "name": "Kitsure Duschablage ohne Bohren, Badezimmer organizer, Large, Schwarz | 2-Pack Duschablagen, schnell trocknendes Badregal mit großer Kapazität, langlebige Shamp",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/04fce8002f494959",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:52:39+02:00"
-    },
-    {
-      "id": 322920,
-      "name": "OMEWEE Regenjacke Damen Frühjahr Herbst Lange Übergangsjacke Grün M | Full-Zip Leichte Atmungsaktive Outdoorjacke Windbreaker mit Kapuze Kordelzug Übergangsmant",
-      "category": "mode",
-      "price": 9.4,
-      "priceBefore": 38.25,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31iyCdGHL2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/df982c709ddf98fc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:51:49+02:00"
     }
   ]
 }
