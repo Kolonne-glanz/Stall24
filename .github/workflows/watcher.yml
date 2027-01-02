@@ -18,14 +18,27 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: API-Felder prüfen
+        run: |
+          python -c '
+          import json, urllib.request
+          req = urllib.request.Request(
+              "https://piratedeals.de/api.php?all=1&range=1440",
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+          data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+          deals = data.get("deals") or []
+          print("keys:", sorted({k for d in deals[:30] for k in d.keys()}))
+          for d in deals:
+              if str(d.get("id")) == "313646" or "odoland" in str(d.get("title", "")).lower():
+                  print(json.dumps(d, ensure_ascii=False))
+          '
+
       - name: Wächter starten
         env:
-          #NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          API_URL: "https://piratedeals.de/api.php?per=100&sort=neu&range=1440"
-          RESOLVE_REDIRECTS: "1"
-          MIN_DISCOUNT: "75"
-          MAX_AGE_HOURS: "48"
-          KEEP_HISTORY: "0"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RESOLVE_REDIRECTS: "0"
+          MIN_DISCOUNT: "60"
         run: python watcher.py
 
       - name: deals.json aktualisieren
