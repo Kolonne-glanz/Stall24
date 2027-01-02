@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:08:18.704120+00:00",
+  "updated_at": "2027-01-02T15:10:34.352836+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 305300,
+      "name": "Wiederaufladbar Digitale Küchenwaage, USB C Elektronik Küchenwaage, 15 kg Hochpräzise 1g/0.1oz Lebensmittelwaage, Professionell mit harter Funktion, Batterien e",
+      "category": "haushalt",
+      "price": 16.14,
+      "priceBefore": 23.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31tw0avBIcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa6b05248c8d51b4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:09:59+02:00"
+    },
+    {
+      "id": 302829,
+      "name": "Vacmaster 3-in-1 Waschsauger 1300W 30L Doppeltank für Hartboden & Teppich | Nass Trockensauger mit Dual-Tank-Design Bodenreiniger Für Hartböden Teppiche,Teppich",
+      "category": "haushalt",
+      "price": 114.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41E8a8IHIBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/71305176bc047a6e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:09:09+02:00"
+    },
+    {
+      "id": 324894,
+      "name": "JACK & JONES Jjedover Slub Tee Ss Noos",
+      "category": "mode",
+      "price": 8.99,
+      "priceBefore": 17.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31PbBveujzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa3d02359fd8a9bf",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:08:29+02:00"
+    },
     {
       "id": 74741,
       "name": "PHILIPS Kaffeevollautomat LatteGo 2300 Serie, Schwarz, 4 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, Farb-Touch-Display, SilentBr",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/0c7d38f241b59e95",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:34:34+02:00"
-    },
-    {
-      "id": 266137,
-      "name": "Svoko Handstaubsauger Akku, 32.000 Pa mini autostaubsauger, LED-Display | 3 Saugstufen einstellbar, 110K RPM 6-in-1 Saug- und Blasfunktion, Kabellos für Auto, Z",
-      "category": "haushalt",
-      "price": 44.99,
-      "priceBefore": 74.98,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51yu-qKoT2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e12a671a6d391a1b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:33:54+02:00"
-    },
-    {
-      "id": 292586,
-      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 79.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efed7647a71add88",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:33:49+02:00"
-    },
-    {
-      "id": 313292,
-      "name": "Eastpak BENCHMARK Single Federmäppchen",
-      "category": "mode",
-      "price": 7.0,
-      "priceBefore": 13.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/2191iWxVZGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a3765cb63013382f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:32:19+02:00"
     }
   ]
 }
