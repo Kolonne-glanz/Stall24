@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T13:44:17.812826+00:00",
+  "updated_at": "2027-01-02T13:46:18.810612+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 7054,
+      "name": "Bahlsen Chokini - Mürbegebäck mit Schokostückchen, ca. 150 Stück | Einzelpackungen – zartes Mürbegebäck mit dunklen Schokostückchen & feiner Orangennote, ideal ",
+      "category": "lebensmittel",
+      "price": 13.85,
+      "priceBefore": 20.39,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416RpUv-2zL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c37b252caef8b9b6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:45:59+02:00"
+    },
+    {
+      "id": 302342,
+      "name": "Ekouaer Damen Schlafanzug Lang Fleece Pyjama Set Winter Hausanzug Beige L | kuschelig warm, mit Bündchen, praktischen Gummizugbund und seitliche Eingrifftaschen",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 36.99,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Rrm-GSkIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6dbd1d0660e2c49",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:45:54+02:00"
+    },
+    {
+      "id": 137481,
+      "name": "Soehnle Digitale Küchenwaage Roma Silver, bis 5 kg Tragkraft | Haushaltswaage mit abnehmbarem Wiegeteller aus Sicherheitsglas, Backwaage mit großer LCD-Anzeige,",
+      "category": "haushalt",
+      "price": 14.55,
+      "priceBefore": 25.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31RGM1pzrlS._SL500_.jpg",
+      "url": "https://s.pirat.deals/aa0a72d9f1fef3f7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:45:49+02:00"
+    },
+    {
+      "id": 324729,
+      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 54.99,
+      "discount": 36,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c4252a8fff4d8e70",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:45:49+02:00"
+    },
     {
       "id": 324727,
       "name": "CHILLOUTS Tocoa Hat - Pork Pie Hut Herren/Damen, 100% Polyester, Unisex Sommer Trendhut, Crushable, Adjustable, blau, L-XL",
@@ -294,20 +350,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/31r4YPdGzVL._SL500_.jpg",
       "url": "https://s.pirat.deals/9bc5b6b6da376620",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:25:39+02:00"
-    },
-    {
-      "id": 323943,
-      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 54.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48a2e233fc23efdb",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:25:39+02:00"
     },
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/4fc6a590680ec5b9",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:15:04+02:00"
-    },
-    {
-      "id": 324225,
-      "name": "DJI ROMO A Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Transparenter Roboter, 25.000 Pa Saugkraft, Hinderniserkennung auf Drohnen-Niveau, Verwicklungsf",
-      "category": "haushalt",
-      "price": 595.0,
-      "priceBefore": 0.0,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JGFWnu+YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9ba05949f8d9a60",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:14:24+02:00"
-    },
-    {
-      "id": 183795,
-      "name": "INKEE PAW PATROL Badebombe Kinder mit Überraschung - 80g Badekugel | Pflegender Badezusatz mit Cola Duft & Mandelöl, 1 von 6 Stempeln, Dermatest Sehr Gut, ohne ",
-      "category": "drogerie",
-      "price": 2.79,
-      "priceBefore": 4.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51E3rrH4ccL._SL500_.jpg",
-      "url": "https://s.pirat.deals/25f0452a8d000347",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:12:04+02:00"
-    },
-    {
-      "id": 1312,
-      "name": "Yankee Candle Duftkerze im Glas (groß) | Home Sweet Home | Brenndauer bis zu 150 Stunden | Perfekte Geschenke für Frauen",
-      "category": "haushalt",
-      "price": 16.62,
-      "priceBefore": 34.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41yNhBRz43L._SL500_.jpg",
-      "url": "https://s.pirat.deals/74ef2a202aa8eef6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:11:30+02:00"
     }
   ]
 }
