@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:02:21.603752+00:00",
+  "updated_at": "2027-01-02T02:04:22.365311+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 109,
+  "count": 117,
   "deals": [
     {
       "id": 138618,
@@ -1528,6 +1528,118 @@
       "url": "https://www.amazon.de/s?k=ARENA+Damen+Pro_File+Bandeau+Bikini",
       "source": "piratedeals.de",
       "updated": "2026-09-15T14:30:16+02:00"
+    },
+    {
+      "id": 136426,
+      "name": "QS Fließende Bluse",
+      "category": "mode",
+      "price": 9.9,
+      "priceBefore": 44.99,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31NA2q-o5dL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=QS+Flie%C3%9Fende+Bluse",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:29:56+02:00"
+    },
+    {
+      "id": 136421,
+      "name": "Lovedrobe Damen Womens Plus Size Dress for Ladies Curve Key Backhole 3/4 Sleeves Midaxu High Waist Everyday Summer Work Office Party Kleid, Coral, 44 EU",
+      "category": "mode",
+      "price": 24.79,
+      "priceBefore": 102.24,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41duoxbRsfL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Lovedrobe+Damen+Womens+Plus+Size+Dress+for+Ladies+Curve+Key+Backhole+3%2F4+Sleeves+Midaxu+High+Waist+E",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:27:36+02:00"
+    },
+    {
+      "id": 136420,
+      "name": "NAME IT Herren Nbmoconnor Ls Body, Insignia Blue, Numeric_62",
+      "category": "mode",
+      "price": 3.58,
+      "priceBefore": 12.31,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416VpyiHeuL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=NAME+IT+Herren+Nbmoconnor+Ls+Body%2C+Insignia+Blue%2C+Numeric_62",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:27:26+02:00"
+    },
+    {
+      "id": 136373,
+      "name": "adidas Damen Terrex Multi Synthetic Insulated Jacket, Warm Clay, XS",
+      "category": "sonstiges",
+      "price": 30.19,
+      "priceBefore": 139.97,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41YxBkP3NoL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=adidas+Damen+Terrex+Multi+Synthetic+Insulated+Jacket%2C+Warm+Clay%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:07:56+02:00"
+    },
+    {
+      "id": 136366,
+      "name": "Zeagoo Kleid Damen Baumwolle Sommerkleid Kurzarm Strandkleid Casual Leinen Shirtkleid Rundhals Blusenkleid Navy Blau M",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 29.99,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31GYkjlLIsL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Zeagoo+Kleid+Damen+Baumwolle+Sommerkleid+Kurzarm+Strandkleid+Casual+Leinen+Shirtkleid+Rundhals+Bluse",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:03:11+02:00"
+    },
+    {
+      "id": 136314,
+      "name": "Calvin Klein Herren T-Shirt Kurzarm Badge Turn Up Sleeve Rundhalsausschnitt, Violett (Pastel Lilac), XS",
+      "category": "mode",
+      "price": 10.75,
+      "priceBefore": 35.49,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vBiClmVkL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Herren+T-Shirt+Kurzarm+Badge+Turn+Up+Sleeve+Rundhalsausschnitt%2C+Violett+%28Pastel+Lilac%29%2C",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T13:26:01+02:00"
+    },
+    {
+      "id": 136301,
+      "name": "Janet_Pump70_NA",
+      "category": "mode",
+      "price": 42.39,
+      "priceBefore": 184.0,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41JU0NVqJQL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Janet_Pump70_NA",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T13:16:06+02:00"
+    },
+    {
+      "id": 136300,
+      "name": "JACK & JONES Jjkaito Knit Polo Bf",
+      "category": "mode",
+      "price": 13.46,
+      "priceBefore": 53.87,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31k-R8Ih7mL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JACK+%26+JONES+Jjkaito+Knit+Polo+Bf",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T13:15:51+02:00"
     }
   ]
 }
