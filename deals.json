@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:58:36.510054+00:00",
+  "updated_at": "2027-01-02T18:00:55.874222+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325147,
+      "name": "Shevalues Damen schmale Flip-Flops, geeignet für Strand und Dusche | Schmale Damen Flip-Flops, bequeme Zehensandalen, prägnantes Design",
+      "category": "mode",
+      "price": 14.98,
+      "priceBefore": 23.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/317+3T0J6fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d84d42d25c815603",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:58:39+02:00"
+    },
+    {
+      "id": 325146,
+      "name": "Teekanne Glas mit Herausnehmbarem Teesieb Glas von Teabloom Hitzefest und Mikrowellenbeständig – 2 Teeblumen inklusive – 1,2 Liter Teebereiter",
+      "category": "haushalt",
+      "price": 25.46,
+      "priceBefore": 39.95,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/519lsHg2ahL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b990d6214a0878a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:58:39+02:00"
+    },
     {
       "id": 325145,
       "name": "Ohrstöpsel zum Schlafen, 45dB Wiederverwendbare Ohrstöpsel für Konzentration, Schnarchen, Reisen, Konzerte, Silikon Gehörschutz ohrstöpsel mit 8 Paar Ohrstöpsel",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/aa3d02359fd8a9bf",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:08:29+02:00"
-    },
-    {
-      "id": 242385,
-      "name": "Wella Professionals FUSION INTENSE Repair Shampoo (250 ml) | Tiefenreinigungsshampoo, Haarshampoo für bessere Kämmbarkeit, Haarpflege - Für kaputtes Haar",
-      "category": "drogerie",
-      "price": 8.4,
-      "priceBefore": 21.55,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31QruFLWPDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ba74e239f05bfe0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:06:04+02:00"
-    },
-    {
-      "id": 324891,
-      "name": "by Amazon Argan Körperlotion, 2 x 250ml",
-      "category": "drogerie",
-      "price": 3.54,
-      "priceBefore": 6.92,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4116x9wYwEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7a5714122245c654",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:06:04+02:00"
     }
   ]
 }
