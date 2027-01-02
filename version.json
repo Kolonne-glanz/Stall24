@@ -2,5 +2,8 @@
   "versionCode": 10,
   "versionName": "1.1.0",
   "notes": "Stall24 Rabattfinder Push-bug Fix",
-  "apkUrl": "https://github.com/kolonne-glanz/Stall24/releases/latest/download/STALL24-Rabattfinder.apk"
+  "apkUrl": "https://github.com/kolonne-glanz/Stall24/releases/latest/download/STALL24-Rabattfinder.apk",
+  "maintenance": false,
+  "stopAlerts": false,
+  "maintenanceMessage": "STALL24 ist kurz im Wartungsmodus. Neue Deals und Push-Meldungen sind vorübergehend pausiert."
 }
