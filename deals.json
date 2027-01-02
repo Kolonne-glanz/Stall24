@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:36:20.412217+00:00",
+  "updated_at": "2027-01-02T02:38:18.879550+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 239,
+  "count": 247,
   "deals": [
     {
       "id": 138618,
@@ -3348,6 +3348,118 @@
       "url": "https://www.amazon.de/s?k=Amazon+Essentials+Disney+%7C+Marvel+%7C+Star+Wars+Unisex+Baby+Lang%C3%A4rmelige+Bodys%2C+5er+Pack%2C+Winnie+The+P",
       "source": "piratedeals.de",
       "updated": "2026-09-13T17:16:06+02:00"
+    },
+    {
+      "id": 133609,
+      "name": "KangaROOS - K-CA Miles OS",
+      "category": "mode",
+      "price": 10.85,
+      "priceBefore": 38.1,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31AZKLqCryL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=KangaROOS+-+K-CA+Miles+OS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:06:36+02:00"
+    },
+    {
+      "id": 133600,
+      "name": "CMP Jungen Hose Ski Skihose,Ferrari,152",
+      "category": "sonstiges",
+      "price": 27.49,
+      "priceBefore": 118.0,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31npaNKQ3VL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=CMP+Jungen+Hose+Ski+Skihose%2CFerrari%2C152",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:05:16+02:00"
+    },
+    {
+      "id": 133599,
+      "name": "Ziener Herren JUHA-Z High-Loft Fleece Jacke, Midlayer | Kapuze, black, 56",
+      "category": "sonstiges",
+      "price": 27.25,
+      "priceBefore": 99.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31lseqlIhKL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Ziener+Herren+JUHA-Z+High-Loft+Fleece+Jacke%2C+Midlayer+%7C+Kapuze%2C+black%2C+56",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:04:51+02:00"
+    },
+    {
+      "id": 133568,
+      "name": "Betty Barclay Damen Jacke",
+      "category": "mode",
+      "price": 33.09,
+      "priceBefore": 128.13,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/313pmkxOJHL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Betty+Barclay+Damen+Jacke",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T16:48:51+02:00"
+    },
+    {
+      "id": 133561,
+      "name": "Tommy Hilfiger Herren Jeans Hose Tapered Harlem Mid Rise, Elfenbein (Soft Cream), 40W/36L",
+      "category": "mode",
+      "price": 16.66,
+      "priceBefore": 76.49,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31lnQuZYDZL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Jeans+Hose+Tapered+Harlem+Mid+Rise%2C+Elfenbein+%28Soft+Cream%29%2C+40W%2F36L",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T16:44:51+02:00"
+    },
+    {
+      "id": 133443,
+      "name": "STAEDTLER Noris 307 Fineliner – Blau, 0,6 mm, einzeln",
+      "category": "haushalt",
+      "price": 3.38,
+      "priceBefore": 12.67,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417Zo0h6P1L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=STAEDTLER+Noris+307+Fineliner+%E2%80%93+Blau%2C+0%2C6+mm%2C+einzeln",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T15:08:11+02:00"
+    },
+    {
+      "id": 22646,
+      "name": "Daccormax Bürostuhl, Bürostuhl Ergonomisch Schreibtischstuhl mit Verstellbaren Armlehnen, Kopfstütze und weiche Lendenstütze aus Naturschwamm, Chefsessel Drehst",
+      "category": "haushalt",
+      "price": 49.97,
+      "priceBefore": 199.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41j26+thahL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Daccormax+B%C3%BCrostuhl%2C+B%C3%BCrostuhl+Ergonomisch+Schreibtischstuhl+mit+Verstellbaren+Armlehnen%2C+Kopfst%C3%BCtze",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T12:37:46+02:00"
+    },
+    {
+      "id": 133094,
+      "name": "Boca Terry Damen Bademantel – Super weich & plüschig langer Bademantel für Frauen – Diamant Strick Waffel – Medium, Large, XXL, XXXXL - Weiß - Medium / Large",
+      "category": "mode",
+      "price": 30.55,
+      "priceBefore": 104.52,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31T5Rd1u-oL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Boca+Terry+Damen+Bademantel+%E2%80%93+Super+weich+%26+pl%C3%BCschig+langer+Bademantel+f%C3%BCr+Frauen+%E2%80%93+Diamant+Strick+W",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T10:47:06+02:00"
     }
   ]
 }
