@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:44:18.149479+00:00",
+  "updated_at": "2027-01-02T05:46:17.810057+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 131241,
+      "name": "Bestron elektrischer Multi-Zerkleinerer, Universalzerkleinerer mit zwei Schneidemessern & 500ml Kapazität, große Pulstaste, 400 Watt, AKC200, Farbe: Schwarz / S",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 20.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cmC4DvvnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4304aab94cb46ae6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:45:49+02:00"
+    },
     {
       "id": 324016,
       "name": "Estrellique Silber Anxiety Fidget Rings, 925 Sterling Silber Angst Ring, 7 Kugeln Spinner Ring für Anxiety Damen Man Mädchen, Kreuz Anti-Angst-Ring, Offen Einst",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/51-JgQTW4qL._SL500_.jpg",
       "url": "https://s.pirat.deals/a41a868dea801009",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:01:34+02:00"
-    },
-    {
-      "id": 323766,
-      "name": "Stärke dein inneres Licht mit 49 spirituellen Kicks: Finde Gelassenheit, Dankbarkeit und Verbundenheit als Quelle deiner Kraft",
-      "category": "medien",
-      "price": 19.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41c2SOSqzKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4904e88b413f8da1",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:01:34+02:00"
     }
