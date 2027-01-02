@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T13:01:03.946200+00:00",
+  "updated_at": "2027-01-02T13:02:19.983272+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321789,
+      "name": "Calvin Klein Women's Lift Demi (Wirefree) 000Qf6017E Orange (Beechwood) 34B",
+      "category": "sonstiges",
+      "price": 18.86,
+      "priceBefore": 44.9,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gq-qmK5ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/270259a381c3776d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:01:44+02:00"
+    },
+    {
+      "id": 324677,
+      "name": "SONGMICS Kleiderschrank, Kleiderständer, 2 Hängefächer, 124 x 43 x 182 cm | Kleiderständer, Kleiderstange, Garderobe, offener Kleiderschrank, für Schlafzimmer, ",
+      "category": "haushalt",
+      "price": 33.99,
+      "priceBefore": 39.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41yeRhZXD1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6c90192aeaaa3fed",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:01:09+02:00"
+    },
     {
       "id": 157753,
       "name": "Glade Duftkerzen im Glas 6er-Pack Décor, Mit ätherischen Ölen, 6 Stück | Langanhaltender Duft für Wohlfühlatmosphäre, Palmölfreier Wachs, Romantic Vanilla Bloss",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/c9573d723e7fdf81",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:39:39+02:00"
-    },
-    {
-      "id": 41927,
-      "name": "American Tourister Soundbox - Spinner S Erweiterbar Handgepäck, 55 cm, 35.5/41 L, Schwarz (Bass Black)",
-      "category": "mode",
-      "price": 82.85,
-      "priceBefore": 159.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sMkYs23tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fd07b3549aeaf822",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:39:09+02:00"
-    },
-    {
-      "id": 324425,
-      "name": "ANDE Herren Pila Jkt Jacke, Schwarz, S EU",
-      "category": "sonstiges",
-      "price": 25.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312V60k4E2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7569a3ec3fb0b006",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:38:49+02:00"
     }
   ]
 }
