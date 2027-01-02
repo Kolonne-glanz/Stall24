@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T11:34:20.613746+00:00",
+  "updated_at": "2027-01-02T11:36:21.556010+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 311242,
+      "name": "eneloop pro, AAA/Micro Ni-MH Akku, 4er-Pack, Kapazität mit min. 930 mAh, Ready-to-Use Ni-MH Akkus, bis zu 500 Mal wiederaufladbar, plastikfreier Verpackung, pro",
+      "category": "elektronik",
+      "price": 13.47,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/418cL1GNwWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f159aa7670cab714",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:35:19+02:00"
+    },
+    {
+      "id": 197273,
+      "name": "Bosch Kaffeemühle TSM6A013B, 75 gr, schwarz | Edelstahl-Schlagmesser, Sicherheitsfunktion",
+      "category": "haushalt",
+      "price": 18.91,
+      "priceBefore": 27.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31fmA47GiKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5fd2566b43ab596b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:34:34+02:00"
+    },
     {
       "id": 324505,
       "name": "Perioden Badeanzug 1-teilig Damen & Mädchen mit AquaSecure Technologie | Menstruations Badeanzug | Leichter bis Mittlerer Fluss | Anti-UV | Schwimmen, Strand & ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/db19ce2596fc0270",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:30:09+02:00"
-    },
-    {
-      "id": 297457,
-      "name": "Pegasus Spiele Bomb Busters – Spiel des Jahres 2025",
-      "category": "spielzeug",
-      "price": 19.32,
-      "priceBefore": 34.99,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/515unXa9WhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a76cc471840f1669",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:30:04+02:00"
-    },
-    {
-      "id": 315387,
-      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr & Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ Sportmodi, IP68",
-      "category": "elektronik",
-      "price": 34.99,
-      "priceBefore": 149.99,
-      "discount": 77,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41cKOaGRUgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3b17631e3087a023",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:29:19+02:00"
     }
   ]
 }
