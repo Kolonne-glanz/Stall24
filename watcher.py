@@ -1,23 +1,28 @@
+import gzip
 import json
 import os
 import re
 import urllib.parse
 import urllib.request
+import zlib
 from datetime import datetime, timezone
 
 OUTPUT_FILE = "deals.json"
-API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
+API_URL = (os.environ.get("API_URL") or "https://piratedeals.de/api.php?all=1&range=1440").strip()
 NTFY_BASE_URL = "https://ntfy.sh"
 
 HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) "
+        "Gecko/20100101 Firefox/146.0"
     ),
-    "Accept": "application/json,text/plain,*/*",
-    "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept-Language": "de,en-US;q=0.9,en;q=0.8",
     "Referer": "https://piratedeals.de/",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-origin",
 }
 
 SHORT_REDIRECT_DOMAINS = (
@@ -25,12 +30,28 @@ SHORT_REDIRECT_DOMAINS = (
     "amzn.eu",
     "s.pirat.deals",
     "pirate.deals",
+    "piratedeals.de",
 )
 
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
+MIN_DEAL_DISCOUNT = int(os.environ.get("MIN_DEAL_DISCOUNT", "0"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
+MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "48"))
 RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
+KEEP_HISTORY = os.environ.get("KEEP_HISTORY", "0") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
+
+
+def decode_body(raw_bytes: bytes, content_encoding: str) -> str:
+    enc = (content_encoding or "").lower()
+    if "gzip" in enc:
+        raw_bytes = gzip.decompress(raw_bytes)
+    elif "deflate" in enc:
+        try:
+            raw_bytes = zlib.decompress(raw_bytes)
+        except zlib.error:
+            raw_bytes = zlib.decompress(raw_bytes, -zlib.MAX_WBITS)
+    return raw_bytes.decode("utf-8", errors="replace")
 
 
 def parse_price(raw_price) -> float:
@@ -50,40 +71,46 @@ def parse_timestamp(ts_str: str) -> float:
     if not ts_str:
         return 0.0
     try:
-        normalized = ts_str.replace("Z", "+00:00")
+        normalized = ts_str.strip().replace("Z", "+00:00")
         return datetime.fromisoformat(normalized).timestamp()
     except ValueError:
         return 0.0
 
 
-def resolve_amazon_url(url: str) -> str:
+def is_amazon_url(url: str) -> bool:
+    lower = (url or "").lower()
+    return "amazon." in lower or "amzn." in lower
+
+
+def resolve_url(url: str) -> str:
     candidate = (url or "").strip()
     if not candidate:
         return ""
 
-    lower = candidate.lower()
-    if "amazon." in lower or "amzn." in lower:
+    if is_amazon_url(candidate) or not RESOLVE_REDIRECTS:
         return candidate
 
-    if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
-        if not RESOLVE_REDIRECTS:
-            return candidate
+    lower = candidate.lower()
+    if not any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
+        return candidate
+
+    for method in ("HEAD", "GET"):
         try:
-            req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
+            req = urllib.request.Request(candidate, headers=HEADERS, method=method)
             with urllib.request.urlopen(req, timeout=10) as resp:
                 final_url = (resp.geturl() or "").strip()
-                if "amazon." in final_url.lower():
+                if final_url:
                     return final_url
         except Exception:
-            return ""
+            continue
 
-    return ""
+    return candidate
 
 
-def deal_keys(deal) -> list:
+def deal_keys(deal: dict) -> list:
     keys = []
     deal_id = deal.get("id")
-    if deal_id is not None:
+    if deal_id is not None and str(deal_id).strip() != "":
         keys.append(f"id:{deal_id}")
     norm_title = re.sub(r"[^a-z0-9]+", "", (deal.get("name") or "").lower())[:80]
     if norm_title:
@@ -153,33 +180,54 @@ def extract_coupon_and_abo(item: dict) -> tuple[str, bool]:
     return coupon, subscribe_and_save
 
 
-def fetch_piratedeals_api(now: str):
+def fetch_fresh_deals(now: str) -> list:
     req = urllib.request.Request(API_URL, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=25) as resp:
-        raw = resp.read().decode("utf-8", errors="replace")
+        raw_bytes = resp.read()
+        encoding = resp.headers.get("Content-Encoding", "")
+        raw = decode_body(raw_bytes, encoding)
         payload = json.loads(raw)
 
     items = payload.get("deals") or []
-    print(f"[API] ok={payload.get('ok')} | geliefert={len(items)}")
+    print(
+        f"[API] ok={payload.get('ok')} | geliefert={len(items)} | "
+        f"total={payload.get('total')} | ts={payload.get('ts')}"
+    )
+
+    now_ts = datetime.now(timezone.utc).timestamp()
+    max_age_seconds = MAX_AGE_HOURS * 3600
 
     deals = []
+    skipped_source = 0
+    skipped_age = 0
+    skipped_discount = 0
+
     for item in items:
         source = (item.get("source") or "").strip().lower()
-        if source != "amazon":
+        if source and source not in ("amazon", "piratedeals", "piratedeals.de"):
+            skipped_source += 1
             continue
 
-        raw_link = item.get("shortLink") or item.get("link") or ""
-        resolved_url = resolve_amazon_url(raw_link)
+        updated_str = str(item.get("dateTime") or item.get("updatedAt") or now).strip()
+        updated_ts = parse_timestamp(updated_str)
+        if MAX_AGE_HOURS > 0 and updated_ts and (now_ts - updated_ts) > max_age_seconds:
+            skipped_age += 1
+            continue
+
+        discount = int(parse_price(item.get("discount")))
+        if discount < MIN_DEAL_DISCOUNT:
+            skipped_discount += 1
+            continue
+
+        raw_link = (item.get("shortLink") or item.get("link") or "").strip()
+        resolved_url = resolve_url(raw_link)
         if not resolved_url:
-            # Kein Amazon-Link geliefert: Amazon-Suche nach dem Produkttitel
-            suchtext = str(item.get("title") or "")[:100]
-            resolved_url = "https://www.amazon.de/s?k=" + urllib.parse.quote_plus(suchtext)
+            continue
 
         title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()[:160]
         if not title:
             continue
 
-        discount = int(item.get("discount") or 0)
         price = parse_price(item.get("price"))
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
@@ -197,14 +245,17 @@ def fetch_piratedeals_api(now: str):
             "image": image,
             "url": resolved_url,
             "source": "piratedeals.de",
-            "updated": str(item.get("dateTime") or now),
+            "updated": updated_str,
         })
 
-    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
-    return deals[:MAX_DEALS]
+    print(
+        f"[FILTER] behalten={len(deals)} | alt={skipped_age} | "
+        f"rabatt={skipped_discount} | quelle={skipped_source}"
+    )
+    return deals
 
 
-def deduplicate_deals(deals):
+def deduplicate_deals(deals: list) -> list:
     seen = set()
     unique = []
     for deal in deals:
@@ -253,16 +304,15 @@ def send_ntfy_deal(deal: dict) -> bool:
 
 def main():
     now = datetime.now(timezone.utc).isoformat()
-    previous_deals = load_existing_deals(OUTPUT_FILE)
+    previous_deals = load_existing_deals(OUTPUT_FILE) if KEEP_HISTORY else []
     previous_keys = set()
     for d in previous_deals:
         previous_keys.update(deal_keys(d))
 
-    raw_deals = fetch_piratedeals_api(now)
-    combined_deals = raw_deals + previous_deals
-    deals = deduplicate_deals(combined_deals)
-    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
-    deals = deals[:MAX_DEALS]
+    fresh_deals = fetch_fresh_deals(now)
+    combined = deduplicate_deals(fresh_deals + previous_deals)
+    combined.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
+    deals = combined[:MAX_DEALS]
 
     hot_new_deals = [
         d for d in deals
@@ -288,8 +338,10 @@ def main():
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     coupon_count = sum(1 for d in deals if d.get("coupon"))
+    amazon_direct_count = sum(1 for d in deals if is_amazon_url(d.get("url", "")))
     print(
         f"[DONE] {len(deals)} Live-Deals gespeichert | "
+        f"{amazon_direct_count} direkt Amazon | "
         f"{coupon_count} mit Code | "
         f"{len(hot_new_deals)} neue >= {ALERT_MIN_DISCOUNT}% | "
         f"{sent} ntfy-Pushes gesendet."
