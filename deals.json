@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:28:39.516572+00:00",
+  "updated_at": "2027-01-02T16:31:00.406984+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 254557,
+      "name": "Gardena Kupplungs-Satz 13 mm (1/2 Zoll) | auch bei hohem Wasserdruck, einfache Montage, Wasserdicht",
+      "category": "garten",
+      "price": 9.49,
+      "priceBefore": 15.69,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31cWFhugSPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/059249a81b85745b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:30:54+02:00"
+    },
+    {
+      "id": 325015,
+      "name": "Metrica 19060 Glasfaser-Massstab 1 m, schwarz",
+      "category": "elektronik",
+      "price": 5.22,
+      "priceBefore": 7.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41mai0zsFhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/61b4b8c8dd188774",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:28:44+02:00"
+    },
     {
       "id": 111378,
       "name": "Clementoni Harry Potter Terrarium - Set mit Zubehör | für ein Miniatur Ökosystem - Spielzeug zum Aufziehen von Pflanzen - Baukasten für Potterheads ab 7 Jahren,",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/04683b24ab20ad78",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:01:34+02:00"
-    },
-    {
-      "id": 104883,
-      "name": "LEGO Classic Kreativer Snack Bauspaß 11039 | Spielzeug ab 4 Jahren, Jungen & Mädchen, mit Spielzeug-Essen wie Eis am Stiel, Taco, Avocado, Cupcake, Geschenk, 15",
-      "category": "spielzeug",
-      "price": 7.63,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51irlLL9mRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f64ab1bb2b2c2bf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:01:34+02:00"
-    },
-    {
-      "id": 324763,
-      "name": "Geox J LAQUINNY Girl B Sneaker, weiß, 28 EU",
-      "category": "mode",
-      "price": 16.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31flGdB0zxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f85bbc1678a8b59f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:01:19+02:00"
     }
   ]
 }
