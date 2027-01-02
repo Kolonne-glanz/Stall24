@@ -19,19 +19,17 @@ jobs:
           python-version: "3.11"
 
       - name: API-Felder prüfen
+        env:
+          RESOLVE_REDIRECTS: "0"
         run: |
           python -c '
-          import json, urllib.request
-          req = urllib.request.Request(
-              "https://piratedeals.de/api.php?all=1&range=1440",
-              headers={"User-Agent": "Mozilla/5.0"}
-          )
-          data = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
-          deals = data.get("deals") or []
-          print("keys:", sorted({k for d in deals[:30] for k in d.keys()}))
-          for d in deals:
-              if str(d.get("id")) == "313646" or "odoland" in str(d.get("title", "")).lower():
-                  print(json.dumps(d, ensure_ascii=False))
+          import watcher, json, collections, urllib.request
+          req = urllib.request.Request(watcher.API_URL, headers=watcher.HEADERS)
+          deals = json.load(urllib.request.urlopen(req, timeout=25)).get("deals") or []
+          print("Quellen:", collections.Counter(d.get("source") for d in deals))
+          for d in deals[:5]:
+              link = d.get("link") or d.get("shortLink") or ""
+              print("Link:", repr(link), "Ergebnis:", repr(watcher.resolve_amazon_url(link)))
           '
 
       - name: Wächter starten
