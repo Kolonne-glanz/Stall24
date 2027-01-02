@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T08:50:33.661732+00:00",
+  "updated_at": "2027-01-02T08:54:17.863951+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 24007,
+      "name": "Ninja CRISPi PRO XL Glas-Heißluftfritteuse, 5 Funktionen, Moosgrün | Voreingestellte Zubereitungsfunktionen, CleanCrisp-Glasbehälter (5,7 l & 2,3 l), Aufbewahru",
+      "category": "haushalt",
+      "price": 183.77,
+      "priceBefore": 249.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XlQFllY6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/155eee919aec9fa4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:53:24+02:00"
+    },
+    {
+      "id": 9352,
+      "name": "LEBENSKOMPASS 5 Minuten Achtsamkeitstagebuch Tagebuch für Erwachsene | 5 Minuten Achtsamkeit in Buchform, ein Geschenk für bewusste Alltagsmomente",
+      "category": "haushalt",
+      "price": 9.49,
+      "priceBefore": 19.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/515RTwzOb4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3532349e53f9cbd0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:53:19+02:00"
+    },
+    {
+      "id": 230170,
+      "name": "G-STAR RAW Damen Midge Saddle Straight Jeans",
+      "category": "mode",
+      "price": 44.7,
+      "priceBefore": 109.95,
+      "discount": 59,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PV+qp+6BL._SL500_.jpg",
+      "url": "https://s.pirat.deals/883dddb995ef4083",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:51:54+02:00"
+    },
+    {
+      "id": 13273,
+      "name": "Only & Sons ONSMARK Check Pants HY GW 9887 NOOS | Slim Fit, Casual, Bei max. 30 Grad im schongang waschen",
+      "category": "mode",
+      "price": 28.99,
+      "priceBefore": 49.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HmkZRphhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/941bc725134fdcb2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:51:29+02:00"
+    },
+    {
+      "id": 102989,
+      "name": "CASO MG 20 Ecostyle Ceramic - Design Mikrowelle mit Grill, Testsieger Haus & Garten Test, größere Nutzfläche dank CASOTEK Boden, 20 Liter, Garen auf zwei Ebenen",
+      "category": "haushalt",
+      "price": 95.19,
+      "priceBefore": 149.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31+t95VC-nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/138cf5c340b12115",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:50:24+02:00"
+    },
     {
       "id": 314120,
       "name": "ZWILLING Maniküre-Set 5-tlg, Nagelpflege-Set mit Nagelknipser, Classic | Umfassendes Pediküre- und Maniküre-Set im schwarzen Rindleder-Etui aus rostfreiem Edels",
@@ -2370,20 +2440,6 @@
       "updated": "2027-01-02T07:08:19+02:00"
     },
     {
-      "id": 9352,
-      "name": "LEBENSKOMPASS 5 Minuten Achtsamkeitstagebuch Tagebuch für Erwachsene | 5 Minuten Achtsamkeit in Buchform, ein Geschenk für bewusste Alltagsmomente",
-      "category": "haushalt",
-      "price": 9.99,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/515RTwzOb4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/3532349e53f9cbd0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:06:24+02:00"
-    },
-    {
       "id": 316078,
       "name": "Jeasona Kuschelsocken Damen 35-38 Warme Wollsocken Geschenke für Frauen | 5 Paar Dicke Thermosocken Flauschige Haussocken Wintersocken Geschenkbox für Mama Freu",
       "category": "mode",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/5d1d18c7ca93e4a7",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:29:29+02:00"
-    },
-    {
-      "id": 293575,
-      "name": "Over Ear Kopfhörer Bluetooth mit High-Resolution Audio, 100 Std. Akkulaufzeit, Faltbare Bluetooth 5.4 Wireless Headphones, 3 EQ-Modi, eingebautem Mikrofon, Blue",
-      "category": "elektronik",
-      "price": 9.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314C1MuzpuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8cfaf89d7c05a1a4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:28:44+02:00"
-    },
-    {
-      "id": 314463,
-      "name": "LZLER Winterjacke Herren Skijacke Snowboardjacke Wasserdicht Funktionsjacke Windbreaker Kapuze Winter Coat Snowboardjacke",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 55.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41T987y6mmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0db2b1ed32e4c95",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:28:39+02:00"
-    },
-    {
-      "id": 315281,
-      "name": "2.1 M / 7 Ft künstlicher Weihnachtsbaum mit 1650 PVC- & PE-Zweigspitzen, Metallscharniere & Stabiler Metallfuß, faltbar, einfache Montage für Haus, Büro und Fes",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 49.0,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51LlV4WJuYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0febae85a33f1775",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:25:39+02:00"
-    },
-    {
-      "id": 323936,
-      "name": "Marie´s Home Seersucker Bettwäsche 155x220 Set Bettbezug + 1 Kissenbezug 80x80 – Sommerbettwäsche Bettbezug mit Kissenhülle 1616.2356, 155 x 220 cm, Salbei",
-      "category": "haushalt",
-      "price": 10.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31T9dQozfTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/30f9868926183f34",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:24:59+02:00"
     }
   ]
 }
