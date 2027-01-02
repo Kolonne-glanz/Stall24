@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:00:59.383191+00:00",
+  "updated_at": "2027-01-02T02:02:21.603752+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 103,
+  "count": 109,
   "deals": [
     {
       "id": 138618,
@@ -1444,6 +1444,90 @@
       "url": "https://www.amazon.de/s?k=Sloggi+Damen+Unterhose+Zero+Feel+Bliss+Hipster%2C+XS%2C+Floral+Pink",
       "source": "piratedeals.de",
       "updated": "2026-09-15T15:16:51+02:00"
+    },
+    {
+      "id": 136478,
+      "name": "Armorget Beheizbare Weste, 3 Temperaturregelung mit 13 Heizzonen, USB-Aufladbare Heizweste, Beheizbare Jacke für Outdoor-Camping und Wandern 3XS Blau(Netzteil N",
+      "category": "mode",
+      "price": 17.62,
+      "priceBefore": 68.56,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KNruQ6AVL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Armorget+Beheizbare+Weste%2C+3+Temperaturregelung+mit+13+Heizzonen%2C+USB-Aufladbare+Heizweste%2C+Beheizba",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:56:26+02:00"
+    },
+    {
+      "id": 136477,
+      "name": "uhlsport Score 26 Fußball Trikot-Set Trikotsatz - Komplettes Fußball-Trikot-Set bestehend aus Trainings-T-Shirt und kurze Trainings-Hose - 10 Varianten verfügba",
+      "category": "sonstiges",
+      "price": 8.79,
+      "priceBefore": 33.26,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31QBtcLUbXL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=uhlsport+Score+26+Fu%C3%9Fball+Trikot-Set+Trikotsatz+-+Komplettes+Fu%C3%9Fball-Trikot-Set+bestehend+aus+Traini",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:55:46+02:00"
+    },
+    {
+      "id": 136464,
+      "name": "QS Regular Fit: Gewaschenes Twillhemd mit Logostickerei",
+      "category": "mode",
+      "price": 9.86,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312zryxIDqL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=QS+Regular+Fit%3A+Gewaschenes+Twillhemd+mit+Logostickerei",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:43:26+02:00"
+    },
+    {
+      "id": 136457,
+      "name": "Sterntaler Hose Fleece",
+      "category": "mode",
+      "price": 6.43,
+      "priceBefore": 24.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FEbHZHz6L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Sterntaler+Hose+Fleece",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:40:31+02:00"
+    },
+    {
+      "id": 136442,
+      "name": "TOM TAILOR Damen Basic T-Shirt mit Rundhalsausschnitt, 15799 - Carmine Pink, XS",
+      "category": "mode",
+      "price": 9.79,
+      "priceBefore": 39.99,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31vlwr-9FpL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=TOM+TAILOR+Damen+Basic+T-Shirt+mit+Rundhalsausschnitt%2C+15799+-+Carmine+Pink%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:35:31+02:00"
+    },
+    {
+      "id": 136428,
+      "name": "ARENA Damen Pro_File Bandeau Bikini",
+      "category": "sonstiges",
+      "price": 8.34,
+      "priceBefore": 32.2,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31iwooJ0NIL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=ARENA+Damen+Pro_File+Bandeau+Bikini",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T14:30:16+02:00"
     }
   ]
 }
