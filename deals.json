@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T08:30:48.174492+00:00",
+  "updated_at": "2027-01-02T08:32:20.085467+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324184,
+      "name": "s.Oliver Damen Outdoor-Jacke – Relaxed Fit, stark wärmend, Kapuze | Gefütterte und wattierte Steppjacke mit Kapuze, Frontzip und glänzender Oberfläche",
+      "category": "mode",
+      "price": 71.18,
+      "priceBefore": 139.99,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41IF7-BNMaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b1fcc70bb6749241",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:31:44+02:00"
+    },
+    {
+      "id": 324183,
+      "name": "Under Armour Herren HeatGear Compression Tank-Top Grau XS | Kompression | Feuchtigkeitsregulierend | Pflegeleicht | Schnelltrocknend | gedrucktes Logo | reflekt",
+      "category": "sonstiges",
+      "price": 20.97,
+      "priceBefore": 35.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31yrhvBQ7QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/76eeae01538f9151",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:31:19+02:00"
+    },
+    {
+      "id": 174344,
+      "name": "Razer Ornata V3 Tenkeyless - Flache Gaming-Tastatur - QWERTZ DE-Layout | Mecha-Membran-Switches - Tastenkappen mit Anti-UV-Beschichtung - Beleuchtete Medientast",
+      "category": "elektronik",
+      "price": 41.93,
+      "priceBefore": 89.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41nRkuaJPAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7b68e8c98eeedbf5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:30:59+02:00"
+    },
+    {
+      "id": 235548,
+      "name": "Wella EIMI Body Crafter flexibles Volumen-Spray (150ml) | Ohne klebende Rückstände - leichtes Styling-Spray - Für ein voluminöses Haarstyling mit formbarer Stru",
+      "category": "drogerie",
+      "price": 8.92,
+      "priceBefore": 24.6,
+      "discount": 64,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zszHjH1NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22aedb919f5c657f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:30:14+02:00"
+    },
     {
       "id": 324180,
       "name": "Maped Kinderschere, Mehrfarbig, 137910",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/6d97bd0c64a61931",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:15:09+02:00"
-    },
-    {
-      "id": 63502,
-      "name": "Bodum PRESSO Vorratsgläser, Kunststoff, Schwarz, 4 x 0.25 l, 3 x 0.6 l, 3 x 1 l, 2 x 2 l 4 x 0.25 l, 3 x 0.6 l, 3 x 1.0 l, 2 x 2.0 l",
-      "category": "haushalt",
-      "price": 49.98,
-      "priceBefore": 79.9,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41J8V28afPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/df6d11c9452572ed",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:12:14+02:00"
-    },
-    {
-      "id": 323915,
-      "name": "Dreo Heizlüfter Energiesparend, PTC Keramik Heizlüfte Leise, 70° Oszillierend Elektroheizung mit Fernbedienung, 12-Std-Timer, 3 Modus 3 Geschwindigkeit, Überhit",
-      "category": "werkzeug",
-      "price": 63.74,
-      "priceBefore": 74.98,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41e3fsHP0TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3d7e4c4822223f03",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:10:49+02:00"
-    },
-    {
-      "id": 137481,
-      "name": "Soehnle Digitale Küchenwaage Roma Silver, bis 5 kg Tragkraft | Haushaltswaage mit abnehmbarem Wiegeteller aus Sicherheitsglas, Backwaage mit großer LCD-Anzeige,",
-      "category": "haushalt",
-      "price": 14.55,
-      "priceBefore": 25.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RGM1pzrlS._SL500_.jpg",
-      "url": "https://s.pirat.deals/aa0a72d9f1fef3f7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:06:54+02:00"
-    },
-    {
-      "id": 281625,
-      "name": "Anker eufy SoloCam S340, Dual-Kamera Solar Überwachungskamera Aussen Akku | 360°-Überwachung & KI-Auto-Tracking, Weitwinkel und 8× Hybrid-Zoom gleichzeitig, 8GB",
-      "category": "werkzeug",
-      "price": 118.99,
-      "priceBefore": 199.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31umJCXAz+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0bcd54f07f85ab1c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:06:54+02:00"
     }
   ]
 }
