@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:28:17.389220+00:00",
+  "updated_at": "2027-01-02T14:30:48.436440+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 43584,
+      "name": "Calvin Klein Herren Hoodie Terry Box Graphic Regular Fit, Blau (Smoke Blue), L",
+      "category": "mode",
+      "price": 28.5,
+      "priceBefore": 99.9,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gtpThXVTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dc1bf3c929929c23",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:30:04+02:00"
+    },
+    {
+      "id": 859,
+      "name": "snawowo Music Boxing Machine für Erwachsene - LED Licht Bluetooth Musikboxing Maschine mit Boxhandschuhen Elektronische Boxmaschine mit Music Boxing mit 9 Gesch",
+      "category": "sonstiges",
+      "price": 56.99,
+      "priceBefore": 89.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51dBnlSevWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/71b1dc4d46bff2e4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:29:24+02:00"
+    },
+    {
+      "id": 63005,
+      "name": "Einhell Akku-Schlagbohrschrauber TE-CD 18/2 Li-i +64 (2x2,0Ah) | PXC | 18 V | 44 Nm | 2-Gang | 2x 2,0 Ah Akku & Ladegerät | Koffer | 64-tlg. Zubehör",
+      "category": "werkzeug",
+      "price": 103.49,
+      "priceBefore": 163.95,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416Y7WbVYCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c3e62651d8bd34a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:28:39+02:00"
+    },
     {
       "id": 227511,
       "name": "COSORI 2L Airfryer, Mini-Heißluftfritteuse, Energiesparend, Geräuscharm | PFAS-freie Keramikbeschichtug, Mini-Airfryer für 2 Person, ideal für Camping, Reisen u",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/3db5096e8f0f7e47",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:12:49+02:00"
-    },
-    {
-      "id": 324573,
-      "name": "Hugo Boss Coat",
-      "category": "mode",
-      "price": 118.93,
-      "priceBefore": 250.0,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41VS2rEhU+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab819666f41702e0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:12:24+02:00"
-    },
-    {
-      "id": 324572,
-      "name": "PURINA ONE BIFENSIS Adult Katzenfutter trocken, reich an Huhn, 1er Pack (1 x 5,7kg)",
-      "category": "sonstiges",
-      "price": 20.39,
-      "priceBefore": 30.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Bn3zksLBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6f5b8ef17fbf300",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:12:09+02:00"
-    },
-    {
-      "id": 12462,
-      "name": "Oral-B iO Series 6 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Reise-Etui, Electric Toothbrush mit 5 Putzmodi für Zahnpflege",
-      "category": "drogerie",
-      "price": 109.99,
-      "priceBefore": 209.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51sW7Y-gavL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85c0cdc8444637f9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:11:09+02:00"
     }
   ]
 }
