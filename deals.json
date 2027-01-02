@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T08:01:02.520524+00:00",
+  "updated_at": "2027-01-02T08:04:20.550430+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324136,
+      "name": "IRAMY Kompressionsstrümpfe Damen Herren Knöchelstütze Laufsocken Kompressionssocken Wicklung Kompressionss Sneaker Sportsocken Gepolsterte Plantar Fasciitis Soc",
+      "category": "mode",
+      "price": 8.79,
+      "priceBefore": 19.99,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/515dMuQaFVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e1a65a122ad61f4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:01:44+02:00"
+    },
+    {
+      "id": 281891,
+      "name": "LED Weihnachtsdeko Wanddekoration, Beleuchtete Weihnachten Wanddekoration | Weihnachtsdeko Wand 3D Lichteffekt aus Holz Weihnachtsmann Schlitten Rentier Weihnac",
+      "category": "haushalt",
+      "price": 8.95,
+      "priceBefore": 18.35,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Ld4rSu9EL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9dca55d0949220c7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:01:44+02:00"
+    },
+    {
+      "id": 712,
+      "name": "Philips Sonicare Series 3100 Elektrische Zahnbürste – Schallzahnbürste mit Drucksensor, 3 Intensitäten, EasyStart, SmarTimer, 14 Tage Laufzeit, Reiseetui, Weiß,",
+      "category": "drogerie",
+      "price": 76.98,
+      "priceBefore": 99.99,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414qWYPX62L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e286cb4a25973c6e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:01:04+02:00"
+    },
     {
       "id": 254867,
       "name": "Lamicall Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe, Mini Kompressor | [5X Schneller] 150PSI Fahrrad Pumpe für alle Ventile, für Auto, E-Bike, Motorrad, ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/d241e04b53065727",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:27:14+02:00"
-    },
-    {
-      "id": 265221,
-      "name": "WENKO Wäscheständer 5,5 m Trockenlänge, extra schmaler Wäschetrockner platzsparend für Balkon oder Badewanne, Edelstahl matt, Mod. Profi Single",
-      "category": "haushalt",
-      "price": 37.54,
-      "priceBefore": 59.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31pL+2cJflL._SL500_.jpg",
-      "url": "https://s.pirat.deals/96d6407b159af0e5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:21:54+02:00"
-    },
-    {
-      "id": 266798,
-      "name": "Vlazom Damen Schlafanzug Flanell Langarm Wärmer Pyjama Set Winter Hausanzug Lang Zweiteiliger Schlafanzug(S,Weinrot)",
-      "category": "mode",
-      "price": 23.39,
-      "priceBefore": 35.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31wkrEybg9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/9471a9b5e0109ab1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:21:14+02:00"
-    },
-    {
-      "id": 299411,
-      "name": "WMF Safari Kinderbesteck Set 4-teilig, Besteck Kinder Edelstahl, Kinderbesteck ab 3 Jahre, Cromargan poliert, spülmaschinengeeignet, Kids Safari, Ohne Gravur",
-      "category": "haushalt",
-      "price": 18.98,
-      "priceBefore": 27.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31F54N1399L._SL500_.jpg",
-      "url": "https://s.pirat.deals/11377f875f9bbb46",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:21:09+02:00"
     }
   ]
 }
