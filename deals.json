@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T06:20:32.532091+00:00",
+  "updated_at": "2027-01-02T06:22:18.819744+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 236044,
+      "name": "PANDORA Bicolor Unendlichkeits-Herz-Charm, Sterlingsilber | Durchbrochenes Herz, Rosévergoldetes inneres Herz, Zwei Unendlichkeitssymbole, Gravur \"Family Is Lov",
+      "category": "mode",
+      "price": 28.0,
+      "priceBefore": 39.0,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/317o8REhsaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bacf2b260b17218",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:21:04+02:00"
+    },
+    {
+      "id": 324035,
+      "name": "SIKAINI Gedächtnisschaum Kinderkissen Weiches Nackenstützkissen Oeko-TEX Flaches Kissen für Kinder (3-8 Jahre)",
+      "category": "haushalt",
+      "price": 28.04,
+      "priceBefore": 32.99,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ugRONEQhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b8ca694206d66fb2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:21:04+02:00"
+    },
     {
       "id": 206752,
       "name": "TCL Gaming Monitor 25G54 25 Zoll Mini-LED Monitor, Full-HD-Auflösung, 144Hz, IPS-Panel, 450 Nits, VESA Display HDR 400, 93 % DCI-P3 Farbraum, TÜV Rheinland-Zert",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5258ab2bdeb13d41",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:24:14+02:00"
-    },
-    {
-      "id": 323782,
-      "name": "Onlgabi Oversized Long Coat Otw Noos",
-      "category": "mode",
-      "price": 55.99,
-      "priceBefore": 79.98,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31d8lfrNPJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4688277ff1784f4d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:21:14+02:00"
-    },
-    {
-      "id": 323781,
-      "name": "TRWYMZ 4 Stück Bunte LED Weihnachts-Fensterbeleuchtung mit EU-Stecker | LED Weihnachtsfiguren (Schneemann, Geschenkbox, Zuckerstange, Glocke) für Innen & Außen,",
-      "category": "haushalt",
-      "price": 19.99,
-      "priceBefore": 39.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51evEPGWSmL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba7172b2607455ee",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:17:19+02:00"
     }
   ]
 }
