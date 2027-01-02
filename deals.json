@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T08:32:20.085467+00:00",
+  "updated_at": "2027-01-02T08:34:23.467757+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 138196,
+      "name": "Deconovo Verdunkelungsvorhang Schlaufen Blickdicht Gardinen Dunkelgrau | 2er Set, H 175 x B 140 cm, Thermo Kälteschutz Wärmeisolierende Kälteschutz Sichtschutz ",
+      "category": "haushalt",
+      "price": 10.49,
+      "priceBefore": 19.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PuyCI48DL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9f00232b34ef606",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:33:54+02:00"
+    },
+    {
+      "id": 324186,
+      "name": "Tenplay Trekkingstöcke, 7075, Aluminium, Ultraleicht, 0,23 kg, Eva-Anti-Rutsch-Griff mit Schnellhebelverschluss, faltbar, 135 cm (53in), für Wandern, Bergsteige",
+      "category": "sonstiges",
+      "price": 19.59,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41a5ACFc6jL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6bc4252dec2e752",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:33:19+02:00"
+    },
+    {
+      "id": 324185,
+      "name": "TENPLAY 2-Personen-Zelt, leicht, 2,5 kg, PU3000 mm, wasserdicht, Winddicht, Rucksackzelt mit 2 Türen, einfacher Aufbau für Camping, Wandern, Bergsteigen, Famili",
+      "category": "sonstiges",
+      "price": 36.0,
+      "priceBefore": 79.75,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/310xUeWy0ML._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f64c7a5bc814ad5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:32:44+02:00"
+    },
     {
       "id": 324184,
       "name": "s.Oliver Damen Outdoor-Jacke – Relaxed Fit, stark wärmend, Kapuze | Gefütterte und wattierte Steppjacke mit Kapuze, Frontzip und glänzender Oberfläche",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/7b7d66d81e058241",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:19:44+02:00"
-    },
-    {
-      "id": 227937,
-      "name": "GEEKERA Qi2.2 25W magnetisches Schnellladegerät mit Faltständer: Ultradünnes Flaches Wireless Charger für Apple MagSafe iPhone 18-12 Serie, Ideal zum Gaming – K",
-      "category": "elektronik",
-      "price": 15.98,
-      "priceBefore": 24.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BAy4GzVpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca5008aff8877b6b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:18:14+02:00"
-    },
-    {
-      "id": 323918,
-      "name": "RUF Porridge-Riegel Blueberry Yoghurt, Getreideriegel, Porridge to Go, 1Stk | Fruchtiger Snack mit Blaubeerstückchen und Joghurt-Note, ideal für unterwegs, aus ",
-      "category": "lebensmittel",
-      "price": 0.69,
-      "priceBefore": 1.09,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31V2D4BzwqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b63e2afaf0a260f4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:15:54+02:00"
-    },
-    {
-      "id": 212428,
-      "name": "Fleecejacke Damen Teddyjacke Halbzip Stehkragen Winterjacke Damen-Jacken | Teddy Jacke Damen Fleece Pullover Flauschig Kuscheljacke für Winter Alltag, Reisen, O",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Gzl40GecL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6d97bd0c64a61931",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:15:09+02:00"
     }
   ]
 }
