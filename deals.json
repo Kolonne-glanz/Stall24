@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T12:10:33.620429+00:00",
+  "updated_at": "2027-01-02T12:12:18.673139+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 12462,
+      "name": "Oral-B iO Series 6 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Reise-Etui, Electric Toothbrush mit 5 Putzmodi für Zahnpflege",
+      "category": "drogerie",
+      "price": 109.99,
+      "priceBefore": 209.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51sW7Y-gavL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85c0cdc8444637f9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:11:09+02:00"
+    },
+    {
+      "id": 263215,
+      "name": "OIOYCLG 12000 Bunte Morandi Perlen für Armbänder, Selber Machen Perlen Set für Kinder & Erwachsene,Anhänger & Schmuckzubehör | Letterperlen, Muscheln, Gold-Elem",
+      "category": "haushalt",
+      "price": 6.74,
+      "priceBefore": 12.79,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Esi5ltPJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e4f9864169ce87f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:10:34+02:00"
+    },
+    {
+      "id": 8858,
+      "name": "UGREEN CAT 8 LAN Kabel 40Gbps Netzwerkkabel Ethernet Kabel(2M) | geschirmtes Internet Kabel 2M für Gaming, Flach Nylon Patchkabel mit vergoldetem RJ45 Stecker f",
+      "category": "elektronik",
+      "price": 5.59,
+      "priceBefore": 8.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417iKO-O79L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d06682d5c4eb9ac",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:10:34+02:00"
+    },
     {
       "id": 297930,
       "name": "Lichterkette Weihnachtsbaum mit Ring, 2M 280 LED Christbaumbeleuchtung, Weihnachtsbeleuchtung mit 8 Stränge,8 Modi,IP45, Weihnachtsbaum Lichterketten mit Timer,",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/6493dea34bef4ef3",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:12:49+02:00"
-    },
-    {
-      "id": 319121,
-      "name": "Cuisinart Solo Scoops Ice Cream Maker | Hausgemachtes Gelato & Eismaschine in 25 Minuten | Sorbet Maker | Frozen Yogurt Maker | Kompakt, platzsparend | 475ml Rü",
-      "category": "haushalt",
-      "price": 22.9,
-      "priceBefore": 49.9,
-      "discount": 54,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BsF3OWGNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4004829681d09e7c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:11:19+02:00"
-    },
-    {
-      "id": 157609,
-      "name": "Philips Toaster, Schwarz, 8 Bräunungsstufen | 2 Schlitze, Brötchenaufsatz, Mit Auftaufunktion, Liftfunktion, Abschaltautomatik, für knusprige Toasts (HD2581/90)",
-      "category": "haushalt",
-      "price": 23.79,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31YSDZSDcWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/094f2db49ab5ef2a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:11:19+02:00"
-    },
-    {
-      "id": 286694,
-      "name": "Dreamzie - Matratzenschoner 90 x 200 - Wasserdicht - Baumwolle | Oeko-Tex Zertifiziert · Mit 4 Eckgummis · Waschbare Matratzenauflage · Inkontinenzunterlage · M",
-      "category": "haushalt",
-      "price": 8.49,
-      "priceBefore": 10.99,
-      "discount": 23,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51LiYUBkIkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/10e6fb21e19a25cf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:10:49+02:00"
     }
   ]
 }
