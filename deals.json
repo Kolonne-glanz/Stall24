@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T07:50:54.896784+00:00",
+  "updated_at": "2027-01-02T07:54:40.108799+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324120,
+      "name": "Reolink 16MP UHD Dual-Objektiv PoE Überwachungskamera außen, Duo 3 PoE | PoE Kamera Outdoor mit 180° Panoramaansicht, Bewegungsspur, Farb-Nachtsicht, Personen-/",
+      "category": "werkzeug",
+      "price": 199.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fktw5aKbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fefa6479e1916238",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:51:24+02:00"
+    },
+    {
+      "id": 237144,
+      "name": "Silk'n 7 eHPL Haarentfernungsgerät, 3 Aufsätze, Gesicht & Körper, Schwarz | Hauttonsensor und 5 Energiestufen",
+      "category": "drogerie",
+      "price": 269.99,
+      "priceBefore": 499.0,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ZLIWy9VPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/31633187ae274dff",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:51:04+02:00"
+    },
+    {
+      "id": 324118,
+      "name": "CASEBOT Fernbedienung Hülle für Fire TV Stick HD (neueste Generation) | Stoßfeste Silikon Fernbedienungshülle für Fire TV Stick HD (2. Gen.) 2026/Fire TV Stick ",
+      "category": "elektronik",
+      "price": 9.99,
+      "priceBefore": 15.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FEpctDtTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f63bc43e7d21c79",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:50:29+02:00"
+    },
     {
       "id": 301510,
       "name": "Shirtinstyle Kinder-Shirt Basic Uni Fruit of The Loom, Farbe Weiss, Größe 128",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/89304143c262ccb9",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:00:54+02:00"
-    },
-    {
-      "id": 323867,
-      "name": "ONLY Carmakoma Damen Carwespa Ls Jacket Light Blue DNM Noos, Light Blue Denim, 46 EU",
-      "category": "mode",
-      "price": 21.7,
-      "priceBefore": 44.99,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416an2hM+BL._SL500_.jpg",
-      "url": "https://s.pirat.deals/507fdb27b64944df",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:57:59+02:00"
-    },
-    {
-      "id": 292536,
-      "name": "Wasserfilter Kartusche, Kompatibel mit Brita Extra Kalkschutz (12 PACK) | Filtert PFAS, Chlor, Blei & Kalk, klarer Geschmack, schützt Geräte, für alle BRITA-Kan",
-      "category": "haushalt",
-      "price": 23.52,
-      "priceBefore": 33.79,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51SmcEY1TKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4561bd6b82dda084",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:57:49+02:00"
-    },
-    {
-      "id": 323864,
-      "name": "Playshoes Badeanzug Mädchen Einteiler Schwimmanzug Krebs 122/128",
-      "category": "mode",
-      "price": 23.72,
-      "priceBefore": 35.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417hVar8xBS._SL500_.jpg",
-      "url": "https://s.pirat.deals/feb23ffe4db030a6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:54:59+02:00"
     }
   ]
 }
