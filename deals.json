@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T10:44:17.274776+00:00",
+  "updated_at": "2027-01-02T10:46:19.059923+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 6077,
+      "name": "PHILIPS Multigroom 7000 für Herren - All-in-One 19-teiliger Barttrimmer und Haarschneider für Gesicht, Kopf und Körper, selbstschärfende Klingen, 26 Längeneinst",
+      "category": "drogerie",
+      "price": 68.79,
+      "priceBefore": 109.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gDX++NniL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d17d1b5ad0b31e6f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:45:54+02:00"
+    },
+    {
+      "id": 311958,
+      "name": "Canon RF-S 55-210mm F5-7.1 is STM Sport & Action Teleobjektiv, is | 88-336mm Vollformat-Äquivalent; STM-Autofokusmotor für präzise Nachführung; bis zu 4,5 Blend",
+      "category": "elektronik",
+      "price": 294.11,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jZJ38x+0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0274dd70d2165c69",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:45:04+02:00"
+    },
     {
       "id": 102986,
       "name": "Hasbro Gaming Looping Louie, lustiges Gesellschaftsspiel für 2 bis 4 Spieler ab 4 Jahren und für die ganze Familie, Geschicklichkeitsspielzeug an, und als Wicht",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5345dc52f1594a7c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:29:54+02:00"
-    },
-    {
-      "id": 100005,
-      "name": "Philips Steamer 3000 Serie, Weiß, 1000 W | Dampfglätter mit 120 ml Wassertank, Metallplatte, Dampfleistung 20 g/min, inkl. Aufbewahrungstasche, 660 g (STH3020/1",
-      "category": "haushalt",
-      "price": 33.61,
-      "priceBefore": 59.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21Ttb0kyKqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48a692801f77d3dc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:27:49+02:00"
-    },
-    {
-      "id": 324178,
-      "name": "Wärmelampe, Wärmelampe Schildkröten, Reptilien Wärmelampe Mit Timer | Schildkröte Wärmelampe, Schildkröte Wärmelampe 100w Für Schildkröte, Bartagame, Eidechse, ",
-      "category": "haushalt",
-      "price": 7.99,
-      "priceBefore": 16.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51guy8joHtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/91b016935d509203",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:27:09+02:00"
     }
   ]
 }
