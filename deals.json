@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T09:34:21.468760+00:00",
+  "updated_at": "2027-01-02T09:38:19.049869+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 208929,
+      "name": "Levi's Herren 2-Pack Crewneck Graphic Tee T-Shirt, Sportswear White/Mineral Black, S",
+      "category": "mode",
+      "price": 20.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41nlidHmyoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9492e87117ad0d46",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:38:19+02:00"
+    },
+    {
+      "id": 322334,
+      "name": "Garnier Olia Dauerhafte Haarfarbe, Nr. 1.0 Schwarz | Ohne Ammoniak, bis zu 100% Grauabdeckung, langanhaltendes Farbergebnis bis zu 8 Wochen, mit Blumenölen, int",
+      "category": "drogerie",
+      "price": 6.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/511gCsDqexL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ee576c34faca911e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:36:49+02:00"
+    },
+    {
+      "id": 217332,
+      "name": "Aogled 3 Stück LED Sterne Weihnachtsdeko – 10 LEDs pro Stern, Warmweiß, batteriebetrieben, mit Timer für Fenster, Zuhause, Baum, Party, Hochzeit, Schlafzimmer &",
+      "category": "elektronik",
+      "price": 5.0,
+      "priceBefore": 7.68,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/513zFKTiTvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f068b9fdcfb720ce",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:35:24+02:00"
+    },
+    {
+      "id": 94481,
+      "name": "Fitbit Google Versa 4 Smartwatch Fitness Tracker enthält eine 3 monatige Google Health Premium Mitgliedschaft, 6 Tage Akkulaufzeit – Kompatibel mit Android/iOS,",
+      "category": "elektronik",
+      "price": 119.0,
+      "priceBefore": 229.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bM+XTHU6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/59b88a04613d918d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:35:19+02:00"
+    },
     {
       "id": 324262,
       "name": "Elektrischer Folienrasierer: Tragbarer Mini-Elektrorasierer für Bart & Gesicht – IPX7 wasserdicht, kabellos, LED-Display, USB-C-Schnellladung, Präzisionsklingen",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/1bd413fda00e095d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T05:11:29+02:00"
-    },
-    {
-      "id": 13224,
-      "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Frauen, Auto Zubehör Innenraum Organizer Camp",
-      "category": "elektronik",
-      "price": 15.33,
-      "priceBefore": 23.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sBM8KA+SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/41513ff05fb0ff78",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T05:01:14+02:00"
-    },
-    {
-      "id": 241774,
-      "name": "Anker Nano 5000mAh Powerbank, 22,5W Max, Faltbarer USB-C Stecker | Kompatibilität: iPhone 18/17 / 16/15, Samsung Galaxy S26 / S25, Note 20/10, Huawei, iPad Pro/",
-      "category": "elektronik",
-      "price": 19.98,
-      "priceBefore": 24.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31WtUq7WTuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/95223cefd32cdd17",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T04:41:19+02:00"
-    },
-    {
-      "id": 315391,
-      "name": "JACK & JONES Kunstlederjacke Herren,Schwarz-2,S",
-      "category": "mode",
-      "price": 33.01,
-      "priceBefore": 69.98,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41AJkxzAmAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3e75913caa6868d3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T04:31:14+02:00"
-    },
-    {
-      "id": 69281,
-      "name": "STABILO - Metallic-Filzstift mit robuster XL-Spitze - Trio DECO | 8er Pack",
-      "category": "haushalt",
-      "price": 7.72,
-      "priceBefore": 9.35,
-      "discount": 17,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/510jutTCdPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7300771380cc0d16",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T04:21:09+02:00"
     }
   ]
 }
