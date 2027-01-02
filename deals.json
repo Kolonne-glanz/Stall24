@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:56:18.384464+00:00",
+  "updated_at": "2027-01-02T13:58:18.395280+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324749,
+      "name": "Calvin Klein Damen Bikini Oberteil One Shoulder Bralette ohne Bügel, Blau (Midnight Lagoon), L",
+      "category": "mode",
+      "price": 12.65,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51CUifKIJpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9939cac602c99f1b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:56:59+02:00"
+    },
+    {
+      "id": 324748,
+      "name": "Calvin Klein Herren Hoodie Terry mit Logo, Schwarz (Black), XXS",
+      "category": "mode",
+      "price": 18.76,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MDxAWLAcL._SL500_.jpg",
+      "url": "https://s.pirat.deals/04e8406c5df60275",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:56:39+02:00"
+    },
+    {
+      "id": 324747,
+      "name": "Geox J Borealis B Schwarz 33 EU",
+      "category": "mode",
+      "price": 26.04,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41684+S6j5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a420f4107a416e8a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:56:24+02:00"
+    },
     {
       "id": 324746,
       "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers Black/LT Ivory 24_EU",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/e5fb88b3d7d76970",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:30:49+02:00"
-    },
-    {
-      "id": 324498,
-      "name": "Clementoni - 35121 - Peace Puzzle - Peaceful Wind - Puzzle 500 Teile ab 14 Jahren, Erwachsenenpuzzle mit Wimmelbild, Geschicklichkeitsspiel für die ganze Famili",
-      "category": "spielzeug",
-      "price": 10.59,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51LNvHIU7XL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09ad556a74f2d9f4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:30:04+02:00"
-    },
-    {
-      "id": 280525,
-      "name": "IRONCK Bodenbett 90x200cm, Hausbett mit Rausfallschutz, Schwarz | Bodennahes Metallbett mit Kippschutz und Seitengittern für Schlafzimmer Kinderzimmer",
-      "category": "haushalt",
-      "price": 72.24,
-      "priceBefore": 109.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51yfj21aNDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a5b965ad4aa6224c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:29:19+02:00"
-    },
-    {
-      "id": 146693,
-      "name": "One for All Philips TV Fernbedienung - Funktioniert mit Allen Philips TV/Smart TV - die ideale TV-Ersatzfernbedienung - URC4913",
-      "category": "elektronik",
-      "price": 14.94,
-      "priceBefore": 21.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31y3-fo5qHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f51752c079aa0637",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:28:39+02:00"
     }
   ]
 }
