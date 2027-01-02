@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T12:02:19.063089+00:00",
+  "updated_at": "2027-01-02T12:04:19.233231+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324559,
+      "name": "THE NORTH FACE Damen Zaneck Parka, Smoked Pearl, XL",
+      "category": "sonstiges",
+      "price": 224.0,
+      "priceBefore": 345.0,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31V3OhiRd+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2eae1ec6b73fe71a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:02:44+02:00"
+    },
+    {
+      "id": 324558,
+      "name": "THE NORTH FACE W MOUNTAIN ATHLETICS RAINLIT HOODED JACK",
+      "category": "sonstiges",
+      "price": 82.41,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21dCjIMTOrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/451e8bd8c442adfa",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:02:24+02:00"
+    },
     {
       "id": 319348,
       "name": "VAUDE Fahrradhose Active 3/4 Pants Damen, atmungsaktiv, black uni, 44 | Women’s Active 3/4 Pants – gepolsterte, sportliche, Radhose mit hoher Elastizität für ma",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/be07195e6f7e9924",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:05:29+02:00"
-    },
-    {
-      "id": 43021,
-      "name": "Epson EcoTank ET-2959 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tin",
-      "category": "haushalt",
-      "price": 199.2,
-      "priceBefore": 359.99,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41aaipmgxrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c283a2198ed5e23a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:03:59+02:00"
-    },
-    {
-      "id": 324304,
-      "name": "SUNLU 4KG PETG Filament 1,75 mm, 3D Druckerfilament Bundle | Verbesserte Zähigkeit hohe Schlagfestigkeit, 1kg pro Spule, 4 Rollen, CMYK(Weiß+Magenta+Gelb+Cyan)",
-      "category": "haushalt",
-      "price": 33.38,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-s0eDKK1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6c1136f8ae9c0f6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:03:49+02:00"
     }
   ]
 }
