@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:18:19.476844+00:00",
+  "updated_at": "2027-01-02T14:20:35.064146+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321207,
+      "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
+      "category": "drogerie",
+      "price": 15.99,
+      "priceBefore": 39.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31LGKZAYYLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0be2c95139b6a52d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:18:14+02:00"
+    },
     {
       "id": 212252,
       "name": "JACK & JONES Jeans Herren Stretch Slim Fit JJIGLENN Jeanshose Hose Denim, Länge:32L, Farbe:Black (CB 137), Weite:30W",
@@ -2200,20 +2214,6 @@
       "url": "https://s.pirat.deals/c604c624203aa30b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:48:54+02:00"
-    },
-    {
-      "id": 321207,
-      "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
-      "category": "drogerie",
-      "price": 15.99,
-      "priceBefore": 69.99,
-      "discount": 77,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31LGKZAYYLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0be2c95139b6a52d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:47:54+02:00"
     },
     {
       "id": 324654,
