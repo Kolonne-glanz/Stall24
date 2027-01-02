@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:46:18.525074+00:00",
+  "updated_at": "2027-01-02T17:48:20.853811+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 282638,
+      "name": "camel active 309352-6F90",
+      "category": "mode",
+      "price": 52.03,
+      "priceBefore": 99.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314eAblKfML._SL500_.jpg",
+      "url": "https://s.pirat.deals/2aab1cb9899b2027",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:46:44+02:00"
+    },
     {
       "id": 323783,
       "name": "HEAD Evo Speed Padel Schläger",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/6765704da34ee96f",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:59:24+02:00"
-    },
-    {
-      "id": 324740,
-      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted916_4Am014 L | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 13.83,
-      "priceBefore": 36.95,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ruNMMhngL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e1b189b56b12204",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:58:34+02:00"
     }
   ]
 }
