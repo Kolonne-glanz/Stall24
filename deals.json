@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:24:20.462660+00:00",
+  "updated_at": "2027-01-02T02:26:21.070836+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 196,
+  "count": 202,
   "deals": [
     {
       "id": 138618,
@@ -1362,20 +1362,6 @@
       "updated": "2026-09-15T15:36:36+02:00"
     },
     {
-      "id": 135944,
-      "name": "Allthemen Herren Trenchcoat Einreihig Lang Mantel Leicht Elegant Jacke Herbst Übergangsjacke Business Casual Beige L",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 76.98,
-      "discount": 74,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314064aAMuL._SL500_.jpg",
-      "url": "https://www.amazon.de/s?k=Allthemen+Herren+Trenchcoat+Einreihig+Lang+Mantel+Leicht+Elegant+Jacke+Herbst+%C3%9Cbergangsjacke+Busines",
-      "source": "piratedeals.de",
-      "updated": "2026-09-15T15:35:26+02:00"
-    },
-    {
       "id": 136520,
       "name": "BRAX Style Caelen unifarbenes T-Shirt aus Leinen",
       "category": "mode",
@@ -2018,6 +2004,20 @@
       "url": "https://www.amazon.de/s?k=PUMA+K-Moda+OG+Sneaker+f%C3%BCr+Damen%2C+Schwarz%2C+Silber-Starkgrau%2C+5.5+UK",
       "source": "piratedeals.de",
       "updated": "2026-09-15T08:30:21+02:00"
+    },
+    {
+      "id": 135845,
+      "name": "Allthemen Herren Trenchcoat Einreihig Lang Mantel Leicht Elegant Jacke Herbst Übergangsjacke Business Casual Schwarz S",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 69.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319xNXwG7bL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Allthemen+Herren+Trenchcoat+Einreihig+Lang+Mantel+Leicht+Elegant+Jacke+Herbst+%C3%9Cbergangsjacke+Busines",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T08:01:51+02:00"
     },
     {
       "id": 135835,
@@ -2746,6 +2746,90 @@
       "url": "https://www.amazon.de/s?k=PUMA+Jugendliche+IndividualLIGA+Football+Trainingsshorts+152%2C+Gray+Echo+Dusky+Red",
       "source": "piratedeals.de",
       "updated": "2026-09-14T10:40:31+02:00"
+    },
+    {
+      "id": 134600,
+      "name": "Calvin Klein Damen Mantel Logo Belt Long Puffer mit Gürtel, Blau (Ink), XS",
+      "category": "mode",
+      "price": 79.37,
+      "priceBefore": 279.9,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/313BLr+47yL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Calvin+Klein+Damen+Mantel+Logo+Belt+Long+Puffer+mit+G%C3%BCrtel%2C+Blau+%28Ink%29%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:39:31+02:00"
+    },
+    {
+      "id": 134598,
+      "name": "Schöffel Damen Softshell Jk Style Fracon WMS, wind- und wasserabweisende Herbstjacke mit warmer Innenseite, leichte Wanderjacke mit 2-Wege-Stretch, black, 36",
+      "category": "sonstiges",
+      "price": 46.64,
+      "priceBefore": 169.95,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31xkXs04rlL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Sch%C3%B6ffel+Damen+Softshell+Jk+Style+Fracon+WMS%2C+wind-+und+wasserabweisende+Herbstjacke+mit+warmer+Inne",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:38:36+02:00"
+    },
+    {
+      "id": 134584,
+      "name": "Key Largo Damen Plant Round Pullover, Black (1100), XS",
+      "category": "mode",
+      "price": 10.05,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Tq6nu9cwL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Key+Largo+Damen+Plant+Round+Pullover%2C+Black+%281100%29%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:30:26+02:00"
+    },
+    {
+      "id": 134569,
+      "name": "bugatti Herren Jacke Winterjacke Herbst Winter Kapuze wasserabweisend",
+      "category": "mode",
+      "price": 64.6,
+      "priceBefore": 229.99,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31FG17Mie0L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=bugatti+Herren+Jacke+Winterjacke+Herbst+Winter+Kapuze+wasserabweisend",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:12:41+02:00"
+    },
+    {
+      "id": 134553,
+      "name": "Scotch & Soda Tailliertes Damen-T-Shirt mit aufgerollten Ärmeln, Sky Captain V458, L",
+      "category": "mode",
+      "price": 11.61,
+      "priceBefore": 47.85,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Cg5hA3eKL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Scotch+%26+Soda+Tailliertes+Damen-T-Shirt+mit+aufgerollten+%C3%84rmeln%2C+Sky+Captain+V458%2C+L",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:07:16+02:00"
+    },
+    {
+      "id": 134549,
+      "name": "s.Oliver Hochwertiger Feinstrick-Pullover mit Polokragen aus Baumwoll-Modal-Mix",
+      "category": "mode",
+      "price": 12.19,
+      "priceBefore": 45.49,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Pgefe0x3L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=s.Oliver+Hochwertiger+Feinstrick-Pullover+mit+Polokragen+aus+Baumwoll-Modal-Mix",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:06:46+02:00"
     }
   ]
 }
