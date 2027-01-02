@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:32:21.139318+00:00",
+  "updated_at": "2027-01-02T02:34:18.788118+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 226,
+  "count": 232,
   "deals": [
     {
       "id": 138618,
@@ -3166,6 +3166,90 @@
       "url": "https://www.amazon.de/s?k=adidas+Herren+Workout+Essentials+All-Set+Short+Shorts%2C+Dark+Blue%2C+S+5+inch",
       "source": "piratedeals.de",
       "updated": "2026-09-14T08:33:11+02:00"
+    },
+    {
+      "id": 82547,
+      "name": "Tommy Hilfiger Damen Sweatshirt Classic Script Terry Rundhalsausschnitt, Blau (Brisk Blue Heather), L",
+      "category": "mode",
+      "price": 26.53,
+      "priceBefore": 99.9,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rttfDv0CL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Damen+Sweatshirt+Classic+Script+Terry+Rundhalsausschnitt%2C+Blau+%28Brisk+Blue+Heather%29%2C+",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T07:21:56+02:00"
+    },
+    {
+      "id": 134296,
+      "name": "s.Oliver Baumwoll-Strickpolo mit Flammgarnstruktur",
+      "category": "mode",
+      "price": 8.56,
+      "priceBefore": 39.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314jeCckQOL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=s.Oliver+Baumwoll-Strickpolo+mit+Flammgarnstruktur",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T07:17:16+02:00"
+    },
+    {
+      "id": 134290,
+      "name": "WOVEE Lederarmband für Papa Vater von Sohn Tochter Magnetverschluss mit Ich Liebe Dich Gravur Weihnachten Schmuck Geschenke Edelstahl Armband Leder",
+      "category": "mode",
+      "price": 4.8,
+      "priceBefore": 19.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Tay-ZKePL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=WOVEE+Lederarmband+f%C3%BCr+Papa+Vater+von+Sohn+Tochter+Magnetverschluss+mit+Ich+Liebe+Dich+Gravur+Weihna",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T07:13:56+02:00"
+    },
+    {
+      "id": 134107,
+      "name": "Feversole Damen Weiches Kissen Extra Gepolstert Komfort Quadratischer Zehe Mary Jane Metallschnalle Mode Ballerinas Wanderschuhe, Schwarze Samt Strass Schnalle,",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 37.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41p9sTcjUjL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Feversole+Damen+Weiches+Kissen+Extra+Gepolstert+Komfort+Quadratischer+Zehe+Mary+Jane+Metallschnalle+",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T00:05:31+02:00"
+    },
+    {
+      "id": 133975,
+      "name": "Champion Damen Legacy Sweatsuit, rot, XS",
+      "category": "mode",
+      "price": 16.06,
+      "priceBefore": 65.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pJF2EwXdL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Champion+Damen+Legacy+Sweatsuit%2C+rot%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T21:47:26+02:00"
+    },
+    {
+      "id": 133869,
+      "name": "Amazon Essentials Herren Kapuzenpulli mit Sherpa-Futter, Marineblau, M",
+      "category": "mode",
+      "price": 6.86,
+      "priceBefore": 27.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+qH567YKL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Herren+Kapuzenpulli+mit+Sherpa-Futter%2C+Marineblau%2C+M",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T20:19:26+02:00"
     }
   ]
 }
