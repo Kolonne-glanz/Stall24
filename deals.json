@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T18:14:17.506097+00:00",
+  "updated_at": "2027-01-02T18:16:19.251831+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325164,
+      "name": "JACK & JONES Jpstjaiden Tyson Jogger Short Sn",
+      "category": "mode",
+      "price": 3.96,
+      "priceBefore": 29.99,
+      "discount": 87,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31wTbSCdT1L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4187122939f3094f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:15:59+02:00"
+    },
+    {
+      "id": 325163,
+      "name": "iClosam Strickjacke Herren Cardigan Rundhals Langarm mit Knöpfen | Herren Cardigan mit weichem Strickgefühl, Regular Fit und klassischer Knopfleiste, ideal für ",
+      "category": "mode",
+      "price": 18.99,
+      "priceBefore": 33.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GNTxu8mXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3ae373549aae80bb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:15:14+02:00"
+    },
+    {
+      "id": 325162,
+      "name": "Elizabeth Arden Green Tea Citron Freesia Honey Drops Körpercreme 500 ml | Körpercreme mit Honig, Sheabutter und Green Tea Extrakt, spendet Feuchtigkeit und pfle",
+      "category": "drogerie",
+      "price": 13.9,
+      "priceBefore": 38.0,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MMnjGaUwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7d8f1b5ef490ad8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:14:29+02:00"
+    },
     {
       "id": 325161,
       "name": "Einhell Akku-Schlauchtrommel GE-HR 18/30 Li-Solo Power X-Change (18 V, automatische Schlauchaufwicklung, bis zu 180° schwenkbar, Wandhalterung, 30 m Gartenschla",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/49b37f21ef23feaa",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:17:04+02:00"
-    },
-    {
-      "id": 302754,
-      "name": "Jsdoin Stern Weihnachtsbaum Weihnachtsbeleuchtung, LED Weihnachtsdeko Fenster Lichter, Beleuchtet mit Batteriebetriebene, Timer, Lichterkette für Weihnachten De",
-      "category": "haushalt",
-      "price": 3.99,
-      "priceBefore": 9.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51fNLh5ZHnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2d1c1b90c299efd2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:16:34+02:00"
-    },
-    {
-      "id": 324906,
-      "name": "Jumbo Hitster Summer Party Brettspiel für Erwachsene, empfohlen ab 16 Jahren, Party-Brettspiel - Spanish Version",
-      "category": "spielzeug",
-      "price": 10.1,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51nIqEwRgPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0fd03d962e724fa",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:15:59+02:00"
-    },
-    {
-      "id": 324905,
-      "name": "Cecotec Mikrowelle mit Grill Proclean 3010 Flatbed, Mikrowelle 20L, 700 W | 6 Stufen, Flacher Hohlraum für Große Speisen, Kompaktes und Modernes Design, mit 3DW",
-      "category": "haushalt",
-      "price": 59.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31cBUwMhrNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f1f299bc9ff1ba4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:15:49+02:00"
     }
   ]
 }
