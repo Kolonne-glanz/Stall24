@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T18:22:19.275971+00:00",
+  "updated_at": "2027-01-02T18:26:19.576264+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 95072,
+      "name": "Gerber Onesies Babyhosen, Unisex, 0 - 12 Monate, 3-teiliges Set zum Kombinieren",
+      "category": "mode",
+      "price": 9.6,
+      "priceBefore": 18.47,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XlRKVTSYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a3929cffe7dcb482",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:25:39+02:00"
+    },
+    {
+      "id": 325170,
+      "name": "RICUVED Strand Malen nach Zahlen Set für Erwachsene Anfänger | Landschaft Malen nach Zahlen 30x40cm Leinwand ohne Rahmen, inkl. Pinsel, Acrylfarben Aufhänger - ",
+      "category": "haushalt",
+      "price": 2.38,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51sPsOZmTdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/34bed6627ddbefd1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:24:44+02:00"
+    },
+    {
+      "id": 24319,
+      "name": "Turtle Beach Stealth 600 kabelloses Multiplattform-Gaming-Headset, PC/PS5 | Schwarz, PS4/PlayStation/Mobil, Bluetooth, 50-mm-Treiber, 80-Std.-Akku, Noise-Cancel",
+      "category": "medien",
+      "price": 58.82,
+      "priceBefore": 109.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NDA4nTVRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d8e4fd35e41e464",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:24:14+02:00"
+    },
     {
       "id": 227473,
       "name": "Der General Universal Frische Zitrone, Allzweckreiniger, 2 x 750 ml, Universalreiniger für hygienische Sauberkeit",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/763bf6e24bcb4857",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:19:19+02:00"
-    },
-    {
-      "id": 140822,
-      "name": "NIVEA Intime Aqua Aloe Reinigungstücher, Packung mit 12 x 15 Stück, Intime Tücher mit Aloe-Wasser und Magnolienextrakten, für empfindliche Haut geeignet",
-      "category": "drogerie",
-      "price": 11.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/316oHrxlS2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/66be5794f87751d6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:18:39+02:00"
-    },
-    {
-      "id": 47977,
-      "name": "Tragbarer Bluetooth Lautsprecher, 36 Std Spielzeit, 6000mAh Akku, Bluetooth 5.4, Lauter Stereo Sound, Verstärkter Bass, IP6 Spritzwasserschutz, LED Licht, Musik",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51rlh8uTwRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73f7102a8b30173e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:17:49+02:00"
-    },
-    {
-      "id": 91623,
-      "name": "HUGO Morrie_Tenn_cnvpu",
-      "category": "mode",
-      "price": 35.33,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EwnJkBWlL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b66b9338500fb8b2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:17:34+02:00"
     }
   ]
 }
