@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:06:34.718219+00:00",
+  "updated_at": "2027-01-02T16:08:19.605888+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 190884,
+      "name": "Russell Hobbs Toaster Textures Plus, 2 Scheiben, Breite Schlitzen, 22601-56 | 6 Bräunungsstufen, Auftau-, Aufwärm-/Stoppfunktion und automatische Brotzentrierun",
+      "category": "haushalt",
+      "price": 24.69,
+      "priceBefore": 41.25,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41FYkysTvYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ffe0402922a84763",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:07:44+02:00"
+    },
+    {
+      "id": 323856,
+      "name": "HOMLYNS Heizdecke Wärmedecke aus Kunstfell, handgefärbt, 130x180 cm, Braun | 700 g/m² Kunstfell, handgefärbt, 9 Heizstufen, automatische Abschaltung nach 2, 4, ",
+      "category": "haushalt",
+      "price": 62.99,
+      "priceBefore": 89.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UMd9WIU+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/be6bcd3631790de2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:06:54+02:00"
+    },
+    {
+      "id": 324990,
+      "name": "mimixiong Babydecke aus 100% Baumwolle - kuschelige Strickdecke ideal als Neugeborene, 100 x 80 cm (Blau)",
+      "category": "baby",
+      "price": 6.99,
+      "priceBefore": 16.08,
+      "discount": 57,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51qtlYqVdaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1e6380215159b270",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:06:49+02:00"
+    },
     {
       "id": 280018,
       "name": "RCB Mountainbike für Erwachsene Damen und Herren, 26/27,5\" Gravelbike,21-Gang Schaltsystem, Aluminiumrahmen, All-Terrain Fahrrad mit Scheibenbremsen, 150 kg Tra",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/0d8261c899a20d8d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:54:04+02:00"
-    },
-    {
-      "id": 619,
-      "name": "Uliptz Bluetooth Kopfhörer Over Ear, Bluetooth 6.0, 65 Stunden Spielzeit | Kopfhörer kabellos mit HiFi-Stereo, 6 EQ-Modi, Eingebautem HD-Mikrofon, Faltbares Hea",
-      "category": "elektronik",
-      "price": 15.94,
-      "priceBefore": 23.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4126N3l+ENL._SL500_.jpg",
-      "url": "https://s.pirat.deals/06c99c1e5fdcff9c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:51:54+02:00"
-    },
-    {
-      "id": 324737,
-      "name": "Sorel YOOT PAC Nylon WP Kinderstiefel, Wasserdichtes Design, Fester Isolierung, Herausnehmbarer Einsatz, Einfaches Anziehen - Unisex",
-      "category": "mode",
-      "price": 28.68,
-      "priceBefore": 42.9,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41eF68+O3vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/93dcb6e9b22b9488",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:50:59+02:00"
-    },
-    {
-      "id": 324736,
-      "name": "LUMEFIT Laufweste für Damen & Herren inkl. 500ml Trinkflasche - Trinkrucksack zum Laufen und Joggen Atmungsaktiv & Reflektierend - Laufrucksack Weste | Trinkwes",
-      "category": "sonstiges",
-      "price": 17.46,
-      "priceBefore": 22.46,
-      "discount": 22,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sY0hkkx8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba6a8eba7d8c8861",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:50:19+02:00"
     }
   ]
 }
