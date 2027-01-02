@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:44:18.577289+00:00",
+  "updated_at": "2027-01-02T04:46:20.341168+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 101710,
+      "name": "JACK & JONES Herren Jjimike Jjevan Cj 977 Moonbeam Jeans, Moonbeam, 27W / 32L",
+      "category": "mode",
+      "price": 12.37,
+      "priceBefore": 21.71,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21t8+RlcUJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9ca38e76e3bf0b4f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:45:04+02:00"
+    },
     {
       "id": 323999,
       "name": "FISCHER Fahrradglocke Mini, passend für alle gängigen Lenker, drehbares Unterteil ermöglicht perfekte Ergonomie, schwarz",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/ce154dc3ae92b280",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:46:39+02:00"
-    },
-    {
-      "id": 323555,
-      "name": "Bontempi | HarmonyTouch - 49-Tasten-Digitaltastatur | mit komplettem Zubehör für einen harmonischen Touch",
-      "category": "spielzeug",
-      "price": 13.1,
-      "priceBefore": 33.9,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419OnwseUuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c6e5b5e9272e240f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:46:34+02:00"
     }
   ]
 }
