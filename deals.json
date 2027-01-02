@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T16:56:19.214723+00:00",
+  "updated_at": "2027-01-02T16:58:19.310606+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325071,
+      "name": "AiQInu Aroma Diffuser 160ml, Kleiner Ultraschall Aromatherapie Raumduft Diffusor für ätherische Öle mit 7-farbigem LED-Licht, BPA-Free, Automatischer Abschaltfu",
+      "category": "haushalt",
+      "price": 10.77,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BF9nY4ZTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e592340b649a7df",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:58:04+02:00"
+    },
+    {
+      "id": 325070,
+      "name": "Ribelli Groß Wäschekorb 156 Liter, Faltbarer Wäschesammler 2 Fächer mit Deckel und Herausnehmbar Wäschesack, Wäschetonne für Waschküche, Bad, Schlafzimmer, Schw",
+      "category": "werkzeug",
+      "price": 13.37,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41355rtsKmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/19527645da20a13f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:58:04+02:00"
+    },
+    {
+      "id": 28952,
+      "name": "Wondersmile Munddusche PRO - TÜV SÜD geprüft* - 100 Tage risikofrei testen -SmoothFlow-Technologie für optimale Zahn- & Zahnfleischpflege - 5 Modi - PowerAkku 3",
+      "category": "drogerie",
+      "price": 59.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gp0TOTWUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a7ac4cb6b997324",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:57:04+02:00"
+    },
+    {
+      "id": 53749,
+      "name": "Laufband für Zuhause Walking Pad - Klappbar Laufbänder Elektrisches Laufbänder Schreibtisch Foldable Treadmill for Home Büro Laufpad Leise Klein 10Km/h Tretmühl",
+      "category": "sonstiges",
+      "price": 136.79,
+      "priceBefore": 579.99,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41edwOg86KL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c9ec366f538c0acd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:56:19+02:00"
+    },
     {
       "id": 312264,
       "name": "Dove Men+Care Deo-Spray Antitranspirant Advanced Invisible Dry 150 ml | Deodorant mit 72 Stunden Schutz gegen Körpergeruch und Achselnässe",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/9d79bc15bcbe929a",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:24:49+02:00"
-    },
-    {
-      "id": 292971,
-      "name": "ARUQO Lichtwecker mit Sonnenaufgang-Simulation, Tageslichtwecker mit 7 Wecktönen, White Noise, 30 sanfte Klänge für Schlafzimmer Dimmbarer Wecker mit Licht Gesc",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41R85ToBkiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/448719f0a034b990",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:23:19+02:00"
-    },
-    {
-      "id": 324819,
-      "name": "Wmcaps Mütze mit LED Licht, USB-C, Akku, warmes Futter, Sycee Blau | Dehnbar-weich, Freihändige Stirnlampe, Wintermütze für Herren, Ideal für Joggen, Hundespazi",
-      "category": "mode",
-      "price": 9.98,
-      "priceBefore": 19.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41syZ-KhmKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2376512be6adbe6c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:22:44+02:00"
-    },
-    {
-      "id": 139256,
-      "name": "BONTEC Monitor Halterung für 13-32 Zoll Monitore 3-9 kg, VESA 75/100mm, Gasdruckfeder Arm, Ergonomischer Bildschirmhalterung, Schwenkbar, Neigbar, Dreht",
-      "category": "elektronik",
-      "price": 23.7,
-      "priceBefore": 29.99,
-      "discount": 21,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31v1dsS9gCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e2b876d0dbc2570",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:20:59+02:00"
-    },
-    {
-      "id": 314341,
-      "name": "PLAYMOBIL City Action Polizeitaucher mit Schatz | 2 Figuren + Unterwasser-Scooter & Meerestiere | Fördert Kreativität | Kinder Spielzeug ab 4 Jahren | 72078",
-      "category": "spielzeug",
-      "price": 10.7,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51jA78rB+hL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6920707bec20d1e6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:20:19+02:00"
     }
   ]
 }
