@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 OUTPUT_FILE = "deals.json"
-API_URL = "https://piratedeals.de/api.php?per=40&sort=neu&range=1440"
+API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
 NTFY_BASE_URL = "https://ntfy.sh"
 
 HEADERS = {
