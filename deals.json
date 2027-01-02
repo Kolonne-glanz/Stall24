@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T07:12:18.157108+00:00",
+  "updated_at": "2027-01-02T07:16:18.533165+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 44658,
+      "name": "Philips AVENT Handmilchpumpe - einfaches Abpumpen, mit Natural-Motion Technologie, BPA-frei (Modell SCF430/01) Transparent",
+      "category": "baby",
+      "price": 19.99,
+      "priceBefore": 34.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41N-kKyQe+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/08257a3b1bc6d419",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:15:49+02:00"
+    },
+    {
+      "id": 308021,
+      "name": "Eastpak MINI BANDOLERA THE ONE SUNDAY GREY",
+      "category": "mode",
+      "price": 11.22,
+      "priceBefore": 30.0,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pcI5vobjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/322e2520efccf1eb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:13:44+02:00"
+    },
+    {
+      "id": 17608,
+      "name": "ULTIMEA 2.1 Soundbar für TV Geräte mit integriertem Subwoofer, APP-Steuerung, 132W All-in-One PC Soundbar für Gaming, TV Lautsprecher mit Verstellbarem Bass, Bl",
+      "category": "elektronik",
+      "price": 59.98,
+      "priceBefore": 98.49,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21nQkSJP6PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/418de95778831860",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:13:34+02:00"
+    },
+    {
+      "id": 308312,
+      "name": "amiyan Baby Jungen Warm Steppjacke Baumwolle Winter Mantel Dicke Kinderjacke Winterjacke Flaum gefüttert Winter Kapuzenjacke mit Bärenohr Outerwear Schwarz, 3-4",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OA6F2IxtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b21cffe688674759",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:12:59+02:00"
+    },
+    {
+      "id": 281158,
+      "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
+      "category": "haushalt",
+      "price": 34.95,
+      "priceBefore": 79.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jdt9UtGNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/607cef7b2997c4db",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:12:19+02:00"
+    },
     {
       "id": 306889,
       "name": "BOSS SW_Crewneck 10280170 01",
@@ -1332,20 +1402,6 @@
       "url": "https://s.pirat.deals/c6c6a07d9e2db44d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T02:11:14+02:00"
-    },
-    {
-      "id": 281158,
-      "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
-      "category": "haushalt",
-      "price": 34.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41jdt9UtGNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/607cef7b2997c4db",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T02:03:14+02:00"
     },
     {
       "id": 243776,
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f6e43aa7ee31dabf",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:01:44+02:00"
-    },
-    {
-      "id": 323820,
-      "name": "WINIX T800 Luftreiniger Alexa 120m² CADR 390 m³/h Allergiker Raucherzimmer | Luftreiniger, Alexa, App-Steuerung, HEPA-Filter gegen Allergien, Staub, Pollen, Rau",
-      "category": "haushalt",
-      "price": 130.56,
-      "priceBefore": 199.0,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41buEORuCgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cbbf20d5cd3e108e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:00:09+02:00"
-    },
-    {
-      "id": 145880,
-      "name": "Severin Eierkocher für 3 Eier mit elektronischer Kochzeitüberwachung | inkl. Messbecher mit Eierstecher, Eier Kocher für ideale Härtestufe, Edelstahl-gebürstet/",
-      "category": "haushalt",
-      "price": 23.39,
-      "priceBefore": 39.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31VKVOxeQcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9beb84bb1ab3769e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:57:04+02:00"
-    },
-    {
-      "id": 323818,
-      "name": "Alpina Reiskocher - 0,6 Liter - 300 Watt - Mit Koch- und Wärmekontrollleuchte - Weiß",
-      "category": "haushalt",
-      "price": 20.38,
-      "priceBefore": 29.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31gR00LrLjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1591b4fc258cf399",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:55:44+02:00"
-    },
-    {
-      "id": 256586,
-      "name": "MONSGA Akku Staubsauger Kabellos 65KPa/70Min mit Ladestation, Duftfunktion | 550W Staubsauger Akku, 7-Stufige Filterung, Anti-Tangle-Bürste, LED-Licht, 1,5L Sta",
-      "category": "haushalt",
-      "price": 109.98,
-      "priceBefore": 179.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fyVPOe+5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/02d3a4e965d33edb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:54:14+02:00"
     }
   ]
 }
