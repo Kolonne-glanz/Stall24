@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T06:38:18.575731+00:00",
+  "updated_at": "2027-01-02T06:40:32.618766+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 193787,
+      "name": "Fossil Halskette Für Männer, Braun, Silber Echtleder Halskette, JF84068040",
+      "category": "mode",
+      "price": 33.92,
+      "priceBefore": 59.0,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31QQIcn-C+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4f764f8f7ff32b36",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:39:54+02:00"
+    },
+    {
+      "id": 324043,
+      "name": "Reyke Schlüsselfinder Key Finder,Remote Finder Drahtloser RF-Gegenstandsfinder mit LED-Taschenlampe für Schlüssel, Brieftasche, Telefon und Haustier-Tracker (RF",
+      "category": "elektronik",
+      "price": 14.53,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41i+GDt8pBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca8ece6c00ee3ebd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:38:29+02:00"
+    },
     {
       "id": 17067,
       "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3/5 mm), 2x Körperaufsätze, Nass- & Trock",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/52f64145ba72ff85",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:30:54+02:00"
-    },
-    {
-      "id": 303844,
-      "name": "Nutrilovers Standmixer Glas NUTRI-BLENDER GLAS Edelstahl Standmixer | 1300W Hochleistungsmixer Smoothie-Maker, 1,75L, 4 Klingen, BPA-frei, Leise, Ice Crush",
-      "category": "haushalt",
-      "price": 79.98,
-      "priceBefore": 129.0,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41FOTnU4eVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fb66652f78395f94",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:30:14+02:00"
-    },
-    {
-      "id": 323790,
-      "name": "Dove Ultra Care Wiederherstellender Conditioner Intensive Repair, 3x 200 ml | Bei Geschädigtem Haar, Für Gestärktes und Genährtes Haar, Verhindert 98% der tägli",
-      "category": "drogerie",
-      "price": 8.85,
-      "priceBefore": 15.76,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41gttKbFQVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/90f3ce836dec5fec",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:30:04+02:00"
     }
   ]
 }
