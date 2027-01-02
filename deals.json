@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:30:49.722423+00:00",
+  "updated_at": "2027-01-02T13:34:18.227701+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292335,
+      "name": "Tribesigns runder Beistelltisch, 2 Ebenen, moderner Nachttisch, kleiner Beistelltisch mit Stauraum für das Sofa, Nachttisch mit Metallrahmen für das Wohnzimmer ",
+      "category": "haushalt",
+      "price": 29.89,
+      "priceBefore": 59.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51xrio7t6JL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e6bce3dc9cc4abc6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:33:04+02:00"
+    },
+    {
+      "id": 324717,
+      "name": "Geox Mädchen Jr Plie' D Ballet Flat, Silber, 36 EU",
+      "category": "mode",
+      "price": 43.99,
+      "priceBefore": 64.95,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3101fdsZlSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/babe261f751da062",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:32:24+02:00"
+    },
+    {
+      "id": 323941,
+      "name": "Russell Hobbs Kaffeemaschine [Brausekopf für optimale Extraktion&Aroma] Adventure (1 bis 8 Tassen, 1,0l Thermokanne, Abschaltautomatik, Tropf-Stopp, 1100W) Filt",
+      "category": "haushalt",
+      "price": 44.95,
+      "priceBefore": 68.29,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410NOzpTsYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f364be24090bcde9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:31:34+02:00"
+    },
     {
       "id": 183993,
       "name": "Cecotec Mikrowelle mit Grill ProClean 3020, 20L - Kapazität | Ready2Clean - Beschichtung, 700 Watt - Leistung, 6 Funktionsstufen, 30 Minuten - Timer, Auftauhmod",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/def63ab7469b5481",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:05:24+02:00"
-    },
-    {
-      "id": 109454,
-      "name": "Parker Jotter Kugelschreiber | Edelstahl mit Chromzierteilen | Mittlere Spitze | Blaue Tinte | Schulsachen und bürobedarf | Geschenkbox",
-      "category": "haushalt",
-      "price": 10.36,
-      "priceBefore": 19.2,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31jj-dXs5ZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0731df87ba4e6ec8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:04:34+02:00"
-    },
-    {
-      "id": 324466,
-      "name": "TERRAVIEW 2L COAT W",
-      "category": "mode",
-      "price": 117.78,
-      "priceBefore": 219.95,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/313zZIBgP-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/7d2d6a2de430a9dd",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:03:49+02:00"
-    },
-    {
-      "id": 324465,
-      "name": "TYMO FLAIGHT HOLO Glätteisen 2-in-1 für Glätten & Locken | Ionen-Haarglätter mit Hohlraum-Design für sichereres Styling, 10 Temperaturstufen & einfache Anwendun",
-      "category": "drogerie",
-      "price": 59.99,
-      "priceBefore": 89.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41EdCyh5f+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6cb871be878c6b79",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:03:04+02:00"
     }
   ]
 }
