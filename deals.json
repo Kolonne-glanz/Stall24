@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T08:42:19.680866+00:00",
+  "updated_at": "2027-01-02T08:44:16.741953+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 22419,
+      "name": "Bosch 3X EXPERT S471 Standard Sanding Block Set | für Farbe auf Holz, Weichholz, Ø 69 x 97 x 26 mm, Mittel/Fein/Superfein, Professional Zubehör Handschleifen",
+      "category": "werkzeug",
+      "price": 3.18,
+      "priceBefore": 7.07,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/512TJDJP2zS._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3075e7bb7f38f10",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:43:34+02:00"
+    },
+    {
+      "id": 324197,
+      "name": "killtec Jungen Winterjacke für Jungen KOW 204 BYS JCKT, 128 | Wassersäule 10.000 mm, verschweißte Nähte, wasserdicht, atmungsaktiv, Wasserdampfdurchlässigkeit 8",
+      "category": "sonstiges",
+      "price": 53.4,
+      "priceBefore": 79.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nIluHmOIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a7fcc26062b044c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:42:59+02:00"
+    },
     {
       "id": 324196,
       "name": "Falechay 3er Pack Unterhemd Herren Tanktop Ärmellos Schwarz-Marine-Olive5XL | 100% Gekämmte Baumwolle,Muskelshirts,Slim Fit,Fitness,Feinripp,Tank Top Männer,Spo",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/f53fcf2754bbef8a",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:21:16+02:00"
-    },
-    {
-      "id": 308937,
-      "name": "TOM TAILOR Damen Alexa Straight Jeans, 10281 - Mid Stone Wash Denim, 30W / 32L",
-      "category": "mode",
-      "price": 31.63,
-      "priceBefore": 49.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318j6wvgY8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/97963d121d154034",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:15+02:00"
-    },
-    {
-      "id": 323929,
-      "name": "Luofanfei Winter Samt Fleece Bettwäsche 200x220 Hellblau Blau Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
-      "category": "haushalt",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/510Ohm2+cVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/25b25bcbf033ba4c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:15+02:00"
     }
   ]
 }
