@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T08:18:19.440871+00:00",
+  "updated_at": "2027-01-02T08:20:35.185932+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324172,
+      "name": "adidas Herren Grand Court Base 00S Shoes, Grey Two/FTWR White/Gum10, 47 1/3 EU",
+      "category": "mode",
+      "price": 35.75,
+      "priceBefore": 65.0,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21B61ib326L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e5662a182ffbef5c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:20:24+02:00"
+    },
+    {
+      "id": 166828,
+      "name": "Kühne Rote Bete Scheiben, 370ml",
+      "category": "lebensmittel",
+      "price": 1.01,
+      "priceBefore": 1.79,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zabwWavbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8394bc397a82b7c8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:20:24+02:00"
+    },
+    {
+      "id": 7880,
+      "name": "Hugo Man Shower Gel 200ml | Ein belebendes Duschgel für den täglichen Gebrauch für Herren, angereichert mit dem ikonischen Duft von Hugo Man",
+      "category": "drogerie",
+      "price": 9.15,
+      "priceBefore": 19.0,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31QiZ759lBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/519551f247e6e608",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:20:19+02:00"
+    },
+    {
+      "id": 324169,
+      "name": "Amazon Basics Beutelloser Zyklonischer Staubsauger Kompakt Leicht, 700W, mit Fugendüse, 78 Dezibel, Schwarz/Blau",
+      "category": "haushalt",
+      "price": 32.94,
+      "priceBefore": 34.96,
+      "discount": 6,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ZxMK78dWS._SL500_.jpg",
+      "url": "https://s.pirat.deals/d3ce76bff57a2827",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:18:24+02:00"
+    },
     {
       "id": 324168,
       "name": "Tommy Hilfiger Damen Tops mit Stretch, Mehrfarbig (White/Grey Heather), S",
@@ -1472,20 +1528,6 @@
       "url": "https://s.pirat.deals/4678762f8e7ad513",
       "source": "piratedeals.de",
       "updated": "2027-01-02T08:02:29+02:00"
-    },
-    {
-      "id": 166828,
-      "name": "Kühne Rote Bete Scheiben, 370ml",
-      "category": "lebensmittel",
-      "price": 1.01,
-      "priceBefore": 1.79,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zabwWavbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8394bc397a82b7c8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:02:19+02:00"
     },
     {
       "id": 324059,
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/4bbb4110e061b814",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:55:39+02:00"
-    },
-    {
-      "id": 323904,
-      "name": "Fezodo Einhorn Halskette mit Buchstaben für Damen - Einhorn Geburtstagsgeschenk für Teenager Mädchen Geschenke, M Halskette Damen Schmuck Geschenk Mädchen 3 4 5",
-      "category": "mode",
-      "price": 11.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-OCxoUdUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c04a9839cbeff6d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:53:29+02:00"
-    },
-    {
-      "id": 285324,
-      "name": "Reer Colour SoftTemp 3in1 Infrarot-Fieberthermometer fürs Baby mit optischem Fieber-Warner weiß",
-      "category": "baby",
-      "price": 15.99,
-      "priceBefore": 30.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31AhNOxje6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b95079db8babb84",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:53:24+02:00"
-    },
-    {
-      "id": 308331,
-      "name": "Damen Stirnbänder Winter Fleece Wärme verdickt Haarbänder 4er-Pack | Elastische warme dicke kuschelige weiche Ohrenwärmer Geschenke für Frauen Weihnachten Einhe",
-      "category": "mode",
-      "price": 8.99,
-      "priceBefore": 16.99,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51CeYamsZ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/41b434c55139361b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:51:14+02:00"
     }
   ]
 }
