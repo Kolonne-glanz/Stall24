@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T09:20:51.776876+00:00",
+  "updated_at": "2027-01-02T09:22:18.725973+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 25477,
+      "name": "bedrop Manuka Propolis Halsspray/Mundspray I Propolis, Anis und echter Manuka-Honig MGO 500+ I Deutsche Herstellung I 30ml",
+      "category": "lebensmittel",
+      "price": 14.99,
+      "priceBefore": 16.89,
+      "discount": 11,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41l3G30JKlL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b83aa345884e873d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:21:24+02:00"
+    },
+    {
+      "id": 295914,
+      "name": "ZIOVO Neuestes Android 17 Tablet, iWawa, Tablet 10,1 Zoll mit Eva Case | 30GB RAM+TF 4TB, Widevine L1, WiFi 6, Octa-Core, BT 5.1, Elternkontrolle, 6000mAh, Blau",
+      "category": "elektronik",
+      "price": 109.99,
+      "priceBefore": 179.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51N5phTst4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2bae28e3359e92dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:20:29+02:00"
+    },
     {
       "id": 324234,
       "name": "adidas Unisex Predator League Firm Ground Football Boots Shoes, Core Black/FTWR White/Lucid Red, 43 1/3 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/def7e05b7d18de8d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T01:00:59+02:00"
-    },
-    {
-      "id": 323658,
-      "name": "AcclaFit Smartwatch Damen Herren, 1,85\" HD Touch Fitnessuhr mit Telefonfunktion, 140+Sportmodi Smart Watch Fitness Tracker mit Pulsmesser Schlafmonitor Schrittz",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 139.99,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41mcUfBznEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b5f70e32cef43d6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:00:09+02:00"
-    },
-    {
-      "id": 323964,
-      "name": "Bassdash Herren T Shirt Angelhemd ultraweich Baumwollmischung UPF 50+ langärmelig UV-Sonnenschutz lässiges Performance",
-      "category": "mode",
-      "price": 9.44,
-      "priceBefore": 14.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31NojnYkMPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ed367881ff75851",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:00:09+02:00"
     }
   ]
 }
