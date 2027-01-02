@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T17:30:45.524141+00:00",
+  "updated_at": "2027-01-02T17:32:31.650625+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323750,
+      "name": "New Era MLB The League 9Forty Verstellbare Basecap Toronto Blue Jays - Offizielle Teamfarben",
+      "category": "sonstiges",
+      "price": 18.0,
+      "priceBefore": 28.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414wzpyOVKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a426d51c5dba1028",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:31:39+02:00"
+    },
+    {
+      "id": 235014,
+      "name": "Militär Smartwatch Herren mit GPS, 1500 mAh Akku, Taschenlampe, Kompass | 1,7\" HD Fitnessuhr mit 110+ Sportmodi, IP68 Wasserdicht, 24H Herzfrequenz/SpO2, Schlaf",
+      "category": "elektronik",
+      "price": 66.49,
+      "priceBefore": 99.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/5148DaIpV8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ebcb2dba6c32b5b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:31:39+02:00"
+    },
+    {
+      "id": 185782,
+      "name": "Yaheetech 183 cm künstlicher Weihnachtsbaum mit Schnee und 64 Kiefernzapfen | (Ø ca.106 cm) Tannenbaum mit 920 Spitzen & Metallständer, Schwer entflammbar, Schn",
+      "category": "haushalt",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51He0EyQ1IL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b35006036add97d8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:30:54+02:00"
+    },
     {
       "id": 136486,
       "name": "Topfinel Kissenbezug 40x40 creme Kordsamt 2er Set gestreiftes Muster Kissenbezüge Kissenhülle Dekokissen Sofakissen Couchkissen Dekokissen Zierkissenbezug Deko ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/51dfd703c828501c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:46:54+02:00"
-    },
-    {
-      "id": 212966,
-      "name": "Osram LED Base Classic B 40 Warmweiß 2700 K 4,9 W 470 lm",
-      "category": "haushalt",
-      "price": 6.43,
-      "priceBefore": 11.39,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41YpjtQY9vL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e02bb514622a8e61",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:46:44+02:00"
-    },
-    {
-      "id": 324864,
-      "name": "hummel Kinder hmlEssential Trainingsshorts, Blau, Größe 128",
-      "category": "sonstiges",
-      "price": 7.23,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31d1IYFnCgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/523c6f1bf356690c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:46:34+02:00"
-    },
-    {
-      "id": 324863,
-      "name": "MICHAEL KORS MD SHLDR OPTIC WHITE",
-      "category": "mode",
-      "price": 94.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31O1AcFysFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e6a0600816cdc68",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:46:04+02:00"
     }
   ]
 }
