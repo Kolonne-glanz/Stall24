@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:38:17.750733+00:00",
+  "updated_at": "2027-01-02T03:44:17.674036+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 241774,
+      "name": "Anker Nano 5000mAh Powerbank, 22,5W Max, Faltbarer USB-C Stecker | Kompatibilität: iPhone 18/17 / 16/15, Samsung Galaxy S26 / S25, Note 20/10, Huawei, iPad Pro/",
+      "category": "elektronik",
+      "price": 19.98,
+      "priceBefore": 24.99,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31WtUq7WTuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/95223cefd32cdd17",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T04:41:19+02:00"
+    },
     {
       "id": 315391,
       "name": "JACK & JONES Kunstlederjacke Herren,Schwarz-2,S",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/3e9f5b393d0280d6",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:39:54+02:00"
-    },
-    {
-      "id": 89909,
-      "name": "HAZET Magnet Schale, ⌀ 150 mm 197-3, Praktischer Helfer für die Werkstatt | Ø 150 mm, 378 g, 150 mm, Aufbewahrung von Kleinteilen wie z.B. Verschraubungen etc, ",
-      "category": "elektronik",
-      "price": 6.71,
-      "priceBefore": 7.49,
-      "discount": 10,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41LyIHQb48L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e253d1e6f4b8b335",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:39:19+02:00"
     }
   ]
 }
