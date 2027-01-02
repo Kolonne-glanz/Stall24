@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T12:56:19.042615+00:00",
+  "updated_at": "2027-01-02T12:58:19.744405+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324671,
+      "name": "Philips Smoothiemaker Blend & Go 3000 Serie, Silber, 350 W | Standmixer, 0,6 L Becher, 2 Geschwindigkeitsstufen, spülmaschinenfest, inkl. To-Go-Deckel (HR2671/0",
+      "category": "haushalt",
+      "price": 30.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21mul7lfTTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c1beac35802fd92",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:57:49+02:00"
+    },
+    {
+      "id": 323960,
+      "name": "Ravensburger Kinderspiel Paw Patrol Memory - Spiele-Klassiker ab 3 Jahre | Spiel für 2-8 Spieler, 32 Karten-Paare, Merkspiel für Paw Patrol Fans, Geschenk für J",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 17.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ZZcaInc8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/173f27fb8c37d76e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:57:09+02:00"
+    },
     {
       "id": 290955,
       "name": "BOSS B Logo_Shorts 10269522 01",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/fb81517611055295",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:38:04+02:00"
-    },
-    {
-      "id": 324419,
-      "name": "Helly Hansen Herren HP Fleece Jacke 2.0, Ebenholz, XL",
-      "category": "sonstiges",
-      "price": 90.15,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/319HmHsLttL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d22370249259054d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:37:54+02:00"
-    },
-    {
-      "id": 324418,
-      "name": "SONGMICS Aufbewahrungsbox für Weihnachtskugeln, 96 Fächer, Unterbettkommode | 96,5 x 33,5 x 17,5 cm, je 7,6 cm, Trennwände, Reißverschluss, Griffe, kirschrot, T",
-      "category": "haushalt",
-      "price": 18.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ojoQ5P4qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ba58b80067f04921",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:37:34+02:00"
     }
   ]
 }
