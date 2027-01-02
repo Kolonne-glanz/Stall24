@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:38:32.991929+00:00",
+  "updated_at": "2027-01-02T04:40:34.312347+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323998,
+      "name": "Calvin Klein Herren T-Shirt Kurzarm Standard Logo mit Rundhalsausschnitt, Blau (Breezy Blue), XL",
+      "category": "mode",
+      "price": 10.4,
+      "priceBefore": 21.0,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312EJQLgKhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89475d6dfdc30c46",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:39:49+02:00"
+    },
     {
       "id": 323997,
       "name": "Lelepet Hundemantel Winter Jacke für Extra Große Hunde, Wasserdicht Warmer Hunde Winterjacke, Wendbarer Winddicht Hundejacke mit Klettverschluss, Orange 3XL",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
       "url": "https://s.pirat.deals/900ea98ea1e31cb0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:45:49+02:00"
-    },
-    {
-      "id": 322319,
-      "name": "Barbie Deluxe Style Puppe und Zubehör Nr. 13 | Modepuppe mit pinkem Barbiecore-Top mit Puffärmeln, Minirock, rosa Tasche, Sonnenbrille, JJN76",
-      "category": "spielzeug",
-      "price": 17.48,
-      "priceBefore": 22.99,
-      "discount": 24,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31-UQ3NObcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/494de5148e50db77",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:45:49+02:00"
     }
