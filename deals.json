@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:48:20.853811+00:00",
+  "updated_at": "2027-01-02T17:52:19.376816+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316773,
+      "name": "JETech Schutzfolie für iPhone 18 Pro/17 Pro, 3 Stück | 9H Gehärtetes Glas Displayschutzfolie, HD Klar, Kratzschutz, Einfache Installationshilfe",
+      "category": "elektronik",
+      "price": 6.44,
+      "priceBefore": 7.99,
+      "discount": 19,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51kmycO3VeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ec07d22e84ba9025",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:50:39+02:00"
+    },
+    {
+      "id": 57948,
+      "name": "Garmin HRM 200 - Herzfrequenz-Brustgurt zur Messung präziser Herzfrequenz- und HFV-Daten, Batterielaufzeit von bis zu 1 Jahr, waschmaschinenfester Gurt, größenv",
+      "category": "sonstiges",
+      "price": 58.65,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31SwwLqIhbL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abd2ac40dd84b067",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:48:04+02:00"
+    },
     {
       "id": 282638,
       "name": "camel active 309352-6F90",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/cb3b39f2bd2d61bc",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:00:54+02:00"
-    },
-    {
-      "id": 199293,
-      "name": "uvex LGL 42 Sonnenbrille, blue grey/blue, one size | starker Schutz vor Sonnenstrahlung - inkl. uvex Schriftzug auf den Bügeln",
-      "category": "sonstiges",
-      "price": 25.99,
-      "priceBefore": 49.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31xVwpuXMHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/084489611f18b4fb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:00:04+02:00"
-    },
-    {
-      "id": 324882,
-      "name": "CLIDOR Vorratsgläser mit Deckel, Eckig - 5x 1050ml, 3mm Glasdicke | Erhöhte Glasstärke, Vorratsdosen mit Deckel luftdicht, Aufbewahrungsbox Küche für alle Leben",
-      "category": "haushalt",
-      "price": 25.94,
-      "priceBefore": 38.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51YAD4f4QEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6765704da34ee96f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:59:24+02:00"
     }
   ]
 }
