@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:12:36.304509+00:00",
+  "updated_at": "2027-01-02T05:16:19.239632+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 1926,
+      "name": "Kitsure Duschablage ohne Bohren, Badezimmer organizer, Large, Schwarz | 2-Pack Duschablagen, schnell trocknendes Badregal mit großer Kapazität, langlebige Shamp",
+      "category": "haushalt",
+      "price": 13.27,
+      "priceBefore": 19.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PZjUqvuwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9cc355ae317972c1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:15:09+02:00"
+    },
     {
       "id": 324008,
       "name": "Powerbank 26800 mAh mit integriertem Kabel, 22,5 W & 6 Ausgängen | Integrated 4 Kabel & 3 Ausgänge, 22.5W Schnellladen, LED-Anzeige, Reise-Essential für iPhone/",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/df982c709ddf98fc",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:51:49+02:00"
-    },
-    {
-      "id": 323756,
-      "name": "G-Star Men's Zip Pocket 3D Skinny Cargo Pants 2.0 Grün (Orphus D24307-E172-722) 32W / 32L",
-      "category": "mode",
-      "price": 79.47,
-      "priceBefore": 120.0,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31QSCqx6pIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1efb147e97b85f24",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:51:24+02:00"
     }
   ]
 }
