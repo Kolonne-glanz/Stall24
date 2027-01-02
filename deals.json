@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T11:40:33.721286+00:00",
+  "updated_at": "2027-01-02T11:42:18.782925+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 264406,
+      "name": "Anybear Elektrisch Kegelmahlwerk Kaffeemühle, EasyClean, Antistatik, Memory | 50 mm Kegelmahlwerk aus Edelstahl; Touchscreen; 20 Mahlgrade; Zeit Tassenmodus; Si",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 177.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41JBPMe1ijL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bbc6aa8394f04dfb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:40:59+02:00"
+    },
+    {
+      "id": 157414,
+      "name": "UGREEN 100W USB C Ladegerät 6-Port, 65W Desktop Ladestation, Laptop Charger | platzsparend für Schreibtisch, PPS Schnellladegerät, kompatibel mit MacBook Pro/Ai",
+      "category": "elektronik",
+      "price": 32.27,
+      "priceBefore": 49.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31JvdND4kgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bf4e8f4eb97e7be",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:40:44+02:00"
+    },
+    {
+      "id": 257585,
+      "name": "Revolution Reloaded Eyeshadow Palette, Mattes & Shimmer, 15 Shades | Stark Pigmentierte, Langanhaltende Farbtöne, Vegan & Tierversuchsfrei, 16,5g",
+      "category": "drogerie",
+      "price": 7.34,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rM4eUOpBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abd4dd70e40f9fe5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:40:34+02:00"
+    },
     {
       "id": 324513,
       "name": "STANLEY 1913 Flip Straw Trinkflasche mit Strohhalm 0.7L - Thermobecher Kühlt 10 Stunden - 3 Tage Eisgekühlt - BPA-frei - Auslaufsicher - Für Getränkehalter - Sp",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ee576c34faca911e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:36:49+02:00"
-    },
-    {
-      "id": 217332,
-      "name": "Aogled 3 Stück LED Sterne Weihnachtsdeko – 10 LEDs pro Stern, Warmweiß, batteriebetrieben, mit Timer für Fenster, Zuhause, Baum, Party, Hochzeit, Schlafzimmer &",
-      "category": "elektronik",
-      "price": 5.0,
-      "priceBefore": 7.68,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/513zFKTiTvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f068b9fdcfb720ce",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:35:24+02:00"
-    },
-    {
-      "id": 94481,
-      "name": "Fitbit Google Versa 4 Smartwatch Fitness Tracker enthält eine 3 monatige Google Health Premium Mitgliedschaft, 6 Tage Akkulaufzeit – Kompatibel mit Android/iOS,",
-      "category": "elektronik",
-      "price": 119.0,
-      "priceBefore": 229.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bM+XTHU6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/59b88a04613d918d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:35:19+02:00"
-    },
-    {
-      "id": 324262,
-      "name": "Elektrischer Folienrasierer: Tragbarer Mini-Elektrorasierer für Bart & Gesicht – IPX7 wasserdicht, kabellos, LED-Display, USB-C-Schnellladung, Präzisionsklingen",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 129.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ocwegNMuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c1578aea69297fa2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:33:59+02:00"
     }
   ]
 }
