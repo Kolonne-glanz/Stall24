@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:12:17.886165+00:00",
+  "updated_at": "2027-01-02T16:16:19.239949+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 264635,
+      "name": "TIMBER RIDGE Campingstuhl Faltbar 150kg mit Verstellbarer Lendenstütze | Klappstuhl mit Getränkehalter Tragetasche Angelstuhl Faltstuhl Hochlehner Sessel für Ca",
+      "category": "sonstiges",
+      "price": 37.99,
+      "priceBefore": 67.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41S3YSvS-cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/201778a7a82774df",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:14:29+02:00"
+    },
+    {
+      "id": 324998,
+      "name": "FLEXISPOT Massivholzbett JAPANDI Bettgestell werkzeuglos, bis 700kg | Futon Bettgestell 90x200, Gummibaumholz, japanisches bett, inkl. Lattenrost, Zapfenverbind",
+      "category": "haushalt",
+      "price": 314.99,
+      "priceBefore": 489.98,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41JIgESS5cL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a80c2c42e00b6e3c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:14:19+02:00"
+    },
+    {
+      "id": 324997,
+      "name": "Ravensburger Disney Villainous: Tückische Fluten - Brettspiel ab 10 Jahre | Deutsche Ausgabe der 7. Erweiterung von Villainous, Spiel für 2 Spieler, Gesellschaf",
+      "category": "spielzeug",
+      "price": 14.43,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ftwDq-sgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/35a1441d55ddeeca",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:13:34+02:00"
+    },
     {
       "id": 324996,
       "name": "Heizkissen für Rücken Schulter Nacken 60x100cm Wärmekissen mit Taillenriemen, Schnelle Erwärmung, 6 Heizstufen, Rückenwärmer Abschaltautomatik Timer, Flanell, m",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/04e8406c5df60275",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:56:39+02:00"
-    },
-    {
-      "id": 324747,
-      "name": "Geox J Borealis B Schwarz 33 EU",
-      "category": "mode",
-      "price": 26.04,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41684+S6j5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/a420f4107a416e8a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:56:24+02:00"
-    },
-    {
-      "id": 324746,
-      "name": "Geox JUNIOR Boy J RANN-E Boy A Sneakers Black/LT Ivory 24_EU",
-      "category": "mode",
-      "price": 14.48,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412GOvZSxDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d945ccebc504434",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:56:04+02:00"
-    },
-    {
-      "id": 324745,
-      "name": "Geox JUNIOR J Loftus Girl B Aqua/White 25_EU",
-      "category": "mode",
-      "price": 15.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21wTTTMSKJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26ab6f19faa252a6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:55:54+02:00"
     }
   ]
 }
