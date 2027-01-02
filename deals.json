@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T07:58:19.592322+00:00",
+  "updated_at": "2027-01-02T08:01:02.520524+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 254867,
+      "name": "Lamicall Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe, Mini Kompressor | [5X Schneller] 150PSI Fahrrad Pumpe für alle Ventile, für Auto, E-Bike, Motorrad, ",
+      "category": "sonstiges",
+      "price": 32.99,
+      "priceBefore": 49.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/510rVRcTrQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9023e90d635f74c4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:00:09+02:00"
+    },
+    {
+      "id": 324132,
+      "name": "PUMA Unisex Icra Trainer SD Shoes, Peacoat-Puma White, 43 EU",
+      "category": "mode",
+      "price": 24.3,
+      "priceBefore": 54.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/3182sqVvk+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5cc562b3ec9135b5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:58:44+02:00"
+    },
     {
       "id": 206054,
       "name": "Weber Smokey Joe Holzkohlegrill | Tragbares Design, Porzellanemaillierter Deckel und Kessel, 37 cm Grillfläche, Schwarz",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/11377f875f9bbb46",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:21:09+02:00"
-    },
-    {
-      "id": 58020,
-      "name": "Nano-MALS Hasbro Stardream das Einhorn elektronisches Fidget-Tierchen, Lila",
-      "category": "spielzeug",
-      "price": 4.0,
-      "priceBefore": 19.99,
-      "discount": 80,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419eynv0A4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c8b1d8deb34ed17f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:18:14+02:00"
-    },
-    {
-      "id": 96910,
-      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
-      "category": "drogerie",
-      "price": 9.9,
-      "priceBefore": 16.97,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e01b4e3f2a7e76e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:16:34+02:00"
     }
   ]
 }
