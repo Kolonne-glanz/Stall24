@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T18:10:35.525008+00:00",
+  "updated_at": "2027-01-02T18:12:40.662983+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325160,
+      "name": "SONGMICS Schuh-Organizer, 2 Stück, stapelbar, für bis zu 32 Paar Schuhe | Schuhaufbewahrung platzsparend, verstellbare Trennwände, Deckel transparent, taubengra",
+      "category": "haushalt",
+      "price": 27.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/411IQzsIn-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/676028c7bbd194c2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:12:04+02:00"
+    },
+    {
+      "id": 94267,
+      "name": "Logitech MK270 Kabelloses Set mit Tastatur und Maus für Windows | 2,4 GHz kabellos, Kompakte Maus, 8 Sondertasten, 2 Jahre Batterielaufzeit, Für PC, Laptop, Deu",
+      "category": "elektronik",
+      "price": 18.29,
+      "priceBefore": 29.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MpQTsgnML._SL500_.jpg",
+      "url": "https://s.pirat.deals/a65f65b3a31637a1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:11:29+02:00"
+    },
+    {
+      "id": 325158,
+      "name": "C-förmiger Beistelltisch Mit Einstellbarer Höhe, Kaffee-/Teetisch Aus Metall, Schmaler Beistelltisch Zum Einschieben Unter Das Schlafsofa, TV-Tablett, Snacktisc",
+      "category": "haushalt",
+      "price": 12.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51sJouXDl3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c1e5d1c1ac49e606",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:11:19+02:00"
+    },
+    {
+      "id": 256373,
+      "name": "Brasilianische schwarze Bohnen CAMIL - Feijão Preto CAMIL 1kg",
+      "category": "lebensmittel",
+      "price": 4.99,
+      "priceBefore": 7.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iWixyaChL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c3c7d1ce598778fc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:10:39+02:00"
+    },
+    {
+      "id": 324982,
+      "name": "DEGGE Akku Schneefräse - 2X 3.0Ah / 20V / 30 cm Elektrischer Schneeschieber | Schneehöhe 15 cm, Wurfweite 8 cm, 90° Einstellbar, Schneeschaufel mit Akku und Lad",
+      "category": "garten",
+      "price": 134.97,
+      "priceBefore": 199.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41xzeF2zL+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4ec3d49b682e8813",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:10:34+02:00"
+    },
     {
       "id": 53749,
       "name": "Laufband für Zuhause Walking Pad - Klappbar Laufbänder Elektrisches Laufbänder Schreibtisch Foldable Treadmill for Home Büro Laufpad Leise Klein 10Km/h Tretmühl",
@@ -2370,20 +2440,6 @@
       "updated": "2027-01-02T17:00:54+02:00"
     },
     {
-      "id": 324982,
-      "name": "DEGGE Akku Schneefräse - 2X 3.0Ah / 20V / 30 cm Elektrischer Schneeschieber | Schneehöhe 15 cm, Wurfweite 8 cm, 90° Einstellbar, Schneeschaufel mit Akku und Lad",
-      "category": "garten",
-      "price": 136.97,
-      "priceBefore": 199.99,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xzeF2zL+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ec3d49b682e8813",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T17:00:49+02:00"
-    },
-    {
       "id": 324981,
       "name": "Rise of the Ronin™",
       "category": "medien",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/45b7dc4e6a20f3cc",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:15:14+02:00"
-    },
-    {
-      "id": 308240,
-      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
-      "category": "elektronik",
-      "price": 99.99,
-      "priceBefore": 299.99,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8f4380d7ad9384fc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:15:04+02:00"
-    },
-    {
-      "id": 316998,
-      "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
-      "category": "haushalt",
-      "price": 66.99,
-      "priceBefore": 99.95,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412qyUk-P0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd384f962295bbe8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:12:59+02:00"
-    },
-    {
-      "id": 169911,
-      "name": "Ewedoos Weite Hosen Damen Stoffhose Elegant Anzughose Wide Leg Stretch Hose Damen Hohe Taille Palazzo Hosen mit Taschen für Büro Freizeit Business Outfit",
-      "category": "mode",
-      "price": 24.97,
-      "priceBefore": 39.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Ol9Rksi9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/91265099d605b0e1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:12:54+02:00"
-    },
-    {
-      "id": 161360,
-      "name": "ECOVACS X12S OMNICYCLONE Saugroboter mit Wischfunktion, OZMO Roller 3.0 | 53AW Blast, 27.000 Pa, FocusJet 2.0 zur Fleckenvorlösung, ultraschneller PowerBoost, A",
-      "category": "haushalt",
-      "price": 799.0,
-      "priceBefore": 0.0,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41NtgvmbFuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f8434baec87b6d27",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:12:49+02:00"
     }
   ]
 }
