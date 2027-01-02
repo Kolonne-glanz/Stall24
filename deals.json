@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T12:40:46.424463+00:00",
+  "updated_at": "2027-01-02T12:42:18.471540+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324643,
+      "name": "Tommy Hilfiger Damen Weste Mock Neck mit Reißverschluss, Schwarz (Black), 54",
+      "category": "mode",
+      "price": 32.83,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41e5dv+fSUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/402af8280933a412",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:41:59+02:00"
+    },
+    {
+      "id": 324642,
+      "name": "Tommy Hilfiger Boy's Brand Love Ls Kb0kb10642 L/S T-Shirt (1er Pack), Blau (Dunkelblau), 16 Jahre",
+      "category": "mode",
+      "price": 19.3,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415S94gfVUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ab08dd3ec90ae25",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:41:49+02:00"
+    },
+    {
+      "id": 324641,
+      "name": "iRobot Roomba Plus 576 Saugroboter, AutoWash Basis, Heißwasser-Wischmopp | iRobot 25KPa, automatische Entleerung 90 Tage, Multifunktionsstation, Waschen & Heißt",
+      "category": "haushalt",
+      "price": 392.23,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BYQpZgfxL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b731db8e49339717",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:41:09+02:00"
+    },
     {
       "id": 93217,
       "name": "Lenovo Legion Pro 27UD-10 | 27\" UHD OLED Gaming Monitor | 3840x2160 | 16:9 | 240Hz | 0.03ms Reaktionszeit | USB-C | DispleyPort | HDMI | USB-A | 3-seitig-Panel ",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/b743f273ecfc600e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:31:44+02:00"
-    },
-    {
-      "id": 324389,
-      "name": "Brütting Mount Moran Trekkingsstiefel, Blau/Marine/Lemon, 33 EU",
-      "category": "mode",
-      "price": 28.37,
-      "priceBefore": 79.95,
-      "discount": 65,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Xf5BCRWaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/715d4e3a6f23a584",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:31:34+02:00"
-    },
-    {
-      "id": 127446,
-      "name": "Braun NEVO Rasierer Herren Elektrisch, NEVO17005C, Silber | Elektrorasierer mit AeroTouch-Technologie für Eine Sanfte Rasur Ohne Kompromisse, Inkl. Pflegesystem",
-      "category": "drogerie",
-      "price": 489.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51KvgaMfhSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2216a0e3f028d634",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:31:34+02:00"
-    },
-    {
-      "id": 324388,
-      "name": "The Drop Damen Giselle Midi-Sweatkleid, asymmetrischer Ausschnitt, Schwarz, S",
-      "category": "mode",
-      "price": 15.08,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/318eaZS7s-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/ac140861bc005234",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:31:14+02:00"
     }
   ]
 }
