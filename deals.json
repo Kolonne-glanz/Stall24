@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T14:06:21.427785+00:00",
+  "updated_at": "2027-01-02T14:08:43.285580+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297115,
+      "name": "G.I.G.A. DX Damen Winterjacke mit Kapuze/Funktionsjacke in Daunenoptik GW 12 WMN QLTD JCKT, 42",
+      "category": "sonstiges",
+      "price": 59.13,
+      "priceBefore": 149.95,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31b2SPlJQvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6bd42d0110552354",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:07:44+02:00"
+    },
+    {
+      "id": 25000,
+      "name": "Arendo - Schüssel Set mit Deckel – 4er Set - Salatschüssel Rührschüssel - Schüsselset in verschiedenen Größen – lebensmittelecht – Spülmaschinen und Mikrowellen",
+      "category": "haushalt",
+      "price": 16.86,
+      "priceBefore": 25.85,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314OH3P3meL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4bbb4110e061b814",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:07:39+02:00"
+    },
+    {
+      "id": 122330,
+      "name": "Listerine Cool Mint Intensiv Mundspülung, 1000 ml | antibakterielles Mundwasser mit ätherischen Ölen, optimale Ergänzung zur täglichen Mundpflege, Geschmack mit",
+      "category": "drogerie",
+      "price": 4.0,
+      "priceBefore": 6.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PUDklz34L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f3edf21344f3270",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:07:34+02:00"
+    },
+    {
+      "id": 198254,
+      "name": "LEGO Classic LEGO Bausteine Starterkoffer - Farben sortieren 10713 | Spielzeug ab 4 Jahren für Jungen und Mädchen, mit Steinen, Augen, Rädern und Formen zum Bau",
+      "category": "spielzeug",
+      "price": 12.99,
+      "priceBefore": 19.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51k653umGiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08809c77a56c0fb1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:06:49+02:00"
+    },
     {
       "id": 18658,
       "name": "JACK & JONES Herren Trunks 7er Pack – Bequeme Baumwoll-Stretch Unterhosen mit Elastikbund",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/1bacf2b260b17218",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:51:54+02:00"
-    },
-    {
-      "id": 324536,
-      "name": "Kappa Unisex Stylecode: 243046fur Shab Fur Sneaker,Braun,37 EU",
-      "category": "mode",
-      "price": 56.95,
-      "priceBefore": 59.95,
-      "discount": 5,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Gcoi-XemL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa5378abcf543bc2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:51:24+02:00"
-    },
-    {
-      "id": 306431,
-      "name": "BOSS Herren Re.Maine BC-C Re.Maine Bc-c, Blau, 34W / 30L",
-      "category": "mode",
-      "price": 73.39,
-      "priceBefore": 119.95,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BXq65ahgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3f646d6851335c50",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:51:09+02:00"
-    },
-    {
-      "id": 228296,
-      "name": "Prophete URBANICER 3.0 Urban Kompakt-E-Bike 20\", Grün | AEG 250W Mittelmotor,70 Nm, 110 km Reichweite, 7-Gang, Hydraulische Scheibenbremsen, Prophete LED-Beleuc",
-      "category": "sonstiges",
-      "price": 0.0,
-      "priceBefore": 0.0,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JlHy53ilL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d15d3b509cbfc61e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:51:04+02:00"
-    },
-    {
-      "id": 17424,
-      "name": "roborock Saros 20 Saugroboter mit Wischfunktion&angebbarem Wischmopp, AdaptiLift Chassis 3.0, 36,000 Pa Saugkraft, Autonomes StarSight System 2.0, DirTect-Techn",
-      "category": "haushalt",
-      "price": 799.0,
-      "priceBefore": 0.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314oWUiTyWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5309a6b53697d821",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:50:19+02:00"
     }
   ]
 }
