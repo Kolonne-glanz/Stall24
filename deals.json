@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:46:18.235748+00:00",
+  "updated_at": "2027-01-02T06:48:17.835495+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 5137,
+      "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
+      "category": "elektronik",
+      "price": 64.98,
+      "priceBefore": 169.98,
+      "discount": 62,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21nCJ2TgFvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a849a80575001c0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:47:24+02:00"
+    },
     {
       "id": 323178,
       "name": "Mein erstes Jahr Babyalbum - Lebenskompass® - Erinnerungsbuch Baby - PURE | Babybuch zum Eintragen - Geschenk zur Geburt",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/4a0f36f91d28e8a1",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:34:04+02:00"
-    },
-    {
-      "id": 287917,
-      "name": "Mavivegue Schuhregal 6 Ebenen Metall mit Haken und Seitentasche | Schuhaufbewahrung Schuhständer für 24-30 Paar Schuhe, Platzsparende Schuhablage für Flur, Trep",
-      "category": "haushalt",
-      "price": 17.99,
-      "priceBefore": 26.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51qxMSOtVLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eba1e417bfb58afa",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:33:59+02:00"
     }
   ]
 }
