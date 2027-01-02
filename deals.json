@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T11:04:20.266272+00:00",
+  "updated_at": "2027-01-02T11:06:19.441992+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324468,
+      "name": "COOFANDY Herren Hemd Langarm Freizeithemd Regular Fit Casual Sommerhemd Kariertes Herrenhemden Hellgrün L",
+      "category": "mode",
+      "price": 14.99,
+      "priceBefore": 26.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41DyTE6QJVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/def63ab7469b5481",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:05:24+02:00"
+    },
+    {
+      "id": 109454,
+      "name": "Parker Jotter Kugelschreiber | Edelstahl mit Chromzierteilen | Mittlere Spitze | Blaue Tinte | Schulsachen und bürobedarf | Geschenkbox",
+      "category": "haushalt",
+      "price": 10.36,
+      "priceBefore": 19.2,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31jj-dXs5ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0731df87ba4e6ec8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:04:34+02:00"
+    },
     {
       "id": 324466,
       "name": "TERRAVIEW 2L COAT W",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/8b6dd86ebcfdd574",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:04:39+02:00"
-    },
-    {
-      "id": 324216,
-      "name": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered Coaching - Up to 7 Days’ Battery Life - W",
-      "category": "elektronik",
-      "price": 84.03,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41+jm+LvfsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/624d2bed10be4d96",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:04:04+02:00"
-    },
-    {
-      "id": 78155,
-      "name": "Steingut Geschirrset 6-tlg. Suppenteller 6 Personen Manhattan, Cooles Urbanes Steingut Tiefe Teller Set, Pasta Teller Tief Groß - Pure Living in matt Schwarz",
-      "category": "haushalt",
-      "price": 29.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41-I+DHkiBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c98055b15a0b1058",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:03:49+02:00"
     }
   ]
 }
