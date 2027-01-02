@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:26:20.278061+00:00",
+  "updated_at": "2027-01-02T11:28:18.230458+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 254555,
+      "name": "TOM TAILOR Jungen Kinder Tom Skinny Fit Jeans",
+      "category": "mode",
+      "price": 20.18,
+      "priceBefore": 35.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Dxlv2r7+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc4077dab652012",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:27:14+02:00"
+    },
     {
       "id": 309400,
       "name": "SanDisk microSD Express Speicherkarte 256 GB Funktioniert mit Nintendo Switch™ 2 (5,3K, 4K UHD & RAW-Bildaufnahmen, Lesen bis zu 880 MB/s & Schreiben bis zu 650",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/41eU5pQieHL._SL500_.jpg",
       "url": "https://s.pirat.deals/74a4f02e3a05b804",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:24:49+02:00"
-    },
-    {
-      "id": 104717,
-      "name": "Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle | Dunkelgrau · Steghöhe 15cm · Oeko-Tex Zertifiziert · Premium Jersey · Elastikband · S",
-      "category": "haushalt",
-      "price": 6.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xMXcHuoGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/342ae21b7a52a16e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:24:49+02:00"
     }
