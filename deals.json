@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T08:54:17.863951+00:00",
+  "updated_at": "2027-01-02T08:58:20.604086+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 199528,
+      "name": "deuter Voyager 65+10 Reiserucksack mit Reiserucksack",
+      "category": "sonstiges",
+      "price": 194.25,
+      "priceBefore": 300.0,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jZOoteCdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b51d1cb7267883d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:57:14+02:00"
+    },
+    {
+      "id": 324211,
+      "name": "AIMEOKO Eisregen Lichterkette LED, 8 Leuchtmodi Dimmbar mit EU stecker, Eisregen Lichtervorhang mit Remote Timer, Außen Innen Deko für Weihnachten Garten Party ",
+      "category": "haushalt",
+      "price": 9.65,
+      "priceBefore": 13.41,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51zbZe85+4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d5a8dbf9d2ce45d0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:56:44+02:00"
+    },
+    {
+      "id": 183175,
+      "name": "Liebeskind Berlin Armbanduhr LT-0458-MQ Edelstahl IP Roségold",
+      "category": "mode",
+      "price": 49.99,
+      "priceBefore": 149.9,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31eFqjctH2L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c2fd11c16c070e1a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:56:29+02:00"
+    },
+    {
+      "id": 324209,
+      "name": "FALARY Sneaker Socken Herren Damen Kurzsocken Baumwolle Atmungsaktive Sportsocken Laufsocken Anti-Schweiß Outdoor Running Socken Schwarz Weiß, 43-46,20 Paar",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 29.7,
+      "discount": 66,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41QiU9wtqsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7ce4699de2e6b22",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:54:34+02:00"
+    },
     {
       "id": 24007,
       "name": "Ninja CRISPi PRO XL Glas-Heißluftfritteuse, 5 Funktionen, Moosgrün | Voreingestellte Zubereitungsfunktionen, CleanCrisp-Glasbehälter (5,7 l & 2,3 l), Aufbewahru",
@@ -1696,20 +1752,6 @@
       "url": "https://s.pirat.deals/819ca33545e89849",
       "source": "piratedeals.de",
       "updated": "2027-01-02T08:27:59+02:00"
-    },
-    {
-      "id": 183175,
-      "name": "Liebeskind Berlin Armbanduhr LT-0458-MQ Edelstahl IP Roségold",
-      "category": "mode",
-      "price": 49.99,
-      "priceBefore": 149.9,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31eFqjctH2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c2fd11c16c070e1a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:25:34+02:00"
     },
     {
       "id": 236044,
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/48a2e233fc23efdb",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:30:54+02:00"
-    },
-    {
-      "id": 17145,
-      "name": "PHILIPS OneBlade Pro 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 2x 360 Klingen, Präzisionskamm, 2x Körperaufsätze, Reisetasche, für Gesicht",
-      "category": "drogerie",
-      "price": 59.5,
-      "priceBefore": 84.99,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rxtEzEQ1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d69c5dd1c3b9ce05",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:30:49+02:00"
-    },
-    {
-      "id": 323941,
-      "name": "Russell Hobbs Kaffeemaschine [Brausekopf für optimale Extraktion&Aroma] Adventure (1 bis 8 Tassen, 1,0l Thermokanne, Abschaltautomatik, Tropf-Stopp, 1100W) Filt",
-      "category": "haushalt",
-      "price": 44.95,
-      "priceBefore": 68.29,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410NOzpTsYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f364be24090bcde9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:29:29+02:00"
-    },
-    {
-      "id": 323866,
-      "name": "InnovaGoods - Multifunktionales Bauchmuskeltrainingsgerät, Zusammenklappbar, Mit LCD-Aktivitätszähler, Ideal für Arm- und Beinübungen Zuhause, Schwarz, PP EVA E",
-      "category": "sonstiges",
-      "price": 27.6,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31+16QrG7RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d1d18c7ca93e4a7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:29:29+02:00"
     }
   ]
 }
