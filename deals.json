@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T05:38:18.234421+00:00",
+  "updated_at": "2027-01-02T05:40:47.183920+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324014,
+      "name": "Estrellique Silber Ohrstecker Mit Zirkonia - 925 Sterling Silber, 4mm Herz Design, Hypoallergen Knorpel Schlafen - Geschenke für Frauen Und Mädchen",
+      "category": "mode",
+      "price": 3.3,
+      "priceBefore": 10.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ZYuvxfmnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b3e5eed760fe5213",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:39:49+02:00"
+    },
+    {
+      "id": 324013,
+      "name": "Lee Herren X Move Langarm-Allzweckhemd mit 1 Tasche, Union All Black, Klein",
+      "category": "mode",
+      "price": 47.12,
+      "priceBefore": 111.44,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uqkcVAdML._SL500_.jpg",
+      "url": "https://s.pirat.deals/b975e286588ebfcc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:38:19+02:00"
+    },
     {
       "id": 110454,
       "name": "Mammut Nutrition Whey Protein Pulver Iced Coffee, 1 kg | Molkenproteinkonzentrat, mit BCAA-Anteil, klumpenfrei löslich, in Wasser oder Milch, Geschmack Iced Cof",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ae6b43c506e7b892",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:56:29+02:00"
-    },
-    {
-      "id": 282935,
-      "name": "GIDGIMO Heimtrainer Fahrrad, 100 Stufen Magnetwiderstand 4500 GS, Indoor Cycling Bike mit Bluetooth, kompatibel mit Kinomap und Zwift, Display und Pulssensoren,",
-      "category": "sonstiges",
-      "price": 199.98,
-      "priceBefore": 299.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BkoudooiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9555a9fa3d1d795",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:55:44+02:00"
-    },
-    {
-      "id": 102407,
-      "name": "RENPHO Personenwaage Digital Testsieger 2026, Personenwaage bis 250 kg | körperwaage mit extra großer Plattform 33 x 30 cm,große LED-Anzeige, höchste Genauigkei",
-      "category": "drogerie",
-      "price": 22.27,
-      "priceBefore": 34.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41YE3uoDZ1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e8c83ff7cc53db2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:55:39+02:00"
     }
   ]
 }
