@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T15:52:20.697865+00:00",
+  "updated_at": "2027-01-02T15:54:18.128515+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 74203,
+      "name": "LEGO Harry Potter Fliegender Ford Anglia 76424 | Spielzeug ab 7 Jahren, Jungen & Mädchen, Modellauto mit 2 Minifiguren inkl. Ron Weasley, Rollenspiele, Geschenk",
+      "category": "spielzeug",
+      "price": 11.69,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51NSgKrD-vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40a93302e3db426b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:53:19+02:00"
+    },
+    {
+      "id": 299552,
+      "name": "Superfit Männlich BILL GRAU 2090",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 34.95,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21SRUxMUnJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9b95f1d4153a44c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:52:44+02:00"
+    },
+    {
+      "id": 318282,
+      "name": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Schwarz, 8) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schla",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 99.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LFYExGvBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1342eb374cd3082c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:52:34+02:00"
+    },
+    {
+      "id": 952,
+      "name": "Cuisinart FlexPrep® 1,1L Küchenmaschine | All-in-One: Hacken, Raspeln, Pürieren, Schlagen | Edelstahlklinge, Wendescheibe & Schneebesenaufsatz | BladeLock™-Syst",
+      "category": "haushalt",
+      "price": 43.9,
+      "priceBefore": 79.9,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-SpTmgx7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/733fa129c0008920",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:52:34+02:00"
+    },
     {
       "id": 324969,
       "name": "SOCCX Damen Jeans RO:My Regular Fit | Bequeme Stretch Denim mit geradem Bein, mittlerer Bundhöhe & formstabilem Alltag, Büro & City-Looks | Darker Blue, 28 32",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/5ca92d4898e4efd7",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:30:09+02:00"
-    },
-    {
-      "id": 231671,
-      "name": "Litherday Schlafanzug Damen Lang Baumwolle Pyjama Set Winter,Grau Schaf,L | Pyjama Damen Lang Lounge Set, Nachtwäsche für Damen mit V-Ausschnitt und Taschen, Te",
-      "category": "mode",
-      "price": 17.97,
-      "priceBefore": 26.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41UuNpVXloL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0ff115f56a6a67e9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:28:44+02:00"
-    },
-    {
-      "id": 324713,
-      "name": "Dragon Ball: Sparking Zero [XBXSX]",
-      "category": "medien",
-      "price": 18.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51DPYHTF3VL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a260f1345e99fae5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:28:34+02:00"
-    },
-    {
-      "id": 324712,
-      "name": "adidas Damen Essentials 3-Stripes Cotton Shirt, Black/White, XXL",
-      "category": "sonstiges",
-      "price": 15.99,
-      "priceBefore": 28.0,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/313jRuRbRNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87920885b8c2c4bf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:28:29+02:00"
-    },
-    {
-      "id": 279593,
-      "name": "Proxxon Steckschlüsselsatz, Schraubersatz mit 1/4\"-Umschaltratsche, Schraubendrehergriff und Magnethalter, 39-teiliges Werkzeug-Set mit Stahlkasten, 23070",
-      "category": "werkzeug",
-      "price": 32.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51vJKoIVOBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80adbbf873f1382b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:27:49+02:00"
     }
   ]
 }
