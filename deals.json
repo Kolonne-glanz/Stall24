@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T13:40:37.509143+00:00",
+  "updated_at": "2027-01-02T13:44:17.812826+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324727,
+      "name": "CHILLOUTS Tocoa Hat - Pork Pie Hut Herren/Damen, 100% Polyester, Unisex Sommer Trendhut, Crushable, Adjustable, blau, L-XL",
+      "category": "mode",
+      "price": 20.99,
+      "priceBefore": 34.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41CslLsaXqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/028bcb77e29e17c0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:42:14+02:00"
+    },
+    {
+      "id": 302327,
+      "name": "Beurer BM 28 Oberarm-Blutdruckmessgerät mit Arrhythmie-Erkennung und farbigem Risikoindikator, mit Manschettensitzkontrolle, für Oberarmumfänge von 22-42 cm",
+      "category": "drogerie",
+      "price": 28.14,
+      "priceBefore": 45.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51ZkugO6y8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/da518478e6ee5d8f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:42:14+02:00"
+    },
+    {
+      "id": 281158,
+      "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
+      "category": "haushalt",
+      "price": 34.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jdt9UtGNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/607cef7b2997c4db",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:42:04+02:00"
+    },
+    {
+      "id": 324724,
+      "name": "OSRAM LED PAR16 50 100° Energy efficiency class A Warmweiß | , LED Lampen, 50.00 Millimeters Dia, 3er Pack",
+      "category": "haushalt",
+      "price": 9.98,
+      "priceBefore": 19.98,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31G2ptHaKVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ab1511eda47cb3c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:41:34+02:00"
+    },
     {
       "id": 302754,
       "name": "Jsdoin Stern Weihnachtsbaum Weihnachtsbeleuchtung, LED Weihnachtsdeko Fenster Lichter, Beleuchtet mit Batteriebetriebene, Timer, Lichterkette für Weihnachten De",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/74ef2a202aa8eef6",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:11:30+02:00"
-    },
-    {
-      "id": 157445,
-      "name": "M-Wave SPY Space Fahrradspiegel, schwarz",
-      "category": "sonstiges",
-      "price": 13.68,
-      "priceBefore": 23.9,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419k49I3VCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/251501a3abdadce5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:11:29+02:00"
-    },
-    {
-      "id": 324475,
-      "name": "HUGO Nucavex 10273008 01",
-      "category": "mode",
-      "price": 55.4,
-      "priceBefore": 99.95,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21cc3RZCxqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7095bf73460634cb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:10:49+02:00"
-    },
-    {
-      "id": 324474,
-      "name": "Puma Karmen Ii Idol Mid-Sneaker für Damen, Mattiertes elfenbeinfarbenes Segeltuch, 39 EU",
-      "category": "mode",
-      "price": 36.96,
-      "priceBefore": 89.95,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Vtb4LuAGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/795521dec6730a8c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:10:39+02:00"
-    },
-    {
-      "id": 118977,
-      "name": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Herren mit Silbernes Edelstahlarmband - 1791835",
-      "category": "mode",
-      "price": 113.95,
-      "priceBefore": 189.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41K28-lBFrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c16385754647cf8d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:09:54+02:00"
     }
   ]
 }
