@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:01:17.702577+00:00",
+  "updated_at": "2027-01-02T16:04:35.818186+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 281158,
+      "name": "Steingut Geschirrset 4 Personen Manhattan 12-tlg. Cooles Urbanes Steingut Geschirr Set, Schüssel- und Teller Set, Tafelservice 4 Personen, Geschirrsets Pure Liv",
+      "category": "haushalt",
+      "price": 34.95,
+      "priceBefore": 79.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41jdt9UtGNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/607cef7b2997c4db",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:03:49+02:00"
+    },
+    {
+      "id": 324985,
+      "name": "BOSS Magico_R_Hat 10262850 01",
+      "category": "mode",
+      "price": 49.0,
+      "priceBefore": 70.0,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41F9QxaX4nL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1c93b2095a7ce65f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:01:19+02:00"
+    },
     {
       "id": 324984,
       "name": "JACK & JONES Jprblucalvin Ss Tee FST",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ab6acc7aaf999de9",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:48:04+02:00"
-    },
-    {
-      "id": 7054,
-      "name": "Bahlsen Chokini - Mürbegebäck mit Schokostückchen, ca. 150 Stück | Einzelpackungen – zartes Mürbegebäck mit dunklen Schokostückchen & feiner Orangennote, ideal ",
-      "category": "lebensmittel",
-      "price": 13.85,
-      "priceBefore": 20.39,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416RpUv-2zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c37b252caef8b9b6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:45:59+02:00"
-    },
-    {
-      "id": 302342,
-      "name": "Ekouaer Damen Schlafanzug Lang Fleece Pyjama Set Winter Hausanzug Beige L | kuschelig warm, mit Bündchen, praktischen Gummizugbund und seitliche Eingrifftaschen",
-      "category": "mode",
-      "price": 19.99,
-      "priceBefore": 36.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Rrm-GSkIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e6dbd1d0660e2c49",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:45:54+02:00"
     }
   ]
 }
