@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T08:20:35.185932+00:00",
+  "updated_at": "2027-01-02T08:22:18.374488+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324174,
+      "name": "Brooks Divide 6 Traillaufschuh",
+      "category": "mode",
+      "price": 77.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qzKazm3YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5fd17518b4bb9ada",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:21:49+02:00"
+    },
+    {
+      "id": 324173,
+      "name": "Victorinox Schweizer Taschenmesser Swiss Army 7 Alox Multitool 7 Funktionen | Robustes Messer mit Holzsäge, Hakenklinge, Stech-Reib-Ahle und robusten Alox-Schal",
+      "category": "sonstiges",
+      "price": 37.06,
+      "priceBefore": 49.0,
+      "discount": 24,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hBiIdiqvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5b676fd550df79d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:21:24+02:00"
+    },
     {
       "id": 324172,
       "name": "adidas Herren Grand Court Base 00S Shoes, Grey Two/FTWR White/Gum10, 47 1/3 EU",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5ce3c8212ee8b09a",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:58:44+02:00"
-    },
-    {
-      "id": 11777,
-      "name": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Pr",
-      "category": "haushalt",
-      "price": 99.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bb73a00e9bfa0d22",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:56:19+02:00"
-    },
-    {
-      "id": 25000,
-      "name": "Arendo - Schüssel Set mit Deckel – 4er Set - Salatschüssel Rührschüssel - Schüsselset in verschiedenen Größen – lebensmittelecht – Spülmaschinen und Mikrowellen",
-      "category": "haushalt",
-      "price": 16.86,
-      "priceBefore": 25.85,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314OH3P3meL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4bbb4110e061b814",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:55:39+02:00"
     }
   ]
 }
