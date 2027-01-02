@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:58:18.386637+00:00",
+  "updated_at": "2027-01-02T15:00:53.391221+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 199293,
+      "name": "uvex LGL 42 Sonnenbrille, blue grey/blue, one size | starker Schutz vor Sonnenstrahlung - inkl. uvex Schriftzug auf den Bügeln",
+      "category": "sonstiges",
+      "price": 25.99,
+      "priceBefore": 49.95,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31xVwpuXMHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/084489611f18b4fb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:00:04+02:00"
+    },
+    {
+      "id": 324882,
+      "name": "CLIDOR Vorratsgläser mit Deckel, Eckig - 5x 1050ml, 3mm Glasdicke | Erhöhte Glasstärke, Vorratsdosen mit Deckel luftdicht, Aufbewahrungsbox Küche für alle Leben",
+      "category": "haushalt",
+      "price": 25.94,
+      "priceBefore": 38.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51YAD4f4QEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6765704da34ee96f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:59:24+02:00"
+    },
+    {
+      "id": 324740,
+      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted916_4Am014 L | Bequeme Unterwäsche",
+      "category": "mode",
+      "price": 13.83,
+      "priceBefore": 36.95,
+      "discount": 63,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ruNMMhngL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e1b189b56b12204",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:58:34+02:00"
+    },
     {
       "id": 166826,
       "name": "Swarovski Una Angelic Armband, Rund, Weiss, Rhodiniert",
@@ -1964,20 +2006,6 @@
       "updated": "2027-01-02T14:54:04+02:00"
     },
     {
-      "id": 324740,
-      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted916_4Am014 L | Bequeme Unterwäsche",
-      "category": "mode",
-      "price": 15.37,
-      "priceBefore": 36.95,
-      "discount": 58,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ruNMMhngL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e1b189b56b12204",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:52:34+02:00"
-    },
-    {
       "id": 324739,
       "name": "8 Personen Fondue Set - mit Fonduegabeln für Käsefondue & Schokoladenfondue (Fondue)",
       "category": "haushalt",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/743ebf676a5f93eb",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:27:59+02:00"
-    },
-    {
-      "id": 324621,
-      "name": "HUGO Trunk Five Pack 10268005 01",
-      "category": "mode",
-      "price": 30.98,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/210FsYCWVBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/382c31be5fca9231",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:27:44+02:00"
-    },
-    {
-      "id": 324620,
-      "name": "HUGO Naviu",
-      "category": "mode",
-      "price": 40.01,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31HZ+d5xNsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/80b4c69e20ca69b1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:27:29+02:00"
     }
   ]
 }
