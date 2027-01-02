@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:28:18.837963+00:00",
+  "updated_at": "2027-01-02T07:30:45.339187+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324088,
+      "name": "Playshoes Hausschuhe Unisex Kinder Hausschuh, Igel, 24/25 EU",
+      "category": "mode",
+      "price": 9.57,
+      "priceBefore": 14.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51HDyzuoXJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/76c9b1bc361e321b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:30:14+02:00"
+    },
     {
       "id": 324087,
       "name": "100M Abdeckfolie mit Klebeband, 2 Rollen 55CMx25M und 2 Rollen 180CMx25M",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/8947b46ffff89f9f",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:15:09+02:00"
-    },
-    {
-      "id": 254557,
-      "name": "Gardena Kupplungs-Satz 13 mm (1/2 Zoll) | auch bei hohem Wasserdruck, einfache Montage, Wasserdicht",
-      "category": "garten",
-      "price": 9.49,
-      "priceBefore": 15.69,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31cWFhugSPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/059249a81b85745b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:13:44+02:00"
     }
   ]
 }
