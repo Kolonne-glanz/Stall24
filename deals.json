@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:08:19.605888+00:00",
+  "updated_at": "2027-01-02T16:10:35.880098+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 272830,
+      "name": "Columbia Herren Kapuzenjacke, Powder Lite II",
+      "category": "sonstiges",
+      "price": 79.9,
+      "priceBefore": 150.0,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XS1+0KYAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2e784860b79982dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:09:09+02:00"
+    },
+    {
+      "id": 324993,
+      "name": "Lico Mädchen Bioline Free Kids Pantoletten, Türkis, 38 EU",
+      "category": "mode",
+      "price": 20.99,
+      "priceBefore": 35.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Gz8QmKkiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c7ae30701db76e08",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:08:29+02:00"
+    },
     {
       "id": 190884,
       "name": "Russell Hobbs Toaster Textures Plus, 2 Scheiben, Breite Schlitzen, 22601-56 | 6 Bräunungsstufen, Auftau-, Aufwärm-/Stoppfunktion und automatische Brotzentrierun",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/476a26cc79785c29",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:54:59+02:00"
-    },
-    {
-      "id": 283568,
-      "name": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu Weihnachten & Geburtstag für Ki",
-      "category": "spielzeug",
-      "price": 18.8,
-      "priceBefore": 32.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51O+nYEl49L._SL500_.jpg",
-      "url": "https://s.pirat.deals/95c4e4000e9efc6e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:54:04+02:00"
-    },
-    {
-      "id": 307109,
-      "name": "Tapo TP-Link D210 Video-Türklingel Akku (Video Doorbell) | Türklingel mit Kamera, 2K 3MP, Farbe Nachtsicht, Zwei-Wege-Audio, 6400mAh Nicht entfernbarer Akku, KI",
-      "category": "elektronik",
-      "price": 58.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415s4ekG1rL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d8261c899a20d8d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:54:04+02:00"
     }
   ]
 }
