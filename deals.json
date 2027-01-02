@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:34:18.788118+00:00",
+  "updated_at": "2027-01-02T02:36:20.412217+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 232,
+  "count": 239,
   "deals": [
     {
       "id": 138618,
@@ -3250,6 +3250,104 @@
       "url": "https://www.amazon.de/s?k=Amazon+Essentials+Herren+Kapuzenpulli+mit+Sherpa-Futter%2C+Marineblau%2C+M",
       "source": "piratedeals.de",
       "updated": "2026-09-13T20:19:26+02:00"
+    },
+    {
+      "id": 132073,
+      "name": "LEDVANCE ORBIS TWIST SMART+ Wi-Fi Leuchte, dimmbare LED Wandleuchte, 12W, Farbtemperatur von 3000-6500K, 600 Lumen, Farbkombination schwarz/kupfer, aufgedrehter",
+      "category": "haushalt",
+      "price": 21.72,
+      "priceBefore": 79.99,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Uuh5ZMLlL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=LEDVANCE+ORBIS+TWIST+SMART%2B+Wi-Fi+Leuchte%2C+dimmbare+LED+Wandleuchte%2C+12W%2C+Farbtemperatur+von+3000-65",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T18:49:06+02:00"
+    },
+    {
+      "id": 133719,
+      "name": "Levi's Damen Plus Size Ribcage Ankle Regular OR Straight, Salsa Dark Stone, 24 M",
+      "category": "mode",
+      "price": 37.87,
+      "priceBefore": 141.95,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31jvRUW+WgL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Levi%27s+Damen+Plus+Size+Ribcage+Ankle+Regular+OR+Straight%2C+Salsa+Dark+Stone%2C+24+M",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T18:02:31+02:00"
+    },
+    {
+      "id": 133705,
+      "name": "OUGES Sommerkleid Damen Lang Rüschen Maxikleid Elegant Sommer Kleid mit Taschen(Floral B,L)",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41M7O6T9xfL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=OUGES+Sommerkleid+Damen+Lang+R%C3%BCschen+Maxikleid+Elegant+Sommer+Kleid+mit+Taschen%28Floral+B%2CL%29",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:56:16+02:00"
+    },
+    {
+      "id": 133695,
+      "name": "Tommy Hilfiger Herren Jeans Hose Denton Brent Black Straight Fit, Schwarz (Brent Black), 32W/36L",
+      "category": "mode",
+      "price": 16.64,
+      "priceBefore": 66.81,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31r8pPX+cUL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Jeans+Hose+Denton+Brent+Black+Straight+Fit%2C+Schwarz+%28Brent+Black%29%2C+32W%2F36L",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:51:21+02:00"
+    },
+    {
+      "id": 133684,
+      "name": "Amazon Essentials Herren Relaxed-Fit-Pullover mit Rundhalsausschnitt aus Mohairimitat, Marineblau Blau Gestrickte Streifen, L",
+      "category": "mode",
+      "price": 6.9,
+      "priceBefore": 27.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41mi+cX-I7L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Herren+Relaxed-Fit-Pullover+mit+Rundhalsausschnitt+aus+Mohairimitat%2C+Marineblau+Bl",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:44:26+02:00"
+    },
+    {
+      "id": 133679,
+      "name": "Schöffel 2.5L Tarvis Damenjacke – Wasserdichte Outdoorjacke für jedes Wetter",
+      "category": "sonstiges",
+      "price": 54.48,
+      "priceBefore": 181.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31iuhxoHboL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Sch%C3%B6ffel+2.5L+Tarvis+Damenjacke+%E2%80%93+Wasserdichte+Outdoorjacke+f%C3%BCr+jedes+Wetter",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:42:21+02:00"
+    },
+    {
+      "id": 133624,
+      "name": "Amazon Essentials Disney | Marvel | Star Wars Unisex Baby Langärmelige Bodys, 5er Pack, Winnie The Pooh Oh Bother, 0-3 Monate",
+      "category": "mode",
+      "price": 10.6,
+      "priceBefore": 48.0,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hi+AO-KWL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Disney+%7C+Marvel+%7C+Star+Wars+Unisex+Baby+Lang%C3%A4rmelige+Bodys%2C+5er+Pack%2C+Winnie+The+P",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T17:16:06+02:00"
     }
   ]
 }
