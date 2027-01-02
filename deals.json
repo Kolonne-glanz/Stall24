@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:58:18.533426+00:00",
+  "updated_at": "2027-01-02T05:01:00.682414+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324003,
+      "name": "Reeses Puffs - 326g",
+      "category": "lebensmittel",
+      "price": 8.99,
+      "priceBefore": 12.45,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41p3jSq2jIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08efab4462faff00",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:00:04+02:00"
+    },
     {
       "id": 324002,
       "name": "GANT CORE Trunk 3-Pack",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/e33091c07dd2cb90",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:47:29+02:00"
-    },
-    {
-      "id": 323750,
-      "name": "New Era MLB The League 9Forty Verstellbare Basecap Toronto Blue Jays - Offizielle Teamfarben",
-      "category": "sonstiges",
-      "price": 18.0,
-      "priceBefore": 28.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414wzpyOVKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a426d51c5dba1028",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:47:24+02:00"
     }
   ]
 }
