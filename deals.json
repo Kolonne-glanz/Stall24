@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:30:52.416553+00:00",
+  "updated_at": "2027-01-02T02:32:21.139318+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 220,
+  "count": 226,
   "deals": [
     {
       "id": 138618,
@@ -3082,6 +3082,90 @@
       "url": "https://www.amazon.de/s?k=Pro+Standard+Womens+NFL+Philadelphia+Eagles+Classic+Chenille+Crewneck+Sweatshirt+Kelly+Gr%C3%BCn+L",
       "source": "piratedeals.de",
       "updated": "2026-09-14T08:37:21+02:00"
+    },
+    {
+      "id": 134384,
+      "name": "Onlcassie Cord Collar Ls Shirt DNM Sij",
+      "category": "mode",
+      "price": 12.02,
+      "priceBefore": 46.12,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eesx4RdaL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Onlcassie+Cord+Collar+Ls+Shirt+DNM+Sij",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:36:41+02:00"
+    },
+    {
+      "id": 78020,
+      "name": "Kids ONLY Damen Kogteddy L/S Pullover KNT Noos, Medium Grey Melange, 110-116 EU",
+      "category": "mode",
+      "price": 8.57,
+      "priceBefore": 34.99,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KsOiNt+dL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Kids+ONLY+Damen+Kogteddy+L%2FS+Pullover+KNT+Noos%2C+Medium+Grey+Melange%2C+110-116+EU",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:36:21+02:00"
+    },
+    {
+      "id": 134381,
+      "name": "Pepe Jeans Damen Witney Colors Sandale, Blau (Navy), 3",
+      "category": "mode",
+      "price": 28.82,
+      "priceBefore": 97.4,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51m+VUjuK0L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Pepe+Jeans+Damen+Witney+Colors+Sandale%2C+Blau+%28Navy%29%2C+3",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:35:56+02:00"
+    },
+    {
+      "id": 3013,
+      "name": "Pfister G136-200S Pfirst Series Küchenarmatur mit 2 Griffen, Edelstahl, 1,8 GPM",
+      "category": "werkzeug",
+      "price": 19.07,
+      "priceBefore": 82.0,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pE9iqtHCL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Pfister+G136-200S+Pfirst+Series+K%C3%BCchenarmatur+mit+2+Griffen%2C+Edelstahl%2C+1%2C8+GPM",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:33:31+02:00"
+    },
+    {
+      "id": 58148,
+      "name": "Amazon Essentials Damen Boyshorts Höschen aus Mikrofaser mit hoher Taille, 6er Pack, Schwarz/Weiß, 40",
+      "category": "mode",
+      "price": 4.93,
+      "priceBefore": 18.58,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Mc061mQvL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Damen+Boyshorts+H%C3%B6schen+aus+Mikrofaser+mit+hoher+Taille%2C+6er+Pack%2C+Schwarz%2FWei%C3%9F%2C+4",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:33:11+02:00"
+    },
+    {
+      "id": 134368,
+      "name": "adidas Herren Workout Essentials All-Set Short Shorts, Dark Blue, S 5 inch",
+      "category": "sonstiges",
+      "price": 7.91,
+      "priceBefore": 25.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nwJyGbyfL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=adidas+Herren+Workout+Essentials+All-Set+Short+Shorts%2C+Dark+Blue%2C+S+5+inch",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T08:33:11+02:00"
     }
   ]
 }
