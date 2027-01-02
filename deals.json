@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T18:28:19.355493+00:00",
+  "updated_at": "2027-01-02T18:30:46.826373+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 189291,
+      "name": "Nulaxy QHD 2K Webcam mit Automatische Lichtkorrektur, PC Camera mit 2 Rauschunterdrückungs Mikrofonen, 1,5M USB Plug & Play, 92° Ultra-Weitwinkelobjektiv mit Ab",
+      "category": "elektronik",
+      "price": 15.95,
+      "priceBefore": 23.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gH8D6xKXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/abde75c4de314cbb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:29:24+02:00"
+    },
     {
       "id": 120413,
       "name": "TidyTrove 2 Stück Küchen Organizer Unter Waschbecken Regal 31x33,5x16cm | 38x 33,5X 20cm, Spülschrank, Badezimmer, Mehrzweck, Schrankorganizer, Platzsparend, Sc",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/b9c7a547a7815c4e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:21:59+02:00"
-    },
-    {
-      "id": 255842,
-      "name": "Tukio® Air Tracker Tag 4er Pack, Schlüsselfinder für Apple Wo ist?(Nur iOS) | [MFi-Zertifiziert] Mini Koffer Tracker, Austauschbarer Akku, 100 dB Alarm, Air Sma",
-      "category": "elektronik",
-      "price": 21.42,
-      "priceBefore": 39.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41GWcQTJHyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/70ae5088b8faaa8d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:21:49+02:00"
     }
   ]
 }
