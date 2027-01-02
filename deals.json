@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T09:16:20.253019+00:00",
+  "updated_at": "2027-01-02T09:18:18.760630+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 73364,
+      "name": "UGREEN USB‑C auf USB‑C Kabel 60 W Schnellladekabel mit USB‑PD 3.0 / PPS | kompatibel mit iPhone 18, MacBook Pro/Air, iPad Pro, Galaxy S26 usw. (0.5M)",
+      "category": "elektronik",
+      "price": 5.89,
+      "priceBefore": 8.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416X2DmqlVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/90aa2638a86fb770",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:18:04+02:00"
+    },
     {
       "id": 157799,
       "name": "Mepal - Müslibecher Ellipse - 300 ml - Nordic sage | Praktischer Joghurtbecher to go - Unterteilung für Joghurt & Müsli - Geeignet für Gefrierschrank, Mikrowell",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/382fe149af4eb2e8",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:56:24+02:00"
-    },
-    {
-      "id": 323960,
-      "name": "Ravensburger Kinderspiel Paw Patrol Memory - Spiele-Klassiker ab 3 Jahre | Spiel für 2-8 Spieler, 32 Karten-Paare, Merkspiel für Paw Patrol Fans, Geschenk für J",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 17.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51ZZcaInc8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/173f27fb8c37d76e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:54:59+02:00"
     }
   ]
 }
