@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:30:45.667028+00:00",
+  "updated_at": "2027-01-02T06:34:18.208978+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314304,
+      "name": "Crocs Crocband Zehentrenner, Weiß, Unisex, EU 37-38 | Leichter Croslite-Zehentrenner; weicher Zehensteg; gepolstertes Fußbett; wasserfreundlich; ganztägiger Cro",
+      "category": "mode",
+      "price": 13.6,
+      "priceBefore": 34.99,
+      "discount": 61,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/311bu1Q5J8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ec18b926eed7e829",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:31:39+02:00"
+    },
     {
       "id": 324037,
       "name": "Ollny Eisregen Lichterkette außen 12m 504LEDs 84 Saiten Weihnachtsbeleuchtung außen Kaltweiß IP44 wasserdicht 8 Modi mit Fernbedienung Timer EU Stecker für Pavi",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/1890282c87fdcdc6",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:25:39+02:00"
-    },
-    {
-      "id": 280173,
-      "name": "Tixlux 4 Stück Rub On Sticker, Folie Transferaufkleber 19x14cm für Glas, Handarbeiten, Dekoration, DIY-Kunsthandwerk, Geschenke Deko, Party Deko (Weihnachten)",
-      "category": "haushalt",
-      "price": 4.99,
-      "priceBefore": 8.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Whky1goqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4f2f614e0b42b219",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:25:34+02:00"
     }
   ]
 }
