@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T08:26:18.093337+00:00",
+  "updated_at": "2027-01-02T08:28:39.536466+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 100005,
+      "name": "Philips Steamer 3000 Serie, Weiß, 1000 W | Dampfglätter mit 120 ml Wassertank, Metallplatte, Dampfleistung 20 g/min, inkl. Aufbewahrungstasche, 660 g (STH3020/1",
+      "category": "haushalt",
+      "price": 33.61,
+      "priceBefore": 59.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21Ttb0kyKqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48a692801f77d3dc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:27:49+02:00"
+    },
+    {
+      "id": 324178,
+      "name": "Wärmelampe, Wärmelampe Schildkröten, Reptilien Wärmelampe Mit Timer | Schildkröte Wärmelampe, Schildkröte Wärmelampe 100w Für Schildkröte, Bartagame, Eidechse, ",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 16.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51guy8joHtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91b016935d509203",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:27:09+02:00"
+    },
+    {
+      "id": 324177,
+      "name": "Frameo WLAN Digitaler Bilderrahmen 10,1 Zoll, HD 1280 * 800 IPS Touchscreen Elektronischer FotoRahmen mit 32GB Speicher, Auto Drehung, Einfache Weitergabe von F",
+      "category": "elektronik",
+      "price": 59.97,
+      "priceBefore": 99.98,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41q9Dv5sDOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/62a621edeea32503",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:26:19+02:00"
+    },
     {
       "id": 308474,
       "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/853220e37030323a",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:04:44+02:00"
-    },
-    {
-      "id": 323911,
-      "name": "sanotact B-Komplex + Magnesium + Vitamin D3 (60 Tabletten) • Hochdosierte B-Vitamine mit Depot & Langzeitwirkung • 100% Vegan • Vitamin B1, B2, B6, B12, D3, Bio",
-      "category": "drogerie",
-      "price": 2.62,
-      "priceBefore": 3.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41TXQ14mBaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/369cb3c97379913f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:04:40+02:00"
-    },
-    {
-      "id": 308346,
-      "name": "WATERSY 40oz Kaffeebecher to Go Thermobecher Doppelwandiger Edelstahl Vakuum Auslaufsicher Trinkbecher mit Griff und Strohhalm Thermal Tumbler Hellbeige",
-      "category": "haushalt",
-      "price": 12.56,
-      "priceBefore": 20.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41hQ2HQvqfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c758d8c0f088eed9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:01:44+02:00"
-    },
-    {
-      "id": 323909,
-      "name": "Sakugi Kleiderständer Schwarz mit Aufbewahrungsgitter, 73 x 42,5 x 150 cm | Robuster Metall, freistehend fahrbar, Garderobenständer, Schlafzimmer Flur Garderobe",
-      "category": "haushalt",
-      "price": 19.97,
-      "priceBefore": 24.99,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41dpIqzjSaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9a95ae83059b39fc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:01:04+02:00"
     }
   ]
 }
