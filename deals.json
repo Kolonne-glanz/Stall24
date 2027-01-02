@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:16:20.021945+00:00",
+  "updated_at": "2027-01-02T03:18:19.310081+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323987,
+      "name": "Bulk Diät-Nudeln, 200 g",
+      "category": "drogerie",
+      "price": 1.75,
+      "priceBefore": 2.25,
+      "discount": 22,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31eaIwcnoZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0275f1c79cee8bc2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T04:17:44+02:00"
+    },
     {
       "id": 193197,
       "name": "oscaurt Kosmetiktasche Damen Cord Kulturbeutel Groß Kosmetikbeutel mit Fächern Makeup Tasche Kosmetik Cosmetic Bag Waschtasche für Travel",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/af8145fda9707c06",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:36:54+02:00"
-    },
-    {
-      "id": 302603,
-      "name": "STIGA Air Scooter Großer Kickscooter - Robuster Cityroller, Höhenverstellbarer Lenker, Stahlrahmen, Handbremse, Aluminiumfelgen und Griffe - Geeignet ab 7 Jahre",
-      "category": "sonstiges",
-      "price": 87.99,
-      "priceBefore": 149.9,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JBaVK1ZWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d97bc520f348fe84",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:36:14+02:00"
     }
   ]
 }
