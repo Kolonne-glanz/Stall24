@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:04:21.215625+00:00",
+  "updated_at": "2027-01-02T06:08:18.066605+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 9352,
+      "name": "LEBENSKOMPASS 5 Minuten Achtsamkeitstagebuch Tagebuch für Erwachsene | 5 Minuten Achtsamkeit in Buchform, ein Geschenk für bewusste Alltagsmomente",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/515RTwzOb4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3532349e53f9cbd0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:06:24+02:00"
+    },
     {
       "id": 316078,
       "name": "Jeasona Kuschelsocken Damen 35-38 Warme Wollsocken Geschenke für Frauen | 5 Paar Dicke Thermosocken Flauschige Haussocken Wintersocken Geschenkbox für Mama Freu",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/838b053c40c5b664",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:09:59+02:00"
-    },
-    {
-      "id": 16450,
-      "name": "2er-Pack 25W USB C Ladegerät für Samsung/iPhone mit 2M Super Fast Ladekabel | Netzteil Adapter für Samsung Galaxy S26/S25/S24/S23/S22/S21 Ultra/S21+/S20/Note20/",
-      "category": "elektronik",
-      "price": 12.34,
-      "priceBefore": 19.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/4157+Ai4OGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9d3c8180cb9edce",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:08:24+02:00"
     }
   ]
 }
