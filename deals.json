@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:02:19.983272+00:00",
+  "updated_at": "2027-01-02T13:04:18.708528+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 149580,
+      "name": "Garnier Olia Dauerhafte Haarfarbe mit Grauabdeckung, 6.0 Hellbraun | enthält 60% Öle, für alle Haartypen, ohne Ammoniak und Silikone, Pflegende Formel, permanen",
+      "category": "drogerie",
+      "price": 4.75,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51sBCkPZEwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5d6d9c2ba406583e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:03:14+02:00"
+    },
+    {
+      "id": 316532,
+      "name": "Cuisinart Kaffeemühle | Kaffeemühle für zu Hause | 4-18 Tassen | 18 Mahlgradeinstellungen | verschiedene Brühstärken - Espresso, Cold Brew, Latte, Cappuccino | ",
+      "category": "haushalt",
+      "price": 40.9,
+      "priceBefore": 69.9,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MKPsk+RnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dfba7351fe54f6dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:02:24+02:00"
+    },
+    {
+      "id": 87427,
+      "name": "Stubby Ratchet Screwdriver with 6 Bits",
+      "category": "werkzeug",
+      "price": 8.23,
+      "priceBefore": 12.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31SHgH5lsdL._SL500_.jpg",
+      "url": "https://s.pirat.deals/40d0defd3422ec96",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:02:24+02:00"
+    },
     {
       "id": 321789,
       "name": "Calvin Klein Women's Lift Demi (Wirefree) 000Qf6017E Orange (Beechwood) 34B",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/beb38d729ddd6178",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:42:49+02:00"
-    },
-    {
-      "id": 324429,
-      "name": "PUMA Klasse, ausgestellte Leggings mit hohem Bund",
-      "category": "sonstiges",
-      "price": 6.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21mLa3L37uL._SL500_.jpg",
-      "url": "https://s.pirat.deals/eed31165f383ed07",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:39:54+02:00"
-    },
-    {
-      "id": 324428,
-      "name": "Domestos Kraft & Frische WC Reiniger Gel Floral Fresh XXL 1 Liter | Hygienische Sauberkeit, langanhaltender Duft, beseitigt Bakterien und Viren, mit ätherischen",
-      "category": "drogerie",
-      "price": 1.89,
-      "priceBefore": 1.99,
-      "discount": 5,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/418WpyUUyfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/efc408ca31e4c637",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:39:49+02:00"
-    },
-    {
-      "id": 324427,
-      "name": "Calvin Klein Damen Mid Rise Skinny Blue Borough Lv047h703g Jeans, Blau (Blue Borough), 28W x 27L",
-      "category": "mode",
-      "price": 51.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CpWjbzPoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c9573d723e7fdf81",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:39:39+02:00"
     }
   ]
 }
