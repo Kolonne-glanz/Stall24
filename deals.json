@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T11:38:18.404789+00:00",
+  "updated_at": "2027-01-02T11:40:33.721286+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324513,
+      "name": "STANLEY 1913 Flip Straw Trinkflasche mit Strohhalm 0.7L - Thermobecher Kühlt 10 Stunden - 3 Tage Eisgekühlt - BPA-frei - Auslaufsicher - Für Getränkehalter - Sp",
+      "category": "sonstiges",
+      "price": 22.5,
+      "priceBefore": 43.0,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21W0K066lHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b7793f32d16d745e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:39:49+02:00"
+    },
+    {
+      "id": 324514,
+      "name": "Cosmopor E - Steril Bandage 6x15cm (25 Stk.)",
+      "category": "drogerie",
+      "price": 6.64,
+      "priceBefore": 9.49,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31XlTNOaCgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24b5d00c8ae57108",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:39:49+02:00"
+    },
+    {
+      "id": 324512,
+      "name": "Soundcore Anker Liberty 5 Pro Noise Cancelling Kopfhörer,ANC 4.0 | Klareste Anrufqualität Zertifiziert,10 Mikros, Hi-Res Kopfhörer KabellosBluetooth, LDAC, 28h,",
+      "category": "elektronik",
+      "price": 139.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31dPZwfrHqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a21a3740af740e21",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:39:04+02:00"
+    },
+    {
+      "id": 257714,
+      "name": "Swarovski Matrix Ohrstecker, Weiße, Rhodinierte Ohrringe mit Kristallperle und Strahlenden Swarovski Kristallen im Rundschliff",
+      "category": "mode",
+      "price": 48.0,
+      "priceBefore": 79.0,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/11Qsd4M1O6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/90ce7ff006857f80",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:38:24+02:00"
+    },
     {
       "id": 314299,
       "name": "OLAPLEX Total Hair Repair Holiday Set | No. 4, No. 5, No.3PLUS | Limited Edition, Immediately Softer, Stronger Hair, Repairs Everyday Damage and Defends Against",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/c1578aea69297fa2",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:33:59+02:00"
-    },
-    {
-      "id": 6219,
-      "name": "ghd gold Glätteisen: Haarglätter & Multistyler, Sleek & Anti Frizz Finish | Essential Glätteisen, zum Glätten, Locken & Wellen, für alle Haartypen, 26mm Platten",
-      "category": "drogerie",
-      "price": 143.12,
-      "priceBefore": 259.0,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41VewO3bl1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ca4d1d9b45cb5a5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:33:04+02:00"
-    },
-    {
-      "id": 292446,
-      "name": "TECKNET Mauspad mit Gelkissen, ergonomisches Mousepad mit Handauflage | Wasserdicht Mausmatte, rutschfeste PU-Basis, Glatter Handgelenkstütze zur Schmerzlinderu",
-      "category": "elektronik",
-      "price": 4.35,
-      "priceBefore": 10.49,
-      "discount": 59,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/214rLMc0UsL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5f6c7ee6283500c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:32:19+02:00"
-    },
-    {
-      "id": 322891,
-      "name": "waterdrop Mocktail Mix - 36 Würfel, Getränkepulver zuckerfrei für Wasser | Mojito, Apfel & Grapefruit - Pulver für alkoholfreie Cocktails ohne Zucker - Sirup Al",
-      "category": "lebensmittel",
-      "price": 20.51,
-      "priceBefore": 28.49,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414WEKX1wyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/79053340a6eb0c0a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:32:19+02:00"
-    },
-    {
-      "id": 300960,
-      "name": "killtec Damen Steppjacke/Funktionsjacke KOW 10 WMN QLTD JCKT, 38 | Wassersäule 10.000 mm, atmungsaktiv, Wasserdampfdurchlässigkeit 3.000 g/m2/24h, winddicht, wi",
-      "category": "sonstiges",
-      "price": 86.06,
-      "priceBefore": 129.95,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31rTn3iPbiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e97ec72e342becde",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:31:44+02:00"
     }
   ]
 }
