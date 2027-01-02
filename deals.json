@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:10:36.923318+00:00",
+  "updated_at": "2027-01-02T17:12:18.333926+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325088,
+      "name": "MIOTAN Shapewear Damen Bauchweg Miederhose Hohe Taille Shaping Slip Spitze | Sanfte Bauch-Formung, Aussteifungs-Stäbchen gegen Einrollen, Nahtlos unsichtbar, Sp",
+      "category": "mode",
+      "price": 9.49,
+      "priceBefore": 18.98,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hB0TEt2QL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5f353382659af770",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:11:24+02:00"
+    },
+    {
+      "id": 234052,
+      "name": "HAZET Reifenfüll-Messgerät, geeicht 9041G-1, Manometer-⌀ 80 mm",
+      "category": "werkzeug",
+      "price": 71.94,
+      "priceBefore": 111.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AyZ-83zqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb50f0e434bc696c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:10:44+02:00"
+    },
     {
       "id": 292021,
       "name": "#DoYourDart Dartscheibe elektronisch - inkl. 12 Darts & 100 Ersatzspitzen | Dartboard mit automatischem Punktezähler, LCD-Display, Soundausgabe, E Dartscheibe b",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/dfba7351fe54f6dd",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:33:49+02:00"
-    },
-    {
-      "id": 324061,
-      "name": "KOCHWERK elektrischer Fleischwolf mit verschiedenen Aufsätzen | verarbeitet bis zu 2000g/min | Hackfleisch, Kibbeh, Churros, Wurst & mehr auf Knopfdruck | leich",
-      "category": "haushalt",
-      "price": 50.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Rc98UGf3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4678762f8e7ad513",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:33:04+02:00"
-    },
-    {
-      "id": 253073,
-      "name": "Bahlsen Süßes Dreierlei - Keksmischung Deloba, Chokini & Hit, ca. 150 Stück | Einzeln verpackt im Thekenaufsteller – fruchtige Deloba, schokoladige Chokini & Hi",
-      "category": "lebensmittel",
-      "price": 14.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412oJZQT86L._SL500_.jpg",
-      "url": "https://s.pirat.deals/caa894e37aa066de",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:33:04+02:00"
     }
   ]
 }
