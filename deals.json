@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:10:34.352836+00:00",
+  "updated_at": "2027-01-02T15:12:38.824045+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 96910,
+      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
+      "category": "drogerie",
+      "price": 9.9,
+      "priceBefore": 16.97,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e01b4e3f2a7e76e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:12:04+02:00"
+    },
+    {
+      "id": 189658,
+      "name": "CECIPA Niederdruck Armatur Küche, 360° Drehbare Küchenarmatur Niederdruck | Wasserhahn für Boiler mit 3xG3/8 Anschluessen, Spültischarmatur Edelstahl 304, Armat",
+      "category": "werkzeug",
+      "price": 37.99,
+      "priceBefore": 52.99,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21R0DEyot3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/81a19915ba6df98c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:10:49+02:00"
+    },
+    {
+      "id": 6367,
+      "name": "Oral-B iO Series 9 Elektrische Zahnbürste, Schwarz | TESTSIEGER bei STIFTUNG WARENTEST Und CHIP, Electric Toothbrush, Inkl. 3 Aufsteckbürsten, Lade-Reise-Etui, ",
+      "category": "drogerie",
+      "price": 277.67,
+      "priceBefore": 409.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51RPSKOr05L._SL500_.jpg",
+      "url": "https://s.pirat.deals/dd6741305f176390",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:10:29+02:00"
+    },
     {
       "id": 305300,
       "name": "Wiederaufladbar Digitale Küchenwaage, USB C Elektronik Küchenwaage, 15 kg Hochpräzise 1g/0.1oz Lebensmittelwaage, Professionell mit harter Funktion, Batterien e",
@@ -1512,20 +1554,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/31Qpdt9HihL._SL500_.jpg",
       "url": "https://s.pirat.deals/e64f188186ba5fd9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:08:19+02:00"
-    },
-    {
-      "id": 96910,
-      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
-      "category": "drogerie",
-      "price": 9.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6e01b4e3f2a7e76e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:08:19+02:00"
     },
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/1814923040c454c9",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:35:24+02:00"
-    },
-    {
-      "id": 8157,
-      "name": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindern",
-      "category": "haushalt",
-      "price": 329.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31nd55kF6TL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d51b82bc146f588f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:35:19+02:00"
-    },
-    {
-      "id": 324635,
-      "name": "QINCAO Socken Herren Damen, 6/10 Paar Schwarz Weiß Baumwollsocken Gr. 35-50 | für Alltag und Arbeit, Bequem, Atmungsaktiv, Mitteldick, Bund ohne Rutschen, ohne ",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31KW9t9ryhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0c7d38f241b59e95",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:34:34+02:00"
     }
   ]
 }
