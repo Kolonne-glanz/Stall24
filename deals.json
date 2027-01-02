@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:06:33.497234+00:00",
+  "updated_at": "2027-01-02T02:08:20.174677+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 126,
+  "count": 133,
   "deals": [
     {
       "id": 138618,
@@ -1766,6 +1766,104 @@
       "url": "https://www.amazon.de/s?k=TRIXIE+Softb%C3%BCrste%2C+Kunststoff%2C+19+cm",
       "source": "piratedeals.de",
       "updated": "2026-09-15T12:46:41+02:00"
+    },
+    {
+      "id": 136121,
+      "name": "Oakwood Damen Culture Jacke, Dunkelbraun, 36 S",
+      "category": "mode",
+      "price": 53.82,
+      "priceBefore": 249.99,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Uo3-g8TrL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Oakwood+Damen+Culture+Jacke%2C+Dunkelbraun%2C+36+S",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T11:14:36+02:00"
+    },
+    {
+      "id": 96248,
+      "name": "G-Star Meefic Jacke",
+      "category": "mode",
+      "price": 41.7,
+      "priceBefore": 160.0,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sv2UNKw-L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=G-Star+Meefic+Jacke",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T11:10:36+02:00"
+    },
+    {
+      "id": 136110,
+      "name": "CeLaVi Baby - Mädchen CeLaVi zweiteiliger Regenanzug in vielen Farben Regenjacke,,per pack Rosa (Real pink 546),(Herstellergröße:70)",
+      "category": "mode",
+      "price": 19.95,
+      "priceBefore": 77.15,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31pCp8tK5GL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=CeLaVi+Baby+-+M%C3%A4dchen+CeLaVi+zweiteiliger+Regenanzug+in+vielen+Farben+Regenjacke%2C%2Cper+pack+Rosa+%28Rea",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T11:08:41+02:00"
+    },
+    {
+      "id": 136107,
+      "name": "Karl Lagerfeld Jeans Herren Tapered Denim Säure Dunkelblau 3434",
+      "category": "mode",
+      "price": 26.21,
+      "priceBefore": 114.55,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qSGdeI8VL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Karl+Lagerfeld+Jeans+Herren+Tapered+Denim+S%C3%A4ure+Dunkelblau+3434",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T11:08:11+02:00"
+    },
+    {
+      "id": 136051,
+      "name": "Reebok Classic Leather",
+      "category": "mode",
+      "price": 22.99,
+      "priceBefore": 110.0,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qzLMbi6YL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Reebok+Classic+Leather",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T10:29:36+02:00"
+    },
+    {
+      "id": 136044,
+      "name": "JACK & JONES Jorjxj Tee Ss Crew Neck 5Pk Mp Noos",
+      "category": "mode",
+      "price": 18.04,
+      "priceBefore": 59.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314mE4GrGOL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JACK+%26+JONES+Jorjxj+Tee+Ss+Crew+Neck+5Pk+Mp+Noos",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T10:26:26+02:00"
+    },
+    {
+      "id": 136032,
+      "name": "JZLPIN Unisex Baby Mit Kapuze Bademantel Kinder Flanell Pyjama Morgenmantel zum Jungen Mädchen Blau 3 Jahre",
+      "category": "mode",
+      "price": 6.84,
+      "priceBefore": 28.98,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/416XWFHFGDL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JZLPIN+Unisex+Baby+Mit+Kapuze+Bademantel+Kinder+Flanell+Pyjama+Morgenmantel+zum+Jungen+M%C3%A4dchen+Blau+",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T10:21:21+02:00"
     }
   ]
 }
