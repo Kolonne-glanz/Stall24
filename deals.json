@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T17:18:18.415148+00:00",
+  "updated_at": "2027-01-02T17:20:33.020469+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325099,
+      "name": "NAME IT Mädchen NKMPETE DNMTONSON 2676 Pant NOOS Hose, Medium Blue Denim, 128",
+      "category": "mode",
+      "price": 20.53,
+      "priceBefore": 32.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31z5Nqpgb6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/102f0b535af55d4d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:19:44+02:00"
+    },
+    {
+      "id": 266313,
+      "name": "OLAPLEX °7 Bonding Hair Oil | High Shine, 450°F Heat Protectant, 30 mL | Bis zu 72 Stunden Schutz vor Frizz und Luftfeuchtigkeit, Hitzeschutz bis 232 °C, für al",
+      "category": "drogerie",
+      "price": 17.09,
+      "priceBefore": 29.5,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41KugIcR26L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9414f7b5547bd2b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:19:34+02:00"
+    },
+    {
+      "id": 325097,
+      "name": "LIEBESKIND Armband Broken Heart Edelstahl IP Roségold",
+      "category": "mode",
+      "price": 22.77,
+      "priceBefore": 79.9,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41OCzIX0U0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/aff5036c294b1465",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:18:49+02:00"
+    },
+    {
+      "id": 191542,
+      "name": "Graco Junior Maxi™ i-Size R129 Kindersitz, ca. 3,5 bis 12 Jahre (100 bis 150 cm), Kindersitzerhöhung, Armlehnen und Kopfstütze höhenverstellbar, leicht, mit Get",
+      "category": "baby",
+      "price": 34.99,
+      "priceBefore": 59.95,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ihL2L8aBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/38fe984d2ec5af0e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:18:09+02:00"
+    },
     {
       "id": 325095,
       "name": "PIECES Female Blazer PCBOZZY | Blazer",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/bf73a40494b699c5",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:39:54+02:00"
-    },
-    {
-      "id": 304111,
-      "name": "Stölzle Lausitz Event Wassergläser groß Trinkgläser 660 ml, 6er-Set | Große Wasser- und Trinkgläser für Wasser, Saft und Cocktails, aus bleifreiem Kristallglas,",
-      "category": "haushalt",
-      "price": 16.74,
-      "priceBefore": 33.0,
-      "discount": 49,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Vg4Zv1JHL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9403910a25e04b76",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:39:49+02:00"
-    },
-    {
-      "id": 324845,
-      "name": "DANISH ENDURANCE Merinowolle Mütze mit Fleece, Beanie, Dunkelgrau, One Size | Merinowolle Mütze mit Fleece, Warm & Stretchy mit weichem Innenfutter für kalte Wi",
-      "category": "mode",
-      "price": 26.95,
-      "priceBefore": 48.45,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41z-m4S4ydL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ad0684afe55743dc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:39:09+02:00"
-    },
-    {
-      "id": 266453,
-      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Schwarz,M | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
-      "category": "mode",
-      "price": 7.99,
-      "priceBefore": 36.99,
-      "discount": 78,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414kHS9kZ5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/32c8c6aa1fc8fd9b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:38:29+02:00"
-    },
-    {
-      "id": 285116,
-      "name": "Softlan Traumfrisch Weichspüler 3 x 1 Liter",
-      "category": "drogerie",
-      "price": 7.98,
-      "priceBefore": 12.72,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51PxR4NwwoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4580cf1623e58b26",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:38:29+02:00"
     }
   ]
 }
