@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:32:18.064354+00:00",
+  "updated_at": "2027-01-02T14:34:16.625728+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316532,
+      "name": "Cuisinart Kaffeemühle | Kaffeemühle für zu Hause | 4-18 Tassen | 18 Mahlgradeinstellungen | verschiedene Brühstärken - Espresso, Cold Brew, Latte, Cappuccino | ",
+      "category": "haushalt",
+      "price": 40.9,
+      "priceBefore": 69.9,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31MKPsk+RnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/dfba7351fe54f6dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:33:49+02:00"
+    },
+    {
+      "id": 324061,
+      "name": "KOCHWERK elektrischer Fleischwolf mit verschiedenen Aufsätzen | verarbeitet bis zu 2000g/min | Hackfleisch, Kibbeh, Churros, Wurst & mehr auf Knopfdruck | leich",
+      "category": "haushalt",
+      "price": 50.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Rc98UGf3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4678762f8e7ad513",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:33:04+02:00"
+    },
+    {
+      "id": 253073,
+      "name": "Bahlsen Süßes Dreierlei - Keksmischung Deloba, Chokini & Hit, ca. 150 Stück | Einzeln verpackt im Thekenaufsteller – fruchtige Deloba, schokoladige Chokini & Hi",
+      "category": "lebensmittel",
+      "price": 14.91,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412oJZQT86L._SL500_.jpg",
+      "url": "https://s.pirat.deals/caa894e37aa066de",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:33:04+02:00"
+    },
     {
       "id": 324833,
       "name": "Name IT Jungen Nkmhonk Bru Pant Noos Sweathose, Pure Cashmere, 98 EU",
@@ -2132,20 +2174,6 @@
       "updated": "2027-01-02T14:03:14+02:00"
     },
     {
-      "id": 316532,
-      "name": "Cuisinart Kaffeemühle | Kaffeemühle für zu Hause | 4-18 Tassen | 18 Mahlgradeinstellungen | verschiedene Brühstärken - Espresso, Cold Brew, Latte, Cappuccino | ",
-      "category": "haushalt",
-      "price": 40.9,
-      "priceBefore": 69.9,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MKPsk+RnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfba7351fe54f6dd",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:02:24+02:00"
-    },
-    {
       "id": 87427,
       "name": "Stubby Ratchet Screwdriver with 6 Bits",
       "category": "werkzeug",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/23420809519896ac",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:15:09+02:00"
-    },
-    {
-      "id": 324581,
-      "name": "killtec Mädchen Steppjacke mit Kapuze KOW 220 GRLS QLTD JCKT | Funktionsjacke, wasserabweisend, Wassersäule 10.000mm, winddicht, feste Kapuze, verstellbarer Ärm",
-      "category": "sonstiges",
-      "price": 23.88,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/316NnMFDs2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/934c722e1294f3fd",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:14:59+02:00"
-    },
-    {
-      "id": 324580,
-      "name": "BOSS Jacke Aus Stretch-baumwolle",
-      "category": "mode",
-      "price": 41.36,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21633gXdzYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/262ffd32d4b8d76b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:14:04+02:00"
     }
   ]
 }
