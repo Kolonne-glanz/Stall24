@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T12:26:17.664737+00:00",
+  "updated_at": "2027-01-02T12:28:17.303338+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324622,
+      "name": "Relybo 2 Stück 1000000 Lumen LED Taschenlampe Extrem Hell, 30 Std. Laufzeit | Taschenlampe LED Aufladbar USB-C, 1520m Reichweite, 5 Modi, Zoom, IPX7, Starke Fla",
+      "category": "haushalt",
+      "price": 33.97,
+      "priceBefore": 49.98,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51OAUPHV9iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/34de5ceb11761240",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:27:59+02:00"
+    },
+    {
+      "id": 324623,
+      "name": "BOSS C_Catedy",
+      "category": "mode",
+      "price": 199.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Sf16+CAOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/743ebf676a5f93eb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:27:59+02:00"
+    },
+    {
+      "id": 324621,
+      "name": "HUGO Trunk Five Pack 10268005 01",
+      "category": "mode",
+      "price": 30.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/210FsYCWVBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/382c31be5fca9231",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:27:44+02:00"
+    },
+    {
+      "id": 324620,
+      "name": "HUGO Naviu",
+      "category": "mode",
+      "price": 40.01,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HZ+d5xNsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80b4c69e20ca69b1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:27:29+02:00"
+    },
     {
       "id": 324619,
       "name": "PUMA Unisex Kinder Teamliga Jersey Jr Shirt, Electric Blue Lemonade-puma White, 164 EU",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f7175d6e2b995438",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:27:04+02:00"
-    },
-    {
-      "id": 179356,
-      "name": "VAUDE Softshell Jacke Kids Rondane IV in - hochwertige Outdoorjacke, wind- und wasserabweisende Regenjacke mit Kapuzee Regenjacke Kinder - willow green/dark sea",
-      "category": "sonstiges",
-      "price": 38.93,
-      "priceBefore": 100.0,
-      "discount": 61,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419CgUL8UvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0d3fd48ab3c6ade2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:26:49+02:00"
-    },
-    {
-      "id": 324369,
-      "name": "Sunheir Orthopädisches Hundebett für mittelgroße Hunde, wasserdicht, Deluxe-Plüsch-Hundekäfig-Bett mit abnehmbarem, waschbarem Bezug und Rutschfester Unterseite",
-      "category": "sonstiges",
-      "price": 34.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41MvoUfIQRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/406a50516fa880e9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:26:14+02:00"
-    },
-    {
-      "id": 324368,
-      "name": "Helly-Hansen Damen Adore Puffy Weste, 418 Dark Jungle, XS",
-      "category": "mode",
-      "price": 137.96,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31xyxdzOBVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0225531ec17bde68",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:25:49+02:00"
-    },
-    {
-      "id": 324367,
-      "name": "VAUDE Women's Minaki Mid Jacket",
-      "category": "sonstiges",
-      "price": 23.94,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31T+Rm1SPVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/68be0a9f44b32a9f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:25:39+02:00"
     }
   ]
 }
