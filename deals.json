@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:10:35.585298+00:00",
+  "updated_at": "2027-01-02T04:12:18.619196+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 43646,
+      "name": "NGK Zündkerze B8ES, 2411 | Yellow Box | 1 Stück",
+      "category": "auto",
+      "price": 2.09,
+      "priceBefore": 2.27,
+      "discount": 8,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415brhYn2CL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bd413fda00e095d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:11:29+02:00"
+    },
     {
       "id": 13224,
       "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Frauen, Auto Zubehör Innenraum Organizer Camp",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/9877f2f1357fd4d7",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:40:09+02:00"
-    },
-    {
-      "id": 298032,
-      "name": "Rapbin Bluse Damen Langarmshirt Oberteil Elegant V-Ausschnitt Spitze Tops M | Damen Oberteil Langarm Spitzenbluse Herbst Tunika Casual Weiß Shirt Business Outfi",
-      "category": "mode",
-      "price": 14.23,
-      "priceBefore": 24.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41dvcT7xUvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b02023eb4b0aa93",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:39:54+02:00"
     }
   ]
 }
