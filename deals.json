@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:20:32.394011+00:00",
+  "updated_at": "2027-01-02T16:22:19.897500+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 303513,
+      "name": "VOCIC Z11 Rollator faltbar und leicht mit Sitz,Max 172kg,Schmal für wohnung | Rollatoren leicht klappbar für Senioren, Sitz & Griff – Ergonomisch & Höhenverstel",
+      "category": "elektronik",
+      "price": 59.49,
+      "priceBefore": 69.98,
+      "discount": 15,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41UJN5+dNqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/67a7742ba31b0d4a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:21:14+02:00"
+    },
+    {
+      "id": 224877,
+      "name": "Magnetische Bausteine, Magnetbausteine Spielzeug für Kinder ab 3 Jahre | Magnetische Fliesen STEM Sensorische Montessori Spielzeug, Geburtstagsgeschenk für Ju",
+      "category": "spielzeug",
+      "price": 11.99,
+      "priceBefore": 22.99,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/61YGLu5hyZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a653742eafc41e8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:21:04+02:00"
+    },
     {
       "id": 313253,
       "name": "ONLY ONLMADISON Blush HW Wide DNM CRO371 NOOS | Weiter Beinschnitt fit, Casual, Bei max. 40 Grad im wollprogramm waschen",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/a55d10b63a10489b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:58:04+02:00"
-    },
-    {
-      "id": 324753,
-      "name": "Calvin Klein Damen Bikini Oberteil Triangel Herausnehmbare Polster, Türkis (Saltwater Aqua), 1XL",
-      "category": "mode",
-      "price": 12.13,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41pZRL0RlgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/65c31528bd4a068e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:57:54+02:00"
-    },
-    {
-      "id": 320196,
-      "name": "Überwachungskamera Innen 4K WLAN, Mini Kamera für Zuhause und Büro mit 160° Weitwinkel und Nachtsicht, App-Benachrichtigungen bei Bewegung, Datenspeicherung auf",
-      "category": "werkzeug",
-      "price": 29.99,
-      "priceBefore": 99.99,
-      "discount": 70,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417zjZeNVRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3748f653820f74d6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:57:49+02:00"
     }
   ]
 }
