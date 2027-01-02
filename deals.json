@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T09:56:38.810826+00:00",
+  "updated_at": "2027-01-02T09:58:17.807800+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292971,
+      "name": "ARUQO Lichtwecker mit Sonnenaufgang-Simulation, Tageslichtwecker mit 7 Wecktönen, White Noise, 30 sanfte Klänge für Schlafzimmer Dimmbarer Wecker mit Licht Gesc",
+      "category": "haushalt",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41R85ToBkiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/448719f0a034b990",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:57:54+02:00"
+    },
+    {
+      "id": 83738,
+      "name": "Gillette Labs Rasierer Herren, Nassrasierer, Metall, Schwarz | UEFA Champions League Special Edition, Inkl. 1 Handstück, 8 Rasierklingen mit Magnetischem Dock",
+      "category": "drogerie",
+      "price": 34.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/518CtGOhnFL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7fec3acadd3d4c09",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:57:49+02:00"
+    },
     {
       "id": 198254,
       "name": "LEGO Classic LEGO Bausteine Starterkoffer - Farben sortieren 10713 | Spielzeug ab 4 Jahren für Jungen und Mädchen, mit Steinen, Augen, Rädern und Formen zum Bau",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5e49a2a11b07229e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T07:15:49+02:00"
-    },
-    {
-      "id": 166826,
-      "name": "Swarovski Una Angelic Armband, Rund, Weiss, Rhodiniert",
-      "category": "mode",
-      "price": 115.35,
-      "priceBefore": 179.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Z8O4+A0bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f9ab9efec2c1d2d9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:11:09+02:00"
-    },
-    {
-      "id": 284367,
-      "name": "LEGO Technic Bugatti Chiron Pur Sport Hypercar 42222 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Sportwagen Modellauto mit Lenkung, W16-Motor und Türen, Rennauto",
-      "category": "spielzeug",
-      "price": 42.99,
-      "priceBefore": 64.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51mzaW-XEGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2034d10569f79d84",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:10:39+02:00"
     }
   ]
 }
