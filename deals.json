@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T01:59:45.118503+00:00",
+  "updated_at": "2027-01-02T02:00:59.383191+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 98,
+  "count": 103,
   "deals": [
     {
       "id": 138618,
@@ -1374,6 +1374,76 @@
       "url": "https://www.amazon.de/s?k=Allthemen+Herren+Trenchcoat+Einreihig+Lang+Mantel+Leicht+Elegant+Jacke+Herbst+%C3%9Cbergangsjacke+Busines",
       "source": "piratedeals.de",
       "updated": "2026-09-15T15:35:26+02:00"
+    },
+    {
+      "id": 136520,
+      "name": "BRAX Style Caelen unifarbenes T-Shirt aus Leinen",
+      "category": "mode",
+      "price": 15.32,
+      "priceBefore": 69.95,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31OkRtljwiL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=BRAX+Style+Caelen+unifarbenes+T-Shirt+aus+Leinen",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T15:26:11+02:00"
+    },
+    {
+      "id": 136504,
+      "name": "GANT FOOTWEAR Ivyhill Low Lace Shoe",
+      "category": "mode",
+      "price": 37.97,
+      "priceBefore": 139.95,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31sA6ynTMKL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=GANT+FOOTWEAR+Ivyhill+Low+Lace+Shoe",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T15:18:06+02:00"
+    },
+    {
+      "id": 136501,
+      "name": "Lmtd Nlmtazza TWI Dad Straight Pant Noos",
+      "category": "mode",
+      "price": 10.71,
+      "priceBefore": 41.85,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21LvHilkvvL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Lmtd+Nlmtazza+TWI+Dad+Straight+Pant+Noos",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T15:17:46+02:00"
+    },
+    {
+      "id": 136495,
+      "name": "El Naturalista N5687 Bare Sandalen, flache Damen-Sandalen, LIKEN, Größe 38",
+      "category": "mode",
+      "price": 25.26,
+      "priceBefore": 119.95,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31d2gJlGngL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=El+Naturalista+N5687+Bare+Sandalen%2C+flache+Damen-Sandalen%2C+LIKEN%2C+Gr%C3%B6%C3%9Fe+38",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T15:17:01+02:00"
+    },
+    {
+      "id": 136494,
+      "name": "Sloggi Damen Unterhose Zero Feel Bliss Hipster, XS, Floral Pink",
+      "category": "mode",
+      "price": 5.15,
+      "priceBefore": 23.95,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41v0-TjZP1L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Sloggi+Damen+Unterhose+Zero+Feel+Bliss+Hipster%2C+XS%2C+Floral+Pink",
+      "source": "piratedeals.de",
+      "updated": "2026-09-15T15:16:51+02:00"
     }
   ]
 }
