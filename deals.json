@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T10:28:21.327748+00:00",
+  "updated_at": "2027-01-02T10:30:47.302345+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324379,
+      "name": "Gorenje SVC216110FSIIBKA Akku Staubsauger/Motorleistung: 132 W/Saugkraft: 26 W/Bis zu 55 min Laufzeit/Schmutz-Auffangbehälter: 0,6 Liter/Gewicht 2,9 Kg/Turbobür",
+      "category": "haushalt",
+      "price": 86.44,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31GJLNYO63L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0dac2c19e41a5483",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:29:29+02:00"
+    },
+    {
+      "id": 151339,
+      "name": "Logitech G PRO X SUPERLIGHT 2 kabellose Gaming-Maus | for PC/Mac, 60 g Pro-Grade-Maus, 5 programmierbare Tasten, 44K-DPI-Sensor, 8.000 Hz Signalrate, USB-C-Lade",
+      "category": "elektronik",
+      "price": 99.0,
+      "priceBefore": 159.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/212aBF4OoOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/921b212a16d802ce",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:28:44+02:00"
+    },
+    {
+      "id": 324377,
+      "name": "Berghaus Herren VC22 Multisport Gore-Tex Wanderstiefel, wasserdicht, mittelhoch | Strapazierfähig | Wasserdicht | Atmungsaktiv | Gore-Tex | Vibram Schuhe, Tiefs",
+      "category": "mode",
+      "price": 43.69,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4140LR7UZvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a39e856b6d8fdd44",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:28:44+02:00"
+    },
     {
       "id": 324376,
       "name": "G.I.G.A. DX Damen Softshelljacke mit abzippbarer Kapuze Solena, 44",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/ac86880247e69b71",
       "source": "piratedeals.de",
       "updated": "2027-01-02T08:54:19+02:00"
-    },
-    {
-      "id": 206752,
-      "name": "TCL Gaming Monitor 25G54 25 Zoll Mini-LED Monitor, Full-HD-Auflösung, 144Hz, IPS-Panel, 450 Nits, VESA Display HDR 400, 93 % DCI-P3 Farbraum, TÜV Rheinland-Zert",
-      "category": "elektronik",
-      "price": 89.99,
-      "priceBefore": 199.0,
-      "discount": 55,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51aLM4ppcfL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22d4bf5003148232",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:54:19+02:00"
-    },
-    {
-      "id": 324120,
-      "name": "Reolink 16MP UHD Dual-Objektiv PoE Überwachungskamera außen, Duo 3 PoE | PoE Kamera Outdoor mit 180° Panoramaansicht, Bewegungsspur, Farb-Nachtsicht, Personen-/",
-      "category": "werkzeug",
-      "price": 199.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41fktw5aKbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fefa6479e1916238",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:51:24+02:00"
-    },
-    {
-      "id": 237144,
-      "name": "Silk'n 7 eHPL Haarentfernungsgerät, 3 Aufsätze, Gesicht & Körper, Schwarz | Hauttonsensor und 5 Energiestufen",
-      "category": "drogerie",
-      "price": 269.99,
-      "priceBefore": 499.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ZLIWy9VPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/31633187ae274dff",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:51:04+02:00"
     }
   ]
 }
