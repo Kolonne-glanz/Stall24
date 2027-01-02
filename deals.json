@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:08:18.066605+00:00",
+  "updated_at": "2027-01-02T06:10:32.417920+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 248750,
+      "name": "UNINELL HOME Akku Staubsauger Kabellos 60KPa/650W/75Min mit Selbststehend | AkkuStaubsauger mit LED Touchscreen/Anti-Tangle-Bürste, 8-Schicht-Filtration, für Ha",
+      "category": "haushalt",
+      "price": 89.99,
+      "priceBefore": 169.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41iQSLfg5UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/91c1cf563d70798c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:08:19+02:00"
+    },
     {
       "id": 9352,
       "name": "LEBENSKOMPASS 5 Minuten Achtsamkeitstagebuch Tagebuch für Erwachsene | 5 Minuten Achtsamkeit in Buchform, ein Geschenk für bewusste Alltagsmomente",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/5603f6abf5a3f91f",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:11:09+02:00"
-    },
-    {
-      "id": 323774,
-      "name": "Haarlosy IPL Geräte Haarentfernung mit 8℃ Eiskühlsystem SHR & Schnellmodus | Unbegrenzte Lichtimpulsen,9 Stufen,10-min Ganzkörperbehandlung für Oberlippe, Bikin",
-      "category": "drogerie",
-      "price": 89.99,
-      "priceBefore": 159.99,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41v1a0jJNOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/838b053c40c5b664",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:09:59+02:00"
     }
   ]
 }
