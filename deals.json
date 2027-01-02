@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T11:02:34.182458+00:00",
+  "updated_at": "2027-01-02T11:04:20.266272+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324466,
+      "name": "TERRAVIEW 2L COAT W",
+      "category": "mode",
+      "price": 117.78,
+      "priceBefore": 219.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/313zZIBgP-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7d2d6a2de430a9dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:03:49+02:00"
+    },
+    {
+      "id": 324465,
+      "name": "TYMO FLAIGHT HOLO Glätteisen 2-in-1 für Glätten & Locken | Ionen-Haarglätter mit Hohlraum-Design für sichereres Styling, 10 Temperaturstufen & einfache Anwendun",
+      "category": "drogerie",
+      "price": 59.99,
+      "priceBefore": 89.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41EdCyh5f+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6cb871be878c6b79",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:03:04+02:00"
+    },
+    {
+      "id": 219964,
+      "name": "KEZKALS Geschenke für Männer, Bluetooth LED Mütze mit Licht Herren Damen | Geschenk für ihn Valentinstag, Wintermütze Beanie, Geburtstagsgeschenk für Männer, Mä",
+      "category": "sonstiges",
+      "price": 14.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51pYw82mmwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/24f7b81ece408142",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:03:04+02:00"
+    },
+    {
+      "id": 210493,
+      "name": "adidas Unisex Essentials Linear Duffel Bag Duffel Bag, Dark Blue/White, M",
+      "category": "sonstiges",
+      "price": 15.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31s+LqjvHYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f166dce52b2efb6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:02:19+02:00"
+    },
     {
       "id": 293516,
       "name": "Kraftsman Küchenmaschine, Knetmaschine für Brotteig,Ganzmetallgehäuse,8 Stufen mit Timer,5 L Schüssel, 4 Edelstahl-Aufsätze (Schwarz)",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/c98055b15a0b1058",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:03:49+02:00"
-    },
-    {
-      "id": 239669,
-      "name": "LISEN Tablet Halterung Tisch,Tablet Ständer iPad Halterung für iPad mini | [Ganzmetall] 360° Drehbar & Faltbar iPad Zubehör Büro,für Kindle Paperwhite 2026 iPad",
-      "category": "elektronik",
-      "price": 10.97,
-      "priceBefore": 16.99,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bs7QumE8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fa0b4020f083c301",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:01:44+02:00"
-    },
-    {
-      "id": 137869,
-      "name": "CMP Damen Rigel Mid Wmn Wp Trekking Shoes, Antracite-Off White, 41 EU",
-      "category": "mode",
-      "price": 69.8,
-      "priceBefore": 99.95,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41bfRs80n4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b02480da40cd8619",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:01:14+02:00"
-    },
-    {
-      "id": 199528,
-      "name": "deuter Voyager 65+10 Reiserucksack mit Reiserucksack",
-      "category": "sonstiges",
-      "price": 194.25,
-      "priceBefore": 300.0,
-      "discount": 35,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41jZOoteCdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8b51d1cb7267883d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:57:14+02:00"
-    },
-    {
-      "id": 324211,
-      "name": "AIMEOKO Eisregen Lichterkette LED, 8 Leuchtmodi Dimmbar mit EU stecker, Eisregen Lichtervorhang mit Remote Timer, Außen Innen Deko für Weihnachten Garten Party ",
-      "category": "haushalt",
-      "price": 9.65,
-      "priceBefore": 13.41,
-      "discount": 28,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51zbZe85+4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/d5a8dbf9d2ce45d0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:56:44+02:00"
     }
   ]
 }
