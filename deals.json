@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T06:10:32.417920+00:00",
+  "updated_at": "2027-01-02T06:12:20.724262+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 166826,
+      "name": "Swarovski Una Angelic Armband, Rund, Weiss, Rhodiniert",
+      "category": "mode",
+      "price": 115.35,
+      "priceBefore": 179.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Z8O4+A0bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f9ab9efec2c1d2d9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:11:09+02:00"
+    },
+    {
+      "id": 284367,
+      "name": "LEGO Technic Bugatti Chiron Pur Sport Hypercar 42222 | Spielzeug ab 9 Jahren, Jungen & Mädchen, Sportwagen Modellauto mit Lenkung, W16-Motor und Türen, Rennauto",
+      "category": "spielzeug",
+      "price": 42.99,
+      "priceBefore": 64.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51mzaW-XEGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2034d10569f79d84",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:10:39+02:00"
+    },
+    {
+      "id": 288580,
+      "name": "Smartwatch Damen Herren, 1.83\" HD Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ Sportmodi, IP68 Wasserdicht ",
+      "category": "elektronik",
+      "price": 29.99,
+      "priceBefore": 122.93,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41DJOZIHOCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4b78062252de3700",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:10:34+02:00"
+    },
     {
       "id": 248750,
       "name": "UNINELL HOME Akku Staubsauger Kabellos 60KPa/650W/75Min mit Selbststehend | AkkuStaubsauger mit LED Touchscreen/Anti-Tangle-Bürste, 8-Schicht-Filtration, für Ha",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/01218052af6ccb78",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:13:39+02:00"
-    },
-    {
-      "id": 323777,
-      "name": "Pandora Familie Fur Immer Verschlungene Creolen, Sterlingsilber | Drei ineinander verschlungene Kreise, Cubic-Zirkonia-Pavé, Creolen aus Sterlingsilber, Familie",
-      "category": "mode",
-      "price": 45.0,
-      "priceBefore": 89.0,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31HJABO44pL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0e6f8401ead8f243",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:12:49+02:00"
-    },
-    {
-      "id": 291502,
-      "name": "Geli Kunststoff-Gießkanne 1 L, Pink, 70200143",
-      "category": "garten",
-      "price": 5.49,
-      "priceBefore": 9.89,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415McK-FPQL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1aec1f4d4747d262",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:12:04+02:00"
-    },
-    {
-      "id": 323775,
-      "name": "PUMA Unisex Anzarun Lite Sneaker, Black-Black, 44 EU | Leicht und atmungsaktiv, gepolsterte Zwischensohle aus EVA für mühelose Bewegung den ganzen Tag",
-      "category": "mode",
-      "price": 30.95,
-      "priceBefore": 59.95,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/2168IQFHHDL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5603f6abf5a3f91f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:11:09+02:00"
     }
   ]
 }
