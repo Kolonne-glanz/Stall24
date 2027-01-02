@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:24:18.531591+00:00",
+  "updated_at": "2027-01-02T15:26:18.265651+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324922,
+      "name": "3 Pack Gelstifte Zur Zahnfleischpflege, Praktische Stiftform Für Zuhause, Büro Und Unterwegs, Ideal Für Die Mundpflege Nach Dem Essen, Auf Reisen Oder Bei Empfi",
+      "category": "drogerie",
+      "price": 2.99,
+      "priceBefore": 4.59,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41PM7Zb+91L._SL500_.jpg",
+      "url": "https://s.pirat.deals/868a59282acc4eb3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:25:44+02:00"
+    },
     {
       "id": 22181,
       "name": "UGREEN FineTrack Slim Tracker Karte mit kabellosem Laden (nur iOS) | Kompatibel mit Apple Find My, SmartTag Tracking Card, bis zu 1 Jahr Akkulaufzeit, IP68 wass",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/bfd6e84ecb95e02c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:51:10+02:00"
-    },
-    {
-      "id": 97811,
-      "name": "Parker IM Kugelschreiber | Mattschwarz mit schwarzen Zierteilen | Mittlere Schreibspitze mit blauer Nachfüllmine | Geschenkbox",
-      "category": "haushalt",
-      "price": 24.4,
-      "priceBefore": 36.0,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21WJ1Idm4-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/28fad26f42d8806e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:51:09+02:00"
     }
   ]
 }
