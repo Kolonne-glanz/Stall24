@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T02:56:19.560744+00:00",
+  "updated_at": "2027-01-02T03:01:00.835587+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 297930,
+      "name": "Lichterkette Weihnachtsbaum mit Ring, 2M 280 LED Christbaumbeleuchtung, Weihnachtsbeleuchtung mit 8 Stränge,8 Modi,IP45, Weihnachtsbaum Lichterketten mit Timer,",
+      "category": "haushalt",
+      "price": 5.31,
+      "priceBefore": 5.59,
+      "discount": 5,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Jw-wq5mEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/02b1c6567cfddc02",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T03:57:44+02:00"
+    },
     {
       "id": 288751,
       "name": "Luftentfeuchter 1800 ml Elektrisch mit Automatischer Abschaltung, Leiser Luftentfeuchter für Zuhause mit 7 Farblicht, 48h Timer - Ideal für Schlafzimmer, Badezi",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/8484046e266a20e4",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:33:59+02:00"
-    },
-    {
-      "id": 323731,
-      "name": "Armani Exchange Men's Essential, Long Sleeve Padded Side Lettering Logo Jacket, Blue, XXL",
-      "category": "mode",
-      "price": 77.78,
-      "priceBefore": 158.52,
-      "discount": 51,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31PPzamm9YL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85bfe0db45df4c05",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:33:49+02:00"
     }
   ]
 }
