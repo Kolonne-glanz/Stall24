@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T01:18:20.976873+00:00",
-  "source": "https://piratedeals.de/api.php?all=1&range=1440",
+  "updated_at": "2027-01-02T01:19:00.479200+00:00",
+  "source": "https://piratedeals.de/api.php?per=40&sort=neu&range=1440",
   "count": 0,
   "deals": []
 }
