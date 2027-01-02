@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T16:46:18.038290+00:00",
+  "updated_at": "2027-01-02T16:50:35.936865+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 204242,
+      "name": "NAME IT Jungen Nkmtheo Xslim Swe Jeans 3113-th Noos Hose, Dark Blue Denim, 122 EU",
+      "category": "mode",
+      "price": 18.98,
+      "priceBefore": 29.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31f3R4xIY5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6ebd4cb09cbb32a7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:49:44+02:00"
+    },
+    {
+      "id": 290612,
+      "name": "Luftbefeuchter Schlafzimmer 8L Humidifier Leise Top-Fill mit Fernbedienung | Raumbefeuchter für Baby Kinderzimmer Pflanzen, Ultraschall, Nachtlicht 80H, Timer, ",
+      "category": "werkzeug",
+      "price": 49.76,
+      "priceBefore": 78.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ubpJhz44L._SL500_.jpg",
+      "url": "https://s.pirat.deals/9e1b9190b4ea8d0f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:48:59+02:00"
+    },
+    {
+      "id": 316269,
+      "name": "OUNEDA Luftreiniger für große Räume, H13 HEPA Filter, bis zu 2300 ft², für Zuhause & Haustiere, entfernt Rauch & Gerüche, PM2.5 Luftqualitätsanzeige, Kindersich",
+      "category": "werkzeug",
+      "price": 82.79,
+      "priceBefore": 149.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51fkwX8VnJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/765062f93fe0fe90",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:48:49+02:00"
+    },
+    {
+      "id": 325059,
+      "name": "Airchros Bürostuhl, Bürostuhl Ergonomisch mit Hochklappbaren Armlehnen, Schreibtischstuhl Einstellbarer Lendenstütze, Wippfunktion bis 125°, Chefsessel Höhenver",
+      "category": "haushalt",
+      "price": 59.48,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41M0DmO3iTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c5ed20ef93ba40a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:46:34+02:00"
+    },
     {
       "id": 56682,
       "name": "ORINOVA Teppich Schlafzimmer Beige Waschbar Flauschig 60x90 cm Fellteppich Kunstfell Wohnzimmer Kinderzimmer Teppich Weich Klein Deko Rechteckig",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/289311e78ba44b94",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:16:44+02:00"
-    },
-    {
-      "id": 324811,
-      "name": "The Crew Motorfest - [Nintendo Switch 2 - Key Card]",
-      "category": "medien",
-      "price": 29.99,
-      "priceBefore": 49.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51sLNWRZRdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9fa6f78c0df2fd26",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:39+02:00"
-    },
-    {
-      "id": 126617,
-      "name": "adidas Unisex Adidas Apwr Organizer Waist_Pack, Black/White, One Size",
-      "category": "sonstiges",
-      "price": 12.53,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JnC70imAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/75d54c4d7fd96afc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:39+02:00"
-    },
-    {
-      "id": 324809,
-      "name": "Riddell New York Jets American Football NFL Speed Mini Helm",
-      "category": "sonstiges",
-      "price": 38.8,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41f5IQNP+fL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ff6ae61509b6dea0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:29+02:00"
-    },
-    {
-      "id": 324808,
-      "name": "Nike Club Tee & Short Set",
-      "category": "sonstiges",
-      "price": 11.68,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416zAaoodVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/78ef85e10e767945",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:19+02:00"
     }
   ]
 }
