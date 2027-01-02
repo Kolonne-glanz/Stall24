@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T05:08:20.005192+00:00",
+  "updated_at": "2027-01-02T05:12:36.304509+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324008,
+      "name": "Powerbank 26800 mAh mit integriertem Kabel, 22,5 W & 6 Ausgängen | Integrated 4 Kabel & 3 Ausgänge, 22.5W Schnellladen, LED-Anzeige, Reise-Essential für iPhone/",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 29.92,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gwJNl1OHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e0a7e81447cb5161",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:11:19+02:00"
+    },
+    {
+      "id": 298559,
+      "name": "VAUDE Tour 5 L II Isomatte selbstaufblasend 5 cm, 196 x 64 cm, Redwood | Wintertaugliche Schaumkern-Matte, R-Wert 6, bis minus 24 Grad, Packmaß 34 x 20 cm, 1.50",
+      "category": "sonstiges",
+      "price": 95.55,
+      "priceBefore": 130.0,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31slyY3SvrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9c3c6825925dd48f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:10:59+02:00"
+    },
     {
       "id": 324006,
       "name": "18-in-1 Barttrimmer Herren, Kabellose Haarschneidemaschine mit Profi-T-Klinge aus Edelstahl, für Bart, Haar, Nase, Ohren & Körper, Kammaufsätze 1–16 mm, Digital",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/1efb147e97b85f24",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:51:24+02:00"
-    },
-    {
-      "id": 288467,
-      "name": "Ravensburger Puzzle Der magische Hirsch und die 4 Jahreszeiten - 1000 Teile | 1000 Teile Fantasy-Puzzle, Tierpuzzle, Erwachsenenpuzzle, Geschenk für Frauen und ",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 16.99,
-      "discount": 41,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Wr2FYQtbL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a549d76a012d3dbc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:51:09+02:00"
-    },
-    {
-      "id": 3582,
-      "name": "PUMA Damen Carina L Sneakers, Puma White-Puma White-Puma Silver, 39 EU | Perforiertes Leder und griffige Gummisohle, lässiger Look der kalifornischen 80er für j",
-      "category": "mode",
-      "price": 28.78,
-      "priceBefore": 64.95,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21jcwMB-DyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ab39bb78106a5ff4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:50:19+02:00"
     }
   ]
 }
