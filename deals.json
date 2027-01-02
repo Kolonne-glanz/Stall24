@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T15:28:18.204376+00:00",
+  "updated_at": "2027-01-02T15:30:57.819577+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 194899,
+      "name": "Braun IPL Geräte Haarentfernung Silk·expert Pro 5, PL5100, Weiß/Gold | Alternative Laser Haarentfernung für Zuhause, Dauerhafte Haarentfernung, Inkl. Etui Und 1",
+      "category": "drogerie",
+      "price": 309.96,
+      "priceBefore": 559.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41V82ye+GWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/08c123b465fd3baf",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:30:04+02:00"
+    },
+    {
+      "id": 324926,
+      "name": "NEXT Mädchen 3er-Pack Schlafanzüge mit Print | Rosa/Blau, 122, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme trocknen",
+      "category": "mode",
+      "price": 31.0,
+      "priceBefore": 52.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41rOH7ora5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc7841c208da197c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:28:29+02:00"
+    },
     {
       "id": 213623,
       "name": "Clinique Moisture Surge™ Overnight Mask | Intensive Feuchtigkeitsmaske für die Nacht | tiefenwirksam + aufpolsternd",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/36ad9329d332508d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:52:44+02:00"
-    },
-    {
-      "id": 324664,
-      "name": "ONLY KIDS Osjceres Sweat Pants SWT Noos",
-      "category": "mode",
-      "price": 15.22,
-      "priceBefore": 24.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21XTYeu+ESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/707da42f1a92a454",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:52:39+02:00"
-    },
-    {
-      "id": 324663,
-      "name": "AcclaFit Smartwatch Damen Herren, 1,85\" HD Touch Fitnessuhr mit Telefonfunktion, 140+Sportmodi Smart Watch Fitness Tracker mit Pulsmesser Schlafmonitor Schrittz",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 139.99,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41qGiv7A8uL._SL500_.jpg",
-      "url": "https://s.pirat.deals/842e494d859669cb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:52:34+02:00"
     }
   ]
 }
