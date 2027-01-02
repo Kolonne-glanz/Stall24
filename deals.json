@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:12:18.333926+00:00",
+  "updated_at": "2027-01-02T17:14:19.757308+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325089,
+      "name": "Laittiin LED Wandleuchte Innen Wandlampe Aussenlampe Wand Schwarz 7W Up | and Down Leuchten Aussen Wasserdicht Außenlampe 3000K Warmweiß Moderne Aussenleuchten ",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GJj5vDm8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/28966cdffe4b7c0a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:13:45+02:00"
+    },
     {
       "id": 325088,
       "name": "MIOTAN Shapewear Damen Bauchweg Miederhose Hohe Taille Shaping Slip Spitze | Sanfte Bauch-Formung, Aussteifungs-Stäbchen gegen Einrollen, Nahtlos unsichtbar, Sp",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/0e176cce8ae845f5",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:35:24+02:00"
-    },
-    {
-      "id": 316532,
-      "name": "Cuisinart Kaffeemühle | Kaffeemühle für zu Hause | 4-18 Tassen | 18 Mahlgradeinstellungen | verschiedene Brühstärken - Espresso, Cold Brew, Latte, Cappuccino | ",
-      "category": "haushalt",
-      "price": 40.9,
-      "priceBefore": 69.9,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MKPsk+RnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dfba7351fe54f6dd",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:33:49+02:00"
     }
   ]
 }
