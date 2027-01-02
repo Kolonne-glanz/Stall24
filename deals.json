@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:38:18.879550+00:00",
+  "updated_at": "2027-01-02T02:40:34.360296+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 247,
+  "count": 250,
   "deals": [
     {
       "id": 138618,
@@ -3460,6 +3460,48 @@
       "url": "https://www.amazon.de/s?k=Boca+Terry+Damen+Bademantel+%E2%80%93+Super+weich+%26+pl%C3%BCschig+langer+Bademantel+f%C3%BCr+Frauen+%E2%80%93+Diamant+Strick+W",
       "source": "piratedeals.de",
       "updated": "2026-09-13T10:47:06+02:00"
+    },
+    {
+      "id": 133087,
+      "name": "Damen Langarm-Einschulter-Minikleid aus Seide, Rollkragen-Ausschnitt, Cocktail-Kleid für Damen, Salbei, Groß",
+      "category": "mode",
+      "price": 12.0,
+      "priceBefore": 51.0,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417jF94XKBL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Damen+Langarm-Einschulter-Minikleid+aus+Seide%2C+Rollkragen-Ausschnitt%2C+Cocktail-Kleid+f%C3%BCr+Damen%2C+Salb",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T10:44:31+02:00"
+    },
+    {
+      "id": 77548,
+      "name": "PUMA Individualblaze 1/4 Zip Top Trainingsjacken für Damen, 1 Stück",
+      "category": "sonstiges",
+      "price": 12.9,
+      "priceBefore": 61.97,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nsT8-5V3L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=PUMA+Individualblaze+1%2F4+Zip+Top+Trainingsjacken+f%C3%BCr+Damen%2C+1+St%C3%BCck",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T10:44:06+02:00"
+    },
+    {
+      "id": 133082,
+      "name": "Tommy Hilfiger Damen Blazer Linen Regular Einreihig, Braun (Camel), 32",
+      "category": "mode",
+      "price": 25.71,
+      "priceBefore": 100.29,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31lLumr75RL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Damen+Blazer+Linen+Regular+Einreihig%2C+Braun+%28Camel%29%2C+32",
+      "source": "piratedeals.de",
+      "updated": "2026-09-13T10:43:16+02:00"
     }
   ]
 }
