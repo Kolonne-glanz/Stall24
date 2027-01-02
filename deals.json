@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:44:19.051936+00:00",
+  "updated_at": "2027-01-02T16:46:18.038290+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 56682,
+      "name": "ORINOVA Teppich Schlafzimmer Beige Waschbar Flauschig 60x90 cm Fellteppich Kunstfell Wohnzimmer Kinderzimmer Teppich Weich Klein Deko Rechteckig",
+      "category": "haushalt",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41oJnP6p7NL._SL500_.jpg",
+      "url": "https://s.pirat.deals/937a8f11ecc705a6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:45:54+02:00"
+    },
+    {
+      "id": 137690,
+      "name": "Lubluelu Nasssauger Polsterreiniger Gerät 600W 22kPa Waschsauger Graphit | Tragbares Reinigungsgerät mit großem Wassertank, Selbstreinigungsfunktion und langem ",
+      "category": "haushalt",
+      "price": 65.99,
+      "priceBefore": 99.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XeGfYog6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d858624003193665",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:45:49+02:00"
+    },
+    {
+      "id": 325056,
+      "name": "KangaROOS K-CP Dash EV",
+      "category": "mode",
+      "price": 16.03,
+      "priceBefore": 29.95,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zvlUYAr6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e72b7da008b462cb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:45:09+02:00"
+    },
     {
       "id": 325055,
       "name": "MUSICOZY Schlafmaske mit kopfhörer | 3D Bambus-Baumwolle Schlafkopfhörer | Atmungsaktive & Kühle Schlaf Kopfhörer,100% Schatten Bluetooth 5.4 schlafmaske kopfhö",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/78ef85e10e767945",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:16:19+02:00"
-    },
-    {
-      "id": 324807,
-      "name": "SUPRENT Haarschneidemaschine Profi, 6000/8000RPM Barber Kit | Profi Haarschneider herren&Trimmer Set Kabellos, 10 Aufsteckkämmen, LCD-Anzeige, Anti-Rutsch-Griff",
-      "category": "drogerie",
-      "price": 59.99,
-      "priceBefore": 99.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51uiDPnrNcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/de6e5dd85efae280",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:15:54+02:00"
-    },
-    {
-      "id": 308331,
-      "name": "Damen Stirnbänder Winter Fleece Wärme verdickt Haarbänder 4er-Pack | Elastische warme dicke kuschelige weiche Ohrenwärmer Geschenke für Frauen Weihnachten Einhe",
-      "category": "mode",
-      "price": 8.99,
-      "priceBefore": 16.99,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51CeYamsZ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/41b434c55139361b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:15:49+02:00"
-    },
-    {
-      "id": 324805,
-      "name": "QS Pullover aus Baumwollmix mit Ajourmuster",
-      "category": "mode",
-      "price": 9.96,
-      "priceBefore": 30.19,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41w6-xapNjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bf82732731c64fd9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:15:04+02:00"
     }
   ]
 }
