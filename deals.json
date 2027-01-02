@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T08:44:16.741953+00:00",
+  "updated_at": "2027-01-02T08:46:19.215252+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 12015,
+      "name": "Soundcore by Anker Space One Bluetooth Active Noise Cancelling Headphones | 2X Stronger Voice Reduction, App Control, LDAC Hi-Res Wireless Audio, Comfortable Fi",
+      "category": "elektronik",
+      "price": 65.0,
+      "priceBefore": 99.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GGVtaG0ZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/52f2c99602901bb4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:45:59+02:00"
+    },
+    {
+      "id": 1092,
+      "name": "LISEN 3 in 1 Apple Ladestation【25W & Qi2.2 Schnellladen】Magsafe Ladestation | Faltbares Design, Gute Kühlleistung, Laden Mehrerer Geräte, für iPhone 18 Pro Max/",
+      "category": "elektronik",
+      "price": 25.65,
+      "priceBefore": 39.99,
+      "discount": 36,
+      "coupon": "LTA2T1FE",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fTLLieXZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a5a4cd19213a0eeb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:45:19+02:00"
+    },
+    {
+      "id": 190748,
+      "name": "Swarovski Imber Emily, Weiss, Rhodiniert",
+      "category": "mode",
+      "price": 80.0,
+      "priceBefore": 129.0,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Ype-sGqrL._SL500_.jpg",
+      "url": "https://s.pirat.deals/255cdf3420ff5a2b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:44:24+02:00"
+    },
     {
       "id": 22419,
       "name": "Bosch 3X EXPERT S471 Standard Sanding Block Set | für Farbe auf Holz, Weichholz, Ø 69 x 97 x 26 mm, Mittel/Fein/Superfein, Professional Zubehör Handschleifen",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/3c02802efe91ebb6",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:21:59+02:00"
-    },
-    {
-      "id": 323933,
-      "name": "Lanqinglv Bettwäsche 155x220 Blumen Blätter Weiß Bunt,ÖKO-TEX Zertifiziert | für Allergiker,Aesthetic Bettwäsche aus Mikrofaser,Mädchen Wende Bettbezug mit Reiß",
-      "category": "haushalt",
-      "price": 9.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51p863dpspL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db82bebad63c543b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:19+02:00"
-    },
-    {
-      "id": 323932,
-      "name": "Luofanfei Winter Samt Fleece Bettwäsche 200x220 Grün Warme Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weich u",
-      "category": "haushalt",
-      "price": 13.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51xJc1GWLPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/09537cd47b36773a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:16+02:00"
-    },
-    {
-      "id": 316806,
-      "name": "Luofanfei Samt Fleece Winter Bettwäsche 135x200 Hellblau Blau Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
-      "category": "haushalt",
-      "price": 9.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/510Ohm2+cVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f53fcf2754bbef8a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:16+02:00"
     }
   ]
 }
