@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T17:08:17.652257+00:00",
+  "updated_at": "2027-01-02T17:10:36.923318+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292021,
+      "name": "#DoYourDart Dartscheibe elektronisch - inkl. 12 Darts & 100 Ersatzspitzen | Dartboard mit automatischem Punktezähler, LCD-Display, Soundausgabe, E Dartscheibe b",
+      "category": "sonstiges",
+      "price": 39.98,
+      "priceBefore": 59.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51jAVp9EOZL._SL500_.jpg",
+      "url": "https://s.pirat.deals/acafcd01d0663ee0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:09:54+02:00"
+    },
+    {
+      "id": 622,
+      "name": "Apple AirPods Pro 3 Kabellose In-Ear Kopfhörer, 3D Audio | Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, Hi-Fi Soun",
+      "category": "elektronik",
+      "price": 198.0,
+      "priceBefore": 249.0,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:09:54+02:00"
+    },
+    {
+      "id": 312167,
+      "name": "Dampfreiniger Handgerät - Handdampfreinige mit 1,6L Tank für Haushalt &Auto | 15s Aufheizzeit & 3 Dampfstufen and 14 Zubehörteile, Tragbarer Steam Cleaner für K",
+      "category": "haushalt",
+      "price": 56.97,
+      "priceBefore": 99.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417+Ep8tAeL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1968a6c0170160f8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:09:04+02:00"
+    },
+    {
+      "id": 311625,
+      "name": "Schiesser Damen Hose 3/4 - Mix + Relax",
+      "category": "mode",
+      "price": 9.06,
+      "priceBefore": 30.0,
+      "discount": 70,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Zqpy0FavL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1deee81b44ad8594",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:08:29+02:00"
+    },
+    {
+      "id": 324978,
+      "name": "Tapo TP-Link smarthome E27 Glühbirne, glühbirnen, Mehrfarbrige smart lampe, zubehör, kompatibel mit Alexa, Google Assistant, App, energiesparend, Kein Hub notwe",
+      "category": "elektronik",
+      "price": 13.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314ktbMsSqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b20924fab6c59e8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:08:19+02:00"
+    },
     {
       "id": 30320,
       "name": "Tommy Hilfiger Herren Crossbody Bag Tasche Messenger Mittelgroß, Grün (Midwestern), Einheitsgröße",
@@ -1446,20 +1516,6 @@
       "updated": "2027-01-02T16:57:09+02:00"
     },
     {
-      "id": 324978,
-      "name": "Tapo TP-Link smarthome E27 Glühbirne, glühbirnen, Mehrfarbrige smart lampe, zubehör, kompatibel mit Alexa, Google Assistant, App, energiesparend, Kein Hub notwe",
-      "category": "elektronik",
-      "price": 13.99,
-      "priceBefore": 19.9,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/314ktbMsSqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0b20924fab6c59e8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:56:34+02:00"
-    },
-    {
       "id": 324977,
       "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
       "category": "drogerie",
@@ -2734,20 +2790,6 @@
       "updated": "2027-01-02T16:03:04+02:00"
     },
     {
-      "id": 622,
-      "name": "Apple AirPods Pro 3 Kabellose In-Ear Kopfhörer, 3D Audio | Aktive Geräuschunterdrückung, Herzfrequenzmessung, Hörgerätefunktion, Bluetooth Kopfhörer, Hi-Fi Soun",
-      "category": "elektronik",
-      "price": 198.0,
-      "priceBefore": 249.0,
-      "discount": 20,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21ndyNcNL9L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f0aa7c4f7edf5b02",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:02:19+02:00"
-    },
-    {
       "id": 236044,
       "name": "PANDORA Bicolor Unendlichkeits-Herz-Charm, Sterlingsilber | Durchbrochenes Herz, Rosévergoldetes inneres Herz, Zwei Unendlichkeitssymbole, Gravur \"Family Is Lov",
       "category": "mode",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/caa894e37aa066de",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:33:04+02:00"
-    },
-    {
-      "id": 324833,
-      "name": "Name IT Jungen Nkmhonk Bru Pant Noos Sweathose, Pure Cashmere, 98 EU",
-      "category": "mode",
-      "price": 13.88,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21MwD1VsqPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5f97cea81d8504e3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:31:24+02:00"
-    },
-    {
-      "id": 324832,
-      "name": "Ande WENGEN LADY JACKET SOFT SHELL",
-      "category": "sonstiges",
-      "price": 42.37,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31IQrTWdqTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/808719398a1c8cb0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:31:19+02:00"
-    },
-    {
-      "id": 324831,
-      "name": "BOSS Women C_Bethena 10280427 01 ORANGE 36",
-      "category": "mode",
-      "price": 52.83,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31oinIicivL._SL500_.jpg",
-      "url": "https://s.pirat.deals/376a069ccd768269",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:31:14+02:00"
     }
   ]
 }
