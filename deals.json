@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:16:19.448985+00:00",
+  "updated_at": "2027-01-02T06:18:17.986167+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324032,
+      "name": "PUMA Erwachsene R78 Lightwind Sneakers 40, Inky Depths White Black Gray",
+      "category": "mode",
+      "price": 22.0,
+      "priceBefore": 49.95,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31SmRw3yJkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0fa50be0c1f4cc4d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:18:09+02:00"
+    },
     {
       "id": 324031,
       "name": "AOUIA für Samsung Galaxy S25 Ultra Hülle mit 2 Stück Panzerglas, Kameraschutz, Ringständer 360°, Militärstandard Stoßfest Handyhülle für Samsung S25 Ultra, Schw",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/31ZKzSzYD1L._SL500_.jpg",
       "url": "https://s.pirat.deals/eb5d4460af8ad704",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:13:44+02:00"
-    },
-    {
-      "id": 43698,
-      "name": "Amazon Basics Raumdekor-Überwurfdecke Kuscheldecke, 127 x 152 cm, Salbeigrün",
-      "category": "haushalt",
-      "price": 10.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51T+w1kmJ+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/e9a3533e62bbe43f",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:13:44+02:00"
     }
