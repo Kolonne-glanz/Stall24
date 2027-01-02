@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:54:31.506907+00:00",
+  "updated_at": "2027-01-02T06:56:19.502636+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 232358,
+      "name": "Beurer MG 18 Mini-Massagegerät, elektrisches Handmassagegerät für sanfte Vibrationsmassage, ideal für Rücken, Nacken, Arme und Beine, mit LED-Licht, tragbar, sc",
+      "category": "drogerie",
+      "price": 14.99,
+      "priceBefore": 19.99,
+      "discount": 25,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41lQyHjRwUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/09b3adf6ea7763d7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:54:49+02:00"
+    },
     {
       "id": 282545,
       "name": "Kindermesser 11-teiliges Montessori Kindersicheres Messer Schneideset | Für echtes Kochen, Für kleine Küchenhelfer, Für Lernen & Spielen",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/6716ac10ff678605",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:39:14+02:00"
-    },
-    {
-      "id": 5642,
-      "name": "Brennenstuhl Ecolor Steckdosenleiste 4-fach | Mehrfachsteckdose mit Schalter und 1,5m Kabel, schwarz/weiß",
-      "category": "werkzeug",
-      "price": 6.18,
-      "priceBefore": 9.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31oUrcNGciL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b2ef9bbff0cb378a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:39:04+02:00"
     }
   ]
 }
