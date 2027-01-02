@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:14:18.670787+00:00",
+  "updated_at": "2027-01-02T02:16:20.421512+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 156,
+  "count": 164,
   "deals": [
     {
       "id": 138618,
@@ -2186,6 +2186,118 @@
       "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Herren+Sneaker+6+Pack+Ecom%2C+Schwarz%2C+43-46+EU",
       "source": "piratedeals.de",
       "updated": "2026-09-14T23:06:21+02:00"
+    },
+    {
+      "id": 131626,
+      "name": "Build Your Brand, T-Shirt, Herren, Black XL, 5-Pack",
+      "category": "mode",
+      "price": 9.67,
+      "priceBefore": 40.9,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21rEO0mOlyL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Build+Your+Brand%2C+T-Shirt%2C+Herren%2C+Black+XL%2C+5-Pack",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T23:04:06+02:00"
+    },
+    {
+      "id": 128211,
+      "name": "ROOKS Satz Zangenschlüssel, 2-teilig",
+      "category": "auto",
+      "price": 32.92,
+      "priceBefore": 130.0,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ySuLQCQ0L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=ROOKS+Satz+Zangenschl%C3%BCssel%2C+2-teilig",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T21:45:11+02:00"
+    },
+    {
+      "id": 135402,
+      "name": "Adventskalender 2026 Kinder Mädchen, 24 Tage Weihnachts-Countdown-Kalender im Frozen-Stil, DIY-Überraschungs Bracelet, Anhänger, Haarschmuck, Ring, Geschenke fü",
+      "category": "haushalt",
+      "price": 8.98,
+      "priceBefore": 30.67,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51YdpLy9sqL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Adventskalender+2026+Kinder+M%C3%A4dchen%2C+24+Tage+Weihnachts-Countdown-Kalender+im+Frozen-Stil%2C+DIY-%C3%9Cberr",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T21:19:56+02:00"
+    },
+    {
+      "id": 135059,
+      "name": "Peach Laminierfolien 54x86mm Kreditkarte - 125 mic - 100 pouches - glänzend - kompatibel mit Laminiergeräten aller Markenhersteller - PP525-07",
+      "category": "haushalt",
+      "price": 1.99,
+      "priceBefore": 7.6,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ehfn0jXPL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Peach+Laminierfolien+54x86mm+Kreditkarte+-+125+mic+-+100+pouches+-+gl%C3%A4nzend+-+kompatibel+mit+Laminie",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T20:26:31+02:00"
+    },
+    {
+      "id": 135329,
+      "name": "Seifenspender schwarz matt - Eldra - Soap Dispenser im Holzkunst-Design - Spülmittelspender Küche und Bad für Nordic-Liebhaber - Pumpspender, geeignet für Flüss",
+      "category": "haushalt",
+      "price": 3.59,
+      "priceBefore": 13.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zJ1EFMNYL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Seifenspender+schwarz+matt+-+Eldra+-+Soap+Dispenser+im+Holzkunst-Design+-+Sp%C3%BClmittelspender+K%C3%BCche+un",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T20:15:11+02:00"
+    },
+    {
+      "id": 123293,
+      "name": "Deproc Active Herren Jacke Outdoorjacke Brooks, Cappucino, XXL, 54012-740",
+      "category": "sonstiges",
+      "price": 32.44,
+      "priceBefore": 110.0,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eAoqVGHVL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Deproc+Active+Herren+Jacke+Outdoorjacke+Brooks%2C+Cappucino%2C+XXL%2C+54012-740",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T18:42:26+02:00"
+    },
+    {
+      "id": 135226,
+      "name": "QS Softshelljacke",
+      "category": "mode",
+      "price": 16.06,
+      "priceBefore": 69.95,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Y0TAYx0ML._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=QS+Softshelljacke",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T18:41:11+02:00"
+    },
+    {
+      "id": 135132,
+      "name": "Amazon Essentials Herren Relaxed-Fit-Strickjacke aus Baumwollmischung, Haferbeige Meliert, M",
+      "category": "mode",
+      "price": 10.67,
+      "priceBefore": 39.9,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41K5Y2opLCL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Herren+Relaxed-Fit-Strickjacke+aus+Baumwollmischung%2C+Haferbeige+Meliert%2C+M",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T17:02:36+02:00"
     }
   ]
 }
