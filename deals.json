@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:12:38.824045+00:00",
+  "updated_at": "2027-01-02T15:14:17.920399+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316998,
+      "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
+      "category": "haushalt",
+      "price": 66.99,
+      "priceBefore": 99.95,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412qyUk-P0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/cd384f962295bbe8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:12:59+02:00"
+    },
+    {
+      "id": 169911,
+      "name": "Ewedoos Weite Hosen Damen Stoffhose Elegant Anzughose Wide Leg Stretch Hose Damen Hohe Taille Palazzo Hosen mit Taschen für Büro Freizeit Business Outfit",
+      "category": "mode",
+      "price": 24.97,
+      "priceBefore": 39.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Ol9Rksi9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/91265099d605b0e1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:12:54+02:00"
+    },
+    {
+      "id": 161360,
+      "name": "ECOVACS X12S OMNICYCLONE Saugroboter mit Wischfunktion, OZMO Roller 3.0 | 53AW Blast, 27.000 Pa, FocusJet 2.0 zur Fleckenvorlösung, ultraschneller PowerBoost, A",
+      "category": "haushalt",
+      "price": 799.0,
+      "priceBefore": 0.0,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NtgvmbFuL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f8434baec87b6d27",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:12:49+02:00"
+    },
     {
       "id": 96910,
       "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit",
@@ -2440,20 +2482,6 @@
       "updated": "2027-01-02T14:39:59+02:00"
     },
     {
-      "id": 316998,
-      "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
-      "category": "haushalt",
-      "price": 66.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/412qyUk-P0L._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd384f962295bbe8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:37:44+02:00"
-    },
-    {
       "id": 324721,
       "name": "BODUM BARISTA Elektrischer Milchaufschäumer 300 ml – Edelstahl mit Antihaft Innenbeschichtung – Für Cappuccino, Latte, Flat White & Heiße Schokolade – Zwei Aufs",
       "category": "haushalt",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6b875b8a279d1a41",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:37:44+02:00"
-    },
-    {
-      "id": 212407,
-      "name": "Fleecejacke Damen Teddyjacke Halbzip Stehkragen Winterjacke Damen-Jacken | Teddy Jacke Damen Fleece Pullover Flauschig Kuscheljacke für Winter Alltag, Reisen, O",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Gzl40GecL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dcaa2fa69f067d04",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:36:09+02:00"
-    },
-    {
-      "id": 302887,
-      "name": "EASTPAK Benchmark Federmäppchen, kompakt, mit Reißverschluss und großem Hauptfach, 6 x 20.5 x 7.5 cm — Brize Retro Navy",
-      "category": "mode",
-      "price": 7.0,
-      "priceBefore": 14.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41tn73uB5CL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1814923040c454c9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:35:24+02:00"
     }
   ]
 }
