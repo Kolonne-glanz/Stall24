@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:50:35.936865+00:00",
+  "updated_at": "2027-01-02T16:52:18.854315+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 1652,
+      "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
+      "category": "drogerie",
+      "price": 7.96,
+      "priceBefore": 9.95,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LcEkVL5YL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ca9fd4ab3886a1a1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:51:04+02:00"
+    },
+    {
+      "id": 309777,
+      "name": "Leifheit Wischtuchpresse Set Profi XL, Bodenwischer 42 cm mit Fußpresse | Wischer Set mit Rollen, 360°-Drehgelenk, waschbarer Mikrofaser-Bezug, für alle Böden, ",
+      "category": "haushalt",
+      "price": 53.95,
+      "priceBefore": 94.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Pt4NhDRLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/692ead00332687d2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:50:29+02:00"
+    },
+    {
+      "id": 325063,
+      "name": "KangaROOS Unisex Kinder K-ca Bam Flap Sd Sneaker, North Sea Egg Yolk, 40 EU",
+      "category": "mode",
+      "price": 16.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41NJ-XGxTUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2b0c09d072016732",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:50:19+02:00"
+    },
     {
       "id": 204242,
       "name": "NAME IT Jungen Nkmtheo Xslim Swe Jeans 3113-th Noos Hose, Dark Blue Denim, 122 EU",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/b4f6243e599f0b46",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:17:59+02:00"
-    },
-    {
-      "id": 265374,
-      "name": "ONLY ONLFELICA DNM Dress NOOS | Locker geschnitten fit, Langarm, Mini, Casual, Bei max. 30 Grad waschen",
-      "category": "mode",
-      "price": 24.06,
-      "priceBefore": 44.99,
-      "discount": 47,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31KEjGpMCEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/973f7c0219733f42",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:17:19+02:00"
-    },
-    {
-      "id": 324813,
-      "name": "Nike Swift Dri-Fit 2-In-1-Laufshorts Mit Mittelhohem Taillenbund Für Damen, Atmosphere/Reflective Silv, HJ5376-607, XL",
-      "category": "sonstiges",
-      "price": 14.04,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/315GI5-zxRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9c46833b553a8fa",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:54+02:00"
-    },
-    {
-      "id": 324812,
-      "name": "adidas Mädchen Essentials 3 Stripes Leggings Tights, Black/White/White, 13-14 Years",
-      "category": "sonstiges",
-      "price": 11.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21iiFsUwESL._SL500_.jpg",
-      "url": "https://s.pirat.deals/289311e78ba44b94",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:16:44+02:00"
     }
   ]
 }
