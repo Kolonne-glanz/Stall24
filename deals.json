@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:26:21.070836+00:00",
+  "updated_at": "2027-01-02T02:28:19.635988+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 202,
+  "count": 210,
   "deals": [
     {
       "id": 138618,
@@ -2830,6 +2830,118 @@
       "url": "https://www.amazon.de/s?k=s.Oliver+Hochwertiger+Feinstrick-Pullover+mit+Polokragen+aus+Baumwoll-Modal-Mix",
       "source": "piratedeals.de",
       "updated": "2026-09-14T10:06:46+02:00"
+    },
+    {
+      "id": 134548,
+      "name": "Ben Sherman Nottingham Leichter Hartschalen-Reisegepäck mit 4 Rädern, Roségold, 20-Inch Carry On",
+      "category": "mode",
+      "price": 85.11,
+      "priceBefore": 354.83,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41vrofUStML._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Ben+Sherman+Nottingham+Leichter+Hartschalen-Reisegep%C3%A4ck+mit+4+R%C3%A4dern%2C+Ros%C3%A9gold%2C+20-Inch+Carry+On",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:06:36+02:00"
+    },
+    {
+      "id": 134547,
+      "name": "JOINPRO Wäschesack Rucksack, 125 l, extra groß mit Schultergurten, verstellbares & ausziehbares Design, Korb mit 3 Taschen für Waschsalon, Uni, Reisen, Camping",
+      "category": "haushalt",
+      "price": 22.6,
+      "priceBefore": 107.13,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cIxt+534L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JOINPRO+W%C3%A4schesack+Rucksack%2C+125+l%2C+extra+gro%C3%9F+mit+Schultergurten%2C+verstellbares+%26+ausziehbares+Desi",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:05:46+02:00"
+    },
+    {
+      "id": 134515,
+      "name": "JACK & JONES Jprblubruce Suede Trucker JKT",
+      "category": "mode",
+      "price": 46.9,
+      "priceBefore": 195.74,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/412od95zIGL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JACK+%26+JONES+Jprblubruce+Suede+Trucker+JKT",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:48:26+02:00"
+    },
+    {
+      "id": 134513,
+      "name": "MUSTANG Style Crosby Relaxed Slim Mittelblau 402",
+      "category": "mode",
+      "price": 25.52,
+      "priceBefore": 86.43,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31K-JAHuhrL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=MUSTANG+Style+Crosby+Relaxed+Slim+Mittelblau+402",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:48:16+02:00"
+    },
+    {
+      "id": 134499,
+      "name": "Tommy Hilfiger Damen Hemdjacke Gold Button Utility mit Brusttaschen, Braun (Tundra Brown), XXL",
+      "category": "mode",
+      "price": 48.53,
+      "priceBefore": 167.01,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BvUp+ZK3L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Tommy+Hilfiger+Damen+Hemdjacke+Gold+Button+Utility+mit+Brusttaschen%2C+Braun+%28Tundra+Brown%29%2C+XXL",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:37:16+02:00"
+    },
+    {
+      "id": 134491,
+      "name": "The Drop Damen Blanca Leinen Maxikleid mit Knopfleiste und V-Ausschnitt vorn, Sanftes Grün, XL",
+      "category": "mode",
+      "price": 17.1,
+      "priceBefore": 69.9,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31U63tQ-IkL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=The+Drop+Damen+Blanca+Leinen+Maxikleid+mit+Knopfleiste+und+V-Ausschnitt+vorn%2C+Sanftes+Gr%C3%BCn%2C+XL",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:24:31+02:00"
+    },
+    {
+      "id": 134487,
+      "name": "Amazon Essentials Damen Unterhosen aus Baumwoll-Stretch, Hoch Geschnittenes Bikini-Höschen, 6er Pack, Rich Hazel, 38",
+      "category": "mode",
+      "price": 5.48,
+      "priceBefore": 24.9,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Am+vP66LL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Amazon+Essentials+Damen+Unterhosen+aus+Baumwoll-Stretch%2C+Hoch+Geschnittenes+Bikini-H%C3%B6schen%2C+6er+Pack",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:23:31+02:00"
+    },
+    {
+      "id": 134474,
+      "name": "JEEP Herren J Man Hooded W/Pouch Pocket - Willys Globe Travel.Explore. Large Print & Wrist Sweatshirt, Deep Blue, M EU",
+      "category": "sonstiges",
+      "price": 14.31,
+      "priceBefore": 49.48,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Uo066QS+L._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=JEEP+Herren+J+Man+Hooded+W%2FPouch+Pocket+-+Willys+Globe+Travel.Explore.+Large+Print+%26+Wrist+Sweatshir",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T09:17:16+02:00"
     }
   ]
 }
