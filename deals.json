@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T18:06:19.772131+00:00",
+  "updated_at": "2027-01-02T18:08:17.370983+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324975,
+      "name": "VK82 Kabelgebundenes Gaming Headset mit Mikrofon für Xbox PS5 PS4 PC Switch | 50mm Treiber, klarer Stereo-Sound, ENC Mikrofon, schwenkbares Mikrofon, 3,5mm Ansc",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 33.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41z7P9BjikL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85bd1772d6eb83cd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:06:49+02:00"
+    },
     {
       "id": 307714,
       "name": "JACK & JONES JPRFRANCO Suit PS NOOS",
@@ -2438,20 +2452,6 @@
       "url": "https://s.pirat.deals/549b8a1dd8104da8",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:56:24+02:00"
-    },
-    {
-      "id": 324975,
-      "name": "VK82 Kabelgebundenes Gaming Headset mit Mikrofon für Xbox PS5 PS4 PC Switch | 50mm Treiber, klarer Stereo-Sound, ENC Mikrofon, schwenkbares Mikrofon, 3,5mm Ansc",
-      "category": "elektronik",
-      "price": 19.99,
-      "priceBefore": 33.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41z7P9BjikL._SL500_.jpg",
-      "url": "https://s.pirat.deals/85bd1772d6eb83cd",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:55:44+02:00"
     },
     {
       "id": 303081,
