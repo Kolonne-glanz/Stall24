@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T09:24:32.404490+00:00",
+  "updated_at": "2027-01-02T09:26:30.510227+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 304557,
+      "name": "Arshiner Mädchen Kleid Langarm A-Linie Partykleid Kinder Festliches Kleider | Midi Tüllkleid,Verdickter Stoff,Bestickter Gürtel,Rundhals Einfarbig,Casual Mode,H",
+      "category": "mode",
+      "price": 20.94,
+      "priceBefore": 34.91,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31YaPRUhioL._SL500_.jpg",
+      "url": "https://s.pirat.deals/871cce6286eac3b9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:25:39+02:00"
+    },
+    {
+      "id": 74855,
+      "name": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in Übergröße Erhältlich), 6er Pack, Mehrfarbig/Floral/Blütenaufdruck, 42",
+      "category": "mode",
+      "price": 3.85,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Zw-Hw52PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7abbc9c246826d3b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:25:34+02:00"
+    },
+    {
+      "id": 324243,
+      "name": "Lelepet Hundemantel für den Winter, Warme Hundejacke mit integriertem Geschirr, Winddicht Mantel mit Fleece Gefüttert für Hunde, Reflektierende Hundeweste für K",
+      "category": "sonstiges",
+      "price": 9.99,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eU5pQieHL._SL500_.jpg",
+      "url": "https://s.pirat.deals/74a4f02e3a05b804",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:24:49+02:00"
+    },
+    {
+      "id": 104717,
+      "name": "Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle | Dunkelgrau · Steghöhe 15cm · Oeko-Tex Zertifiziert · Premium Jersey · Elastikband · S",
+      "category": "haushalt",
+      "price": 6.53,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41xMXcHuoGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/342ae21b7a52a16e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:24:49+02:00"
+    },
     {
       "id": 295332,
       "name": "ZWILLING Twin Classic Kochtopf-Set 5-teilig, Induktion, Edelstahl | Rostfrei, Ergonomische Griffe, Schüttrand, Innenskala",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/c6c6a07d9e2db44d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T02:11:14+02:00"
-    },
-    {
-      "id": 243776,
-      "name": "Pure Label Musselin Bettwäsche 135x200+80x80 cm 100% Baumwolle - Rosa | Traumhaft weiche, kuschelige Bettwäsche-Sets aus Musselin - 40° Waschbar",
-      "category": "haushalt",
-      "price": 39.95,
-      "priceBefore": 44.95,
-      "discount": 11,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41NKyczFkuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0eda0f777f1863b8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T02:01:19+02:00"
-    },
-    {
-      "id": 323971,
-      "name": "JETech Matte Hülle für iPhone 17e/16e, Schwarz | Robuster Schutz, Matte Rückseite, Anti-Fingerabdruck, Stoßfestes Design",
-      "category": "elektronik",
-      "price": 9.34,
-      "priceBefore": 10.99,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41I4LQ123+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f06c5cc26435812c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:50:54+02:00"
-    },
-    {
-      "id": 323970,
-      "name": "Adidas Damen Court Team Bounce 2.0 Shoes, Core Black/Cloud White/Flash Aqua, 38 EU",
-      "category": "mode",
-      "price": 44.85,
-      "priceBefore": 90.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31k7GwUZVvL._SL500_.jpg",
-      "url": "https://s.pirat.deals/66abcf8735533d49",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:41:09+02:00"
-    },
-    {
-      "id": 323969,
-      "name": "Tamaris Damen Schnürstiefel mit Absatz Leder Blockabsatz; CIGAR/braun; 40 EU",
-      "category": "mode",
-      "price": 89.0,
-      "priceBefore": 119.95,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41UAqcT0IGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/376d8524e68fa8a1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T01:31:14+02:00"
     }
   ]
 }
