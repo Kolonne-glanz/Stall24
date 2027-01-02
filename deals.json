@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T10:12:18.020690+00:00",
+  "updated_at": "2027-01-02T10:14:18.670753+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324321,
+      "name": "TOM TAILOR Denim Herren Slim Fit Chino Hose mit Gürtel 11634 - Honey Camel Beige 34W / 32L",
+      "category": "mode",
+      "price": 33.99,
+      "priceBefore": 49.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ipDZ4bzyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1bfee8566ed0e5db",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:12:59+02:00"
+    },
+    {
+      "id": 306163,
+      "name": "DURACELL Plus 9V Alkaline-Blockbatterie (4 Stück) 6LR61 | 100% Lebensdauer garantiert – Zuverlässigkeit für Alltagsgeräte – 0% Plastik – 5 Jahre Lagerung",
+      "category": "elektronik",
+      "price": 7.8,
+      "priceBefore": 15.99,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cdGp6By7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6493dea34bef4ef3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:12:49+02:00"
+    },
     {
       "id": 319121,
       "name": "Cuisinart Solo Scoops Ice Cream Maker | Hausgemachtes Gelato & Eismaschine in 25 Minuten | Sorbet Maker | Frozen Yogurt Maker | Kompakt, platzsparend | 475ml Rü",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/4f4757b5ff9ac0cc",
       "source": "piratedeals.de",
       "updated": "2027-01-02T08:00:54+02:00"
-    },
-    {
-      "id": 324057,
-      "name": "BRAX Herren Style Pepe Ultralight Pique Polohemd",
-      "category": "mode",
-      "price": 31.21,
-      "priceBefore": 61.04,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31hnDYeViIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8607349e9521714e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:59:19+02:00"
-    },
-    {
-      "id": 189386,
-      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kr",
-      "category": "auto",
-      "price": 12.99,
-      "priceBefore": 24.98,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51wv4kK7dqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/87b08b6fedd56091",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:59:19+02:00"
     }
   ]
 }
