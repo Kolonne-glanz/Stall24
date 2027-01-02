@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T09:42:18.473475+00:00",
+  "updated_at": "2027-01-02T09:44:31.093510+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324275,
+      "name": "Haier Frontlader Waschmaschine 9kg G7 Serie HW90-B14W667U1 | A -45%*, Flüsterleiser Direktantrieb, Automatik- und Expressprogramm, Vollwasserschutz, Hygiene-Tec",
+      "category": "haushalt",
+      "price": 499.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LfziiZq3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/0af3d782116ee1a2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:42:54+02:00"
+    },
     {
       "id": 146576,
       "name": "Einhell Bohrhammer TC-RH 620 4F Kit | 620 W | 2,2 J | SDS-Plus | 20 mm Bohrleistung Beton | pneumatisches Schlagwerk | 4 Funktionen | 3 Bohrer | Flachmeißel",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/9c3c6825925dd48f",
       "source": "piratedeals.de",
       "updated": "2027-01-02T06:10:59+02:00"
-    },
-    {
-      "id": 324005,
-      "name": "Shark SmoothStyle Warmluftbürste mit Glättungskamm, 3 Stufen, Silk | Nasshaar-Modus, Trockenhaar-Modus, für alle Haartypen - HT202EU",
-      "category": "drogerie",
-      "price": 39.99,
-      "priceBefore": 99.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41l4KzxIM1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/26ffa10834abff4d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:04:44+02:00"
     }
   ]
 }
