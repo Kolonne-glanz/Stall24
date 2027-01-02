@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T08:10:43.747881+00:00",
+  "updated_at": "2027-01-02T08:12:19.644738+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 123448,
+      "name": "Anker 165W 25000mAh Laptop Powerbank mit 70cm ausziehbarem Kabel | 3 USB-C Ports, mit Trageband, für MacBook Pro, iPhone 18/17/16/15, Samsung Galaxy S26/S25, fl",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 109.99,
+      "discount": 18,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31RQYueV+fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/63e7f8f3386faab5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:10:59+02:00"
+    },
+    {
+      "id": 324146,
+      "name": "Möve Superwuschel Bademantel mit Kapuze in Gr. M aus 100% Baumwolle, tea",
+      "category": "haushalt",
+      "price": 69.95,
+      "priceBefore": 119.0,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Z1XZjCndL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0233b42bde77fbea",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:10:44+02:00"
+    },
     {
       "id": 324145,
       "name": "LOTTO Stylecode: 2600120K Whizzer Kids Sportschuhe White/Freaky Pink EU 33 | Turnschuh für Jungs & Mädchen in kinderfußgerechter Passform I Hallenschuh mit abri",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/0bfac5696c6b07ef",
       "source": "piratedeals.de",
       "updated": "2027-01-01T23:40:44+02:00"
-    },
-    {
-      "id": 292255,
-      "name": "Dntorx 6 Stück 90L Aufbewahrungsbox mit Deckel Groß, Faltbare Umzugskartons Aufbewahrungstasche mit PVC-Fenster Kleiderschrank Unterbett Aufbewahrungsbox für Kl",
-      "category": "haushalt",
-      "price": 6.69,
-      "priceBefore": 9.89,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41gP8TCjduL._SL500_.jpg",
-      "url": "https://s.pirat.deals/00eb9e68fb0e9479",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:39:54+02:00"
-    },
-    {
-      "id": 7146,
-      "name": "PHILIPS Multigroom Series 5000 All-in-One 12-teiliger Barttrimmer und Haarschneider für Gesicht, Kopf und Körper, selbstschärfende Metallklingen, 20 Längeneinst",
-      "category": "drogerie",
-      "price": 55.99,
-      "priceBefore": 89.99,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ASMy52i6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b9b49d6b44427c85",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:39:14+02:00"
     }
   ]
 }
