@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T07:40:32.835952+00:00",
+  "updated_at": "2027-01-02T07:42:19.965456+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 272038,
+      "name": "DISSA Memory Foam Nackenkissen Ergonomisches Kissen Seitenschläferkissen | Nackenstützkissen Orthopädisches Kopfkissen mit 2 Höhen, atmungsaktivem, waschbarem B",
+      "category": "haushalt",
+      "price": 37.89,
+      "priceBefore": 56.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41rRIVYOoXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/37dfedf7f0553f5b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:41:24+02:00"
+    },
+    {
+      "id": 324106,
+      "name": "BOSS Men Westart 10234591 02 Open Green 370 XL",
+      "category": "mode",
+      "price": 79.06,
+      "priceBefore": 119.95,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21JTuNnDNzL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8cb85c70c4e910aa",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:40:59+02:00"
+    },
+    {
+      "id": 324105,
+      "name": "Bresdk Herren Pyjama Lang Baumwolle Winter Zweiteiliger Schlafanzug | Zweiteiliger Herren Pyjama mit Langarm-Oberteil, Knopfleiste, Karierter Hose und geradem B",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 27.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31rhE+7JCSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7da2e111ea7c332b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:40:49+02:00"
+    },
+    {
+      "id": 324104,
+      "name": "Only Blazer Damen Steppjacke Leicht Hosenanzug Hochzeit Elegant Sportlich Elegante Kleidung Smart Casual Outfit Bomberjacke Blau Xl",
+      "category": "mode",
+      "price": 20.99,
+      "priceBefore": 39.94,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+LR5S4UDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fd2c4934b38506b2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:40:34+02:00"
+    },
     {
       "id": 186927,
       "name": "MySims: Cozy Bundle Switch / Switch 2 | Deutsch",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/e4f4a65ac96b6ec2",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:45:14+02:00"
-    },
-    {
-      "id": 323853,
-      "name": "Under Armour Jungen UA Rival Fleece Joggers Grau L",
-      "category": "sonstiges",
-      "price": 26.9,
-      "priceBefore": 40.0,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21UYZjUIRoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f042580758d86481",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:45:09+02:00"
-    },
-    {
-      "id": 157846,
-      "name": "Lepro Stirnlampe LED Wiederaufladbar, USB C Kopflampe mit 5 Modi & Rotlicht | IPX4 Wasserdichte Mini Stirnlampe für Kinder, Leicht Stirnlampen Ideal für Joggen ",
-      "category": "sonstiges",
-      "price": 9.83,
-      "priceBefore": 16.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31J7T5G5IjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cd3ea5734ce6ef5f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:43:34+02:00"
-    },
-    {
-      "id": 244060,
-      "name": "Occulto Herren Skisocken 2er Pack, 4er Pack (Modell: Felix) 2 Paar Blau Schwarz 43-46",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411K7cd-J4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0827eba379070c5c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:42:14+02:00"
-    },
-    {
-      "id": 300985,
-      "name": "Frelisty Bodycam Körperkamera Mini mit Rund Magnetanhänger, 26g Action Cam | 1\"Display,1080P,16GB Speicherkarte,10+ Montagezubehör,Helmkamera,POV,Fahrradkamera,",
-      "category": "elektronik",
-      "price": 35.99,
-      "priceBefore": 56.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rsm+rDEtL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a38412826b8fd70e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:42:09+02:00"
     }
   ]
 }
