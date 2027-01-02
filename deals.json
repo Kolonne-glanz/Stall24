@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T06:00:56.884029+00:00",
+  "updated_at": "2027-01-02T06:04:21.215625+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 316078,
+      "name": "Jeasona Kuschelsocken Damen 35-38 Warme Wollsocken Geschenke für Frauen | 5 Paar Dicke Thermosocken Flauschige Haussocken Wintersocken Geschenkbox für Mama Freu",
+      "category": "mode",
+      "price": 6.99,
+      "priceBefore": 14.99,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51e2qSxrSgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8484046e266a20e4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:03:49+02:00"
+    },
+    {
+      "id": 323998,
+      "name": "Calvin Klein Herren T-Shirt Kurzarm Standard Logo mit Rundhalsausschnitt, Blau (Breezy Blue), XL",
+      "category": "mode",
+      "price": 10.4,
+      "priceBefore": 49.9,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/312EJQLgKhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/89475d6dfdc30c46",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:01:39+02:00"
+    },
+    {
+      "id": 231345,
+      "name": "Brennenstuhl Steckdosenleiste einzeln schaltbar 6-Fach | Mit 2-poligen Schaltern, Steckerleiste mit 1x Hauptschalter und 6x Geräteschalter, Mehrfachsteckdose 2m",
+      "category": "werkzeug",
+      "price": 20.62,
+      "priceBefore": 27.99,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Xkt+-LUML._SL500_.jpg",
+      "url": "https://s.pirat.deals/a2d471c4282a3a04",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:01:09+02:00"
+    },
     {
       "id": 316125,
       "name": "MARC JACOBS The Canvas Medium Tote Bag",
@@ -338,20 +380,6 @@
       "url": "https://s.pirat.deals/da6bf708637f8c2f",
       "source": "piratedeals.de",
       "updated": "2027-01-02T05:40:59+02:00"
-    },
-    {
-      "id": 323998,
-      "name": "Calvin Klein Herren T-Shirt Kurzarm Standard Logo mit Rundhalsausschnitt, Blau (Breezy Blue), XL",
-      "category": "mode",
-      "price": 10.4,
-      "priceBefore": 21.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312EJQLgKhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89475d6dfdc30c46",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T05:39:49+02:00"
     },
     {
       "id": 323997,
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/b9d3c8180cb9edce",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:08:24+02:00"
-    },
-    {
-      "id": 323772,
-      "name": "Style Oregon Slim K",
-      "category": "mode",
-      "price": 20.08,
-      "priceBefore": 42.12,
-      "discount": 52,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/317+h-4-DCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c8a3b2fae449da7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:07:34+02:00"
-    },
-    {
-      "id": 186028,
-      "name": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml | Frischer Duft mit White Tea, weißer Iris und Moschus für eine moderne und harmonische Duftsignatur.",
-      "category": "drogerie",
-      "price": 15.68,
-      "priceBefore": 37.0,
-      "discount": 58,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31pyrPZarVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/454538ed3dfd2bd0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:05:19+02:00"
     }
   ]
 }
