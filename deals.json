@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T11:06:19.441992+00:00",
+  "updated_at": "2027-01-02T11:08:19.383028+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 235112,
+      "name": "LÄSSIG Unique Slim Schulranzen Set 7-teilig Grundschule, Pink | 7-teiliges Schulranzen Set für die Grundschule, 21 l, ergonomisch, inklusive Federmäppchen, Turn",
+      "category": "mode",
+      "price": 153.74,
+      "priceBefore": 269.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uQ82+pG5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/e5e666b58bd6a0a7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:06:59+02:00"
+    },
+    {
+      "id": 97457,
+      "name": "LEGO Creator 3in1 Retro-Spielkonsole 31380 | Spielzeug ab 8 Jahren, Jungen & Mädchen, 3 Bauoptionen: Konsole, Computer oder Spielautomat, Geschenk für Kinder, 2",
+      "category": "spielzeug",
+      "price": 11.39,
+      "priceBefore": 19.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51exhQCrarL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bba7251c434655f0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:06:59+02:00"
+    },
+    {
+      "id": 120413,
+      "name": "TidyTrove 2 Stück Küchen Organizer Unter Waschbecken Regal 31x33,5x16cm | 38x 33,5X 20cm, Spülschrank, Badezimmer, Mehrzweck, Schrankorganizer, Platzsparend, Sc",
+      "category": "haushalt",
+      "price": 12.72,
+      "priceBefore": 19.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51GRWhiBDVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d31ed4d898ce0420",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:06:59+02:00"
+    },
     {
       "id": 324468,
       "name": "COOFANDY Herren Hemd Langarm Freizeithemd Regular Fit Casual Sommerhemd Kariertes Herrenhemden Hellgrün L",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/8388bba9bb1619ac",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:08:19+02:00"
-    },
-    {
-      "id": 324219,
-      "name": "Viking Unisex Kinder Akkarvik Mid Fleece Wp Sl Walking Shoe, Black Granite, 32 EU",
-      "category": "mode",
-      "price": 38.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/311ea32xwWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4ebf3c523e180984",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:08:19+02:00"
-    },
-    {
-      "id": 284938,
-      "name": "Bosch Rear A282H Heckscheibenwischer - 1 Wischblatt, 280 mm | Für hervorragende Wischleistung - Ersatz-Scheibenwischer für die Heckscheibe",
-      "category": "auto",
-      "price": 5.99,
-      "priceBefore": 10.5,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RXw1gCgJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a91889b4caef4c37",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:06:59+02:00"
-    },
-    {
-      "id": 317159,
-      "name": "VERO MODA Female Strickpullover VMGLORY Strickpullover | Knitted Pullover",
-      "category": "mode",
-      "price": 17.73,
-      "priceBefore": 29.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21bSWJ0hIgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8b6dd86ebcfdd574",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:04:39+02:00"
     }
   ]
 }
