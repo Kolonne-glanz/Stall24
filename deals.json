@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T13:50:36.546034+00:00",
+  "updated_at": "2027-01-02T13:52:19.571531+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324739,
+      "name": "8 Personen Fondue Set - mit Fonduegabeln für Käsefondue & Schokoladenfondue (Fondue)",
+      "category": "haushalt",
+      "price": 34.99,
+      "priceBefore": 59.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410d3NmsaEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8b66933ff967150c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:51:59+02:00"
+    },
+    {
+      "id": 619,
+      "name": "Uliptz Bluetooth Kopfhörer Over Ear, Bluetooth 6.0, 65 Stunden Spielzeit | Kopfhörer kabellos mit HiFi-Stereo, 6 EQ-Modi, Eingebautem HD-Mikrofon, Faltbares Hea",
+      "category": "elektronik",
+      "price": 15.94,
+      "priceBefore": 23.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4126N3l+ENL._SL500_.jpg",
+      "url": "https://s.pirat.deals/06c99c1e5fdcff9c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:51:54+02:00"
+    },
+    {
+      "id": 324737,
+      "name": "Sorel YOOT PAC Nylon WP Kinderstiefel, Wasserdichtes Design, Fester Isolierung, Herausnehmbarer Einsatz, Einfaches Anziehen - Unisex",
+      "category": "mode",
+      "price": 28.68,
+      "priceBefore": 42.9,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41eF68+O3vL._SL500_.jpg",
+      "url": "https://s.pirat.deals/93dcb6e9b22b9488",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:50:59+02:00"
+    },
+    {
+      "id": 324736,
+      "name": "LUMEFIT Laufweste für Damen & Herren inkl. 500ml Trinkflasche - Trinkrucksack zum Laufen und Joggen Atmungsaktiv & Reflektierend - Laufrucksack Weste | Trinkwes",
+      "category": "sonstiges",
+      "price": 17.46,
+      "priceBefore": 22.46,
+      "discount": 22,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sY0hkkx8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba6a8eba7d8c8861",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:50:19+02:00"
+    },
     {
       "id": 323911,
       "name": "sanotact B-Komplex + Magnesium + Vitamin D3 (60 Tabletten) • Hochdosierte B-Vitamine mit Depot & Langzeitwirkung • 100% Vegan • Vitamin B1, B2, B6, B12, D3, Bio",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/5b6596118bae3449",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:22:34+02:00"
-    },
-    {
-      "id": 324488,
-      "name": "Gut&Günstig Spargelabschnitte ohne Köpfe 3er Pack (3x420g Dose) + usy Block",
-      "category": "lebensmittel",
-      "price": 5.61,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51bgHcfE6qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b8f67755959f385c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:21:49+02:00"
-    },
-    {
-      "id": 324487,
-      "name": "IECCP Gym Oberteil Damen Kurzarm,Leichtes Wandershirt Damen Atmungsaktiv Funktions Sport Shirt Damen Oversize,Rundhals Yoga Oberteil Damen Passend für Fitness L",
-      "category": "mode",
-      "price": 20.82,
-      "priceBefore": 24.49,
-      "discount": 15,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31-z7URoGwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04dfcbc98bb604d9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:20:49+02:00"
-    },
-    {
-      "id": 324486,
-      "name": "NYX Professional Makeup Foundation mit mattem Finish, 22 Medium | Mit Hyaluronsäure und Guarana Extrakt, 24h Halt, wasserfest, schweißresistent, pflegende Forme",
-      "category": "drogerie",
-      "price": 5.6,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3132KcNHzhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0b5ca2c94770952",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:20:19+02:00"
-    },
-    {
-      "id": 1227,
-      "name": "Reolink 4K PTZ Überwachungskamera Aussen Akku Solar mit Dual-Band WiFi 6 | Auto-Tracking & Auto-Zoom, Dual Lens, 8MP WLAN Kamera Outdoor, 30m Farbnachtsicht, KI",
-      "category": "werkzeug",
-      "price": 226.56,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/413kV89hbzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e0739dd2231dacbe",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:20:19+02:00"
     }
   ]
 }
