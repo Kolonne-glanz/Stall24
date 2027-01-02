@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:18:17.860669+00:00",
+  "updated_at": "2027-01-02T07:20:37.754346+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 309429,
+      "name": "Barbie Dreamland Cabrio in Pink mit tollen Details | Fahrzeug für 2 Puppen, realistische Details, ab 3 Jahren, HBT92",
+      "category": "spielzeug",
+      "price": 14.99,
+      "priceBefore": 23.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Df0X3OAaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a9e1a5431ac25b03",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:19:34+02:00"
+    },
     {
       "id": 307818,
       "name": "Fruit of the Loom Jungen T-Shirt, Weiß, 12-13 Jahre (152)",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/4b82c7ccd72f539e",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:04:44+02:00"
-    },
-    {
-      "id": 323824,
-      "name": "ZETTLER Tisch-Querkalender Profi blau 2027: Wochenkalender 30x11 cm mit 1 Woche auf 2 Seiten, Notizblatt, Zeiteinteilung 8-21 Uhr, Monatsregister & Ringbindung ",
-      "category": "medien",
-      "price": 5.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EKJrsIJeL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e79ab6e17df6b7bf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:03:44+02:00"
     }
   ]
 }
