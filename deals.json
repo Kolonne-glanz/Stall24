@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T18:26:19.576264+00:00",
+  "updated_at": "2027-01-02T18:28:19.355493+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 120413,
+      "name": "TidyTrove 2 Stück Küchen Organizer Unter Waschbecken Regal 31x33,5x16cm | 38x 33,5X 20cm, Spülschrank, Badezimmer, Mehrzweck, Schrankorganizer, Platzsparend, Sc",
+      "category": "haushalt",
+      "price": 12.72,
+      "priceBefore": 19.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51GRWhiBDVL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d31ed4d898ce0420",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:27:59+02:00"
+    },
+    {
+      "id": 225587,
+      "name": "GreenPan Elite 6-in-1 Kontaktgrill, Keramik-Antihaft, Schwarz | Kontaktgrill, Paninipresse und Tischgrill, 180° aufklappbar, Temperaturregelung, abnehmbare Gril",
+      "category": "haushalt",
+      "price": 145.56,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LI5IL9qKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/549b8a1dd8104da8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:27:49+02:00"
+    },
+    {
+      "id": 287137,
+      "name": "ManCave Duschgel Geschenkset Herren 4 x 500ml, Vier Düfte | Meersalz, Zitrone und Eiche, Zedernholz, Wilde Minze, sulfatfrei, vegan",
+      "category": "drogerie",
+      "price": 23.99,
+      "priceBefore": 51.75,
+      "discount": 54,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41EqGijyX+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/4d370d562c6b03bd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:27:04+02:00"
+    },
     {
       "id": 95072,
       "name": "Gerber Onesies Babyhosen, Unisex, 0 - 12 Monate, 3-teiliges Set zum Kombinieren",
@@ -2650,20 +2692,6 @@
       "updated": "2027-01-02T16:56:25+02:00"
     },
     {
-      "id": 225587,
-      "name": "GreenPan Elite 6-in-1 Kontaktgrill, Keramik-Antihaft, Schwarz | Kontaktgrill, Paninipresse und Tischgrill, 180° aufklappbar, Temperaturregelung, abnehmbare Gril",
-      "category": "haushalt",
-      "price": 145.56,
-      "priceBefore": 249.9,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41LI5IL9qKL._SL500_.jpg",
-      "url": "https://s.pirat.deals/549b8a1dd8104da8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:56:24+02:00"
-    },
-    {
       "id": 303081,
       "name": "Einhell City Akku-Rasenmäher GE-cm 18/30 Li Kit | PXC | 18 V | 30 cm Schnittbreite | bis 150 m² | Brushless | 25-L-Fangkorb | 3,0 Ah Akku & Ladegerät",
       "category": "werkzeug",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/70ae5088b8faaa8d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:21:49+02:00"
-    },
-    {
-      "id": 324916,
-      "name": "Konstsmide Micro LED Lichterkette, 600 warm weiße Dioden, 24V Außentrafo, schwarzes Kabel - 3646-110",
-      "category": "haushalt",
-      "price": 83.77,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CQ06DfKnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4e1688479b8aad5e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:20:54+02:00"
-    },
-    {
-      "id": 33542,
-      "name": "Wizard 30-Jahre-Edition",
-      "category": "spielzeug",
-      "price": 12.6,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61bRdHpq6tL._SL500_.jpg",
-      "url": "https://s.pirat.deals/763bf6e24bcb4857",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:19:19+02:00"
     }
   ]
 }
