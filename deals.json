@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T17:24:17.917173+00:00",
+  "updated_at": "2027-01-02T17:26:18.055295+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 205345,
+      "name": "Walking Pad, 5-IN-1 Laufband Für Zuhause mit Steigung bis 9%,1-8 km/h Kompakt Walking Pad",
+      "category": "sonstiges",
+      "price": 96.99,
+      "priceBefore": 299.99,
+      "discount": 68,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41ZoFrEgyBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5074472857c5bfd0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:25:34+02:00"
+    },
+    {
+      "id": 325108,
+      "name": "Street One High Waist Wide Leg Jeans im Loose Fit Light Grey wash 30",
+      "category": "mode",
+      "price": 30.0,
+      "priceBefore": 59.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31iZSg7GhWL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ba434a605d363cc9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:24:59+02:00"
+    },
+    {
+      "id": 325107,
+      "name": "BESROY Digitales Fleischthermometer Klappbar, Grillthermometer | 1-2s Sofortablesung, Wasserdicht, LCD-Backlight, Langer Sonde für Braten,Küche,Grill,BBQ,Backen",
+      "category": "elektronik",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51-iPKaxtDL._SL500_.jpg",
+      "url": "https://s.pirat.deals/57bff68e3d275d8f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:24:59+02:00"
+    },
+    {
+      "id": 98907,
+      "name": "Philips Stacked Airfryer 4000 Serie Heißluftfritteuse, Schwarz/Grau, 10 L | 2 Körbe, 45% weniger Platzbedarf, RapidAir Technologie, Touchscreen, 13 Kochfunktion",
+      "category": "haushalt",
+      "price": 169.99,
+      "priceBefore": 299.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gMqiJvi9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/845c29777677f15f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:24:49+02:00"
+    },
     {
       "id": 63157,
       "name": "animonda GranCarno Adult Hunde Nassfutter Deftige Variation (6 x 400 g) | Hunde Nassfutter für ausgewachsene Tiere, Nassfutter für Hunde mit frischen, fleischli",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/f7fc53348f2a656b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:43:59+02:00"
-    },
-    {
-      "id": 324856,
-      "name": "JACK & JONES Jjbenjamin Light Jacket Hood",
-      "category": "mode",
-      "price": 18.22,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31sfgYgVgJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c16a27926c772b35",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:43:49+02:00"
-    },
-    {
-      "id": 113468,
-      "name": "Mattel Disney Frozen ELSA Modepuppe im Frozen 1 Look | Bewegliche Puppe mit blauem Kleid, Umhang, Rock, Schuhen und geflochtenem Haar, inspiriert von Disney Fro",
-      "category": "spielzeug",
-      "price": 9.49,
-      "priceBefore": 14.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Je644gPGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f227e5f43727d943",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:43:34+02:00"
-    },
-    {
-      "id": 324688,
-      "name": "Anybear Kaltpressen Entsafter, 200W Slow Juicer Maschine, Tritan & BPA-frei | Großer 4,3-Zoll-Einfüllschacht für ganzes Obst & Gemüse, robuste Pressschnecke, le",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 339.99,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Tp1XyJMiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/086b3ed88553bfa7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:42:49+02:00"
-    },
-    {
-      "id": 293711,
-      "name": "ARTDECO Art Couture Nail Lacquer | Lila- und Blautöne, Langanhaltender schnelltrocknender Nagellack",
-      "category": "drogerie",
-      "price": 5.3,
-      "priceBefore": 8.95,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41JojUtTkEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/07b4c8bf7d78905f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:42:14+02:00"
     }
   ]
 }
