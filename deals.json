@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:36:19.458675+00:00",
+  "updated_at": "2027-01-02T04:38:32.991929+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323997,
+      "name": "Lelepet Hundemantel Winter Jacke für Extra Große Hunde, Wasserdicht Warmer Hunde Winterjacke, Wendbarer Winddicht Hundejacke mit Klettverschluss, Orange 3XL",
+      "category": "sonstiges",
+      "price": 9.99,
+      "priceBefore": 28.46,
+      "discount": 65,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uMtavRzNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/00f48efd920cebfe",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:36:59+02:00"
+    },
     {
       "id": 323996,
       "name": "JACK&JONES Herren JPRCCCITY Hood Jacket Jacke, Dark Navy, M",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/494de5148e50db77",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:45:49+02:00"
-    },
-    {
-      "id": 303757,
-      "name": "Intenso 2 TB Externe SSD Premium - Portable USB 3.2 Gen 1x1 Festplatte | Schneller externer Speicher bis 500 MB/s, kompaktes Design in Anthrazit für Laptop, PC ",
-      "category": "elektronik",
-      "price": 191.0,
-      "priceBefore": 289.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41y71wQJ0xL._SL500_.jpg",
-      "url": "https://s.pirat.deals/5d210bf1edfa8e89",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:44:29+02:00"
     }
   ]
 }
