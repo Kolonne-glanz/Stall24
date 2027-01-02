@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T12:48:18.096897+00:00",
+  "updated_at": "2027-01-02T12:50:35.039646+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 290072,
+      "name": "Einhell Multischleifer TE-OS 1320 | 130 W | 2 mm Schwingkreis| bis 24000 U/min | 150 x 100 mm | Staubfangbox | 3x Schleifpapier",
+      "category": "werkzeug",
+      "price": 29.99,
+      "priceBefore": 45.95,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41x4GDnpywL._SL500_.jpg",
+      "url": "https://s.pirat.deals/733d18b6eedbf7cd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:49:44+02:00"
+    },
+    {
+      "id": 324656,
+      "name": "adidas Herren Workout Essentials All-Set 3-Stripes Knit Pants, Dark Blue/White, M",
+      "category": "sonstiges",
+      "price": 28.99,
+      "priceBefore": 45.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31wdBqZWAML._SL500_.jpg",
+      "url": "https://s.pirat.deals/c604c624203aa30b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:48:54+02:00"
+    },
     {
       "id": 321207,
       "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/e1a91e9e4e53665c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:35:19+02:00"
-    },
-    {
-      "id": 324405,
-      "name": "G.I.G.A. DX Damen Steppmantel mit abzippbarer Kapuze GW 26 WMN QLTD CT | Wintermantel, Parka, atmungsaktiv, wasserabweisend, winddicht",
-      "category": "sonstiges",
-      "price": 65.63,
-      "priceBefore": 179.95,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31VABW-05zL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4104c85b609652b9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:35:09+02:00"
-    },
-    {
-      "id": 324404,
-      "name": "adidas Damen Ultimate365 Twistweave 5-Pocket Pants, Black, 16 Short",
-      "category": "sonstiges",
-      "price": 31.21,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21RQuI9D4RL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4e4c360cd2b6724",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:34:44+02:00"
     }
   ]
 }
