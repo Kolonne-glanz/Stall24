@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:04:18.129103+00:00",
+  "updated_at": "2027-01-02T15:06:17.552501+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 178135,
+      "name": "TOM TAILOR Denim Herren T-Shirt mit Logo-Print aus Bio-Baumwolle 10668 - Sky Captain Blue XL",
+      "category": "mode",
+      "price": 7.76,
+      "priceBefore": 12.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31F6K4gZEIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/252846b28fb1d52d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:05:09+02:00"
+    },
     {
       "id": 206752,
       "name": "TCL Gaming Monitor 25G54 25 Zoll Mini-LED Monitor, Full-HD-Auflösung, 144Hz, IPS-Panel, 450 Nits, VESA Display HDR 400, 93 % DCI-P3 Farbraum, TÜV Rheinland-Zert",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/a4396401ed172f29",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:30:59+02:00"
-    },
-    {
-      "id": 324628,
-      "name": "Tom Tailor Armbanduhr mit Kunstlederband für Damen, Silber, wasserdichte 3 bar, Geschenkidee, kommt in Uhren Geschenkbox, 2100509",
-      "category": "mode",
-      "price": 19.59,
-      "priceBefore": 39.99,
-      "discount": 51,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JgjyO6XXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3686e37a6c5e98be",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:29:29+02:00"
     }
   ]
 }
