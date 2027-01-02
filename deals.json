@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T07:36:17.749248+00:00",
+  "updated_at": "2027-01-02T07:38:18.649112+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324098,
+      "name": "LTB Jeans Tinman 401 Jeans in Blau Mid Rise hergestellt aus Baumwollmischung, Größe 36, 34",
+      "category": "mode",
+      "price": 26.87,
+      "priceBefore": 69.95,
+      "discount": 62,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hhMRjiqJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a089cda086835406",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:37:44+02:00"
+    },
+    {
+      "id": 305587,
+      "name": "Skechers Damen Summits 12980 Turnschuhe, White Mesh/ Silver Trim, 38.5 EU",
+      "category": "mode",
+      "price": 33.53,
+      "priceBefore": 47.95,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hU6fDQA3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/80172bfcd6d6ef40",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:37:34+02:00"
+    },
+    {
+      "id": 295687,
+      "name": "Gardena combisystem-Schneeschieber ES 40 | 40 cm Arbeitsbreite, Rostfreie Edelstahl-Profilkante, Kältegeschützt bis −40 °C, Bewährte combisystem-Verbindung",
+      "category": "elektronik",
+      "price": 16.75,
+      "priceBefore": 25.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nmWemBWJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e8fce5444aec8a4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:36:54+02:00"
+    },
     {
       "id": 285240,
       "name": "LÄSSIG Baby Mulltuch Spucktuch Puckdecke 3er Set Baumwolle 80 x 80 cm/Heavenly Soft Swaddle L Tiny Farmer Flowers",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/14667ed481570601",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:36:59+02:00"
-    },
-    {
-      "id": 323844,
-      "name": "s.Oliver Junior Baby T-Shirt – Jersey, Regular Fit, 3er-Pack",
-      "category": "mode",
-      "price": 17.32,
-      "priceBefore": 25.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21sbwOzTNyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6dd4f93c5afb9a4d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:32:29+02:00"
-    },
-    {
-      "id": 316436,
-      "name": "Schnurloses elektrisches Nackenmassagegerät mit Wärme,einstellbarer Distanz | Shiatsu-Massage, 3D-Tiefengewebekneten, wiederaufladbar &mehrere Modelle zur Schme",
-      "category": "drogerie",
-      "price": 29.99,
-      "priceBefore": 79.99,
-      "discount": 63,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ZArwvsE7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/fc1fee781745367e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:32:24+02:00"
-    },
-    {
-      "id": 323842,
-      "name": "Brother PT-E110 Industrielles Beschriftungsgerät (für 3,5 bis 12 mm breite TZe-Schriftbänder, Beschriftung von Kabeln und Anschlüssen), orange",
-      "category": "haushalt",
-      "price": 29.99,
-      "priceBefore": 42.9,
-      "discount": 30,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41ikLmBrXyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8c602b5af2c79395",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:31:34+02:00"
     }
   ]
 }
