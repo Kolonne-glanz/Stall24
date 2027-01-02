@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T07:42:19.965456+00:00",
+  "updated_at": "2027-01-02T07:44:21.336549+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324109,
+      "name": "Kürbiskernöl Kapseln 1000 mg pro Tag - 100% pur - 180 Kapseln, 90 Tage | Reines Kürbiskernöl aus Cucurbita pepo - 2 Kapseln täglich - Vitavea",
+      "category": "drogerie",
+      "price": 10.0,
+      "priceBefore": 13.48,
+      "discount": 26,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31k+46iRbvL._SL500_.jpg",
+      "url": "https://s.pirat.deals/7dc6255a590dc989",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:44:19+02:00"
+    },
+    {
+      "id": 324108,
+      "name": "JACK & JONES Jjebradley Sweat Zip Hood Noos Pls - Plus Size",
+      "category": "mode",
+      "price": 25.99,
+      "priceBefore": 39.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41zQREljEpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/57013d577ab76a07",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:42:54+02:00"
+    },
     {
       "id": 272038,
       "name": "DISSA Memory Foam Nackenkissen Ergonomisches Kissen Seitenschläferkissen | Nackenstützkissen Orthopädisches Kopfkissen mit 2 Höhen, atmungsaktivem, waschbarem B",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/be6bcd3631790de2",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:46:34+02:00"
-    },
-    {
-      "id": 310763,
-      "name": "SUPPOU Elektrischer Fußwärmer, Getrennt für Damen und Herren, mit Plüschfutter, 6 Wärmeeinstellungen, 4 Timer, maschinenwaschbar, weiches Futter",
-      "category": "sonstiges",
-      "price": 34.99,
-      "priceBefore": 59.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BjdWDF6+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/48ad96c489e955f1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:45:59+02:00"
-    },
-    {
-      "id": 113427,
-      "name": "Levi's Damen Hermosilla APPAREL_BELT,Brown, 95",
-      "category": "mode",
-      "price": 14.98,
-      "priceBefore": 29.95,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31LHbf+kJUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e4f4a65ac96b6ec2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:45:14+02:00"
     }
   ]
 }
