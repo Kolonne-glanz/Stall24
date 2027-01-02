@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T08:40:44.600383+00:00",
+  "updated_at": "2027-01-02T08:42:19.680866+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324196,
+      "name": "Falechay 3er Pack Unterhemd Herren Tanktop Ärmellos Schwarz-Marine-Olive5XL | 100% Gekämmte Baumwolle,Muskelshirts,Slim Fit,Fitness,Feinripp,Tank Top Männer,Spo",
+      "category": "mode",
+      "price": 16.98,
+      "priceBefore": 39.99,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sB2faPlUL._SL500_.jpg",
+      "url": "https://s.pirat.deals/546ef5ab31c1741d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:41:24+02:00"
+    },
     {
       "id": 308486,
       "name": "JBL Flip 7, Tragbarer Bluetooth-Lautsprecher, Wasserdicht - Blau | Bis Zu 16 Stunden Wiedergabezeit, Lossless Audio über USB-C, mehrere Lautsprecher Koppeln per",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/510Ohm2+cVL._SL500_.jpg",
       "url": "https://s.pirat.deals/25b25bcbf033ba4c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:21:15+02:00"
-    },
-    {
-      "id": 323928,
-      "name": "Luofanfei Winter Samt Fleece Bettwäsche 220x240 Hellblau Blau Bettbezug Set | Warme Plüsch Microfaser Fleece Kuschelige Flauschige Winterbettwäsche Frottee Weic",
-      "category": "haushalt",
-      "price": 15.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/510Ohm2+cVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81b54def6229064f",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:21:15+02:00"
     }
