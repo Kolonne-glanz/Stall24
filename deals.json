@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:52:19.571531+00:00",
+  "updated_at": "2027-01-02T13:54:37.881104+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 283568,
+      "name": "TOSY Magnet Pyramid Stone – 1 Milliarde Formen, 12-teiliger Formwandler, holografisches kreatives Magnetpuzzle, STEM-Geschenk zu Weihnachten & Geburtstag für Ki",
+      "category": "spielzeug",
+      "price": 18.8,
+      "priceBefore": 32.99,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51O+nYEl49L._SL500_.jpg",
+      "url": "https://s.pirat.deals/95c4e4000e9efc6e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:54:04+02:00"
+    },
+    {
+      "id": 307109,
+      "name": "Tapo TP-Link D210 Video-Türklingel Akku (Video Doorbell) | Türklingel mit Kamera, 2K 3MP, Farbe Nachtsicht, Zwei-Wege-Audio, 6400mAh Nicht entfernbarer Akku, KI",
+      "category": "elektronik",
+      "price": 58.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/415s4ekG1rL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0d8261c899a20d8d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:54:04+02:00"
+    },
+    {
+      "id": 324740,
+      "name": "adidas Men's Trunk (3 Pack) - Active Micro Flex 3 Assorted916_4Am014 L | Bequeme Unterwäsche",
+      "category": "mode",
+      "price": 15.37,
+      "priceBefore": 36.95,
+      "discount": 58,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ruNMMhngL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6e1b189b56b12204",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:52:34+02:00"
+    },
     {
       "id": 324739,
       "name": "8 Personen Fondue Set - mit Fonduegabeln für Käsefondue & Schokoladenfondue (Fondue)",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/c03873276e114f68",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:23:29+02:00"
-    },
-    {
-      "id": 324491,
-      "name": "taopodo Smartwatch Damen mit Telefonfunktion, IP68 Wasserdicht,120+ Sportmodi, 1,83\" Zoll Touchscreen Fitness Tracker",
-      "category": "elektronik",
-      "price": 39.99,
-      "priceBefore": 159.99,
-      "discount": 75,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51IBBaaxm3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b78c6091b16e7bf0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:22:39+02:00"
-    },
-    {
-      "id": 324490,
-      "name": "IronMaxx Zenith 50 High Protein Bar - Brownie Chocolate Crisp 16 x 45g | Eiweißriegel mit 50% Proteingehalt | low carb, low sugar mit wichtigen Aminosäuren",
-      "category": "drogerie",
-      "price": 15.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51BkXGgDbaL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e5fc4c62d2a3e2e2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:22:34+02:00"
-    },
-    {
-      "id": 355,
-      "name": "Melitta BellaCrema La Crema, Kaffeebohnen, Stärke 3/5, 1KG | Nussig und dezent fruchtig, mittlere Röstung, geeignet für Vollautomaten",
-      "category": "lebensmittel",
-      "price": 14.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RJwMO8d2L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5b6596118bae3449",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:22:34+02:00"
     }
   ]
 }
