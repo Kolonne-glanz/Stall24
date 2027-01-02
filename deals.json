@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T16:18:18.634078+00:00",
+  "updated_at": "2027-01-02T16:20:32.394011+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 313253,
+      "name": "ONLY ONLMADISON Blush HW Wide DNM CRO371 NOOS | Weiter Beinschnitt fit, Casual, Bei max. 40 Grad im wollprogramm waschen",
+      "category": "mode",
+      "price": 29.8,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31fTrHcJt9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6552c88a052ebc16",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:19:39+02:00"
+    },
+    {
+      "id": 323189,
+      "name": "Tommy Jeans Herren 2er Pack Tank Tops Rib mit Rundhalsausschnitt, Schwarz (Black/Black), L",
+      "category": "mode",
+      "price": 13.04,
+      "priceBefore": 49.9,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31oaeq3YOPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fdf700f479265eef",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:18:54+02:00"
+    },
+    {
+      "id": 307553,
+      "name": "VANMASS 2027 Upgrade【Militär-Klasse】Handyhalterung Auto Lüftungshaken Bombenfest Handyhalter 360°Drehbar Autohalterung 100% Silikonschutz Kfz Smartphone Halteru",
+      "category": "elektronik",
+      "price": 20.92,
+      "priceBefore": 34.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41hjX9a4P+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a212ccb688df2f55",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:18:09+02:00"
+    },
     {
       "id": 323840,
       "name": "adidas Unisex Kinder Runfalcon 5 Junior Shoes, Cloud White/Core Black/Core Black, 36 2/3 EU",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/3748f653820f74d6",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:57:49+02:00"
-    },
-    {
-      "id": 324751,
-      "name": "Geox J Alben Boy Blau 30 EU",
-      "category": "mode",
-      "price": 33.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31EBChvRO1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/c67325d032e29e4b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:57:29+02:00"
-    },
-    {
-      "id": 324750,
-      "name": "Calvin Klein Damen Bikinihose Seitliche Schnürung String Side Tie mit Logo-Badge, Schwarz (Pvh Black), 2XL",
-      "category": "mode",
-      "price": 12.44,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41jZwPnCRVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cbc5a3a6f5e238b1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:57:09+02:00"
-    },
-    {
-      "id": 324749,
-      "name": "Calvin Klein Damen Bikini Oberteil One Shoulder Bralette ohne Bügel, Blau (Midnight Lagoon), L",
-      "category": "mode",
-      "price": 12.65,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51CUifKIJpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9939cac602c99f1b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:56:59+02:00"
     }
   ]
 }
