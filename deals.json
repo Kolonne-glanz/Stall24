@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T06:58:29.042333+00:00",
+  "updated_at": "2027-01-02T07:00:54.251751+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324057,
+      "name": "BRAX Herren Style Pepe Ultralight Pique Polohemd",
+      "category": "mode",
+      "price": 31.21,
+      "priceBefore": 61.04,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31hnDYeViIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8607349e9521714e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:59:19+02:00"
+    },
+    {
+      "id": 189386,
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kr",
+      "category": "auto",
+      "price": 12.99,
+      "priceBefore": 24.98,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51wv4kK7dqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/87b08b6fedd56091",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:59:19+02:00"
+    },
     {
       "id": 324055,
       "name": "Ziener Kinder Lett-Z Ski-Handschuhe/Wintersport, Black, 3.5 (5 Jahre) | wasserdicht, atmungsaktiv, Cordlock, lange Stulpe",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/20976f10d537cb0b",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:41:04+02:00"
-    },
-    {
-      "id": 194756,
-      "name": "RÖSLE SILENCE PRO Bratpfanne Ø 28 cm, ProResist, Silikongriff, Edelstahl | Pfanne mit kratzfester Premium-Antihaftversiegelung ProResist, induktions- und spülma",
-      "category": "haushalt",
-      "price": 55.0,
-      "priceBefore": 119.0,
-      "discount": 54,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21GYOgCyfiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/fcfeef05dcb6b4ff",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:40:34+02:00"
-    },
-    {
-      "id": 323803,
-      "name": "LAMELA Hochkübel Kunststoff Ø 26 x 47 cm mit Innentopf - Creme | Säule für Zimmerpflanzen und Gräser, braucht wenig Stellfläche und passt auch in Ecken und Nisc",
-      "category": "haushalt",
-      "price": 15.69,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31imRrYHzOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/bdbc9b4290bd9fb8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:40:29+02:00"
     }
   ]
 }
