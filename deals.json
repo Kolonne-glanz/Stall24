@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T18:12:40.662983+00:00",
+  "updated_at": "2027-01-02T18:14:17.506097+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 325161,
+      "name": "Einhell Akku-Schlauchtrommel GE-HR 18/30 Li-Solo Power X-Change (18 V, automatische Schlauchaufwicklung, bis zu 180° schwenkbar, Wandhalterung, 30 m Gartenschla",
+      "category": "werkzeug",
+      "price": 132.09,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41DV15CsfQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b10eb8e072d63a5a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:12:49+02:00"
+    },
     {
       "id": 325160,
       "name": "SONGMICS Schuh-Organizer, 2 Stück, stapelbar, für bis zu 32 Paar Schuhe | Schuhaufbewahrung platzsparend, verstellbare Trennwände, Deckel transparent, taubengra",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/6f1f299bc9ff1ba4",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:15:49+02:00"
-    },
-    {
-      "id": 186452,
-      "name": "Lay's Partybox Snacks - 5x Gesalzen, 4x Sour Cream & Onion Geschmack (9 x 150 g)",
-      "category": "lebensmittel",
-      "price": 8.56,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nw0z2R-aL._SL500_.jpg",
-      "url": "https://s.pirat.deals/45b7dc4e6a20f3cc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:15:14+02:00"
     }
   ]
 }
