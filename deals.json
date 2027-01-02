@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T11:36:21.556010+00:00",
+  "updated_at": "2027-01-02T11:38:18.404789+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314299,
+      "name": "OLAPLEX Total Hair Repair Holiday Set | No. 4, No. 5, No.3PLUS | Limited Edition, Immediately Softer, Stronger Hair, Repairs Everyday Damage and Defends Against",
+      "category": "drogerie",
+      "price": 39.99,
+      "priceBefore": 58.0,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GBk1EJb4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d6eca30539373e37",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:37:34+02:00"
+    },
+    {
+      "id": 324509,
+      "name": "TOM TAILOR Damen Bouclé Mantel mit Stehkragen",
+      "category": "mode",
+      "price": 80.09,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/318RjWjAujL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa2740abd90f5354",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:36:59+02:00"
+    },
+    {
+      "id": 51722,
+      "name": "PONY DANCE Verdunklungsvorhänge mit Ösen Thermo Gardinen Kälteschutz | 2er Set H175 x B140 cm, Grau, Vorhang Blickdicht, Kurz, Sichtschutz, UV-Schutz, für Schla",
+      "category": "haushalt",
+      "price": 11.01,
+      "priceBefore": 17.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41X50Oy67pL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5b87321753d2f011",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:36:54+02:00"
+    },
     {
       "id": 311242,
       "name": "eneloop pro, AAA/Micro Ni-MH Akku, 4er-Pack, Kapazität mit min. 930 mAh, Ready-to-Use Ni-MH Akkus, bis zu 500 Mal wiederaufladbar, plastikfreier Verpackung, pro",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/e97ec72e342becde",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:31:44+02:00"
-    },
-    {
-      "id": 206054,
-      "name": "Weber Smokey Joe Holzkohlegrill | Tragbares Design, Porzellanemaillierter Deckel und Kessel, 37 cm Grillfläche, Schwarz",
-      "category": "garten",
-      "price": 49.9,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31vbzA0IvhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/73e4d24ed173bc7c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:31:34+02:00"
-    },
-    {
-      "id": 240217,
-      "name": "ONLY & SONS Herren Onsmark Pant Stripe Gw 3727 Noos Hose, Light Grey Melange, 32W 34L EU",
-      "category": "mode",
-      "price": 29.99,
-      "priceBefore": 39.99,
-      "discount": 25,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31kBaB7IzdL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4152d3ef8c8eeef3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:31:09+02:00"
-    },
-    {
-      "id": 318745,
-      "name": "Play-Doh Blumenladen Spielset, 27 Gartenspielzeuge und Accessoires, für Kinder zum Kneten und Spielen, ab 3 Jahren",
-      "category": "spielzeug",
-      "price": 9.99,
-      "priceBefore": 14.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51+PHD9ruRL._SL500_.jpg",
-      "url": "https://s.pirat.deals/db19ce2596fc0270",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:30:09+02:00"
     }
   ]
 }
