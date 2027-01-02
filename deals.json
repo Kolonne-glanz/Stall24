@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T07:16:18.533165+00:00",
+  "updated_at": "2027-01-02T07:18:17.860669+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 307818,
+      "name": "Fruit of the Loom Jungen T-Shirt, Weiß, 12-13 Jahre (152)",
+      "category": "mode",
+      "price": 3.84,
+      "priceBefore": 7.79,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Bu0WmWVjL._SL500_.jpg",
+      "url": "https://s.pirat.deals/83181d0c6c491bb5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:17:29+02:00"
+    },
+    {
+      "id": 216531,
+      "name": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 2 abnehmbare Glasbehälter & Deckel, 1.700 W",
+      "category": "haushalt",
+      "price": 108.39,
+      "priceBefore": 179.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+YsmAMFIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/23bed4987782ee01",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:16:39+02:00"
+    },
     {
       "id": 44658,
       "name": "Philips AVENT Handmilchpumpe - einfaches Abpumpen, mit Natural-Motion Technologie, BPA-frei (Modell SCF430/01) Transparent",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/e79ab6e17df6b7bf",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:03:44+02:00"
-    },
-    {
-      "id": 323823,
-      "name": "Litherday Herren Schlafanzug Lang Baumwolle Pyjama Set Winter Rundhals | Winter Nachtwäsche Männer, Henley Langarm Shirt und Kariert Schlafanzughose mit Taschen",
-      "category": "mode",
-      "price": 18.99,
-      "priceBefore": 28.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rj5FZEZVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6f4002fde168d3f3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:02:24+02:00"
-    },
-    {
-      "id": 323822,
-      "name": "Revlon SmoothStay Haartrockner mit Kokosöl-Infusion - RVDR5317 | 2000 Watt, 2 Zubehörteile für vielseitiges Styling, Diffusor- und Konzentratorkamm, keramische ",
-      "category": "drogerie",
-      "price": 16.5,
-      "priceBefore": 34.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415vBE2QnyL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f6e43aa7ee31dabf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:01:44+02:00"
     }
   ]
 }
