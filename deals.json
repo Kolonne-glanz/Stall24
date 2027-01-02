@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:36:21.242432+00:00",
+  "updated_at": "2027-01-02T14:38:18.537863+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 274549,
+      "name": "ANZHAN Kaffeegläser 300ml 2er Set aus Borosilikatglas-Hitzebeständig mit Henkel Diamant-Design, ideal für Latte Macchiato, Espresso, Cappuccino und Milch Saft B",
+      "category": "haushalt",
+      "price": 7.39,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cdqSX2ADL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8624f8217ba7eb6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:37:34+02:00"
+    },
+    {
+      "id": 304191,
+      "name": "Cicy Bell Regenjacke Damen Wasserdicht Übergangsjacke,Khaki,L | Regenmantel,Leicht Outdoorjacke,Windjacke,Reißverschluss,Winddichte Funktionsjacke",
+      "category": "mode",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/410nFgk0FEL._SL500_.jpg",
+      "url": "https://s.pirat.deals/92857a7734442f60",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:36:49+02:00"
+    },
+    {
+      "id": 323943,
+      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
+      "category": "mode",
+      "price": 34.99,
+      "priceBefore": 54.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/48a2e233fc23efdb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:36:09+02:00"
+    },
     {
       "id": 324838,
       "name": "NEXT Baby Jungen Standard Schlafanzug aus 100% Baumwolle, Little Man 68-74",
@@ -1540,20 +1582,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/31RGM1pzrlS._SL500_.jpg",
       "url": "https://s.pirat.deals/aa0a72d9f1fef3f7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:45:49+02:00"
-    },
-    {
-      "id": 324729,
-      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 54.99,
-      "discount": 36,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4252a8fff4d8e70",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:45:49+02:00"
     },
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/ce0c53bf31b8aa88",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:15:49+02:00"
-    },
-    {
-      "id": 324585,
-      "name": "NEXT Jungen Schlafanzug-Einteiler aus Fleece Blau 128",
-      "category": "mode",
-      "price": 18.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/414bmln7HUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0dcf478dfaac5369",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:15:44+02:00"
-    },
-    {
-      "id": 324584,
-      "name": "BAKER BY TED BAKER Mädchen Varsity Rugby-Sweatshirt und Jogginghose | Pink, 128, 2-teiligen Set, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen,",
-      "category": "mode",
-      "price": 36.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/319Ib9lzVVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c1408d660d90e5d0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:15:44+02:00"
     }
   ]
 }
