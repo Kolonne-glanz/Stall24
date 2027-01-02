@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T13:10:46.494996+00:00",
+  "updated_at": "2027-01-02T13:14:18.524603+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 195684,
+      "name": "Brilliant Newport Außenwandleuchte, 34 cm hoch, E27, schwarz | Maße: 34 cm hoch, 14,5 cm breit und 19,5 cm Ausladung",
+      "category": "haushalt",
+      "price": 16.71,
+      "priceBefore": 29.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31F-GLddCwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4fe0a13813f881fd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:13:39+02:00"
+    },
+    {
+      "id": 311843,
+      "name": "HoYLluDLL 120W Soundbar für TV Geräte mit Subwoofer, 2.1CH Surround Sound | 2026 Neu 2-in-1 Split Lautsprecher für Fernseher, 3 EQ Modi & Deep Bass&VoiceMX, 5,9",
+      "category": "elektronik",
+      "price": 79.98,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51tVqIeix0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/31eee798b8cd1844",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:11:29+02:00"
+    },
+    {
+      "id": 324693,
+      "name": "HOBIBEAR Kinder Breite Barfußschuhe für Jungen Mädchen Outdoor Trail Running Minimalist Walking Schuhe(EU 23,Grün)",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 39.99,
+      "discount": 75,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51AREv14LYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/9d921bab31d979f4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:11:24+02:00"
+    },
+    {
+      "id": 299283,
+      "name": "AEG AEG Dampfbügelstation ST8-2-8OG 8000 ST8-2-8OG Grün",
+      "category": "haushalt",
+      "price": 149.95,
+      "priceBefore": 329.99,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31DawLuDEnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/502e3ffc9fb3d8a5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:11:24+02:00"
+    },
+    {
+      "id": 265979,
+      "name": "ONLY ONLBLUSH Life MID Skinny REA12187 NOOS",
+      "category": "mode",
+      "price": 26.99,
+      "priceBefore": 44.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31cGprB5A0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/975f02a12973fcde",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:11:09+02:00"
+    },
     {
       "id": 324690,
       "name": "Desigual TS_Pol, 9019 Tutti Fruti, 11/12",
@@ -3266,20 +3336,6 @@
       "updated": "2027-01-02T11:59:59+02:00"
     },
     {
-      "id": 228782,
-      "name": "HOBIBEAR Kinder Breite Barfußschuhe für Jungen Mädchen Outdoor Trail Running Minimalist Walking Schuhe(EU 27,Hellviolett)",
-      "category": "mode",
-      "price": 9.99,
-      "priceBefore": 39.99,
-      "discount": 75,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/61lPjJBgsnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0132cbcdf8ef2362",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:59:29+02:00"
-    },
-    {
       "id": 233148,
       "name": "DURACELL Plus AAA Alkaline-Batterien (24 Stück) 1.5V, LR03 | Bis zu 100% längere Lebensdauer mit Power Boost Actives - Gaming-Controller, Digitalkameras – 0% Pl",
       "category": "elektronik",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/a0aa88cd8d254db0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:51:04+02:00"
-    },
-    {
-      "id": 138563,
-      "name": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-      "category": "lebensmittel",
-      "price": 14.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41SN6tAbXOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c926a0330d4a8861",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:50:19+02:00"
-    },
-    {
-      "id": 324442,
-      "name": "KidsBo Spielzeugtruhe aus Holz in Weiß und Natur",
-      "category": "haushalt",
-      "price": 34.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Ny6c3lOBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/26dc6b3a09da5f88",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:50:14+02:00"
-    },
-    {
-      "id": 324441,
-      "name": "KidsBo Toilettentrainer & Toilettenleiter mit Treppe für Kinder, klappbarer Toilettenaufsatz Kinder, stufenlos höhenverstellbar, ergonomischer Sitz mit Spritzsc",
-      "category": "werkzeug",
-      "price": 17.49,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31JntpQa1gL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ca7972e313867c1a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:49:39+02:00"
-    },
-    {
-      "id": 324440,
-      "name": "Toilettentrainer Kinder mit Leiter, höhenverstellbar, klappbar, rutschfeste Füße & Griffe, für Standard-WCs, Kunststoff, Blau-Weiß, ab 18 Monaten bis 22 kg",
-      "category": "werkzeug",
-      "price": 16.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/417S-SgWMML._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c9ee672e9edbe99",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:49:24+02:00"
     }
   ]
 }
