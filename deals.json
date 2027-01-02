@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T08:48:18.885716+00:00",
+  "updated_at": "2027-01-02T08:50:33.661732+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 314120,
+      "name": "ZWILLING Maniküre-Set 5-tlg, Nagelpflege-Set mit Nagelknipser, Classic | Umfassendes Pediküre- und Maniküre-Set im schwarzen Rindleder-Etui aus rostfreiem Edels",
+      "category": "drogerie",
+      "price": 65.0,
+      "priceBefore": 114.95,
+      "discount": 43,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31zqCWClRsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/58a6dc52cd48e357",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:50:04+02:00"
+    },
     {
       "id": 324202,
       "name": "Xialvyu 3 Stück Blumenschürzen mit Tasche Rosa Weiß Gelb | Verstellbar,blühende,Damenschürzen,Kochschürzen,für Küche,Garten und Salon",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/30f9868926183f34",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:24:59+02:00"
-    },
-    {
-      "id": 323935,
-      "name": "NAME IT Nmfkab Ls Top Noos | Long Sleeved Top",
-      "category": "mode",
-      "price": 8.12,
-      "priceBefore": 14.99,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Nu9fl9sZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ec55f815a23b8789",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:24:55+02:00"
     }
   ]
 }
