@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T09:44:31.093510+00:00",
+  "updated_at": "2027-01-02T09:46:18.498371+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 298664,
+      "name": "Rapbin Bluse Damen V-Ausschnitt Knopfleiste T-Shirt Langarm Tunika Tops | Locker Business Longshirt,Casual Oberteil mit Knopfleiste,Arbeit Langarmshirt Klassisc",
+      "category": "mode",
+      "price": 16.99,
+      "priceBefore": 27.99,
+      "discount": 39,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51iHvvfAKPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/43cca7fc5133ded9",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:45:59+02:00"
+    },
+    {
+      "id": 164852,
+      "name": "Tommy Hilfiger Damen Gürtel Essential Effortless 2,5 cm Ledergürtel, Beige (Sugarcane), 85 cm",
+      "category": "mode",
+      "price": 27.92,
+      "priceBefore": 49.9,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ZE+BS51bL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11a6c2f55930e00b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:45:49+02:00"
+    },
+    {
+      "id": 324087,
+      "name": "100M Abdeckfolie mit Klebeband, 2 Rollen 55CMx25M und 2 Rollen 180CMx25M",
+      "category": "elektronik",
+      "price": 4.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sB+llUrTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb889ac0fe2e8a96",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:44:19+02:00"
+    },
     {
       "id": 324275,
       "name": "Haier Frontlader Waschmaschine 9kg G7 Serie HW90-B14W667U1 | A -45%*, Flüsterleiser Direktantrieb, Automatik- und Expressprogramm, Vollwasserschutz, Hygiene-Tec",
@@ -2538,20 +2580,6 @@
       "updated": "2027-01-02T08:30:14+02:00"
     },
     {
-      "id": 324087,
-      "name": "100M Abdeckfolie mit Klebeband, 2 Rollen 55CMx25M und 2 Rollen 180CMx25M",
-      "category": "elektronik",
-      "price": 4.99,
-      "priceBefore": 11.99,
-      "discount": 58,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sB+llUrTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb889ac0fe2e8a96",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T08:27:59+02:00"
-    },
-    {
       "id": 268167,
       "name": "JACK & JONES JACBLACK Friday Trunks 5 Pack LTN | Baumwolle | Normal Fit | gestreift | atmungsaktiv | Pull-on | Basic-Style | Investiere in den sportlichen Allro",
       "category": "mode",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/7dc7acff3ff8fba0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T06:21:09+02:00"
-    },
-    {
-      "id": 1926,
-      "name": "Kitsure Duschablage ohne Bohren, Badezimmer organizer, Large, Schwarz | 2-Pack Duschablagen, schnell trocknendes Badregal mit großer Kapazität, langlebige Shamp",
-      "category": "haushalt",
-      "price": 13.27,
-      "priceBefore": 19.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41PZjUqvuwL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9cc355ae317972c1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:15:09+02:00"
-    },
-    {
-      "id": 298559,
-      "name": "VAUDE Tour 5 L II Isomatte selbstaufblasend 5 cm, 196 x 64 cm, Redwood | Wintertaugliche Schaumkern-Matte, R-Wert 6, bis minus 24 Grad, Packmaß 34 x 20 cm, 1.50",
-      "category": "sonstiges",
-      "price": 95.55,
-      "priceBefore": 130.0,
-      "discount": 27,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31slyY3SvrL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9c3c6825925dd48f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:10:59+02:00"
     }
   ]
 }
