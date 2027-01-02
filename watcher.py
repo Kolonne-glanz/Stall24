@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 OUTPUT_FILE = "deals.json"
-API_URL = (os.environ.get("API_URL") or "https://piratedeals.de/api.php?all=1&range=1440").strip()
+API_URL = "https://piratedeals.de/api.php?all=1&range=1440"
 NTFY_BASE_URL = "https://ntfy.sh"
 
 HEADERS = {
@@ -25,27 +25,52 @@ SHORT_REDIRECT_DOMAINS = (
     "amzn.eu",
     "s.pirat.deals",
     "pirate.deals",
-    "piratedeals.de",
 )
 
 ALERT_MIN_DISCOUNT = int(os.environ.get("MIN_DISCOUNT", "60"))
-MIN_DEAL_DISCOUNT = int(os.environ.get("MIN_DEAL_DISCOUNT", "0"))
 MAX_DEALS = int(os.environ.get("MAX_DEALS", "250"))
-MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "48"))
 RESOLVE_REDIRECTS = os.environ.get("RESOLVE_REDIRECTS", "1") == "1"
-KEEP_HISTORY = os.environ.get("KEEP_HISTORY", "0") == "1"
 NTFY_TOPIC = (os.environ.get("NTFY_TOPIC") or "").strip()
+
+
+def to_bool(val) -> bool:
+    if isinstance(val, bool):
+        return val
+    if isinstance(val, (int, float)):
+        return val == 1
+    if isinstance(val, str):
+        return val.strip().lower() in ("true", "1", "yes", "ja")
+    return False
+
+
+def clean_code(val) -> str:
+    if not isinstance(val, str):
+        return ""
+    cleaned = re.sub(r"\s+", " ", val).strip()
+    if not cleaned:
+        return ""
+    if cleaned.lower() in ("true", "false", "null", "undefined", "none", "-"):
+        return ""
+    return cleaned
 
 
 def parse_price(raw_price) -> float:
     if raw_price is None:
         return 0.0
-    text = str(raw_price).replace(",", ".")
-    cleaned = re.sub(r"[^0-9.]", "", text)
-    if not cleaned:
+    if isinstance(raw_price, (int, float)):
+        return float(raw_price)
+    text = re.sub(r"[^0-9.,]", "", str(raw_price).strip())
+    if not text:
         return 0.0
+    if "," in text and "." in text:
+        if text.rfind(",") > text.rfind("."):
+            text = text.replace(".", "").replace(",", ".")
+        else:
+            text = text.replace(",", "")
+    elif "," in text:
+        text = text.replace(",", ".")
     try:
-        return float(cleaned)
+        return float(text)
     except ValueError:
         return 0.0
 
@@ -54,46 +79,40 @@ def parse_timestamp(ts_str: str) -> float:
     if not ts_str:
         return 0.0
     try:
-        normalized = ts_str.strip().replace("Z", "+00:00")
+        normalized = ts_str.replace("Z", "+00:00")
         return datetime.fromisoformat(normalized).timestamp()
     except ValueError:
         return 0.0
 
 
-def is_amazon_url(url: str) -> bool:
-    lower = (url or "").lower()
-    return "amazon." in lower or "amzn." in lower
-
-
-def resolve_url(url: str) -> str:
+def resolve_amazon_url(url: str) -> str:
     candidate = (url or "").strip()
     if not candidate:
         return ""
 
-    if is_amazon_url(candidate) or not RESOLVE_REDIRECTS:
-        return candidate
-
     lower = candidate.lower()
-    if not any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
+    if "amazon." in lower or "amzn." in lower:
         return candidate
 
-    for method in ("HEAD", "GET"):
+    if any(f"://{d}" in lower or f"://www.{d}" in lower for d in SHORT_REDIRECT_DOMAINS):
+        if not RESOLVE_REDIRECTS:
+            return candidate
         try:
-            req = urllib.request.Request(candidate, headers=HEADERS, method=method)
+            req = urllib.request.Request(candidate, headers=HEADERS, method="GET")
             with urllib.request.urlopen(req, timeout=10) as resp:
                 final_url = (resp.geturl() or "").strip()
-                if final_url:
+                if "amazon." in final_url.lower():
                     return final_url
         except Exception:
-            continue
+            return ""
 
-    return candidate
+    return ""
 
 
-def deal_keys(deal: dict) -> list:
+def deal_keys(deal) -> list:
     keys = []
     deal_id = deal.get("id")
-    if deal_id is not None and str(deal_id).strip() != "":
+    if deal_id is not None:
         keys.append(f"id:{deal_id}")
     norm_title = re.sub(r"[^a-z0-9]+", "", (deal.get("name") or "").lower())[:80]
     if norm_title:
@@ -114,7 +133,7 @@ def load_existing_deals(path: str) -> list:
         return []
 
 
-def extract_coupon_and_abo(item: dict) -> tuple[str, bool]:
+def extract_offer_flags(item: dict) -> dict:
     offers_raw = item.get("offers")
     offers_list = []
 
@@ -123,85 +142,70 @@ def extract_coupon_and_abo(item: dict) -> tuple[str, bool]:
     elif isinstance(offers_raw, list):
         offers_list = [o for o in offers_raw if isinstance(o, dict)]
 
-    coupon_raw = ""
-    for offer in offers_list:
-        coupon_raw = (
-            offer.get("code")
-            or offer.get("coupon")
-            or offer.get("promoCode")
-            or offer.get("voucher")
-            or offer.get("discountCode")
-            or ""
-        )
-        if str(coupon_raw or "").strip():
+    sources = offers_list + [item]
+
+    coupon = ""
+    for src in sources:
+        for key in ("code", "promoCode", "voucher", "discountCode", "coupon"):
+            candidate = clean_code(src.get(key))
+            if candidate:
+                coupon = candidate
+                break
+        if coupon:
             break
 
-    if not str(coupon_raw or "").strip():
-        coupon_raw = (
-            item.get("coupon")
-            or item.get("code")
-            or item.get("promoCode")
-            or item.get("voucher")
-            or item.get("discountCode")
-            or ""
+    has_coupon = False
+    if not coupon:
+        has_coupon = any(
+            to_bool(src.get(key))
+            for src in sources
+            for key in ("hasCoupon", "coupon")
         )
 
-    coupon = re.sub(r"\s+", " ", str(coupon_raw or "")).strip()
-
-    subscribe_and_save = bool(
-        item.get("subscribeAndSave")
-        or item.get("sparAbo")
-        or item.get("isSubscribeAndSave")
-        or any(
-            o.get("subscribeAndSave")
-            or o.get("sparAbo")
-            or o.get("isSubscribeAndSave")
-            for o in offers_list
-        )
+    subscribe_and_save = any(
+        to_bool(src.get(key))
+        for src in sources
+        for key in ("subscribeAndSave", "sparAbo", "isSubscribeAndSave", "abo")
     )
 
-    return coupon, subscribe_and_save
+    change_seller = any(
+        to_bool(src.get(key))
+        for src in sources
+        for key in ("changeSeller", "sellerChange", "switchSeller")
+    )
+
+    lightning_deal = any(
+        to_bool(src.get(key))
+        for src in sources
+        for key in ("lightningDeal", "isLightningDeal", "flashDeal", "blitzangebot", "lightning")
+    )
+
+    return {
+        "coupon": coupon,
+        "hasCoupon": has_coupon,
+        "subscribeAndSave": subscribe_and_save,
+        "changeSeller": change_seller,
+        "lightningDeal": lightning_deal,
+    }
 
 
-def fetch_fresh_deals(now: str) -> list:
+def fetch_piratedeals_api(now: str):
     req = urllib.request.Request(API_URL, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=25) as resp:
         raw = resp.read().decode("utf-8", errors="replace")
         payload = json.loads(raw)
 
     items = payload.get("deals") or []
-    print(
-        f"[API] ok={payload.get('ok')} | geliefert={len(items)} | "
-        f"total={payload.get('total')} | ts={payload.get('ts')}"
-    )
-
-    now_ts = datetime.now(timezone.utc).timestamp()
-    max_age_seconds = MAX_AGE_HOURS * 3600
+    print(f"[API] ok={payload.get('ok')} | geliefert={len(items)}")
 
     deals = []
-    skipped_source = 0
-    skipped_age = 0
-    skipped_discount = 0
-
     for item in items:
         source = (item.get("source") or "").strip().lower()
-        if source and source not in ("amazon", "piratedeals", "piratedeals.de"):
-            skipped_source += 1
+        if source != "amazon":
             continue
 
-        updated_str = str(item.get("dateTime") or item.get("updatedAt") or now).strip()
-        updated_ts = parse_timestamp(updated_str)
-        if MAX_AGE_HOURS > 0 and updated_ts and (now_ts - updated_ts) > max_age_seconds:
-            skipped_age += 1
-            continue
-
-        discount = int(parse_price(item.get("discount")))
-        if discount < MIN_DEAL_DISCOUNT:
-            skipped_discount += 1
-            continue
-
-        raw_link = (item.get("shortLink") or item.get("link") or "").strip()
-        resolved_url = resolve_url(raw_link)
+        raw_link = item.get("link") or item.get("shortLink") or ""
+        resolved_url = resolve_amazon_url(raw_link)
         if not resolved_url:
             continue
 
@@ -209,10 +213,11 @@ def fetch_fresh_deals(now: str) -> list:
         if not title:
             continue
 
+        discount = int(item.get("discount") or 0)
         price = parse_price(item.get("price"))
         price_before = parse_price(item.get("priceBefore"))
         image = str(item.get("image") or "").strip()
-        coupon, subscribe_and_save = extract_coupon_and_abo(item)
+        flags = extract_offer_flags(item)
 
         deals.append({
             "id": item.get("id"),
@@ -221,22 +226,22 @@ def fetch_fresh_deals(now: str) -> list:
             "price": price,
             "priceBefore": price_before,
             "discount": discount,
-            "coupon": coupon,
-            "subscribeAndSave": subscribe_and_save,
+            "coupon": flags["coupon"],
+            "hasCoupon": flags["hasCoupon"],
+            "subscribeAndSave": flags["subscribeAndSave"],
+            "changeSeller": flags["changeSeller"],
+            "lightningDeal": flags["lightningDeal"],
             "image": image,
             "url": resolved_url,
             "source": "piratedeals.de",
-            "updated": updated_str,
+            "updated": str(item.get("dateTime") or now),
         })
 
-    print(
-        f"[FILTER] behalten={len(deals)} | alt={skipped_age} | "
-        f"rabatt={skipped_discount} | quelle={skipped_source}"
-    )
-    return deals
+    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
+    return deals[:MAX_DEALS]
 
 
-def deduplicate_deals(deals: list) -> list:
+def deduplicate_deals(deals):
     seen = set()
     unique = []
     for deal in deals:
@@ -257,9 +262,20 @@ def send_ntfy_deal(deal: dict) -> bool:
 
     price_text = f"{deal['price']:.2f} €" if deal["price"] > 0 else "Preis prüfen"
     before_text = f" (statt {deal['priceBefore']:.2f} €)" if deal["priceBefore"] > 0 else ""
+
+    hints = []
+    if deal.get("subscribeAndSave"):
+        hints.append("Spar-Abo")
+    if deal.get("lightningDeal"):
+        hints.append("Blitzangebot")
+    if deal.get("changeSeller"):
+        hints.append("Andere Verkäufer wählen.")
+    if deal.get("hasCoupon") and not deal.get("coupon"):
+        hints.append("Coupon aktivieren")
+
+    hints_text = f" | {' · '.join(hints)}" if hints else ""
     coupon_text = f"\nCode: {deal.get('coupon')}" if deal.get("coupon") else ""
-    abo_text = " | Spar-Abo" if deal.get("subscribeAndSave") else ""
-    body = f"{deal['name']}\n{price_text}{before_text}{abo_text}{coupon_text}"
+    body = f"{deal['name']}\n{price_text}{before_text}{hints_text}{coupon_text}"
 
     safe_title = re.sub(r"[^\x20-\x7E]", "", f"STALL24: -{deal['discount']}%").strip() or "STALL24 Deal"
     headers = {
@@ -285,15 +301,16 @@ def send_ntfy_deal(deal: dict) -> bool:
 
 def main():
     now = datetime.now(timezone.utc).isoformat()
-    previous_deals = load_existing_deals(OUTPUT_FILE) if KEEP_HISTORY else []
+    previous_deals = load_existing_deals(OUTPUT_FILE)
     previous_keys = set()
     for d in previous_deals:
         previous_keys.update(deal_keys(d))
 
-    fresh_deals = fetch_fresh_deals(now)
-    combined = deduplicate_deals(fresh_deals + previous_deals)
-    combined.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
-    deals = combined[:MAX_DEALS]
+    raw_deals = fetch_piratedeals_api(now)
+    combined_deals = raw_deals + previous_deals
+    deals = deduplicate_deals(combined_deals)
+    deals.sort(key=lambda d: (parse_timestamp(d["updated"]), d["discount"]), reverse=True)
+    deals = deals[:MAX_DEALS]
 
     hot_new_deals = [
         d for d in deals
@@ -318,12 +335,14 @@ def main():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    coupon_count = sum(1 for d in deals if d.get("coupon"))
-    amazon_direct_count = sum(1 for d in deals if is_amazon_url(d.get("url", "")))
+    code_count = sum(1 for d in deals if d.get("coupon"))
+    coupon_flag_count = sum(1 for d in deals if d.get("hasCoupon"))
+    seller_count = sum(1 for d in deals if d.get("changeSeller"))
+    lightning_count = sum(1 for d in deals if d.get("lightningDeal"))
     print(
         f"[DONE] {len(deals)} Live-Deals gespeichert | "
-        f"{amazon_direct_count} direkt Amazon | "
-        f"{coupon_count} mit Code | "
+        f"{code_count} mit Code | {coupon_flag_count} mit Coupon | "
+        f"{seller_count} Verkäufer ändern | {lightning_count} Blitzangebot | "
         f"{len(hot_new_deals)} neue >= {ALERT_MIN_DISCOUNT}% | "
         f"{sent} ntfy-Pushes gesendet."
     )
