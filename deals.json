@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T17:04:19.077864+00:00",
+  "updated_at": "2027-01-02T17:06:20.551133+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 252531,
+      "name": "Severin Duo-Waffeleisen, antihaftbeschichtet, 1.200 W, Timing | Zwei klassische Herzwaffeln, Herzwaffeleisen im Slim-Design, schwarz, 2106",
+      "category": "haushalt",
+      "price": 32.85,
+      "priceBefore": 54.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31KWSF+i49L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7a17eb6d4690a4cc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:05:29+02:00"
+    },
+    {
+      "id": 325076,
+      "name": "Schwingungsdämpfer Waschmaschine, vibrationsdämpfer Waschmaschine, Waschmaschine füße, gummifüße Waschmaschine, Waschmaschinen dämpfer, anti vibrations pads, gu",
+      "category": "haushalt",
+      "price": 9.99,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/517DHh58G+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/5366331c1447ab63",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:05:19+02:00"
+    },
+    {
+      "id": 252758,
+      "name": "adidas Unisex-Kinder Adilette Aqua K Badeschuhe, Schwarz (Black F35556), 36 EU",
+      "category": "mode",
+      "price": 7.98,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21R3vy8EatL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ae1abea2d53ebe9b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:05:19+02:00"
+    },
     {
       "id": 25274,
       "name": "Victorinox Swiss Classic Brötchenmesser 2er Set, 11 cm Wellenschliff, Rot | Scharfe Frühstücksmesser für Tomaten, Brot und Wurst, Klinge aus rostfreiem Stahl, S",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/dc1bf3c929929c23",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:30:04+02:00"
-    },
-    {
-      "id": 859,
-      "name": "snawowo Music Boxing Machine für Erwachsene - LED Licht Bluetooth Musikboxing Maschine mit Boxhandschuhen Elektronische Boxmaschine mit Music Boxing mit 9 Gesch",
-      "category": "sonstiges",
-      "price": 56.99,
-      "priceBefore": 89.99,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51dBnlSevWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/71b1dc4d46bff2e4",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:29:24+02:00"
-    },
-    {
-      "id": 63005,
-      "name": "Einhell Akku-Schlagbohrschrauber TE-CD 18/2 Li-i +64 (2x2,0Ah) | PXC | 18 V | 44 Nm | 2-Gang | 2x 2,0 Ah Akku & Ladegerät | Koffer | 64-tlg. Zubehör",
-      "category": "werkzeug",
-      "price": 103.49,
-      "priceBefore": 163.95,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416Y7WbVYCL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7c3e62651d8bd34a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:28:39+02:00"
-    },
-    {
-      "id": 227511,
-      "name": "COSORI 2L Airfryer, Mini-Heißluftfritteuse, Energiesparend, Geräuscharm | PFAS-freie Keramikbeschichtug, Mini-Airfryer für 2 Person, ideal für Camping, Reisen u",
-      "category": "haushalt",
-      "price": 59.99,
-      "priceBefore": 109.9,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31HO6QyOktL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dd8b4601369c4031",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:26:29+02:00"
     }
   ]
 }
