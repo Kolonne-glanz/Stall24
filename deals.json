@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T13:38:18.069793+00:00",
+  "updated_at": "2027-01-02T13:40:37.509143+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 302754,
+      "name": "Jsdoin Stern Weihnachtsbaum Weihnachtsbeleuchtung, LED Weihnachtsdeko Fenster Lichter, Beleuchtet mit Batteriebetriebene, Timer, Lichterkette für Weihnachten De",
+      "category": "haushalt",
+      "price": 3.99,
+      "priceBefore": 9.99,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51fNLh5ZHnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2d1c1b90c299efd2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T14:39:59+02:00"
+    },
     {
       "id": 316998,
       "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/c16385754647cf8d",
       "source": "piratedeals.de",
       "updated": "2027-01-02T12:09:54+02:00"
-    },
-    {
-      "id": 324472,
-      "name": "Rowenta Brush Activ Volume & Shine, Warmluftbürste, CF9530 | Keramikbeschichtung, 2 Bürstenköpfe, mit Schutzhülle, 3 Geschwindigkeitsstufen, Kaltstufe, Farbe: V",
-      "category": "drogerie",
-      "price": 40.71,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Dq6glmNqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ae0eac7504ed907b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T12:08:19+02:00"
     }
   ]
 }
