@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T14:50:47.011060+00:00",
+  "updated_at": "2027-01-02T14:52:20.425869+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 306996,
+      "name": "Grsta Trinkflasche- 0.5l- Trinkflasche Kinder, Wasserflasche mit Strohhalm, Leicht zu Reinigen, Wasserflasche Auslaufsicher, Kann mit dir Tragen, Flasche Motiva",
+      "category": "haushalt",
+      "price": 5.53,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41BZr+P3BqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/972700f618ccaaeb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:51:49+02:00"
+    },
+    {
+      "id": 324872,
+      "name": "Timezone Cargohose Herren mit Gürtel BenitoTZ Loose Fit Cargo Hose Taschen Baumwolle, Farbe:Khaki (4137), Größe:30W / 36L",
+      "category": "mode",
+      "price": 79.98,
+      "priceBefore": 99.95,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41XOXt5xs4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b237ea01b0a95373",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:51:14+02:00"
+    },
+    {
+      "id": 324873,
+      "name": "Lower East Herren-Retro-Boxershorts,leichte Baumwollunterwäsche6Schwarz/AXL | Weiches, atmungsaktives Material, elastischer Bund, maschinenwaschbar, hautfreundl",
+      "category": "mode",
+      "price": 8.21,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31nOFQvGndL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c728dd67ae72c61d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:51:14+02:00"
+    },
     {
       "id": 324871,
       "name": "LTB Jeans Deana G weiche Wide Leg Short für modische Girls - Größe 164CM",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/6ed8db5018ed1f8a",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:24:14+02:00"
-    },
-    {
-      "id": 167799,
-      "name": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g | Einzeln verpackte Schokoladenkugeln aus zarter Alpenmilch-Schokolade, ideal zum Teilen oder Versc",
-      "category": "lebensmittel",
-      "price": 14.24,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/518DxLoKYpL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c493257c843f3dc6",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:24:04+02:00"
-    },
-    {
-      "id": 324614,
-      "name": "Generisch Skinny Jeans Damen, Slim Fit Denim Hosen Damen High Waist, Stretch Jeanshose Damen",
-      "category": "mode",
-      "price": 8.99,
-      "priceBefore": 18.0,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31SPryOPGhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/3819d8d87d702200",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:23:19+02:00"
-    },
-    {
-      "id": 324039,
-      "name": "Home Hero 8-Tlg Steakmesser-Set Schwarz aus Edelstahl Gezahnt | Scharfe gezackte Steakmesser aus rostfreiem Edelstahl mit Antihaftbeschichtung & ergonomischem P",
-      "category": "haushalt",
-      "price": 11.99,
-      "priceBefore": 19.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Ij4OLzm8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/754832933530ea1b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:23:19+02:00"
     }
   ]
 }
