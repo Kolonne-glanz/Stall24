@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T07:26:19.262522+00:00",
+  "updated_at": "2027-01-02T07:28:18.837963+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324087,
+      "name": "100M Abdeckfolie mit Klebeband, 2 Rollen 55CMx25M und 2 Rollen 180CMx25M",
+      "category": "elektronik",
+      "price": 4.99,
+      "priceBefore": 11.99,
+      "discount": 58,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41sB+llUrTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb889ac0fe2e8a96",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:27:59+02:00"
+    },
+    {
+      "id": 268167,
+      "name": "JACK & JONES JACBLACK Friday Trunks 5 Pack LTN | Baumwolle | Normal Fit | gestreift | atmungsaktiv | Pull-on | Basic-Style | Investiere in den sportlichen Allro",
+      "category": "mode",
+      "price": 23.99,
+      "priceBefore": 39.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/418rhqFbvnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/819ca33545e89849",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:27:59+02:00"
+    },
     {
       "id": 183175,
       "name": "Liebeskind Berlin Armbanduhr LT-0458-MQ Edelstahl IP Roségold",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/059249a81b85745b",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:13:44+02:00"
-    },
-    {
-      "id": 10529,
-      "name": "HyperX Cloud III S Wireless Gaming Headset mit bis zu 120 Std. Akkulaufzeit | Gaming & Streaming, 2,4 GHz & Bluetooth, Memory-Schaumstoff, Kristallklare Kommuni",
-      "category": "elektronik",
-      "price": 86.55,
-      "priceBefore": 149.99,
-      "discount": 42,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31fTrHKg6HL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7f726baa981ea538",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:12:59+02:00"
-    },
-    {
-      "id": 64312,
-      "name": "by Amazon Fusilli, 500g",
-      "category": "lebensmittel",
-      "price": 0.68,
-      "priceBefore": 0.79,
-      "discount": 14,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zTd0hQdBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/962ce110587f60f8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:11:29+02:00"
     }
   ]
 }
