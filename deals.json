@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T11:24:17.909281+00:00",
+  "updated_at": "2027-01-02T11:26:20.278061+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 309400,
+      "name": "SanDisk microSD Express Speicherkarte 256 GB Funktioniert mit Nintendo Switch™ 2 (5,3K, 4K UHD & RAW-Bildaufnahmen, Lesen bis zu 880 MB/s & Schreiben bis zu 650",
+      "category": "elektronik",
+      "price": 50.99,
+      "priceBefore": 90.99,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VfIuV4GyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5189ad1d9db1934d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:24:49+02:00"
+    },
+    {
+      "id": 324493,
+      "name": "LeSB 5pcs 24k Gold Bio-collagen Face Facial Mask + 5pairs Gold Powder Eye Mask + 5pcs Gold Lip Mask (5sets/package)",
+      "category": "drogerie",
+      "price": 4.99,
+      "priceBefore": 9.99,
+      "discount": 50,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Lt6jzso7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8a44cb9c32a30d79",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:24:34+02:00"
+    },
     {
       "id": 265625,
       "name": "Anybear Stabmixer 1100W, Kupfermotor & Edelstahlgehäuse | Vollkupfermotor, Edelstahlgehäuse, Anti-Kratz-Klinge, 15 Stufen & Turbo. Ideal Für Smoothies, Suppen &",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/342ae21b7a52a16e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:24:49+02:00"
-    },
-    {
-      "id": 295332,
-      "name": "ZWILLING Twin Classic Kochtopf-Set 5-teilig, Induktion, Edelstahl | Rostfrei, Ergonomische Griffe, Schüttrand, Innenskala",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 279.0,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41My+HRWcYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/648f106ef234eca3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:24:04+02:00"
-    },
-    {
-      "id": 272038,
-      "name": "DISSA Memory Foam Nackenkissen Ergonomisches Kissen Seitenschläferkissen | Nackenstützkissen Orthopädisches Kopfkissen mit 2 Höhen, atmungsaktivem, waschbarem B",
-      "category": "haushalt",
-      "price": 37.89,
-      "priceBefore": 56.99,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rRIVYOoXL._SL500_.jpg",
-      "url": "https://s.pirat.deals/37dfedf7f0553f5b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:24:04+02:00"
     }
   ]
 }
