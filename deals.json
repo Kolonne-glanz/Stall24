@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T14:34:16.625728+00:00",
+  "updated_at": "2027-01-02T14:36:21.242432+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324838,
+      "name": "NEXT Baby Jungen Standard Schlafanzug aus 100% Baumwolle, Little Man 68-74",
+      "category": "mode",
+      "price": 6.0,
+      "priceBefore": 15.0,
+      "discount": 60,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41fv0LPuRXL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e3682073ada02362",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:35:29+02:00"
+    },
+    {
+      "id": 253351,
+      "name": "Dickie Toys - Spielzeug-Traktor Fendt Monstertruck, (9 cm), Kinder-Traktor mit Friktionsmotor, Vierradantrieb & XXL-Reifen, für Kinder ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 3.99,
+      "priceBefore": 5.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41oai26VnML._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e176cce8ae845f5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:35:24+02:00"
+    },
     {
       "id": 316532,
       "name": "Cuisinart Kaffeemühle | Kaffeemühle für zu Hause | 4-18 Tassen | 18 Mahlgradeinstellungen | verschiedene Brühstärken - Espresso, Cold Brew, Latte, Cappuccino | ",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/c1408d660d90e5d0",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:15:44+02:00"
-    },
-    {
-      "id": 324583,
-      "name": "JACK & JONES JJEHERO Puffer Hood NOOS JNR",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41FoMKRXbGL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b6e0f11a0b7ef632",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:15:24+02:00"
-    },
-    {
-      "id": 324582,
-      "name": "Dickies Damen Lined Vest Westen, Black, M",
-      "category": "mode",
-      "price": 21.87,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21Uberhhi4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/23420809519896ac",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:15:09+02:00"
     }
   ]
 }
