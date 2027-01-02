@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T16:24:18.187979+00:00",
+  "updated_at": "2027-01-02T16:26:19.125796+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 308217,
+      "name": "WMF Gourmet Vierkantreibe, 8 x 24 cm, Reibe Edelstahl, 4 Reibeflächen, ideal als Kartoffelreibe, Gemüsehobel, Cromargan, spülmaschinengeeignet",
+      "category": "haushalt",
+      "price": 16.8,
+      "priceBefore": 43.99,
+      "discount": 62,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4129wbgef9L._SL500_.jpg",
+      "url": "https://s.pirat.deals/de24e0d8e723b8b2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:25:39+02:00"
+    },
+    {
+      "id": 325009,
+      "name": "TOM TAILOR Herren Basic T-Shirt mit Logo-Stickerei",
+      "category": "mode",
+      "price": 5.5,
+      "priceBefore": 12.0,
+      "discount": 54,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31EpVz+36UL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4c86152b14b18c4f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:24:14+02:00"
+    },
+    {
+      "id": 325008,
+      "name": "JACK & JONES Jjearchive Graphic Tee Ss O-Neck Noos",
+      "category": "mode",
+      "price": 6.13,
+      "priceBefore": 14.99,
+      "discount": 59,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21CpMZ1hZ7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7f6f51b6f5c1d9a8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:24:09+02:00"
+    },
+    {
+      "id": 280041,
+      "name": "JACK & JONES Damen Jxabbie RLX Every Hood SWT Noos Kapuzenpullover, Carmine Rose, S EU",
+      "category": "mode",
+      "price": 19.72,
+      "priceBefore": 29.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gkxbjuO-L._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f7dd9b1cb46dba6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:24:09+02:00"
+    },
     {
       "id": 303208,
       "name": "BOSS Herren Gürtel Ledergürtel Echt Leder Business Gürtel Connio, Farbe:Braun, GröÃŸe:85 Cm, Artikel:-202 Dark Brown",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/e555ef3d3ed0a780",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:00:09+02:00"
-    },
-    {
-      "id": 319003,
-      "name": "Lico Jungen Unisex Kinder Bernie V Hallenturnschuhe, Schwarz/Lemon, 26 EU",
-      "category": "mode",
-      "price": 16.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31aeNM-CcLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e34f290b48e6a872",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:59:19+02:00"
-    },
-    {
-      "id": 324757,
-      "name": "Lico Namur VS Sneaker, grau schwarz Lemon, 29 EU",
-      "category": "mode",
-      "price": 12.29,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/313U3xL3g-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/048f588e3dc429a3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:59:04+02:00"
-    },
-    {
-      "id": 217156,
-      "name": "XTKKGFBIR SJ-068 Entsafter Slow Juicer, 152mm Einfüllschacht, Saftausbeute | 400W Entsafter für Obst & Gemüse, 3-in-1 Sieb für Saft, Sorbet & Nussmilch, 1,8L, B",
-      "category": "haushalt",
-      "price": 113.99,
-      "priceBefore": 169.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/411ZxP0aTqL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cf5ccfd149bdd589",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:58:39+02:00"
-    },
-    {
-      "id": 215923,
-      "name": "Calvin Klein Mädchen Tank Top Logo mit Rundhalsausschnitt, Grau (1716 Black), 4 Jahre",
-      "category": "mode",
-      "price": 6.2,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41C4eSnYMNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89453ede3bde37b1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:58:34+02:00"
     }
   ]
 }
