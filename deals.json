@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T11:46:20.882579+00:00",
+  "updated_at": "2027-01-02T11:48:19.199643+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 137546,
+      "name": "Sterntaler Jungen Baby sko Stiefel, Grau(Anthrazit Melange), 19/20 EU",
+      "category": "mode",
+      "price": 15.83,
+      "priceBefore": 29.99,
+      "discount": 47,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41tObzumE3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/d1a3e6587522455a",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:46:44+02:00"
+    },
+    {
+      "id": 324529,
+      "name": "AirMood Damen Oversize Workout Fitness T-Shirt Sommer Basic Lockeres Boxy Kurzarm Gym Tops, Schwarz, M",
+      "category": "mode",
+      "price": 9.99,
+      "priceBefore": 14.88,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31gh0bfTbwL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1aff36190a9f6e1c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:46:39+02:00"
+    },
     {
       "id": 122330,
       "name": "Listerine Cool Mint Intensiv Mundspülung, 1000 ml | antibakterielles Mundwasser mit ätherischen Ölen, optimale Ergänzung zur täglichen Mundpflege, Geschmack mit",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/11a6c2f55930e00b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:45:49+02:00"
-    },
-    {
-      "id": 324087,
-      "name": "100M Abdeckfolie mit Klebeband, 2 Rollen 55CMx25M und 2 Rollen 180CMx25M",
-      "category": "elektronik",
-      "price": 4.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41sB+llUrTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/cb889ac0fe2e8a96",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:44:19+02:00"
-    },
-    {
-      "id": 324275,
-      "name": "Haier Frontlader Waschmaschine 9kg G7 Serie HW90-B14W667U1 | A -45%*, Flüsterleiser Direktantrieb, Automatik- und Expressprogramm, Vollwasserschutz, Hygiene-Tec",
-      "category": "haushalt",
-      "price": 499.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41LfziiZq3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/0af3d782116ee1a2",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:42:54+02:00"
     }
   ]
 }
