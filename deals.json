@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:52:18.854315+00:00",
+  "updated_at": "2027-01-02T16:56:19.214723+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 312264,
+      "name": "Dove Men+Care Deo-Spray Antitranspirant Advanced Invisible Dry 150 ml | Deodorant mit 72 Stunden Schutz gegen Körpergeruch und Achselnässe",
+      "category": "drogerie",
+      "price": 2.24,
+      "priceBefore": 3.49,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31kzVH4SoaL._SL500_.jpg",
+      "url": "https://s.pirat.deals/392a8f6e7a2a8c16",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:53:54+02:00"
+    },
+    {
+      "id": 323800,
+      "name": "Tommy Hilfiger Damen Gummistiefel Stamp Warm Ankle Chelsea Boots, Schwarz (Black), 38",
+      "category": "mode",
+      "price": 66.99,
+      "priceBefore": 119.9,
+      "discount": 44,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Z6ctgkBAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1a5a02428c83fc71",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:53:19+02:00"
+    },
     {
       "id": 1652,
       "name": "Magnesium Komplex 180 Kapseln - 400 mg elementares Magnesium pro Tag - mit 5 Formen: Mag.-Oxid, Citrat, Bisglycinat, Malat & Ascorbat - laborgeprüft mit Zertifi",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/6920707bec20d1e6",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:20:19+02:00"
-    },
-    {
-      "id": 321207,
-      "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
-      "category": "drogerie",
-      "price": 15.99,
-      "priceBefore": 39.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31LGKZAYYLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0be2c95139b6a52d",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:18:14+02:00"
-    },
-    {
-      "id": 212252,
-      "name": "JACK & JONES Jeans Herren Stretch Slim Fit JJIGLENN Jeanshose Hose Denim, Länge:32L, Farbe:Black (CB 137), Weite:30W",
-      "category": "mode",
-      "price": 39.99,
-      "priceBefore": 59.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31+SH6BYpoL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b4f6243e599f0b46",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:17:59+02:00"
     }
   ]
 }
