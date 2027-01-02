@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:54:18.962057+00:00",
+  "updated_at": "2027-01-02T04:56:39.316144+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324002,
+      "name": "GANT CORE Trunk 3-Pack",
+      "category": "mode",
+      "price": 24.27,
+      "priceBefore": 38.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31TRvRMmZNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/df4d257423f2292b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:55:34+02:00"
+    },
     {
       "id": 324001,
       "name": "Wrangler, Men's, Polo Shirt, Polo Shirt",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/a426d51c5dba1028",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:47:24+02:00"
-    },
-    {
-      "id": 315907,
-      "name": "Lefant M210 PRO Omni Saugroboter mit Wischfunktion & Rollenmopp, 20.000 Pa | 100% Anti-Verhedderung,20 cm selbstreinigende Walze,Kaltlufttrocknung, dToF-Navigat",
-      "category": "elektronik",
-      "price": 178.49,
-      "priceBefore": 399.99,
-      "discount": 55,
-      "coupon": "PRDS29ND",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41r8p1VkERL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f78bed91a49372e3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:47:09+02:00"
     }
   ]
 }
