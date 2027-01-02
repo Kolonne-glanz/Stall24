@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:18:17.986167+00:00",
+  "updated_at": "2027-01-02T06:20:32.532091+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 206752,
+      "name": "TCL Gaming Monitor 25G54 25 Zoll Mini-LED Monitor, Full-HD-Auflösung, 144Hz, IPS-Panel, 450 Nits, VESA Display HDR 400, 93 % DCI-P3 Farbraum, TÜV Rheinland-Zert",
+      "category": "elektronik",
+      "price": 89.99,
+      "priceBefore": 199.0,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51aLM4ppcfL._SL500_.jpg",
+      "url": "https://s.pirat.deals/22d4bf5003148232",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:18:54+02:00"
+    },
     {
       "id": 324032,
       "name": "PUMA Erwachsene R78 Lightwind Sneakers 40, Inky Depths White Black Gray",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/ba7172b2607455ee",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:17:19+02:00"
-    },
-    {
-      "id": 323780,
-      "name": "B. toys Formsortierer mit Hammerbank aus Holz, Colorful Pound & Play | 8-teiliges Set mit Sortierbank, Spielzeughammer und 6 bunten Formen zum Sortieren, Zuordn",
-      "category": "spielzeug",
-      "price": 10.97,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ZKzSzYD1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/eb5d4460af8ad704",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:13:44+02:00"
     }
   ]
 }
