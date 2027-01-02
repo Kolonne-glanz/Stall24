@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:48:33.197746+00:00",
+  "updated_at": "2027-01-02T04:50:31.811881+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324001,
+      "name": "Wrangler, Men's, Polo Shirt, Polo Shirt",
+      "category": "mode",
+      "price": 14.93,
+      "priceBefore": 33.79,
+      "discount": 56,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31t0Ip78jSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a85cdc277cbec814",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:50:19+02:00"
+    },
     {
       "id": 101710,
       "name": "JACK & JONES Herren Jjimike Jjevan Cj 977 Moonbeam Jeans, Moonbeam, 27W / 32L",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/f78bed91a49372e3",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:47:09+02:00"
-    },
-    {
-      "id": 323748,
-      "name": "L'AGRATY Heizdecke Elektrische Wärmedecke Überhitzungsschutz mit Timer Grau | 130x160cm Elektrische Kuscheldecke mit Abschaltautomatik,5 Heizstufen & 8 Stunden ",
-      "category": "drogerie",
-      "price": 35.99,
-      "priceBefore": 59.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51VJF0yXCgL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ce154dc3ae92b280",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:46:39+02:00"
     }
   ]
 }
