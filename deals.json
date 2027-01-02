@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:02:18.727484+00:00",
+  "updated_at": "2027-01-02T17:04:19.077864+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 25274,
+      "name": "Victorinox Swiss Classic Brötchenmesser 2er Set, 11 cm Wellenschliff, Rot | Scharfe Frühstücksmesser für Tomaten, Brot und Wurst, Klinge aus rostfreiem Stahl, S",
+      "category": "haushalt",
+      "price": 7.99,
+      "priceBefore": 12.0,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qvsJl7B7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6716ac10ff678605",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:02:19+02:00"
+    },
     {
       "id": 217222,
       "name": "bugatti man Herren Mokassins, Männer Schnürer, Wechselfußbett,straßenschuhe,Freizeitschuhe,Derby schnürung,sportlich,Yellow (5000),44 EU/EU UK",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/dd8b4601369c4031",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:26:29+02:00"
-    },
-    {
-      "id": 323899,
-      "name": "BOSS Herren Paddy Curved Polohemd, Dunkelblau, XL EU",
-      "category": "mode",
-      "price": 59.95,
-      "priceBefore": 99.95,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21bxMlnd3eL._SL500_.jpg",
-      "url": "https://s.pirat.deals/407a8979678fe370",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:26:24+02:00"
     }
   ]
 }
