@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T06:48:17.835495+00:00",
+  "updated_at": "2027-01-02T06:50:33.978152+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315521,
+      "name": "Knorr Spaghetteria Nudel-Fertiggericht Pasta Carbonara 2 Portionen | leckeres Nudelgericht fertig in 6 Minuten",
+      "category": "lebensmittel",
+      "price": 1.52,
+      "priceBefore": 1.99,
+      "discount": 24,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51GTmd8jA+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/7c27b02a2e2aca43",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:48:59+02:00"
+    },
+    {
+      "id": 147325,
+      "name": "Lifewit 105L Pfandflaschen Sammelbehälter mit Deckel, Dunkelgrau | Leergut Sammelbehälter mit herausnehmbarem Innenbeutel und Flaschenöffnung, faltbarer Pfandsa",
+      "category": "haushalt",
+      "price": 17.98,
+      "priceBefore": 24.99,
+      "discount": 28,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/414xfPbk4fL._SL500_.jpg",
+      "url": "https://s.pirat.deals/866e826b21343314",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:48:49+02:00"
+    },
     {
       "id": 5137,
       "name": "Blink Outdoor 2K+ Kamera mit Batterie-Videotürklingel 2K+ inkl. | Sync Module Core inklusive, Smartes Sicherheitssystem für Zuhause, Zwei-Wege-Audio, Nachtsicht",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/678824ad004d692e",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:35:29+02:00"
-    },
-    {
-      "id": 318802,
-      "name": "BEWOS Steakbesteck Set für 6 Personen-30 teilig Essbesteck Set inkl. Messer, Gabel, Löffel,Besteck Set Edelstahl Spiegelpoliert, Spülmaschinenfest",
-      "category": "haushalt",
-      "price": 15.34,
-      "priceBefore": 32.99,
-      "discount": 54,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41RopYl0iUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c4ab567d38540652",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:35:19+02:00"
-    },
-    {
-      "id": 323797,
-      "name": "HUGO PALO Shorts 10277510 01",
-      "category": "mode",
-      "price": 14.63,
-      "priceBefore": 69.0,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31fTbHa2v7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/4a0f36f91d28e8a1",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:34:04+02:00"
     }
   ]
 }
