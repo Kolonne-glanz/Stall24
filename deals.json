@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T07:20:37.754346+00:00",
+  "updated_at": "2027-01-02T07:22:19.548911+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324080,
+      "name": "SWOMOG Satin Damen Schlafanzug mit Knopfleiste Langarm Nachtwäsche Pyjamas Set Zweiteiliger Nachtwäsche Hausanzug Champagner",
+      "category": "mode",
+      "price": 19.14,
+      "priceBefore": 29.99,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Am2uaGqQL._SL500_.jpg",
+      "url": "https://s.pirat.deals/fd96e16b7fc3dec8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:20:54+02:00"
+    },
+    {
+      "id": 280449,
+      "name": "NAME IT NMMBEN Shaped Round Jeans 1132-TO NOOS | Jeans",
+      "category": "mode",
+      "price": 19.99,
+      "priceBefore": 29.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31YH7UhUXOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2ceb27b177a32df4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:20:29+02:00"
+    },
+    {
+      "id": 6861,
+      "name": "roborock H60 Ultra Akku Staubsauger, 210AW Saugleistung, bis 90Min Laufzeit | kabelloser staubsauger mit 90° Flexibler Saugrohr, Staubsauger kabellos, Anti-Tang",
+      "category": "haushalt",
+      "price": 178.0,
+      "priceBefore": 349.99,
+      "discount": 49,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41SwCE2SqhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2302d2cdd4ec4445",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:20:19+02:00"
+    },
     {
       "id": 309429,
       "name": "Barbie Dreamland Cabrio in Pink mit tollen Details | Fahrzeug für 2 Puppen, realistische Details, ab 3 Jahren, HBT92",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/b0e5b7a98298b36e",
       "source": "piratedeals.de",
       "updated": "2027-01-01T22:06:54+02:00"
-    },
-    {
-      "id": 323827,
-      "name": "Sterntaler Krabbelschuh Boucle",
-      "category": "mode",
-      "price": 12.99,
-      "priceBefore": 24.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31GYvdYpdkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b0ddc0dbc9db95e7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:06:14+02:00"
-    },
-    {
-      "id": 323826,
-      "name": "HQ Germany® Bumper Plates 50 mm [Nach IWF-Norm] - Hantelscheiben Set 30 kg | Premium Vollgummi, Ø 450mm, 50mm-Bohrung, Shore-A 85 Härte, schmales Design, Edelst",
-      "category": "sonstiges",
-      "price": 104.91,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41oUVK+lWzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/8ea5053ef4d9257a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:05:19+02:00"
-    },
-    {
-      "id": 162886,
-      "name": "DWCN Gardinen Blickdicht Vorhänge mit Kräuselband Krawatten 2er Set Grau | H175 x B140 cm, Verdunklungsvorhänge Vorhänge Wohnzimmer Schlafzimmer Thermogardine K",
-      "category": "haushalt",
-      "price": 11.88,
-      "priceBefore": 17.58,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41kWO+QaAAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b82c7ccd72f539e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T22:04:44+02:00"
     }
   ]
 }
