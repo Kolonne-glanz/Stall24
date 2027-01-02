@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:22:19.500630+00:00",
+  "updated_at": "2027-01-02T05:26:19.822763+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324011,
+      "name": "Lefant M330 Pro Saugroboter mit Wischfunktion, 5000Pa Saugroboter, Staubsaugerroboter mit 190° PSD Hindernisvermeidung, 150Min, Staubsauger Roboter mit WiFi/Ale",
+      "category": "haushalt",
+      "price": 193.79,
+      "priceBefore": 599.92,
+      "discount": 68,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41rehzQNg4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e0be0c77c51c870",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:22:34+02:00"
+    },
     {
       "id": 324010,
       "name": "ODYS Q27 PRO-X 27 Zoll WQHD Curved Gaming Monitor, 180 Hz | 1ms MPRT, 1500R Krümmung, FreeSync kompatibel, HDR-Unterstützung, Eye Care, 2x HDMI 2.1, 2x Displayp",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/8644c9ce9000e856",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:54:09+02:00"
-    },
-    {
-      "id": 310600,
-      "name": "echosari 2 Stück Nachtlicht mit Bewegungsmelder Akku & Dämmerungssensor | Nachtlicht mit Nacht/Tag/AUS/EIN Modi, Magnetische Night Light für Kinderzimmer, Schla",
-      "category": "haushalt",
-      "price": 6.64,
-      "priceBefore": 12.99,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rPMY+XOkL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04fce8002f494959",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:52:39+02:00"
     }
   ]
 }
