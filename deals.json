@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T08:22:18.374488+00:00",
+  "updated_at": "2027-01-02T08:24:33.714281+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 257278,
+      "name": "Sistema TO GO Bento-Box Cubes | 1,65 L | Brotdose für Pause mit Fächern und Snackbox | 2 Stück | Minty Teal & Ocean Blue",
+      "category": "haushalt",
+      "price": 13.99,
+      "priceBefore": 20.0,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51T0nITdK3L._SL500_.jpg",
+      "url": "https://s.pirat.deals/c342ac1d2be5d358",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T09:22:34+02:00"
+    },
     {
       "id": 324174,
       "name": "Brooks Divide 6 Traillaufschuh",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/11ec71c4bfb011a8",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:00:54+02:00"
-    },
-    {
-      "id": 268526,
-      "name": "Winovia Herren Schlafanzug Kurz Baumwolle Pyjama Set Kurzarm Nightwear Set mit Knopfleiste und Streifen-Design Schwarz XL",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 22.34,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41juPG+Mq+L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ce3c8212ee8b09a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T23:58:44+02:00"
     }
   ]
 }
