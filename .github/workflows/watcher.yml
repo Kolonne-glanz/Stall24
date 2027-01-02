@@ -1,8 +1,6 @@
 name: STALL24 Preis-Wächter
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,11 +22,11 @@ jobs:
         env:
           API_URL: "https://piratedeals.de/api.php?all=1&range=1440"
           MAX_DEALS: "250"
-          MAX_AGE_HOURS: "48"
+          MAX_AGE_HOURS: "24"
           MIN_DEAL_DISCOUNT: "0"
           MIN_DISCOUNT: "60"
           RESOLVE_REDIRECTS: "1"
-          KEEP_HISTORY: "0"
+          KEEP_HISTORY: "1"
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python watcher.py
 
