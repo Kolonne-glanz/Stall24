@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T10:46:19.059923+00:00",
+  "updated_at": "2027-01-02T10:48:19.831860+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321676,
+      "name": "Brennenstuhl Comfort-Line Plus Steckdosenleiste 6-fach | Mehrfachsteckdose mit Flachstecker, Schalter, 2m Kabel und extra breite Abstände der Steckdosen, schwar",
+      "category": "werkzeug",
+      "price": 8.45,
+      "priceBefore": 14.49,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31zZvbB-KKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/34407e31f35a2fe1",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:46:39+02:00"
+    },
+    {
+      "id": 308240,
+      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
+      "category": "elektronik",
+      "price": 99.99,
+      "priceBefore": 244.63,
+      "discount": 59,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f4380d7ad9384fc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:46:34+02:00"
+    },
+    {
+      "id": 35760,
+      "name": "by Amazon Cola, 24 x 330ml",
+      "category": "lebensmittel",
+      "price": 7.83,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41K3Twh2FLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5ea271f78c6c87ce",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:46:34+02:00"
+    },
     {
       "id": 6077,
       "name": "PHILIPS Multigroom 7000 für Herren - All-in-One 19-teiliger Barttrimmer und Haarschneider für Gesicht, Kopf und Körper, selbstschärfende Klingen, 26 Längeneinst",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/76eeae01538f9151",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:31:19+02:00"
-    },
-    {
-      "id": 174344,
-      "name": "Razer Ornata V3 Tenkeyless - Flache Gaming-Tastatur - QWERTZ DE-Layout | Mecha-Membran-Switches - Tastenkappen mit Anti-UV-Beschichtung - Beleuchtete Medientast",
-      "category": "elektronik",
-      "price": 41.93,
-      "priceBefore": 89.99,
-      "discount": 53,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41nRkuaJPAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7b68e8c98eeedbf5",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:30:59+02:00"
-    },
-    {
-      "id": 235548,
-      "name": "Wella EIMI Body Crafter flexibles Volumen-Spray (150ml) | Ohne klebende Rückstände - leichtes Styling-Spray - Für ein voluminöses Haarstyling mit formbarer Stru",
-      "category": "drogerie",
-      "price": 8.92,
-      "priceBefore": 24.6,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41zszHjH1NL._SL500_.jpg",
-      "url": "https://s.pirat.deals/22aedb919f5c657f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:30:14+02:00"
-    },
-    {
-      "id": 324180,
-      "name": "Maped Kinderschere, Mehrfarbig, 137910",
-      "category": "spielzeug",
-      "price": 15.99,
-      "priceBefore": 48.14,
-      "discount": 67,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51SFEY0uc3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5345dc52f1594a7c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:29:54+02:00"
     }
   ]
 }
