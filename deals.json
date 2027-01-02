@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:26:18.265651+00:00",
+  "updated_at": "2027-01-02T15:28:18.204376+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 213623,
+      "name": "Clinique Moisture Surge™ Overnight Mask | Intensive Feuchtigkeitsmaske für die Nacht | tiefenwirksam + aufpolsternd",
+      "category": "drogerie",
+      "price": 22.5,
+      "priceBefore": 42.0,
+      "discount": 46,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ICRu0zjnL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1f265c20b9934770",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:27:54+02:00"
+    },
+    {
+      "id": 221228,
+      "name": "Old Spice Super Mario Galaxy Movie Special Edition 3-in-1 1000ml - Sorted | Duschgel für Haar, Gesicht und Körper, langanhaltende Frische, Duft in Parfumqualitä",
+      "category": "drogerie",
+      "price": 6.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/4109PxrXLpL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b21f0ea96eeed79",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:27:49+02:00"
+    },
+    {
+      "id": 306163,
+      "name": "DURACELL Plus 9V Alkaline-Blockbatterie (4 Stück) 6LR61 | 100% Lebensdauer garantiert – Zuverlässigkeit für Alltagsgeräte – 0% Plastik – 5 Jahre Lagerung",
+      "category": "elektronik",
+      "price": 7.8,
+      "priceBefore": 15.99,
+      "discount": 51,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cdGp6By7L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6493dea34bef4ef3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:26:19+02:00"
+    },
     {
       "id": 324922,
       "name": "3 Pack Gelstifte Zur Zahnfleischpflege, Praktische Stiftform Für Zuhause, Büro Und Unterwegs, Ideal Für Die Mundpflege Nach Dem Essen, Auf Reisen Oder Bei Empfi",
@@ -2636,20 +2678,6 @@
       "updated": "2027-01-02T14:48:04+02:00"
     },
     {
-      "id": 213623,
-      "name": "Clinique Moisture Surge™ Overnight Mask | Intensive Feuchtigkeitsmaske für die Nacht | tiefenwirksam + aufpolsternd",
-      "category": "drogerie",
-      "price": 22.5,
-      "priceBefore": 42.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ICRu0zjnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f265c20b9934770",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:47:29+02:00"
-    },
-    {
       "id": 7054,
       "name": "Bahlsen Chokini - Mürbegebäck mit Schokostückchen, ca. 150 Stück | Einzelpackungen – zartes Mürbegebäck mit dunklen Schokostückchen & feiner Orangennote, ideal ",
       "category": "lebensmittel",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/842e494d859669cb",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:52:34+02:00"
-    },
-    {
-      "id": 323998,
-      "name": "Calvin Klein Herren T-Shirt Kurzarm Standard Logo mit Rundhalsausschnitt, Blau (Breezy Blue), XL",
-      "category": "mode",
-      "price": 10.4,
-      "priceBefore": 49.9,
-      "discount": 79,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312EJQLgKhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/89475d6dfdc30c46",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:52:34+02:00"
-    },
-    {
-      "id": 213625,
-      "name": "Linkind 12V MR16 LED GU5.3 Strahler 5W=50W 2700K Warmweiß 36° 460lm 5 Stück | 36° Mittelstrahler, CRI 80, 12V AC/DC, nicht dimmbar, 15.000 Std., Schienenstrahle",
-      "category": "haushalt",
-      "price": 15.5,
-      "priceBefore": 19.98,
-      "discount": 22,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Vlwg3SA1L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bfd6e84ecb95e02c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:51:10+02:00"
     }
   ]
 }
