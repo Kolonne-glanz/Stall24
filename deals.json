@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T17:06:20.551133+00:00",
+  "updated_at": "2027-01-02T17:08:17.652257+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 30320,
+      "name": "Tommy Hilfiger Herren Crossbody Bag Tasche Messenger Mittelgroß, Grün (Midwestern), Einheitsgröße",
+      "category": "mode",
+      "price": 23.79,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/315I8N11mTL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cb67857210b825ea",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:07:04+02:00"
+    },
+    {
+      "id": 294024,
+      "name": "Sterntaler Beanie aus weichem Jersey mit Melange-Effekt - Unisex Babymütze mit Stickerei Eisbären - warm und bequem - braun Melange, Größe 43",
+      "category": "mode",
+      "price": 5.33,
+      "priceBefore": 16.99,
+      "discount": 69,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41xZjVKJrkL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2a6a226527240bee",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:06:59+02:00"
+    },
+    {
+      "id": 285482,
+      "name": "alfi STUDIO TT Isolierkanne 1,50 l, 12h heiß, Edelstahl matt | 24h kalt, Thermoskanne für Kaffee & Tee, doppelwandig aus Edelstahl, Drehverschluss, große Öffnun",
+      "category": "haushalt",
+      "price": 51.09,
+      "priceBefore": 79.95,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31DKsVQuItL._SL500_.jpg",
+      "url": "https://s.pirat.deals/10fd9f4d5984903f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:06:59+02:00"
+    },
+    {
+      "id": 260764,
+      "name": "Marvel Spiderman Rucksack Kinder mit Designs von The Avengers Iron Man und Mehr Kinderrucksack Einschulung Geschenk (Rot/Schwarz)",
+      "category": "mode",
+      "price": 8.73,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51vaH9zuZmL._SL500_.jpg",
+      "url": "https://s.pirat.deals/16e82cc64a7d17cb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:06:49+02:00"
+    },
     {
       "id": 252531,
       "name": "Severin Duo-Waffeleisen, antihaftbeschichtet, 1.200 W, Timing | Zwei klassische Herzwaffeln, Herzwaffeleisen im Slim-Design, schwarz, 2106",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/376a069ccd768269",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:31:14+02:00"
-    },
-    {
-      "id": 324830,
-      "name": "Calvin Klein Herren Lounge Shorts Terry Eu Graphic mit Seitentaschen, Blau (Dark Denim), S",
-      "category": "mode",
-      "price": 14.5,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31z1zH8NNFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/81e4aff8beeb9778",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:31:09+02:00"
-    },
-    {
-      "id": 207313,
-      "name": "Läufer 69825 Plast Color Radiergummi, zweifarbig, radiert zuverlässig Bleistifte und Buntstifte, Blisterkarte enthält 2 Radierer für Schule, zuhause und im Büro",
-      "category": "haushalt",
-      "price": 3.56,
-      "priceBefore": 4.99,
-      "discount": 29,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41BUHQBV9UL._SL500_.jpg",
-      "url": "https://s.pirat.deals/a300afa464dba141",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:30:54+02:00"
-    },
-    {
-      "id": 324829,
-      "name": "BOSS JT_Long Pants 10280170 01",
-      "category": "mode",
-      "price": 34.25,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31naZ2a3X8L._SL500_.jpg",
-      "url": "https://s.pirat.deals/b774739a35e630fa",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:30:54+02:00"
-    },
-    {
-      "id": 43584,
-      "name": "Calvin Klein Herren Hoodie Terry Box Graphic Regular Fit, Blau (Smoke Blue), L",
-      "category": "mode",
-      "price": 28.5,
-      "priceBefore": 99.9,
-      "discount": 71,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31gtpThXVTL._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc1bf3c929929c23",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:30:04+02:00"
     }
   ]
 }
