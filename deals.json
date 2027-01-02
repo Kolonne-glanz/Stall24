@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:56:18.376923+00:00",
+  "updated_at": "2027-01-02T05:58:18.018300+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292586,
+      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
+      "category": "elektronik",
+      "price": 24.99,
+      "priceBefore": 79.99,
+      "discount": 69,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/efed7647a71add88",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:57:14+02:00"
+    },
     {
       "id": 324019,
       "name": "Indicode Herren William Cargohose mit Gürtel Navy, M | Robuste Herrenhose aus Baumwollmix mit vielen Taschen, Freizeithose, Arbeitshose, Cargo Pants für Männer",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/52961a23492271ab",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:03:59+02:00"
-    },
-    {
-      "id": 323768,
-      "name": "Covebett Flanell Bettwäsche 135x200 Herzen Rot Weiß Winter Warm Plüsch | Winterbettwäsche Set 2teilig, Kuschelig Flauschig, Cashmere Touch, Wende Bettbezug und ",
-      "category": "haushalt",
-      "price": 21.58,
-      "priceBefore": 35.99,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51BaYM4nk7L._SL500_.jpg",
-      "url": "https://s.pirat.deals/1aed77c88679e4b7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:03:14+02:00"
     }
   ]
 }
