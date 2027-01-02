@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T18:36:21.030779+00:00",
+  "updated_at": "2027-01-02T18:38:32.919045+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 231287,
+      "name": "Lindt Schokolade | Feinherb Pralinés, 200g Schachtel, Pralinen Geschenk | 19 Pralinen in 6 Sorten, Dunkle Schokolade, Orange, Haselnuss, Himbeer-Caramel, Confis",
+      "category": "lebensmittel",
+      "price": 8.82,
+      "priceBefore": 13.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41pvTO3SE6L._SL500_.jpg",
+      "url": "https://s.pirat.deals/6fe9bc9f04cb3d0f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:37:34+02:00"
+    },
+    {
+      "id": 307757,
+      "name": "Hama Ladekabel USB A auf USB C, Schnellladung, 1m | Handy Ladekabel, schwarz, Datenkabel, USB Kabel, Handykabel, Ladekabel USB Typ A, USB Typ C, maximal kompati",
+      "category": "elektronik",
+      "price": 5.49,
+      "priceBefore": 10.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HSKOvMBoL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ecb491d694ebda92",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T19:36:49+02:00"
+    },
     {
       "id": 33542,
       "name": "Wizard 30-Jahre-Edition",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/08c123b465fd3baf",
       "source": "piratedeals.de",
       "updated": "2027-01-02T16:30:04+02:00"
-    },
-    {
-      "id": 324926,
-      "name": "NEXT Mädchen 3er-Pack Schlafanzüge mit Print | Rosa/Blau, 122, Maschinenwäsche: 40 °C, normales Waschprogramm, Nicht bleichen, Mit niedriger Wärme trocknen",
-      "category": "mode",
-      "price": 31.0,
-      "priceBefore": 52.0,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41rOH7ora5L._SL500_.jpg",
-      "url": "https://s.pirat.deals/bc7841c208da197c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:28:29+02:00"
-    },
-    {
-      "id": 213623,
-      "name": "Clinique Moisture Surge™ Overnight Mask | Intensive Feuchtigkeitsmaske für die Nacht | tiefenwirksam + aufpolsternd",
-      "category": "drogerie",
-      "price": 22.5,
-      "priceBefore": 42.0,
-      "discount": 46,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ICRu0zjnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1f265c20b9934770",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T16:27:54+02:00"
     }
   ]
 }
