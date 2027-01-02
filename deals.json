@@ -1,8 +1,50 @@
 {
-  "updated_at": "2027-01-02T15:22:17.980061+00:00",
+  "updated_at": "2027-01-02T15:24:18.531591+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 22181,
+      "name": "UGREEN FineTrack Slim Tracker Karte mit kabellosem Laden (nur iOS) | Kompatibel mit Apple Find My, SmartTag Tracking Card, bis zu 1 Jahr Akkulaufzeit, IP68 wass",
+      "category": "elektronik",
+      "price": 15.99,
+      "priceBefore": 23.08,
+      "discount": 31,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31NtKEyNuGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/ea447afb9f73ba93",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:23:19+02:00"
+    },
+    {
+      "id": 236020,
+      "name": "Dashcam Auto Vorne Hinten 4K+2K mit 64GB Speicherkarte | WLAN, Rückfahrkamera, 24H Parküberwachung, WDR Nachtsicht, 170° Weitwinkel",
+      "category": "elektronik",
+      "price": 59.84,
+      "priceBefore": 89.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51aAQWTMvRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4436ad95f9be325d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:22:39+02:00"
+    },
+    {
+      "id": 323876,
+      "name": "MogaWave Hairstyler 6 in 1 Haarstyle, Multistyler Lockenstab | Haarstyler mit Rundbürstenföhn Warmluftbürste Föhn Lockenstab Luft Hair Styler Set für Glätten Tr",
+      "category": "drogerie",
+      "price": 49.99,
+      "priceBefore": 79.0,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41n3T2fK9iL._SL500_.jpg",
+      "url": "https://s.pirat.deals/e8c82c645309b02d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:22:34+02:00"
+    },
     {
       "id": 162080,
       "name": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/28fad26f42d8806e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:51:09+02:00"
-    },
-    {
-      "id": 246873,
-      "name": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
-      "category": "spielzeug",
-      "price": 29.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2e02ab133c63b279",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:51:04+02:00"
-    },
-    {
-      "id": 324656,
-      "name": "adidas Herren Workout Essentials All-Set 3-Stripes Knit Pants, Dark Blue/White, M",
-      "category": "sonstiges",
-      "price": 28.99,
-      "priceBefore": 45.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31wdBqZWAML._SL500_.jpg",
-      "url": "https://s.pirat.deals/c604c624203aa30b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:48:54+02:00"
-    },
-    {
-      "id": 324654,
-      "name": "Ski-Trainingsgerät 4-in-1 Becken Home Gym Zubehör | Ganzkörper Trainingsgerät für Skibewegungen Für Beine Po Rumpf Krafttraining Indoor Outdoor",
-      "category": "sonstiges",
-      "price": 56.78,
-      "priceBefore": 221.37,
-      "discount": 74,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31-7iI-mBZL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6c8fde5663056d9a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:45:54+02:00"
     }
   ]
 }
