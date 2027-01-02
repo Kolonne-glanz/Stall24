@@ -168,7 +168,7 @@ def fetch_piratedeals_api(now: str):
         if source != "amazon":
             continue
 
-        raw_link = item.get("link") or item.get("shortLink") or ""
+        raw_link = item.get("shortLink") or item.get("link") or ""
         resolved_url = resolve_amazon_url(raw_link)
         if not resolved_url:
             continue
