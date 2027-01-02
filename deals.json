@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T16:16:19.239949+00:00",
+  "updated_at": "2027-01-02T16:18:18.634078+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323840,
+      "name": "adidas Unisex Kinder Runfalcon 5 Junior Shoes, Cloud White/Core Black/Core Black, 36 2/3 EU",
+      "category": "mode",
+      "price": 23.4,
+      "priceBefore": 45.0,
+      "discount": 48,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21Oq7F0l7PL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1108a2c05552d1f5",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:17:19+02:00"
+    },
     {
       "id": 264635,
       "name": "TIMBER RIDGE Campingstuhl Faltbar 150kg mit Verstellbarer Lendenstütze | Klappstuhl mit Getränkehalter Tragetasche Angelstuhl Faltstuhl Hochlehner Sessel für Ca",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/9939cac602c99f1b",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:56:59+02:00"
-    },
-    {
-      "id": 324748,
-      "name": "Calvin Klein Herren Hoodie Terry mit Logo, Schwarz (Black), XXS",
-      "category": "mode",
-      "price": 18.76,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31MDxAWLAcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/04e8406c5df60275",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:56:39+02:00"
     }
   ]
 }
