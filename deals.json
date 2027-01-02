@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:50:52.989606+00:00",
+  "updated_at": "2027-01-02T05:54:17.978234+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324019,
+      "name": "Indicode Herren William Cargohose mit Gürtel Navy, M | Robuste Herrenhose aus Baumwollmix mit vielen Taschen, Freizeithose, Arbeitshose, Cargo Pants für Männer",
+      "category": "mode",
+      "price": 43.99,
+      "priceBefore": 59.99,
+      "discount": 27,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31stAJUNgtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d7f435b82282732b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:50:44+02:00"
+    },
     {
       "id": 174200,
       "name": "Logitech K120 Kabelgebundene Tastatur für Windows | USB Plug & Play, Volle Größe, Spritzwassergeschützt, Gekrümmte Leertaste, PC/Laptop, QWERTZ-Layout - Schwarz",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/1aed77c88679e4b7",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:03:14+02:00"
-    },
-    {
-      "id": 323560,
-      "name": "WityEye CarPlay und Android Auto Wireless GPS Navigationsgerät Auto | Bluetooth V5.3 Stabile Verbindung, Schnelles WLAN 6, USB C/A, für Apple iPhone iOS 10+, Sm",
-      "category": "elektronik",
-      "price": 27.49,
-      "priceBefore": 49.99,
-      "discount": 45,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31VtdF67JPL._SL500_.jpg",
-      "url": "https://s.pirat.deals/59facd8c0cfe8b0a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:03:04+02:00"
     }
   ]
 }
