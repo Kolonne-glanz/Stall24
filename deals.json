@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T16:10:35.880098+00:00",
+  "updated_at": "2027-01-02T16:12:17.886165+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324996,
+      "name": "Heizkissen für Rücken Schulter Nacken 60x100cm Wärmekissen mit Taillenriemen, Schnelle Erwärmung, 6 Heizstufen, Rückenwärmer Abschaltautomatik Timer, Flanell, m",
+      "category": "drogerie",
+      "price": 34.97,
+      "priceBefore": 49.99,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41e2WaisykL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6399323a25ad5a1b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:10:59+02:00"
+    },
+    {
+      "id": 59685,
+      "name": "adidas Unisex 3 Stripes Essentials Cushioned Crew 6 Pair Pack Socks, White/Black/Black, 40-42",
+      "category": "sonstiges",
+      "price": 15.95,
+      "priceBefore": 25.0,
+      "discount": 36,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319ZUJvmL5L._SL500_.jpg",
+      "url": "https://s.pirat.deals/a6ee18deabe601e0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T17:10:34+02:00"
+    },
     {
       "id": 272830,
       "name": "Columbia Herren Kapuzenjacke, Powder Lite II",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/26ab6f19faa252a6",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:55:54+02:00"
-    },
-    {
-      "id": 324744,
-      "name": "Geox JUNIOR J MIKIROSHI Girl Sneakers White/Navy 31_EU",
-      "category": "mode",
-      "price": 17.73,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31VO6WxCpiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c0012d43f27128e8",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:55:39+02:00"
-    },
-    {
-      "id": 218482,
-      "name": "Oral-B Pro Kids 3+ König der Löwen Elektrische Zahnbürste Kinder, Weiß/Rot | Inkl. 1 Aufsteckbürste, Kinderzahnbürste Elektrisch ab 3 Jahren, 2 Putzmodi für Zah",
-      "category": "drogerie",
-      "price": 14.67,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41dGt5REpEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/476a26cc79785c29",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:54:59+02:00"
     }
   ]
 }
