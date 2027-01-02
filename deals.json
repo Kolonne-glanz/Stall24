@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:40:53.198739+00:00",
+  "updated_at": "2027-01-02T10:42:33.383436+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 220798,
+      "name": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche",
+      "category": "haushalt",
+      "price": 399.98,
+      "priceBefore": 689.99,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/80c8965483fed152",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T11:41:19+02:00"
+    },
     {
       "id": 324429,
       "name": "PUMA Klasse, ausgestellte Leggings mit hohem Bund",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/62a621edeea32503",
       "source": "piratedeals.de",
       "updated": "2027-01-02T09:26:19+02:00"
-    },
-    {
-      "id": 308474,
-      "name": "WiFi Repeater-1200Mbit/s Dual-Band WLAN Verstärker mit LAN/WAN Port | Outdoor WLAN Repeater WiFi Verstärker mit 4 Externen Antennen WiFi Extender mit Repeater/R",
-      "category": "elektronik",
-      "price": 29.99,
-      "priceBefore": 100.0,
-      "discount": 70,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/315yUl86SLL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e19d37d84f7f90b3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T09:24:55+02:00"
     }
   ]
 }
