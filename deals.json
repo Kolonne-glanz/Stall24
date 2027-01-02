@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:48:19.199643+00:00",
+  "updated_at": "2027-01-02T11:50:32.583738+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 78123,
+      "name": "Magnetische Bausteine Baue Mine Magnet Welt Magnetische Fliesen Spielzeug | Kleinkindspielzeug Outdoor Spielzeug für Jungen und Mädchen ab 3 Jahren, Kreative Ki",
+      "category": "spielzeug",
+      "price": 11.98,
+      "priceBefore": 24.99,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51GjvqpegSL._SL500_.jpg",
+      "url": "https://s.pirat.deals/bc509ca67b777afc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:49:34+02:00"
+    },
     {
       "id": 137546,
       "name": "Sterntaler Jungen Baby sko Stiefel, Grau(Anthrazit Melange), 19/20 EU",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/43cca7fc5133ded9",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:45:59+02:00"
-    },
-    {
-      "id": 164852,
-      "name": "Tommy Hilfiger Damen Gürtel Essential Effortless 2,5 cm Ledergürtel, Beige (Sugarcane), 85 cm",
-      "category": "mode",
-      "price": 27.92,
-      "priceBefore": 49.9,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ZE+BS51bL._SL500_.jpg",
-      "url": "https://s.pirat.deals/11a6c2f55930e00b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:45:49+02:00"
     }
   ]
 }
