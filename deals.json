@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T12:46:37.239494+00:00",
+  "updated_at": "2027-01-02T12:48:18.096897+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 321207,
+      "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
+      "category": "drogerie",
+      "price": 15.99,
+      "priceBefore": 69.99,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31LGKZAYYLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0be2c95139b6a52d",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:47:54+02:00"
+    },
     {
       "id": 324654,
       "name": "Ski-Trainingsgerät 4-in-1 Becken Home Gym Zubehör | Ganzkörper Trainingsgerät für Skibewegungen Für Beine Po Rumpf Krafttraining Indoor Outdoor",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/b4e4c360cd2b6724",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:34:44+02:00"
-    },
-    {
-      "id": 284076,
-      "name": "YESWEL Fahrradhandschuhe Herren Winter, Thermo Winterhandschuhe Touchscreen | wasserabweisend, Winddicht, 3M Thermo-Futter, Silikon-Grip, Reflektor, vorgeformte",
-      "category": "sonstiges",
-      "price": 5.99,
-      "priceBefore": 14.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41CDCiiG38L._SL500_.jpg",
-      "url": "https://s.pirat.deals/8dd4aaacd249e1cc",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:34:34+02:00"
     }
   ]
 }
