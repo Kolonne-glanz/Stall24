@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:50:33.978152+00:00",
+  "updated_at": "2027-01-02T06:52:18.409263+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 114001,
+      "name": "Urban Classics Damen Bluse Ladies Cropped Oversized Blouse White XXL",
+      "category": "mode",
+      "price": 23.99,
+      "priceBefore": 24.99,
+      "discount": 4,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31DTV38UbyL._SL500_.jpg",
+      "url": "https://s.pirat.deals/73dad2f947758a76",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:51:09+02:00"
+    },
     {
       "id": 315521,
       "name": "Knorr Spaghetteria Nudel-Fertiggericht Pasta Carbonara 2 Portionen | leckeres Nudelgericht fertig in 6 Minuten",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/1a5a02428c83fc71",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:36:54+02:00"
-    },
-    {
-      "id": 285377,
-      "name": "VAUDE Valdipino Regenponcho Rad-Poncho, wasserdicht – Lemon – Gr. L | Wasserdichter Rad-Poncho für Damen und Herren – mit Kapuze – 290 g leicht und kompakt ver",
-      "category": "sonstiges",
-      "price": 34.95,
-      "priceBefore": 55.0,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31eLu-HQrzL._SL500_.jpg",
-      "url": "https://s.pirat.deals/678824ad004d692e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:35:29+02:00"
     }
   ]
 }
