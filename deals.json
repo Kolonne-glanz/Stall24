@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T04:40:34.312347+00:00",
+  "updated_at": "2027-01-02T04:42:19.072063+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323999,
+      "name": "FISCHER Fahrradglocke Mini, passend für alle gängigen Lenker, drehbares Unterteil ermöglicht perfekte Ergonomie, schwarz",
+      "category": "sonstiges",
+      "price": 4.2,
+      "priceBefore": 4.69,
+      "discount": 10,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41a-u61Yg+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/da6bf708637f8c2f",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T05:40:59+02:00"
+    },
     {
       "id": 323998,
       "name": "Calvin Klein Herren T-Shirt Kurzarm Standard Logo mit Rundhalsausschnitt, Blau (Breezy Blue), XL",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/c6e5b5e9272e240f",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:46:34+02:00"
-    },
-    {
-      "id": 300833,
-      "name": "VARTA Batterien AA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V | Mignon-Batterie LR6, Made in Germany, bis 10 Jahre lagerfähig, für Spielekonsole, Zahnbür",
-      "category": "elektronik",
-      "price": 9.44,
-      "priceBefore": 13.99,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51otcIbfYVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/900ea98ea1e31cb0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:45:49+02:00"
     }
   ]
 }
