@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T09:14:18.218605+00:00",
+  "updated_at": "2027-01-02T09:16:20.253019+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 157799,
+      "name": "Mepal - Müslibecher Ellipse - 300 ml - Nordic sage | Praktischer Joghurtbecher to go - Unterteilung für Joghurt & Müsli - Geeignet für Gefrierschrank, Mikrowell",
+      "category": "haushalt",
+      "price": 9.89,
+      "priceBefore": 14.99,
+      "discount": 34,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/21t+hh2ZAIL._SL500_.jpg",
+      "url": "https://s.pirat.deals/878d1e27b13bf140",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:15:54+02:00"
+    },
+    {
+      "id": 4689,
+      "name": "ZWILLING Simplify Kochtopf-Set 5-teilig, Integriertes Sieb, Induktion, Grau | Abgießfunktion, Stay-Cool-Griffe, Edelstahl",
+      "category": "haushalt",
+      "price": 167.27,
+      "priceBefore": 349.0,
+      "discount": 52,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41GVXzzYIhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6687a4224e4a2c40",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:15:49+02:00"
+    },
     {
       "id": 291601,
       "name": "Viking Unisex Kinder Ultra Warm Black Grey 31 EU | Ultra leicht, ultra warm: Winterstiefel mit Wollmischfutter bis –20 °C und griffiger PU-Sohle für sicheren Ha",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/173f27fb8c37d76e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:54:59+02:00"
-    },
-    {
-      "id": 323959,
-      "name": "JACK & JONES JJESTAR Basic Sweat Hood",
-      "category": "mode",
-      "price": 16.13,
-      "priceBefore": 39.99,
-      "discount": 60,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/316n543RnFL._SL500_.jpg",
-      "url": "https://s.pirat.deals/21e13eccef775508",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:54:14+02:00"
-    },
-    {
-      "id": 323958,
-      "name": "Emsa Senator Isolierflasche 515714 | Kapazität: 1,0 L | 100 Prozent dicht | Silikonmanschette | Safe Loc Verschluss | 12h heiß oder 24h kalt | Schwarz",
-      "category": "haushalt",
-      "price": 27.09,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RTaXp9OxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4c34972bd43d625c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:50:54+02:00"
     }
   ]
 }
