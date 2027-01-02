@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T09:28:19.933806+00:00",
+  "updated_at": "2027-01-02T09:30:47.720411+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 318745,
+      "name": "Play-Doh Blumenladen Spielset, 27 Gartenspielzeuge und Accessoires, für Kinder zum Kneten und Spielen, ab 3 Jahren",
+      "category": "spielzeug",
+      "price": 9.99,
+      "priceBefore": 14.99,
+      "discount": 33,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51+PHD9ruRL._SL500_.jpg",
+      "url": "https://s.pirat.deals/db19ce2596fc0270",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:30:09+02:00"
+    },
+    {
+      "id": 297457,
+      "name": "Pegasus Spiele Bomb Busters – Spiel des Jahres 2025",
+      "category": "spielzeug",
+      "price": 19.32,
+      "priceBefore": 34.99,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/515unXa9WhL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a76cc471840f1669",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:30:04+02:00"
+    },
+    {
+      "id": 315387,
+      "name": "Smartwatch Damen Herren, 1.83\" HD Fitnessuhr & Fitness Tracker mit Schrittzähler/Blutdruckmessung/Pulsuhren/Telefonfunktion, Schlaftracker, 120+ Sportmodi, IP68",
+      "category": "elektronik",
+      "price": 34.99,
+      "priceBefore": 149.99,
+      "discount": 77,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41cKOaGRUgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3b17631e3087a023",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:29:19+02:00"
+    },
+    {
+      "id": 324253,
+      "name": "Tommy Hilfiger Herren Blouson Jacke Branded mit Reißverschluss, Blau (Desert Sky), L",
+      "category": "mode",
+      "price": 62.21,
+      "priceBefore": 229.9,
+      "discount": 73,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31xa1vEqarL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a44d7e6e79150577",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:29:19+02:00"
+    },
     {
       "id": 299283,
       "name": "AEG AEG Dampfbügelstation ST8-2-8OG 8000 ST8-2-8OG Grün",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/48b6fe0d98a1bf6e",
       "source": "piratedeals.de",
       "updated": "2027-01-02T03:51:14+02:00"
-    },
-    {
-      "id": 215348,
-      "name": "Reolink 12MP Überwachungskamera Set Aussen, 8CH 2TB HDD NVR, 24/7 Aufnahme | 4X PoE IP Kamera Outdoor Innen, Spotlights, Personen-/Fahrzeugerkennung, 2-Wege-Aud",
-      "category": "werkzeug",
-      "price": 98.99,
-      "priceBefore": 119.99,
-      "discount": 18,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41YNAepBobL._SL500_.jpg",
-      "url": "https://s.pirat.deals/86f1ea2d22d8263c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T03:41:29+02:00"
-    },
-    {
-      "id": 323981,
-      "name": "Sloggi Zero Feel 2.0 Bralette Smoky Blue",
-      "category": "mode",
-      "price": 19.98,
-      "priceBefore": 39.95,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41n0O3XHBYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d5e1d211daa09e98",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T03:31:19+02:00"
-    },
-    {
-      "id": 323980,
-      "name": "LG OLED55C67LA 55 Zoll 4K OLED evo AI TV, α11 Gen3 Prozessor, webOS 26, 120 Hz (VRR bis 165 Hz), Modelljahr 2026, Energieklasse F",
-      "category": "elektronik",
-      "price": 0.0,
-      "priceBefore": 0.0,
-      "discount": 16,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/419wUWB5PML._SL500_.jpg",
-      "url": "https://s.pirat.deals/49b14c6d14b606ad",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T03:11:19+02:00"
-    },
-    {
-      "id": 323979,
-      "name": "Leitz Click & Store Aufbewahrungsbox mit Deckel Klein, Box für Unterlagen bis A5 im Büro u. Haushalt, Transportbox aus 84% recycelter Premium-Hartpappe, Etikett",
-      "category": "haushalt",
-      "price": 19.03,
-      "priceBefore": 20.3,
-      "discount": 6,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31i65wiKThL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48cba28726b64314",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T03:01:09+02:00"
     }
   ]
 }
