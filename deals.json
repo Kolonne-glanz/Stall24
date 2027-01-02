@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T15:56:18.610884+00:00",
+  "updated_at": "2027-01-02T15:58:18.416813+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324979,
+      "name": "NEXT Mädchen Dalmatiner Schlafanzüge mit weitem Bein, 2er-Pack Grey/Ecru 140",
+      "category": "mode",
+      "price": 27.0,
+      "priceBefore": 45.0,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41YaumuVYYL._SL500_.jpg",
+      "url": "https://s.pirat.deals/4e215130faba4cc2",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:57:09+02:00"
+    },
+    {
+      "id": 324978,
+      "name": "Tapo TP-Link smarthome E27 Glühbirne, glühbirnen, Mehrfarbrige smart lampe, zubehör, kompatibel mit Alexa, Google Assistant, App, energiesparend, Kein Hub notwe",
+      "category": "elektronik",
+      "price": 13.99,
+      "priceBefore": 19.9,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/314ktbMsSqL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0b20924fab6c59e8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:56:34+02:00"
+    },
+    {
+      "id": 324977,
+      "name": "essence 8h MATTE comfort lipliner, Nr. 11, Braun, langanhaltend, sofortiges Ergebnis, matt, vegan, ohne Konservierungsstoffe, ohne Parabene, ohne Mikroplastikpa",
+      "category": "drogerie",
+      "price": 3.5,
+      "priceBefore": 19.98,
+      "discount": 82,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/211QoYj-UGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/1dbfff7560643b51",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:56:25+02:00"
+    },
+    {
+      "id": 225587,
+      "name": "GreenPan Elite 6-in-1 Kontaktgrill, Keramik-Antihaft, Schwarz | Kontaktgrill, Paninipresse und Tischgrill, 180° aufklappbar, Temperaturregelung, abnehmbare Gril",
+      "category": "haushalt",
+      "price": 145.56,
+      "priceBefore": 249.9,
+      "discount": 42,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41LI5IL9qKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/549b8a1dd8104da8",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:56:24+02:00"
+    },
     {
       "id": 324975,
       "name": "VK82 Kabelgebundenes Gaming Headset mit Mikrofon für Xbox PS5 PS4 PC Switch | 50mm Treiber, klarer Stereo-Sound, ENC Mikrofon, schwenkbares Mikrofon, 3,5mm Ansc",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/607cef7b2997c4db",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:42:04+02:00"
-    },
-    {
-      "id": 324724,
-      "name": "OSRAM LED PAR16 50 100° Energy efficiency class A Warmweiß | , LED Lampen, 50.00 Millimeters Dia, 3er Pack",
-      "category": "haushalt",
-      "price": 9.98,
-      "priceBefore": 19.98,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31G2ptHaKVL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ab1511eda47cb3c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:41:34+02:00"
-    },
-    {
-      "id": 324721,
-      "name": "BODUM BARISTA Elektrischer Milchaufschäumer 300 ml – Edelstahl mit Antihaft Innenbeschichtung – Für Cappuccino, Latte, Flat White & Heiße Schokolade – Zwei Aufs",
-      "category": "haushalt",
-      "price": 39.95,
-      "priceBefore": 59.9,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21tOvTFzwiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/0a6fb25f104153cf",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:36:54+02:00"
-    },
-    {
-      "id": 241919,
-      "name": "HAPBEAR Yogamatte XXL Kork- Extra Groß Yoga Matte Rutschfestes 183 x 92 cm- 6 Mm Dicke Dämpfungsauflage, 100% Natürliche & Dauerhaft korkmatte Für Yoga & Pilate",
-      "category": "sonstiges",
-      "price": 36.85,
-      "priceBefore": 59.99,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Ak5E8sXIL._SL500_.jpg",
-      "url": "https://s.pirat.deals/199eea9847d546e0",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:34:44+02:00"
-    },
-    {
-      "id": 324717,
-      "name": "Geox Mädchen Jr Plie' D Ballet Flat, Silber, 36 EU",
-      "category": "mode",
-      "price": 43.99,
-      "priceBefore": 64.95,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/3101fdsZlSL._SL500_.jpg",
-      "url": "https://s.pirat.deals/babe261f751da062",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:32:24+02:00"
     }
   ]
 }
