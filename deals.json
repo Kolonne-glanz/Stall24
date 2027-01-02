@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:44:19.441824+00:00",
+  "updated_at": "2027-01-02T06:46:18.235748+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 323178,
+      "name": "Mein erstes Jahr Babyalbum - Lebenskompass® - Erinnerungsbuch Baby - PURE | Babybuch zum Eintragen - Geschenk zur Geburt",
+      "category": "baby",
+      "price": 11.39,
+      "priceBefore": 19.99,
+      "discount": 43,
+      "coupon": "True",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/417zDI8M6dL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5eaec5c47533a678",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:44:24+02:00"
+    },
     {
       "id": 21004,
       "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/eba1e417bfb58afa",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:33:59+02:00"
-    },
-    {
-      "id": 5661,
-      "name": "ARTDECO Perfect Volume Mascara Waterproof | Wasserfeste Wimperntusche für Volumen, 1 x 10 ml",
-      "category": "drogerie",
-      "price": 6.08,
-      "priceBefore": 9.95,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Q6Cp-u03L._SL500_.jpg",
-      "url": "https://s.pirat.deals/acbf690defde4544",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:32:24+02:00"
     }
   ]
 }
