@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:30:49.925301+00:00",
+  "updated_at": "2027-01-02T03:34:38.402145+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 315391,
+      "name": "JACK & JONES Kunstlederjacke Herren,Schwarz-2,S",
+      "category": "mode",
+      "price": 33.01,
+      "priceBefore": 69.98,
+      "discount": 53,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AJkxzAmAL._SL500_.jpg",
+      "url": "https://s.pirat.deals/3e75913caa6868d3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T04:31:14+02:00"
+    },
     {
       "id": 69281,
       "name": "STABILO - Metallic-Filzstift mit robuster XL-Spitze - Trio DECO | 8er Pack",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/e253d1e6f4b8b335",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:39:19+02:00"
-    },
-    {
-      "id": 130134,
-      "name": "Leitz Büro Locher aus Metall, Für 30 Blatt, Anschlagschiene mit Formatangaben, Die Nummer 1 am Markt, Ergonomisches Design, schwarz, 50080095",
-      "category": "haushalt",
-      "price": 6.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41xL4bautBL._SL500_.jpg",
-      "url": "https://s.pirat.deals/4b14d758bf6aae15",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:39:14+02:00"
     }
   ]
 }
