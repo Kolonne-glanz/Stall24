@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T12:06:21.946252+00:00",
+  "updated_at": "2027-01-02T12:08:19.629754+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324563,
+      "name": "Schraubenausdreher Set 5 tlg HSS Linksausdreher für defekte Schrauben | Rundgedrehte, abgerissene und festsitzende Schrauben lösen – 5 Ausdreher für M3 bis M18 ",
+      "category": "elektronik",
+      "price": 7.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51KSHSwRVOL._SL500_.jpg",
+      "url": "https://s.pirat.deals/b19870bded6f6ea3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:07:34+02:00"
+    },
+    {
+      "id": 324562,
+      "name": "Aigostar Ölradiator 2500 Watt Energiesparend Heizkörper mit Thermostat | 13 Rippen für 30m², Heizung Elektrisch 3 Heizstufen, Kipp & Überhitzungsschutz, Mobiler",
+      "category": "haushalt",
+      "price": 79.99,
+      "priceBefore": 129.99,
+      "discount": 38,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41dbjaW8BgL._SL500_.jpg",
+      "url": "https://s.pirat.deals/11f84c357360dd51",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T13:06:14+02:00"
+    },
     {
       "id": 32437,
       "name": "BiOHY Bodenreiniger für Wischroboter, Reinigungsmittel für Saugroboter 1 l | Passend für Roborock, Dreame, Ecovacs, Mova & Tineco: Wischroboter-Reinigungsmittel",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/5d1d18c7ca93e4a7",
       "source": "piratedeals.de",
       "updated": "2027-01-02T11:09:04+02:00"
-    },
-    {
-      "id": 211223,
-      "name": "Canon PIXMA TR4755i WLAN-Tintenstrahl-Multifunktionsdrucker mit Scanner | Scannen, Kopieren, Faxen; WLAN-Druck mit AirPrint und Wi-Fi Direct; automatischer Dupl",
-      "category": "haushalt",
-      "price": 69.0,
-      "priceBefore": 109.0,
-      "discount": 37,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31CrMc+7GhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/c51d09df75ae18de",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:07:39+02:00"
-    },
-    {
-      "id": 7551,
-      "name": "JACBASIC Trunks 7 Pack NOOS JNR",
-      "category": "mode",
-      "price": 23.56,
-      "priceBefore": 44.99,
-      "discount": 48,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/319eU2JUt6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f2030c29e6c37676",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T11:06:54+02:00"
     }
   ]
 }
