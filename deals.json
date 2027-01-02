@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:01:00.682414+00:00",
+  "updated_at": "2027-01-02T05:04:17.926651+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324004,
+      "name": "Lyinda Munddusche, 320 ml Wassertank, kabellos, 4 Modi, USB-C, IPX7 | Großer 320-ml-Wassertank, USB-C-Schnellladung und 5 Multifunktionsdüsen für flexible Mundp",
+      "category": "drogerie",
+      "price": 29.99,
+      "priceBefore": 99.99,
+      "discount": 70,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41uFMn6HVLL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8d663dae18dd9262",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T06:03:59+02:00"
+    },
     {
       "id": 324003,
       "name": "Reeses Puffs - 326g",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/410f4b8be7ad4c50",
       "source": "piratedeals.de",
       "updated": "2027-01-01T20:49:39+02:00"
-    },
-    {
-      "id": 23856,
-      "name": "Pelikan Malschwämme, 2 Stück, weich und saugfähig | Für Farbverläufe, Wisch- und Tupftechniken sowie zum flächigen Malen und Gestalten von Hintergründen",
-      "category": "haushalt",
-      "price": 1.99,
-      "priceBefore": 4.29,
-      "discount": 54,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31egwf3Z0DL._SL500_.jpg",
-      "url": "https://s.pirat.deals/e33091c07dd2cb90",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T20:47:29+02:00"
     }
   ]
 }
