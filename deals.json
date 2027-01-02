@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T14:42:18.491776+00:00",
+  "updated_at": "2027-01-02T14:44:19.318526+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324857,
+      "name": "BAKER BY TED BAKER Mädchen Wasserabweisender kurzer Mantel mit Bahnendesign | Schwarz, 116, Maschinenwäsche: 30 °C, normales Waschprogramm, Nicht bleichen, Nich",
+      "category": "mode",
+      "price": 49.0,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31-KYUli5AL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f7fc53348f2a656b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:43:59+02:00"
+    },
+    {
+      "id": 324856,
+      "name": "JACK & JONES Jjbenjamin Light Jacket Hood",
+      "category": "mode",
+      "price": 18.22,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31sfgYgVgJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c16a27926c772b35",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:43:49+02:00"
+    },
+    {
+      "id": 113468,
+      "name": "Mattel Disney Frozen ELSA Modepuppe im Frozen 1 Look | Bewegliche Puppe mit blauem Kleid, Umhang, Rock, Schuhen und geflochtenem Haar, inspiriert von Disney Fro",
+      "category": "spielzeug",
+      "price": 9.49,
+      "priceBefore": 14.99,
+      "discount": 37,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Je644gPGL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f227e5f43727d943",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:43:34+02:00"
+    },
+    {
+      "id": 324688,
+      "name": "Anybear Kaltpressen Entsafter, 200W Slow Juicer Maschine, Tritan & BPA-frei | Großer 4,3-Zoll-Einfüllschacht für ganzes Obst & Gemüse, robuste Pressschnecke, le",
+      "category": "haushalt",
+      "price": 129.99,
+      "priceBefore": 339.99,
+      "discount": 62,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51Tp1XyJMiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/086b3ed88553bfa7",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:42:49+02:00"
+    },
     {
       "id": 293711,
       "name": "ARTDECO Art Couture Nail Lacquer | Lila- und Blautöne, Langanhaltender schnelltrocknender Nagellack",
@@ -2272,20 +2328,6 @@
       "updated": "2027-01-02T14:08:39+02:00"
     },
     {
-      "id": 324688,
-      "name": "Anybear Kaltpressen Entsafter, 200W Slow Juicer Maschine, Tritan & BPA-frei | Großer 4,3-Zoll-Einfüllschacht für ganzes Obst & Gemüse, robuste Pressschnecke, le",
-      "category": "haushalt",
-      "price": 129.99,
-      "priceBefore": 339.99,
-      "discount": 62,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51Tp1XyJMiL._SL500_.jpg",
-      "url": "https://s.pirat.deals/086b3ed88553bfa7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:08:19+02:00"
-    },
-    {
       "id": 324687,
       "name": "Kompressionsleggins Damen,Coreex Celluflex 3D-Kompressionsleggins,Gym Sport Leggings Damen 3D Kompressionsleggings,Anti Cellulite Lipödem Kompressions Leggins,S",
       "category": "mode",
@@ -3460,48 +3502,6 @@
       "url": "https://s.pirat.deals/68cddaa3c360cf42",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:18:14+02:00"
-    },
-    {
-      "id": 324599,
-      "name": "APART Fashion Damen Abendkleid, Besticktes Spitzen & Chiffon Kleid, tiefer V-Ausschnitt, ärmelloses Maxikleid, verstellbare Träger, plissierter Langer Rock, for",
-      "category": "mode",
-      "price": 37.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31+2zRPthYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/2ba4b184ca42199a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:17:49+02:00"
-    },
-    {
-      "id": 320718,
-      "name": "adidas Damen Essentials Rain Parka Coat, black, L",
-      "category": "sonstiges",
-      "price": 36.06,
-      "priceBefore": 100.0,
-      "discount": 64,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31Ltrz8xKnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/917e00a1d1667b5b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:17:34+02:00"
-    },
-    {
-      "id": 253544,
-      "name": "Basteln Mädchen 5 6 7 8 9 Jahre, Diamond Painting Kinder Baseballkappe Set | Geburtstag Geschenk Mädchen 5-10 Jahr, 3D Schmetterling Bastelset Kinder ab 6+ Jahr",
-      "category": "spielzeug",
-      "price": 7.99,
-      "priceBefore": 13.99,
-      "discount": 43,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51kdayBH8wL._SL500_.jpg",
-      "url": "https://s.pirat.deals/67034de628cc5ad9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:17:29+02:00"
     }
   ]
 }
