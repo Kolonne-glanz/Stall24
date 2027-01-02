@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T14:20:35.064146+00:00",
+  "updated_at": "2027-01-02T14:24:19.680868+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 292971,
+      "name": "ARUQO Lichtwecker mit Sonnenaufgang-Simulation, Tageslichtwecker mit 7 Wecktönen, White Noise, 30 sanfte Klänge für Schlafzimmer Dimmbarer Wecker mit Licht Gesc",
+      "category": "haushalt",
+      "price": 29.99,
+      "priceBefore": 49.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41R85ToBkiL._SL500_.jpg",
+      "url": "https://s.pirat.deals/448719f0a034b990",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:23:19+02:00"
+    },
+    {
+      "id": 324819,
+      "name": "Wmcaps Mütze mit LED Licht, USB-C, Akku, warmes Futter, Sycee Blau | Dehnbar-weich, Freihändige Stirnlampe, Wintermütze für Herren, Ideal für Joggen, Hundespazi",
+      "category": "mode",
+      "price": 9.98,
+      "priceBefore": 19.99,
+      "discount": 50,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41syZ-KhmKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2376512be6adbe6c",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:22:44+02:00"
+    },
+    {
+      "id": 139256,
+      "name": "BONTEC Monitor Halterung für 13-32 Zoll Monitore 3-9 kg, VESA 75/100mm, Gasdruckfeder Arm, Ergonomischer Bildschirmhalterung, Schwenkbar, Neigbar, Dreht",
+      "category": "elektronik",
+      "price": 23.7,
+      "priceBefore": 29.99,
+      "discount": 21,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31v1dsS9gCL._SL500_.jpg",
+      "url": "https://s.pirat.deals/0e2b876d0dbc2570",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:20:59+02:00"
+    },
+    {
+      "id": 314341,
+      "name": "PLAYMOBIL City Action Polizeitaucher mit Schatz | 2 Figuren + Unterwasser-Scooter & Meerestiere | Fördert Kreativität | Kinder Spielzeug ab 4 Jahren | 72078",
+      "category": "spielzeug",
+      "price": 10.7,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51jA78rB+hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6920707bec20d1e6",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T15:20:19+02:00"
+    },
     {
       "id": 321207,
       "name": "Breo Lucky 7 Massagegerätpistole mit Wärme, Tiefengewebe-Muskelstimulator, Körperentspannung, geräuscharm für die Erholung",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/6fd4114c26b0e59c",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:09:04+02:00"
-    },
-    {
-      "id": 75792,
-      "name": "Belkin BoostCharge 2-Port-Kfz-Ladegerät, 42 W, Schnellladen mit USB-C, 30 W PPS, USB-A-Anschluss, 12 W, für Apple iPhone 16, 16 Pro, 16 Pro Max, iPhone-Serien 1",
-      "category": "elektronik",
-      "price": 17.72,
-      "priceBefore": 29.99,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/21UwIVToOWL._SL500_.jpg",
-      "url": "https://s.pirat.deals/d9688bd7b495bc0b",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:08:29+02:00"
-    },
-    {
-      "id": 313997,
-      "name": "Magnete Kühlschrank Set, Weihnachtsmagnete, Magnete Weihnachten, Magnetisch | Kühlschrank Magnete Set mit Weihnachtsbaum, Rentier, Weihnachtsmann, Kugeln und Ge",
-      "category": "haushalt",
-      "price": 9.39,
-      "priceBefore": 14.59,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51sN+D1QWnL._SL500_.jpg",
-      "url": "https://s.pirat.deals/31de4407eab23947",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:08:24+02:00"
-    },
-    {
-      "id": 250437,
-      "name": "TCL 55T8D QD-Mini LED 55 Zoll Fernseher, 4K Smart TV, Google TV, 144 Hz | FreeSync Premium, Game Master, Dolby Vision, HDR10+, Dolby Atmos, Apple AirPlay 2, Goo",
-      "category": "elektronik",
-      "price": 449.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41mPvkaTBML._SL500_.jpg",
-      "url": "https://s.pirat.deals/dc68cd1c2f2cc174",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:08:19+02:00"
-    },
-    {
-      "id": 324563,
-      "name": "Schraubenausdreher Set 5 tlg HSS Linksausdreher für defekte Schrauben | Rundgedrehte, abgerissene und festsitzende Schrauben lösen – 5 Ausdreher für M3 bis M18 ",
-      "category": "elektronik",
-      "price": 7.99,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/51KSHSwRVOL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b19870bded6f6ea3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:07:34+02:00"
     }
   ]
 }
