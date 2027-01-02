@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T11:52:20.506994+00:00",
+  "updated_at": "2027-01-02T11:56:18.811671+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324539,
+      "name": "Max Factor Lipfinity 330 Essentail Burgundy, 1er Pack (2 x 2 ml)",
+      "category": "drogerie",
+      "price": 5.95,
+      "priceBefore": 7.76,
+      "discount": 23,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31BtFBbKIJL._SL500_.jpg",
+      "url": "https://s.pirat.deals/cfe755221965ffa0",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:53:19+02:00"
+    },
+    {
+      "id": 324538,
+      "name": "fischer Spreizdübel SX Plus 12 x 60, Schachtel mit 25 Nylondübeln, Dübel für Optimalen Halt bei Befestigungen in Beton, Vollziegel, Porenbeton, Hochlochziegel u",
+      "category": "werkzeug",
+      "price": 5.49,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51rxdmDvH0L._SL500_.jpg",
+      "url": "https://s.pirat.deals/59d5fc6f007123e3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T12:52:34+02:00"
+    },
     {
       "id": 236044,
       "name": "PANDORA Bicolor Unendlichkeits-Herz-Charm, Sterlingsilber | Durchbrochenes Herz, Rosévergoldetes inneres Herz, Zwei Unendlichkeitssymbole, Gravur \"Family Is Lov",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/dc1bf3c929929c23",
       "source": "piratedeals.de",
       "updated": "2027-01-02T10:50:24+02:00"
-    },
-    {
-      "id": 324286,
-      "name": "adidas Herren Dayready Track_Suit, Team Navy Blue 2/White, L Short",
-      "category": "sonstiges",
-      "price": 45.49,
-      "priceBefore": 75.0,
-      "discount": 39,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31k7iwA-r3L._SL500_.jpg",
-      "url": "https://s.pirat.deals/f09e2b54ac49114a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:50:24+02:00"
-    },
-    {
-      "id": 302863,
-      "name": "KIKO Milano Smart Fusion Lipstick - Farbton 460 Orange Red | Reichhaltig und Pflegend | Glänzendes Finish | Arganöl | Mittlere bis Hohe Deckkraft",
-      "category": "drogerie",
-      "price": 2.5,
-      "priceBefore": 4.99,
-      "discount": 50,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31mFlNhQznL._SL500_.jpg",
-      "url": "https://s.pirat.deals/7369ca7ac81dce96",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T10:49:34+02:00"
     }
   ]
 }
