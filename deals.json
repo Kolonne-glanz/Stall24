@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:52:18.409263+00:00",
+  "updated_at": "2027-01-02T06:54:31.506907+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 282545,
+      "name": "Kindermesser 11-teiliges Montessori Kindersicheres Messer Schneideset | Für echtes Kochen, Für kleine Küchenhelfer, Für Lernen & Spielen",
+      "category": "haushalt",
+      "price": 8.99,
+      "priceBefore": 21.99,
+      "discount": 59,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41gymVtJ6hL._SL500_.jpg",
+      "url": "https://s.pirat.deals/2cff08a97d16c069",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:52:34+02:00"
+    },
     {
       "id": 114001,
       "name": "Urban Classics Damen Bluse Ladies Cropped Oversized Blouse White XXL",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/b2ef9bbff0cb378a",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:39:04+02:00"
-    },
-    {
-      "id": 323800,
-      "name": "Tommy Hilfiger Damen Gummistiefel Stamp Warm Ankle Chelsea Boots, Schwarz (Black), 38",
-      "category": "mode",
-      "price": 66.99,
-      "priceBefore": 119.9,
-      "discount": 44,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Z6ctgkBAL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a5a02428c83fc71",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:36:54+02:00"
     }
   ]
 }
