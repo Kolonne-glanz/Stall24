@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:08:17.688803+00:00",
+  "updated_at": "2027-01-02T07:10:32.635916+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324066,
+      "name": "MAGCOMSEN Thermo Hoodie Herren Kapuzenpullover Winter Pullover | Thermo Hoodie Herren Winter,Gefütterter Kapuzenpullover,Baumwolle Pullover,Warm Hoodie,Schwarz ",
+      "category": "mode",
+      "price": 14.98,
+      "priceBefore": 50.98,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31Lo3k3w1mL._SL500_.jpg",
+      "url": "https://s.pirat.deals/562ecfdc70666144",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T08:08:24+02:00"
+    },
     {
       "id": 323777,
       "name": "Pandora Familie Fur Immer Verschlungene Creolen, Sterlingsilber | Drei ineinander verschlungene Kreise, Cubic-Zirkonia-Pavé, Creolen aus Sterlingsilber, Familie",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/31c11d54f1bf17ab",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:51:04+02:00"
-    },
-    {
-      "id": 162254,
-      "name": "Tommy Hilfiger Jungen T-Shirt Kurzarm Essential aus Baumwolle, Weiß (White), 14 Jahre",
-      "category": "mode",
-      "price": 14.99,
-      "priceBefore": 24.9,
-      "discount": 40,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31RsVCjeUxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/593443363027d239",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:50:29+02:00"
     }
   ]
 }
