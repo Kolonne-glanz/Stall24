@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T15:14:17.920399+00:00",
+  "updated_at": "2027-01-02T15:16:20.099481+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324906,
+      "name": "Jumbo Hitster Summer Party Brettspiel für Erwachsene, empfohlen ab 16 Jahren, Party-Brettspiel - Spanish Version",
+      "category": "spielzeug",
+      "price": 10.1,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51nIqEwRgPL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f0fd03d962e724fa",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:15:59+02:00"
+    },
+    {
+      "id": 324905,
+      "name": "Cecotec Mikrowelle mit Grill Proclean 3010 Flatbed, Mikrowelle 20L, 700 W | 6 Stufen, Flacher Hohlraum für Große Speisen, Kompaktes und Modernes Design, mit 3DW",
+      "category": "haushalt",
+      "price": 59.9,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31cBUwMhrNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/6f1f299bc9ff1ba4",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:15:49+02:00"
+    },
+    {
+      "id": 186452,
+      "name": "Lay's Partybox Snacks - 5x Gesalzen, 4x Sour Cream & Onion Geschmack (9 x 150 g)",
+      "category": "lebensmittel",
+      "price": 8.56,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41nw0z2R-aL._SL500_.jpg",
+      "url": "https://s.pirat.deals/45b7dc4e6a20f3cc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:15:14+02:00"
+    },
+    {
+      "id": 308240,
+      "name": "Dghrti Tablet 11 Zoll Android mit 2K-Auflösung, Android Tablet, 256 GB ROM, 8600-mAh-Akku, WLAN 5G, Ultradünnes Metallgehäuse mit Schutzhülle – Schwarz",
+      "category": "elektronik",
+      "price": 99.99,
+      "priceBefore": 299.99,
+      "discount": 67,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qIHhrLegL._SL500_.jpg",
+      "url": "https://s.pirat.deals/8f4380d7ad9384fc",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:15:04+02:00"
+    },
     {
       "id": 316998,
       "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte, Pancake Platte und Heißer Stein für 12 Personen",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/402af8280933a412",
       "source": "piratedeals.de",
       "updated": "2027-01-02T13:41:59+02:00"
-    },
-    {
-      "id": 324642,
-      "name": "Tommy Hilfiger Boy's Brand Love Ls Kb0kb10642 L/S T-Shirt (1er Pack), Blau (Dunkelblau), 16 Jahre",
-      "category": "mode",
-      "price": 19.3,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/415S94gfVUL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6ab08dd3ec90ae25",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:41:49+02:00"
-    },
-    {
-      "id": 324641,
-      "name": "iRobot Roomba Plus 576 Saugroboter, AutoWash Basis, Heißwasser-Wischmopp | iRobot 25KPa, automatische Entleerung 90 Tage, Multifunktionsstation, Waschen & Heißt",
-      "category": "haushalt",
-      "price": 392.23,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31BYQpZgfxL._SL500_.jpg",
-      "url": "https://s.pirat.deals/b731db8e49339717",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:41:09+02:00"
-    },
-    {
-      "id": 93217,
-      "name": "Lenovo Legion Pro 27UD-10 | 27\" UHD OLED Gaming Monitor | 3840x2160 | 16:9 | 240Hz | 0.03ms Reaktionszeit | USB-C | DispleyPort | HDMI | USB-A | 3-seitig-Panel ",
-      "category": "elektronik",
-      "price": 470.58,
-      "priceBefore": 799.0,
-      "discount": 41,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Ygpk8CLcL._SL500_.jpg",
-      "url": "https://s.pirat.deals/431abc37e2ea8d9c",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:39:04+02:00"
-    },
-    {
-      "id": 280924,
-      "name": "Toviluna bürostuhl ergonomisch mit 6D Armlehnen Lordosenstütze",
-      "category": "haushalt",
-      "price": 169.99,
-      "priceBefore": 259.0,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31FJdIQhvhL._SL500_.jpg",
-      "url": "https://s.pirat.deals/6b875b8a279d1a41",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T13:37:44+02:00"
     }
   ]
 }
