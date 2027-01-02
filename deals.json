@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:34:18.208978+00:00",
+  "updated_at": "2027-01-02T06:36:18.565964+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324039,
+      "name": "Home Hero 8-Tlg Steakmesser-Set Schwarz aus Edelstahl Gezahnt | Scharfe gezackte Steakmesser aus rostfreiem Edelstahl mit Antihaftbeschichtung & ergonomischem P",
+      "category": "haushalt",
+      "price": 11.99,
+      "priceBefore": 19.99,
+      "discount": 40,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41Ij4OLzm8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/754832933530ea1b",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:34:34+02:00"
+    },
     {
       "id": 314304,
       "name": "Crocs Crocband Zehentrenner, Weiß, Unisex, EU 37-38 | Leichter Croslite-Zehentrenner; weicher Zehensteg; gepolstertes Fußbett; wasserfreundlich; ganztägiger Cro",
@@ -3486,20 +3500,6 @@
       "subscribeAndSave": false,
       "image": "https://m.media-amazon.com/images/I/21QD9QGPSKL._SL500_.jpg",
       "url": "https://s.pirat.deals/dddc1c2a80b03d47",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:25:39+02:00"
-    },
-    {
-      "id": 313571,
-      "name": "Amazon Basics Runder Geriffelter Keramik-Pflanztopf mit Entwässerungsloch für Innen- und Außenbereich, für Kräuter, Sukkulenten, Blumen, Zimmerpflanzen, 20.3 cm",
-      "category": "haushalt",
-      "price": 14.45,
-      "priceBefore": 28.36,
-      "discount": 49,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/312iRZM3yuL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1890282c87fdcdc6",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:25:39+02:00"
     }
