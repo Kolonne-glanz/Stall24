@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:42:20.762540+00:00",
+  "updated_at": "2027-01-02T06:44:19.441824+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 21004,
+      "name": "Ninja Dual Zone digitale Heißluftfritteuse, 7,6 L, 6-in-1, Metallic Grau | 2 Schubladen, ohne Öl, Heißluft-Frittieren, Max Crisp, Rösten, Backen, Aufwärmen, spü",
+      "category": "haushalt",
+      "price": 127.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41AINGe9PKL._SL500_.jpg",
+      "url": "https://s.pirat.deals/29e124b6d5b1cb37",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T07:44:19+02:00"
+    },
     {
       "id": 324046,
       "name": "SmartAI V5 Akku Staubsauger Selbststehend, 55 kPa, 600 W, 80 Min | Kabelloser Staubsauger Mit Auto-Modus, HEPA-Filter Und Anti-Tangle-System Für Teppiche, Hartb",
@@ -3488,20 +3502,6 @@
       "url": "https://s.pirat.deals/acbf690defde4544",
       "source": "piratedeals.de",
       "updated": "2027-01-01T21:32:24+02:00"
-    },
-    {
-      "id": 323794,
-      "name": "MIER 45 L Duffel-Rucksack, Sporttasche mit Schuhfach, Dunkelgrün | 45 L mit abnehmbaren Gurten, verstärktem Boden und vielseitiger Tragelösung für Alltag und Sp",
-      "category": "sonstiges",
-      "price": 24.7,
-      "priceBefore": 56.99,
-      "discount": 57,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31QEhS6krEL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9c961f087bf59b89",
-      "source": "piratedeals.de",
-      "updated": "2027-01-01T21:31:54+02:00"
     }
   ]
 }
