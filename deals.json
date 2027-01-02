@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T17:00:55.218782+00:00",
+  "updated_at": "2027-01-02T17:02:18.727484+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 217222,
+      "name": "bugatti man Herren Mokassins, Männer Schnürer, Wechselfußbett,straßenschuhe,Freizeitschuhe,Derby schnürung,sportlich,Yellow (5000),44 EU/EU UK",
+      "category": "mode",
+      "price": 40.68,
+      "priceBefore": 89.95,
+      "discount": 55,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41TSIW862HL._SL500_.jpg",
+      "url": "https://s.pirat.deals/a89815b5127be586",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:01:39+02:00"
+    },
+    {
+      "id": 90140,
+      "name": "Skechers Herren UNO Stand ON AIR Sneaker, Lime Durabuck/Trim, 39.5 EU",
+      "category": "mode",
+      "price": 63.95,
+      "priceBefore": 79.95,
+      "discount": 20,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31HN1TeNBNL._SL500_.jpg",
+      "url": "https://s.pirat.deals/d12934004dbf2c4e",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T18:01:14+02:00"
+    },
     {
       "id": 325071,
       "name": "AiQInu Aroma Diffuser 160ml, Kleiner Ultraschall Aromatherapie Raumduft Diffusor für ätherische Öle mit 7-farbigem LED-Licht, BPA-Free, Automatischer Abschaltfu",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/407a8979678fe370",
       "source": "piratedeals.de",
       "updated": "2027-01-02T15:26:24+02:00"
-    },
-    {
-      "id": 273646,
-      "name": "Schiesser Herren Schlafanzug kurz Rundhals - Nightwear Set",
-      "category": "mode",
-      "price": 33.81,
-      "priceBefore": 49.95,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31gaa0NTv6L._SL500_.jpg",
-      "url": "https://s.pirat.deals/70e295d8e4085041",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:26:24+02:00"
-    },
-    {
-      "id": 323901,
-      "name": "KitchenAid Bakeware Muffinform 12 Mulden, Keramik-Antihaft | 0,8 mm aluminierter Stahl, Keramik-Antihaft, Ofen 230 °C, spülmaschinengeeignet",
-      "category": "haushalt",
-      "price": 20.5,
-      "priceBefore": 32.9,
-      "discount": 38,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31o4SIM2ZJL._SL500_.jpg",
-      "url": "https://s.pirat.deals/9d79bc15bcbe929a",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T15:24:49+02:00"
     }
   ]
 }
