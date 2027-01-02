@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:22:18.995075+00:00",
+  "updated_at": "2027-01-02T02:24:20.462660+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
-  "count": 188,
+  "count": 196,
   "deals": [
     {
       "id": 138618,
@@ -2634,6 +2634,118 @@
       "url": "https://www.amazon.de/s?k=The+North+Face+Damen+Altamesa+300+Traillaufschuhe%2C+White+Ash%2FCalacatta%2C+37",
       "source": "piratedeals.de",
       "updated": "2026-09-14T11:35:11+02:00"
+    },
+    {
+      "id": 42609,
+      "name": "THE NORTH FACE Damen Diablo Down Weste, Tnf Black Heather/Tnf Blk, XS",
+      "category": "sonstiges",
+      "price": 61.29,
+      "priceBefore": 260.0,
+      "discount": 76,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31YWpg89QIL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=THE+NORTH+FACE+Damen+Diablo+Down+Weste%2C+Tnf+Black+Heather%2FTnf+Blk%2C+XS",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:34:46+02:00"
+    },
+    {
+      "id": 134654,
+      "name": "FALARY Bauchweg Unterhose Damen Unterhosen Unterwäsche Baumwolle 5er Pack Slip Hohe Taille Unterhose Taillenslip Sportunterhosen für Damen S Schwarz Hautfarben ",
+      "category": "mode",
+      "price": 13.15,
+      "priceBefore": 49.99,
+      "discount": 74,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41qHrN3Y0yL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=FALARY+Bauchweg+Unterhose+Damen+Unterhosen+Unterw%C3%A4sche+Baumwolle+5er+Pack+Slip+Hohe+Taille+Unterhose",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T11:01:16+02:00"
+    },
+    {
+      "id": 134643,
+      "name": "BAMBOS 6 Paar Bambus Sneaker Socken Herren Damen | Ultraweiche natürliche Bambusfasern | Natürliche Geruchskontrolle | DRI-WIK Feuchtigkeitskontrolle | Kurze Sp",
+      "category": "mode",
+      "price": 7.64,
+      "priceBefore": 26.72,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41upZjHYAJL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=BAMBOS+6+Paar+Bambus+Sneaker+Socken+Herren+Damen+%7C+Ultraweiche+nat%C3%BCrliche+Bambusfasern+%7C+Nat%C3%BCrliche+",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:52:41+02:00"
+    },
+    {
+      "id": 134625,
+      "name": "G-STAR RAW GPO Zip Overshirt",
+      "category": "mode",
+      "price": 35.84,
+      "priceBefore": 160.0,
+      "discount": 78,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41VuA2xuYiL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=G-STAR+RAW+GPO+Zip+Overshirt",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:49:06+02:00"
+    },
+    {
+      "id": 134623,
+      "name": "TOM TAILOR Basic Ottoman Blazer mit Taschen",
+      "category": "mode",
+      "price": 17.45,
+      "priceBefore": 59.99,
+      "discount": 71,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31YK9YnB5KL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=TOM+TAILOR+Basic+Ottoman+Blazer+mit+Taschen",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:48:21+02:00"
+    },
+    {
+      "id": 107698,
+      "name": "PUMA Erwachsene Catch Sneakers 37.5, Red Black",
+      "category": "mode",
+      "price": 17.09,
+      "priceBefore": 80.99,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/31qfwOhIwIL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=PUMA+Erwachsene+Catch+Sneakers+37.5%2C+Red+Black",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:47:01+02:00"
+    },
+    {
+      "id": 134612,
+      "name": "Armani Exchange Male Venice, Logo tab on Sole, Sneaker,Black,9",
+      "category": "mode",
+      "price": 56.76,
+      "priceBefore": 276.72,
+      "discount": 79,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41BfbIkpgBL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=Armani+Exchange+Male+Venice%2C+Logo+tab+on+Sole%2C+Sneaker%2CBlack%2C9",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:46:26+02:00"
+    },
+    {
+      "id": 124526,
+      "name": "PUMA Jugendliche IndividualLIGA Football Trainingsshorts 152, Gray Echo Dusky Red",
+      "category": "sonstiges",
+      "price": 6.42,
+      "priceBefore": 22.95,
+      "discount": 72,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/316q3qEF0nL._SL500_.jpg",
+      "url": "https://www.amazon.de/s?k=PUMA+Jugendliche+IndividualLIGA+Football+Trainingsshorts+152%2C+Gray+Echo+Dusky+Red",
+      "source": "piratedeals.de",
+      "updated": "2026-09-14T10:40:31+02:00"
     }
   ]
 }
