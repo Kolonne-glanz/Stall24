@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T09:50:35.168341+00:00",
+  "updated_at": "2027-01-02T09:52:19.902243+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 87785,
+      "name": "60PCS Magnetische Bausteine Kinderspielzeug Magnetblöcke Sensorik Spielzeug | Magnetbausteine STEM-Kinderspiele,Vorschul und Kindergarten-Spielzeug, Kleinkindsp",
+      "category": "spielzeug",
+      "price": 22.99,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51PvPkrz9SL._SL500_.jpg",
+      "url": "https://s.pirat.deals/952b22c5f92cd5dd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:51:49+02:00"
+    },
+    {
+      "id": 315907,
+      "name": "Lefant M210 PRO Omni Saugroboter mit Wischfunktion & Rollenmopp, 20.000 Pa | 100% Anti-Verhedderung,20 cm selbstreinigende Walze,Kaltlufttrocknung, dToF-Navigat",
+      "category": "elektronik",
+      "price": 178.49,
+      "priceBefore": 399.99,
+      "discount": 55,
+      "coupon": "PRDS29ND",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41r8p1VkERL._SL500_.jpg",
+      "url": "https://s.pirat.deals/f78bed91a49372e3",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:51:09+02:00"
+    },
+    {
+      "id": 99159,
+      "name": "Topipop Handstaubsauger Akku Kabelloser Handheld Vacuum Cleaner | 25000Pa Starke Saugkraft mit HEPA-Filter & Aufsätzen–Leichter Autostaubsauger für Tierhaare,Te",
+      "category": "haushalt",
+      "price": 36.05,
+      "priceBefore": 52.99,
+      "discount": 32,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51UL4sz7KsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/5eca63116c428400",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:51:04+02:00"
+    },
+    {
+      "id": 324287,
+      "name": "Cobbe Duschkopf mit Filter, 6 Strahlarten Handbrause mit Schlauch | Hochdruck Duschkopf Wassersparend mit Filtration in 20 Schichten, Druckerhöhend für Hartes W",
+      "category": "werkzeug",
+      "price": 26.98,
+      "priceBefore": 35.99,
+      "discount": 25,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/51t3MX8xLtL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c676dd00447deecb",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:50:44+02:00"
+    },
     {
       "id": 43584,
       "name": "Calvin Klein Herren Hoodie Terry Box Graphic Regular Fit, Blau (Smoke Blue), L",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/89475d6dfdc30c46",
       "source": "piratedeals.de",
       "updated": "2027-01-02T07:01:39+02:00"
-    },
-    {
-      "id": 231345,
-      "name": "Brennenstuhl Steckdosenleiste einzeln schaltbar 6-Fach | Mit 2-poligen Schaltern, Steckerleiste mit 1x Hauptschalter und 6x Geräteschalter, Mehrfachsteckdose 2m",
-      "category": "werkzeug",
-      "price": 20.62,
-      "priceBefore": 27.99,
-      "discount": 26,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41Xkt+-LUML._SL500_.jpg",
-      "url": "https://s.pirat.deals/a2d471c4282a3a04",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T07:01:09+02:00"
-    },
-    {
-      "id": 316125,
-      "name": "MARC JACOBS The Canvas Medium Tote Bag",
-      "category": "mode",
-      "price": 151.9,
-      "priceBefore": 225.0,
-      "discount": 32,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31x+00KzmjL._SL500_.jpg",
-      "url": "https://s.pirat.deals/352bb021b9c8da30",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:59:09+02:00"
-    },
-    {
-      "id": 10943,
-      "name": "WHISKAS Nassfutter in Sauce für Katzen 84 x 85g Klassische Auswahl | Katzenfutter mit Rind, Geflügel, Huhn oder Lamm, unterstützt die Verdauung und das Immunsys",
-      "category": "sonstiges",
-      "price": 23.01,
-      "priceBefore": 32.88,
-      "discount": 30,
-      "coupon": "True",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/416CA08iUNL._SL500_.jpg",
-      "url": "https://s.pirat.deals/979189116cf086a3",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:58:34+02:00"
-    },
-    {
-      "id": 292586,
-      "name": "Blink Outdoor 4 Kamera 1080p HD mit Sync Module Core | Kabellose smarte Überwachungskamera, Bis zu zwei Jahre Batterielaufzeit, Zwei-Wege-Audio, Nachtsicht, Bew",
-      "category": "elektronik",
-      "price": 24.99,
-      "priceBefore": 79.99,
-      "discount": 69,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31ybOMWcW4L._SL500_.jpg",
-      "url": "https://s.pirat.deals/efed7647a71add88",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T06:57:14+02:00"
     }
   ]
 }
