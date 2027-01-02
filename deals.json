@@ -1,8 +1,64 @@
 {
-  "updated_at": "2027-01-02T09:00:55.331803+00:00",
+  "updated_at": "2027-01-02T09:04:18.859408+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324216,
+      "name": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered Coaching - Up to 7 Days’ Battery Life - W",
+      "category": "elektronik",
+      "price": 84.03,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41+jm+LvfsL._SL500_.jpg",
+      "url": "https://s.pirat.deals/624d2bed10be4d96",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:04:04+02:00"
+    },
+    {
+      "id": 78155,
+      "name": "Steingut Geschirrset 6-tlg. Suppenteller 6 Personen Manhattan, Cooles Urbanes Steingut Tiefe Teller Set, Pasta Teller Tief Groß - Pure Living in matt Schwarz",
+      "category": "haushalt",
+      "price": 29.95,
+      "priceBefore": 0.0,
+      "discount": 0,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41-I+DHkiBL._SL500_.jpg",
+      "url": "https://s.pirat.deals/c98055b15a0b1058",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:03:49+02:00"
+    },
+    {
+      "id": 239669,
+      "name": "LISEN Tablet Halterung Tisch,Tablet Ständer iPad Halterung für iPad mini | [Ganzmetall] 360° Drehbar & Faltbar iPad Zubehör Büro,für Kindle Paperwhite 2026 iPad",
+      "category": "elektronik",
+      "price": 10.97,
+      "priceBefore": 16.99,
+      "discount": 35,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bs7QumE8L._SL500_.jpg",
+      "url": "https://s.pirat.deals/fa0b4020f083c301",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:01:44+02:00"
+    },
+    {
+      "id": 137869,
+      "name": "CMP Damen Rigel Mid Wmn Wp Trekking Shoes, Antracite-Off White, 41 EU",
+      "category": "mode",
+      "price": 69.8,
+      "priceBefore": 99.95,
+      "discount": 30,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41bfRs80n4L._SL500_.jpg",
+      "url": "https://s.pirat.deals/b02480da40cd8619",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T10:01:14+02:00"
+    },
     {
       "id": 199528,
       "name": "deuter Voyager 65+10 Reiserucksack mit Reiserucksack",
@@ -3446,62 +3502,6 @@
       "url": "https://s.pirat.deals/d6bb6ea29cfae7d5",
       "source": "piratedeals.de",
       "updated": "2027-01-02T00:35:25+02:00"
-    },
-    {
-      "id": 323946,
-      "name": "Niofind Kompressionsstrümpfe Damen & Herren, 2/4 Paar, 65% Baumwolle | Kniestrümpfe mit breitem Bündchen, nahtloser Spitze sowie verstärkter Ferse und Spitze; f",
-      "category": "mode",
-      "price": 10.91,
-      "priceBefore": 24.99,
-      "discount": 56,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/41wa2DMS-QL._SL500_.jpg",
-      "url": "https://s.pirat.deals/687af2aac25e421f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:33:14+02:00"
-    },
-    {
-      "id": 227400,
-      "name": "Laura Biagiotti Roma Uomo 200 ml, Eau de Toilette | Orientalisch-holzige Duftkomposition, Verführerische und würzige Noten, Ikonischer Flakon inspiriert vom Pan",
-      "category": "drogerie",
-      "price": 28.0,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31DWefJ+2OL._SL500_.jpg",
-      "url": "https://s.pirat.deals/1a520a532891d69f",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:31:44+02:00"
-    },
-    {
-      "id": 322334,
-      "name": "Garnier Olia Dauerhafte Haarfarbe, Nr. 1.0 Schwarz | Ohne Ammoniak, bis zu 100% Grauabdeckung, langanhaltendes Farbergebnis bis zu 8 Wochen, mit Blumenölen, int",
-      "category": "drogerie",
-      "price": 6.95,
-      "priceBefore": 0.0,
-      "discount": 0,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/511gCsDqexL._SL500_.jpg",
-      "url": "https://s.pirat.deals/ee576c34faca911e",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:30:59+02:00"
-    },
-    {
-      "id": 323943,
-      "name": "JJTHEO SOFTSHELL JACKET NOOS JNR",
-      "category": "mode",
-      "price": 34.99,
-      "priceBefore": 54.99,
-      "discount": 36,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31uVcMt--SL._SL500_.jpg",
-      "url": "https://s.pirat.deals/48a2e233fc23efdb",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T00:30:54+02:00"
     }
   ]
 }
