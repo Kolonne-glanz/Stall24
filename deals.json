@@ -1,8 +1,36 @@
 {
-  "updated_at": "2027-01-02T15:54:18.128515+00:00",
+  "updated_at": "2027-01-02T15:56:18.610884+00:00",
   "source": "https://piratedeals.de/api.php?all=1&range=1440",
   "count": 250,
   "deals": [
+    {
+      "id": 324975,
+      "name": "VK82 Kabelgebundenes Gaming Headset mit Mikrofon für Xbox PS5 PS4 PC Switch | 50mm Treiber, klarer Stereo-Sound, ENC Mikrofon, schwenkbares Mikrofon, 3,5mm Ansc",
+      "category": "elektronik",
+      "price": 19.99,
+      "priceBefore": 33.99,
+      "discount": 41,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41z7P9BjikL._SL500_.jpg",
+      "url": "https://s.pirat.deals/85bd1772d6eb83cd",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:55:44+02:00"
+    },
+    {
+      "id": 303081,
+      "name": "Einhell City Akku-Rasenmäher GE-cm 18/30 Li Kit | PXC | 18 V | 30 cm Schnittbreite | bis 150 m² | Brushless | 25-L-Fangkorb | 3,0 Ah Akku & Ladegerät",
+      "category": "werkzeug",
+      "price": 106.24,
+      "priceBefore": 193.95,
+      "discount": 45,
+      "coupon": "",
+      "subscribeAndSave": false,
+      "image": "https://m.media-amazon.com/images/I/41I4tzIcM+L._SL500_.jpg",
+      "url": "https://s.pirat.deals/30092ac914c8c266",
+      "source": "piratedeals.de",
+      "updated": "2027-01-02T16:55:34+02:00"
+    },
     {
       "id": 74203,
       "name": "LEGO Harry Potter Fliegender Ford Anglia 76424 | Spielzeug ab 7 Jahren, Jungen & Mädchen, Modellauto mit 2 Minifiguren inkl. Ron Weasley, Rollenspiele, Geschenk",
@@ -3474,34 +3502,6 @@
       "url": "https://s.pirat.deals/babe261f751da062",
       "source": "piratedeals.de",
       "updated": "2027-01-02T14:32:24+02:00"
-    },
-    {
-      "id": 323941,
-      "name": "Russell Hobbs Kaffeemaschine [Brausekopf für optimale Extraktion&Aroma] Adventure (1 bis 8 Tassen, 1,0l Thermokanne, Abschaltautomatik, Tropf-Stopp, 1100W) Filt",
-      "category": "haushalt",
-      "price": 44.95,
-      "priceBefore": 68.29,
-      "discount": 34,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/410NOzpTsYL._SL500_.jpg",
-      "url": "https://s.pirat.deals/f364be24090bcde9",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:31:34+02:00"
-    },
-    {
-      "id": 183993,
-      "name": "Cecotec Mikrowelle mit Grill ProClean 3020, 20L - Kapazität | Ready2Clean - Beschichtung, 700 Watt - Leistung, 6 Funktionsstufen, 30 Minuten - Timer, Auftauhmod",
-      "category": "haushalt",
-      "price": 54.9,
-      "priceBefore": 81.69,
-      "discount": 33,
-      "coupon": "",
-      "subscribeAndSave": false,
-      "image": "https://m.media-amazon.com/images/I/31tsm7JzZ-L._SL500_.jpg",
-      "url": "https://s.pirat.deals/5ca92d4898e4efd7",
-      "source": "piratedeals.de",
-      "updated": "2027-01-02T14:30:09+02:00"
     }
   ]
 }
